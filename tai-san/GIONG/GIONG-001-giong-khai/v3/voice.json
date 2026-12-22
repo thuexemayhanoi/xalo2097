@@ -1,0 +1,137 @@
+{
+  "ma": "GIONG-001",
+  "nhan_vat": "Khải",
+  "preset": "Thiện Minh",
+  "engine": "vieneu 3.8.7 / VieNeu-TTS v3 Turbo",
+  "giay_phep": "VieNeu-TTS v3 Turbo và preset Thiện Minh: Apache-2.0, Phạm Nguyễn Ngọc Bảo. Xem nguon-co-san/nguoi-va-giong/voice_director/LICENSES.md. Không clone, không bản thu người thật, không phát tán weights.",
+  "cam_xuc": [
+    "căng thẳng",
+    "mệt mỏi",
+    "nhẹ nhõm",
+    "quyết đoán",
+    "điềm tĩnh"
+  ],
+  "canh": "Gara hư cấu, từ nghe máy đến nhẹ nhõm; chỉ 10 câu thoại lẻ, không ghép phim",
+  "samples": [
+    {
+      "tep": "GIONG-001-01.wav",
+      "cau": "Giữ đèn ở đây. Đừng soi vào mắt tôi.",
+      "cung": "điềm tĩnh",
+      "chi_dao": "Giữ hơi thấp. Nhắc để người bên cạnh nghe, không ra lệnh.",
+      "tempo": 0.91,
+      "pitch_semitone": -0.25,
+      "do_dai_giay": 2.551,
+      "dinh_dbfs": -7.833,
+      "true_peak_4x_dbtp": -7.827,
+      "giay_chan": 2.5511041666666667
+    },
+    {
+      "tep": "GIONG-001-02.wav",
+      "cau": "Đặt tay lên vỏ máy. Nghe nhịp của nó.",
+      "cung": "điềm tĩnh",
+      "chi_dao": "Nói như nghe bằng tay; đừng nhấn từ cuối.",
+      "tempo": 0.94,
+      "pitch_semitone": -0.13,
+      "do_dai_giay": 2.528,
+      "dinh_dbfs": -7.936,
+      "true_peak_4x_dbtp": -7.908,
+      "giay_chan": 2.527979166666667
+    },
+    {
+      "tep": "GIONG-001-03.wav",
+      "cau": "Khoan. Kim dầu chưa nhúc nhích.",
+      "cung": "căng thẳng",
+      "chi_dao": "Nghe thấy dấu hiệu lạ. Dừng sau câu đầu, vế sau ngắn và gọn.",
+      "tempo": 1.01,
+      "pitch_semitone": 0.14,
+      "do_dai_giay": 1.597,
+      "dinh_dbfs": -7.553,
+      "true_peak_4x_dbtp": -7.548,
+      "giay_chan": 1.59675
+    },
+    {
+      "tep": "GIONG-001-04.wav",
+      "cau": "Lùi lại. Trâu Sắt sắp rung mạnh.",
+      "cung": "căng thẳng",
+      "chi_dao": "Một cảnh báo bật ra; không hét, phụ âm đầu rõ.",
+      "tempo": 1.04,
+      "pitch_semitone": 0.2,
+      "do_dai_giay": 1.991,
+      "dinh_dbfs": -6.625,
+      "true_peak_4x_dbtp": -6.62,
+      "giay_chan": 1.9912708333333333
+    },
+    {
+      "tep": "GIONG-001-05.wav",
+      "cau": "Mở cửa xưởng. Tôi đưa Trâu Sắt ra.",
+      "cung": "quyết đoán",
+      "chi_dao": "Từ chối sự do dự, nhấn hành động vừa đủ.",
+      "tempo": 0.98,
+      "pitch_semitone": -0.03,
+      "do_dai_giay": 2.219,
+      "dinh_dbfs": -6.316,
+      "true_peak_4x_dbtp": -6.31,
+      "giay_chan": 2.219291666666667
+    },
+    {
+      "tep": "GIONG-001-06.wav",
+      "cau": "Giữ lối trống. Khi đèn vàng lên, đi theo tôi.",
+      "cung": "quyết đoán",
+      "chi_dao": "Rõ hai mệnh đề, ngắn và chắc.",
+      "tempo": 1.0,
+      "pitch_semitone": 0.03,
+      "do_dai_giay": 2.709,
+      "dinh_dbfs": -5.396,
+      "true_peak_4x_dbtp": -5.382,
+      "giay_chan": 2.7094375
+    },
+    {
+      "tep": "GIONG-001-07.wav",
+      "cau": "Tôi mệt. Nhưng tay tôi vẫn còn vững.",
+      "cung": "mệt mỏi",
+      "chi_dao": "Nói thấp, chừa một nhịp nghỉ trước khi nói tiếp.",
+      "tempo": 0.88,
+      "pitch_semitone": -0.43,
+      "do_dai_giay": 2.488,
+      "dinh_dbfs": -11.312,
+      "true_peak_4x_dbtp": -11.302,
+      "giay_chan": 2.488125
+    },
+    {
+      "tep": "GIONG-001-08.wav",
+      "cau": "Thành Phố Số Chín yên lặng. Tôi nghe rõ từng tiếng máy.",
+      "cung": "mệt mỏi",
+      "chi_dao": "Giọng kể sát tai, không uỷ mị, hạ âm cuối.",
+      "tempo": 0.9,
+      "pitch_semitone": -0.39,
+      "do_dai_giay": 3.425,
+      "dinh_dbfs": -9.626,
+      "true_peak_4x_dbtp": -9.62,
+      "giay_chan": 3.42475
+    },
+    {
+      "tep": "GIONG-001-09.wav",
+      "cau": "Nghe này. Nó đã nổ đều rồi.",
+      "cung": "nhẹ nhõm",
+      "chi_dao": "Kìm nhẹ tiếng cười trong giọng; chưa ăn mừng.",
+      "tempo": 0.94,
+      "pitch_semitone": 0.23,
+      "do_dai_giay": 2.011,
+      "dinh_dbfs": -9.046,
+      "true_peak_4x_dbtp": -9.04,
+      "giay_chan": 2.0109375
+    },
+    {
+      "tep": "GIONG-001-10.wav",
+      "cau": "Tốt rồi, Trâu Sắt. Mình về nhà.",
+      "cung": "nhẹ nhõm",
+      "chi_dao": "Nói với cái xe, âm đầu ấm, hạ câu cuối chậm.",
+      "tempo": 0.93,
+      "pitch_semitone": 0.17,
+      "do_dai_giay": 2.233,
+      "dinh_dbfs": -9.011,
+      "true_peak_4x_dbtp": -9.006,
+      "giay_chan": 2.2330208333333332
+    }
+  ]
+}
