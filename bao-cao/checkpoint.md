@@ -110,3 +110,6 @@
 
 - Đợt 2/7 · V1 · lô 31: CANH-002, CANH-006, CANH-013, đã QA 40. Lũy kế 167/698 Đạt, 0 lỗi, 531 chưa Đạt.
 - Kế tiếp: nhóm NGUOI đợt 2; dùng nguồn được phép và thống nhất V1 trước đạo cụ. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 32: NGUOI-002, NGUOI-003, NGUOI-007, NGUOI-011, NGUOI-025, đã QA 40. Lũy kế 172/698 Đạt, 0 lỗi, 526 chưa Đạt.
+- Kế tiếp: nhóm DAOCU đợt 2, chia lô 10. Tra nguồn có sẵn và cột Phụ thuộc. Chưa viết kịch bản đến khi đủ 698 món.

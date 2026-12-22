@@ -1,0 +1,22 @@
+{
+  "ma": "NGUOI-025",
+  "nhan_vat": "Dan vung bang",
+  "cap": "V1",
+  "chieu_cao_m": 1.72,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short04",
+    "male_worksuit01",
+    "middleage_asian_female",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-025_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}

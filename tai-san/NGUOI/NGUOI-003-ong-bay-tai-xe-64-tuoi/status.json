@@ -1,0 +1,27 @@
+{
+  "ma": "NGUOI-003",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nền và trang phục CC0 MPFB2 / MakeHuman (tương đương công cụ nền dùng cho Khải); thiết kế, phụ kiện, vật liệu và chỉnh pose nguyên bản của Xá Lộ 2097.",
+  "giay_phep": "MakeHuman / MPFB2 System Assets CC0; các bổ sung nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Ông Bảy dáng lớn tuổi, mũ lưỡi trai, râu bạc và áo khoác da tối màu.",
+  "loi_con_lai": [
+    "Mũ và râu tạo hình V1; chưa kiểm biểu cảm hoặc giọng nói. Không dùng cận mặt."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.38,
+    "ram_dinh_mib": 437.2,
+    "blender": "4.3.2",
+    "kich_thuoc_m": 1.66,
+    "code": "NGUOI-003",
+    "objects": 11,
+    "height_m": 1.66,
+    "bones": 163,
+    "ground_m": 0.0,
+    "tam_giac": 40478,
+    "ghi_chu_kich_co": "Hệ mét; chỉ duyệt V1, không dùng cận cảnh."
+  }
+}

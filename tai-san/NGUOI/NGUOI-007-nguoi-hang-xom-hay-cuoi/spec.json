@@ -1,0 +1,22 @@
+{
+  "ma": "NGUOI-007",
+  "nhan_vat": "Hang xom",
+  "cap": "V1",
+  "chieu_cao_m": 1.74,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short01",
+    "male_casualsuit03",
+    "middleage_asian_male",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-007_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}

@@ -1,0 +1,27 @@
+{
+  "ma": "NGUOI-002",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nền và trang phục CC0 MPFB2 / MakeHuman (tương đương công cụ nền dùng cho Khải); thiết kế, phụ kiện, vật liệu và chỉnh pose nguyên bản của Xá Lộ 2097.",
+  "giay_phep": "MakeHuman / MPFB2 System Assets CC0; các bổ sung nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Kỹ sư An dáng thanh, tóc ngắn, kính đội trên trán và các túi dụng cụ phân biệt được.",
+  "loi_con_lai": [
+    "Đã thử rig; nếp áo, túi và khớp tay cần duyệt ở V2. Không dùng cận mặt."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.55,
+    "ram_dinh_mib": 438.7,
+    "blender": "4.3.2",
+    "kich_thuoc_m": 1.68,
+    "code": "NGUOI-002",
+    "objects": 32,
+    "height_m": 1.68,
+    "bones": 163,
+    "ground_m": 0.0,
+    "tam_giac": 40758,
+    "ghi_chu_kich_co": "Hệ mét; chỉ duyệt V1, không dùng cận cảnh."
+  }
+}
