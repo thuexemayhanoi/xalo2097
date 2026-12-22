@@ -5,6 +5,11 @@ import bpy
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2]
 GROUP={
+ 3:((.266,.273,.264),(.226,.073,.025),.51,.94),
+ 9:((.479,.232,.101),(.066,.206,.156),.39,.91),
+ 14:((.233,.244,.257),(.033,.030,.031),.48,.83),
+ 27:((.057,.060,.068),(.022,.028,.036),.54,.00),
+ 59:((.069,.476,.61),(.059,.331,.46),.27,.15),
  5:((.55,.272,.019),(.14,.074,.038),.46,.55),
  6:((.69,.74,.77),(.23,.29,.31),.26,.23),
  7:((.51,.54,.56),(.15,.17,.18),.35,.94),
@@ -30,7 +35,8 @@ def mat(code,n,c,r=.6,m=0):
  return out
 def shader(code,k,amount,paint):
  a,b,r,metal=GROUP[k]; n='mau_sach' if amount<.25 else 'mau_ban'
- if k in (5,6):m=paint(code+'_'+n,a,metal,r,.65,6.0,.19,.92)
+ if k==3:m=paint('thep_va',a,.25+.73*amount,.41,.78,3.4,.0,2.4)
+ elif k in (5,6):m=paint(code+'_'+n,a,metal,r,.65,6.0,.19,.92)
  else:m=mat(code,n,a,r,metal)
  m.name=code+'_'+n
  m.asset_mark()
@@ -57,7 +63,46 @@ def shader(code,k,amount,paint):
  knob=N.new('ShaderNodeValue');knob.name=code+'_do_lao_hoa';knob.label='Độ lão hóa chỉnh được (0–1)';knob.outputs[0].default_value=amount
  dirt=knob.outputs[0]; coarse=noise(uv,4.6,2.4); grain=noise(uv,115 if k in (25,26) else 47,3.3)
  coverage=op('MULTIPLY',dirt,remap(coarse,.41,.69))
- if k in (5,6):
+ if k==3:
+  # Reuse and adjust the garage thep_va shader; add independently tunable pitting height.
+  pitting=op('MULTIPLY',remap(noise(uv,65.5,4),.34,.58),dirt)
+  bump(op('ADD',op('MULTIPLY',pitting,.42),op('MULTIPLY',grain,.16)),.65,.017)
+  # Link the shared aging control to the original color value without replacing its internal rust mask.
+  kr=op('MULTIPLY',dirt,remap(noise(uv,5.1,4),.37,.66))
+  original=next(x.from_socket for x in L if x.to_socket==p.inputs['Base Color'])
+  mod=N.new('ShaderNodeMixRGB');link(kr,mod.inputs[0]);link(original,mod.inputs[1]);mod.inputs[2].default_value=(.191,.063,.022,1);link(mod.outputs[0],p.inputs['Base Color'])
+  link(remap(kr,0,1,.41,.84),p.inputs['Roughness']);link(remap(kr,0,1,.84,.29),p.inputs['Metallic'])
+ elif k==9:
+  speck=op('MULTIPLY',dirt,remap(op('ADD',op('MULTIPLY',coarse,.74),op('MULTIPLY',noise(uv,12,4),.26)),.34,.63))
+  q=mix(speck,a,b);link(q,p.inputs['Base Color'])
+  link(remap(speck,0,1,.35,.78),p.inputs['Roughness']);link(remap(speck,0,1,.90,.28),p.inputs['Metallic'])
+  bump(op('ADD',op('MULTIPLY',speck,.73),op('MULTIPLY',grain,.22)),.55,.015)
+ elif k==14:
+  hot=op('MULTIPLY',dirt,remap(noise(uv,3.6,5),.31,.55))
+  patch=mix(remap(hot,0,.74),a,(.012,.012,.016))
+  edge=op('MULTIPLY',remap(hot,.15,.39),remap(hot,.82,.56))
+  q=N.new('ShaderNodeMixRGB');link(op('MULTIPLY',edge,.54),q.inputs[0]);link(patch,q.inputs[1]);q.inputs[2].default_value=(.143,.081,.118,1);link(q.outputs[0],p.inputs['Base Color'])
+  link(remap(hot,.11,.74,.43,.86),p.inputs['Roughness']);link(remap(hot,0,1,.84,.44),p.inputs['Metallic'])
+  bump(op('MULTIPLY',grain,op('ADD',.16,op('MULTIPLY',hot,.6))),.47,.012)
+ elif k==27:
+  coord=N.new('ShaderNodeTexCoord').outputs['Object']
+  pebbles=remap(vor(coord,108),.006,.042)
+  puddle=op('MULTIPLY',dirt,remap(noise(coord,1.12,5),.38,.64))
+  link(mix(puddle,(.080,.086,.094),b),p.inputs['Base Color'])
+  link(remap(puddle,0,1,.67,.13),p.inputs['Roughness']);link(remap(puddle,.2,.88,.05,.82),p.inputs['Coat Weight'])
+  exposed=remap(puddle,.06,.75,.96,.38)
+  bump(op('MULTIPLY',pebbles,exposed),.75,.021)
+ elif k==59:
+  glow=N.new('ShaderNodeValue');glow.name=code+'_cuong_do';glow.label='Độ sáng keyframe 0–6';glow.outputs[0].default_value=2.6 if amount<.25 else .90
+  v=N.new('ShaderNodeVectorMath');v.operation='MULTIPLY';link(uv,v.inputs[0]);v.inputs[1].default_value=(.8,1,32)
+  line=N.new('ShaderNodeTexWave');line.bands_direction='Z';line.inputs['Scale'].default_value=.73;link(v.outputs[0],line.inputs['Vector'])
+  stipple=op('MULTIPLY',remap(line.outputs['Fac'],.13,.83,.48,1),remap(noise(uv,18,2),.13,.77,.84,1.04))
+  link(mix(op('MULTIPLY',coverage,.44),a,b),p.inputs['Base Color'])
+  p.inputs['Emission Color'].default_value=(.068,.42,.63,1);link(op('MULTIPLY',glow.outputs[0],stipple),p.inputs['Emission Strength'])
+  p.inputs['Coat Weight'].default_value=.42
+  for f,lev in [(1,1),(25,.67),(49,1),(73,.48),(97,1)]:
+   glow.outputs[0].default_value=lev*(2.6 if amount<.25 else .90);glow.outputs[0].keyframe_insert('default_value',frame=f)
+ elif k in (5,6):
   # Preserve the garage paint base; reveal real exposed metal in worn cells.
   chips=remap(noise(uv,13.5 if k==5 else 7.5,3.7),.48,.68)
   wear=op('MULTIPLY',chips,dirt)
@@ -139,7 +184,7 @@ def make(code,dest):
  s=bpy.context.scene;s.unit_settings.system='METRIC'
  original=ROOT/'nguon-co-san/trau-sat-gara/scene.py'
  ex={'bpy':bpy};lib=original.read_text().split('# ---------- materials\n',1)[1].split('# ---------- geometry helpers',1)[0]
- if k in (5,6):exec(compile(lib,str(original),'exec'),ex)
+ if k in (3,5,6):exec(compile(lib,str(original),'exec'),ex)
  def box(name,xyz,dim,m,bevel=.025):
   bpy.ops.mesh.primitive_cube_add(size=1,location=xyz);o=bpy.context.object;o.name=code+'_'+name;o.dimensions=dim
   bpy.ops.object.transform_apply(location=False,rotation=False,scale=True);o.data.materials.append(m)
@@ -171,6 +216,20 @@ def make(code,dest):
       u=j*(.048+.012*abs(math.sin(i))); v=theta+.14*math.sin(j*3+i);dx=u*math.cos(v);dy=u*math.sin(v)
       p.co=(x+dx,-.54+dy*math.cos(.26),.183+dy*math.sin(.26),1)
      ob=bpy.data.objects.new(cu.name,cu);s.collection.objects.link(ob);cu.materials.append(ink)
+  elif k==27:
+   road=box('nhua_20m_ban_mau',(x,-.54,.028),(1.16,.71,.055),m,.014)
+   road['qa_material_surface_m']=20.
+   if idx==1:
+    proxy=box('nhua_kich_thuoc_20m',(0,22,0.055),(20,20,.09),m,.005);proxy.hide_render=True
+  elif k==59:
+   frame=mat(code,'vien_bang_loi',(.025,.037,.046),.48,.6)
+   z=.248
+   a=box('bo_goc_man',(x,-.38,z),(1.07,.085,.46),frame,.055)
+   box('mat_man',(x,-.430,z),(.91,.016,.332),m,.024)
+   mark=mat(code,'net_panel',(.011,.057,.064),.31,.18)
+   for j in range(4):
+    box('dong_thu',(x-.22,-.444,z+.099-j*.053),(.38-.043*j,.008,.013),mark,.004)
+   box('cua_so_do',(x+.24,-.444,z-.035),(.215,.010,.127),mark,.008)
   elif k==18:
    box('lop_dem',(x,-.51,.048),(1.08,.69,.095),m,.033)
    for h in range(5):

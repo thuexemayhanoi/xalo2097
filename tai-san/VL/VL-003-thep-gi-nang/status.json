@@ -1,0 +1,21 @@
+{
+  "ma": "VL-003",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Shader thủ tục nguyên bản của dự án trong cong-cu/khuon/vat_lieu_dot2.py; không dùng texture ngoài. Kế thừa vật liệu thep_va bằng hàm sơn gara của chính repo (nguon-co-san/trau-sat-gara/scene.py).",
+  "giay_phep": "Nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Mở và xem preview 640×360, kiểm quả cầu/tấm phẳng; mở lại Blender, hệ mét, chất liệu sạch/bẩn và nút điều chỉnh. Dùng lại nút vật liệu thep_va từ script cảnh gara; mảng thép nặng gỉ, có nút lão hóa.",
+  "loi_con_lai": [
+    "Bản thô V1; chưa chấm vật liệu ở cảnh thật hoặc kiểm tile rộng/cận cảnh theo tiêu chuẩn V2/V3."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.34,
+    "ram_dinh_mib": 233.5,
+    "blender": "4.3.2",
+    "bytes_blend": 160427,
+    "bytes_preview": 403437
+  }
+}
