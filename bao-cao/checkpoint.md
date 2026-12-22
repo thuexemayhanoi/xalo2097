@@ -92,3 +92,6 @@
 
 - Đợt 1/7 · V1 · lô 25: NHAC-035 đã QA. Lũy kế 137/698 Đạt; 0 lỗi; 561 chưa Đạt.
 - Kế tiếp: GIONG-001; sau đó đợt 2 khi đợt 1 hoàn tất. Chưa viết kịch bản tới khi kho đạt đủ 698.
+
+- Đợt 1/7 · V1 · lô 26: GIONG-001 đã kiểm đủ 10 WAV. V1 tham chiếu; tên riêng cần nghe/chỉnh ở V2. **Chốt đợt 1: 138/138 Đạt V1.** Tổng 138/698, 0 lỗi, 560 còn lại.
+- Kế tiếp đợt 2, lô VL: VL-005, 006, 007, 015, 018, 020, 022, 024, 025, 026. Chưa viết kịch bản đến khi đủ 698.

@@ -1,0 +1,105 @@
+{
+  "ma": "GIONG-001",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "10 câu tự viết của Xá Lộ 2097; dùng lại chính WAV trong v2, preset Thiện Minh, không clone và không kèm weights.",
+  "giay_phep": "Mẫu thoại tự sản xuất thuộc dự án. Công cụ VieNeu-TTS v3 Turbo/preset: Phạm Nguyễn Ngọc Bảo, Apache-2.0; nguồn tại voice_director/LICENSES.md.",
+  "qa": "Đã mở phổ, giải mã và đo 10 WAV PCM24/48 kHz mono, độ dài, đỉnh và cao độ xấp xỉ 99–123 Hz. Dùng Faster Whisper small chạy CPU như tín hiệu tham khảo, không coi là nghe người thật hoặc kết luận phát âm.",
+  "loi_con_lai": [
+    "ASR còn nhận sai một số từ, đặc biệt tên Trâu Sắt ở câu 05/10. V1 chỉ khóa tham chiếu giọng và thoại ngắn; phải nghe người thật và chỉnh phát âm trước V2/phát hành."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "GIONG-001-01.wav",
+      "giay": 2.7791,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 106.0,
+      "cam_xuc_bien_tap": "dien_tinh",
+      "cau_du_kien": "Đừng tắt đèn. Để tôi xem lại hộp cầu chì.",
+      "asr_tham_khao": "Đừng tắt đẹp để tôi xem lại hộp cầu trì."
+    },
+    {
+      "tep": "GIONG-001-02.wav",
+      "giay": 2.4232,
+      "peak_dbfs": -3.786,
+      "f0_hz_xap_xi": 123.1,
+      "cam_xuc_bien_tap": "dien_tinh",
+      "cau_du_kien": "Đặt cờ lê xuống bàn, ngay cạnh tấm thép.",
+      "asr_tham_khao": "Tắt cờ lê xuống bản, ngay cạnh tấm thép."
+    },
+    {
+      "tep": "GIONG-001-03.wav",
+      "giay": 2.0073,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 123.1,
+      "cam_xuc_bien_tap": "cang_thang",
+      "cau_du_kien": "Khoan đã. Kim đồng hồ đang chạy ngược.",
+      "asr_tham_khao": "quan đá Kim Đồng Hồ đang chạy ngược."
+    },
+    {
+      "tep": "GIONG-001-04.wav",
+      "giay": 2.1654,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 108.5,
+      "cam_xuc_bien_tap": "cang_thang",
+      "cau_du_kien": "Lùi lại! Đừng chạm vào sợi dây ấy.",
+      "asr_tham_khao": "lùi lại, đừng chạm vào sợi dây ấy."
+    },
+    {
+      "tep": "GIONG-001-05.wav",
+      "giay": 2.9889,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 107.4,
+      "cam_xuc_bien_tap": "quyet_doan",
+      "cau_du_kien": "Khóa cửa gara. Tôi sẽ đưa Trâu Sắt ra ngoài.",
+      "asr_tham_khao": "Khóa cửa gà rạch, tôi sẽ đưa chồ sắt ra ngoài."
+    },
+    {
+      "tep": "GIONG-001-06.wav",
+      "giay": 2.495,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 108.8,
+      "cam_xuc_bien_tap": "quyet_doan",
+      "cau_du_kien": "Còn bảy ngày. Chúng ta bắt đầu ngay bây giờ.",
+      "asr_tham_khao": "Còn 7 ngày chúng ta bắt đầu ngay bây giờ."
+    },
+    {
+      "tep": "GIONG-001-07.wav",
+      "giay": 2.8193,
+      "peak_dbfs": -4.753,
+      "f0_hz_xap_xi": 113.1,
+      "cam_xuc_bien_tap": "met_moi",
+      "cau_du_kien": "Tôi chưa ngủ. Chỉ cần ngồi yên một lát thôi.",
+      "asr_tham_khao": "Tôi chưa ngủ, chỉ cần ngồi yên một lát thôi."
+    },
+    {
+      "tep": "GIONG-001-08.wav",
+      "giay": 3.4725,
+      "peak_dbfs": -4.393,
+      "f0_hz_xap_xi": 116.8,
+      "cam_xuc_bien_tap": "met_moi",
+      "cau_du_kien": "Buổi sáng ở Thành Phố Số Chín từng yên tĩnh hơn thế này.",
+      "asr_tham_khao": "buổi sáng ở thành phố số 9 từng yên tĩnh hơn thế này."
+    },
+    {
+      "tep": "GIONG-001-09.wav",
+      "giay": 2.1767,
+      "peak_dbfs": -3.993,
+      "f0_hz_xap_xi": 99.4,
+      "cam_xuc_bien_tap": "nhe_nhom",
+      "cau_du_kien": "Nổ rồi. Tôi nghe thấy nó chạy đều.",
+      "asr_tham_khao": "Nổ rồi, tôi nghe thấy nó chạy đều."
+    },
+    {
+      "tep": "GIONG-001-10.wav",
+      "giay": 2.4195,
+      "peak_dbfs": -3.75,
+      "f0_hz_xap_xi": 105.6,
+      "cam_xuc_bien_tap": "nhe_nhom",
+      "cau_du_kien": "Tốt rồi, Trâu Sắt. Mình còn đi được.",
+      "asr_tham_khao": "Tốt rồi, châu sắc. Mình còn đi được."
+    }
+  ]
+}
