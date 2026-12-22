@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-111",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Xe trượt có hai luỡi và tay kéo; băng dính mặt ván là collection riêng.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.83,
+    "ram_dinh_mib": 236.0,
+    "blender": "4.3.2",
+    "tam_giac": 964,
+    "code": "DAOCU-111",
+    "kich_thuoc_m": [
+      0.654,
+      2.58,
+      0.947
+    ],
+    "do_cao_day_m": -0.002
+  }
+}

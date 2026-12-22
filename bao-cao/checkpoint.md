@@ -125,3 +125,6 @@
 
 - Đợt 2/7 · V1 · lô 36: DAOCU-094, DAOCU-095, DAOCU-096, DAOCU-097, DAOCU-098, DAOCU-099, DAOCU-100, DAOCU-101, DAOCU-107, DAOCU-108, đã QA 40. Lũy kế 212/698 Đạt, 0 lỗi, 486 chưa Đạt.
 - Kế tiếp: DAOCU-109, 110, 111, 112, 113, 114, 116, 117, 118, 119. Sáu món vùng tuyết phải có lớp băng bật/tắt. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 37: DAOCU-109, DAOCU-110, DAOCU-111, DAOCU-112, DAOCU-113, DAOCU-114, DAOCU-116, DAOCU-117, DAOCU-118, DAOCU-119, đã QA 40. Lũy kế 222/698 Đạt, 0 lỗi, 476 chưa Đạt.
+- Kế tiếp: DAOCU-120, 121, 123, 124, 125, 142, sáu đạo cụ cuối của đợt 2. Chưa viết kịch bản đến khi đủ 698 món.

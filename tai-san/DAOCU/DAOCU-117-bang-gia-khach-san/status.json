@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-117",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Bảng giá chữ Việt dùng đơn vị thẻ hư cấu và khung gỗ cũ.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.24,
+    "ram_dinh_mib": 253.2,
+    "blender": "4.3.2",
+    "tam_giac": 1264,
+    "code": "DAOCU-117",
+    "kich_thuoc_m": [
+      0.925,
+      0.393,
+      1.622
+    ],
+    "do_cao_day_m": 0.001
+  }
+}

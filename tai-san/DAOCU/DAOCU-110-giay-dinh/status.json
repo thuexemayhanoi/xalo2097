@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-110",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Cặp giày cao cổ, gót có đinh giả và băng rời; không phải thiết kế dụng cụ hoạt động.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.37,
+    "ram_dinh_mib": 234.3,
+    "blender": "4.3.2",
+    "tam_giac": 2656,
+    "code": "DAOCU-110",
+    "kich_thuoc_m": [
+      0.457,
+      0.454,
+      0.427
+    ],
+    "do_cao_day_m": 0.005
+  }
+}
