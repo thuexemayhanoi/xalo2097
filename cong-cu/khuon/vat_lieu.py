@@ -27,6 +27,23 @@ def one(code, dest):
   p.inputs['Base Color'].default_value=(.32,.42,.43,1)
   p.inputs['Transmission Weight'].default_value=.95 if key=='021' else .5
   p.inputs['Roughness'].default_value=.055 if key=='021' else .29
+ if key in ('049','050','051','054','055'):
+  nd=mat.node_tree.nodes;lk=mat.node_tree.links; tex=nd.new('ShaderNodeTexCoord'); mp=nd.new('ShaderNodeVectorMath');mp.operation='MULTIPLY'
+  mp.inputs[1].default_value=(90,90,10) if key=='055' else (32,28,36)
+  lk.new(tex.outputs['Object'],mp.inputs[0]); n=nd.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value=4
+  lk.new(mp.outputs[0],n.inputs['Vector']); b=nd.new('ShaderNodeBump');b.inputs['Strength'].default_value=.38;b.inputs['Distance'].default_value=.0015
+  lk.new(n.outputs['Fac'],b.inputs['Height']);lk.new(b.outputs[0],p.inputs['Normal'])
+  if key=='054':
+   pal=nd.new('ShaderNodeValToRGB');pal.color_ramp.elements[0].position=.26;pal.color_ramp.elements[0].color=(.065,.034,.025,1)
+   pal.color_ramp.elements[1].position=.67;pal.color_ramp.elements[1].color=(.45,.23,.14,1)
+   lk.new(n.outputs['Fac'],pal.inputs[0]);lk.new(pal.outputs[0],p.inputs['Base Color'])
+ if key=='046':
+  nd=mat.node_tree.nodes;lk=mat.node_tree.links;bc=p.inputs['Base Color']
+  for o in tuple(bc.links):lk.remove(o)
+  p.inputs['Base Color'].default_value=(.024,.037,.045,1);p.inputs['Metallic'].default_value=.35
+  for socket in ['Roughness','Normal']:
+   for o in tuple(p.inputs[socket].links):lk.remove(o)
+  p.inputs['Roughness'].default_value=.075;p.inputs['Coat Weight'].default_value=.9;p.inputs['Thin Film Thickness'].default_value=325
  if key=='057': mat.node_tree.nodes['LEVEL'].inputs[1].default_value=4.0
  if key=='060':
   p.inputs['Emission Color'].default_value=(1,.13,.01,1);p.inputs['Emission Strength'].default_value=1.7
@@ -68,7 +85,17 @@ def one(code, dest):
    bpy.ops.mesh.primitive_torus_add(major_segments=48,minor_segments=16,major_radius=.4,minor_radius=.11,location=(x,0,.51),rotation=(math.pi/2,0,0))
    o=bpy.context.object;o.name=code+'_vong';o.data.materials.append(m)
    if key=='057':box('mat_den',(x,.02,.51),(.62,.04,.62),m,.09)
-  elif key in ('031','046'):
+  elif key=='046':
+   box('nen_be_tong',(x,0,.04),(1.25,1.45,.08),base)
+   for j,(ox,oy,sz) in enumerate(((0,0,.38),(.23,.14,.28),(-.23,-.14,.24),(-.09,.30,.22))):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=32,ring_count=12,location=(x+ox,oy,.083))
+    o=bpy.context.object;o.name=code+'_vung_dau';o.scale=(sz,sz*.69,.005+j*.001);o.data.materials.append(m)
+  elif key=='055':
+   for j in range(9):
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=24,ring_count=12,location=(x+(j-4)*.11,0,.46+.11*math.sin(j/3)))
+    o=bpy.context.object;o.name=code+'_lon_toc';o.scale=(.093,.10,.46);o.rotation_euler[1]=.22*math.cos(j*.38);o.data.materials.append(m)
+    for f in o.data.polygons:f.use_smooth=True
+  elif key=='031':
    box('mau_san',(x,0,.035),(1.25,1.45,.07),m)
   elif key=='034':
    for j in range(4):box('mau_van',(x+(j-1.5)*.264,0,.46),(.255,.085,.92),m,.012)
