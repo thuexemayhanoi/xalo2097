@@ -15,3 +15,6 @@
 
 - Đợt 1 / V1, lô 04 xe: MAY-001 và MAY-002 đã Đạt. Lũy kế 24/640 Đạt, VL-054 Lỗi.
 - Kế tiếp: CANH-001, CANH-004, CANH-009.
+
+- Đợt 1 / V1, lô 05: CANH-001, CANH-004, CANH-009. Lũy kế 27/640 đạt, 1 lỗi; lỗi trong lô: không.
+- Kế tiếp: NGUOI-001, NGUOI-021, NGUOI-022.
