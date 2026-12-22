@@ -1,0 +1,66 @@
+{
+  "ma": "SFX-110",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
+  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
+  "dinh_dang": "WAV stereo PCM24 48 kHz",
+  "so_bien_the_goc": 3,
+  "kiem_noi_vong": false,
+  "tep": [
+    {
+      "tep": "SFX-110-01-gan.wav",
+      "vi_tri": "gan",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -28.372,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-110-01-xa.wav",
+      "vi_tri": "xa",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -12.0,
+      "rms_dbfs": -33.502,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-110-02-gan.wav",
+      "vi_tri": "gan",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -27.161,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-110-02-xa.wav",
+      "vi_tri": "xa",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -12.0,
+      "rms_dbfs": -32.771,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-110-03-gan.wav",
+      "vi_tri": "gan",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -27.134,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-110-03-xa.wav",
+      "vi_tri": "xa",
+      "thoi_luong_giay": 2.5,
+      "peak_dbfs": -12.0,
+      "rms_dbfs": -33.366,
+      "noi_vong_chenh": null,
+      "bytes": 720044
+    }
+  ]
+}
