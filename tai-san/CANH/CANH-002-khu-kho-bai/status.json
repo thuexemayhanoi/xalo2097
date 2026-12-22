@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-002",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục nguyên bản của dự án. Kho có ba container khác màu, hàng rào lưới, cánh cổng mở, chòi bảo vệ và vạch sân.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Ba container, tường lưới, cổng sắt, vạch sân; có ba lớp không gian.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.15,
+    "ram_dinh_mib": 294.7,
+    "blender": "4.3.2",
+    "code": "CANH-002",
+    "objects": 617,
+    "height_m": 1,
+    "so_container": 3,
+    "tam_giac": 25207
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-013",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hầm cong 400 m theo chiều dài cung, tách vỏ trong/ngoài, có cửa nhiều khoang, đèn vàng và quầy lễ tân mô phỏng bằng cửa xe phế liệu.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Hầm cong 400 m; đèn vàng, quầy lễ tân từ cánh cửa xe và bố cục khách sạn.",
+  "loi_con_lai": [
+    "V1 gồm tuyến hầm và khu đón; chưa lắp nội thất toàn bộ các khoang."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 36.61,
+    "ram_dinh_mib": 274.6,
+    "blender": "4.3.2",
+    "code": "CANH-013",
+    "objects": 362,
+    "height_m": 1,
+    "chieu_dai_cung_m": 400,
+    "tam_giac": 26317
+  }
+}

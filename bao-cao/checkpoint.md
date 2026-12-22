@@ -107,3 +107,6 @@
 
 - Đợt 2/7 · V1 · lô 30: SV-002, đã QA 40. Lũy kế 164/698 Đạt, 0 lỗi, 534 chưa Đạt.
 - Kế tiếp: CANH-002, CANH-006, CANH-013. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 31: CANH-002, CANH-006, CANH-013, đã QA 40. Lũy kế 167/698 Đạt, 0 lỗi, 531 chưa Đạt.
+- Kế tiếp: nhóm NGUOI đợt 2; dùng nguồn được phép và thống nhất V1 trước đạo cụ. Chưa viết kịch bản đến khi đủ 698 món.

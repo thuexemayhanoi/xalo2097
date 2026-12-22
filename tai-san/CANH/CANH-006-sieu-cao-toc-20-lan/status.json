@@ -1,0 +1,25 @@
+{
+  "ma": "CANH-006",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Giữ tấm mặt từ xa_lo_tren_cao.glb và trụ từ cau_can.glb của cùng repo. Bố cục gốc mới 20 làn có vạch, cầu vượt và lối thoát; Y dài đúng 200 m.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Đủ 20 làn, khối cao tốc 200 m lặp được, cầu vượt và lối thoát.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.48,
+    "ram_dinh_mib": 315.6,
+    "blender": "4.3.2",
+    "code": "CANH-006",
+    "objects": 602,
+    "height_m": 1,
+    "chieu_dai_module_m": 200,
+    "so_lan": 20,
+    "tam_giac": 12654
+  }
+}
