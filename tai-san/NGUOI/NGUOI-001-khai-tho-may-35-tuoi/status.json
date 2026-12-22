@@ -1,20 +1,19 @@
 {
   "ma": "NGUOI-001",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": 0,
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
   "seed": 2097,
-  "nguon": "nguon-co-san/glb/ky_thuat_vien.glb, biến thể tỷ lệ và đồ bảo hộ dựng mới.",
-  "giay_phep": "Tài sản gốc và biến thể thuộc chủ dự án",
-  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "nguon": "khai-v2/build.py, nguồn ff4fdbb; MPFB2 2.0.18 + MakeHuman CC0, chi tiết Khải tự dựng.",
+  "giay_phep": "CC0 cho tài sản MPFB; phần nguyên bản thuộc chủ dự án.",
+  "qa": "Mở preview 640×360 render từ chính bản nén và mở lại .blend: đúng nhận diện Khải, đồ bảo hộ vá, khăn cổ, mắt, tay. Rig 163 xương, 5 ngón mỗi tay, texture đóng gói, hướng -Y, gốc rig tại 0, đáy hình học -3,28 mm do đế giày, cao khoảng 1,82 m.",
   "loi_con_lai": [
-    "Mẫu chưa đúng hình dáng hoặc chưa đạt phong cách, quay lại sau lượt V1."
+    "Trang phục theo mùa chưa dựng; vệt dầu nhẹ, biểu cảm còn cứng. Chỉ Đạt V1, không thay trạng thái V2/V3."
   ],
-  "cap_nhat": "2026-12-22",
   "metrics": {
-    "nguon": "nguon-co-san/glb/ky_thuat_vien.glb, biến thể tỷ lệ và đồ bảo hộ dựng mới.",
-    "giay": 6.08,
-    "ram_dinh_mib": 281.8,
-    "blender": "4.3.2"
-  }
+    "giay_anh_preview": 3.15,
+    "so_xuong": 163
+  },
+  "cap_nhat": "2026-12-23",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU"
 }

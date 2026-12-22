@@ -60,3 +60,6 @@
 
 - Đợt 1/7 · V1 · lô 17: MAY-076 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 106/698 Đạt; 4 lỗi; 592 chưa Đạt (gồm lỗi).
 - Kế tiếp: NGUOI-001 từ bản khai-v2, sau đó NGUOI-021 và NGUOI-022. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 18: NGUOI-001 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 107/698 Đạt; 3 lỗi; 591 chưa Đạt (gồm lỗi).
+- Kế tiếp: NGUOI-021 và NGUOI-022 (lỗi cũ, xem bảng dùng lại và dựng bản nhẹ); rồi DAOCU-019. Chưa viết kịch bản đến khi đủ 698 món.
