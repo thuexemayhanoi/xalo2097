@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-100",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng kích thước và khối giá kệ từ scene.py của gara; canh1.blend báo incomplete header nên không xuất trực tiếp.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Bốn mặt kệ, cột đứng, giằng, kích cỡ giá kệ gara.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.61,
+    "ram_dinh_mib": 244.7,
+    "blender": "4.3.2",
+    "tam_giac": 1626,
+    "code": "DAOCU-100",
+    "kich_thuoc_m": [
+      3.2,
+      0.623,
+      2.8
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

@@ -122,3 +122,6 @@
 
 - Đợt 2/7 · V1 · lô 35: DAOCU-081, DAOCU-082, DAOCU-083, DAOCU-084, DAOCU-085, DAOCU-086, DAOCU-087, DAOCU-088, DAOCU-091, DAOCU-093, đã QA 40. Lũy kế 202/698 Đạt, 0 lỗi, 496 chưa Đạt.
 - Kế tiếp: DAOCU-094, 095, 096, 097, 098, 099, 100, 101, 107, 108. Tra nguồn sẵn và Phụ thuộc; tham khảo thùng trong CANH-002 cho hai container. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 36: DAOCU-094, DAOCU-095, DAOCU-096, DAOCU-097, DAOCU-098, DAOCU-099, DAOCU-100, DAOCU-101, DAOCU-107, DAOCU-108, đã QA 40. Lũy kế 212/698 Đạt, 0 lỗi, 486 chưa Đạt.
+- Kế tiếp: DAOCU-109, 110, 111, 112, 113, 114, 116, 117, 118, 119. Sáu món vùng tuyết phải có lớp băng bật/tắt. Chưa viết kịch bản đến khi đủ 698 món.

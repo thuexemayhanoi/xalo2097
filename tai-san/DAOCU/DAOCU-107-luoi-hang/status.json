@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-107",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Lưới dây dệt ô, viền to và bốn đầu buộc; dáng hơi võng.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.07,
+    "ram_dinh_mib": 240.3,
+    "blender": "4.3.2",
+    "tam_giac": 2491,
+    "code": "DAOCU-107",
+    "kich_thuoc_m": [
+      1.721,
+      1.258,
+      0.251
+    ],
+    "do_cao_day_m": 0.025
+  }
+}

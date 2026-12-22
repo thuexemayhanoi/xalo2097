@@ -1,0 +1,27 @@
+{
+  "ma": "DAOCU-096",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dáng container theo cấu trúc CANH-002; hình, vật liệu và lưới mới, thân 6,058 m.",
+  "giay_phep": "Nguyên bản hoặc nguồn nội bộ của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360, mở lại file Blender kiểm hệ mét, đáy, kích cỡ và không quá 3.000 tam giác tính theo hình học đã đánh giá. Container 20 ft (thân 6,058 m); tôn gân, tay khóa cửa, rỉ và lệch từng gân.",
+  "loi_con_lai": [
+    "Chưa kiểm cận cảnh hoặc cơ động V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.99,
+    "ram_dinh_mib": 239.0,
+    "blender": "4.3.2",
+    "tam_giac": 2079,
+    "code": "DAOCU-096",
+    "kich_thuoc_m": [
+      2.624,
+      6.247,
+      2.591
+    ],
+    "do_cao_day_m": 0.0
+  }
+}
