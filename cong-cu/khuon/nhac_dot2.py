@@ -1,0 +1,65 @@
+"""Seven original V1 synthetic cues; no recordings or external music inputs."""
+from pathlib import Path
+import math,sys,subprocess,runpy,json
+import numpy as np
+root=Path(__file__).resolve().parents[2]
+hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
+params={
+ 3:(27.,'granular','A',65,.20,[69,72,76,71,69,67,64,67]),
+ 7:(25.,'pulse','D',80,.29,[]),
+ 10:(28.,'tension_bed','E',52,.16,[76,83,88,81]),
+ 17:(26.,'pulse','F',144,.39,[41,41,44,46,48,46]),
+ 20:(24.,'silence_room','A',95,.17,[45,57,52,58,45]),
+ 28:(23.,'musicbox','G',108,.20,[67,71,74,72,69,66,62]),
+ 29:(28.,'drone','C',43,.13,[60,67,62,65,60]),
+}
+def run(*argv):subprocess.run(['ffmpeg','-nostdin','-v','error','-y',*map(str,argv)],check=True)
+def hz(m):return 440*2**((m-69)/12)
+def make(code,out):
+ k=int(code[-3:]);d,typ,key,bpm,weight,notes=params[k];n=int(d*SR);t=np.arange(n)/SR;out=Path(out)
+ seed=2097+k*67
+ base=hm['render'](dict(type=typ,key=key,bpm=bpm,dur=d,seed=seed,intensity=.43,scale='major' if k==28 else 'minor',peak_db=-7))
+ y=np.mean(base,axis=1).astype(float)*weight
+ y+=.025*hm['sine'](hz(33 if k==3 else 39 if k==17 else 36),d)
+ def add(at,kn,dur,vel,inst='soft'):
+  start=int(at*SR); n0=min(int(dur*SR),n-start)
+  if n0<=0:return
+  u=np.arange(n0)/SR;f=hz(kn);a=min(.44,dur*.17); tail=min(.9,dur*.48)
+  env=np.minimum(np.minimum(np.clip(u/a,0,1),np.clip((dur-u)/tail,0,1)),1)*np.exp(-u/dur)
+  if inst=='soft':a0=np.sin(math.tau*(f*u+.024*np.sin(2*u)))+.23*np.sin(math.tau*(f*2.002*u+.012*np.sin(2.5*u)))
+  elif inst=='tick':a0=np.sin(math.tau*f*u)+.21*np.sin(math.tau*f*2.7*u);env*=np.exp(-u/.11)
+  else:a0=np.sin(math.tau*f*u)+.44*np.sin(math.tau*f*2*u)+.17*np.sin(math.tau*f*3*u)
+  v=a0*env*vel;y[start:start+n0]+=v
+  j=int(.17*SR); ln=min(n0,n-start-j)
+  if ln>0:y[start+j:start+j+ln]+=.17*v[:ln]
+ if k==3:
+  for i,m in enumerate(notes):add(1.4+i*2.8,m,3.2,.17 if i%3==0 else .113)
+ elif k==7:
+  for i in range(32):add(.55+i*.75,38,.30,.13 if i%4 else .25,'tick')
+ elif k==10:
+  for i,m in enumerate(notes):add(2.6+i*6.2,m,4.9,.105);add(2.95+i*6.2,m-12,4.2,.062)
+ elif k==17:
+  for i in range(59):
+   j=int(i>=20)+int(i>=43);vel=[.10,.13,.20][j]; a=.22+i*60/bpm
+   add(a,notes[i%len(notes)],.34,vel,'drive')
+   if j>=1:add(a+.18,notes[i%len(notes)]+12,.18,vel*.55,'tick')
+   if j>=2:add(a+.10,27,.22,.27,'drive')
+  y*=np.interp(t,[0,8,9,18,19,25,26],[.45,.45,.72,.72,1,1,.80])
+ elif k==20:
+  for i,at in enumerate([1,2,3.65,6.55,8.3,12.7,13.55,15.6,17.2,21.6]):add(at,notes[i%len(notes)],.52,.125 if i not in (3,8) else .071,'tick')
+  y*=np.interp(t,[0,3,4.7,5.7,8.3,9.8,11.2,15,17,18.4,20,23,24],[.38,.92,.12,.21,.91,.10,.36,.83,.78,.09,.28,.57,0])
+ elif k==28:
+  for i in range(24):
+   bt=60/bpm;a=.72+i*bt*1.5+(.045 if i%2 else 0);m=notes[(i+(1 if i>=12 else 0))%len(notes)]
+   add(a,m,.57,.14,'tick')
+   if i%3==0:add(a+.15,m-12,.31,.099,'tick')
+ else:
+  for i,at in enumerate([2.1,7.7,13.9,19.1,25.3]):add(at,notes[i],2.7,.15 if i==0 else .09)
+ y-=np.mean(y)
+ fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
+ y*=.660/max(.0001,np.max(np.abs(y)))
+ f=out/f'{code}-v1.wav'
+ subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','pipe:0','-c:a','pcm_s24le',str(f)],input=y.astype('<f4').tobytes(),check=True)
+ run('-i',f,'-lavfi','showspectrumpic=s=640x360:legend=disabled:fscale=log',out/'preview.png')
+ (out/'metrics.json').write_text(json.dumps(dict(seed=seed,bpm_cau_hinh=bpm,dur=d,loai=typ,key=key,nguon_noi_bo=None),ensure_ascii=False)+'\n')
+if __name__=='__main__':make(*sys.argv[1:])

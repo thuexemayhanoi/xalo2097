@@ -143,3 +143,6 @@
 
 - Đợt 2/7 · V1 · lô 42: SFX-137, SFX-138, SFX-139, SFX-156, SFX-157, SFX-158, SFX-160, SFX-164, SFX-191 đã QA 40; 264/698 Đạt, 0 lỗi, 434 chưa Đạt.
 - Kế tiếp: NHAC-003, 007, 010, 017, 020, 028, 029, tiếp theo là nhóm GIONG đợt 2. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 2/7 · V1 · lô 43: NHAC-003, NHAC-007, NHAC-010, NHAC-017, NHAC-020, NHAC-028, NHAC-029 đã QA 40, bảy bản nhạc tự tổng hợp không dùng bản thu; 271/698 Đạt, 0 lỗi, 427 chưa Đạt.
+- Kế tiếp: GIONG-002, 003, 005, 006, 011. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.
