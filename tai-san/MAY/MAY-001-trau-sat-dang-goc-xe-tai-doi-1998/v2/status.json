@@ -2,42 +2,34 @@
   "ma": "MAY-001",
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng lại từ phần xe của nguon-co-san/trau-sat-gara/scene.py; thuộc chủ dự án",
-  "giay_phep": "Hình học và shader bổ sung tự dựng, giữ giấy phép tài sản gốc.",
-  "phien_ban": "4.3.2",
+  "tam_giac_hien_thi_mesh_da_danh_gia": 15858,
+  "so_mesh": 502,
+  "nguon": "Xe gốc của dự án; lớp sơn và vân gỗ được tạo thủ tục trong Blender, không dùng asset tải ngoài.",
+  "giay_phep": "Thuộc chủ dự án; giữ giấy phép và tên nguồn ở V2 gốc.",
+  "script": "cong-cu/v2/may001_sua_qa.py",
   "anh": [
-    640,
-    360
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png"
   ],
-  "tam_giac": 35236,
-  "render_tung_goc_giay": [
-    36.305,
-    33.444,
-    35.405,
-    42.314
-  ],
-  "rss_dinh_mib": 546.5,
-  "tong_giay": 148.697,
-  "dieu_khien": [
-    "MAY-001_v2_quay_banh_T1",
-    "MAY-001_v2_quay_banh_T2",
-    "MAY-001_v2_quay_banh_P1",
-    "MAY-001_v2_quay_banh_P2"
-  ],
-  "vat_lieu": [
-    "MAY-001_cao_su",
-    "MAY-001_crom_cu",
-    "MAY-001_go",
-    "MAY-001_kinh",
-    "MAY-001_mat_den_pha",
-    "MAY-001_thep",
-    "MAY-001_thep_va",
-    "MAY-001_v2_thep_xam",
-    "MAY-001_VL-004_son_cam"
-  ],
-  "ghi_chu": [
-    "Thêm ron cửa, dấu mòn bậc trái, chi tiết bu lông và nhãn hư cấu. Nhận diện cabin, đèn và hoa văn sơn nguyên trạng.",
-    "4 bộ điều khiển bánh lăn; chưa làm clip quay asset và chưa có QA độc lập."
-  ],
-  "oidn": true
+  "bang_banh": "kiem-banh-xe.json",
+  "note": "Chín mốc, 4 bộ điều khiển quay; các vật thể Boolean ẩn không tính dưới sàn. Không tự ghi Đạt.",
+  "giay": 71.27,
+  "yeu_cau_con_thieu": "Đợi xác nhận đoạn quay tài sản 4 giây và chấm QA bản chỉnh; chưa mở MAY-002/CANH-009.",
+  "qa_doc_lap": {
+    "diem": 87,
+    "nguong": 85,
+    "diem_thanh_phan": [
+      19,
+      18,
+      17,
+      12,
+      14,
+      7
+    ],
+    "dat_chinh_thuc": false,
+    "thieu": "turn.mp4",
+    "ghi_chu": "QA mở bốn PNG 640×360 và .blend; xác nhận đúng 15.858 tam giác lưới hiển thị. Chưa mở hai mã phụ thuộc."
+  }
 }

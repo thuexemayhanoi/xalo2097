@@ -14,7 +14,20 @@
         7
       ],
       "certified": false,
-      "note": "Hai hình trụ xuống nền là công cụ Boolean ẩn; lốp hiển thị thấp nhất -0,22 mm. Có 4 bộ điều khiển bánh xe; thiếu turn.mp4 bắt buộc, chất liệu và kiểu dáng cần tinh chỉnh. Chưa mở khóa MAY-002/CANH-009."
+      "note": "Hai hình trụ xuống nền là công cụ Boolean ẩn; lốp hiển thị thấp nhất -0,22 mm. Có 4 bộ điều khiển bánh xe; thiếu turn.mp4 bắt buộc, chất liệu và kiểu dáng cần tinh chỉnh. Chưa mở khóa MAY-002/CANH-009.",
+      "ban_sua": {
+        "score": 87,
+        "breakdown": [
+          19,
+          18,
+          17,
+          12,
+          14,
+          7
+        ],
+        "certified": false,
+        "note": "Bản sửa sơn và gỗ; 4 ảnh, 9 mốc và 15.858 tam giác hiển thị. Còn thiếu turn.mp4 bắt buộc. MAY-002/CANH-009 chưa mở."
+      }
     }
   },
   "v3": {
