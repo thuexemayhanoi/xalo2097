@@ -3,10 +3,12 @@ from openpyxl import load_workbook
 from PIL import Image
 import sys,json,subprocess
 root=Path(__file__).resolve().parents[1]
-p=root/'Kho-tai-san-55-phim.xlsx';w=load_workbook(p);s=w['Tài sản']; prefix,lo,next_step=sys.argv[1:4];hold=set(sys.argv[4:]);codes=[]
+p=root/'Kho-tai-san-55-phim.xlsx';w=load_workbook(p);s=w['Tài sản']; prefix,lo,next_step=sys.argv[1:4];hold={x for x in sys.argv[4:] if not x.startswith('only=')}; limits=next((x[5:].split(',') for x in sys.argv[4:] if x.startswith('only=')),[]);codes=[]
 for i in range(2,642):
  if s.cell(i,7).value!=1 or not s.cell(i,1).value.startswith(prefix+'-'):continue
- code=s.cell(i,1).value;d=root/s.cell(i,15).value; mp=d/'metrics.json'
+ code=s.cell(i,1).value
+ if limits and code not in limits: continue
+ d=root/s.cell(i,15).value; mp=d/'metrics.json'
  if not mp.exists():continue
  metrics=json.loads(mp.read_text()); r=subprocess.run(['blender','-b',str(d/f'{code}.blend'),'--python-exit-code','1','--python-expr','import bpy; assert bpy.context.scene.unit_settings.system=="METRIC" and bpy.context.scene.camera; print("OK_ASSET")'],check=True,capture_output=True,text=True);assert 'OK_ASSET' in r.stdout
  with Image.open(d/'preview.png') as im: im.load(); assert im.size==(640,360)

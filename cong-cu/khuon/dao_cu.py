@@ -232,6 +232,88 @@ def build(code,dest):
    wires('co_xa',[(.24,y,.437),(.37,y,.437),(.39,y,.346),(.42,y,.306),(.48,y,.301)],.032,m)
   tube('buray',(0,-.36,.26),(0,-.46,.26),.18,dark,N=30)
   tube('tam_buray',(0,-.461,.26),(0,-.49,.26),.09,chrome,N=24)
+ elif i==34:
+  tube('vo_hop_so',(0,-.23,.24),(0,.23,.24),.216,rust,r2=.127,N=10)
+  tube('co_may',(0,-.27,.24),(0,-.22,.24),.219,m,N=12)
+  for j in range(5):box('gan',((j-2)*.058,-.04,.42-abs(j-2)*.012),(.023,.31,.066),m,.004)
+  tube('truc_ra',(0,.216,.24),(0,.40,.24),.043,chrome,N=12)
+ elif i==35:
+  tube('truc',(-1.05,0,.23),(1.05,0,.23),.084,m)
+  tube('vo_cau',(-.19,0,.23),(.19,0,.23),.219,rust,N=16)
+  for x in [-1.03,.97]:tube('moay_o',(x,0,.23),(x+.075,0,.23),.184,rust,N=24)
+  tube('cum_cam',(0,-.195,.23),(0,-.355,.23),.123,dark,r2=.07)
+ elif i==36:
+  for side in [-1,1]:
+   o=box('can_phai_trai',(side*.55,0,.23),(1.15,.124,.345),rust,.022,rot=.28*side);o.rotation_euler.x=.32
+   for x in [.44,.71,.88]:tube('dinh',(side*x,-.095,.25),(side*x,-.121,.25),.032,m,N=6)
+  box('ga',(0,.109,.174),(.53,.22,.14),dark,.018)
+ elif i==37:
+  for j in range(9):box('song_doc',((j-4)*.096,0,.31),(.020,.021,.62),m,.004)
+  for j in range(6):box('song_ngang',(0,-.014,.030+j*.11),(.86,.022,.026),m,.004)
+  for x in [-.434,.434]:box('khung',(x,0,.31),(.044,.043,.62),rust,.004)
+ elif i==38:
+  tube('choa',(0,.15,.19),(0,-.065,.19),.101,chrome,r2=.174,N=48)
+  tube('mat_den',(0,-.068,.19),(0,-.083,.19),.144,led,N=48)
+  tube('de',(0,.077,.022),(0,.077,.135),.032,rust)
+  for x in (-.089,0,.089):box('gan_kinh',(x,-.088,.19),(.012,.012,.234 if x else .267),m,.003)
+ elif i==41:
+  tube('meo_ong',(0,0,0),(0,0,1.42),.068,rust)
+  tube('bau',(0,0,.32),(0,0,1.09),.093,m)
+  tube('co_cong',(0,0,1.4),(0,-.145,1.57),.068,m)
+  for z in [.32,.54,1.07]:tube('vong',(0,0,z-.015),(0,0,z+.015),.106,chrome)
+ elif i==43:
+  arc('moc',(0,0,.035),.184,.065,.30,5.45,rust)
+  box('ga',(0,-.17,.042),(.101,.17,.078),m,.016)
+  tube('chot',(-.085,-.24,.042),(.085,-.24,.042),.033,chrome,N=18)
+ elif i==44:
+  box('tap_lo',(0,0,.275),(.73,.096,.54),dark,.022)
+  for x,r,z in [(-.17,.118,.30),(.128,.103,.285)]:
+   tube('vo',(x,-.048,z),(x,-.081,z),r,chrome,N=32);tube('mat',(x,-.083,z),(x,-.088,z),r*.82,m,N=32)
+   o=box('kim',(x+.013,-.096,z+.027),(.010,.008,.072),led,.002);o.rotation_euler.y=.47
+  for x in (-.028,.032,.10):box('tin_hieu',(x,-.059,.128),(.035,.01,.034),led,.005)
+ elif i==45:
+  bpy.ops.mesh.primitive_torus_add(major_segments=48,minor_segments=16,major_radius=.168,minor_radius=.027,location=(0,0,.031))
+  o=bpy.context.object;o.name=code+'_vong';o.data.materials.append(dark)
+  tube('tam',(0,0,.009),(0,0,.04),.066,rust)
+  for a in (math.pi/6,5*math.pi/6,3*math.pi/2):tube('nan',(.041*math.cos(a),.041*math.sin(a),.023),(.161*math.cos(a),.161*math.sin(a),.031),.016,m)
+ elif i==46:
+  box('de',(0,0,.034),(.183,.21,.058),dark,.018)
+  tube('can',(0,0,.058),(.06,-.047,.355),.019,chrome)
+  bpy.ops.mesh.primitive_uv_sphere_add(segments=20,ring_count=12,radius=.045,location=(.061,-.048,.366));o=bpy.context.object;o.name=code+'_num';o.scale=(1,.9,1.14);o.data.materials.append(wood)
+ elif i==47:
+  box('ray',(0,0,.12),(.51,.49,.057),rust,.018)
+  box('dem',(0,-.04,.24),(.45,.49,.162),dark,.042)
+  o=box('lung',(0,.21,.54),(.45,.141,.62),dark,.049);o.rotation_euler.x=-.16
+  box('vet_rach',(.11,-.14,.323),(.132,.044,.009),g['CREAM'],.006,rot=.27)
+ elif i==48:
+  box('vo',(0,0,.142),(.44,.30,.272),dark,.027)
+  box('mat',(0,-.155,.162),(.349,.034,.16),rust,.008)
+  for x in [-.10,0,.10]:box('den',(x,-.176,.175),(.041,.009,.021),led,.005)
+  for x in [-.161,.161]:
+   for y in [-.099,.099]:tube('vit',(x,y,.274),(x,y,.298),.018,m,N=6)
+ elif i==52:
+  box('can',(0,0,.213),(.32,.19,.399),p,.027)
+  for x in [-.076,.076]:
+   o=box('gan',(x,-.098,.205),(.044,.030,.268),rust,.008);o.rotation_euler.y=.31 if x>0 else -.31
+  wires('quai',[(-.073,0,.405),(-.073,0,.453),(.056,0,.453),(.056,0,.407)],.017,m)
+  tube('nap',(.118,0,.396),(.118,0,.442),.037,dark,N=16)
+  can_clean=g['simple'](code+'_son_moi',(.23,.10,.038),.39,.68,.10)
+  for old in list(s.objects):
+   if old.type=='MESH':
+    new=old.copy();new.data=old.data.copy();s.collection.objects.link(new);new.location.x+=.42
+    if old.name.startswith((code+'_can',code+'_gan')):new.data.materials[0]=can_clean
+  for x in [0,.42]:
+   d=bpy.data.curves.new(code+'_nhan','FONT');d.body='XĂNG 20 L';d.size=.039;d.align_x='CENTER';d.extrude=.001
+   try:d.font=bpy.data.fonts.load('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',check_existing=True)
+   except RuntimeError:pass
+   o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=(x,-.124,.31);o.rotation_euler.x=math.pi/2;d.materials.append(g['CREAM'])
+ elif i==122:
+  box('lung_khung',(0,0,.148),(.39,.038,.295),wood,.015)
+  box('giay',(0,-.024,.148),(.321,.011,.224),g['CREAM'],.002)
+  photo_dark=g['simple'](code+'_in_mo',(.17,.14,.10),.86)
+  for j,(x,h,z) in enumerate([(-.085,.13,.13),(.0,.17,.15),(.086,.10,.116)]):
+   box('bong_nguoi',(x,-.031,z),(.044,.005,h),photo_dark,.008)
+   tube('bong_dau',(x,-.031,z+h*.46),(x,-.036,z+h*.46),.022,photo_dark)
  else:raise ValueError(i)
  meshes=[o for o in s.objects if o.type in ('MESH','CURVE')]
  bpy.context.view_layer.update()
@@ -245,11 +327,13 @@ def build(code,dest):
  for j,(x,y,z1,e,cl) in enumerate([(1,-2,3,440,(1,.83,.64)),(-2,-1,1.8,345,(.62,.76,1)),(0,2,2,420,(1,.9,.8))]):
   l=bpy.data.lights.new(code+'_den','AREA');l.energy=e*max(size,.35)**2;l.color=cl;l.size=size*1.8;o=bpy.data.objects.new(l.name,l);s.collection.objects.link(o);o.location=(x*size,y*size,z1*size);aim(o,(0,0,z))
  w=bpy.data.worlds.new(code+'_world');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(.23,.25,.28,1)
- cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.42 if i in (12,13,16,17,19,20,21,24,25,27,30,31,33) else 2.15 if i in (2,5) else 1.64)
+ cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.42 if i in (12,13,16,17,19,20,21,24,25,27,30,31,33,35,37,38,41,47,52,122) else 2.15 if i in (2,5) else 1.64)
  cam.location=(size*.94,-size*1.47,size*(2 if i in (1,2,9) else 1.26));aim(cam,(0,0,z))
  s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=20;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=8
  s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100;s.render.image_settings.file_format='PNG'
  dest.mkdir(parents=True,exist_ok=True);bpy.context.preferences.filepaths.save_version=0;s.render.filepath='//preview.png'
+ try:bpy.ops.file.pack_all()
+ except RuntimeError:pass
  bpy.ops.outliner.orphans_purge(do_recursive=True);bpy.ops.wm.save_as_mainfile(filepath=str(dest/f'{code}.blend'),compress=True);bpy.ops.render.render(write_still=True)
  (dest/'metrics.json').write_text(json.dumps(dict(nguon='Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.' if i not in (1,10) else 'Dựng lại đạo cụ bàn xưởng theo hình khối và vật liệu trong nguon-co-san/trau-sat-gara/scene.py.',giay=round(time.monotonic()-start,2),ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,1),blender=bpy.app.version_string),ensure_ascii=False)+'\n')
 if __name__=='__main__':
