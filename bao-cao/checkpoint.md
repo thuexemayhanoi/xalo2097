@@ -140,3 +140,6 @@
 
 - Đợt 2/7 · V1 · lô 41: SFX-120, SFX-123, SFX-125, SFX-126, SFX-127, SFX-128, SFX-129, SFX-130, SFX-135, SFX-136 đã QA 40; 255/698 Đạt, 0 lỗi, 443 chưa Đạt.
 - Kế tiếp: SFX-137, 138, 139, 156, 157, 158, 160, 164, 191. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 2/7 · V1 · lô 42: SFX-137, SFX-138, SFX-139, SFX-156, SFX-157, SFX-158, SFX-160, SFX-164, SFX-191 đã QA 40; 264/698 Đạt, 0 lỗi, 434 chưa Đạt.
+- Kế tiếp: NHAC-003, 007, 010, 017, 020, 028, 029, tiếp theo là nhóm GIONG đợt 2. Chưa viết kịch bản khi chưa đủ 698.

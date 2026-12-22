@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -295,6 +295,51 @@ def asset(code,out):
     x=gate*(.40*bp(45,260)+.74*bp(510,5700))+.73*tap(at,49+a*6,.30)+.22*tap(at+.14,105,.17)
    else:
     x=gate*(.58*bp(38,280)+.23*bp(200,640))+.56*tap(at,39+a*3,.48)+.16*tap(at+.27,76,.34)
+  elif k==137:
+   # Low cinema pressure cue only: artistic two-band swell with decay.
+   at=.45+.10*a;u=np.maximum(0,t-at);env=(t>=at)*(1-np.exp(-u/.055))*np.exp(-u/.59)
+   x=env*(.90*bp(32,112)+.21*bp(116,238))+.47*tap(at+.066,46+a*4,.60)
+  elif k==138:
+   x=np.zeros(n)
+   for j in range(21):
+    at=.30+.021*j+rng.uniform(0,.82);r=rng.uniform(.05,.23);u=np.maximum(0,t-at)
+    x+=r*(tap(at,rng.uniform(137,712),.10)+.29*tap(at+.012,rng.uniform(810,2767),.06))
+    if j%3==0:x+=.16*r*(t>=at)*np.exp(-u/.15)*bp(710,5080)
+  elif k==139:
+   env=e([(0,0),(.22,0),(.38,.49),(.81,.76),(1.27,.14),(2.0,0),(2.5,0)])
+   f=e([(0,340),(.42,378+a*30),(.64,133),(.83,212),(1.4,60),(2.5,60)])
+   x=env*(.37*np.sin(math.tau*np.cumsum(f)/SR)+.49*bp(540,2960))
+   for j,delay in enumerate((.76,.86,1.02,1.31)):
+    x+=(.62/(1+.48*j))*tap(delay+.06*a,91+j*13,.22)+(.26/(1+.21*j))*tap(delay+.054+.06*a,560+j*71,.14)
+  elif k==156:
+   phase=math.tau*(t/(.96+a*.088))
+   sweep=295+372*(.5+.5*np.sin(phase))**2+77*np.sin(phase*.5)
+   p=math.tau*np.cumsum(sweep)/SR
+   envelope=.34+.62*np.sin(math.tau*t/4)**4
+   x=.43*bp(690,4300)+envelope*(.30*np.sin(p)+.17*np.sin(p*1.63)+.082*bp(240,903))
+  elif k==157:
+   x=.72*bp(810,5100)*(.7+.18*np.sin(math.tau*t/5)**2)+.14*bp(351,1210)
+   for at in (.78,2.77,5.03,7.9,10.5,15.1,17.5):x+=.051*tap(at+a*.022,857+a*91,.043)
+  elif k==158:
+   # Wordless, original phoneme-like oscillator and a brief radio static frame.
+   edges=[(.27,.36),(.64,.25),(.98,.27),(1.33,.19),(1.62,.38)]
+   x=.20*bp(810,3300)*e([(0,0),(.19,0),(.25,.7),(.6,.36),(1.96,.64),(2.14,0),(2.5,0)])
+   for j,(at,ln) in enumerate(edges):
+    u=t-at;w=np.clip(u/ln,0,1);g=(u>=0)*(u<ln)*np.sin(pi*w)**1.4;f=113+a*8+17*math.sin(.61*j)+12*np.sin(5*u)
+    p=math.tau*np.cumsum(f)/SR
+    x+=.56*g*(.44*np.sin(4.6*p)+.42*np.sin(6.8*p+.7)+.19*np.sin(12.4*p+1.2))*np.sin(pi*w)**.3
+   x+=.13*tap(.209,980,.059)+.15*tap(2.11,751,.04)
+  elif k==160:
+   x=np.zeros(n)
+   for j,at in enumerate((.44,.60,1.06)):
+    u=t-at;ln=.10 if j!=2 else .21;gate=(u>=0)*(u<ln)*np.sin(pi*np.clip(u/ln,0,1))
+    x+=gate*(.67*np.sin(math.tau*(718+a*35+j*231)*u)+.16*np.sin(math.tau*1770*u))* (.56 if j!=2 else .99)
+  elif k==164:
+   f=25.2+a*.9+.16*np.sin(math.tau*t/5)+.21*np.sin(math.tau*t/.50);p=math.tau*np.cumsum(f)/SR
+   x=(.69*truck(f)+.28*np.sin(3.99*p)+.11*np.sin(12.09*p))*(.78+.20*np.sin(math.tau*t/10)**2)+.24*bp(465,1270)
+  elif k==191:
+   raw=hs.drip(dur,rng,rate=2.72+a*.25)+.070*bp(470,1110)
+   x=hs.reverb(np.column_stack([raw,raw]),rt60=1.18,wet=.46,predelay=.046,damp=2850,seed=seed)[:n].mean(axis=1)+.055*bp(179,537)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
