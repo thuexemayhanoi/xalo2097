@@ -63,3 +63,9 @@
 
 - Đợt 1/7 · V1 · lô 18: NGUOI-001 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 107/698 Đạt; 3 lỗi; 591 chưa Đạt (gồm lỗi).
 - Kế tiếp: NGUOI-021 và NGUOI-022 (lỗi cũ, xem bảng dùng lại và dựng bản nhẹ); rồi DAOCU-019. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 19: NGUOI-021 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 108/698 Đạt; 2 lỗi; 590 chưa Đạt (gồm lỗi).
+- Kế tiếp: Xác minh 2 mã dân nền. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 19: NGUOI-022 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 109/698 Đạt; 1 lỗi; 589 chưa Đạt (gồm lỗi).
+- Kế tiếp: DAOCU-019, KX-026, vào nhóm SFX. Chưa viết kịch bản đến khi đủ 698 món.

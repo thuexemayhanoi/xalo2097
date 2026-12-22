@@ -1,5 +1,5 @@
 from pathlib import Path
 import runpy
-r=Path(__file__).resolve().parents[3]
-m=runpy.run_path(str(r/'cong-cu/khuon/nhan_vat.py'))
-m['build']('NGUOI-021',Path(__file__).resolve().parent)
+p=Path(__file__).resolve()
+m=runpy.run_path(str(p.parents[3]/'cong-cu/khuon/dan_thanh_pho_mpfb.py'))
+m['one'](p.stem,p.parent)
