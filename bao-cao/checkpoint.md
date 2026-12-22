@@ -113,3 +113,6 @@
 
 - Đợt 2/7 · V1 · lô 32: NGUOI-002, NGUOI-003, NGUOI-007, NGUOI-011, NGUOI-025, đã QA 40. Lũy kế 172/698 Đạt, 0 lỗi, 526 chưa Đạt.
 - Kế tiếp: nhóm DAOCU đợt 2, chia lô 10. Tra nguồn có sẵn và cột Phụ thuộc. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 33: DAOCU-028, DAOCU-039, DAOCU-049, DAOCU-051, DAOCU-053, DAOCU-055, DAOCU-056, DAOCU-057, DAOCU-059, DAOCU-060, đã QA 40. Lũy kế 182/698 Đạt, 0 lỗi, 516 chưa Đạt.
+- Kế tiếp: DAOCU-061, 062, 063, 073, 075, 076, 077, 078, 079, 080. Tiếp tục đối chiếu bảng Phụ thuộc trước khi dựng. Chưa viết kịch bản đến khi đủ 698 món.
