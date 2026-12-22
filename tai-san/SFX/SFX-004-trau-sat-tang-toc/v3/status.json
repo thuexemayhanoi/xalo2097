@@ -1,0 +1,117 @@
+{
+  "ma": "SFX-004",
+  "cap": "V3",
+  "trang_thai": "Cần xác nhận tiêu chuẩn / chờ QA độc lập",
+  "diem_qa": null,
+  "ly_do": "Excel dòng tài sản cần V3; trang Tiêu chuẩn dòng Tiếng động ghi V3 Không áp dụng. Bản nâng âm thanh riêng, chưa có điểm QA và không coi là V3 đã đạt.",
+  "nguon": "Âm thanh V2 tổng hợp nguyên bản tương ứng và các lớp Foley mới do dự án tự tổng hợp; không dùng bản ghi, mẫu hoặc giọng bên ngoài.",
+  "giay_phep": "Âm thanh tự tổng hợp, thuộc chủ dự án; không có dữ liệu bên thứ ba.",
+  "script": "cong-cu/v3/sfx_trau_sat.py",
+  "thiet_ke": "Hai nhịp lên ga, tiếng hút và rền gầm tăng theo tải; khép đúng chu kỳ 20 giây.",
+  "dinh_dang": "PCM 24-bit, 48 kHz, stereo",
+  "so_bien_the": 2,
+  "lap_vong": true,
+  "gan_xa_chenh_rms_db": [
+    8.59,
+    8.295
+  ],
+  "thoi_gian_xu_ly_giay": 4.76,
+  "tep": [
+    {
+      "vi_tri": "gan",
+      "bien_the": 1,
+      "tep": "SFX-004-01-gan.wav",
+      "nguon_v2": "SFX-004-01-gan.wav",
+      "sha256": "895c812d59dd3760530bb448facdcfd4b6044254fc4cbfe2c7d4a09b569dc48f",
+      "sha256_nguon_v2": "ddfc39a76e91f2188e1a3c3fdc93a27da5023d3a9d24e69692da3f419c65931d",
+      "bytes": 5760044,
+      "samples": 960000,
+      "thoi_luong_giay": 20,
+      "dinh_dbfs": -4.126,
+      "dinh_4x_dbtp": -4.1,
+      "rms_dbfs": -15.587,
+      "rong_stereo_tuong_quan": 0.97957,
+      "band_2_7khz_dbfs": -37.072,
+      "chenh_rms_voi_v2_dbfs": -12.202,
+      "chenhlech_mau_noi_vong": 0.0,
+      "chenhlech_do_doc_noi_vong": 1.2e-07,
+      "chenh_rms_10ms_so_voi_10den100ms_db": {
+        "truoc": -0.649,
+        "sau": 0.424,
+        "gop": 0.069
+      }
+    },
+    {
+      "vi_tri": "xa",
+      "bien_the": 1,
+      "tep": "SFX-004-01-xa.wav",
+      "nguon_v2": "SFX-004-01-xa.wav",
+      "sha256": "b3bc887c34d7030006602d255f8a47e46c0d36e6b8d19571b21c741e30caaf70",
+      "sha256_nguon_v2": "09d74af471371ad38defa89ff5efaad1411ce9ae66f5971348d57fc2affa3c3b",
+      "bytes": 5760044,
+      "samples": 960000,
+      "thoi_luong_giay": 20,
+      "dinh_dbfs": -12.306,
+      "dinh_4x_dbtp": -12.3,
+      "rms_dbfs": -24.177,
+      "rong_stereo_tuong_quan": 0.90424,
+      "band_2_7khz_dbfs": -51.901,
+      "chenh_rms_voi_v2_dbfs": -20.221,
+      "chenhlech_mau_noi_vong": 0.0,
+      "chenhlech_do_doc_noi_vong": 1.2e-07,
+      "chenh_rms_10ms_so_voi_10den100ms_db": {
+        "truoc": 0.736,
+        "sau": 0.767,
+        "gop": 0.757
+      }
+    },
+    {
+      "vi_tri": "gan",
+      "bien_the": 2,
+      "tep": "SFX-004-02-gan.wav",
+      "nguon_v2": "SFX-004-02-gan.wav",
+      "sha256": "1b2e42ca8a59f6f67e2853748261eec0c4c0144a20549bbd764c34deb2a5b464",
+      "sha256_nguon_v2": "947afd757efeaf3513ba5d09ea561f5a9976325051b2f4ecff71b4e8cadd2f6b",
+      "bytes": 5760044,
+      "samples": 960000,
+      "thoi_luong_giay": 20,
+      "dinh_dbfs": -4.106,
+      "dinh_4x_dbtp": -4.1,
+      "rms_dbfs": -16.071,
+      "rong_stereo_tuong_quan": 0.98009,
+      "band_2_7khz_dbfs": -37.85,
+      "chenh_rms_voi_v2_dbfs": -12.729,
+      "chenhlech_mau_noi_vong": 0.0,
+      "chenhlech_do_doc_noi_vong": 1.2e-07,
+      "chenh_rms_10ms_so_voi_10den100ms_db": {
+        "truoc": 0.668,
+        "sau": -0.434,
+        "gop": 0.104
+      }
+    },
+    {
+      "vi_tri": "xa",
+      "bien_the": 2,
+      "tep": "SFX-004-02-xa.wav",
+      "nguon_v2": "SFX-004-02-xa.wav",
+      "sha256": "767b2efcc07990f98e1579cca71e74e65f185d4a10107131c18f237de6db83d7",
+      "sha256_nguon_v2": "7c7c001a93c130add77e022f504d590a263545274d56efb717b93e08f5ac3645",
+      "bytes": 5760044,
+      "samples": 960000,
+      "thoi_luong_giay": 20,
+      "dinh_dbfs": -12.306,
+      "dinh_4x_dbtp": -12.3,
+      "rms_dbfs": -24.366,
+      "rong_stereo_tuong_quan": 0.90571,
+      "band_2_7khz_dbfs": -52.643,
+      "chenh_rms_voi_v2_dbfs": -20.444,
+      "chenhlech_mau_noi_vong": 0.0,
+      "chenhlech_do_doc_noi_vong": 1.2e-07,
+      "chenh_rms_10ms_so_voi_10den100ms_db": {
+        "truoc": 1.054,
+        "sau": 0.447,
+        "gop": 0.769
+      }
+    }
+  ]
+}
