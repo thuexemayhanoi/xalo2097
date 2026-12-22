@@ -1,13 +1,14 @@
 # AGENTS.md: dựng kho tài sản 55 phim xe tận thế
 
-Tài liệu này dành cho agent (Codex, Claude Code hoặc tương đương). Nhiệm vụ: dựng 640 món trong `Kho-tai-san-55-phim.xlsx` theo từng đợt, bản thô trước, nâng cấp dần sau.
+Tài liệu này dành cho agent (Codex, Claude Code hoặc tương đương). Nhiệm vụ: dựng 698 món trong `Kho-tai-san-55-phim.xlsx` theo từng đợt, bản thô trước, nâng cấp dần sau.
 
 ## 0. Câu lệnh bắt đầu
 
 Chủ dự án chỉ cần dán một trong các câu sau:
 
-- `Đọc AGENTS.md. Làm V1 cho đủ 640 món, hết 7 đợt, lấy đồ có sẵn trước, không dừng giữa chừng.`
-- `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 640 món.`
+- `Đọc AGENTS.md trên main. Làm hết V1 cho đủ 698 món rồi viết hết 55 kịch bản V1, xong lô nào gộp vào main lô đó, không dừng giữa chừng.`
+- `Đọc AGENTS.md. Làm V1 cho đủ 698 món, hết 7 đợt, lấy đồ có sẵn trước, không dừng giữa chừng.`
+- `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 698 món.`
 - `Nâng các món của phim số 1 lên V2.`
 - `Báo cáo tiến độ, không dựng gì.`
 
@@ -30,7 +31,7 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 
 > **Stylized Cinematic Sci-Fi 3D**: phim viễn tưởng 3D điện ảnh cách điệu, bán chân thực.
 
-- Áp dụng cho cả 55 phim và toàn bộ phần hình của 640 món. Không agent nào tự đổi sang phong cách khác.
+- Áp dụng cho cả 55 phim và toàn bộ phần hình của 698 món. Không agent nào tự đổi sang phong cách khác.
 - **Thứ tự ưu tiên:** nếu Excel, README, skill hoặc câu lệnh cũ ghi khác (ví dụ "tả thực", "photoreal", "hoạt hình") thì làm theo mục 2 này.
 - **Công thức:** vật liệu và ánh sáng giống thật, hình khối và màu sắc cách điệu.
 
@@ -47,7 +48,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 
 - **Stylized Cinematic Sci-Fi 3D (Industrial Semi-Realism)**: 3D điện ảnh khoa học viễn tưởng bán tả thực, lấy chất công nghiệp hoen gỉ và vật liệu có cảm giác thật làm nền; cách điệu có kiểm soát về silhouette, màu, ánh sáng và diễn xuất để có bản sắc riêng, giảm cảm giác máy móc ở nhân vật. Không làm hoạt hình hài hước, low-poly lộ mặt, bề mặt bóng như đồ chơi hoặc mô phỏng phong cách độc quyền của phim khác.
 - **Trâu Sắt:** cam bạc màu, vá thép, hai đèn pha tròn vàng ấm. Ở mọi dạng, cabin 1998 và cặp đèn phải nhận ra được.
-- **Máy của Điều Phối:** trắng, nhẵn, ánh xanh lạnh, không có chỗ cho người.
+- **Máy của Điều Phối, nay thuộc phe Bạch Giáp:** trắng, nhẵn, ánh xanh lạnh, không có chỗ cho người.
 - **Màu theo mùa:** 1 xám thép và cam; 2 trắng xanh và đèn vàng; 3 đỏ gạch và vàng cháy; 4 xanh rêu và gỉ sắt; 5 đen sâu và ánh bạc.
 - Vết gỉ, bẩn, xước phải có lý do: nước chảy xuống, tay chạm nhiều, chỗ cọ sát.
 
@@ -60,7 +61,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 - **Camera và dựng:** toàn cảnh định vị, trung cảnh hành động, cận cảnh phản ứng, góc thấp tôn quy mô xe/robot, dolly/tracking/orbit mượt. Chuyển cảnh theo diễn tiến câu chuyện; không rung máy hoặc lạm dụng slow motion, flare, zoom. Chữ trong cảnh và phụ đề tiếng Việt đọc được trên điện thoại. Âm thanh động cơ, kim loại, không gian và nhạc đồng bộ hành động; không lấn lời thoại.
 - **CPU-first:** tiếp tục Blender/Cycles CPU theo mục 9; dùng instancing, LOD, kitbash bằng tài sản tự dựng/CC0, texture atlas, cache và render shot có checkpoint. Đo thời gian mỗi khung, RAM đỉnh, chất lượng thật; không thêm API trả phí hoặc yêu cầu GPU. Tối ưu nghệ thuật bằng ánh sáng, bố cục và chuyển động trước khi tăng số polygon hay mẫu render.
 - **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥40 chỉ là bản thô (chủ dự án chốt ngày 22/12/2026 cho vòng nhanh); V2 ≥85 đủ chất lượng phim; V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
-- **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 640 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
+- **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 698 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
 
 ### 2.2. Áp dụng cho từng loại
 
@@ -68,6 +69,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 |---|---|---|
 | **Xe, robot** (`MAY`) | Dáng nhận ra ngay khi chỉ còn bóng đen. Mảng thép lớn trước, bu lông và vết xước sau. Đèn là điểm nhấn màu | Bóng như nhựa đồ chơi, gai góc rối mắt, giống robot phim có sẵn. Máy của Điều Phối vẫn trắng và nhẵn, nhưng không bóng nhựa |
 | **Thành phố, bối cảnh** (`CANH`) | Ba lớp gần, giữa, xa. Có người hoặc xe nhỏ để thấy quy mô. Nhiều khối nhà lặp lại nhưng khác chiều cao và đèn cửa sổ. Có dấu hiệu năm 2097 | Phố trông như thời nay, nền trống, khói che hết kiến trúc |
+| **Sinh vật** (`SV`) | Cân nặng thật: bước chậm, đất rung, bụi bay. Da theo mảng lớn, mắt nhỏ, hàm và khớp chân đúng giải phẫu. Có người hoặc xe bên cạnh để thấy cỡ | Dáng thú bông, mắt to dễ thương, màu kẹo, giống quái vật phim có sẵn, máu me |
 | **Nhân vật** (`NGUOI`) | Cơ thể theo tỷ lệ người thật. Nét mặt gọn, mắt có hồn, da sạch mảng lớn, tóc theo lọn, quần áo có nếp và vết dầu | Mắt to kiểu hoạt hình, da nhựa, mặt đơ, nhái người thật |
 | **Tàu, trạm vũ trụ, Mặt Trăng** | Cùng chất công nghiệp với Trâu Sắt: tấm ghép, ống, vết cháy, đèn vàng nhỏ. Chỉ dùng trong phim có ghi ở cột **Phim dùng** | Đưa tàu vũ trụ hoặc hành tinh lạ vào phim khác cho đẹp |
 | **Đạo cụ, vật liệu** (`DAOCU`, `VL`) | Đọc ra đúng chất liệu ở kích thước nhỏ, dấu dùng có lý do | Phủ nhiễu, gỉ hoặc xước đều khắp bề mặt |
@@ -97,7 +99,7 @@ Loại ngay nếu trông giống đồ chơi, hoạt hình trẻ em hoặc một
 
 ### 2.4. Chống lặp giữa các phim
 
-Áp dụng khi **viết kịch bản, dựng cảnh, render và ghép phim**. Không áp dụng cho vòng V1, không thêm mã mới vào danh sách 640 món.
+Áp dụng khi **viết kịch bản, dựng cảnh, render và ghép phim**. Phần dựng món ở vòng V1 không cần xét. Không tự thêm mã ngoài danh sách 698 món.
 
 Dùng chung tài sản giữa các phim là đúng kế hoạch. Cái phải tránh là khán giả xem vài phim liền mà thấy giống nhau. YouTube cho phép nhân vật quay lại nhiều tập nếu mỗi tập có cốt truyện riêng, nhưng có thể tắt kiếm tiền **cả kênh** nếu video rập khuôn, cùng tình huống, cùng kết quả. Nguồn: https://support.google.com/youtube/answer/1311392 (xem ngày 23/12/2026, đọc lại trước khi đăng).
 
@@ -110,7 +112,7 @@ Dùng chung tài sản giữa các phim là đúng kế hoạch. Cái phải tr�
 
 **Bốn luật:**
 
-1. **Mỗi phim có cái mới.** Ít nhất một bối cảnh hoặc một cỗ máy chưa xuất hiện ở phim trước, đưa vào cảnh mở đầu và ảnh bìa. Các phim 10, 11, 14, 30, 33, 50, 51, 54, 55 không có món `MAY` hoặc `CANH` mới trong Excel: phải xếp lại bối cảnh cũ, đổi giờ trong ngày, thời tiết, ánh sáng và góc máy cho khác hẳn.
+1. **Mỗi phim có cái mới.** Ít nhất một bối cảnh, một cỗ máy hoặc một sinh vật chưa xuất hiện ở phim trước, đưa vào cảnh mở đầu và ảnh bìa. Các phim 30, 33, 50, 51, 54, 55 không có món `MAY`, `CANH` hoặc `SV` mới trong Excel: phải xếp lại bối cảnh cũ, đổi giờ trong ngày, thời tiết, ánh sáng và góc máy cho khác hẳn.
 2. **Không chép cảnh đã render** từ phim này sang phim khác. Ngoại lệ duy nhất: hồi tưởng, tối đa 5 giây mỗi lần, và phải xử lý hình để người xem biết là hồi tưởng.
 3. **Hai phim liền số phải khác nhau** ở cả ba điểm: nơi chốn, màu sắc hoặc ánh sáng chủ đạo, kiểu kết.
 4. **Trâu Sắt thay đổi theo hành trình.** Dùng đúng dạng ghi ở cột **Phim dùng**. Vết xước, vá thép và bẩn tích dần qua các phim. Cabin 1998 và cặp đèn luôn giữ nguyên. Không tự vẽ thêm dạng mới.
@@ -118,6 +120,19 @@ Dùng chung tài sản giữa các phim là đúng kế hoạch. Cái phải tr�
 **Kịch bản dễ lặp nhất.** Không để phim nào cũng đi theo khuôn "gặp nguy, nâng cấp xe, thoát". Trước khi dựng, ghi một dòng cho mỗi mục rồi so với hai phim trước: nhân vật muốn gì, trở ngại là gì, giải quyết bằng cách nào, kết ra sao. Trùng từ hai mục trở lên thì dừng, đề xuất cách sửa và hỏi chủ dự án, không tự đổi cốt truyện.
 
 **Trước khi xuất phim:** xem ảnh đầu, giữa, cuối và ảnh bìa đặt cạnh hai phim trước. Nhìn lướt mà tưởng cùng một phim thì chưa đạt.
+
+### 2.5. Cốt truyện và các phe
+
+Chủ dự án duyệt ngày 23/12/2026. Cốt truyện từng phim ở trang **55 phim**, các phe và cách quay ở trang **Thế giới** của Excel. Nếu tài liệu cũ ghi khác thì theo hai trang này.
+
+- **Hướng chung:** bom tấn viễn tưởng. Robot AI ngoài hành tinh xâm lăng, động đất, sóng thần, núi lửa, khủng long, quái thú, người Mặt Trăng, trùm cuối là quái vật vũ trụ Kẻ Nuốt Sao.
+- **Bạch Giáp** là phe robot AI ngoài hành tinh. Máy và giọng của Điều Phối dùng lại cho phe này.
+- **Bóng Trắng** là AI hacker, thể hiện bằng nhiễu số trên màn hình. Không làm kiểu ma.
+- **Thống chế Drovik** hư cấu hoàn toàn. Không giống nhân vật lịch sử nào, không dùng cờ, huy hiệu, kiểu chào hoặc khẩu hiệu có thật.
+- **Trâu Sắt** là robot biến hình, thiết kế riêng, luôn giữ cabin 1998 và cặp đèn vàng. Không nhắc tên hoặc dáng robot của phim có sẵn trong phim, tên file và ảnh bìa.
+- **Bom:** chỉ kể hậu quả và lựa chọn, không có chi tiết chế tạo.
+- **Cảnh hàng trăm robot:** nhân bản từ 3 đến 5 mẫu, dùng chung dữ liệu lưới. Laser địch xanh lạnh, ta cam.
+- Tên phim trong Excel là tên tạm, chưa kiểm lượng tìm kiếm. Không tự dùng để đăng YouTube.
 
 ## 3. Thư mục
 
@@ -129,12 +144,14 @@ xalo2097/
     bang-dung-lai.csv           # mã nào lấy được từ đâu
   cong-cu/                      # script dùng chung: render xem thử, đo, ghép ảnh
   tai-san/
-    MAY/ CANH/ NGUOI/ DAOCU/ VL/ KX/ SFX/ NHAC/ GIONG/
+    MAY/ CANH/ NGUOI/ SV/ DAOCU/ VL/ KX/ SFX/ NHAC/ GIONG/
       <mã>-<tên>/               # đúng cột "Thư mục giao"
         <mã>.py                 # script sinh ra món, có seed
         <mã>.blend | *.wav
         preview.png | preview.mp4
         status.json
+  kich-ban/
+    phim-01.md                  # mỗi phim một file, xem mục 6.1
   bao-cao/
     dot-1-V1.jpg                # ảnh tổng hợp cho chủ dự án duyệt
     dot-1-V1.md
@@ -174,7 +191,7 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 - Nâng cấp bằng cách sửa script cũ. Giữ nguyên mã, tên object, gốc tọa độ và tỷ lệ để cảnh đã dựng không bị vỡ.
 - Trước khi nâng cấp, commit bản đang đạt để có thể quay lại.
 
-### 4.1. Vòng nhanh V1: đủ 640 món trước, đẹp sau
+### 4.1. Vòng nhanh V1: đủ 698 món trước, đẹp sau
 
 Mục tiêu là **có đủ món**, chưa phải đẹp. Món nào đạt đủ 4 điều kiện thì ghi `Đạt`, điểm QA 40, rồi làm món kế tiếp ngay:
 
@@ -187,16 +204,20 @@ Cách làm cho nhanh:
 
 - **Lấy trước, dựng sau:** tra `nguon-co-san/bang-dung-lai.csv` và cột Ghi chú của Excel. Có nguồn thì chép về, sửa rồi giao. Không có mới dựng mới.
 - **Một khuôn, nhiều món:** viết khuôn chung trong `cong-cu/khuon/` cho từng nhóm (xe tải, robot, nhà, thùng hàng, dụng cụ, tiếng động cơ). Script của mỗi món chỉ gọi khuôn với tham số riêng.
-- Mỗi món sửa tối đa 1 lần. Vẫn không đạt thì ghi `Lỗi`, bỏ qua, quay lại khi đã hết 640 món.
+- Mỗi món sửa tối đa 1 lần. Vẫn không đạt thì ghi `Lỗi`, bỏ qua, quay lại khi đã hết 698 món.
 - Chưa cần: vết gỉ tinh, biểu cảm mặt, biến thể, cận cảnh. Ghi vào `loi_con_lai` để vòng V2 làm.
 - Hai món khác mã phải khác nhau rõ ràng. Không chép một file ra nhiều mã cho đủ số.
+- **Tiết kiệm lượt dùng:** mỗi món V1 chỉ cần 1 ảnh xem thử 640×360, không cần 3 hoặc 4 góc, không cần `turn.mp4`. Ghép 10 món một lô thành một ảnh để xem một lần.
+- **Giữ kho nhẹ:** mỗi món V1 tối đa 10 MB. Nhạc và tiếng nền V1 tối đa 30 giây. Không commit file nháp, bộ nhớ đệm hoặc khung hình rời.
+- **Khuôn sinh vật:** 3 khuôn là đủ cho 11 món `SV`: hai chân (khủng long săn mồi, bạo chúa), bốn chân (khủng long ăn cỏ, thú băng), không chân hoặc nhiều chân, có cánh (các món còn lại).
 
 ## 5. Thứ tự làm
 
-1. Vòng V1: làm theo cột **Đợt**, từ 1 đến 7, đi hết 640 món, không dừng chờ duyệt giữa các đợt.
-2. Trong một đợt, làm theo thứ tự: `VL` → `MAY` → `CANH` → `NGUOI` → `DAOCU` → `KX` → `SFX` → `NHAC` → `GIONG`.
+1. Vòng V1: làm theo cột **Đợt**, từ 1 đến 7, đi hết 698 món, không dừng chờ duyệt giữa các đợt.
+2. Trong một đợt, làm theo thứ tự: `VL` → `MAY` → `SV` → `CANH` → `NGUOI` → `DAOCU` → `KX` → `SFX` → `NHAC` → `GIONG`.
 3. Món có cột **Phụ thuộc** chỉ bắt đầu khi món kia đã Đạt cùng cấp. `MAY-001` (Trâu Sắt dạng gốc) làm trước mọi dạng Trâu Sắt khác.
-4. Đủ V1 cả 640 món thì dừng, gửi chủ dự án duyệt. Sau đó nâng đúng các món của **phim số 1** lên V2 rồi làm phim đó trước. Không nâng cả 640 món cùng lúc.
+4. Đủ V1 cả 698 món thì viết 55 kịch bản V1 theo mục 6.1.
+5. Xong cả hai thì dừng, gửi chủ dự án duyệt. Sau đó nâng đúng các món của **phim số 1** lên V2 rồi làm phim đó trước. Không nâng cả 698 món cùng lúc.
 
 ## 6. Vòng lặp cho một món
 
@@ -209,15 +230,31 @@ Cách làm cho nhanh:
 7. Hết số lần sửa vẫn không đạt: ghi `Lỗi`, nêu lý do, chuyển sang món khác. Không làm kẹt cả đợt.
 8. Ghi `status.json`.
 
+### 6.1. Kịch bản V1
+
+Mỗi phim một file `kich-ban/phim-XX.md`, viết theo cốt truyện và kết phim đã duyệt. V1 là đề cương cảnh, chưa phải lời thoại đầy đủ.
+
+1. **Bốn dòng đầu:** nhân vật muốn gì, trở ngại, cách giải quyết, kết phim. So với hai phim trước theo mục 2.4.
+2. **12 đến 20 cảnh.** Mỗi cảnh ghi: nơi quay, giờ và thời tiết, mã món dùng, chuyện xảy ra, câu thoại chính, thời lượng dự kiến.
+3. **Đánh dấu:** cảnh mở màn 60 giây đầu, 3 cảnh hoành tráng, cú lật, cảnh làm ảnh bìa.
+4. **Mã món phải có trong Excel.** Thiếu món thì ghi vào mục "Món còn thiếu" cuối file, không tự thêm mã.
+
+Trùng với hai phim trước ở vòng V1 thì ghi chú cuối file rồi làm tiếp, không dừng. Tới V2 mới sửa hẳn và hỏi chủ dự án.
+
+Đạt V1 khi đủ 4 mục trên và đúng cốt truyện: ghi 40 điểm, đổi cột **Kịch bản** của phim đó thành `Đạt`. Lời thoại đầy đủ cho 30 đến 60 phút để vòng V2.
+
 ## 7. Chạy hàng loạt
 
-- Chia đợt thành **lô 10 món cùng loại**. Mỗi lô một nhánh hoặc một phiên.
+- Chia đợt thành **lô 10 món cùng loại**. Làm xong lô này mới sang lô kế tiếp.
 - **Một agent điều phối:** chia lô, gộp kết quả, cập nhật Excel. Các agent dựng **không** mở Excel để ghi, chỉ ghi `status.json`. Làm vậy vì hai agent cùng sửa một file Excel sẽ làm mất dữ liệu của nhau.
 - Mỗi mã chỉ giao cho một agent. Ghi mã đang làm vào `bao-cao/checkpoint.md` trước khi bắt đầu.
 - Dùng khuôn chung trước khi nhân bản: một khung xe tải cho 12 xe Chim Én, một bộ mô-đun phố, một bộ thùng hàng, một bộ sinh tiếng động cơ.
 - Chạy song song theo RAM, không theo số lõi. Mỗi tiến trình Blender dành ít nhất 3 GB.
 - Xong một lô thì commit: `tai-san: đợt 1 lô 03, MAY-021..MAY-030, V1`.
-- Khi cập nhật Excel bằng `openpyxl`: chỉ ghi các cột V1, V2, V3, Điểm QA, Nguồn và giấy phép, Ghi chú. Không mở bằng `data_only=True` rồi lưu, vì sẽ mất hết công thức.
+- **Gộp vào `main`:** chủ dự án cho phép ngày 23/12/2026. Lô V1 từ 40 điểm thì gộp thẳng, không chờ duyệt. Làm trên nhánh `lam-v1` tạo từ `main`; xong mỗi lô thì push nhánh, gộp vào `main`, push `main`, rồi đọc lại mã commit trên GitHub. Chưa thấy commit trên GitHub thì chưa được báo xong.
+- Không force push, không viết lại lịch sử, không xóa nhánh của phiên khác. Món `Lỗi` vẫn commit được nhưng giữ trạng thái `Lỗi`.
+- Đụng nhau ở file Excel thì giữ bản trên `main`, rồi ghi lại trạng thái từ các file `status.json`.
+- Khi cập nhật Excel bằng `openpyxl`: chỉ ghi các cột V1, V2, V3, Điểm QA, Nguồn và giấy phép, Ghi chú, và cột Kịch bản ở trang 55 phim. Không mở bằng `data_only=True` rồi lưu, vì sẽ mất hết công thức.
 
 ## 8. Chấm điểm QA (100 điểm)
 
@@ -251,6 +288,7 @@ Nếu có sẵn các skill sau thì dùng, không viết lại từ đầu:
 | Loại | Skill |
 |---|---|
 | Xe, bối cảnh, đạo cụ | `world3d-blender-builder` |
+| Sinh vật | Tự viết khuôn bằng Blender `bpy`, tham khảo phần bộ xương của `natural-character-motion` |
 | Nhân vật (chỉnh theo mục 2.2) | `realistic-human-3d`, `character-consistency`, `facial-expression-director`, `natural-character-motion` |
 | Máy quay, render | `camera-path-3d`, `cinematic-render-pipeline` |
 | Tiếng động, nhạc | `horror-sound-design`, `horror-music-composer` (chỉ lấy phần tổng hợp âm thanh, đổi sang chất hành động) |
@@ -268,7 +306,7 @@ Sau mỗi đợt, gửi chủ dự án đúng 3 thứ:
 2. Ba dòng: số món đạt, số món lỗi, món cần quyết định.
 3. Một câu hỏi: duyệt để làm tiếp hay sửa món nào.
 
-Trong vòng V1, gửi báo cáo từng đợt rồi làm tiếp ngay, không chờ trả lời. Phiên sắp hết thì ghi `checkpoint.md`, commit, và nhắc chủ dự án dán câu `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 640 món.`
+Trong vòng V1, gửi báo cáo từng đợt rồi làm tiếp ngay, không chờ trả lời. Phiên sắp hết thì ghi `checkpoint.md`, commit, và nhắc chủ dự án dán câu `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 698 món.`
 
 **Phải dừng và hỏi khi:** tốn tiền, dùng giấy phép khác CC0, đổi thiết kế Trâu Sắt hoặc vai chính sau khi đã duyệt, xóa món đã đạt, đăng bất cứ thứ gì lên YouTube.
 

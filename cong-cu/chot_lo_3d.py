@@ -4,7 +4,7 @@ from PIL import Image
 import sys,json,subprocess
 root=Path(__file__).resolve().parents[1]
 p=root/'Kho-tai-san-55-phim.xlsx';w=load_workbook(p);s=w['Tài sản']; prefix,lo,next_step=sys.argv[1:4];hold={x for x in sys.argv[4:] if not x.startswith('only=')}; limits=next((x[5:].split(',') for x in sys.argv[4:] if x.startswith('only=')),[]);codes=[]
-for i in range(2,642):
+for i in range(2,s.max_row+1):
  if s.cell(i,7).value!=1 or not s.cell(i,1).value.startswith(prefix+'-'):continue
  code=s.cell(i,1).value
  if limits and code not in limits: continue
@@ -18,6 +18,6 @@ for i in range(2,642):
  (d/'status.json').write_text(json.dumps(st,ensure_ascii=False,indent=2)+'\n');mp.unlink()
  s.cell(i,9).value=st['trang_thai'];s.cell(i,12).value=st['diem_qa'];s.cell(i,17).value=st['nguon']+'; thuộc chủ dự án.';codes.append(code)
 w.save(p)
-counts={val:sum(s.cell(i,9).value==val for i in range(2,642)) for val in ('Đạt','Lỗi','Chưa làm')}
-with (root/'bao-cao/checkpoint.md').open('a') as f:f.write(f"\n- Đợt 1 / V1, lô {lo}: {', '.join(codes)}. Lũy kế {counts['Đạt']}/640 đạt, {counts['Lỗi']} lỗi; lỗi trong lô: {', '.join(sorted(hold)) or 'không'}.\n- Kế tiếp: {next_step}.\n")
+counts={val:sum(s.cell(i,9).value==val for i in range(2,s.max_row+1)) for val in ('Đạt','Lỗi','Chưa làm')}
+with (root/'bao-cao/checkpoint.md').open('a') as f:f.write(f"\n- Đợt 1 / V1, lô {lo}: {', '.join(codes)}. Lũy kế {counts['Đạt']}/{s.max_row-1} đạt, {counts['Lỗi']} lỗi; lỗi trong lô: {', '.join(sorted(hold)) or 'không'}.\n- Kế tiếp: {next_step}.\n")
 print(counts)

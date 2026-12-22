@@ -1,6 +1,6 @@
 # Nguồn có sẵn: lấy từ các repo khác của chủ dự án
 
-Mục đích: làm nhanh bản V1 cho 640 món. Tra mã trong `bang-dung-lai.csv`, lấy file, sửa theo cột "Cần sửa", rồi giao vào `tai-san/`. Không giao thẳng file trong thư mục này.
+Mục đích: làm nhanh bản V1 cho 698 món. Tra mã trong `bang-dung-lai.csv`, lấy file, sửa theo cột "Cần sửa", rồi giao vào `tai-san/`. Không giao thẳng file trong thư mục này.
 
 | Thư mục | Có gì | Lấy từ | Quyền dùng |
 |---|---|---|---|
