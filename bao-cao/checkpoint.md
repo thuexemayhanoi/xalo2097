@@ -137,3 +137,6 @@
 
 - Đợt 2/7 · V1 · lô 40: SFX-005, SFX-013, SFX-014, SFX-015, SFX-018, SFX-024, SFX-030, SFX-080, SFX-101, SFX-105 đã QA 40; 245/698 Đạt, 0 lỗi, 453 chưa Đạt.
 - Kế tiếp: SFX-120, 123, 125, 126, 127, 128, 129, 130, 135, 136. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 2/7 · V1 · lô 41: SFX-120, SFX-123, SFX-125, SFX-126, SFX-127, SFX-128, SFX-129, SFX-130, SFX-135, SFX-136 đã QA 40; 255/698 Đạt, 0 lỗi, 443 chưa Đạt.
+- Kế tiếp: SFX-137, 138, 139, 156, 157, 158, 160, 164, 191. Chưa viết kịch bản khi chưa đủ 698.

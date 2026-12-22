@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -247,6 +247,54 @@ def asset(code,out):
     u=t-at-(a*.08);u0=np.maximum(0,u);length=.112+.030*(j%3);flag=(u>=0)&(u<length)
     freq=(1170+110*(j%4)+55*a)*u0+(480+80*(j%2))*u0**2/length
     x+=.14*flag*np.sin(pi*np.clip(u0/length,0,1))**1.5*(np.sin(math.tau*freq)+.32*np.sin(math.tau*2.11*freq))
+  elif k==120:
+   x=np.zeros(n)
+   for j,start in enumerate((.24,.54,.79,1.14,1.54,1.89)):
+    at=start+(a-1)*.037;u=t-at;length=.12+.031*(j%3)
+    flag=(u>=0)&(u<length); pct=np.clip(u/length,0,1)
+    texture=(.61*bp(1150,4720)+.13*bp(740,1150))
+    x+=flag*np.sin(pi*pct)**(.57+.1*(j%2))*texture*(.51+.45*np.sin(t*(56+j*13))**2)
+   x+=.12*tap(2.06,510+a*43,.032)
+  elif k==123:
+   scene=.75+.18*np.sin(math.tau*t/10)+.061*np.sin(math.tau*t/4)
+   x=.12*scene*bp(88,1680)+.13*hs.footsteps(dur,rng,surface='concrete',pace=2.66+a*.19,intensity=.85)
+   for j in range(8):
+    y=hs.whisper(dur,rng,density=.72+j*.02);phase=j*2.71
+    # Synthetic murmurs are intentionally wordless, no recorded speech.
+    x+=(.13+.020*j)*np.roll(y,int(SR*j*.56))*(.42+.57*np.sin(t*math.tau/(3.1+.38*j)+phase)**2)
+    at=(1.7+j*2.19+.14*a)%20;g=np.exp(-.5*((t-at)/(.22+.035*(j%3)))**2)
+    f=233+j*35+26*np.sin(t*3.18+phase);x+=.048*g*(np.sin(math.tau*np.cumsum(f)/SR)+.26*bp(900,2651))
+   x=signal.sosfilt(signal.butter(3,5700,fs=SR,output='sos'),x)
+  elif k==125:
+   bed=.27*bp(250,970)+.18*bp(1050,2400);x=bed*(.76+.20*np.sin(math.tau*t/5)**2)
+   for j in range(68):
+    at=rng.uniform(.06,19.9);x+=rng.uniform(.024,.060)*tap(at,rng.uniform(407,1440),rng.uniform(.013,.038))
+   for at in (1.36,6.35,12.45,16.89):x+=.13*tap(at+.22*a,693+a*54,.14)+.052*tap(at+.008,2014,.12)
+  elif k in (126,127,128):
+   at=.47+a*.11;u=np.maximum(0,t-at); flag=t>=at
+   if k==126:
+    x=.56*tap(at,95+a*8,.20)+.27*tap(at+.025,251,.11)+.19*flag*np.exp(-u/.096)*bp(590,1980)+.12*tap(at+.43,379,.095)
+   elif k==127:
+    x=.83*tap(at,54+a*7,.36)+.49*tap(at+.027,89,.22)+flag*np.exp(-u/.158)*(.49*bp(80,640)+.43*bp(740,5400))
+    for j,delay in enumerate((.11,.24,.35,.62)):x+=(.28/(1+j*.41))*tap(at+delay,240+j*143,.14-j*.013)
+   else:
+    x=.39*bp(360,2170)*e([(0,0),(at-.2,0),(at,.70),(at+.58,.96),(at+1.02,.30),(at+1.34,0),(2.5,0)])
+    for j,delay in enumerate((0,.42,.79,1.08)):
+     x+=(.65/(1+.35*j))*tap(at+delay,83-8*j+a*5,.18)+(.20/(1+.21*j))*tap(at+delay+.026,404-j*41,.12)
+  elif k in (129,130):
+   x=np.zeros(n);origin=.39+a*.12
+   if k==129:x+=.43*tap(origin,723,.031)+.73*bp(1700,8190)*e([(0,0),(origin-.003,0),(origin,1),(origin+.11,.19),(origin+.30,0),(2.5,0)])
+   for j in range(24):
+    a0=origin+(.12 if k==130 else .024)+rng.uniform(.0,.65 if k==129 else 1.13)
+    freq=rng.uniform(1330,6700); amp=rng.uniform(.03,.18)*math.exp(-.6*(a0-origin))
+    x+=amp*(tap(a0,freq,rng.uniform(.021,.055))+.31*tap(a0+.012,freq*1.31,.035))
+  elif k in (135,136):
+   # An entirely synthetic cinema impact patch; not a recording or model of a real device.
+   at=.49+.11*a;u=np.maximum(0,t-at); gate=(t>=at)*(1-np.exp(-u/.012))*np.exp(-u/(.25 if k==135 else .48))
+   if k==135:
+    x=gate*(.40*bp(45,260)+.74*bp(510,5700))+.73*tap(at,49+a*6,.30)+.22*tap(at+.14,105,.17)
+   else:
+    x=gate*(.58*bp(38,280)+.23*bp(200,640))+.56*tap(at,39+a*3,.48)+.16*tap(at+.27,76,.34)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
