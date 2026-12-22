@@ -1,0 +1,48 @@
+{
+  "ma": "SFX-058",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
+  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
+  "dinh_dang": "WAV stereo PCM24 48 kHz",
+  "so_bien_the_goc": 2,
+  "kiem_noi_vong": true,
+  "tep": [
+    {
+      "tep": "SFX-058-01-gan.wav",
+      "vi_tri": "gan",
+      "thoi_luong_giay": 20,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -18.013,
+      "noi_vong_chenh": 0.0,
+      "bytes": 5760044
+    },
+    {
+      "tep": "SFX-058-01-xa.wav",
+      "vi_tri": "xa",
+      "thoi_luong_giay": 20,
+      "peak_dbfs": -12.0,
+      "rms_dbfs": -25.977,
+      "noi_vong_chenh": 0.0,
+      "bytes": 5760044
+    },
+    {
+      "tep": "SFX-058-02-gan.wav",
+      "vi_tri": "gan",
+      "thoi_luong_giay": 20,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -19.671,
+      "noi_vong_chenh": 0.0,
+      "bytes": 5760044
+    },
+    {
+      "tep": "SFX-058-02-xa.wav",
+      "vi_tri": "xa",
+      "thoi_luong_giay": 20,
+      "peak_dbfs": -12.0,
+      "rms_dbfs": -25.626,
+      "noi_vong_chenh": 0.0,
+      "bytes": 5760044
+    }
+  ]
+}
