@@ -31,4 +31,10 @@ blender -b -t 4 --factory-startup --python-exit-code 1 --python "$HERE/build.py"
 for shot in can-mat toan-than gara; do
     blender -b "$WORK/out/Khai.blend" -t 4 --python-exit-code 1 --python "$HERE/render.py" -- "$WORK/out" "$shot" 1920
 done
+# Optional: same CPU denoising used on the review JPGs (requires numpy and Pillow).
+if [ -n "${OIDN_DENOISE:-}" ]; then
+    for shot in can-mat toan-than gara; do
+        python "$HERE/oidn_post.py" "$OIDN_DENOISE" "$WORK/out/$shot.jpg" "$WORK/out/$shot-qa.jpg"
+    done
+fi
 printf 'Output: %s/out\n' "$WORK"

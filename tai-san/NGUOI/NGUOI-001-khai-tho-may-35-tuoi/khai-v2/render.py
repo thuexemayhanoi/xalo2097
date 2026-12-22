@@ -19,6 +19,15 @@ def floor():
     a=bpy.data.materials.new('Charcoal grey floor');a.use_nodes=True
     p=a.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(.032,.041,.044,1);p.inputs['Roughness'].default_value=.81
     o.data.materials.append(a);o.location.z=-.013
+    # Cyclorama with a matte, curved transition; no hard horizon behind the subject.
+    vs=[];fs=[]
+    yz=[(2+2*math.sin(j*math.pi/48),2-2*math.cos(j*math.pi/48)-.012) for j in range(25)]
+    yz.extend([(4,3),(4,8)])
+    for y,z in yz:vs.extend(((-60,y,z),(60,y,z)))
+    for j in range(len(yz)-1):fs.append((2*j,2*j+1,2*j+3,2*j+2))
+    me=bpy.data.meshes.new('Cove');me.from_pydata(vs,[],fs);me.materials.append(a)
+    for p in me.polygons:p.use_smooth=True
+    backdrop=bpy.data.objects.new('Cove',me);s.collection.objects.link(backdrop)
 def append(path,name,skip):
     with bpy.data.libraries.load(str(path),link=False) as (src,dst):dst.scenes=src.scenes[:1]
     src=dst.scenes[0];coll=bpy.data.collections.new(name);s.collection.children.link(coll)
@@ -44,9 +53,9 @@ else:
     if mode=='can-mat':
         p=(.0,-.10,1.678)
         camera((.32,-1.64,1.71),p,96,7.1)
-        light('Key • phản cửa xưởng',(-.64,-.88,2.07),p,21,(1,.85,.70),.63)
+        light('Key • phản cửa xưởng',(-.64,-.88,2.07),p,19,(1,.87,.74),.68)
         light('Fill • ánh trời',(.91,-.56,1.88),p,9,(.60,.78,1),.54)
-        light('Rim • đèn kiểm máy',(.42,.45,1.99),p,18,(1,.63,.31),.35)
+        light('Rim • đèn kiểm máy',(.42,.45,1.99),p,9,(1,.73,.48),.35)
     else:
         p=(0,-.06,.91)
         camera((1.12,-4.65,1.28),p,44,7.1)
@@ -60,8 +69,8 @@ if mode!='gara':
     nodes=s.world.node_tree.nodes; links=s.world.node_tree.links
     lp=nodes.new('ShaderNodeLightPath');back=nodes.new('ShaderNodeBackground');back.inputs[0].default_value=(.024,.035,.042,1);back.inputs[1].default_value=1
     mix=nodes.new('ShaderNodeMixShader');links.new(lp.outputs['Is Camera Ray'],mix.inputs[0]);links.new(bg.outputs[0],mix.inputs[1]);links.new(back.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],nodes.get('World Output').inputs['Surface'])
-s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=64 if size>=1920 else 20;s.cycles.use_denoising=False;s.cycles.adaptive_threshold=.055
-s.cycles.max_bounces=7;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=3
+s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(18 if mode=='gara' else 35) if size>=1920 else 12;s.cycles.use_denoising=False;s.cycles.adaptive_threshold=.055
+s.cycles.max_bounces=5;s.cycles.diffuse_bounces=2;s.cycles.glossy_bounces=2
 s.render.threads_mode='FIXED';s.render.threads=4
 s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast'
 s.render.resolution_x=size;s.render.resolution_y=size*9//16;s.render.resolution_percentage=100

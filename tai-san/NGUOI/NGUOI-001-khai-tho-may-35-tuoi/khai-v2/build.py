@@ -59,7 +59,7 @@ for ob in rig.children_recursive:
             sh.inputs['Specular IOR Level'].default_value=.24
             noise_bump(sl.material,510,.14,.00045)
     if 'shoe' in nm: set_rough(ob,.71)
-set_rough(body,.58)
+set_rough(body,.63)
 # Oil absorbed in the skin only across the dorsal hand, fingers and distal wrists.
 # A rest-space color attribute travels with the rig.
 attr=body.data.attributes.new(name='Khai_oil_mask',type='FLOAT',domain='POINT')
@@ -76,7 +76,7 @@ for i,v in enumerate(body.data.vertices):
     x,y,z=v.co
     chin=max(0.,1.-((z-1.522)/.104)**2)
     fwd=max(0.,min(1.,(-y-.047)/.092))
-    beard.data[i].value=.38*chin*fwd if z<1.605 else 0.
+    beard.data[i].value=.46*chin*fwd if z<1.605 else 0.
 for sl in body.material_slots:
     if not sl.material or not sl.material.use_nodes:continue
     n=sl.material.node_tree.nodes;l=sl.material.node_tree.links
@@ -119,6 +119,8 @@ rotate('spine01',(0,0,1),-4)
 rotate('head',(0,0,1),11)
 for side in 'LR': rotate('eye.'+side,(0,0,1),3)
 rotate('neck03',(0,1,0),-2.8)
+rotate('oculi01.L',(0,1,0),-4.7)
+rotate('oris03.L',(0,1,0),-3)
 bpy.context.view_layer.update()
 def surf(o):
     dg=bpy.context.evaluated_depsgraph_get(); e=o.evaluated_get(dg)
@@ -188,23 +190,25 @@ mod=ob.modifiers.new('Cloth thickness','SOLIDIFY');mod.thickness=.002;bind(ob,'s
 
 # Small layered swept locks on the CC0 haircut, not individual fibers.
 hb=surf(haircut)
-charcoal=mat('Hair • dark tapered locks',(.025,.016,.012),.70)
-warm=mat('Hair • warm edge locks',(.038,.024,.017),.69)
-for mm in (charcoal,warm):noise_bump(mm,550,.22,.00044)
-for k in range(16):
-    v=[]; f=[]; xx=-.073+.0090*k
+charcoal=mat('Hair • dark tapered locks',(.015,.010,.008),.79)
+warm=mat('Hair • warm edge locks',(.020,.013,.010),.80)
+for mm in (charcoal,warm):
+    noise_bump(mm,680,.27,.00045)
+    mm.node_tree.nodes.get('Principled BSDF').inputs['Specular IOR Level'].default_value=.20
+for k in range(19):
+    v=[]; f=[]; xx=-.071+.0077*k+.0021*sin(2.51*k)
     for j in range(16):
         t=j/15
-        sy=-.102+.147*t
+        sy=-.092+.131*t+.018*cos(.88*k)*(.85-.7*t)
         mid=xx+(.034*math.sin(pi*.65*t))*(1-.32*k/15)
-        width=(.007+(.002 if k%3==0 else 0))*math.sin(pi*(.10+.85*t))**.52
+        width=(.0049+.0015*cos(k*1.31))*math.sin(pi*(.03+.95*t))**.67
         for w in range(5):
             u=w/4-.5
             hit,n,_,_=hb.ray_cast(Vector((mid+u*width*2,sy,2.1)),Vector((0,0,-1)))
             if hit is None:
                 v.append(None)
             else:
-                rise=.0016+.0055*(1-4*u*u)*math.sin(pi*(.12+.78*t))
+                rise=.00045+.0036*(1-4*u*u)*math.sin(pi*(.05+.91*t))*(.77+.23*cos(k))
                 v.append(hit+n*rise)
     inds={}
     for j,q in enumerate(v):
