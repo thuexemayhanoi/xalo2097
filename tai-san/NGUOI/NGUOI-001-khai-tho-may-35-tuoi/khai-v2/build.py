@@ -43,10 +43,21 @@ for ob in rig.children_recursive:
     nm=ob.name.lower()
     if 'worksuit' in nm:
         suit=ob
-        m.tint(ob,(.50,.63,.59),.83)
+        m.tint(ob,(.39,.41,.29),.85)
         for sl in ob.material_slots:
             if sl.material and sl.material.use_nodes:noise_bump(sl.material,650,.17,.0007)
-    if 'short04' in nm: set_rough(ob,.68)
+    if 'short04' in nm:
+        haircut=ob
+        for sl in ob.material_slots:
+            if not sl.material or not sl.material.use_nodes:continue
+            tr=sl.material.node_tree
+            sh=next((n for n in tr.nodes if n.type=='BSDF_PRINCIPLED'),None)
+            if sh is None:continue
+            for lk in list(sh.inputs['Base Color'].links):tr.links.remove(lk)
+            sh.inputs['Base Color'].default_value=(.018,.012,.009,1)
+            sh.inputs['Roughness'].default_value=.77
+            sh.inputs['Specular IOR Level'].default_value=.24
+            noise_bump(sl.material,510,.14,.00045)
     if 'shoe' in nm: set_rough(ob,.71)
 set_rough(body,.58)
 # Oil absorbed in the skin only across the dorsal hand, fingers and distal wrists.
@@ -59,7 +70,13 @@ for i,v in enumerate(body.data.vertices):
     vmask=max(0.,min(1.,(abs(x)-.425)/.065))
     vmask*=max(0.,min(1.,(-y-.153)/.065))
     vmask*=.42+.21*sin(71*y+38*z)+.19*cos(96*x-53*z)
-    attr.data[i].value=max(0.,min(1.,vmask*dominant))
+    attr.data[i].value=max(0.,min(1.,1.95*vmask*dominant))
+beard=body.data.attributes.new(name='Khai_stubble',type='FLOAT',domain='POINT')
+for i,v in enumerate(body.data.vertices):
+    x,y,z=v.co
+    chin=max(0.,1.-((z-1.522)/.104)**2)
+    fwd=max(0.,min(1.,(-y-.047)/.092))
+    beard.data[i].value=.38*chin*fwd if z<1.605 else 0.
 for sl in body.material_slots:
     if not sl.material or not sl.material.use_nodes:continue
     n=sl.material.node_tree.nodes;l=sl.material.node_tree.links
@@ -73,6 +90,16 @@ for sl in body.material_slots:
     old=p.inputs['Base Color']
     if old.is_linked:l.new(old.links[0].from_socket,mix.inputs[1])
     else:mix.inputs[1].default_value=old.default_value
+    previous=mix.inputs[1].links[0].from_socket if mix.inputs[1].is_linked else None
+    skin_grade=n.new('ShaderNodeMixRGB');skin_grade.blend_type='MULTIPLY';skin_grade.inputs[0].default_value=.70
+    if previous:l.new(previous,skin_grade.inputs[1])
+    else:skin_grade.inputs[1].default_value=mix.inputs[1].default_value
+    skin_grade.inputs[2].default_value=(.56,.45,.35,1)
+    if sl.material.name.endswith(('.body','.ears')):
+        st=n.new('ShaderNodeAttribute');st.attribute_name=beard.name
+        gray=n.new('ShaderNodeMixRGB');l.new(st.outputs['Fac'],gray.inputs[0]);l.new(skin_grade.outputs[0],gray.inputs[1]);gray.inputs[2].default_value=(.045,.030,.021,1);l.new(gray.outputs[0],mix.inputs[1])
+    else:l.new(skin_grade.outputs[0],mix.inputs[1])
+    if sl.material.name.endswith('.lips'):p.inputs['Roughness'].default_value=.65
     mix.inputs[2].default_value=(.031,.021,.013,1)
     l.new(mix.outputs[0],old)
 
@@ -83,11 +110,14 @@ def rotate(name,axis,degrees):
     a=b.bone.matrix_local.to_quaternion().inverted()@Vector(axis)
     b.rotation_quaternion=Quaternion(a,math.radians(degrees))
 for side,sign in [('L',1),('R',-1)]:
-    rotate('upperarm01.'+side,(0,1,0),sign*23)
-    rotate('lowerarm01.'+side,(1,0,0),-13 if side=='L' else -25)
-    rotate('wrist.'+side,(0,0,1),-sign*13)
+    rotate('upperarm01.'+side,(0,1,0),sign*37)
+    rotate('lowerarm01.'+side,(1,0,0),8 if side=='L' else -8)
+    rotate('wrist.'+side,(0,0,1),-sign*9)
+    for i in range(2,6):
+        rotate(f'finger{i}-2.{side}',(1,0,0),7+2*i+(3 if side=='L' else 0))
 rotate('spine01',(0,0,1),-4)
-rotate('head',(0,0,1),7)
+rotate('head',(0,0,1),11)
+for side in 'LR': rotate('eye.'+side,(0,0,1),3)
 rotate('neck03',(0,1,0),-2.8)
 bpy.context.view_layer.update()
 def surf(o):
@@ -140,8 +170,8 @@ for j in range(rows+1):
     for i in range(cols):
         ang=2*pi*i/cols
         fold=.0035*sin(3*ang+v*9)+.0022*sin(7*ang-v*13)
-        vs.append(((.076-.018*v+fold)*cos(ang),-.017+(.071-.014*v+fold)*sin(ang),
-                   1.372+.068*v+.013*cos(ang-1)+.006*cos(2*ang+5*v)))
+        vs.append(((.102-.026*v+fold)*cos(ang),-.028+(.105-.033*v+fold)*sin(ang),
+                   1.415+.070*v+.013*cos(ang-1)+.006*cos(2*ang+5*v)))
 for j in range(rows):
     for i in range(cols):fs.append((j*cols+i,j*cols+(i+1)%cols,(j+1)*cols+(i+1)%cols,(j+1)*cols+i))
 ob=surface_object('Gathered neck scarf',vs,fs,scarf);mod=ob.modifiers.new('Cloth thickness','SOLIDIFY');mod.thickness=.002;bind(ob,'neck01')
@@ -150,11 +180,40 @@ for j in range(16):
     v=j/15
     for i in range(9):
         u=i/8-.5
-        vs.append((-.043+.063*v+u*(.064-.011*v),-.087-.045*v+.009*sin(u*9+4*v),1.397-.109*v+.006*cos(5*u+v)))
+        vs.append((-.043+.063*v+u*(.064-.011*v),-.111-.044*v+.009*sin(u*9+4*v),1.452-.112*v+.006*cos(5*u+v)))
 for j in range(15):
     for i in range(8):fs.append((j*9+i,j*9+i+1,(j+1)*9+i+1,(j+1)*9+i))
 ob=surface_object('Tucked scarf tail',vs,fs,scarf);sm=ob.modifiers.new('Folds','SUBSURF');sm.levels=1
 mod=ob.modifiers.new('Cloth thickness','SOLIDIFY');mod.thickness=.002;bind(ob,'spine01')
+
+# Small layered swept locks on the CC0 haircut, not individual fibers.
+hb=surf(haircut)
+charcoal=mat('Hair • dark tapered locks',(.025,.016,.012),.70)
+warm=mat('Hair • warm edge locks',(.038,.024,.017),.69)
+for mm in (charcoal,warm):noise_bump(mm,550,.22,.00044)
+for k in range(16):
+    v=[]; f=[]; xx=-.073+.0090*k
+    for j in range(16):
+        t=j/15
+        sy=-.102+.147*t
+        mid=xx+(.034*math.sin(pi*.65*t))*(1-.32*k/15)
+        width=(.007+(.002 if k%3==0 else 0))*math.sin(pi*(.10+.85*t))**.52
+        for w in range(5):
+            u=w/4-.5
+            hit,n,_,_=hb.ray_cast(Vector((mid+u*width*2,sy,2.1)),Vector((0,0,-1)))
+            if hit is None:
+                v.append(None)
+            else:
+                rise=.0016+.0055*(1-4*u*u)*math.sin(pi*(.12+.78*t))
+                v.append(hit+n*rise)
+    inds={}
+    for j,q in enumerate(v):
+        if q is not None:inds[j]=len(inds)
+    for j in range(15):
+        for w in range(4):
+            ix=(j*5+w,j*5+w+1,(j+1)*5+w+1,(j+1)*5+w)
+            if all(x in inds for x in ix):f.append(tuple(inds[x] for x in ix))
+    if f:bind(surface_object('Swept lock %02d'%k,[p for p in v if p is not None],f,warm if k%4==0 else charcoal),'head')
 
 # Preserve only character objects in the editable source. Scale physical height to 1.74 m.
 rig.scale=(1.055,)*3
