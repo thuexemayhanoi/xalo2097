@@ -1,0 +1,22 @@
+{
+  "ma": "VL-030",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "nguon-co-san/trau-sat-gara/scene.py / BRX; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
+  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
+  "phien_ban": "4.3.2",
+  "material": [
+    "VL-030_ban",
+    "VL-030_vat_lieu"
+  ],
+  "cau_hinh": "gach",
+  "anh": [
+    640,
+    360
+  ],
+  "render_s": 59.231,
+  "tong_s": 59.353,
+  "rss_dinh_mib": 247.6,
+  "oidn": false,
+  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1."
+}
