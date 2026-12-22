@@ -43,7 +43,7 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 
 **Ranh giới hai đầu:** thật tới mức phải soi lỗ chân lông là quá tay. Mắt to, đầu to, da nhựa, màu kẹo là hoạt hình, cũng loại.
 
-Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật, 2.2 là cách làm từng loại, 2.3 là phiếu kiểm trước khi chấm điểm.
+Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật, 2.2 là cách làm từng loại, 2.3 là phiếu kiểm trước khi chấm điểm, 2.4 là luật chống lặp giữa các phim.
 
 - **Stylized Cinematic Sci-Fi 3D (Industrial Semi-Realism)**: 3D điện ảnh khoa học viễn tưởng bán tả thực, lấy chất công nghiệp hoen gỉ và vật liệu có cảm giác thật làm nền; cách điệu có kiểm soát về silhouette, màu, ánh sáng và diễn xuất để có bản sắc riêng, giảm cảm giác máy móc ở nhân vật. Không làm hoạt hình hài hước, low-poly lộ mặt, bề mặt bóng như đồ chơi hoặc mô phỏng phong cách độc quyền của phim khác.
 - **Trâu Sắt:** cam bạc màu, vá thép, hai đèn pha tròn vàng ấm. Ở mọi dạng, cabin 1998 và cặp đèn phải nhận ra được.
@@ -94,6 +94,30 @@ Trả lời 5 câu trước khi chấm dòng "Hợp phong cách chung" ở mục
 5. Đặt cạnh Trâu Sắt trông như cùng một phim?
 
 Loại ngay nếu trông giống đồ chơi, hoạt hình trẻ em hoặc một phim đã có. Tiếng động, nhạc và giọng chỉ xét câu: nghe có hợp thế giới công nghiệp năm 2097 không.
+
+### 2.4. Chống lặp giữa các phim
+
+Áp dụng khi **viết kịch bản, dựng cảnh, render và ghép phim**. Không áp dụng cho vòng V1, không thêm mã mới vào danh sách 640 món.
+
+Dùng chung tài sản giữa các phim là đúng kế hoạch. Cái phải tránh là khán giả xem vài phim liền mà thấy giống nhau. YouTube cho phép nhân vật quay lại nhiều tập nếu mỗi tập có cốt truyện riêng, nhưng có thể tắt kiếm tiền **cả kênh** nếu video rập khuôn, cùng tình huống, cùng kết quả. Nguồn: https://support.google.com/youtube/answer/1311392 (xem ngày 23/12/2026, đọc lại trước khi đăng).
+
+| Dùng lại thoải mái | Không dùng lại |
+|---|---|
+| Mô hình xe, người, đạo cụ | Đoạn phim đã render ở phim khác |
+| Vật liệu, tiếng động | Cùng góc máy với cùng ánh sáng |
+| Nhạc chủ đề nhân vật | Một bài nhạc nền kéo suốt phim |
+| Đoạn mở đầu và kết kênh vài giây | Cùng kiểu mở truyện, cao trào và kết |
+
+**Bốn luật:**
+
+1. **Mỗi phim có cái mới.** Ít nhất một bối cảnh hoặc một cỗ máy chưa xuất hiện ở phim trước, đưa vào cảnh mở đầu và ảnh bìa. Các phim 10, 11, 14, 30, 33, 50, 51, 54, 55 không có món `MAY` hoặc `CANH` mới trong Excel: phải xếp lại bối cảnh cũ, đổi giờ trong ngày, thời tiết, ánh sáng và góc máy cho khác hẳn.
+2. **Không chép cảnh đã render** từ phim này sang phim khác. Ngoại lệ duy nhất: hồi tưởng, tối đa 5 giây mỗi lần, và phải xử lý hình để người xem biết là hồi tưởng.
+3. **Hai phim liền số phải khác nhau** ở cả ba điểm: nơi chốn, màu sắc hoặc ánh sáng chủ đạo, kiểu kết.
+4. **Trâu Sắt thay đổi theo hành trình.** Dùng đúng dạng ghi ở cột **Phim dùng**. Vết xước, vá thép và bẩn tích dần qua các phim. Cabin 1998 và cặp đèn luôn giữ nguyên. Không tự vẽ thêm dạng mới.
+
+**Kịch bản dễ lặp nhất.** Không để phim nào cũng đi theo khuôn "gặp nguy, nâng cấp xe, thoát". Trước khi dựng, ghi một dòng cho mỗi mục rồi so với hai phim trước: nhân vật muốn gì, trở ngại là gì, giải quyết bằng cách nào, kết ra sao. Trùng từ hai mục trở lên thì dừng, đề xuất cách sửa và hỏi chủ dự án, không tự đổi cốt truyện.
+
+**Trước khi xuất phim:** xem ảnh đầu, giữa, cuối và ảnh bìa đặt cạnh hai phim trước. Nhìn lướt mà tưởng cùng một phim thì chưa đạt.
 
 ## 3. Thư mục
 
