@@ -86,3 +86,6 @@
 
 - Đợt 1/7 · V1 · lô 23: SFX-117, SFX-118, SFX-122, SFX-154, SFX-155, SFX-208, SFX-212 đã QA. Lũy kế 128/698 Đạt; 0 lỗi; 570 chưa Đạt.
 - Kế tiếp: NHAC-001, 002, 009, 014, 015, 034, 035, 038, 039; 035 phụ thuộc 001. Chưa viết kịch bản tới khi kho đạt đủ 698.
+
+- Đợt 1/7 · V1 · lô 24: NHAC-001, NHAC-002, NHAC-009, NHAC-014, NHAC-015, NHAC-034, NHAC-038, NHAC-039 đã QA. Lũy kế 136/698 Đạt; 0 lỗi; 562 chưa Đạt.
+- Kế tiếp: NHAC-035, sau đó GIONG-001. Chưa viết kịch bản tới khi kho đạt đủ 698.

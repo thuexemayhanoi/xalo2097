@@ -1,0 +1,25 @@
+{
+  "ma": "NHAC-015",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nhạc tổng hợp nguyên bản từ cong-cu/v2/nhac_phim01.py và bản phối của dự án; rút gọn hoặc triển khai bằng script trong thư mục.",
+  "giay_phep": "Âm thanh nguyên bản tự tổng hợp thuộc dự án.",
+  "qa": "Mở ảnh phổ 640×360; đối chiếu cấu hình nhịp và mô-típ; đo và giải mã WAV PCM24 48 kHz, thời lượng và âm đỉnh.",
+  "loi_con_lai": [
+    "V1 không dùng để xuất phim. Phối dài theo yêu cầu dành cho V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "NHAC-015-v1.wav",
+      "thoi_luong_giay": 27.0,
+      "kenh": 1,
+      "dinh_dbfs": -4.945,
+      "rms_dbfs": -17.177,
+      "chenh_moi_noi": 1e-06,
+      "sha256": "8e630a62106608286f59b32480110028d6393005b58f4e1d205311d80ba64189",
+      "bytes": 3888102
+    }
+  ]
+}
