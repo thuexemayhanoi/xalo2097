@@ -26,11 +26,22 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 
 ## 2. Phong cách chung
 
-- 3D điện ảnh tả thực, chất công nghiệp hoen gỉ. Không hoạt hình, không low-poly, không bóng như đồ chơi.
+- **Stylized Cinematic Sci-Fi 3D (Industrial Semi-Realism)**: 3D điện ảnh khoa học viễn tưởng bán tả thực, lấy chất công nghiệp hoen gỉ và vật liệu có cảm giác thật làm nền; cách điệu có kiểm soát về silhouette, màu, ánh sáng và diễn xuất để có bản sắc riêng, giảm cảm giác máy móc ở nhân vật. Không làm hoạt hình hài hước, low-poly lộ mặt, bề mặt bóng như đồ chơi hoặc mô phỏng phong cách độc quyền của phim khác.
 - **Trâu Sắt:** cam bạc màu, vá thép, hai đèn pha tròn vàng ấm. Ở mọi dạng, cabin 1998 và cặp đèn phải nhận ra được.
 - **Máy của Điều Phối:** trắng, nhẵn, ánh xanh lạnh, không có chỗ cho người.
 - **Màu theo mùa:** 1 xám thép và cam; 2 trắng xanh và đèn vàng; 3 đỏ gạch và vàng cháy; 4 xanh rêu và gỉ sắt; 5 đen sâu và ánh bạc.
 - Vết gỉ, bẩn, xước phải có lý do: nước chảy xuống, tay chạm nhiều, chỗ cọ sát.
+
+### 2.1. Chỉ đạo mỹ thuật và đạo diễn hình ảnh cho 55 phim
+
+- **Art direction:** thế giới tương lai hậu tận thế Thành Phố Số 9 (2097), xe cơ giới, robot, kiến trúc công nghiệp và công nghệ hư cấu có chức năng, kết cấu hợp lý, quy mô hoành tráng. Hình khối dễ nhận ra trên màn hình nhỏ, bố cục có một chủ thể rõ, dùng tương phản nóng/lạnh và lớp tiền–trung–hậu cảnh. Giữ nguyên nhận diện Trâu Sắt, Máy của Điều Phối, bảng màu theo mùa và toàn bộ quy tắc thế giới ở mục 1–2.
+- **Nhân vật người:** tỷ lệ bán chân thực, nét mặt nguyên bản, biểu cảm mắt, chớp mắt, đầu và vai tự nhiên, chuyển trọng tâm, phản ứng hành động có nguyên nhân; tránh mặt đơ, chuyển động trượt chân, biểu cảm quá đà hoặc nhái người thật. Robot có chuyển động cơ khí riêng; nhất quán thiết kế nhân vật giữa các tập và góc máy.
+- **Vật liệu:** PBR có kiểm soát (thép, sơn, gỉ, kính, cao su, bụi, bê tông); mảng màu và chi tiết lớn rõ trước, texture xước/bẩn hợp lý theo sử dụng, không phủ nhiễu lên toàn bộ cảnh. Duy trì silhouette và tỷ lệ đã duyệt; không đổi nhân vật, kiểu xe hoặc cốt truyện chỉ để bổ sung hiệu ứng.
+- **Ánh sáng điện ảnh:** key/fill/rim có động cơ, bóng tiếp xúc, chiếu sáng từ nguồn trong cảnh, sương và volumetric nhẹ khi cần, ánh đèn công nghiệp xanh lạnh đối lập vàng cam, bloom vừa đủ, tone mapping giữ chi tiết vùng tối/sáng. Hạn chế nhấp nháy và khói che hành động.
+- **Camera và dựng:** toàn cảnh định vị, trung cảnh hành động, cận cảnh phản ứng, góc thấp tôn quy mô xe/robot, dolly/tracking/orbit mượt. Chuyển cảnh theo diễn tiến câu chuyện; không rung máy hoặc lạm dụng slow motion, flare, zoom. Chữ trong cảnh và phụ đề tiếng Việt đọc được trên điện thoại. Âm thanh động cơ, kim loại, không gian và nhạc đồng bộ hành động; không lấn lời thoại.
+- **CPU-first:** tiếp tục Blender/Cycles CPU theo mục 9; dùng instancing, LOD, kitbash bằng tài sản tự dựng/CC0, texture atlas, cache và render shot có checkpoint. Đo thời gian mỗi khung, RAM đỉnh, chất lượng thật; không thêm API trả phí hoặc yêu cầu GPU. Tối ưu nghệ thuật bằng ánh sáng, bố cục và chuyển động trước khi tăng số polygon hay mẫu render.
+- **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥70 chỉ là bản thô; V2 ≥85 đủ chất lượng phim; V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
+- **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 640 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
 
 ## 3. Thư mục
 
