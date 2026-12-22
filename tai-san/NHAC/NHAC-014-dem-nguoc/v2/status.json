@@ -1,0 +1,164 @@
+{
+  "ma": "NHAC-014",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Giai điệu, nhịp, nhạc cụ tổng hợp và phối khí mới của Xá Lộ 2097.",
+  "giay_phep": "Bản nhạc nguyên bản của dự án, không dùng sample ngoài.",
+  "dinh_dang": "WAV PCM24 48 kHz stereo",
+  "nhip_bpm": 92,
+  "diem_cat_giay": [
+    30.0,
+    60.0,
+    90.0,
+    120.0,
+    150.0
+  ],
+  "so_stem": 3,
+  "file": [
+    {
+      "tep": "NHAC-014-nhip-01.wav",
+      "offset_giay": 0,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nhip-02.wav",
+      "offset_giay": 30,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nhip-03.wav",
+      "offset_giay": 60,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nhip-04.wav",
+      "offset_giay": 90,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nhip-05.wav",
+      "offset_giay": 120,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nhip-06.wav",
+      "offset_giay": 150,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-01.wav",
+      "offset_giay": 0,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-02.wav",
+      "offset_giay": 30,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-03.wav",
+      "offset_giay": 60,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-04.wav",
+      "offset_giay": 90,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-05.wav",
+      "offset_giay": 120,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-nen-06.wav",
+      "offset_giay": 150,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-01.wav",
+      "offset_giay": 0,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-02.wav",
+      "offset_giay": 30,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-03.wav",
+      "offset_giay": 60,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-04.wav",
+      "offset_giay": 90,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-05.wav",
+      "offset_giay": 120,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-chu_de-06.wav",
+      "offset_giay": 150,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-01.wav",
+      "offset_giay": 0,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-02.wav",
+      "offset_giay": 30,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-03.wav",
+      "offset_giay": 60,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-04.wav",
+      "offset_giay": 90,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-05.wav",
+      "offset_giay": 120,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    },
+    {
+      "tep": "NHAC-014-mix-06.wav",
+      "offset_giay": 150,
+      "thoi_luong": 30,
+      "bytes": 8640044
+    }
+  ],
+  "note_gioi_han": "Đủ 180 giây, mỗi stem và mix chia đúng biên PCM ở mốc 30 giây; ghép theo offset. WAV liền không đưa vào Git do vượt 50 MB."
+}

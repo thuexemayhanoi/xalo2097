@@ -1,0 +1,39 @@
+{
+  "ma": "NHAC-034",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Giai điệu, nhịp, nhạc cụ tổng hợp và phối khí mới của Xá Lộ 2097.",
+  "giay_phep": "Bản nhạc nguyên bản của dự án, không dùng sample ngoài.",
+  "dinh_dang": "WAV PCM24 48 kHz stereo",
+  "nhip_bpm": 62,
+  "diem_cat_giay": [
+    3.0
+  ],
+  "so_stem": 3,
+  "file": [
+    {
+      "tep": "NHAC-034-nhip.wav",
+      "peak_dbfs": -11.225,
+      "thoi_luong": 6,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-nen.wav",
+      "peak_dbfs": -7.191,
+      "thoi_luong": 6,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-chu_de.wav",
+      "peak_dbfs": -8.448,
+      "thoi_luong": 6,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-mix.wav",
+      "peak_dbfs": -4.1,
+      "thoi_luong": 6,
+      "bytes": 1728044
+    }
+  ]
+}
