@@ -1,0 +1,26 @@
+{
+  "ma": "SV-002",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình sinh vật ăn cỏ hư cấu của dự án: mesh xương sống, thân, bốn chân, đầu và vật liệu tự tạo, không dùng mẫu ngoài.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Hai khủng long ăn cỏ hư cấu ở cùng tỷ lệ; mẹ dài 18 m, con non cao khoảng 1 m.",
+  "loi_con_lai": [
+    "Có rig và thử pose nhẹ; chưa làm chu kỳ đi tự nhiên hoặc clip V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.15,
+    "ram_dinh_mib": 256.7,
+    "blender": "4.3.2",
+    "code": "SV-002",
+    "objects": 78,
+    "height_m": 6.443,
+    "longueur_m": 18.0,
+    "con_non_m": 1.0,
+    "so_rig": 2,
+    "tam_giac": 27096
+  }
+}

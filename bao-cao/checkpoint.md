@@ -104,3 +104,6 @@
 
 - Đợt 2/7 · V1 · lô 29: MAY-004, MAY-018, MAY-021, MAY-022, MAY-024, MAY-048, MAY-054, MAY-078, đã QA 40. Lũy kế 163/698 Đạt, 0 lỗi, 535 chưa Đạt.
 - Kế tiếp: SV-002 (cặp khủng long ăn cỏ), sau đó CANH-002, 006, 013. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 30: SV-002, đã QA 40. Lũy kế 164/698 Đạt, 0 lỗi, 534 chưa Đạt.
+- Kế tiếp: CANH-002, CANH-006, CANH-013. Chưa viết kịch bản đến khi đủ 698 món.
