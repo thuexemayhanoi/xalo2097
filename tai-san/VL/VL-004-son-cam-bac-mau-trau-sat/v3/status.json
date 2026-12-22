@@ -1,0 +1,50 @@
+{
+  "ma": "VL-004",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "ten": "Sơn cam bạc màu Trâu Sắt",
+  "mo_ta": "Sơn cam bạc màu: mảng bạc phấn, mép tróc hở lớp lót, gỉ có nguyên nhân và vết cọ theo chiều làm việc.",
+  "nguon": "nguon-co-san/trau-sat-gara/scene.py / PAINT; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
+  "giay_phep": "Mạng shader, mẫu cảnh và ảnh cái này tự dựng cho chủ dự án, không thư viện ảnh ngoài.",
+  "nguon_v2": "tai-san/VL/VL-004-son-cam-bac-mau-trau-sat/v2/VL-004.blend",
+  "sha256_nguon_v2": "be74c6b11182792edca98193946abfd546a8d8f10a57d16076150cd19f7a3ddd",
+  "phien_ban": "4.3.2",
+  "cam_m": 0.2,
+  "macro_png": "macro_20cm.png",
+  "preview_png": "preview.png",
+  "render_px": [
+    640,
+    360
+  ],
+  "render_s": 29.474,
+  "tong_s": 29.767,
+  "ram_dinh_mib": 482.8,
+  "cycles_cpu": true,
+  "oidn": true,
+  "bo_tham_so": {
+    "VL-004_vat_lieu": [
+      "V3_Oxi_hoa",
+      "V3_Do_sau_vet_xuoc",
+      "V3_Mep_troc"
+    ],
+    "VL-004_ban": [
+      "V3_Oxi_hoa",
+      "V3_Do_sau_vet_xuoc",
+      "V3_Mep_troc"
+    ]
+  },
+  "doi_tuong_goc_giu_nguyen": 7,
+  "revision": "Lộ thép xước theo lớp: ba lượt chỉnh",
+  "doi_chieu_ky_thuat": {
+    "png_kich_thuoc": {
+      "macro_20cm.png": [
+        640,
+        360
+      ],
+      "preview.png": [
+        640,
+        360
+      ]
+    }
+  }
+}
