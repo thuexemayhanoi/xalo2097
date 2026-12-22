@@ -89,3 +89,6 @@
 
 - Đợt 1/7 · V1 · lô 24: NHAC-001, NHAC-002, NHAC-009, NHAC-014, NHAC-015, NHAC-034, NHAC-038, NHAC-039 đã QA. Lũy kế 136/698 Đạt; 0 lỗi; 562 chưa Đạt.
 - Kế tiếp: NHAC-035, sau đó GIONG-001. Chưa viết kịch bản tới khi kho đạt đủ 698.
+
+- Đợt 1/7 · V1 · lô 25: NHAC-035 đã QA. Lũy kế 137/698 Đạt; 0 lỗi; 561 chưa Đạt.
+- Kế tiếp: GIONG-001; sau đó đợt 2 khi đợt 1 hoàn tất. Chưa viết kịch bản tới khi kho đạt đủ 698.
