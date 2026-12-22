@@ -1,0 +1,61 @@
+{
+  "id": "BC020",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "MINH HỌA SÓNG ĐỘC · không phải mô hình dự báo",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "rogue-sea",
+    "seed": 71112,
+    "background": "#475662",
+    "colors": [
+      "#1d3546",
+      "#405a69",
+      "#d1e2ea",
+      "#81949d"
+    ],
+    "fogNear": 5,
+    "fogFar": 56,
+    "cameras": [
+      [
+        [
+          11,
+          5.8,
+          16
+        ],
+        [
+          0,
+          2,
+          -2
+        ]
+      ],
+      [
+        [
+          -6,
+          2.8,
+          12
+        ],
+        [
+          0,
+          2.0,
+          -3
+        ]
+      ],
+      [
+        [
+          1,
+          16.0,
+          9
+        ],
+        [
+          0.1,
+          1,
+          -2
+        ]
+      ]
+    ]
+  }
+}

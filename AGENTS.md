@@ -6,8 +6,8 @@ Tài liệu này dành cho agent (Codex, Claude Code hoặc tương đương). N
 
 Chủ dự án chỉ cần dán một trong các câu sau:
 
-- `Đọc AGENTS.md, làm đợt 1, cấp V1.`
-- `Tiếp tục từ chỗ đang dở.`
+- `Đọc AGENTS.md. Làm V1 cho đủ 640 món, hết 7 đợt, lấy đồ có sẵn trước, không dừng giữa chừng.`
+- `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 640 món.`
 - `Nâng các món của phim số 1 lên V2.`
 - `Báo cáo tiến độ, không dựng gì.`
 
@@ -20,7 +20,7 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 3. **Nguyên bản.** Không sao chép robot, xe, nhân vật, nhạc hay cốt truyện có sẵn. Không logo, không nhãn hiệu thật, không nhái giọng hay mặt người thật.
 4. **Thế giới hư cấu.** Bối cảnh là Thành Phố Số 9, năm 2097. Không dùng địa danh Việt Nam, Hà Nội hay nơi có thật. Chữ trong cảnh viết tiếng Việt.
 5. **Không ma, không zombie, không máu me.**
-6. **Không ghi đè việc cũ.** Kho `xalo2097` chỉ dành cho kênh này, làm ngay ở thư mục gốc. Không đưa file sang kho của kênh khác.
+6. **Không ghi đè việc cũ.** Kho `xalo2097` chỉ dành cho kênh này, làm ngay ở thư mục gốc. Không đưa file sang kho của kênh khác. Được chép mã và mô hình từ các kho khác của chủ dự án về `nguon-co-san/`, không sửa kho gốc.
 7. **Không báo Đạt khi chưa xem.** Phải mở ảnh, nghe file hoặc đo bằng công cụ rồi mới chấm điểm.
 8. **Không đưa mật khẩu, token, khóa API** vào file, log hay commit.
 
@@ -59,7 +59,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 - **Ánh sáng điện ảnh:** key/fill/rim có động cơ, bóng tiếp xúc, chiếu sáng từ nguồn trong cảnh, sương và volumetric nhẹ khi cần, ánh đèn công nghiệp xanh lạnh đối lập vàng cam, bloom vừa đủ, tone mapping giữ chi tiết vùng tối/sáng. Hạn chế nhấp nháy và khói che hành động.
 - **Camera và dựng:** toàn cảnh định vị, trung cảnh hành động, cận cảnh phản ứng, góc thấp tôn quy mô xe/robot, dolly/tracking/orbit mượt. Chuyển cảnh theo diễn tiến câu chuyện; không rung máy hoặc lạm dụng slow motion, flare, zoom. Chữ trong cảnh và phụ đề tiếng Việt đọc được trên điện thoại. Âm thanh động cơ, kim loại, không gian và nhạc đồng bộ hành động; không lấn lời thoại.
 - **CPU-first:** tiếp tục Blender/Cycles CPU theo mục 9; dùng instancing, LOD, kitbash bằng tài sản tự dựng/CC0, texture atlas, cache và render shot có checkpoint. Đo thời gian mỗi khung, RAM đỉnh, chất lượng thật; không thêm API trả phí hoặc yêu cầu GPU. Tối ưu nghệ thuật bằng ánh sáng, bố cục và chuyển động trước khi tăng số polygon hay mẫu render.
-- **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥70 chỉ là bản thô; V2 ≥85 đủ chất lượng phim; V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
+- **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥40 chỉ là bản thô (chủ dự án chốt ngày 22/12/2026 cho vòng nhanh); V2 ≥85 đủ chất lượng phim; V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
 - **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 640 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
 
 ### 2.2. Áp dụng cho từng loại
@@ -101,6 +101,8 @@ Loại ngay nếu trông giống đồ chơi, hoạt hình trẻ em hoặc một
 xalo2097/
   AGENTS.md
   Kho-tai-san-55-phim.xlsx      # danh sách gốc, chỉ agent điều phối được sửa
+  nguon-co-san/                 # đồ lấy từ các repo khác: mô hình, âm thanh, giọng. Đọc README.md trong đó
+    bang-dung-lai.csv           # mã nào lấy được từ đâu
   cong-cu/                      # script dùng chung: render xem thử, đo, ghép ảnh
   tai-san/
     MAY/ CANH/ NGUOI/ DAOCU/ VL/ KX/ SFX/ NHAC/ GIONG/
@@ -139,7 +141,7 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 
 | Cấp | Mục đích | Điểm QA tối thiểu |
 |---|---|---|
-| V1 | Bản thô, đúng dáng và tỷ lệ, để dựng thử phim | 70 |
+| V1 | Bản thô, đúng dáng và tỷ lệ, để dựng thử phim | 40 |
 | V2 | Dùng trong phim đăng YouTube | 85 |
 | V3 | Cận cảnh, chỉ cho món cột V3 không ghi `Không cần` | 92 |
 
@@ -148,22 +150,39 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 - Nâng cấp bằng cách sửa script cũ. Giữ nguyên mã, tên object, gốc tọa độ và tỷ lệ để cảnh đã dựng không bị vỡ.
 - Trước khi nâng cấp, commit bản đang đạt để có thể quay lại.
 
+### 4.1. Vòng nhanh V1: đủ 640 món trước, đẹp sau
+
+Mục tiêu là **có đủ món**, chưa phải đẹp. Món nào đạt đủ 4 điều kiện thì ghi `Đạt`, điểm QA 40, rồi làm món kế tiếp ngay:
+
+1. Nhìn hoặc nghe là nhận ra đúng món, dù còn thô.
+2. Kích thước thật theo mét, đáy chạm đất, mặt trước về -Y. Âm thanh thì đúng loại, không vỡ tiếng.
+3. File mở được, có bản xem thử và `status.json`.
+4. Có nguồn và giấy phép, không logo, không địa danh thật.
+
+Cách làm cho nhanh:
+
+- **Lấy trước, dựng sau:** tra `nguon-co-san/bang-dung-lai.csv` và cột Ghi chú của Excel. Có nguồn thì chép về, sửa rồi giao. Không có mới dựng mới.
+- **Một khuôn, nhiều món:** viết khuôn chung trong `cong-cu/khuon/` cho từng nhóm (xe tải, robot, nhà, thùng hàng, dụng cụ, tiếng động cơ). Script của mỗi món chỉ gọi khuôn với tham số riêng.
+- Mỗi món sửa tối đa 1 lần. Vẫn không đạt thì ghi `Lỗi`, bỏ qua, quay lại khi đã hết 640 món.
+- Chưa cần: vết gỉ tinh, biểu cảm mặt, biến thể, cận cảnh. Ghi vào `loi_con_lai` để vòng V2 làm.
+- Hai món khác mã phải khác nhau rõ ràng. Không chép một file ra nhiều mã cho đủ số.
+
 ## 5. Thứ tự làm
 
-1. Làm theo cột **Đợt**, từ 1 đến 7. Xong V1 của đợt 1 thì dừng để duyệt.
+1. Vòng V1: làm theo cột **Đợt**, từ 1 đến 7, đi hết 640 món, không dừng chờ duyệt giữa các đợt.
 2. Trong một đợt, làm theo thứ tự: `VL` → `MAY` → `CANH` → `NGUOI` → `DAOCU` → `KX` → `SFX` → `NHAC` → `GIONG`.
 3. Món có cột **Phụ thuộc** chỉ bắt đầu khi món kia đã Đạt cùng cấp. `MAY-001` (Trâu Sắt dạng gốc) làm trước mọi dạng Trâu Sắt khác.
-4. Sau khi duyệt V1 đợt 1, nâng đúng các món của **phim số 1** lên V2 rồi làm phim đó trước. Không nâng cả 640 món cùng lúc.
+4. Đủ V1 cả 640 món thì dừng, gửi chủ dự án duyệt. Sau đó nâng đúng các món của **phim số 1** lên V2 rồi làm phim đó trước. Không nâng cả 640 món cùng lúc.
 
 ## 6. Vòng lặp cho một món
 
 1. Đọc dòng của món trong Excel: yêu cầu, phim dùng, phụ thuộc, thư mục giao.
 2. Kiểm tra `status.json`. Đã Đạt ở cấp đang làm thì bỏ qua.
-3. Tìm món cùng nhóm đã đạt để dùng lại bộ phận và vật liệu.
+3. Tra `nguon-co-san/bang-dung-lai.csv`, rồi tìm món cùng nhóm đã đạt để dùng lại bộ phận và vật liệu.
 4. Viết script có seed, dựng món, lưu file.
 5. Tạo bản xem thử: ảnh 640×360, nền xám trung tính, cùng một bộ đèn cho mọi món. Âm thanh thì xuất WAV và ảnh phổ.
-6. Tự mở bản xem thử và chấm theo mục 8. Dưới ngưỡng thì sửa, tối đa 3 lần.
-7. Sau 3 lần vẫn không đạt: ghi `Lỗi`, nêu lý do, chuyển sang món khác. Không làm kẹt cả đợt.
+6. Tự mở bản xem thử và chấm theo mục 8. Dưới ngưỡng thì sửa, tối đa 3 lần (vòng V1: 1 lần, chấm theo mục 4.1).
+7. Hết số lần sửa vẫn không đạt: ghi `Lỗi`, nêu lý do, chuyển sang món khác. Không làm kẹt cả đợt.
 8. Ghi `status.json`.
 
 ## 7. Chạy hàng loạt
@@ -187,6 +206,7 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 | Kỹ thuật: gốc tọa độ, tên, giới hạn, không lỗi lưới | 15 | 10 (không vỡ tiếng, vòng lặp liền) |
 | Đủ file giao, nguồn, giấy phép | 10 | 10 |
 
+- Bảng trên dùng cho V2 và V3. Vòng nhanh V1 chấm theo 4 điều kiện ở mục 4.1.
 - Người dựng không tự chấm V2 và V3. Dùng agent khác, chỉ nhìn sản phẩm và yêu cầu.
 - Bị loại ngay, bất kể điểm: thiếu giấy phép, giống tác phẩm có sẵn, có logo thật, có địa danh thật, file không mở được.
 
@@ -223,6 +243,8 @@ Sau mỗi đợt, gửi chủ dự án đúng 3 thứ:
 1. Một ảnh tổng hợp, mỗi ô có mã và tên món, chữ đủ to để xem trên điện thoại. Âm thanh thì gửi một file nghe thử nối các món.
 2. Ba dòng: số món đạt, số món lỗi, món cần quyết định.
 3. Một câu hỏi: duyệt để làm tiếp hay sửa món nào.
+
+Trong vòng V1, gửi báo cáo từng đợt rồi làm tiếp ngay, không chờ trả lời. Phiên sắp hết thì ghi `checkpoint.md`, commit, và nhắc chủ dự án dán câu `Tiếp tục V1 từ chỗ đang dở cho tới khi đủ 640 món.`
 
 **Phải dừng và hỏi khi:** tốn tiền, dùng giấy phép khác CC0, đổi thiết kế Trâu Sắt hoặc vai chính sau khi đã duyệt, xóa món đã đạt, đăng bất cứ thứ gì lên YouTube.
 

@@ -1,0 +1,4 @@
+{ "name": "chuyen-three-sang-glb", "private": true, "type": "module",
+  "description": "Chuyển mô hình three.js trong nguon-co-san/ thành GLB để Blender nhập",
+  "scripts": { "all": "node chuyen.mjs" },
+  "dependencies": { "three": "0.187.0", "@napi-rs/canvas": "0.1.80" } }

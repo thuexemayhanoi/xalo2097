@@ -1,0 +1,20 @@
+{
+  "id": "XP002",
+  "type": "effect",
+  "builder": "temperate-rock-reef",
+  "title": "Rạn đá ven bờ ôn đới",
+  "label": "CGI nháp bổ sung · chưa QA",
+  "status": "DRAFT",
+  "pilot_usage": [
+    "BD-L051"
+  ],
+  "related_bible_ids": [
+    "BC001",
+    "BC002"
+  ],
+  "references": [
+    "https://www.montereybayaquarium.org/animals-the-ocean/habitats/kelp-forest",
+    "https://oceanservice.noaa.gov/facts/kelp.html"
+  ],
+  "limits": "Bản độc lập với BC001 rạn san hô: đá gờ, cát mỏng và cụm tảo vùng ôn đới. Không gán thành tọa độ thật hoặc diễn cảnh săn mồi."
+}

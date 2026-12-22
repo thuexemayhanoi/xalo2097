@@ -1,0 +1,15 @@
+{
+  "id": "NG001",
+  "type": "human",
+  "builder": "human-draft",
+  "label": "CGI tái hiện ẩn danh · Thợ lặn",
+  "length_m": 1.8,
+  "measure_axis": "y",
+  "compiled_preview_only": true,
+  "evidence": "interpretive-silhouette",
+  "draft_state": "unreviewed",
+  "actions": [
+    "idle",
+    "swim"
+  ]
+}

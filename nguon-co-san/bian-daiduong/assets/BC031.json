@@ -1,0 +1,61 @@
+{
+  "id": "BC031",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "TRUYỀN THUYẾT · cảnh biển, không thay tàu bằng đạo cụ giả",
+  "classification": "TRUYỀN THUYẾT",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "sailing-era",
+    "seed": 72179,
+    "background": "#5b7480",
+    "colors": [
+      "#2f4d64",
+      "#6a8090",
+      "#bed3da",
+      "#5d6d75"
+    ],
+    "fogNear": 5,
+    "fogFar": 55,
+    "cameras": [
+      [
+        [
+          13,
+          5.1,
+          20
+        ],
+        [
+          0,
+          1.5,
+          -12
+        ]
+      ],
+      [
+        [
+          2.6,
+          2.1,
+          14
+        ],
+        [
+          -3,
+          1,
+          -16
+        ]
+      ],
+      [
+        [
+          1,
+          13,
+          17
+        ],
+        [
+          0,
+          0.3,
+          -10
+        ]
+      ]
+    ]
+  }
+}

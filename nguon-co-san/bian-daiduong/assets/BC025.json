@@ -1,0 +1,61 @@
+{
+  "id": "BC025",
+  "type": "set",
+  "builder": "set-draft",
+  "label": "NÚI NGẦM · địa hình minh họa, không phải bản đồ",
+  "classification": "CGI MINH HỌA",
+  "version": "draft-qa-b4-r3",
+  "visualReview": "NOT_PASSED",
+  "compiled_preview_only": true,
+  "scene": {
+    "profile": "seamount",
+    "seed": 71597,
+    "background": "#27546c",
+    "colors": [
+      "#385967",
+      "#5d7072",
+      "#708078",
+      "#405b64"
+    ],
+    "fogNear": 3,
+    "fogFar": 47,
+    "cameras": [
+      [
+        [
+          13,
+          7.5,
+          18
+        ],
+        [
+          0,
+          3.2,
+          -4
+        ]
+      ],
+      [
+        [
+          3,
+          3.1,
+          14
+        ],
+        [
+          0,
+          4.2,
+          -5
+        ]
+      ],
+      [
+        [
+          7,
+          19.5,
+          10
+        ],
+        [
+          0.5,
+          2.2,
+          -5
+        ]
+      ]
+    ]
+  }
+}
