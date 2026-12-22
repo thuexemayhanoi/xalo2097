@@ -1,0 +1,1131 @@
+{
+  "tong": 134,
+  "co_ban_nang": 131,
+  "chung_nhan_V2": 0,
+  "so_wav_dung_dinh_dang": 305,
+  "loi_ky_thuat": [],
+  "nhom": {
+    "CANH": {
+      "Chờ QA độc lập": 2,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 1,
+      "Chưa kết xuất": 0
+    },
+    "DAOCU": {
+      "Chờ QA độc lập": 44,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    },
+    "GIONG": {
+      "Chờ QA độc lập": 1,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    },
+    "KX": {
+      "Chờ QA độc lập": 4,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    },
+    "MAY": {
+      "Chờ QA độc lập": 1,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 1,
+      "Chưa kết xuất": 0
+    },
+    "NGUOI": {
+      "Chờ QA độc lập": 3,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    },
+    "NHAC": {
+      "Chờ QA độc lập": 8,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 1,
+      "Chưa kết xuất": 0
+    },
+    "SFX": {
+      "Chờ QA độc lập": 45,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    },
+    "VL": {
+      "Chờ QA độc lập": 23,
+      "Cần tối ưu": 0,
+      "Chờ điều kiện": 0,
+      "Chưa kết xuất": 0
+    }
+  },
+  "danh_muc": {
+    "MAY-001": {
+      "loai": "MAY",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt dạng gốc, xe tải đời 1998",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "MAY-002": {
+      "loai": "MAY",
+      "trang_thai": "Chờ điều kiện",
+      "phu_thuoc": "MAY-001",
+      "ten": "Trâu Sắt giáp đợt 1"
+    },
+    "CANH-001": {
+      "loai": "CANH",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Gara ngoại ô",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/CANH/CANH-001-gara-ngoai-o/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "CANH-004": {
+      "loai": "CANH",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đường phố và toàn cảnh Thành Phố Số 9",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/CANH/CANH-004-duong-pho-va-toan-canh-thanh-pho-so-9/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "CANH-009": {
+      "loai": "CANH",
+      "trang_thai": "Chờ điều kiện",
+      "phu_thuoc": "MAY-001",
+      "ten": "Nội thất cabin Trâu Sắt"
+    },
+    "NGUOI-001": {
+      "loai": "NGUOI",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Khải, thợ máy 35 tuổi",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NGUOI/NGUOI-001-khai-tho-may-35-tuoi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NGUOI-021": {
+      "loai": "NGUOI",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Dân thành phố nam",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NGUOI/NGUOI-021-dan-thanh-pho-nam/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NGUOI-022": {
+      "loai": "NGUOI",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Dân thành phố nữ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NGUOI/NGUOI-022-dan-thanh-pho-nu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-001": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bộ cờ lê",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-001-bo-co-le/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-002": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mỏ lết lớn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-002-mo-let-lon/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-003": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Kích thủy lực",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-003-kich-thuy-luc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-004": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Máy hàn hồ quang",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-004-may-han-ho-quang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-005": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mặt nạ hàn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-005-mat-na-han/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-006": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Máy cắt plasma",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-006-may-cat-plasma/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-007": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Máy mài góc",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-007-may-mai-goc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-008": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Búa tạ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-008-bua-ta/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-009": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bộ tua vít",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-009-bo-tua-vit/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-010": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bàn nguội",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-010-ban-nguoi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-011": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Ê-tô",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-011-e-to/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-012": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Xe đẩy đồ nghề",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-012-xe-day-do-nghe/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-013": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cẩu động cơ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-013-cau-dong-co/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-014": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Máy nén khí",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-014-may-nen-khi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-015": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Súng siết ốc",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-015-sung-siet-oc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-016": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đèn soi xưởng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-016-den-soi-xuong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-017": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cuộn dây điện",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-017-cuon-day-dien/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-018": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Xích kéo",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-018-xich-keo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-019": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Pa lăng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-019-pa-lang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-020": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thùng dầu nhớt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-020-thung-dau-nhot/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-021": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Phễu rót dầu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-021-pheu-rot-dau/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-022": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Găng tay da",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-022-gang-tay-da/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-023": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thước cuộn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-023-thuoc-cuon/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-024": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bàn vẽ bản thiết kế",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-024-ban-ve-ban-thiet-ke/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-025": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đồng hồ đếm ngược treo tường",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-025-dong-ho-dem-nguoc-treo-tuong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-026": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tấm thép giáp",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-026-tam-thep-giap/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-027": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Lốp xe tải",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-027-lop-xe-tai/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-030": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Ắc quy",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-030-ac-quy/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-031": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bình dầu phụ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-031-binh-dau-phu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-033": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Động cơ diesel tháo rời",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-033-dong-co-diesel-thao-roi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-034": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Hộp số",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-034-hop-so/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-035": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trục bánh xe",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-035-truc-banh-xe/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-036": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cản trước dạng cày",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-036-can-truoc-dang-cay/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-037": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Lưới thép cửa kính",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-037-luoi-thep-cua-kinh/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-038": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đèn pha tròn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-038-den-pha-tron/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-041": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Ống xả đứng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-041-ong-xa-dung/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-043": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Móc kéo",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-043-moc-keo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-044": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cụm đồng hồ cũ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-044-cum-dong-ho-cu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-045": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Vô lăng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-045-vo-lang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-046": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cần số",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-046-can-so/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-047": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Ghế lái rách",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-047-ghe-lai-rach/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-048": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Hộp đen Trâu Sắt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-048-hop-den-trau-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-052": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Can xăng 20 lít",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-052-can-xang-20-lit/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "DAOCU-122": {
+      "loai": "DAOCU",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Khung ảnh gia đình",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/DAOCU/DAOCU-122-khung-anh-gia-dinh/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-001": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thép mới cán",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-001-thep-moi-can/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-002": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thép gỉ nhẹ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-002-thep-gi-nhe/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-004": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Sơn cam bạc màu Trâu Sắt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-004-son-cam-bac-mau-trau-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-010": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Crom cũ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-010-crom-cu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-011": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mối hàn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-011-moi-han/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-012": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Lưới thép",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-012-luoi-thep/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-013": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tôn sóng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-013-ton-song/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-017": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cao su lốp mới",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-017-cao-su-lop-moi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-019": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nhựa đen nhám",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-019-nhua-den-nham/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-021": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Kính xe sạch",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-021-kinh-xe-sach/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-023": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Kính bám bụi",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-023-kinh-bam-bui/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-030": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tường gạch xưởng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-030-tuong-gach-xuong/v2/status.json",
+      "bo_sung_can_xem": "Chưa có ảnh thử quả cầu/mặt phẳng riêng."
+    },
+    "VL-031": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Sàn gara dính dầu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-031-san-gara-dinh-dau/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-034": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Gỗ ván cũ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-034-go-van-cu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-046": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Vũng nước dính dầu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-046-vung-nuoc-dinh-dau/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-049": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Vải bạt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-049-vai-bat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-050": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Vải bảo hộ lao động",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-050-vai-bao-ho-lao-dong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-051": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Da thuộc cũ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-051-da-thuoc-cu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-053": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Da người sạch",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-053-da-nguoi-sach/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-054": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Da người dính dầu và bụi",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-054-da-nguoi-dinh-dau-va-bui/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-055": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tóc và râu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-055-toc-va-rau/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-057": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đèn pha vàng ấm Trâu Sắt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-057-den-pha-vang-am-trau-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "VL-060": {
+      "loai": "VL",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thép nung đỏ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/VL/VL-060-thep-nung-do/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "KX-001": {
+      "loai": "KX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tia lửa hàn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/KX/KX-001-tia-lua-han/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "KX-002": {
+      "loai": "KX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Khói xả diesel",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/KX/KX-002-khoi-xa-diesel/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "KX-003": {
+      "loai": "KX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Khói mỏng trong xưởng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/KX/KX-003-khoi-mong-trong-xuong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "KX-005": {
+      "loai": "KX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bụi lơ lửng trong luồng sáng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/KX/KX-005-bui-lo-lung-trong-luong-sang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-001": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt đề máy hụt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-001-trau-sat-de-may-hut/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-002": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt nổ máy lần đầu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-002-trau-sat-no-may-lan-dau/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-003": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt chạy cầm chừng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-003-trau-sat-chay-cam-chung/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-004": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt tăng tốc",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-004-trau-sat-tang-toc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-006": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt sang số",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-006-trau-sat-sang-so/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-007": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt phanh gấp",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-007-trau-sat-phanh-gap/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-008": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt tắt máy",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-008-trau-sat-tat-may/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-009": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Trâu Sắt còi hơi",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-009-trau-sat-coi-hoi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-028": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cửa xe tải mở",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-028-cua-xe-tai-mo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-029": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cửa xe tải đóng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-029-cua-xe-tai-dong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-056": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Hàn hồ quang",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-056-han-ho-quang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-057": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cắt plasma",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-057-cat-plasma/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-058": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mài thép",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-058-mai-thep/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-059": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Gõ búa lên thép",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-059-go-bua-len-thep/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-060": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Siết ốc bằng súng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-060-siet-oc-bang-sung/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-061": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Siết ốc bằng tay",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-061-siet-oc-bang-tay/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-062": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đinh ốc rơi sàn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-062-dinh-oc-roi-san/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-063": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tấm thép rơi",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-063-tam-thep-roi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-064": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Tấm thép kéo lê",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-064-tam-thep-keo-le/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-065": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Xích kéo căng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-065-xich-keo-cang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-066": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Pa lăng nâng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-066-pa-lang-nang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-067": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Kích thủy lực nâng xe",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-067-kich-thuy-luc-nang-xe/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-068": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Máy nén khí chạy",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-068-may-nen-khi-chay/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-069": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Hộp đồ nghề mở",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-069-hop-do-nghe-mo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-070": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Dụng cụ lục trong hộp",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-070-dung-cu-luc-trong-hop/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-071": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Khoan thép",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-071-khoan-thep/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-072": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cưa sắt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-072-cua-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-077": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đổ dầu nhớt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-077-do-dau-nhot/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-078": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nắp máy mở",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-078-nap-may-mo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-079": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nắp máy đóng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-079-nap-may-dong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-082": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Gió rít qua khe xưởng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-082-gio-rit-qua-khe-xuong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-090": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mưa trên tôn",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-090-mua-tren-ton/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-094": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Thành phố ban ngày",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-094-thanh-pho-ban-ngay/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-106": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cửa cuốn gara mở",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-106-cua-cuon-gara-mo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-107": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Cửa cuốn gara đóng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-107-cua-cuon-gara-dong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-110": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bước chân trên bê tông",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-110-buoc-chan-tren-be-tong/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-113": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Bước chân chạy",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-113-buoc-chan-chay/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-114": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Quần áo cọ sát",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-114-quan-ao-co-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-115": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Kéo khóa ba lô",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-115-keo-khoa-ba-lo/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-116": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Mở đồ hộp",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-116-mo-do-hop/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-117": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Rót nước",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-117-rot-nuoc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-118": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Châm lửa bếp",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-118-cham-lua-bep/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-122": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đám đông xì xào",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-122-dam-dong-xi-xao/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-154": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Hộp đen phát tín hiệu",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-154-hop-den-phat-tin-hieu/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "SFX-155": {
+      "loai": "SFX",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đồng hồ đếm ngược",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/SFX/SFX-155-dong-ho-dem-nguoc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-001": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Chủ đề Trâu Sắt",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-001-chu-de-trau-sat/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-002": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Chủ đề Khải",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-002-chu-de-khai/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-009": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nền mùa 1, Bảy ngày cuối",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-009-nen-mua-1-bay-ngay-cuoi/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-014": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Đếm ngược",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-014-dem-nguoc/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-015": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nâng cấp máy",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-015-nang-cap-may/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-034": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Nhạc mở đầu kênh",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-034-nhac-mo-dau-kenh/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-035": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ điều kiện",
+      "phu_thuoc": "NHAC-001",
+      "ten": "Nhạc kết phim"
+    },
+    "NHAC-038": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Chuyển cảnh nặng",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-038-chuyen-canh-nang/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "NHAC-039": {
+      "loai": "NHAC",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Chuyển cảnh nhẹ",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/NHAC/NHAC-039-chuyen-canh-nhe/v2/status.json",
+      "bo_sung_can_xem": null
+    },
+    "GIONG-001": {
+      "loai": "GIONG",
+      "trang_thai": "Chờ QA độc lập",
+      "ten": "Giọng Khải",
+      "trang_thai_v1": "Đạt",
+      "ref": "tai-san/GIONG/GIONG-001-giong-khai/v2/status.json",
+      "bo_sung_can_xem": null
+    }
+  }
+}
