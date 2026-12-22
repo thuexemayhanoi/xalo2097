@@ -1,0 +1,39 @@
+{
+  "ma": "SFX-113",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 6278,
+  "nguon": "Khuôn cong-cu/khuon/am_gara.py và nguon-co-san/am-thanh/hsfx.py của chính repo; tổng hợp PCM, không dùng bản ghi.",
+  "giay_phep": "Âm thanh tổng hợp nguyên bản thuộc chủ dự án.",
+  "phien_ban_cong_cu": "NumPy/SciPy/FFmpeg",
+  "loi_con_lai": [
+    "V2: nghe trong phối cảnh và cân đối phối âm nổi."
+  ],
+  "cap_nhat": "2026-12-23",
+  "bien_the": [
+    {
+      "ten": "SFX-113-01.wav",
+      "seed": 6278,
+      "thoi_luong": 20,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -28.78,
+      "lech_noi_vong": 0.0,
+      "peak_dbfs_verified": -3.16,
+      "rms_dbfs_verified": -28.775,
+      "seam_verified": 0.0
+    },
+    {
+      "ten": "SFX-113-02.wav",
+      "seed": 6279,
+      "thoi_luong": 20,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -28.18,
+      "lech_noi_vong": 0.0,
+      "peak_dbfs_verified": -3.16,
+      "rms_dbfs_verified": -28.176,
+      "seam_verified": 0.0
+    }
+  ],
+  "qa": "Đã mở phổ và đo trực tiếp tất cả WAV PCM24 48 kHz; độ dài, mẫu/giây, không vỡ tiếng, đỉnh không quá −3 dBFS; kiểm điểm nối ở âm vòng."
+}

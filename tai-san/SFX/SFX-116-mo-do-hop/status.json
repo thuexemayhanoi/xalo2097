@@ -1,0 +1,50 @@
+{
+  "ma": "SFX-116",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 6389,
+  "nguon": "Khuôn cong-cu/khuon/am_gara.py và nguon-co-san/am-thanh/hsfx.py của chính repo; tổng hợp PCM, không dùng bản ghi.",
+  "giay_phep": "Âm thanh tổng hợp nguyên bản thuộc chủ dự án.",
+  "phien_ban_cong_cu": "NumPy/SciPy/FFmpeg",
+  "loi_con_lai": [
+    "V2: nghe trong phối cảnh và cân đối phối âm nổi."
+  ],
+  "cap_nhat": "2026-12-23",
+  "bien_the": [
+    {
+      "ten": "SFX-116-01.wav",
+      "seed": 6389,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.79,
+      "lech_noi_vong": null,
+      "peak_dbfs_verified": -3.16,
+      "rms_dbfs_verified": -21.787,
+      "seam_verified": 0.0
+    },
+    {
+      "ten": "SFX-116-02.wav",
+      "seed": 6390,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.85,
+      "lech_noi_vong": null,
+      "peak_dbfs_verified": -3.16,
+      "rms_dbfs_verified": -21.853,
+      "seam_verified": 0.0
+    },
+    {
+      "ten": "SFX-116-03.wav",
+      "seed": 6391,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.83,
+      "lech_noi_vong": null,
+      "peak_dbfs_verified": -3.16,
+      "rms_dbfs_verified": -21.834,
+      "seam_verified": 0.0
+    }
+  ],
+  "qa": "Đã mở phổ và đo trực tiếp tất cả WAV PCM24 48 kHz; độ dài, mẫu/giây, không vỡ tiếng, đỉnh không quá −3 dBFS; kiểm điểm nối ở âm vòng."
+}

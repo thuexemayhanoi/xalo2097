@@ -75,3 +75,11 @@
 
 - Đợt 1/7 · V1 · lô 21: KX-026 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 111/698 Đạt; 0 lỗi; 587 chưa Đạt (gồm lỗi).
 - Kế tiếp: SFX-082, 090, 094, 106, 107, 110, 113, 114, 115, 116; tái dùng khuôn am_gara, kiểm WAV và ảnh phổ. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 22: SFX-082, SFX-090, SFX-094, SFX-106, SFX-107, SFX-110, SFX-113, SFX-114, SFX-115, SFX-116; kiểm WAV và ảnh phổ. 121/698 Đạt; 0 lỗi; 577 chưa đạt.
+- Kế tiếp: SFX-117, 118, 122, 154, 155, 208, 212; dùng am_gara cho 117–155; hai mã mới cần âm động đất và tàu mẹ hư cấu. Sau đó nhạc, giọng. Chưa viết kịch bản tới khi đủ 698 món.
+
+### Cách nối phiên
+- Lấy HEAD mới nhất của cả `main` và `lam-v1`; không dựa vào kho tạm. Ưu tiên clone nông và sparse checkout vì repo có nhiều file âm thanh. Nếu nhánh đã push nhưng chưa gộp, xác minh QA và merge bản đó trước khi dựng lại.
+- Với mỗi lô đã QA: giữ nguyên dòng đã Đạt; chỉ ghi cột trạng thái, điểm QA, nguồn/giấy phép trong Excel, không dùng data_only. Mốc 698 mã của workbook mới thay các mốc 640 trong phần lịch sử. Kiểm lại commit và các tệp giao trên GitHub.
+- Chạy Blender CPU, máy hiện dùng 4.3.2; bản Blender này không có OIDN tích hợp. Giá trị thời gian và RAM là số đo ở bản build dùng thật. Không đánh đồng Đạt V1 với Đạt V2/V3, không lấy ảnh V1 để đăng phim.
