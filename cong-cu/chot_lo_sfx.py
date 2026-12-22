@@ -13,6 +13,7 @@ for i in range(2,642):
  if s.cell(i,7).value!=1 or not code.startswith('SFX-'):continue
  d=Path(s.cell(i,15).value); mp=d/'metrics.json'
  if not mp.exists():continue
+ if mcount>=10:break
  m=json.loads(mp.read_text()); fs=list(d.glob('*.wav')); assert len(fs)==len(m)
  with Image.open(d/'preview.png') as im:im.load();assert im.size==(640,360)
  for a in m:

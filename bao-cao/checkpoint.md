@@ -45,3 +45,6 @@
 
 - Đợt 1 / V1, lô 14: 10 SFX, 27 biến thể WAV. Lũy kế 94/640 đạt, 5 lỗi.
 - Kế tiếp: SFX-066, 067, 068, 069, 070, 071, 072, 077, 078, 079, trước khi sang các nhóm khác.
+
+- Đợt 1 / V1, lô 15: 10 SFX, 27 biến thể WAV. Lũy kế 104/640 đạt, 5 lỗi.
+- Kế tiếp: SFX-082..SFX-116, trước khi sang các nhóm khác.

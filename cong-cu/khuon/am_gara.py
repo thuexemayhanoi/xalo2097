@@ -86,6 +86,90 @@ def asset(code,out):
   elif k==65:
    x=.54*hs.chains(2.5,rng,density=11)*e([(0,0),(.29,0),(.49,.82),(1.4,1),(1.6,.1),(2.5,0)])
    x+=.46*tap(1.26,640+a*20,.14)+.25*tap(1.27,1240,.10)
+  elif k==66:
+   x=.11*hs.chains(dur,rng,density=7)
+   for at in np.arange(.10,19.95,.34+a*.019):
+    x+=.34*tap(at,402,.049)+.21*tap(at+.039,1390,.028)
+   x+=.24*bp(200,790)*(.22+.78*np.sin(2*np.pi*t/5)**2)
+  elif k==67:
+   x=np.zeros(n)
+   for at in [.30,.74,1.17,1.61]:
+    u=np.maximum(t-at,0)
+    x+=(t>=at)*np.exp(-u/.090)*(.11*bp(240,670)+.24*bp(800,4900))+.48*tap(at+.083,280+a*10,.057)
+  elif k==68:
+   x=truck(35.4+a*2+.12*np.sin(t*math.tau/5))*.60+.3*bp(550,1100)*(.63+.37*np.sin(t*math.tau/2.5)**2)
+   x+=.09*np.sin(t*math.tau*(100+a*18))
+  elif k==69:
+   x=tap(.27,584,.074)+.68*tap(.29,1520,.071)+.40*tap(.78,310,.11)
+   x+=.31*bp(400,1400)*e([(0,0),(.30,0),(.33,.8),(.58,.55),(.83,0),(2.5,0)])
+  elif k==70:
+   x=np.zeros(n)
+   for j in range(17):
+    at=.25+j*.082+rng.uniform(0,.06)
+    x+=rng.uniform(.1,.6)*tap(at,rng.uniform(510,3600),rng.uniform(.038,.079))
+   x+=.11*bp(560,3400)*e([(0,0),(.27,0),(.46,1),(1.6,.3),(1.9,0),(2.5,0)])
+  elif k==71:
+   f=286+a*23+58*np.sin(t*math.tau/5);ph=math.tau*np.cumsum(f)/SR
+   x=(.40*np.sin(ph)+.14*np.sin(ph*2)+.25*bp(1100,3800))*(.42+.58*np.sin(t*math.tau/10)**2)
+  elif k==72:
+   x=np.zeros(n)
+   for j in range(7):
+    at=.28+j*.25;u=np.maximum(0,t-at)
+    x+=((u>0)&(u<.21))*np.sin(np.pi*np.minimum(1,u/.21))*(.45*bp(1200,5600)+.24*np.sin(t*math.tau*(503+j*32+a*3)))
+  elif k==77:
+   x=(.38*bp(220,490)+.19*bp(650,1900))*e([(0,0),(.26,0),(.42,.75),(.84,1),(1.61,.72),(2.03,.13),(2.3,0),(2.5,0)])
+   for at in [.39,.50,.64,.81,1.03,1.24,1.52,2.12]:x+=.22*tap(at,105+rng.uniform(0,105),.082)
+  elif k==78:
+   x=.55*hs.door_creak(2.5,rng,pitch=.56+a*.041,intensity=.68)+.44*tap(.24,520,.08)+.31*tap(1.58,225,.15)
+  elif k==79:
+   x=.48*hs.door_slam(2.5,rng)+.78*tap(.85,89,.25)+.39*tap(.86,349,.085)+.21*tap(.91,1260,.06)
+  elif k==82:
+   x=hs.wind(dur,rng,intensity=.38)+.12*bp(720,1200)*(.45+.45*np.sin(t*math.tau/5)**2)
+  elif k==90:
+   x=.60*hs.rain(dur,rng,intensity=.52)
+   for at in np.arange(.12,19.85,.18):
+    x+=rng.uniform(.03,.21)*tap(at+rng.uniform(0,.13),rng.uniform(700,3300),.025)
+  elif k==94:
+   x=.75*bp(49,260)*e([(0,.52),(5,.75),(10,.49),(15,.81),(20,.52)])+.17*bp(335,810)
+   for at in [2.6,6.2,12,15.5,18.2]:
+    x+=.25*np.exp(-np.abs(t-at)/.71)*truck(11+2*np.cos(2*t))
+  elif k in (106,107):
+   x=np.zeros(n)
+   for j in range(21):
+    at=.18+j*(.062 if k==106 else .070);x+=(.22+.11*np.sin(j))*tap(at,341+j*8+a*11,.048)
+   if k==107:x+=.64*tap(1.75,102,.19)+.35*tap(1.76,498,.092)
+   else:x+=.37*tap(.22,157,.11)+.31*tap(1.63,355,.07)
+  elif k==110:
+   x=hs.footsteps(2.5,rng,surface='concrete',pace=1.72+a*.09,intensity=.65)
+  elif k==113:
+   x=hs.footsteps(dur,rng,surface='concrete',pace=3.12+a*.17,intensity=.78)
+  elif k==114:
+   x=.67*bp(750,3150)*(.48+.51*np.sin(19*t)**2)*e([(0,0),(.13,0),(.19,.87),(.65,.31),(1.1,.91),(1.6,0),(2.5,0)])
+  elif k==115:
+   x=np.zeros(n)
+   for j in range(30):
+    at=.37+j*.020+.0002*j*j;x+=(.5+.34*np.sin(j*.30))*tap(at,1100+j*24+a*10,.016)
+   x+=.22*tap(1.17,402,.05)
+  elif k==116:
+   x=.43*tap(.31,729,.095)+.6*tap(.38,1567,.098)+.37*bp(1600,5800)*e([(0,0),(.54,0),(.57,.6),(.84,1),(1.03,.1),(1.2,0),(2.5,0)])
+   x+=.29*tap(1.06,2054,.057)
+  elif k==117:
+   x=.49*bp(380,2700)*e([(0,0),(.22,0),(.38,.8),(1.65,1),(1.82,.42),(2.14,0),(2.5,0)])
+   for at in [.30,.45,.56,.81,1.26,1.41,1.76,2.04,2.21]:x+=.21*tap(at,rng.uniform(450,1200),.044)
+  elif k==118:
+   u=np.maximum(0,t-.38);x=.86*tap(.36,1215,.022)+(t>.38)*np.exp(-u/.25)*.7*bp(740,2500)
+  elif k==122:
+   x=.08*bp(180,1450)+.035*bp(1700,2950)
+   for j in range(6):
+    who=hs.whisper(dur,rng,density=.52+j*.047)
+    x+=np.roll(who,int((.38*j+.12*a)*SR))*(.15+.032*j)*(.58+.42*np.sin(t*math.tau/(3.1+j*.47)+j)**2)
+   for j,f in enumerate([123,162,198,219,248]):x+=.04*np.sin(t*math.tau*f)*(.6+.4*np.sin(t*math.tau*(.45+j*.19))**2)
+  elif k==154:
+   x=np.zeros(n)
+   for idx,at in enumerate([.25,.47,.81,1.30]):
+    u=t-at;x+=((u>=0)&(u<.14))*(.54*np.sin(np.pi*np.clip(u/.14,0,1))*(.8*np.sin(u*math.tau*(570+idx*144+a*20))+.23*np.sin(u*math.tau*1070)))
+  elif k==155:
+   x=hs.clock(dur,rng,bpm=60 if a==0 else 66)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
