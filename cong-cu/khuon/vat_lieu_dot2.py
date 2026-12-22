@@ -1,4 +1,4 @@
-"""V1: mười vật liệu công nghiệp khác nhau, quả cầu và tấm phẳng, Cycles CPU."""
+"""V1: vật liệu công nghiệp đợt 2, quả cầu và tấm phẳng, Cycles CPU."""
 from pathlib import Path
 import math, json, sys, time, resource
 import bpy
@@ -15,6 +15,13 @@ GROUP={
  24:((.59,.76,.82),(.20,.37,.47),.37,.0),
  25:((.047,.051,.055),(.122,.132,.137),.79,.0),
  26:((.078,.084,.086),(.18,.146,.108),.87,.0),
+ 28:((.233,.242,.241),(.111,.117,.120),.83,.0),
+ 29:((.183,.203,.174),(.045,.092,.046),.88,.0),
+ 32:((.41,.68,.79),(.12,.24,.31),.15,.0),
+ 33:((.40,.38,.275),(.146,.121,.091),.49,.0),
+ 43:((.205,.189,.165),(.075,.059,.046),.94,.0),
+ 52:((.225,.115,.087),(.095,.048,.035),.85,0),
+ 58:((.045,.49,.77),(.035,.23,.46),.39,.13),
 }
 def mat(code,n,c,r=.6,m=0):
  out=bpy.data.materials.new(code+'_'+n);out.diffuse_color=(*c,1);out.use_nodes=True
@@ -78,9 +85,9 @@ def shader(code,k,amount,paint):
   link(mix(tint,(.60,.46,.22),b),p.inputs['Base Color'])
   link(remap(tint,0,1,.35,.69),p.inputs['Roughness']);bump(grain,.24,.004)
   p.inputs['Subsurface Weight'].default_value=.035
- elif k in (22,24):
-  p.inputs['Transmission Weight'].default_value=.92 if k==22 else .72;p.inputs['IOR'].default_value=1.46
-  form=remap(vor(uv,7.8),.007,.022,1,0) if k==22 else remap(noise(uv,12.5,4),.36,.68)
+ elif k in (22,24,32):
+  p.inputs['Transmission Weight'].default_value=.92 if k in (22,32) else .72;p.inputs['IOR'].default_value=1.46
+  form=remap(vor(uv,7.8),.007,.022,1,0) if k==22 else (op('MULTIPLY',coarse,.10) if k==32 else remap(noise(uv,12.5,4),.36,.68))
   link(mix(op('ADD',op('MULTIPLY',form,.56),op('MULTIPLY',coverage,.38)),a,b),p.inputs['Base Color'])
   link(remap(form,0,1,.065,.37 if k==22 else .63),p.inputs['Roughness'])
   bump(op('ADD',op('MULTIPLY',form,.66),op('MULTIPLY',grain,.34)),.39,.008 if k==22 else .021)
@@ -94,6 +101,37 @@ def shader(code,k,amount,paint):
    q=N.new('ShaderNodeMixRGB');link(op('MULTIPLY',crack,.92),q.inputs[0]);link(mix(shift,a,b),q.inputs[1]);q.inputs[2].default_value=(.017,.013,.010,1)
    link(q.outputs[0],p.inputs['Base Color']);rocks=op('SUBTRACT',rocks,op('MULTIPLY',crack,1.62))
   bump(rocks,.72,.022)
+ elif k in (28,29):
+  fill=remap(noise(uv,147,2.8),.27,.74)
+  pits=remap(vor(uv,103),.025,.10,.22,0)
+  pin=op('SUBTRACT',fill,pits)
+  if k==28:
+   link(mix(op('ADD',op('MULTIPLY',grain,.18),op('MULTIPLY',coverage,.27)),a,b),p.inputs['Base Color']); bump(pin,.58,.020)
+  else:
+   mottle=op('MULTIPLY',remap(noise(uv,3.7,5),.40,.69),op('ADD',.35,dirt))
+   link(mix(mottle,a,b),p.inputs['Base Color'])
+   link(remap(mottle,0,1,.91,.51),p.inputs['Roughness']);bump(op('ADD',op('MULTIPLY',pin,.55),mottle),.57,.021)
+ elif k==33:
+  link(mix(op('MULTIPLY',remap(noise(uv,17,3.5),.49,.73),dirt),a,b),p.inputs['Base Color'])
+  p.inputs['Coat Weight'].default_value=.47
+  bump(op('ADD',grain,op('MULTIPLY',coarse,.34)),.28,.010)
+ elif k==43:
+  heights=remap(noise(uv,4,5.8),.26,.72)
+  mixv=op('ADD',op('MULTIPLY',heights,.6),op('MULTIPLY',coverage,.4))
+  link(mix(mixv,a,b),p.inputs['Base Color'])
+  bump(op('ADD',heights,op('MULTIPLY',grain,.25)),.78,.071)
+ elif k==52:
+  micro=[]
+  for axis in ('X','Y'):
+   q=N.new('ShaderNodeTexWave');q.bands_direction=axis;q.inputs['Scale'].default_value=16;q.inputs['Distortion'].default_value=1.78;q.inputs['Detail Scale'].default_value=8;link(uv,q.inputs['Vector']);micro.append(q.outputs['Fac'])
+  weave=op('MULTIPLY',micro[0],micro[1])
+  link(mix(op('ADD',coverage,op('MULTIPLY',weave,.21)),a,b),p.inputs['Base Color'])
+  p.inputs['Sheen Weight'].default_value=.53;p.inputs['Sheen Roughness'].default_value=.66
+  bump(op('ADD',weave,op('MULTIPLY',grain,.15)),.64,.016)
+ elif k==58:
+  glow=N.new('ShaderNodeValue');glow.name=code+'_cuong_do';glow.label='Cường độ có thể keyframe';glow.outputs[0].default_value=4.8 if amount<.25 else 1.65
+  p.inputs['Emission Color'].default_value=(*a,1);link(glow.outputs[0],p.inputs['Emission Strength'])
+  link(mix(op('MULTIPLY',coverage,.28),a,b),p.inputs['Base Color'])
  return m
 def make(code,dest):
  t0=time.monotonic();k=int(code[-3:])
@@ -114,10 +152,16 @@ def make(code,dest):
   r=.36; z=r
   bpy.ops.mesh.primitive_uv_sphere_add(segments=48,ring_count=24,radius=r,location=(x,.36,z));o=bpy.context.object;o.name=code+'_cau_'+str(idx);o.data.materials.append(m)
   for f in o.data.polygons:f.use_smooth=True
-  if k in (22,24):
+  if k in (22,24,32):
    slab=box('kinh_'+str(idx),(x,-.54,.155),(1.03,.67,.045),m,.013);slab.rotation_euler.x=.26
    back=[mat(code,'nen_kinh_'+str(i),c,.78) for i,c in enumerate(((.43,.36,.26),(.07,.093,.10)))]
    for j in range(7):box('nen_vach',(x+(j-3)*.133,-.53,.024),(.126,.57,.048),back[j%2],.005)
+   if k==32:
+    frame=mat(code,'khung_nhom',(.091,.128,.144),.49,.77)
+    for sx in (-1,1):
+     box('ray_doc',(x+sx*.52,-.54,.18),(.032,.70,.077),frame,.007)
+    for sy in (-1,1):
+     box('ray_ngang',(x,-.54+sy*.33,.18+sy*.084),(1.04,.022,.055),frame,.006)
    if k==22:
     ink=mat(code,'duong_ran',(.015,.022,.024),.51)
     for i,theta in enumerate([.17,.81,1.97,2.57,3.56,4.68,5.43]):
@@ -131,6 +175,32 @@ def make(code,dest):
    box('lop_dem',(x,-.51,.048),(1.08,.69,.095),m,.033)
    for h in range(5):
     o=box('gai_mon',(x,-.72+h*.107,.105+(.006 if idx==0 else 0)),(.89,.075,.038),m,.014);o.rotation_euler.z=.10*(-1)**h
+  elif k==33:
+   grout=mat(code,'mach_vo',(.073,.070,.06),.89)
+   box('nen_gach',(x,-.58,.021),(1.097,.68,.041),grout,.008)
+   for row in range(3):
+    for col in range(5):
+     z=.051+(.002 if (row+col)%3==0 else 0)
+     box('vien_gach',(x+(col-2)*.218,-.58+(row-1)*.226,z),(.211,.219,.052),m,.013 if (row+col)%3 else .022)
+  elif k==43:
+   piece=box('da_mat', (x,-.58,.105),(1.06,.66,.209),m,.040)
+   bpy.context.view_layer.objects.active=piece
+   sub=piece.modifiers.new('Chia khoi','SUBSURF');sub.subdivision_type='SIMPLE';sub.levels=3;sub.render_levels=3
+   dis=piece.modifiers.new('Ghe da','DISPLACE'); tx=bpy.data.textures.new(code+'_granit','CLOUDS');tx.noise_scale=.13;dis.texture=tx;dis.strength=.11
+  elif k==52:
+   box('tai_len',(x,-.58,.058),(1.02,.66,.116),m,.046)
+   for row in range(9):
+    for col in range(13):
+     pos=(x+(col-6)*.074,-.58+(row-4)*.067,.123)
+     bpy.ops.mesh.primitive_uv_sphere_add(segments=12,ring_count=8,radius=1,location=pos)
+     yarn=bpy.context.object;yarn.name=code+'_mui_len';yarn.scale=(.014,.041,.014)
+     yarn.rotation_euler.z=(-1)**(col+row)*.54
+     yarn.data.materials.append(m)
+     for face in yarn.data.polygons:face.use_smooth=True
+  elif k==58:
+   frame=mat(code,'vat_lieu_vo',(.035,.048,.052),.51,.67)
+   box('vo_den',(x,-.58,.065),(1.08,.68,.13),frame,.043)
+   for j in range(3):box('khe_xanh_'+str(j),(x,-.77+j*.19,.142),(.82,.055,.038),m,.019)
   else:box('tam_'+str(idx),(x,-.58,.047),(1.09,.68,.093),m,.027)
  def aim(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
  for i,(p,e,c,sz) in enumerate([((-2.5,-3.2,4.6),415,(1,.86,.72),3.4),((2.7,2.0,3.1),360,(.64,.80,1),2.2),((3,-2,2.3),95,(.85,.90,1),2.35)]):

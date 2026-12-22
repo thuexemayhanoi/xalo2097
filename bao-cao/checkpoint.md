@@ -98,3 +98,6 @@
 
 - Đợt 2/7 · V1 · lô 27: VL-005, VL-006, VL-007, VL-015, VL-018, VL-020, VL-022, VL-024, VL-025, VL-026, QA 40. Tổng 148/698 Đạt; 0 lỗi; còn 550.
 - Kế tiếp: VL-028, 029, 032, 033, 043, 052, 058. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 28: VL-028, VL-029, VL-032, VL-033, VL-043, VL-052, VL-058, QA 40. Tổng 155/698 Đạt; 0 lỗi; còn 543.
+- Kế tiếp: MAY-004, 018, 021, 022, 024, 048, 054, 078. MAY-004 dùng đúng cabin và đèn MAY-001 đã Đạt; tra bang-dung-lai.csv cho 018, 021, 022. Chưa viết kịch bản đến khi đủ 698 món.
