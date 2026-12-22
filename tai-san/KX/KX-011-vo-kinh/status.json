@@ -1,0 +1,29 @@
+{
+  "ma": "KX-011",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hiệu ứng ánh sáng, hạt và keyframe hư cấu tạo mới cho Xá Lộ 2097, không dùng bản ghi ngoài.",
+  "giay_phep": "Nguyên bản của dự án Xá Lộ 2097; không dùng tài sản ngoài.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360 và mở lại file Blender, xác minh keyframe thay đổi ở khung 1, 25, 49. Kính tách thành 30 mảnh; vị trí tiếp đất đã kiểm ở khung 110.",
+  "loi_con_lai": [
+    "Va chạm tạo dáng bằng keyframe; chưa xét vật cản trong từng cảnh.",
+    "Kiểm tra hình tĩnh và keyframe, chưa duyệt clip V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 4.99,
+    "ram_dinh_mib": 245.4,
+    "blender": "4.3.2",
+    "fps": 24,
+    "khung_dau": 1,
+    "khung_cuoi": 120,
+    "khung_anh": 22,
+    "code": "KX-011",
+    "objects": 31,
+    "actions": 31,
+    "loop_verified": false,
+    "frames": 120
+  }
+}

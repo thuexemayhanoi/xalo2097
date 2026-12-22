@@ -1,0 +1,29 @@
+{
+  "ma": "KX-007",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hiệu ứng ánh sáng, hạt và keyframe hư cấu tạo mới cho Xá Lộ 2097, không dùng bản ghi ngoài.",
+  "giay_phep": "Nguyên bản của dự án Xá Lộ 2097; không dùng tài sản ngoài.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở ảnh 640×360 và mở lại file Blender, xác minh keyframe thay đổi ở khung 1, 25, 49. Lửa cam trên miệng phuy, soi bóng lên nền; khung 1 trùng khung 241.",
+  "loi_con_lai": [
+    "Tạo hình bằng mesh, chưa thay bằng lửa thể tích ở V2.",
+    "Kiểm tra hình tĩnh và keyframe, chưa duyệt clip V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.63,
+    "ram_dinh_mib": 244.9,
+    "blender": "4.3.2",
+    "fps": 24,
+    "khung_dau": 1,
+    "khung_cuoi": 240,
+    "khung_anh": 52,
+    "code": "KX-007",
+    "objects": 13,
+    "actions": 14,
+    "loop_verified": true,
+    "frames": 240
+  }
+}
