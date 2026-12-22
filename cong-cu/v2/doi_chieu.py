@@ -7,10 +7,18 @@ from openpyxl import load_workbook
 root=Path(__file__).resolve().parents[2];folder=root/'bao-cao/v2-phim-01'
 rs=json.loads((folder/'ma-tran.json').read_text())['assets'];assert len(rs)==134
 rmap={a['code']:a for a in rs};out={};counts=Counter(); issues=[];wav_count=0
+def qua_gate(code):
+ a=rmap.get(code)
+ if not a:return False
+ d=root/a['dir']/'v2'
+ x=d/'status.json'
+ if not x.exists():return False
+ j=json.loads(x.read_text());q=j.get('qa_doc_lap',{})
+ return j.get('trang_thai')=='Đạt' and q.get('dat_chinh_thuc') and q.get('diem',0)>=85 and bool(q.get('tep')) and (d/q['tep']).is_file()
 for a in rs:
  c=a['code'];p=root/a['dir']/'v2';st=p/'status.json'
  if not st.exists():
-  level='Chờ điều kiện' if a['dep'] else 'Chưa kết xuất'
+  level=('Sẵn sàng, chưa dựng' if qua_gate(a['dep']) else 'Chờ điều kiện') if a['dep'] else 'Chưa kết xuất'
   out[c]={'loai':a['group'],'trang_thai':level,'phu_thuoc':a['dep'],'ten':a['name']}
   counts[a['group'],level]+=1
   continue
@@ -45,7 +53,7 @@ for a in rs:
  if a['group']=='KX' and not (p/'fx-alpha.png').exists():issues.append([c,'Thiếu ảnh RGBA'])
  level=record['trang_thai'];out[c]={'loai':a['group'],'trang_thai':level,'ten':a['name'],'trang_thai_v1':a['v1'],'ref':str(st.relative_to(root)), 'bo_sung_can_xem':record.get('yeu_cau_con_thieu')}
  counts[a['group'],level]+=1
-states=['Chờ QA độc lập','Cần tối ưu','Chờ điều kiện','Chưa kết xuất','Đạt']
+states=['Chờ QA độc lập','Cần tối ưu','Chờ điều kiện','Chưa kết xuất','Đạt','Sẵn sàng, chưa dựng']
 res=dict(tong=134,co_ban_nang=sum(1 for x in out.values() if x['trang_thai'] in (*states[:2],'Đạt')),chung_nhan_V2=sum(x['trang_thai']=='Đạt' for x in out.values()),so_wav_dung_dinh_dang=wav_count,loi_ky_thuat=issues,nhom={g:{j:counts[g,j] for j in states} for g in sorted({a['group'] for a in rs})},danh_muc=out)
 (folder/'doi-chieu.json').write_text(json.dumps(res,ensure_ascii=False,indent=2)+'\n')
 if len(sys.argv)>2:

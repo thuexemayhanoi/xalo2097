@@ -8,65 +8,74 @@
     "CANH": {
       "Chờ QA độc lập": 2,
       "Cần tối ưu": 0,
-      "Chờ điều kiện": 1,
+      "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 1
     },
     "DAOCU": {
       "Chờ QA độc lập": 44,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "GIONG": {
       "Chờ QA độc lập": 1,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "KX": {
       "Chờ QA độc lập": 4,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "MAY": {
       "Chờ QA độc lập": 0,
       "Cần tối ưu": 0,
-      "Chờ điều kiện": 1,
+      "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 1
+      "Đạt": 1,
+      "Sẵn sàng, chưa dựng": 1
     },
     "NGUOI": {
       "Chờ QA độc lập": 3,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "NHAC": {
       "Chờ QA độc lập": 8,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 1,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "SFX": {
       "Chờ QA độc lập": 45,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     },
     "VL": {
       "Chờ QA độc lập": 23,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
       "Chưa kết xuất": 0,
-      "Đạt": 0
+      "Đạt": 0,
+      "Sẵn sàng, chưa dựng": 0
     }
   },
   "danh_muc": {
@@ -80,7 +89,7 @@
     },
     "MAY-002": {
       "loai": "MAY",
-      "trang_thai": "Chờ điều kiện",
+      "trang_thai": "Sẵn sàng, chưa dựng",
       "phu_thuoc": "MAY-001",
       "ten": "Trâu Sắt giáp đợt 1"
     },
@@ -102,7 +111,7 @@
     },
     "CANH-009": {
       "loai": "CANH",
-      "trang_thai": "Chờ điều kiện",
+      "trang_thai": "Sẵn sàng, chưa dựng",
       "phu_thuoc": "MAY-001",
       "ten": "Nội thất cabin Trâu Sắt"
     },
