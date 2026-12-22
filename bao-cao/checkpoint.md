@@ -33,3 +33,6 @@
 
 - Đợt 1 / V1, lô 10: DAOCU-034, DAOCU-035, DAOCU-036, DAOCU-037, DAOCU-038, DAOCU-041, DAOCU-043, DAOCU-044, DAOCU-045, DAOCU-046. Lũy kế 66/640 đạt, 5 lỗi; lỗi trong lô: không.
 - Kế tiếp: DAOCU-047, 048, 052, 122.
+
+- Đợt 1 / V1, lô 11: DAOCU-047, DAOCU-048, DAOCU-052, DAOCU-122. Lũy kế 70/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: KX-001, KX-002, KX-003, KX-005.
