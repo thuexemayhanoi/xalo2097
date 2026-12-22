@@ -112,8 +112,8 @@ def build(code,where):
   ids={i[0] for i in keep}
   for o in allobs:
    if o not in ids:bpy.data.objects.remove(o,do_unlink=True)
- targets={19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
- spans={19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
+ targets={80:(0,0,194),81:(0,0,14.4),19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
+ spans={80:767,81:60.6,19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
  source='Hình học và vật liệu thủ tục tự tạo cho dự án.'
  if k==4:
   source='Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.'
@@ -575,6 +575,104 @@ def build(code,where):
    for t,z0 in ((1,0),(18,.89),(36,.89),(46,0)):
     hood.rotation_euler.x=z0;hood.keyframe_insert('rotation_euler',frame=t)
    sc.frame_start=1;sc.frame_end=46;sc.frame_set(18)
+ elif k in (80,81):
+  # Display sculptures for fictional cinema; no mechanism, functional design, or simulation.
+  def collection_variants(prefix,base_items,factors):
+   for label,factor in factors:
+    cc=bpy.data.collections.new(code+'_'+label)
+    sc.collection.children.link(cc)
+    pivot=bpy.data.objects.new(code+'_moc_'+label,None);cc.objects.link(pivot);pivot.scale=(factor,)*3
+    for o in base_items:
+     q=o.copy();q.data=o.data;cc.objects.link(q);q.parent=pivot;q.matrix_parent_inverse.identity();q.matrix_basis=o.matrix_world.copy();q.name=code+'_'+label+'_'+o.name[8:]
+    cc.hide_render=True;cc.hide_viewport=True;cc['chu_giai']='Mẫu hư cấu, bật riêng trong Outliner.'
+  if k==80:
+   snow=weather(mat('men_trang_xanh',(.435,.51,.55),.44,.26),(.265,.355,.411),.45,.83,5.2)
+   seam=mat('doan_xanh_lam',(.040,.300,.47),.33,.13,1.3)
+   basegray=mat('de_trung_bay',(.18,.21,.23),.58,.27)
+   # External silhouette and color studies at the art bible scale, not structural dimensions.
+   v=[];F=[];S=13;L=41
+   for iz in range(L):
+    u=iz/(L-1);r=(21.2*(1-u)**.57+5.25)*(1+.045*sin(13*u))
+    if iz==L-1:r=2.1
+    for j in range(S):
+     th=2*pi*j/S+u*1.92
+     v.append((r*cos(th)+4*sin(u*2.5),r*sin(th),u*400))
+   for iz in range(L-1):
+    for j in range(S):F.append((S*iz+j,S*iz+(j+1)%S,S*(iz+1)+(j+1)%S,S*(iz+1)+j))
+   F.extend([tuple(reversed(range(S))),tuple(range(S*(L-1),S*L))])
+   me=bpy.data.meshes.new(code+'_hinh_xoan');me.from_pydata(v,[],F);me.update();me.materials.append(snow)
+   o=bpy.data.objects.new(me.name,me);model.objects.link(o);o.parent=anchor
+   for i in range(4):
+    points=[]
+    for iz in range(2,L-1):
+     j=(i*3+2)%S;a=Vector(v[iz*S+j]);b=Vector(v[iz*S+(j+1)%S]);p=(a+b)*.5;p.x*=1.006;p.y*=1.006
+     points.append(p)
+    tube('net_men_xanh',points,.40,seam)
+   cyl('de_trung_bay_hu_cau',(0,0,6.0),32,12,basegray,'z',40)
+   for z0 in (35,93,164,238,314,365):
+    u=z0/400.;r=(21.2*(1-u)**.57+5.25)*(1+.045*sin(13*u))
+    ring=[(4*sin(u*2.5)+r*1.044*cos(j*pi/24),r*1.044*sin(j*pi/24),z0) for j in range(48)]
+    tube('dai_sang_tinh',ring,.29,seam,closed=True)
+   collection_variants('de_film',[o for o in list(model.objects) if o.type in ('MESH','CURVE')],[('bang',1.0),('duoi_nuoc',1.0)])
+   for label,color in (('bang',(.42,.65,.78)),('duoi_nuoc',(.14,.30,.40))):
+    cc=bpy.data.collections[code+'_'+label]; tint=mat('mau_'+label,color,.57,.27)
+    for q in list(cc.objects):
+     if q.type=='MESH' and ('hinh_xoan' in q.name or 'de_trung_bay' in q.name):
+      q.material_slots[0].link='OBJECT';q.material_slots[0].material=tint
+   for p0 in ((46,8,4),(-46,25,4),(55,28,4)):
+    a=box('mau_nha_so_sanh',p0,(9,12,8),alloy,.09,link=False);relink(a,stage)
+   source='Đạo cụ điêu khắc viễn tưởng. Một trụ xoắn trắng với đường sáng trang trí, mẫu màu trên cạn, băng và dưới nước. Tuyệt đối không có cơ chế, tác động hoặc mô phỏng thật.'
+  else:
+   metal=weather(mat('kim_loai_dong_nat',(.205,.218,.208),.57,.75),(.133,.069,.040),.41,.82,6.2)
+   guard=weather(mat('ma_thep_hoen',(.254,.118,.053),.58,.54),(.106,.062,.038),.45,.78,8)
+   core=mat('loi_trang_nguc',(.50,.72,.86),.37,.08,2.15)
+   M=1.0
+   for side in (-1,1):
+    x=side*3.14
+    box('ban_chan_lap_rap',(x,-1.45,1.14),(4.25,6.3,2.28),dark,.22)
+    box('ong_chan',(x,.45,5.05),(3.02,3.57,7.57),metal,.36,rot=(side*.06,-side*.085,0))
+    cyl('mat_goi',(x,-1.35,8.87),1.03,1.02,guard,'y',28)
+    box('dui_thep',(x*.86,.18,11.67),(3.67,3.58,5.89),guard,.39,rot=(side*.064,side*.095,0))
+   box('bung_dam',(0,.40,15.3),(9.4,5.01,4.4),dark,.43)
+   box('nguc_day',(0,.38,19.65),(11.9,6.19,5.71),metal,.47)
+   box('bao_loi',(0,-2.82,19.38),(4.3,.70,3.70),dark,.49)
+   cyl('loi_trang_nguc',(0,-3.28,19.40),1.56,.54,core,'y',36)
+   cyl('vien_loi_mau',(0,-3.53,19.40),.91,.07,core,'y',28)
+   for side in (-1,1):
+    x=side*6.7
+    box('vai_xe_ep',(x,.54,21.37),(4.26,5.12,4.59),guard,.42,rot=(.19,side*.18,0))
+    box('thanh_canh_tay',(x*1.2,.25,17.4),(2.98,3.42,5.86),metal,.33,rot=(.13,-side*.14,.05))
+    box('sau_khuyu',(x*1.35,-.19,13.50),(3.24,4.0,4.18),guard,.33,rot=(.065,side*.085,0))
+    box('ban_tay_dam',(x*1.36,-.81,10.99),(3.03,3.51,1.92),dark,.31)
+    for j in range(3):box('ngon_dam_tinh',(x*1.36+(j-1)*.71,-1.12,9.93),(.58,1.66,1.01),metal,.23)
+   box('dau_vo_xe',(0,-.22,27.05),(5.12,3.95,5.61),guard,.46)
+   box('kinh_toi_dau',(0,-2.13,27.39),(3.78,.235,1.4),blackglass,.20)
+   for i in range(31):
+    s0=1 if i%2==0 else -1; z=2.25+rng.uniform(0,22.3);x=s0*rng.uniform(2.55,4.67)
+    if z<13.2:x=s0*rng.uniform(2.45,4.22)
+    b=box('dam_sat_phe',(x,rng.uniform(-2.21,-1.52),z),(rng.uniform(.23,.49),rng.uniform(.15,.39),rng.uniform(.44,1.91)),metal if i%3 else guard,.032,rot=(rng.uniform(-.48,.48),rng.uniform(-.58,.58),rng.uniform(-.53,.53)))
+   for side in (-1,1):
+    for j in range(3):
+     x=side*(2.1+j*.38)
+     box('manh_capo',(x,-3.15,22.0-j*.71),(1.27,.27,1.08),guard,.18,rot=(0,side*.08,side*.14))
+   # Reuse exterior scrap meshes from an accepted internal vehicle as panels, not a functioning vehicle.
+   from mathutils import Matrix
+   oo,dd=glb('xe_ben.glb')
+   chunks=sorted(dd,key=lambda q:(q[2][1][1]-q[2][0][1]),reverse=True)[:3]
+   retain(chunks,oo,lambda ob,bb:guard if ob==chunks[1][0] else metal)
+   for j,(ob,old,bb) in enumerate(chunks):
+    mid=(Vector(bb[0])+Vector(bb[1]))*.5;dim=Vector(bb[1])-Vector(bb[0])
+    c0=((-5.74,-2.14,23.3),(7.04,-1.91,21.3),(-3.91,-2.62,4.8))[j]
+    scale=2.82/max(dim)
+    ob.matrix_world=Matrix.Translation(Vector(c0))@Matrix.Rotation((.45,-.51,.85)[j],4,'Y')@Matrix.Scale(scale,4)@Matrix.Translation(-mid)@ob.matrix_world
+   for si in (-1,1):
+    cyl('lop_phe_suon',(si*4.71,-3.08,19.73),.89,.47,rubber,'y',24)
+    cyl('mam_phe',(si*4.71,-3.36,19.73),.49,.19,alloy,'y',20)
+   for j in range(5):
+    z0=19.10+j*.32;box('manh_que_phe',(3.32,-3.12,z0),(2.72,.161,.153),guard,.017,rot=(0,-.18,.055))
+   collection_variants('kich_co',[o for o in list(model.objects) if o.type in ('MESH','CURVE')],[('co_18m',.60),('co_45m',1.50)])
+   marker=box('xe_goc_so_sanh',(8.4,-4.7,.66),(2.16,4.40,1.32),alloy,.12,link=False);relink(marker,stage)
+   source='Tạo hình quái vật sắt vụn hư cấu bằng mô-đun thép, ba mảnh lưới bên ngoài xe_ben.glb nội bộ và lõi trắng. Ba cỡ dùng chung lưới, không mô phỏng vận hành hoặc chiến đấu.'
  elif k in (18,22):
   objects,data=glb('xe_san_phang.glb')
   wheelbase=[(o,m,b) for o,m,b in data if b[1][2]<=1.5 and (b[1][1]-b[0][1]>4 or b[1][0]-b[0][0]<.65)]
@@ -792,18 +890,18 @@ def build(code,where):
    ev=new.evaluated_get(DG);me=ev.to_mesh();me.calc_loop_triangles();nt=len(me.loop_triangles);ev.to_mesh_clear()
    if nt>34 and new.name!=code+'_cabin' and not any(z.material and 'kinh' in z.material.name for z in new.material_slots):
     dec=new.modifiers.new('gioi han luoi V1','DECIMATE');dec.ratio=.40 if nt>120 else .60
- p_floor=box('san_thu',(0,0,-.055),(220,220,.11),foot,0,link=False);relink(p_floor,stage)
+ p_floor=box('san_thu',(0,0,-.055),((4500 if k==80 else 1200 if k==81 else 220),(4500 if k==80 else 1200 if k==81 else 220),.11),foot,0,link=False);relink(p_floor,stage)
  target=targets[k]
  def look(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
- adjust=8 if k==54 else (1.65 if k in (3,77) else 1)
+ adjust=(65 if k==80 else 5.5) if k in (80,81) else 8 if k==54 else (1.65 if k in (3,77) else 1)
  for i,(co,en,col,size) in enumerate([((4,-5,7),2410,(1,.84,.69),5),((-4,-1,4.8),1550,(.64,.78,1),4.0),((2,5,6),2670,(.73,.86,1),4.2)]):
   ld=bpy.data.lights.new(code+'_studio_'+str(i),'AREA');ld.energy=en*adjust**2;ld.size=size*adjust;ld.color=col
   l=bpy.data.objects.new(ld.name,ld);stage.objects.link(l);l.location=Vector(co)*adjust;look(l,target)
  world=bpy.data.worlds.new(code+'_world');world.use_nodes=True;sc.world=world
  p=world.node_tree.nodes['Background'];p.inputs[0].default_value=(.27,.30,.33,1);p.inputs[1].default_value=.39
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
- cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=450
- poses={25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
+ cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=5200 if k==80 else 450
+ poses={80:(310,-724,250),81:(38,-76,33),25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
  cam.location=poses.get(k,(6.6,-9.6,4.85));look(cam,target)
  sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=28;sc.cycles.use_denoising=False
  sc.render.threads_mode='FIXED';sc.render.threads=3

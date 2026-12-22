@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-080",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đạo cụ điêu khắc viễn tưởng. Một trụ xoắn trắng với đường sáng trang trí, mẫu màu trên cạn, băng và dưới nước. Tuyệt đối không có cơ chế, tác động hoặc mô phỏng thật.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Trụ xoắn trắng cao 400 m theo quy mô mỹ thuật; vân sáng tĩnh và ba mẫu màu tách lớp. Không có tác động hoặc cơ chế thật.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 3.83,
+    "ram_dinh_mib": 244.1,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      64.0,
+      64.0,
+      400.0
+    ],
+    "code": "MAY-080",
+    "tam_giac": 8562,
+    "rong_m": 64.0,
+    "dai_m": 64.0,
+    "cao_m": 400.0
+  }
+}

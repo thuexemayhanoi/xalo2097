@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-081",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình quái vật sắt vụn hư cấu bằng mô-đun thép, ba mảnh lưới bên ngoài xe_ben.glb nội bộ và lõi trắng. Ba cỡ dùng chung lưới, không mô phỏng vận hành hoặc chiến đấu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Robot ghép mảnh xe và thép cũ, lõi phát sáng; cỡ chính gần 30 m, có hai cỡ khung nhỏ/lớn tách riêng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.32,
+    "ram_dinh_mib": 252.6,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      21.69,
+      8.09,
+      29.85
+    ],
+    "code": "MAY-081",
+    "tam_giac": 9736,
+    "rong_m": 21.694,
+    "dai_m": 8.087,
+    "cao_m": 29.855
+  }
+}
