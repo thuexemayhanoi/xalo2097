@@ -1,0 +1,1004 @@
+{
+  "pham_vi_22": 22,
+  "dem": {
+    "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA": 12,
+    "Chờ điều kiện": 2,
+    "Xung đột tiêu chuẩn, đã có bản thử": 8
+  },
+  "loi_ky_thuat": [],
+  "ma": {
+    "MAY-001": {
+      "ma": "MAY-001",
+      "ten": "Trâu Sắt dạng gốc, xe tải đời 1998",
+      "nhom": "MAY",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "GIAY-PHEP-FONT.txt",
+          "byte": 3857
+        },
+        {
+          "ten": "MAY-001.blend",
+          "byte": 684477
+        },
+        {
+          "ten": "can-den-50cm.png",
+          "byte": 268140
+        },
+        {
+          "ten": "can-ma-50cm.png",
+          "byte": 241660
+        },
+        {
+          "ten": "can-mieng-va-50cm.png",
+          "byte": 307280
+        },
+        {
+          "ten": "goc-02.png",
+          "byte": 272250
+        },
+        {
+          "ten": "goc-03.png",
+          "byte": 293645
+        },
+        {
+          "ten": "goc-04.png",
+          "byte": 271706
+        },
+        {
+          "ten": "preview.png",
+          "byte": 276128
+        },
+        {
+          "ten": "status.json",
+          "byte": 1335
+        }
+      ],
+      "qa": {
+        "score": 89,
+        "revision": "vòng 2 ảnh cận",
+        "breakdown": [
+          20,
+          17,
+          17,
+          13,
+          14,
+          8
+        ],
+        "certified": false,
+        "note": "Trâu Sắt dễ nhận diện; chữ, vết xước và hàn đọc được cách 50 cm. Mở Blender, 51.084 tam giác hiển thị đã đánh giá, 4 pivot bánh quay qua các mốc. Đèn nhìn như đĩa màu đào, còn thiếu tệp turn.mp4 bắt buộc; không đạt 92."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "MAY-002": {
+      "ma": "MAY-002",
+      "ten": "Trâu Sắt giáp đợt 1",
+      "nhom": "MAY",
+      "phu_thuoc": "MAY-001",
+      "files": [],
+      "qa": {},
+      "trang_thai": "Chờ điều kiện"
+    },
+    "CANH-001": {
+      "ma": "CANH-001",
+      "ten": "Gara ngoại ô",
+      "nhom": "CANH",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "CANH-001.blend",
+          "byte": 884242
+        },
+        {
+          "ten": "DEJAVU-LICENSE.txt",
+          "byte": 2732
+        },
+        {
+          "ten": "goc-02-can-10mm.png",
+          "byte": 257014
+        },
+        {
+          "ten": "goc-03-vien_ham.png",
+          "byte": 264113
+        },
+        {
+          "ten": "preview.png",
+          "byte": 296316
+        },
+        {
+          "ten": "status.json",
+          "byte": 2871
+        }
+      ],
+      "qa": {
+        "score": 89,
+        "revision": "bản sửa đã chấm lại",
+        "breakdown": [
+          20,
+          18,
+          15,
+          12,
+          14,
+          10
+        ],
+        "certified": false,
+        "note": "Đã mở Blender, đường Follow Path 22,290 m đo 5 mốc. Không còn hở trắng dưới bậc, rail có neo; vật liệu bàn thợ còn phẳng và khó đọc ở 1 cm."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "CANH-004": {
+      "ma": "CANH-004",
+      "ten": "Đường phố và toàn cảnh Thành Phố Số 9",
+      "nhom": "CANH",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "CANH-004.blend",
+          "byte": 915900
+        },
+        {
+          "ten": "DEJAVU-LICENSE.txt",
+          "byte": 2732
+        },
+        {
+          "ten": "goc-02-gate.png",
+          "byte": 265105
+        },
+        {
+          "ten": "goc-03-can-10mm.png",
+          "byte": 279397
+        },
+        {
+          "ten": "preview.png",
+          "byte": 277459
+        },
+        {
+          "ten": "status.json",
+          "byte": 2900
+        }
+      ],
+      "qa": {
+        "score": 83,
+        "revision": "bản sửa đã chấm lại",
+        "breakdown": [
+          20,
+          14,
+          13,
+          12,
+          14,
+          10
+        ],
+        "certified": false,
+        "note": "Đã mở Blender, đường 60,604 m đo 5 mốc. Kiểu khối nhà lặp, thiếu thước tỷ lệ thị giác, chi tiết vũng/rãnh chưa tự nhiên."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "CANH-009": {
+      "ma": "CANH-009",
+      "ten": "Nội thất cabin Trâu Sắt",
+      "nhom": "CANH",
+      "phu_thuoc": "MAY-001",
+      "files": [],
+      "qa": {},
+      "trang_thai": "Chờ điều kiện"
+    },
+    "NGUOI-001": {
+      "ma": "NGUOI-001",
+      "ten": "Khải, thợ máy 35 tuổi",
+      "nhom": "NGUOI",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "HUONG-DAN.md",
+          "byte": 1517
+        },
+        {
+          "ten": "NGUOI-001.blend",
+          "byte": 1261222
+        },
+        {
+          "ten": "bang-bieu-cam.jpg",
+          "byte": 85003
+        },
+        {
+          "ten": "bang-xoay-8-goc.jpg",
+          "byte": 143546
+        },
+        {
+          "ten": "binh-tinh.png",
+          "byte": 232071
+        },
+        {
+          "ten": "can-2k.png",
+          "byte": 2082058
+        },
+        {
+          "ten": "chu-y-cau-noi.png",
+          "byte": 232455
+        },
+        {
+          "ten": "goc-000.png",
+          "byte": 204400
+        },
+        {
+          "ten": "goc-045.png",
+          "byte": 206147
+        },
+        {
+          "ten": "goc-090.png",
+          "byte": 205881
+        },
+        {
+          "ten": "goc-135.png",
+          "byte": 207098
+        },
+        {
+          "ten": "goc-180.png",
+          "byte": 207909
+        },
+        {
+          "ten": "goc-225.png",
+          "byte": 207080
+        },
+        {
+          "ten": "goc-270.png",
+          "byte": 204794
+        },
+        {
+          "ten": "goc-315.png",
+          "byte": 206845
+        },
+        {
+          "ten": "kiem-ky-thuat.json",
+          "byte": 912
+        },
+        {
+          "ten": "preview.png",
+          "byte": 204400
+        },
+        {
+          "ten": "quyet-tam.png",
+          "byte": 231884
+        },
+        {
+          "ten": "spec.json",
+          "byte": 4414
+        },
+        {
+          "ten": "status.json",
+          "byte": 904
+        }
+      ],
+      "qa": {
+        "score": 77,
+        "revision": "rev3",
+        "breakdown": [
+          17,
+          14,
+          15,
+          10,
+          13,
+          8
+        ],
+        "certified": false,
+        "note": "Ảnh cận 2048×1152, 8 góc và 3 trạng thái mặt mở được; 4 rig, 19 xương/rig, không link ngoài. Tư thế và mặt còn như mô hình đồ chơi; chưa có bằng chứng chuyển động và clip cảm xúc bắt buộc."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "DAOCU-048": {
+      "ma": "DAOCU-048",
+      "ten": "Hộp đen Trâu Sắt",
+      "nhom": "DAOCU",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "DAOCU-048.blend",
+          "byte": 516402
+        },
+        {
+          "ten": "DEJAVU-LICENSE.txt",
+          "byte": 2732
+        },
+        {
+          "ten": "goc-02-nhan.png",
+          "byte": 231513
+        },
+        {
+          "ten": "goc-03-nap-thao.png",
+          "byte": 265166
+        },
+        {
+          "ten": "goc-04-thu-ty-le.png",
+          "byte": 267680
+        },
+        {
+          "ten": "kiem-thu-khop.json",
+          "byte": 1077
+        },
+        {
+          "ten": "preview.png",
+          "byte": 247860
+        },
+        {
+          "ten": "status.json",
+          "byte": 1444
+        }
+      ],
+      "qa": {
+        "score": 87,
+        "revision": "bản sửa đã chấm lại",
+        "breakdown": [
+          17,
+          19,
+          15,
+          12,
+          14,
+          10
+        ],
+        "certified": false,
+        "note": "Thử khớp thật trên sàn thùng sau Trâu Sắt, khoảng hở mép 82,8 mm; nắp đóng/mở không xuyên lưới theo thử tĩnh. Chưa thử cabin; vật liệu và góc cạnh chưa chịu cận."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "VL-004": {
+      "ma": "VL-004",
+      "ten": "Sơn cam bạc màu Trâu Sắt",
+      "nhom": "VL",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "VL-004.blend",
+          "byte": 231693
+        },
+        {
+          "ten": "macro_20cm.png",
+          "byte": 226437
+        },
+        {
+          "ten": "preview.png",
+          "byte": 173771
+        },
+        {
+          "ten": "status.json",
+          "byte": 1469
+        }
+      ],
+      "qa": {
+        "score": 89,
+        "revision": "bản cuối đã chấm lại",
+        "breakdown": [
+          18,
+          18,
+          16,
+          12,
+          15,
+          10
+        ],
+        "certified": false,
+        "note": "Đã xem lại bản cuối; thấy mép tróc lộ thép và vết kéo thuôn, nhưng cầu còn bóng nhựa và vết xước hơi đồ họa."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "VL-054": {
+      "ma": "VL-054",
+      "ten": "Da người dính dầu và bụi",
+      "nhom": "VL",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "VL-054.blend",
+          "byte": 203876
+        },
+        {
+          "ten": "macro_20cm.png",
+          "byte": 226605
+        },
+        {
+          "ten": "preview.png",
+          "byte": 176098
+        },
+        {
+          "ten": "status.json",
+          "byte": 1421
+        }
+      ],
+      "qa": {
+        "score": 74,
+        "revision": "bản 640",
+        "breakdown": [
+          13,
+          17,
+          11,
+          9,
+          14,
+          10
+        ],
+        "certified": false,
+        "note": "Shader nối đúng các điều khiển khi mở ở Blender; tấm và cầu gần 20 cm. Ảnh đọc như vật liệu gốm, chưa thấy lỗ da/vùng dầu có sức thuyết phục."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "VL-057": {
+      "ma": "VL-057",
+      "ten": "Đèn pha vàng ấm Trâu Sắt",
+      "nhom": "VL",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "VL-057.blend",
+          "byte": 228496
+        },
+        {
+          "ten": "den_cao.png",
+          "byte": 253650
+        },
+        {
+          "ten": "den_thap.png",
+          "byte": 254622
+        },
+        {
+          "ten": "macro_20cm.png",
+          "byte": 255819
+        },
+        {
+          "ten": "preview.png",
+          "byte": 205551
+        },
+        {
+          "ten": "status.json",
+          "byte": 2226
+        }
+      ],
+      "qa": {
+        "score": 91,
+        "revision": "bản cuối đã chấm lại",
+        "breakdown": [
+          19,
+          18,
+          17,
+          12,
+          15,
+          10
+        ],
+        "certified": false,
+        "note": "Đã mở Blender cả hai vật liệu có khóa 1/24/48 = 0,04/2,25/6,65. Hai ảnh tĩnh chứng minh độ sáng thay đổi; vân đồng đều và mức mạnh gần trắng."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "KX-001": {
+      "ma": "KX-001",
+      "ten": "Tia lửa hàn",
+      "nhom": "KX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "KX-001.blend",
+          "byte": 492693
+        },
+        {
+          "ten": "beauty-1280.png",
+          "byte": 973401
+        },
+        {
+          "ten": "cache-v3-meta.json",
+          "byte": 5585
+        },
+        {
+          "ten": "cache-v3.jsonl",
+          "byte": 95515
+        },
+        {
+          "ten": "effet_fort.png",
+          "byte": 251410
+        },
+        {
+          "ten": "effet_leger.png",
+          "byte": 246472
+        },
+        {
+          "ten": "fx-alpha.png",
+          "byte": 103099
+        },
+        {
+          "ten": "preview.png",
+          "byte": 158658
+        },
+        {
+          "ten": "status.json",
+          "byte": 2619
+        }
+      ],
+      "qa": {
+        "score": 87,
+        "revision": "bản cuối đã chấm lại",
+        "breakdown": [
+          19,
+          17,
+          18,
+          12,
+          15,
+          6
+        ],
+        "certified": false,
+        "note": "Ảnh beauty 1280×720 đã mở, alpha riêng 640×360 có dải 0–255; cache 120 khung. Thiếu clip kỹ thuật 5 giây, không chứng nhận."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "SFX-001": {
+      "ma": "SFX-001",
+      "ten": "Trâu Sắt đề máy hụt",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-001-01-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-001-01-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-001-02-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-001-02-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-001-03-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-001-03-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 74421
+        },
+        {
+          "ten": "status.json",
+          "byte": 4971
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-002": {
+      "ma": "SFX-002",
+      "ten": "Trâu Sắt nổ máy lần đầu",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-002-01-gan.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "SFX-002-01-xa.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "SFX-002-02-gan.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "SFX-002-02-xa.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "SFX-002-03-gan.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "SFX-002-03-xa.wav",
+          "byte": 2304044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 183670
+        },
+        {
+          "ten": "status.json",
+          "byte": 4948
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-003": {
+      "ma": "SFX-003",
+      "ten": "Trâu Sắt chạy cầm chừng",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-003-01-gan.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-003-01-xa.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-003-02-gan.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-003-02-xa.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 207211
+        },
+        {
+          "ten": "status.json",
+          "byte": 4122
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-004": {
+      "ma": "SFX-004",
+      "ten": "Trâu Sắt tăng tốc",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-004-01-gan.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-004-01-xa.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-004-02-gan.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "SFX-004-02-xa.wav",
+          "byte": 5760044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 207794
+        },
+        {
+          "ten": "status.json",
+          "byte": 4118
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-006": {
+      "ma": "SFX-006",
+      "ten": "Trâu Sắt sang số",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-006-01-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-006-01-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-006-02-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-006-02-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-006-03-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-006-03-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 85160
+        },
+        {
+          "ten": "status.json",
+          "byte": 4937
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-007": {
+      "ma": "SFX-007",
+      "ten": "Trâu Sắt phanh gấp",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-007-01-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-007-01-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-007-02-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-007-02-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-007-03-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-007-03-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 84795
+        },
+        {
+          "ten": "status.json",
+          "byte": 4952
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-008": {
+      "ma": "SFX-008",
+      "ten": "Trâu Sắt tắt máy",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-008-01-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-008-01-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-008-02-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-008-02-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-008-03-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-008-03-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 99859
+        },
+        {
+          "ten": "status.json",
+          "byte": 4943
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "SFX-009": {
+      "ma": "SFX-009",
+      "ten": "Trâu Sắt còi hơi",
+      "nhom": "SFX",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "SFX-009-01-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-009-01-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-009-02-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-009-02-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-009-03-gan.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "SFX-009-03-xa.wav",
+          "byte": 720044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 63956
+        },
+        {
+          "ten": "status.json",
+          "byte": 4940
+        }
+      ],
+      "qa": {},
+      "trang_thai": "Xung đột tiêu chuẩn, đã có bản thử"
+    },
+    "NHAC-001": {
+      "ma": "NHAC-001",
+      "ten": "Chủ đề Trâu Sắt",
+      "nhom": "NHAC",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "NHAC-001-dau-hieu-5s.wav",
+          "byte": 1440044
+        },
+        {
+          "ten": "NHAC-001-diesel.wav",
+          "byte": 11520044
+        },
+        {
+          "ten": "NHAC-001-harmonic.wav",
+          "byte": 11520044
+        },
+        {
+          "ten": "NHAC-001-mix.wav",
+          "byte": 11520044
+        },
+        {
+          "ten": "NHAC-001-percussion.wav",
+          "byte": 11520044
+        },
+        {
+          "ten": "NHAC-001-theme.wav",
+          "byte": 11520044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 147600
+        },
+        {
+          "ten": "status.json",
+          "byte": 2162
+        }
+      ],
+      "qa": {
+        "certified": false,
+        "note": "PCM24/48 kHz; -3,82 dBTP; 4 stem cộng khớp; 40 giây và dấu 5 giây. Chưa nghe để chấm phối hoàn chỉnh/phong cách."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "NHAC-034": {
+      "ma": "NHAC-034",
+      "ten": "Nhạc mở đầu kênh",
+      "nhom": "NHAC",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "NHAC-034-diesel.wav",
+          "byte": 1728044
+        },
+        {
+          "ten": "NHAC-034-harmonic.wav",
+          "byte": 1728044
+        },
+        {
+          "ten": "NHAC-034-mix.wav",
+          "byte": 1728044
+        },
+        {
+          "ten": "NHAC-034-percussion.wav",
+          "byte": 1728044
+        },
+        {
+          "ten": "NHAC-034-theme.wav",
+          "byte": 1728044
+        },
+        {
+          "ten": "preview.png",
+          "byte": 146423
+        },
+        {
+          "ten": "status.json",
+          "byte": 1859
+        }
+      ],
+      "qa": {
+        "certified": false,
+        "note": "PCM24/48 kHz; -3,82 dBTP; 4 stem cộng khớp; đúng 6 giây. Chưa nghe để chấm nhận diện/phong cách."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    },
+    "GIONG-001": {
+      "ma": "GIONG-001",
+      "ten": "Giọng Khải",
+      "nhom": "GIONG",
+      "phu_thuoc": null,
+      "files": [
+        {
+          "ten": "GIONG-001-01.wav",
+          "byte": 367403
+        },
+        {
+          "ten": "GIONG-001-02.wav",
+          "byte": 364073
+        },
+        {
+          "ten": "GIONG-001-03.wav",
+          "byte": 229976
+        },
+        {
+          "ten": "GIONG-001-04.wav",
+          "byte": 286787
+        },
+        {
+          "ten": "GIONG-001-05.wav",
+          "byte": 319622
+        },
+        {
+          "ten": "GIONG-001-06.wav",
+          "byte": 390203
+        },
+        {
+          "ten": "GIONG-001-07.wav",
+          "byte": 358334
+        },
+        {
+          "ten": "GIONG-001-08.wav",
+          "byte": 493208
+        },
+        {
+          "ten": "GIONG-001-09.wav",
+          "byte": 289619
+        },
+        {
+          "ten": "GIONG-001-10.wav",
+          "byte": 321599
+        },
+        {
+          "ten": "GIONG-001-nghe-10-cau.wav",
+          "byte": 3822188
+        },
+        {
+          "ten": "preview.png",
+          "byte": 166031
+        },
+        {
+          "ten": "status.json",
+          "byte": 751
+        },
+        {
+          "ten": "voice.json",
+          "byte": 4591
+        }
+      ],
+      "qa": {
+        "certified": false,
+        "note": "Đã xác minh định dạng, mức đỉnh và quyền preset; ASR tiếng Việt lần đầu khớp 3/10 câu, tên Trâu Sắt bị nhận sai 3/3. ASR không thay cho nghe và chấm diễn xuất."
+      },
+      "trang_thai": "Bản thử chưa đạt hoặc chưa đủ bằng chứng QA"
+    }
+  },
+  "khong_dung_phim": true
+}

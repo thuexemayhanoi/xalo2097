@@ -1,0 +1,166 @@
+{
+  "nguong_v2": 85,
+  "nguong_v3": 92,
+  "nguyen_tac": "Tác giả không tự chấm; không thay đánh giá nghệ thuật bằng chỉ tiêu tệp. Chỉ chứng nhận khi đủ bằng chứng và đạt ngưỡng.",
+  "v2": {
+    "MAY-001": {
+      "score": 82,
+      "breakdown": [
+        19,
+        16,
+        15,
+        12,
+        13,
+        7
+      ],
+      "certified": false,
+      "note": "Hai hình trụ xuống nền là công cụ Boolean ẩn; lốp hiển thị thấp nhất -0,22 mm. Có 4 bộ điều khiển bánh xe; thiếu turn.mp4 bắt buộc, chất liệu và kiểu dáng cần tinh chỉnh. Chưa mở khóa MAY-002/CANH-009."
+    }
+  },
+  "v3": {
+    "DAOCU-048": {
+      "score": 87,
+      "revision": "bản sửa đã chấm lại",
+      "breakdown": [
+        17,
+        19,
+        15,
+        12,
+        14,
+        10
+      ],
+      "certified": false,
+      "note": "Thử khớp thật trên sàn thùng sau Trâu Sắt, khoảng hở mép 82,8 mm; nắp đóng/mở không xuyên lưới theo thử tĩnh. Chưa thử cabin; vật liệu và góc cạnh chưa chịu cận."
+    },
+    "CANH-001": {
+      "score": 89,
+      "revision": "bản sửa đã chấm lại",
+      "breakdown": [
+        20,
+        18,
+        15,
+        12,
+        14,
+        10
+      ],
+      "certified": false,
+      "note": "Đã mở Blender, đường Follow Path 22,290 m đo 5 mốc. Không còn hở trắng dưới bậc, rail có neo; vật liệu bàn thợ còn phẳng và khó đọc ở 1 cm."
+    },
+    "CANH-004": {
+      "score": 83,
+      "revision": "bản sửa đã chấm lại",
+      "breakdown": [
+        20,
+        14,
+        13,
+        12,
+        14,
+        10
+      ],
+      "certified": false,
+      "note": "Đã mở Blender, đường 60,604 m đo 5 mốc. Kiểu khối nhà lặp, thiếu thước tỷ lệ thị giác, chi tiết vũng/rãnh chưa tự nhiên."
+    },
+    "NHAC-001": {
+      "certified": false,
+      "note": "PCM24/48 kHz; -3,82 dBTP; 4 stem cộng khớp; 40 giây và dấu 5 giây. Chưa nghe để chấm phối hoàn chỉnh/phong cách."
+    },
+    "NHAC-034": {
+      "certified": false,
+      "note": "PCM24/48 kHz; -3,82 dBTP; 4 stem cộng khớp; đúng 6 giây. Chưa nghe để chấm nhận diện/phong cách."
+    },
+    "GIONG-001": {
+      "certified": false,
+      "note": "Đã xác minh định dạng, mức đỉnh và quyền preset; ASR tiếng Việt lần đầu khớp 3/10 câu, tên Trâu Sắt bị nhận sai 3/3. ASR không thay cho nghe và chấm diễn xuất."
+    },
+    "MAY-001": {
+      "score": 89,
+      "revision": "vòng 2 ảnh cận",
+      "breakdown": [
+        20,
+        17,
+        17,
+        13,
+        14,
+        8
+      ],
+      "certified": false,
+      "note": "Trâu Sắt dễ nhận diện; chữ, vết xước và hàn đọc được cách 50 cm. Mở Blender, 51.084 tam giác hiển thị đã đánh giá, 4 pivot bánh quay qua các mốc. Đèn nhìn như đĩa màu đào, còn thiếu tệp turn.mp4 bắt buộc; không đạt 92."
+    },
+    "VL-004": {
+      "score": 89,
+      "revision": "bản cuối đã chấm lại",
+      "breakdown": [
+        18,
+        18,
+        16,
+        12,
+        15,
+        10
+      ],
+      "certified": false,
+      "note": "Đã xem lại bản cuối; thấy mép tróc lộ thép và vết kéo thuôn, nhưng cầu còn bóng nhựa và vết xước hơi đồ họa."
+    },
+    "NGUOI-001": {
+      "score": 77,
+      "revision": "rev3",
+      "breakdown": [
+        17,
+        14,
+        15,
+        10,
+        13,
+        8
+      ],
+      "certified": false,
+      "note": "Ảnh cận 2048×1152, 8 góc và 3 trạng thái mặt mở được; 4 rig, 19 xương/rig, không link ngoài. Tư thế và mặt còn như mô hình đồ chơi; chưa có bằng chứng chuyển động và clip cảm xúc bắt buộc."
+    },
+    "VL-054": {
+      "score": 74,
+      "revision": "bản 640",
+      "breakdown": [
+        13,
+        17,
+        11,
+        9,
+        14,
+        10
+      ],
+      "certified": false,
+      "note": "Shader nối đúng các điều khiển khi mở ở Blender; tấm và cầu gần 20 cm. Ảnh đọc như vật liệu gốm, chưa thấy lỗ da/vùng dầu có sức thuyết phục."
+    },
+    "VL-057": {
+      "score": 91,
+      "revision": "bản cuối đã chấm lại",
+      "breakdown": [
+        19,
+        18,
+        17,
+        12,
+        15,
+        10
+      ],
+      "certified": false,
+      "note": "Đã mở Blender cả hai vật liệu có khóa 1/24/48 = 0,04/2,25/6,65. Hai ảnh tĩnh chứng minh độ sáng thay đổi; vân đồng đều và mức mạnh gần trắng."
+    },
+    "KX-001": {
+      "score": 87,
+      "revision": "bản cuối đã chấm lại",
+      "breakdown": [
+        19,
+        17,
+        18,
+        12,
+        15,
+        6
+      ],
+      "certified": false,
+      "note": "Ảnh beauty 1280×720 đã mở, alpha riêng 640×360 có dải 0–255; cache 120 khung. Thiếu clip kỹ thuật 5 giây, không chứng nhận."
+    }
+  },
+  "sfx": {
+    "so_ma": 8,
+    "so_wav": 44,
+    "do_lai_loop": "8 WAV vòng 20 giây; sai độ dốc 0–1 LSB, không bước nhảy; RMS ±10 ms lệch −0,42 đến +0,77 dB so với vùng 10–100 ms.",
+    "quy_tac": "Trang Tiêu chuẩn: V3 không áp dụng cho tiếng động, trái với 8 dòng đánh dấu cần V3. Không chứng nhận."
+  }
+}
