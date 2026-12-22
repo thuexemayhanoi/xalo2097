@@ -119,3 +119,6 @@
 
 - Đợt 2/7 · V1 · lô 34: DAOCU-061, DAOCU-062, DAOCU-063, DAOCU-073, DAOCU-075, DAOCU-076, DAOCU-077, DAOCU-078, DAOCU-079, DAOCU-080, đã QA 40. Lũy kế 192/698 Đạt, 0 lỗi, 506 chưa Đạt.
 - Kế tiếp: DAOCU-081, 082, 083, 084, 085, 086, 087, 088, 091, 093 (093 dùng lại dong_xe_con.glb). Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 35: DAOCU-081, DAOCU-082, DAOCU-083, DAOCU-084, DAOCU-085, DAOCU-086, DAOCU-087, DAOCU-088, DAOCU-091, DAOCU-093, đã QA 40. Lũy kế 202/698 Đạt, 0 lỗi, 496 chưa Đạt.
+- Kế tiếp: DAOCU-094, 095, 096, 097, 098, 099, 100, 101, 107, 108. Tra nguồn sẵn và Phụ thuộc; tham khảo thùng trong CANH-002 cho hai container. Chưa viết kịch bản đến khi đủ 698 món.

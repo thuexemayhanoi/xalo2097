@@ -1,0 +1,24 @@
+{
+  "ma": "DAOCU-084",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình ngoài và vật liệu nguyên bản của dự án, dấu hiệu hư cấu. Chỉ dùng làm đạo cụ hình ảnh V1.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Trạm bỏ hoang có mái, hai trụ giả, bảng ngừng hoạt động; không có hệ thống nhiên liệu.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 9.15,
+    "ram_dinh_mib": 229.9,
+    "blender": "4.3.2",
+    "tam_giac": 1705,
+    "code": "DAOCU-084",
+    "objects": 36,
+    "height_m": 4.259,
+    "ground_m": 0.0
+  }
+}

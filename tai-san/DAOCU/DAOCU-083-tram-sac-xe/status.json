@@ -1,0 +1,24 @@
+{
+  "ma": "DAOCU-083",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình ngoài và vật liệu nguyên bản của dự án, dấu hiệu hư cấu. Chỉ dùng làm đạo cụ hình ảnh V1.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Trạm sạc hư cấu có màn hình và tay cắm giả; chỉ dùng mô hình ngoài.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.64,
+    "ram_dinh_mib": 231.2,
+    "blender": "4.3.2",
+    "tam_giac": 574,
+    "code": "DAOCU-083",
+    "objects": 9,
+    "height_m": 1.971,
+    "ground_m": 0.001
+  }
+}
