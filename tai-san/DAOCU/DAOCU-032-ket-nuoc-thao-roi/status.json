@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-032",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Két tách rời, 21 gân mặt và tai lắp; lấy cỡ ngoài tham chiếu mặt trước Trâu Sắt.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.36,
+    "ram_dinh_mib": 237.5,
+    "blender": "4.3.2",
+    "tam_giac": 1604,
+    "code": "DAOCU-032",
+    "kich_thuoc_m": [
+      1.164,
+      0.212,
+      0.484
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

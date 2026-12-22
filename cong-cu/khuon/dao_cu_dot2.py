@@ -106,11 +106,107 @@ def build(code,where):
   line('quai_radio',[(-.10,.019,.165),(-.10,.02,.212),(.099,.02,.212),(.099,.019,.165)],.013,dark)
   target=(.02,0,.182);span=.77
  else:
-  sp={51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
+  sp={32:1.40,40:.55,50:.75,65:.73,66:.31,69:.27,70:.52,72:.56,89:2.63,90:2.88,51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
   for worn in ((0,1) if twin else (0,)):
    parent=origin('ban_da_dung' if worn else 'ban_moi',((-.52 if not worn else .52)*sp) if twin else 0)
    cm=md('vo_cu' if worn else 'vo_moi',(.52,.191,.055) if k in (51,59) else (.16,.257,.212),.54,.42,(.122,.094,.073) if worn else None)
-   if k==51:
+   if k==32:
+    box('khung_ket',(0,0,.242),(1.106,.115,.484),dark,.033)
+    box('tam_ruot_gia',(0,-.063,.242),(1.01,.029,.387),steel,.013)
+    for i in range(21):box('gan_ket_tinh',(-.461+i*.046,-.082,.242),(.018,.012,.343),dark,.003)
+    for z in (.08,.404):
+     box('tai_lap_tach',(0,-.005,z),(1.164,.082,.063),steel,.009)
+     for x in(-.484,.481):cyl('cham_moc',(x,-.051,z),.026,.029,dark,'y',15)
+    for sx in(-1,1):line('ong_ngoai_mau',[(sx*.511,.003,.315),(sx*.556,.055,.367),(sx*.557,.107,.416)],.028,steel)
+   elif k==40:
+    v=Path(__file__).resolve().parents[2]/'tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/MAY-001.blend'
+    with bpy.data.libraries.load(str(v),link=False) as (available,target_model):
+     assert 'MAY-001_lathe.004' in available.objects
+     target_model.objects=['MAY-001_lathe.004']
+    o=target_model.objects[0];group.objects.link(o)
+    o.parent=parent;o.matrix_parent_inverse.identity();o.location=(0,0,.127);o.name=code+'_mieng_coi_cabin_noi_bo'
+    box('chan_do_thao',(0,.077,.042),(.076,.125,.084),dark,.008)
+    box('mat_long_moc',(0,.087,.008),(.135,.154,.016),steel,.009)
+   elif k==50:
+    xam=md('vi_kim_loai',(.104,.159,.173),.55,.54)
+    blue=md('man_hinh_xanh',(.029,.28,.47),.39,.26,glow=1.45)
+    box('khung_day',(0,0,.145),(.421,.101,.29),xam,.023)
+    box('mat_so_ao',(0,-.056,.156),(.357,.029,.217),dark,.021)
+    box('tam_anh_xanh',(0,-.077,.162),(.298,.012,.166),blue,.016)
+    for i in range(7):box('vang_du_lieu',(-.103+i*.033,-.086,.172),(.021,.005,.035+i*.008),xam,.003)
+    for si in(-1,1):box('tai_gan',(si*.177,.006,.025),(.11,.129,.045),steel,.008)
+    badge('chu_loi','LÕI 09',(0,-.091,.104),.033,xam)
+   elif k==65:
+    f=md('vo_hop_cu' if worn else 'vo_hop_moi',(.49,.53,.42),.65,.23,(.21,.203,.137) if worn else None)
+    green=md('chu_thap_hu_cau',(.066,.258,.174),.68,.12)
+    box('than_hop',(0,0,.11),(.292,.182,.22),f,.028)
+    box('nap_hop',(0,-.089,.114),(.277,.040,.193),f,.017)
+    for si in(-1,1):box('khoa_hop',(si*.091,-.12,.191),(.033,.016,.044),dark,.006)
+    line('quai_hop',[(-.087,0,.208),(-.085,0,.253),(.085,0,.253),(.088,0,.208)],.012,steel)
+    box('dau_cong_ngang',(0,-.117,.127),(.118,.009,.035),green,.006)
+    box('dau_cong_doc',(0,-.117,.127),(.035,.009,.115),green,.006)
+    badge('nhan_hop','Y TẾ 09',(0,-.123,.052),.029,dark)
+   elif k==66:
+    blu=md('vo_xanh_chai',(.126,.314,.341),.56,.22,(.085,.17,.14) if worn else None)
+    lathe('vo_chai_do_cu',(0,0,0),[(.085,0),(.096,.027),(.090,.061),(.092,.474),(.082,.513),(.044,.557)],blu,21)
+    cyl('nap_kin_tinh',(0,0,.560),.045,.061,steel,'z',18)
+    box('the_so_09',(0,-.090,.305),(.136,.016,.144),cream,.016)
+    badge('nhan_hu_cau','OXY 09',(0,-.102,.308),.036,dark)
+   elif k in (69,70):
+    # Exaggerated, solid stage props. No bore, cartridge, firing controls, combustion or working parts.
+    glow=md('anh_cam_nhat',(.75,.19,.045),.42,.14,(.27,.115,.064) if worn else None,glow=.93)
+    shell=md('vo_tin_hieu_ao',(.40,.117,.055),.57,.12,(.20,.10,.065) if worn else None)
+    if k==69:
+     box('the_dau_tin_hieu',(0,0,.178),(.083,.106,.356),shell,.015)
+     box('manh_anh_dac',(0,-.059,.247),(.062,.016,.14),glow,.011)
+     box('de_day',(0,0,.038),(.118,.136,.077),dark,.016)
+     badge('the_san_khau','ĐÈN 09',(0,-.059,.128),.020,cream)
+    else:
+     box('khoi_tin_hieu_san_khau',(0,.015,.186),(.194,.099,.178),shell,.024)
+     box('chan_cam_san_khau',(-.026,.043,.079),(.095,.075,.158),dark,.020,rotation=(0,-.16,.04))
+     box('mui_bit_dac',(.107,.016,.234),(.078,.095,.112),glow,.019,rotation=(0,-.34,0))
+     box('tam_nhan_tin_hieu',(-.015,-.041,.193),(.143,.010,.053),glow,.010)
+     badge('the_san_khau','TÍN HIỆU',(-.018,-.053,.189),.022,cream)
+   elif k==72:
+    mapm=md('giay_vang_cu' if worn else 'giay_nga_moi',(.67,.547,.343),.88,0,(.34,.274,.192) if worn else None)
+    mapink=md('muc_xanh_ban_do',(.079,.216,.249),.79)
+    W=.30 if not worn else .27
+    for r in range(4):
+     z=.008+(.016 if r%2 and worn else .002 if r%2 else 0)
+     box('to_gap',(0,-.107+.070*r,z),(W,.073,.013),mapm,.003,rotation=(.07*(-1)**r if worn else 0,0,0))
+    for j in range(4):
+     z0=.019 if not worn else (.034 if j%2 else .018)
+     p=[(-W*.421,-.08+j*.034,z0),(-W*.179,-.075+j*.032,z0),(0,-.048+j*.020,z0),(W*.311,-.084+j*.037,z0)]
+     line('duong_hu_cau',p,.0031,mapink)
+    for j in range(5):cyl('moc_quan_sat',(-.097+j*.041,-.042+.018*sin(j),.019 if not worn else .032),.013,.006,orange,'z',15)
+    cu=bpy.data.curves.new(code+'_chu_ban_do','FONT');cu.body='KHU SỐ 9';cu.size=.026;cu.align_x='CENTER';cu.resolution_u=3
+    o=bpy.data.objects.new(cu.name,cu);group.objects.link(o);o.parent=parent;o.location=(0,.136,.048);cu.materials.append(dark)
+   elif k==89:
+    base=md('chan_barie',(.478,.517,.521),.56,.57)
+    blue=md('moc_barie_xanh',(.057,.275,.48),.38,.15,glow=1.1)
+    box('de_barie',(0,0,.074),(.42,.38,.148),dark,.028)
+    box('vo_tru',(0,0,.565),(.292,.298,.878),base,.038)
+    box('mat_tru',(0,-.158,.701),(.21,.053,.335),dark,.020)
+    badge('chu_barie','DỪNG', (0,-.194,.715),.055)
+    root=bpy.data.objects.new(code+'_ban_le_canh',None);group.objects.link(root);root.parent=parent
+    o=box('can_tao_hinh',(1.08,0,1.013),(2.17,.093,.163),base,.025)
+    for i in range(1,13):box('phan_mau',(i*.160,-.049,1.014),(.071,.018,.123),blue,.003)
+    root.location=(.02,0,.987)
+    for o in [o for o in group.objects if o.name.startswith((code+'_can_tao_hinh',code+'_phan_mau'))]:
+     P=o.location.copy();o.parent=root;o.location=P-root.location
+    for f,r0 in ((1,0),(21,-1.30),(44,0)):
+     root.rotation_euler.y=r0;root.keyframe_insert('rotation_euler',frame=f)
+    s.frame_start=1;s.frame_end=44;s.frame_set(1)
+   elif k==90:
+    screen=md('mang_anh_xanh',(.147,.369,.50),.40,.16,glow=.93)
+    box('de_man_hinh',(0,0,.09),(1.14,.58,.18),dark,.056)
+    for si in(-1,1):box('cot_man_hinh',(si*.33,.043,.66),(.151,.177,1.15),steel,.019)
+    box('khung_man_ngoai',(0,0,1.52),(2.05,.221,1.16),dark,.095)
+    box('mui_treo',(0,.018,2.09),(2.18,.318,.094),steel,.027)
+    box('man_hinh_2097',(0,-.122,1.52),(1.856,.047,.958),screen,.043)
+    badge('chu_tuyen','TUYẾN XANH 09',(0,-.157,1.69),.175,dark)
+    badge('chu_gio','2097  /  CHUYẾN TIẾP',(0,-.162,1.40),.095,dark)
+   elif k==51:
     box('than_can',(0,0,.166),(.232,.111,.332),cm,.026)
     line('quai_can',[(-.092,0,.31),(-.089,0,.359),(-.052,0,.376),(.048,0,.376),(.079,0,.332)],.016,cm)
     cyl('nap_kin',(.076,0,.349),.031,.035,dark,'z',18)
@@ -774,7 +870,7 @@ def build(code,where):
     for x in(-.12,.12):
      cyl('bot_mat_san',(x,-.166,.118),.026,.025,steel,'y',18)
     for j in range(3):box('so_vach_mat_duong',(-.038+j*.038,-.169,.047),(.023,.005,.007),cyan,.002)
-  highs={51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
+  highs={32:.49,40:.21,50:.32,65:.27,66:.61,69:.38,70:.34,72:.10,89:1.19,90:2.18,51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
   span=max(sp*2.20,highs[k]*2.38,3.37 if k==63 else 0,5.80 if k==93 else 0,1.23 if k==91 else 0,13.6 if k==84 else 0, 13.7 if k==97 else 0, 3.76 if k==116 else 0, 2.4 if k==111 else 0)
  def number(o,dg):
   e=o.evaluated_get(dg);m=e.to_mesh();m.calc_loop_triangles();n=len(m.loop_triangles);e.to_mesh_clear();return n
@@ -800,7 +896,7 @@ def build(code,where):
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.25,.28,.30,1);w.node_tree.nodes['Background'].inputs[1].default_value=.42
  cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);s.camera=cam
  cam.data.type='ORTHO';cam.data.ortho_scale=span;cam.location=((2.9*sc,-1.90*sc,1.69*sc) if k in (96,97) else (1.10*sc,-3.4*sc,2.19*sc));aim(cam,target)
- if k>=94:
+ if k>=94 or k in (32,40,50,65,66,69,70,72,89,90):
   bpy.context.view_layer.update()
   allverts=[o.matrix_world@Vector(p) for o in group.all_objects if o.type in ('MESH','FONT','CURVE') for p in o.bound_box]
   view=cam.matrix_world.inverted();pts=[view@v for v in allverts]
@@ -812,7 +908,7 @@ def build(code,where):
  s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'
  bpy.context.preferences.filepaths.save_version=0
  bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True)
- sources={62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
+ sources={40:'Dùng nguyên vỏ còi từ MAY-001 đã Đạt; canh1.blend không đọc được, chiếc còi giống hệt phần dùng trong gara. Phần gá mới chỉ để trình diễn.',32:'Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.',69:'Đèn tín hiệu điện ảnh giả, khối đặc, không chứa nhiên liệu, cơ chế cháy hay vận hành.',70:'Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.',62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
           93:'Thân dưới từ dong_xe_con.glb cùng repo; vỏ và chi tiết mới tự dựng.',
           94:'Tách donor GLB mẫu B khác DAOCU-093; tạo hình và vật liệu mới.',
           96:'Dáng container theo cấu trúc CANH-002; hình, vật liệu và lưới mới, thân 6,058 m.',

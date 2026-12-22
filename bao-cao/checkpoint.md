@@ -168,3 +168,6 @@
 
 - Đợt 3/7 · V1 · lô 50: NGUOI-008, NGUOI-014, NGUOI-015, NGUOI-016, NGUOI-023, NGUOI-024, NGUOI-029 QA 40; 310/698 Đạt, 4 lỗi, 388 chưa Đạt.
 - Kế tiếp nhóm DAOCU đợt 3: 032, 040, 050, 065, 066, 069, 070, 072, 089, 090. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 51: DAOCU-032, DAOCU-040, DAOCU-050, DAOCU-065, DAOCU-066, DAOCU-069, DAOCU-070, DAOCU-072, DAOCU-089, DAOCU-090 QA 40; 320/698 Đạt, 4 lỗi, 378 chưa Đạt.
+- Kế tiếp DAOCU-092, 136, 137, 138, 140, 141, 143. Chưa viết kịch bản khi chưa đủ 698.

@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-070",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Hai đạo cụ tín hiệu sân khấu giả dạng khối đặc, không nòng, cò hay bộ phận vận hành.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.64,
+    "ram_dinh_mib": 262.7,
+    "blender": "4.3.2",
+    "tam_giac": 534,
+    "code": "DAOCU-070",
+    "kich_thuoc_m": [
+      0.8,
+      0.136,
+      0.306
+    ],
+    "do_cao_day_m": -0.007
+  }
+}

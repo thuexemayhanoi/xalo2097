@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-089",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Barie tạo hình 2097, chữ Việt và cánh có keyframe mở/đóng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.73,
+    "ram_dinh_mib": 253.3,
+    "blender": "4.3.2",
+    "tam_giac": 817,
+    "code": "DAOCU-089",
+    "kich_thuoc_m": [
+      2.375,
+      0.384,
+      1.095
+    ],
+    "do_cao_day_m": 0.0
+  }
+}
