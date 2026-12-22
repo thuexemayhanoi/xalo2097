@@ -21,3 +21,6 @@
 
 - Đợt 1 / V1, lô 06: NGUOI-001, NGUOI-021, NGUOI-022. Lũy kế 27/640 đạt, 4 lỗi; lỗi trong lô: NGUOI-001, NGUOI-021, NGUOI-022.
 - Kế tiếp: DAOCU-001..DAOCU-010.
+
+- Đợt 1 / V1, lô 07: DAOCU-001, DAOCU-002, DAOCU-003, DAOCU-004, DAOCU-005, DAOCU-006, DAOCU-007, DAOCU-008, DAOCU-009, DAOCU-010. Lũy kế 37/640 đạt, 4 lỗi; lỗi trong lô: không.
+- Kế tiếp: DAOCU-011..DAOCU-020.
