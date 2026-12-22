@@ -1,0 +1,127 @@
+{
+  "ma": "CANH-001",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "tai-san/CANH/CANH-001-gara-ngoai-o/v2/CANH-001.blend",
+  "giay_phep": "Hình học, chữ/phông bố cục và shader mới tự dựng; giữ giấy phép V2; DejaVu Sans Bold do DejaVu/Bitstream cấp; đọc DEJAVU-LICENSE.txt đi kèm.",
+  "anh_px": [
+    640,
+    360
+  ],
+  "seed": 2097,
+  "tam_giac": 47128,
+  "so_object_V2_giu_nguyen": 129,
+  "render": {
+    "preview.png": {
+      "camera": "CANH-001_v2_cam1",
+      "giay": 37.19,
+      "QA_fill": false
+    },
+    "goc-02-can-10mm.png": {
+      "camera": "CANH-001_v3_cam_tap_khay",
+      "giay": 30.04,
+      "QA_fill": true
+    },
+    "goc-03-vien_ham.png": {
+      "camera": "CANH-001_v3_cam_vien_ham",
+      "giay": 34.53,
+      "QA_fill": false
+    }
+  },
+  "time_total_s": 102.11,
+  "rss_dinh_MiB": 537.7,
+  "blender": "4.3.2",
+  "cycles_CPU_OIDN": true,
+  "ghi_chu": {
+    "vung_can_canh": "Bàn thợ + viền hầm + mặt đồng hồ",
+    "kich_thuoc_chi_tiet_m": [
+      0.01,
+      0.011,
+      0.017,
+      0.026,
+      0.041
+    ],
+    "mat_bang_gara_m": [
+      12,
+      18
+    ],
+    "gioi_han": "Chi tiết tập trung quanh bàn và mép hầm; không áp 1 cm cho mái và nền toàn cảnh.",
+    "camera_path": {
+      "camera": "CANH-001_v3_cam_route_kiem_tra",
+      "guide": "CANH-001_v2_guong_duong_may",
+      "vo_tuyen_diem_m": [
+        {
+          "frame": 1,
+          "pos_m": [
+            4.54,
+            -7.76,
+            2.55
+          ],
+          "nhin": [
+            -0.4083,
+            0.9047,
+            -0.1214
+          ]
+        },
+        {
+          "frame": 25,
+          "pos_m": [
+            0.8992,
+            -7.1041,
+            2.3872
+          ],
+          "nhin": [
+            -0.0944,
+            0.9877,
+            -0.1247
+          ]
+        },
+        {
+          "frame": 49,
+          "pos_m": [
+            -4.5734,
+            -2.7645,
+            2.1496
+          ],
+          "nhin": [
+            0.6638,
+            0.7351,
+            -0.1378
+          ]
+        },
+        {
+          "frame": 73,
+          "pos_m": [
+            1.07,
+            2.7478,
+            2.416
+          ],
+          "nhin": [
+            -0.6367,
+            -0.2665,
+            -0.7236
+          ]
+        },
+        {
+          "frame": 97,
+          "pos_m": [
+            3.93,
+            5.1,
+            2.55
+          ],
+          "nhin": [
+            -0.7843,
+            -0.5588,
+            -0.2694
+          ]
+        }
+      ],
+      "do_dai_chan_m": 22.29,
+      "timing": "chỉ kiểm transform trong Blender, không render phim"
+    }
+  },
+  "khong_phim": "Chỉ ảnh PNG tĩnh. Chưa tự chấm V2/V3.",
+  "cap_nhat": "2026-12-22",
+  "giay_phep_font": "DEJAVU-LICENSE.txt",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU OIDN"
+}

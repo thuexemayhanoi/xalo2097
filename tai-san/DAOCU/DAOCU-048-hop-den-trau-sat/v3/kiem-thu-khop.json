@@ -1,0 +1,39 @@
+{
+  "mien_thu": "sàn thùng sau MAY-001, góc trái gần cabin; chưa khẳng định hợp cabin CANH-009 hoặc chỗ gắn chính thức",
+  "plate_xyz_m": [
+    -0.81,
+    -0.388,
+    1.1116000143051148
+  ],
+  "scope_geometric": "BVH lưới đánh giá hai vị trí của nắp; không tuyên bố mô phỏng độ bền hoặc chuyển động liên tục.",
+  "units": "m",
+  "trang_thai": {
+    "lap": {
+      "kich_thuoc_m": [
+        0.484,
+        0.3305,
+        0.3065
+      ],
+      "do_nang_nap_m": 0.0,
+      "khe_den_vach_truoc_m": 0.1917,
+      "khe_den_vach_hong_m": 0.0828,
+      "khe_san_m": 0.0016,
+      "luoi_xuyen_xe": []
+    },
+    "thao_nap": {
+      "kich_thuoc_m": [
+        0.484,
+        0.3305,
+        0.4465
+      ],
+      "do_nang_nap_m": 0.14,
+      "khe_den_vach_truoc_m": 0.1917,
+      "khe_den_vach_hong_m": 0.0828,
+      "khe_san_m": 0.0016,
+      "luoi_xuyen_xe": []
+    }
+  },
+  "hinh": "goc-04-thu-ty-le.png",
+  "checkpoint_nguon": "tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/v2/MAY-001.blend",
+  "giay_render": 20.7
+}

@@ -1,0 +1,50 @@
+{
+  "ma": "DAOCU-048",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "tai-san/DAOCU/DAOCU-048-hop-den-trau-sat/v2/DAOCU-048.blend",
+  "giay_phep": "Hình học, chữ/phông bố cục và shader mới tự dựng; giữ giấy phép V2; DejaVu Sans Bold do DejaVu/Bitstream cấp; đọc DEJAVU-LICENSE.txt đi kèm.",
+  "anh_px": [
+    640,
+    360
+  ],
+  "seed": 2097,
+  "tam_giac": 10422,
+  "so_object_V2_giu_nguyen": 14,
+  "render": {
+    "preview.png": {
+      "camera": "DAOCU-048_v3_cam_hop_ngoai",
+      "giay": 14.27,
+      "QA_fill": true
+    },
+    "goc-02-nhan.png": {
+      "camera": "DAOCU-048_v3_cam_mat_hop",
+      "giay": 17.19,
+      "QA_fill": true
+    },
+    "goc-03-nap-thao.png": {
+      "camera": "DAOCU-048_v3_cam_hop_mo",
+      "giay": 12.79,
+      "QA_fill": true
+    }
+  },
+  "time_total_s": 44.34,
+  "rss_dinh_MiB": 506.9,
+  "blender": "4.3.2",
+  "cycles_CPU_OIDN": true,
+  "giay_phep_font": "DEJAVU-LICENSE.txt",
+  "cap_nhat": "2026-12-22",
+  "phien_ban_cong_cu": "4.3.2 / Cycles CPU OIDN",
+  "ghi_chu": {
+    "cum_nap": "DAOCU-048_v3_cum_nap_thao",
+    "co_canh_thao_nap_m": 0.14,
+    "vo_V2_m": [
+      0.44,
+      0.3,
+      0.272
+    ],
+    "gioi_han": "sàn thùng sau MAY-001, góc trái gần cabin; chưa khẳng định hợp cabin CANH-009 hoặc chỗ gắn chính thức"
+  },
+  "khong_phim": "Chỉ ảnh PNG tĩnh. Chưa tự chấm V2/V3.",
+  "thu_khop": "kiem-thu-khop.json"
+}
