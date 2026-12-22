@@ -1,0 +1,80 @@
+{
+  "ma": "NHAC-001",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Bản phối viết và tạo âm thủ tục riêng cho Xá Lộ 2097, giữ tế bào giai điệu Trâu Sắt từ V2, không mẫu âm ngoài. Có tái dùng ý tưởng nhạc tổng hợp từ am-thanh/hmusic.py, không chép nhạc có sẵn.",
+  "giay_phep": "Bản gốc của dự án, không phụ thuộc mẫu âm bên thứ ba.",
+  "seed": 20970139,
+  "dinh_dang": "WAV PCM24 48 kHz stereo",
+  "thang_gioi_han": "Đỉnh mẫu và đỉnh ước nội suy 4× đều ≤ -3 dB; bốn lớp cộng chính xác đến mẫu PCM24 cho bản tổng.",
+  "nhip_bpm": 60,
+  "motif": "D3 D3 F3 C3 (chuyển quãng phù hợp với bản nhận diện)",
+  "so_stem": 4,
+  "diem_cat_giay": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40
+  ],
+  "huong_dan_cat": [
+    "0: tín hiệu máy đầu tiên",
+    "8: chủ đề rõ",
+    "16: lớp tối nhường lời thoại",
+    "24: mở rộng cao trào",
+    "32: trở lại chủ đề và kết",
+    "40: kết sạch"
+  ],
+  "dau_hieu_ngan_giay": 5,
+  "file": [
+    {
+      "tep": "NHAC-001-percussion.wav",
+      "giay": 40.0,
+      "dbfs_peak": -12.569,
+      "dbtp_4x": -12.563,
+      "dbfs_rms": -36.488,
+      "bytes": 11520044
+    },
+    {
+      "tep": "NHAC-001-diesel.wav",
+      "giay": 40.0,
+      "dbfs_peak": -10.444,
+      "dbtp_4x": -10.439,
+      "dbfs_rms": -21.813,
+      "bytes": 11520044
+    },
+    {
+      "tep": "NHAC-001-harmonic.wav",
+      "giay": 40.0,
+      "dbfs_peak": -12.565,
+      "dbtp_4x": -12.56,
+      "dbfs_rms": -24.162,
+      "bytes": 11520044
+    },
+    {
+      "tep": "NHAC-001-theme.wav",
+      "giay": 40.0,
+      "dbfs_peak": -8.741,
+      "dbtp_4x": -8.736,
+      "dbfs_rms": -21.454,
+      "bytes": 11520044
+    },
+    {
+      "tep": "NHAC-001-mix.wav",
+      "giay": 40.0,
+      "dbfs_peak": -3.826,
+      "dbtp_4x": -3.82,
+      "dbfs_rms": -17.575,
+      "bytes": 11520044
+    },
+    {
+      "tep": "NHAC-001-dau-hieu-5s.wav",
+      "giay": 5.0,
+      "dbfs_peak": -7.115,
+      "dbtp_4x": -7.11,
+      "dbfs_rms": -19.474,
+      "bytes": 1440044
+    }
+  ]
+}

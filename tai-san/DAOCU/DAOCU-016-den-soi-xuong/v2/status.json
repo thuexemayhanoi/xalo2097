@@ -1,0 +1,23 @@
+{
+  "ma": "DAOCU-016",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
+  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
+  "phan_loai": {
+    "thep": "001",
+    "VL-004_son_cam": "004",
+    "khung_den": "019",
+    "DAOCU-016_tin_hieu": "057"
+  },
+  "tam_giac": 556,
+  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
+  "anh": [
+    640,
+    360
+  ],
+  "giay_render": 24.3,
+  "bo_nho_dinh_mib": 478.2,
+  "ghi_chu": [],
+  "oidn": true
+}

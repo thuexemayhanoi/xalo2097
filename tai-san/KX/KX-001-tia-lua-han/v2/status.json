@@ -1,0 +1,22 @@
+{
+  "ma": "KX-001",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Đường đi cong và nảy sàn theo mô-típ hạt của trau-sat-gara/post.py; đèn giảm/tăng mềm.; thuộc chủ dự án.",
+  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
+  "ten": "Tia hàn",
+  "render_giay": [
+    23.22,
+    24.04,
+    6.77
+  ],
+  "tong_giay": 54.37,
+  "ram_dinh_mib": 498.0,
+  "preset": [
+    0.68,
+    1.0
+  ],
+  "layer": "Beauty + FX_RGBA",
+  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
+  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+}

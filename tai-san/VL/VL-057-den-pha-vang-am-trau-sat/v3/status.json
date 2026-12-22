@@ -1,0 +1,83 @@
+{
+  "ma": "VL-057",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "ten": "Đèn pha vàng ấm Trâu Sắt",
+  "mo_ta": "Mặt đèn vàng ấm: vân dập quang học và xước tóc nhỏ trên lớp trong, nhiệt độ ánh vàng có thể chỉnh.",
+  "nguon": "nguon-co-san/trau-sat-gara/scene.py / LAMP; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
+  "giay_phep": "Mạng shader, mẫu cảnh và ảnh cái này tự dựng cho chủ dự án, không thư viện ảnh ngoài.",
+  "nguon_v2": "tai-san/VL/VL-057-den-pha-vang-am-trau-sat/v2/VL-057.blend",
+  "sha256_nguon_v2": "bb169020f4118f88f2e8808367f02fdb4236f4b48d904823abb280d98be416f0",
+  "phien_ban": "4.3.2",
+  "cam_m": 0.2,
+  "macro_png": "macro_20cm.png",
+  "preview_png": "preview.png",
+  "render_px": [
+    640,
+    360
+  ],
+  "render_s": 28.689,
+  "tong_s": 28.884,
+  "ram_dinh_mib": 481.6,
+  "cycles_cpu": true,
+  "oidn": true,
+  "bo_tham_so": {
+    "VL-057_vat_lieu": [
+      "V3_Cuong_do_den",
+      "V3_Van_kinh",
+      "V3_Do_tray",
+      "V3_Kelvin"
+    ],
+    "VL-057_ban": [
+      "V3_Cuong_do_den",
+      "V3_Van_kinh",
+      "V3_Do_tray",
+      "V3_Kelvin"
+    ]
+  },
+  "doi_tuong_goc_giu_nguyen": 9,
+  "revision": "Macro đã cân đèn",
+  "doi_chieu_ky_thuat": {
+    "png_kich_thuoc": {
+      "den_cao.png": [
+        640,
+        360
+      ],
+      "den_thap.png": [
+        640,
+        360
+      ],
+      "macro_20cm.png": [
+        640,
+        360
+      ],
+      "preview.png": [
+        640,
+        360
+      ]
+    },
+    "den_thap.png_muc_xam_o_cau": 126.8,
+    "den_cao.png_muc_xam_o_cau": 231.96
+  },
+  "kiem_nut_den": {
+    "cau_hinh": "Máy 20cm khóa nguyên, cùng nguồn đèn yếu cho cả hai ảnh để nhìn đèn thực sự phát sáng. Bản .blend lưu key điều chỉnh và mở ở frame 24 mặc định.",
+    "keyframes": {
+      "1": 0.04,
+      "24": 2.25,
+      "48": 6.65
+    },
+    "cung_kelvin": 2570.0,
+    "anh": {
+      "den_thap.png": {
+        "frame": 1,
+        "gia_tri": 0.04,
+        "giay": 22.583
+      },
+      "den_cao.png": {
+        "frame": 48,
+        "gia_tri": 6.65,
+        "giay": 21.905
+      }
+    }
+  }
+}

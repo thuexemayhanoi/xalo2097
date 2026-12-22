@@ -1,0 +1,14 @@
+{
+  "ma": "GIONG-001",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Thoại tự viết cho Xá Lộ 2097, tái dùng preset trong thư viện dự án.",
+  "giay_phep": "VieNeu-TTS v3 Turbo và preset Thiện Minh: Apache-2.0, Phạm Nguyễn Ngọc Bảo. Xem nguon-co-san/nguoi-va-giong/voice_director/LICENSES.md. Không clone, không bản thu người thật, không phát tán weights.",
+  "dinh_dang": "PCM24 48 kHz mono",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "dinh_cao_nhat_dbtp": -5.382,
+  "ghi_chu": "Chưa xác nhận nghệ thuật và phát âm; người chấm cần nghe từng câu, nhất là Trâu Sắt và Thành Phố Số Chín.",
+  "mau_nghe": "GIONG-001-nghe-10-cau.wav",
+  "bang_thoai": "voice.json"
+}

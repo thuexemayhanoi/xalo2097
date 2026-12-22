@@ -1,0 +1,41 @@
+{
+  "ma": "NGUOI-001",
+  "cap": "V3",
+  "bpy": "4.3.2",
+  "he_4_rig_giu_nguyen": [
+    "NGUOI-001_v2_Rig1",
+    "NGUOI-001_v2_Rig2",
+    "NGUOI-001_v2_Rig3",
+    "NGUOI-001_v2_Rig4"
+  ],
+  "ten_object_cu_giu_nguyen": 221,
+  "heads": [
+    {
+      "object": "NGUOI-001_v3_1_mat_dieu_khac",
+      "watertight": true,
+      "triangles": 12096
+    },
+    {
+      "object": "NGUOI-001_v3_2_mat_dieu_khac",
+      "watertight": true,
+      "triangles": 12096
+    },
+    {
+      "object": "NGUOI-001_v3_3_mat_dieu_khac",
+      "watertight": true,
+      "triangles": 12096
+    },
+    {
+      "object": "NGUOI-001_v3_4_mat_dieu_khac",
+      "watertight": true,
+      "triangles": 12096
+    }
+  ],
+  "du_lieu_ngoai": 0,
+  "controls_checked": [
+    "Mo_mieng",
+    "Nang_may",
+    "Chop"
+  ],
+  "khong_quy_doi_thanh_diem": "Chỉ kiểm kỹ thuật bằng cách mở lại .blend và đo; không phải QA độc lập."
+}

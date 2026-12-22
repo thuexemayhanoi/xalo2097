@@ -1,0 +1,17 @@
+{
+  "ma": "NGUOI-001",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Lưới loft nhân vật hoàn toàn mới, dùng shader nguyên bản từ scene.py; không dùng mẫu mặt người thật.; thuộc chủ dự án.",
+  "giay_phep": "Ngoại hình gốc của dự án, rig và nét mặt tự dựng.",
+  "so_bien_the": 4,
+  "so_bieu_cam": 15,
+  "so_khau_hinh": 10,
+  "gioi_han": "Chưa thử đi/ngồi tự nhiên hoặc lồng thoại; chưa render clip.",
+  "render_giay": [
+    36.38,
+    35.02
+  ],
+  "ram_dinh_mib": 521.9,
+  "tong_giay": 78.79
+}

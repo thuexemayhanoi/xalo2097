@@ -1,0 +1,126 @@
+{
+  "id": "GIONG-001",
+  "nhan_vat": "Khải",
+  "preset": "Thiện Minh",
+  "engine": "VieNeu-TTS v3 Turbo",
+  "cam_xuc": [
+    "cang_thang",
+    "dien_tinh",
+    "met_moi",
+    "nhe_nhom",
+    "quyet_doan"
+  ],
+  "beat": "Tốc độ, cao độ nhẹ và cách ngắt theo câu. Không gắn khung hình.",
+  "samples": [
+    {
+      "tep": "GIONG-001-01.wav",
+      "cau": "Đừng tắt đèn. Để tôi xem lại hộp cầu chì.",
+      "cam_xuc": "dien_tinh",
+      "tempo": 0.96,
+      "pitch_semitone": -0.22,
+      "them_db": 0,
+      "giay": 2.779,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -22.069
+    },
+    {
+      "tep": "GIONG-001-02.wav",
+      "cau": "Đặt cờ lê xuống bàn, ngay cạnh tấm thép.",
+      "cam_xuc": "dien_tinh",
+      "tempo": 0.97,
+      "pitch_semitone": -0.22,
+      "them_db": 0,
+      "giay": 2.423,
+      "peak_dbfs": -3.786,
+      "rms_dbfs": -21.0
+    },
+    {
+      "tep": "GIONG-001-03.wav",
+      "cau": "Khoan đã. Kim đồng hồ đang chạy ngược.",
+      "cam_xuc": "cang_thang",
+      "tempo": 1.08,
+      "pitch_semitone": 0.17,
+      "them_db": 0.4,
+      "giay": 2.007,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -21.957
+    },
+    {
+      "tep": "GIONG-001-04.wav",
+      "cau": "Lùi lại! Đừng chạm vào sợi dây ấy.",
+      "cam_xuc": "cang_thang",
+      "tempo": 1.09,
+      "pitch_semitone": 0.24,
+      "them_db": 0.4,
+      "giay": 2.165,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -21.149
+    },
+    {
+      "tep": "GIONG-001-05.wav",
+      "cau": "Khóa cửa gara. Tôi sẽ đưa Trâu Sắt ra ngoài.",
+      "cam_xuc": "quyet_doan",
+      "tempo": 1.02,
+      "pitch_semitone": -0.13,
+      "them_db": 1,
+      "giay": 2.989,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -22.027
+    },
+    {
+      "tep": "GIONG-001-06.wav",
+      "cau": "Còn bảy ngày. Chúng ta bắt đầu ngay bây giờ.",
+      "cam_xuc": "quyet_doan",
+      "tempo": 1.035,
+      "pitch_semitone": -0.13,
+      "them_db": 1,
+      "giay": 2.495,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -22.013
+    },
+    {
+      "tep": "GIONG-001-07.wav",
+      "cau": "Tôi chưa ngủ. Chỉ cần ngồi yên một lát thôi.",
+      "cam_xuc": "met_moi",
+      "tempo": 0.9,
+      "pitch_semitone": -0.42,
+      "them_db": -1.1,
+      "giay": 2.819,
+      "peak_dbfs": -4.753,
+      "rms_dbfs": -22.1
+    },
+    {
+      "tep": "GIONG-001-08.wav",
+      "cau": "Buổi sáng ở Thành Phố Số Chín từng yên tĩnh hơn thế này.",
+      "cam_xuc": "met_moi",
+      "tempo": 0.89,
+      "pitch_semitone": -0.39,
+      "them_db": -1.0,
+      "giay": 3.473,
+      "peak_dbfs": -4.393,
+      "rms_dbfs": -22.0
+    },
+    {
+      "tep": "GIONG-001-09.wav",
+      "cau": "Nổ rồi. Tôi nghe thấy nó chạy đều.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.99,
+      "pitch_semitone": 0.27,
+      "them_db": 0.12,
+      "giay": 2.177,
+      "peak_dbfs": -3.993,
+      "rms_dbfs": -20.88
+    },
+    {
+      "tep": "GIONG-001-10.wav",
+      "cau": "Tốt rồi, Trâu Sắt. Mình còn đi được.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.98,
+      "pitch_semitone": 0.3,
+      "them_db": 0.14,
+      "giay": 2.42,
+      "peak_dbfs": -3.75,
+      "rms_dbfs": -20.989
+    }
+  ]
+}

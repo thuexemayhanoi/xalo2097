@@ -1,0 +1,16 @@
+{
+  "ma": "MAY-001",
+  "duration_s": 4,
+  "fps": 12,
+  "frames": 48,
+  "pixel": [
+    384,
+    216
+  ],
+  "am_thanh": false,
+  "boolean_helpers_follow_camion": 6,
+  "hoan_tat_decode": true,
+  "khoang_cach_banh_theo_goc_quay_m": 2.92234,
+  "muc_dich": "Chỉ quay quanh tài sản trên nền tĩnh, đồng thời kiểm bánh quay và thân dịch chuyển. Không phải cảnh phim.",
+  "giay_tong": 219.9
+}

@@ -1,0 +1,269 @@
+{
+  "truc_quay": "X",
+  "huong_goc_xe": "-Y",
+  "phuong_phap": "Đọc pose Blender đã đánh giá; đo bbox lưới con tại 9 mốc. Không kết luận kiểm va chạm toàn liên tục.",
+  "so_moc": 9,
+  "poses": [
+    {
+      "frame": 1,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 0.0,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 0.0,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 0.0,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 0.0,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 0.785398,
+          "day_lop_m": -0.009069,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 0.785398,
+          "day_lop_m": -0.009069,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 0.785398,
+          "day_lop_m": -0.009069,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 0.785398,
+          "day_lop_m": -0.009069,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 25,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 1.570796,
+          "day_lop_m": -0.008402,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 1.570796,
+          "day_lop_m": -0.008403,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 1.570796,
+          "day_lop_m": -0.008402,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 1.570796,
+          "day_lop_m": -0.008403,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 37,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 2.356194,
+          "day_lop_m": -0.010351,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 2.356194,
+          "day_lop_m": -0.010351,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 2.356194,
+          "day_lop_m": -0.010351,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 2.356194,
+          "day_lop_m": -0.010351,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 49,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 3.141593,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 3.141593,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 3.141593,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 3.141593,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 61,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 3.926991,
+          "day_lop_m": -0.009069,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 3.926991,
+          "day_lop_m": -0.009069,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 3.926991,
+          "day_lop_m": -0.009069,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 3.926991,
+          "day_lop_m": -0.009069,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 73,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 4.712389,
+          "day_lop_m": -0.008403,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 4.712389,
+          "day_lop_m": -0.008403,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 4.712389,
+          "day_lop_m": -0.008403,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 4.712389,
+          "day_lop_m": -0.008403,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 85,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 5.497787,
+          "day_lop_m": -0.01035,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 5.497787,
+          "day_lop_m": -0.01035,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 5.497787,
+          "day_lop_m": -0.01035,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 5.497787,
+          "day_lop_m": -0.01035,
+          "so_mesh": 60
+        }
+      ]
+    },
+    {
+      "frame": 97,
+      "banh": [
+        {
+          "object": "MAY-001_v2_quay_banh_P1",
+          "goc_rad": 6.283185,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_P2",
+          "goc_rad": 6.283185,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T1",
+          "goc_rad": 6.283185,
+          "day_lop_m": -0.000224,
+          "so_mesh": 30
+        },
+        {
+          "object": "MAY-001_v2_quay_banh_T2",
+          "goc_rad": 6.283185,
+          "day_lop_m": -0.000224,
+          "so_mesh": 60
+        }
+      ]
+    }
+  ]
+}

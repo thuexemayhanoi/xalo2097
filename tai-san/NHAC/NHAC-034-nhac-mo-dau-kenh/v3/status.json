@@ -1,0 +1,67 @@
+{
+  "ma": "NHAC-034",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Bản phối viết và tạo âm thủ tục riêng cho Xá Lộ 2097, giữ tế bào giai điệu Trâu Sắt từ V2, không mẫu âm ngoài. Có tái dùng ý tưởng nhạc tổng hợp từ am-thanh/hmusic.py, không chép nhạc có sẵn.",
+  "giay_phep": "Bản gốc của dự án, không phụ thuộc mẫu âm bên thứ ba.",
+  "seed": 20970172,
+  "dinh_dang": "WAV PCM24 48 kHz stereo",
+  "thang_gioi_han": "Đỉnh mẫu và đỉnh ước nội suy 4× đều ≤ -3 dB; bốn lớp cộng chính xác đến mẫu PCM24 cho bản tổng.",
+  "nhip_bpm": 60,
+  "motif": "D3 D3 F3 C3, đối quãng D4 ở kết",
+  "so_stem": 4,
+  "diem_cat_giay": [
+    0,
+    3.9,
+    6
+  ],
+  "huong_dan_cat": [
+    "0: va thép và tín hiệu",
+    "1,26: câu đáp mô-típ",
+    "3,9: đỉnh của dấu hiệu và đuôi âm",
+    "6: kết sạch"
+  ],
+  "dau_hieu_ngan_giay": 6,
+  "file": [
+    {
+      "tep": "NHAC-034-percussion.wav",
+      "giay": 6.0,
+      "dbfs_peak": -12.981,
+      "dbtp_4x": -12.942,
+      "dbfs_rms": -32.664,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-diesel.wav",
+      "giay": 6.0,
+      "dbfs_peak": -10.994,
+      "dbtp_4x": -10.989,
+      "dbfs_rms": -19.863,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-harmonic.wav",
+      "giay": 6.0,
+      "dbfs_peak": -13.464,
+      "dbtp_4x": -13.458,
+      "dbfs_rms": -23.712,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-theme.wav",
+      "giay": 6.0,
+      "dbfs_peak": -8.311,
+      "dbtp_4x": -8.305,
+      "dbfs_rms": -19.542,
+      "bytes": 1728044
+    },
+    {
+      "tep": "NHAC-034-mix.wav",
+      "giay": 6.0,
+      "dbfs_peak": -3.826,
+      "dbtp_4x": -3.82,
+      "dbfs_rms": -15.675,
+      "bytes": 1728044
+    }
+  ]
+}

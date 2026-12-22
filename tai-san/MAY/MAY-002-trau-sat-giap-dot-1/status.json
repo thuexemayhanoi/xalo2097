@@ -1,0 +1,22 @@
+{
+  "ma": "MAY-002",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 11,
+  "tam_giac": 13510,
+  "nguon": "Tự dựng lại từ phần xe của nguon-co-san/trau-sat-gara/scene.py",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "loi_con_lai": [
+    "V2: tinh chỉnh diễn hoạt bánh, kính và ánh sáng; mẫu V1 chỉ để dựng thử."
+  ],
+  "cap_nhat": "2026-12-22",
+  "qa": "Đã mở 4 góc và mở lại blend; thân, nhóm bánh và cabin riêng.",
+  "metrics": {
+    "tam_giac": 13510,
+    "giay": 9.1,
+    "ram_dinh_mib": 322.4,
+    "blender": "4.3.2"
+  }
+}

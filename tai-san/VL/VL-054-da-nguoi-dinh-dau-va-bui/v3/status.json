@@ -1,0 +1,50 @@
+{
+  "ma": "VL-054",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "ten": "Da người dính dầu và bụi",
+  "mo_ta": "Da dính dầu: lỗ nhỏ có quy mô theo mét, vùng dầu đứt mảng bắt đèn, bụi mờ ở ngoài vùng dầu.",
+  "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
+  "giay_phep": "Mạng shader, mẫu cảnh và ảnh cái này tự dựng cho chủ dự án, không thư viện ảnh ngoài.",
+  "nguon_v2": "tai-san/VL/VL-054-da-nguoi-dinh-dau-va-bui/v2/VL-054.blend",
+  "sha256_nguon_v2": "cfde9ef06a675287f597fae666e2cfe85c16848c0bba03be26d035f52f8fea9c",
+  "phien_ban": "4.3.2",
+  "cam_m": 0.2,
+  "macro_png": "macro_20cm.png",
+  "preview_png": "preview.png",
+  "render_px": [
+    640,
+    360
+  ],
+  "render_s": 29.942,
+  "tong_s": 30.135,
+  "ram_dinh_mib": 479.7,
+  "cycles_cpu": true,
+  "oidn": true,
+  "bo_tham_so": {
+    "VL-054_vat_lieu": [
+      "V3_Vi_lo_da",
+      "V3_Dau",
+      "V3_Bui"
+    ],
+    "VL-054_ban": [
+      "V3_Vi_lo_da",
+      "V3_Dau",
+      "V3_Bui"
+    ]
+  },
+  "doi_tuong_goc_giu_nguyen": 7,
+  "revision": "Macro đã cân đèn",
+  "doi_chieu_ky_thuat": {
+    "png_kich_thuoc": {
+      "macro_20cm.png": [
+        640,
+        360
+      ],
+      "preview.png": [
+        640,
+        360
+      ]
+    }
+  }
+}

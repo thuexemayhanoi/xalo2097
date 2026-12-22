@@ -1,0 +1,32 @@
+{
+  "ma": "CANH-004",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Tái sử dụng glb/pho_cao_tang.glb của chủ dự án, đổi màu và thêm mô-đun theo quận.; thuộc chủ dự án.",
+  "giay_phep": "Hình học và shader bổ sung tự dựng, giữ giấy phép tài sản gốc.",
+  "phien_ban": "4.3.2",
+  "anh": [
+    640,
+    360
+  ],
+  "tam_giac": 28094,
+  "render_tung_goc_giay": [
+    35.955,
+    99.461,
+    76.339
+  ],
+  "rss_dinh_mib": 310.2,
+  "tong_giay": 212.632,
+  "dieu_khien": [],
+  "vat_lieu": [
+    "CANH-004_v2_thep_xam",
+    "gach_x",
+    "san_dinh_dau",
+    "thep"
+  ],
+  "ghi_chu": [
+    "Giữ mô-đun V1, thêm skyline nhiều lớp; đèn phân nhóm Tây/Đông/Trung tâm và có ô bật tắt từng quận.",
+    "Có ba mức sáng cho toàn cảnh; không dựng phim."
+  ],
+  "oidn": false
+}

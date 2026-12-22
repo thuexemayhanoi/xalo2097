@@ -1,0 +1,36 @@
+{
+  "ma": "MAY-001",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "tam_giac_hien_thi_mesh_da_danh_gia": 15858,
+  "so_mesh": 502,
+  "nguon": "Xe gốc của dự án; lớp sơn và vân gỗ được tạo thủ tục trong Blender, không dùng asset tải ngoài.",
+  "giay_phep": "Thuộc chủ dự án; giữ giấy phép và tên nguồn ở V2 gốc.",
+  "script": "cong-cu/v2/may001_sua_qa.py",
+  "anh": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png"
+  ],
+  "bang_banh": "kiem-banh-xe.json",
+  "note": "Chín mốc, 4 bộ điều khiển quay; các vật thể Boolean ẩn không tính dưới sàn. Không tự ghi Đạt.",
+  "giay": 71.27,
+  "qa_doc_lap": {
+    "diem": 90,
+    "nguong": 85,
+    "diem_thanh_phan": [
+      19,
+      18,
+      17,
+      12,
+      14,
+      10
+    ],
+    "dat_chinh_thuc": true,
+    "ghi_chu": "Đã giải mã và rà 48 khung, không khung lặp, không bước cắt bất thường. Chỉ Đạt V2, không chứng minh va chạm toàn thời gian.",
+    "tep": "turn.mp4",
+    "kiem_video": "kiem-turn.json"
+  },
+  "script_kiem_video": "cong-cu/v2/may001_kiem_chuyen_dong.py"
+}

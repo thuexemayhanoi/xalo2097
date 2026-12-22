@@ -1,0 +1,186 @@
+"""Tiếng gara V1, tổng hợp nguyên bản; WAV PCM24/48 kHz, không dùng bản ghi."""
+from pathlib import Path
+import sys,subprocess,json,importlib.util,math
+import numpy as np
+from scipy import signal
+root=Path(__file__).resolve().parents[2]
+src=root/'nguon-co-san/am-thanh/hsfx.py'
+spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
+SR=48000
+def asset(code,out):
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155);dur=20 if loop else (8 if k==2 else 2.5)
+ n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
+ out.mkdir(parents=True,exist_ok=True);stats=[]
+ for a in range(count):
+  seed=2097+37*k+a;rng=np.random.default_rng(seed);noise=rng.standard_normal(n)
+  def bp(lo,hi):return hs.filt(noise,'bandpass',[lo,hi])
+  def e(pts):return np.interp(t,[i[0] for i in pts],[i[1] for i in pts])
+  def tap(at,hz,beta=.075):
+   u=np.maximum(0,t-at);return (t>=at)*np.sin(2*np.pi*hz*u)*np.exp(-u/beta)
+  def truck(f):
+   ph=2*np.pi*np.cumsum(f)/SR
+   y=(.23+.77*np.clip(np.cos(ph),0,1)**8)*bp(48,700)
+   return .49*np.sin(ph)+.28*np.sin(2*ph)+.13*np.sin(5*ph)+.55*y+.12*np.clip(np.cos(ph),0,1)**5*bp(850,2300)
+  if k==1:
+   gate=e([(0,0),(.10,0),(.14,1),(.51,.68),(.54,0),(.80,0),(.84,1),(1.34,.55),(1.47,0),(2.5,0)])
+   f=(119+a*9)*(1-.17*np.exp(-np.mod(t,.72)/.055));ph=2*np.pi*np.cumsum(f)/SR
+   x=gate*(.55*signal.sawtooth(ph)+.23*signal.square(ph*2.98)+.17*bp(850,3400))+.32*tap(.10,430)+.3*tap(.80,390)
+  elif k==2:
+   gate=e([(0,0),(.12,0),(.22,1),(.45,0),(.59,0),(.66,1),(.90,0),(1.14,0),(1.35,1),(2.75,.78),(8,.75)])
+   f=e([(0,21),(.95,21),(1.14,9),(1.53,29),(2.30,16),(8,15.8+a*.45)])
+   x=truck(f)*gate+.22*tap(1.14,75,.3)
+  elif k==3:
+   x=truck(15.5+a*.8+.30*np.sin(2*np.pi*t/4)+.12*np.sin(2*np.pi*t/1.25))
+  elif k==4:
+   x=truck(21+7.9*np.sin(2*np.pi*t/10-np.pi/2)+a*.6)+.11*bp(950,2800)*(.5+.5*np.sin(2*np.pi*t/10-np.pi/2))
+  elif k==6:
+   x=.31*truck(e([(0,24),(.56,21),(.70,12),(1.1,18),(2,19),(2.5,16)]))
+   x*=e([(0,0),(.10,1),(.56,.88),(.72,.17),(.93,.86),(1.65,.55),(2.5,0)])
+   x+=.77*tap(.64,181+a*12,.06)+.33*tap(.68,477,.032)
+  elif k==7:
+   f=e([(0,950),(1.03,550-a*28),(1.49,310),(2.5,200)])
+   ph=2*np.pi*np.cumsum(f)/SR
+   x=(.35*np.sin(ph)+.18*np.sin(2.25*ph)+.62*bp(540,2700))*e([(0,0),(.15,0),(.24,1),(.66,.49),(1.10,.64),(1.55,0),(2.5,0)])
+  elif k==8:
+   x=truck(e([(0,15.9),(1.12,14),(1.65,5),(2,1),(2.5,1)]))*e([(0,.49),(.16,1),(.80,.83),(1.38,.43),(1.69,.07),(2.1,0)])
+   x+=.19*tap(1.21,95,.16)
+  elif k==9:
+   gate=e([(0,0),(.20,0),(.30,1),(1.22+a*.14,.9),(1.34+a*.14,.2),(1.75+a*.14,0),(2.5,0)])
+   x=gate*(.58*np.sin(2*np.pi*(151+a*7)*t)+.46*np.sin(2*np.pi*(224+a*5)*t)+.16*np.sin(2*np.pi*451*t)+.08*bp(500,1400))
+  elif k==28:
+   x=.52*hs.door_creak(2.5,rng,pitch=.73+a*.07,intensity=.77)+.65*tap(.27,192,.12)+.38*tap(1.42,260,.11)
+  elif k==29:
+   x=.59*hs.door_slam(2.5,rng)+.39*tap(.83,110,.19)+.17*tap(.85,292,.10)
+  elif k==56:
+   hum=signal.sawtooth(2*np.pi*(100+a*8)*t); crack=noise*(rng.random(n)<.014)
+   x=(.37*hum+.93*crack+.14*bp(2050,7200))*(.60+.32*np.sin(2*np.pi*.40*t)**2)
+  elif k==57:
+   f=1480+220*np.sin(t*math.tau/4);x=.44*np.sin(math.tau*np.cumsum(f)/SR)+.93*bp(2700,10400)
+   x*=.38+.46*np.sin(t*math.tau/2.5)**4
+  elif k==58:
+   f=330+42*np.sin(t*math.tau/5);ph=math.tau*np.cumsum(f)/SR
+   x=(.24*np.sin(ph)+.12*np.sin(2.53*ph)+.60*bp(1100,3400))*(.55+.44*np.sin(t*math.tau/4+.4)**2)
+  elif k==59:
+   x=np.zeros(n)
+   for at,amp in [(.23,1),(.70,.84),(1.21,.92)]:
+    for f,pow in [(235,.8),(921,.52),(1630,.35),(2730,.19)]:x+=amp*pow*tap(at+a*.019,f*(1+a*.025),.12 if f<1000 else .055)
+  elif k==60:
+   x=np.zeros(n)
+   for t0 in [.26,.95]:
+    for j in range(8):x+=(1-j*.05)*tap(t0+j*(.051+a*.004),306+(j%3)*190,.019)
+   x+=.12*bp(450,1650)*e([(0,0),(.26,0),(.30,1),(1.3,1),(1.40,0),(2.5,0)])
+  elif k==61:
+   x=np.zeros(n)
+   for t0 in [.33,.97,1.55]:
+    for j in range(4):x+=.40*tap(t0+j*.056,980+j*140+a*10,.018)
+  elif k==62:
+   x=np.zeros(n)
+   for j,at in enumerate([.22,.35,.45,.53,.62,.70,.77,.82]):
+    x+=sum((.81**j)*gain*tap(at+a*.019,hz*(1+.028*j),.057) for hz,gain in [(1270,.56),(2330,.42),(4010,.21)])
+  elif k==63:
+   x=.8*tap(.36,76,.23)+.54*tap(.36,160,.27)+.41*tap(.37,620,.14)+.25*tap(.40,1380,.07)
+   x+=.48*tap(.68,107,.19)+.30*tap(.69,483,.10)+.09*hs.chains(2.5,rng,density=4)
+  elif k==64:
+   x=.64*hs.metal_scrape(2.5,rng)*e([(0,0),(.21,0),(.27,.7),(.63,.9),(1.23,.41),(1.65,.8),(2.3,0),(2.5,0)])
+   x+=.26*tap(.23,361,.12)+.31*tap(1.67,520,.089)
+  elif k==65:
+   x=.54*hs.chains(2.5,rng,density=11)*e([(0,0),(.29,0),(.49,.82),(1.4,1),(1.6,.1),(2.5,0)])
+   x+=.46*tap(1.26,640+a*20,.14)+.25*tap(1.27,1240,.10)
+  elif k==66:
+   x=.11*hs.chains(dur,rng,density=7)
+   for at in np.arange(.10,19.95,.34+a*.019):
+    x+=.34*tap(at,402,.049)+.21*tap(at+.039,1390,.028)
+   x+=.24*bp(200,790)*(.22+.78*np.sin(2*np.pi*t/5)**2)
+  elif k==67:
+   x=np.zeros(n)
+   for at in [.30,.74,1.17,1.61]:
+    u=np.maximum(t-at,0)
+    x+=(t>=at)*np.exp(-u/.090)*(.11*bp(240,670)+.24*bp(800,4900))+.48*tap(at+.083,280+a*10,.057)
+  elif k==68:
+   x=truck(35.4+a*2+.12*np.sin(t*math.tau/5))*.60+.3*bp(550,1100)*(.63+.37*np.sin(t*math.tau/2.5)**2)
+   x+=.09*np.sin(t*math.tau*(100+a*18))
+  elif k==69:
+   x=tap(.27,584,.074)+.68*tap(.29,1520,.071)+.40*tap(.78,310,.11)
+   x+=.31*bp(400,1400)*e([(0,0),(.30,0),(.33,.8),(.58,.55),(.83,0),(2.5,0)])
+  elif k==70:
+   x=np.zeros(n)
+   for j in range(17):
+    at=.25+j*.082+rng.uniform(0,.06)
+    x+=rng.uniform(.1,.6)*tap(at,rng.uniform(510,3600),rng.uniform(.038,.079))
+   x+=.11*bp(560,3400)*e([(0,0),(.27,0),(.46,1),(1.6,.3),(1.9,0),(2.5,0)])
+  elif k==71:
+   f=286+a*23+58*np.sin(t*math.tau/5);ph=math.tau*np.cumsum(f)/SR
+   x=(.40*np.sin(ph)+.14*np.sin(ph*2)+.25*bp(1100,3800))*(.42+.58*np.sin(t*math.tau/10)**2)
+  elif k==72:
+   x=np.zeros(n)
+   for j in range(7):
+    at=.28+j*.25;u=np.maximum(0,t-at)
+    x+=((u>0)&(u<.21))*np.sin(np.pi*np.minimum(1,u/.21))*(.45*bp(1200,5600)+.24*np.sin(t*math.tau*(503+j*32+a*3)))
+  elif k==77:
+   x=(.38*bp(220,490)+.19*bp(650,1900))*e([(0,0),(.26,0),(.42,.75),(.84,1),(1.61,.72),(2.03,.13),(2.3,0),(2.5,0)])
+   for at in [.39,.50,.64,.81,1.03,1.24,1.52,2.12]:x+=.22*tap(at,105+rng.uniform(0,105),.082)
+  elif k==78:
+   x=.55*hs.door_creak(2.5,rng,pitch=.56+a*.041,intensity=.68)+.44*tap(.24,520,.08)+.31*tap(1.58,225,.15)
+  elif k==79:
+   x=.48*hs.door_slam(2.5,rng)+.78*tap(.85,89,.25)+.39*tap(.86,349,.085)+.21*tap(.91,1260,.06)
+  elif k==82:
+   x=hs.wind(dur,rng,intensity=.38)+.12*bp(720,1200)*(.45+.45*np.sin(t*math.tau/5)**2)
+  elif k==90:
+   x=.60*hs.rain(dur,rng,intensity=.52)
+   for at in np.arange(.12,19.85,.18):
+    x+=rng.uniform(.03,.21)*tap(at+rng.uniform(0,.13),rng.uniform(700,3300),.025)
+  elif k==94:
+   x=.75*bp(49,260)*e([(0,.52),(5,.75),(10,.49),(15,.81),(20,.52)])+.17*bp(335,810)
+   for at in [2.6,6.2,12,15.5,18.2]:
+    x+=.25*np.exp(-np.abs(t-at)/.71)*truck(11+2*np.cos(2*t))
+  elif k in (106,107):
+   x=np.zeros(n)
+   for j in range(21):
+    at=.18+j*(.062 if k==106 else .070);x+=(.22+.11*np.sin(j))*tap(at,341+j*8+a*11,.048)
+   if k==107:x+=.64*tap(1.75,102,.19)+.35*tap(1.76,498,.092)
+   else:x+=.37*tap(.22,157,.11)+.31*tap(1.63,355,.07)
+  elif k==110:
+   x=hs.footsteps(2.5,rng,surface='concrete',pace=1.72+a*.09,intensity=.65)
+  elif k==113:
+   x=hs.footsteps(dur,rng,surface='concrete',pace=3.12+a*.17,intensity=.78)
+  elif k==114:
+   x=.67*bp(750,3150)*(.48+.51*np.sin(19*t)**2)*e([(0,0),(.13,0),(.19,.87),(.65,.31),(1.1,.91),(1.6,0),(2.5,0)])
+  elif k==115:
+   x=np.zeros(n)
+   for j in range(30):
+    at=.37+j*.020+.0002*j*j;x+=(.5+.34*np.sin(j*.30))*tap(at,1100+j*24+a*10,.016)
+   x+=.22*tap(1.17,402,.05)
+  elif k==116:
+   x=.43*tap(.31,729,.095)+.6*tap(.38,1567,.098)+.37*bp(1600,5800)*e([(0,0),(.54,0),(.57,.6),(.84,1),(1.03,.1),(1.2,0),(2.5,0)])
+   x+=.29*tap(1.06,2054,.057)
+  elif k==117:
+   x=.49*bp(380,2700)*e([(0,0),(.22,0),(.38,.8),(1.65,1),(1.82,.42),(2.14,0),(2.5,0)])
+   for at in [.30,.45,.56,.81,1.26,1.41,1.76,2.04,2.21]:x+=.21*tap(at,rng.uniform(450,1200),.044)
+  elif k==118:
+   u=np.maximum(0,t-.38);x=.86*tap(.36,1215,.022)+(t>.38)*np.exp(-u/.25)*.7*bp(740,2500)
+  elif k==122:
+   x=.08*bp(180,1450)+.035*bp(1700,2950)
+   for j in range(6):
+    who=hs.whisper(dur,rng,density=.52+j*.047)
+    x+=np.roll(who,int((.38*j+.12*a)*SR))*(.15+.032*j)*(.58+.42*np.sin(t*math.tau/(3.1+j*.47)+j)**2)
+   for j,f in enumerate([123,162,198,219,248]):x+=.04*np.sin(t*math.tau*f)*(.6+.4*np.sin(t*math.tau*(.45+j*.19))**2)
+  elif k==154:
+   x=np.zeros(n)
+   for idx,at in enumerate([.25,.47,.81,1.30]):
+    u=t-at;x+=((u>=0)&(u<.14))*(.54*np.sin(np.pi*np.clip(u/.14,0,1))*(.8*np.sin(u*math.tau*(570+idx*144+a*20))+.23*np.sin(u*math.tau*1070)))
+  elif k==155:
+   x=hs.clock(dur,rng,bpm=60 if a==0 else 66)
+  else:raise ValueError(code)
+  x=np.asarray(x,dtype='float64');x-=x.mean()
+  if loop:
+   ln=int(.14*SR);u=np.linspace(0,1,ln,endpoint=False);x[-ln:]=x[-ln:]*(1-u)+np.resize(x[:ln//4],ln)*u
+   q=int(.015*SR);x[-q:]=np.linspace(x[-q],x[0],q,endpoint=False)
+  else:
+   ln=int(.012*SR);x[:ln]*=np.linspace(0,1,ln);x[-ln:]*=np.linspace(1,0,ln)
+  x*=.695/max(1e-8,np.max(np.abs(x)))
+  name=f'{code}-{a+1:02}.wav'; path=out/name
+  subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar','48000','-ac','1','-i','pipe:0','-c:a','pcm_s24le',str(path)],input=x.astype('<f4').tobytes(),check=True)
+  stats.append(dict(ten=name,seed=seed,thoi_luong=dur,dinh_dbfs=round(20*math.log10(np.max(np.abs(x))),3),rms_dbfs=round(20*math.log10(np.sqrt(np.mean(x*x))),2),lech_noi_vong=round(float(abs(x[0]-x[-1])),7) if loop else None))
+ subprocess.run(['ffmpeg','-v','error','-y','-i',str(out/f'{code}-01.wav'),'-lavfi','showspectrumpic=s=640x360:legend=disabled',str(out/'preview.png')],check=True)
+ (out/'metrics.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2)+'\n')
+if __name__=='__main__':asset(sys.argv[-2],Path(sys.argv[-1]))

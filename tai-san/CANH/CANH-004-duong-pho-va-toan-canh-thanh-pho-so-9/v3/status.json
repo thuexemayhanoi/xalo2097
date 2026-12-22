@@ -1,0 +1,126 @@
+{
+  "ma": "CANH-004",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "tai-san/CANH/CANH-004-duong-pho-va-toan-canh-thanh-pho-so-9/v2/CANH-004.blend",
+  "giay_phep": "Hình học và shader tự dựng; giữ giấy phép V2; DejaVu Sans Bold do DejaVu/Bitstream cấp; đọc DEJAVU-LICENSE.txt đi kèm.",
+  "anh_px": [
+    640,
+    360
+  ],
+  "seed": 2097,
+  "tam_giac": 44362,
+  "so_object_V2_giu_nguyen": 736,
+  "render": {
+    "preview.png": {
+      "camera": "CANH-004_v2_cam1",
+      "giay": 20.07,
+      "QA_fill": false
+    },
+    "goc-02-gate.png": {
+      "camera": "CANH-004_v3_cam_pho_cong",
+      "giay": 33.78,
+      "QA_fill": true
+    },
+    "goc-03-can-10mm.png": {
+      "camera": "CANH-004_v3_cam_song_cong",
+      "giay": 26.64,
+      "QA_fill": true
+    }
+  },
+  "time_total_s": 80.81,
+  "rss_dinh_MiB": 559.9,
+  "blender": "4.3.2",
+  "cycles_CPU_OIDN": true,
+  "ghi_chu": {
+    "vung_can_canh": "Rãnh nước thật, vỉa hè, biển/trạm 04; skyline và ba quận giữ từ V2.",
+    "kich_thuoc_chi_tiet_m": [
+      0.01,
+      0.011,
+      0.021,
+      0.026
+    ],
+    "kich_thuoc_nap_cong_m": [
+      0.44,
+      0.7
+    ],
+    "gioi_han": "Vùng 1 cm chỉ quanh cửa vào và rãnh; không tuyên bố chi tiết 1 cm toàn đô thị.",
+    "camera_path": {
+      "camera": "CANH-004_v3_cam_route_kiem_tra",
+      "guide": "CANH-004_v2_guong_duong_may",
+      "vo_tuyen_diem_m": [
+        {
+          "frame": 1,
+          "pos_m": [
+            24.0,
+            -33.0,
+            20.0
+          ],
+          "nhin": [
+            -0.3987,
+            0.897,
+            -0.191
+          ]
+        },
+        {
+          "frame": 25,
+          "pos_m": [
+            16.9233,
+            -31.3966,
+            13.7035
+          ],
+          "nhin": [
+            -0.306,
+            0.9474,
+            -0.0941
+          ]
+        },
+        {
+          "frame": 49,
+          "pos_m": [
+            -0.18,
+            -25.9635,
+            3.7173
+          ],
+          "nhin": [
+            0.0038,
+            0.9948,
+            0.1013
+          ]
+        },
+        {
+          "frame": 73,
+          "pos_m": [
+            -17.4155,
+            -15.7641,
+            9.5201
+          ],
+          "nhin": [
+            0.428,
+            0.9034,
+            -0.0251
+          ]
+        },
+        {
+          "frame": 97,
+          "pos_m": [
+            -25.0,
+            -11.0,
+            13.0
+          ],
+          "nhin": [
+            0.6119,
+            0.7832,
+            -0.1101
+          ]
+        }
+      ],
+      "do_dai_chan_m": 60.604,
+      "timing": "chỉ kiểm transform trong Blender, không render phim"
+    }
+  },
+  "khong_phim": "Chỉ ảnh PNG tĩnh. Chưa tự chấm V2/V3.",
+  "cap_nhat": "2026-12-22",
+  "giay_phep_font": "DEJAVU-LICENSE.txt",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU OIDN"
+}

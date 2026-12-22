@@ -1,0 +1,34 @@
+{
+  "ma": "CANH-001",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Shader và mô-típ gara lấy từ nguon-co-san/trau-sat-gara/scene.py; bố cục 12 × 18 m dựng lại.; thuộc chủ dự án.",
+  "giay_phep": "Hình học và shader bổ sung tự dựng, giữ giấy phép tài sản gốc.",
+  "phien_ban": "4.3.2",
+  "anh": [
+    640,
+    360
+  ],
+  "tam_giac": 18852,
+  "render_tung_goc_giay": [
+    69.497,
+    77.061,
+    49.192
+  ],
+  "rss_dinh_mib": 310.2,
+  "tong_giay": 196.031,
+  "dieu_khien": [],
+  "vat_lieu": [
+    "CANH-001_v2_thep_xam",
+    "gach_x",
+    "go",
+    "san_dinh_dau",
+    "thep",
+    "ton"
+  ],
+  "ghi_chu": [
+    "Gara giữ mặt bằng V1 12×18 m. Thêm khe tôn, nguồn sáng cửa, vị trí bậc hầm, lan can và dấu dầu tại bàn.",
+    "Có ba mức sáng và ba góc xem thử tĩnh; không dựng cảnh phim."
+  ],
+  "oidn": false
+}

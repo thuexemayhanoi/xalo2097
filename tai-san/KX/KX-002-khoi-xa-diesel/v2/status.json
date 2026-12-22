@@ -1,0 +1,22 @@
+{
+  "ma": "KX-002",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Vệt khói loãng theo độ cao, dựa cách bố trí nguồn trong trau-sat-gara/fog.c; thay tốc độ trong tham số khi dựng lại.; thuộc chủ dự án.",
+  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
+  "ten": "Khói xả",
+  "render_giay": [
+    48.7,
+    90.2,
+    45.13
+  ],
+  "tong_giay": 184.21,
+  "ram_dinh_mib": 498.0,
+  "preset": [
+    0.67,
+    1.16
+  ],
+  "layer": "Beauty + FX_RGBA",
+  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
+  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+}

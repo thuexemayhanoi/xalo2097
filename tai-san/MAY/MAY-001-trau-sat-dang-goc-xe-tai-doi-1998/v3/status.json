@@ -1,0 +1,53 @@
+{
+  "ma": "MAY-001",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "tam_giac": 51084,
+  "nguon": "Xe V2 của dự án + lưới, vật liệu và chữ hư cấu tự tạo; phông DejaVu Bold giấy phép Bitstream Vera/DejaVu.",
+  "giay_phep": "Tài sản thuộc chủ dự án; giữ thông báo giấy phép phông DejaVu từ hệ thống.",
+  "file_still": [
+    {
+      "file": "preview.png",
+      "distance_m": 11.0925,
+      "seconds": 26.17
+    },
+    {
+      "file": "goc-02.png",
+      "distance_m": 11.0698,
+      "seconds": 22.74
+    },
+    {
+      "file": "goc-03.png",
+      "distance_m": 8.7381,
+      "seconds": 29.97
+    },
+    {
+      "file": "goc-04.png",
+      "distance_m": 8.5619,
+      "seconds": 27.1
+    },
+    {
+      "file": "can-mieng-va-50cm.png",
+      "distance_m": 0.5,
+      "seconds": 36.71
+    },
+    {
+      "file": "can-den-50cm.png",
+      "distance_m": 0.5,
+      "seconds": 46.97
+    },
+    {
+      "file": "can-ma-50cm.png",
+      "distance_m": 0.5,
+      "seconds": 38.07
+    }
+  ],
+  "goc_goc_ngua": "Không đổi tên/ma trận các object V2",
+  "chua_the_xac_nhan": [
+    "Chưa có tệp turn.mp4; mẫu là ảnh tĩnh, không có video.",
+    "V2 và V3 chưa chứng nhận độc lập."
+  ],
+  "blender": "4.3.2",
+  "rss_dinh_mib": 561.1,
+  "wall_seconds": 106.4
+}

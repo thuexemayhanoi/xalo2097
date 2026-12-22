@@ -1,0 +1,56 @@
+# Checkpoint V1
+
+- Đợt 1/7. Lô 01 đang làm: VL-001, 002, 004, 010, 011, 012, 013, 017, 019, 021.
+- Xác minh mốc 381f90c: chưa có checkpoint hoặc tài sản đã đạt; Excel 640 dòng Chưa làm.
+- Đã tra bảng dùng lại; ưu tiên tái sử dụng các hàm vật liệu của gara.
+
+- Đợt 1 / V1, lô vật liệu 1: kiểm xong VL-001, VL-002, VL-004, VL-010, VL-011, VL-012, VL-013, VL-017, VL-019, VL-021. Đạt lũy kế 10/640. Lỗi lô: không.
+- Kế tiếp: VL-023,VL-030,VL-031,VL-034,VL-046,VL-049,VL-050,VL-051,VL-053,VL-054.
+
+- Đợt 1 / V1, lô vật liệu 2: kiểm xong VL-023, VL-030, VL-031, VL-034, VL-046, VL-049, VL-050, VL-051, VL-053, VL-054. Đạt lũy kế 19/640. Lỗi lô: VL-054.
+- Kế tiếp: VL-055,VL-057,VL-060.
+
+- Đợt 1 / V1, lô vật liệu 3: kiểm xong VL-055, VL-057, VL-060. Đạt lũy kế 22/640. Lỗi lô: không.
+- Kế tiếp: MAY-001, MAY-002 (MAY-001 trước).
+
+- Đợt 1 / V1, lô 04 xe: MAY-001 và MAY-002 đã Đạt. Lũy kế 24/640 Đạt, VL-054 Lỗi.
+- Kế tiếp: CANH-001, CANH-004, CANH-009.
+
+- Đợt 1 / V1, lô 05: CANH-001, CANH-004, CANH-009. Lũy kế 27/640 đạt, 1 lỗi; lỗi trong lô: không.
+- Kế tiếp: NGUOI-001, NGUOI-021, NGUOI-022.
+
+- Đợt 1 / V1, lô 06: NGUOI-001, NGUOI-021, NGUOI-022. Lũy kế 27/640 đạt, 4 lỗi; lỗi trong lô: NGUOI-001, NGUOI-021, NGUOI-022.
+- Kế tiếp: DAOCU-001..DAOCU-010.
+
+- Đợt 1 / V1, lô 07: DAOCU-001, DAOCU-002, DAOCU-003, DAOCU-004, DAOCU-005, DAOCU-006, DAOCU-007, DAOCU-008, DAOCU-009, DAOCU-010. Lũy kế 37/640 đạt, 4 lỗi; lỗi trong lô: không.
+- Kế tiếp: DAOCU-011..DAOCU-020.
+
+- Đợt 1 / V1, lô 08: DAOCU-011, DAOCU-012, DAOCU-013, DAOCU-014, DAOCU-015, DAOCU-016, DAOCU-017, DAOCU-018, DAOCU-019, DAOCU-020. Lũy kế 46/640 đạt, 5 lỗi; lỗi trong lô: DAOCU-019.
+- Kế tiếp: DAOCU-021, 022, 023, 024, 025, 026, 027, 030, 031, 033.
+
+- Đợt 1 / V1, lô 09: DAOCU-021, DAOCU-022, DAOCU-023, DAOCU-024, DAOCU-025, DAOCU-026, DAOCU-027, DAOCU-030, DAOCU-031, DAOCU-033. Lũy kế 56/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: DAOCU-034, 035, 036, 037, 038, 041, 043, 044, 045, 046.
+
+- Đợt 1 / V1, lô 10: DAOCU-034, DAOCU-035, DAOCU-036, DAOCU-037, DAOCU-038, DAOCU-041, DAOCU-043, DAOCU-044, DAOCU-045, DAOCU-046. Lũy kế 66/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: DAOCU-047, 048, 052, 122.
+
+- Đợt 1 / V1, lô 11: DAOCU-047, DAOCU-048, DAOCU-052, DAOCU-122. Lũy kế 70/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: KX-001, KX-002, KX-003, KX-005.
+
+- Đợt 1 / V1, lô 12: KX-001, KX-002, KX-003, KX-005. Lũy kế 74/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: SFX-001, 002, 003, 004, 006, 007, 008, 009, 028, 029.
+
+- Đợt 1 / V1, lô 13: 10 SFX, 28 biến thể WAV. Lũy kế 84/640 đạt, 5 lỗi.
+- Kế tiếp: SFX-056..SFX-065, trước khi sang các nhóm khác.
+
+- Đợt 1 / V1, lô 14: 10 SFX, 27 biến thể WAV. Lũy kế 94/640 đạt, 5 lỗi.
+- Kế tiếp: SFX-066, 067, 068, 069, 070, 071, 072, 077, 078, 079, trước khi sang các nhóm khác.
+
+- Đợt 1 / V1, lô 15: 10 SFX, 27 biến thể WAV. Lũy kế 104/640 đạt, 5 lỗi.
+- Kế tiếp: SFX-082..SFX-116, trước khi sang các nhóm khác.
+
+## V2 phim 01 — chỉ nâng tài sản (22/12/2026)
+- Tổng Thống duyệt V2 và xác nhận **chưa làm phim**. Không dựng phim, không dựng clip, không đăng YouTube. Bản xem thử theo tài sản là ảnh tĩnh hoặc âm thanh rời.
+- Lấy danh mục từ Excel V1 đã giao. Có 134 mã dùng cho phim 01, gồm mã dùng chung. `bao-cao/v2-phim-01/ma-tran.json` phân biệt nguồn có thể mở từ nhánh GitHub và nguồn còn thiếu; không thay dữ liệu V1.
+- Dùng nhánh riêng `v2-phim-01`, đầu vào V1 từ GitHub `7f05e90`; V1 đầy đủ `69ec483` chưa có trên GitHub và bản làm việc trước không còn xuất hiện trên máy. Không đồng nhất hai mốc. Kết quả mới nằm trong `v2/` của từng tài sản.
+- Thứ tự: vật liệu trước, sau đó xe chủ chốt, cảnh và nhân vật. Chỉ ghi Đạt khi có QA độc lập đạt ít nhất 85; các món đang dựng không làm thay đổi trạng thái V1.

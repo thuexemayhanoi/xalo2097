@@ -1,0 +1,237 @@
+{
+  "ma": "NGUOI-001",
+  "nguon": "Lưới loft nhân vật hoàn toàn mới, dùng shader nguyên bản từ scene.py; không dùng mẫu mặt người thật.; thuộc chủ dự án.",
+  "ty_le_m": 1.78,
+  "ban": [
+    {
+      "ban": 1,
+      "goc_x": -1.17,
+      "rig": "NGUOI-001_v2_Rig1",
+      "face": "NGUOI-001_v2_Mat_1",
+      "head": "NGUOI-001_van_the_0_Mesh_0",
+      "mau_mat": "nâu sẫm",
+      "chieu_cao_m": 1.78,
+      "objects_deformed": 35
+    },
+    {
+      "ban": 2,
+      "goc_x": -0.39,
+      "rig": "NGUOI-001_v2_Rig2",
+      "face": "NGUOI-001_v2_Mat_2",
+      "head": "NGUOI-001_van_the_1_Mesh_0.001",
+      "mau_mat": "nâu sẫm",
+      "chieu_cao_m": 1.78,
+      "objects_deformed": 35
+    },
+    {
+      "ban": 3,
+      "goc_x": 0.39,
+      "rig": "NGUOI-001_v2_Rig3",
+      "face": "NGUOI-001_v2_Mat_3",
+      "head": "NGUOI-001_van_the_2_Mesh_0.002",
+      "mau_mat": "nâu sẫm",
+      "chieu_cao_m": 1.78,
+      "objects_deformed": 35
+    },
+    {
+      "ban": 4,
+      "goc_x": 1.17,
+      "rig": "NGUOI-001_v2_Rig4",
+      "face": "NGUOI-001_v2_Mat_4",
+      "head": "NGUOI-001_van_the_3_Mesh_0.003",
+      "mau_mat": "nâu sẫm",
+      "chieu_cao_m": 1.78,
+      "objects_deformed": 35
+    }
+  ],
+  "cong_tac_mat": [
+    "Mo_mieng",
+    "Keo_khoe",
+    "Nang_may",
+    "Chop"
+  ],
+  "preset_bieu_cam": {
+    "binh_tinh": [
+      0.05,
+      0.03,
+      0,
+      0
+    ],
+    "chu_y": [
+      0.12,
+      0.0,
+      0.2,
+      0.1
+    ],
+    "met": [
+      0.04,
+      -0.04,
+      -0.28,
+      0.14
+    ],
+    "ngac_nhien": [
+      0.72,
+      0,
+      0.77,
+      -0.1
+    ],
+    "lo_lang": [
+      0.22,
+      -0.22,
+      0.42,
+      0.12
+    ],
+    "nghi_ngoi": [
+      0.0,
+      0.22,
+      -0.31,
+      0.92
+    ],
+    "quyet_tam": [
+      0.11,
+      -0.13,
+      -0.37,
+      0.12
+    ],
+    "mim_cuoi": [
+      0.07,
+      0.65,
+      0.04,
+      0.04
+    ],
+    "cuoi_nhe": [
+      0.33,
+      0.8,
+      0.3,
+      0.21
+    ],
+    "kho_chiu": [
+      0.11,
+      -0.62,
+      -0.55,
+      0.22
+    ],
+    "canh_giac": [
+      0.1,
+      -0.17,
+      0.69,
+      0.09
+    ],
+    "phan_lo": [
+      0.37,
+      -0.51,
+      -0.41,
+      0.1
+    ],
+    "quen_loi": [
+      0.18,
+      0.09,
+      0.48,
+      0.14
+    ],
+    "tham_tho": [
+      0.04,
+      -0.16,
+      0.18,
+      0.03
+    ],
+    "nham_mat": [
+      0.0,
+      0,
+      0.03,
+      1.0
+    ]
+  },
+  "khau_hinh_tieng_Viet": {
+    "nghi": [
+      0.0,
+      0.0
+    ],
+    "a": [
+      0.8,
+      0.23
+    ],
+    "e": [
+      0.4,
+      0.64
+    ],
+    "i": [
+      0.22,
+      0.73
+    ],
+    "o": [
+      0.52,
+      -0.53
+    ],
+    "u": [
+      0.33,
+      -0.75
+    ],
+    "m_b_p": [
+      0.0,
+      -0.2
+    ],
+    "f_v": [
+      0.18,
+      0.23
+    ],
+    "l_n_t": [
+      0.2,
+      0.12
+    ],
+    "k_g": [
+      0.33,
+      0.04
+    ]
+  },
+  "kiem": "15 cấu hình mặt và 10 khẩu hình có thông số. Chưa kiểm chuyển động tự nhiên bằng đoạn phim.",
+  "cap": "V3",
+  "goc_mat_khoa": [
+    {
+      "variant": 1,
+      "head": "NGUOI-001_v3_1_mat_dieu_khac",
+      "rig": "NGUOI-001_v2_Rig1",
+      "control": "NGUOI-001_v2_Mat_1",
+      "x": -1.1992956399917603,
+      "y": 0.008757101371884346,
+      "z": 1.6093707084655762
+    },
+    {
+      "variant": 2,
+      "head": "NGUOI-001_v3_2_mat_dieu_khac",
+      "rig": "NGUOI-001_v2_Rig2",
+      "control": "NGUOI-001_v2_Mat_2",
+      "x": -0.41929569840431213,
+      "y": 0.008757101371884346,
+      "z": 1.6093707084655762
+    },
+    {
+      "variant": 3,
+      "head": "NGUOI-001_v3_3_mat_dieu_khac",
+      "rig": "NGUOI-001_v2_Rig3",
+      "control": "NGUOI-001_v2_Mat_3",
+      "x": 0.3607042729854584,
+      "y": 0.008757101371884346,
+      "z": 1.6093707084655762
+    },
+    {
+      "variant": 4,
+      "head": "NGUOI-001_v3_4_mat_dieu_khac",
+      "rig": "NGUOI-001_v2_Rig4",
+      "control": "NGUOI-001_v2_Mat_4",
+      "x": 1.1407042741775513,
+      "y": 0.008757101371884346,
+      "z": 1.6093707084655762
+    }
+  ],
+  "chi_tiet": [
+    "mắt con ngươi ướt, mí trên và dưới có điều khiển",
+    "lỗ chân lông nhẹ theo phong cách",
+    "vết dầu cục bộ",
+    "tóc đắp lọn",
+    "khan và chỉ vá",
+    "gốc rig V2, bốn biến thể"
+  ],
+  "anh_mat": "can-2k.png",
+  "nguon_file": "V2 NGUOI-001 trong repo; chi tiết V3 procedural gốc của dự án."
+}

@@ -1,0 +1,22 @@
+{
+  "ma": "KX-003",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Thể tích xưởng lấy hướng sáng cửa sổ trong fog.c; pha mật độ nhẹ để không che nền.; thuộc chủ dự án.",
+  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
+  "ten": "Khói nhẹ",
+  "render_giay": [
+    68.28,
+    60.7,
+    29.29
+  ],
+  "tong_giay": 158.39,
+  "ram_dinh_mib": 498.0,
+  "preset": [
+    0.6,
+    1.13
+  ],
+  "layer": "Beauty + FX_RGBA",
+  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
+  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+}

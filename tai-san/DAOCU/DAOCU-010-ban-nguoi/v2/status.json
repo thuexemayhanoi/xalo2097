@@ -1,0 +1,22 @@
+{
+  "ma": "DAOCU-010",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Dựng lại đạo cụ bàn xưởng theo hình khối và vật liệu trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
+  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
+  "phan_loai": {
+    "go": "034",
+    "thep": "001",
+    "thep_va": "002"
+  },
+  "tam_giac": 972,
+  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
+  "anh": [
+    640,
+    360
+  ],
+  "giay_render": 22.5,
+  "bo_nho_dinh_mib": 491.5,
+  "ghi_chu": [],
+  "oidn": true
+}
