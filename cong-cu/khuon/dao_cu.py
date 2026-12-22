@@ -93,6 +93,81 @@ def build(code,dest):
   for x in [-.76,.76]:
    for y in [-.30,.30]:box('chan',(x,y,.458),(.068,.068,.916),rust,.008)
   for j in range(3):box('ngan',(.51,-.01,.64+.08*j),(.53,.61,.069),m,.008)
+ elif i==11:
+  box('de',(0,0,.023),(.27,.23,.046),rust,.012)
+  tube('mam_xoay',(0,0,.044),(0,0,.083),.104,m)
+  box('than',(0,.017,.12),(.25,.30,.086),p,.017)
+  for y in [-.115,.15]:
+   box('ham',(0,y,.185),(.235,.057,.085),rust,.005)
+   box('mat_ham',(0,y*.84,.208),(.226,.016,.039),chrome,.002)
+  tube('vit',(0,-.25,.12),(0,-.138,.12),.021,chrome)
+  tube('tay_quay',(-.118,-.247,.12),(.118,-.247,.12),.011,m)
+ elif i==12:
+  box('than',(0,0,.49),(.64,.40,.74),p,.027)
+  box('nap',(0,0,.878),(.70,.46,.050),dark,.012)
+  for j in range(4):
+   z=.22+j*.16;box('mat_ngan',(0,-.208,z),(.55,.032,.126),rust,.004)
+   box('tay_ngan',(0,-.234,z+.013),(.31,.021,.014),chrome,.003)
+  for x in [-.24,.24]:
+   for y in [-.13,.13]:tube('banh',(x-.026,y,.065),(x+.026,y,.065),.061,dark)
+ elif i==13:
+  for x in [-.29,.29]:
+   box('de',(x,-.26,.08),(.095,1.31,.12),p,.014)
+   tube('banh',(x-.033,-.77,.06),(x+.033,-.77,.06),.055,dark)
+  box('dam_ngang',(0,.30,.11),(.67,.11,.16),rust,.01)
+  tube('cot',(0,.30,.14),(0,.36,1.66),.066,p,N=4)
+  tube('can_cau',(0,.35,1.56),(0,-.75,1.79),.048,p,N=4)
+  tube('truc',(0,.29,.48),(0,-.17,1.57),.047,m)
+  wires('moc',[(0,-.76,1.77),(0,-.76,1.60),(.034,-.76,1.54),(.092,-.76,1.58),(.09,-.76,1.64)],.017,m)
+ elif i==14:
+  tube('binh',(0,-.42,.30),(0,.42,.30),.207,p)
+  for y in [-.42,.42]:tube('nap',(0,y,.30),(0,y+(.04 if y>0 else -.04),.30),.205,rust,r2=.14)
+  box('cum_may',(0,.01,.65),(.35,.35,.24),dark,.032)
+  tube('dong_ho',(0,-.18,.61),(0,-.214,.61),.08,chrome)
+  tube('mat_dong_ho',(0,-.215,.61),(0,-.22,.61),.066,led)
+  for x in [-.16,.16]:tube('banh',(x-.04,.32,.10),(x+.04,.32,.10),.10,dark)
+ elif i==15:
+  box('than_may',(0,0,.238),(.105,.29,.088),p,.024)
+  tube('dau_siet',(0,-.124,.24),(0,-.203,.24),.037,m,N=12)
+  tube('chup_luc_giac',(0,-.196,.24),(0,-.244,.24),.028,rust,N=6)
+  tube('tay_cam',(0,.06,.215),(0,.087,.051),.032,dark,N=12)
+  box('chan_pin',(0,.088,.032),(.125,.11,.06),rust,.015)
+ elif i==16:
+  for side in [-1,1]:
+   tube('chan',(0,0,.045),(side*.28,-.19,.045),.02,m)
+   tube('chan',(0,0,.045),(side*.28,.19,.045),.02,m)
+  tube('cot',(0,0,.045),(0,0,1.18),.029,p)
+  box('vo_den',(0,0,1.22),(.289,.13,.18),dark,.018)
+  box('mat_den',(0,-.072,1.22),(.249,.022,.136),led,.009)
+ elif i==17:
+  for y in [-.13,.13]:tube('dia',(0,y,.24),(0,y+.025,.24),.225,rust,N=36)
+  tube('loi',(0,-.14,.24),(0,.15,.24),.094,m)
+  pts=[(.13*math.cos(j*.14),-.11+.22*j/176,.24+.13*math.sin(j*.14)) for j in range(177)]
+  wires('cuon',pts,.016,dark)
+  wires('chui',[(.11,.11,.3),(.33,.12,.25),(.40,.05,.08),(.38,-.13,.02)],.015,dark)
+ elif i==18:
+  for j in range(17):
+   pts=[(.052*math.cos(t*math.pi/14),.071*math.sin(t*math.pi/14),0) for t in range(29)]
+   if j%2:pts=[(a*.42,b,a*.85) for a,b,c in pts]
+   x=.16*math.sin(j*.33);y=(j-8)*.082;z=.055 if j%2 else .017
+   wires('mat_xich',[(a+x,b+y,c+z) for a,b,c in pts],.011,rust if j%3 else m)
+ elif i==19:
+  box('vo',(0,0,.277),(.233,.144,.196),p,.037)
+  for sign in [-1,1]:
+   z=.47 if sign==1 else .065
+   wires('moc',[(0,0,z+.08*sign),(.042,0,z+.045*sign),(.036,0,z-.013*sign),(-.032,0,z-.025*sign),(-.063,0,z+.03*sign)],.017,chrome)
+  for x in [-.06,.06]:
+   for j in range(9):
+    vars=[]
+    for k in range(17):
+     a=k*math.pi/8;vars.append((x+.028*math.cos(a) if j%2 else x,.028*math.cos(a) if not j%2 else 0,.193-j*.012+.023*math.sin(a)))
+    wires('xich',vars,.005,rust)
+ elif i==20:
+  tube('thung',(0,0,.014),(0,0,.63),.233,dark,N=48)
+  for z in [.038,.14,.49,.61]:tube('dai',(0,0,z-.019),(0,0,z+.019),.245,rust,N=48)
+  tube('nap',(0,0,.626),(0,0,.65),.235,m,N=48)
+  tube('nut',(.10,0,.649),(.10,0,.675),.039,chrome,N=24)
+  box('nhan',(0,-.234,.39),(.21,.013,.095),p,.002)
  else:raise ValueError(i)
  meshes=[o for o in s.objects if o.type in ('MESH','CURVE')]
  bpy.context.view_layer.update()
@@ -106,7 +181,7 @@ def build(code,dest):
  for j,(x,y,z1,e,cl) in enumerate([(1,-2,3,440,(1,.83,.64)),(-2,-1,1.8,345,(.62,.76,1)),(0,2,2,420,(1,.9,.8))]):
   l=bpy.data.lights.new(code+'_den','AREA');l.energy=e*max(size,.35)**2;l.color=cl;l.size=size*1.8;o=bpy.data.objects.new(l.name,l);s.collection.objects.link(o);o.location=(x*size,y*size,z1*size);aim(o,(0,0,z))
  w=bpy.data.worlds.new(code+'_world');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(.23,.25,.28,1)
- cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.15 if i in (2,5) else 1.64)
+ cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.42 if i in (12,13,16,17,19,20) else 2.15 if i in (2,5) else 1.64)
  cam.location=(size*.94,-size*1.47,size*(2 if i in (1,2,9) else 1.26));aim(cam,(0,0,z))
  s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=20;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=8
  s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100;s.render.image_settings.file_format='PNG'
