@@ -9,7 +9,7 @@ def build(code,where):
  t=time.monotonic();k=int(code[-3:]);dest=Path(where);dest.mkdir(parents=True,exist_ok=True)
  rng=random.Random(2097000+k)
  base=ROOT/'tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/MAY-001.blend'
- if k==4:
+ if k in (3,4):
   bpy.ops.wm.open_mainfile(filepath=str(base))
   sc=bpy.context.scene
   for o in list(sc.objects):
@@ -28,7 +28,7 @@ def build(code,where):
  def root(n):
   o=bpy.data.objects.new(code+'_'+n,None);model.objects.link(o);o.empty_display_size=.22;return o
  anchor=root('asset_root')
- if k==4:
+ if k in (3,4):
   for o in list(sc.objects):
    if o is anchor or o in model.objects[:]:continue
    if o.parent is None:o.parent=anchor
@@ -112,8 +112,8 @@ def build(code,where):
   ids={i[0] for i in keep}
   for o in allobs:
    if o not in ids:bpy.data.objects.remove(o,do_unlink=True)
- targets={4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
- spans={4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
+ targets={**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
+ spans={**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
  source='Hình học và vật liệu thủ tục tự tạo cho dự án.'
  if k==4:
   source='Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.'
@@ -139,6 +139,294 @@ def build(code,where):
   for j in range(9):
    x=rng.uniform(-.76,.77); y=rng.uniform(-2.22,-1.51)
    box('mep_tuyet',(x,y,2.68),(rng.uniform(.11,.34),rng.uniform(.10,.27),.027),ice,.014)
+ elif k==3:
+  # Fictional reversible screen animation. It describes no physical mechanism.
+  from mathutils import Euler
+  source='Giữ đúng cabin, đèn, bánh và khối gốc MAY-001; diễn hoạt biến hình bằng keyframe nghệ thuật, không có thiết kế cơ khí thực.'
+  bpy.context.view_layer.update()
+  obs=[o for o in model.objects if o.type in ('MESH','CURVE','FONT')]
+  # Remove only Blender staging items; keep every visible original truck mesh.
+  marks={}
+  for o in obs:
+   a,b=bbox(o);q=(Vector(a)+Vector(b))*.5
+   pname=o.parent.name if o.parent else ''
+   if pname==code+'_banh':
+    role=('goi_' if q.y<0 else 'vai_')+('L' if q.x>0 else 'R')
+   elif (q.y>.12 and q.z>1.31):role='lung'
+   elif q.y<-.68 and (q.z>1.01 or pname==code+'_than'):role='nguc'
+   else:role='khung_sau'
+   marks.setdefault(role,[]).append(o)
+  assert {'goi_L','goi_R','vai_L','vai_R','lung','nguc','khung_sau'}<=set(marks)
+  assert all(o in marks['nguc'] for o in obs if o.name.startswith((code+'_cabin',code+'_mat_den')))
+  # Align the same ground reference only on the derivative.
+  z0=min((bbox(o)[0][2] for o in obs))
+  poses0={'nguc':(0,-1.85,1.79),'lung':(0,1.45,1.76),'khung_sau':(0,.11,.74)}
+  poses1={'nguc':(0,-.68,6.40),'lung':(0,.97,6.14),'khung_sau':(0,.93,4.55)}
+  rots={'nguc':(-.03,0,0),'lung':(pi/2,0,0),'khung_sau':(pi*.47,0,0)}
+  for s0,si in [('L',1),('R',-1)]:
+   poses0['goi_'+s0]=(si*.96,-1.90,.51);poses1['goi_'+s0]=(si*.91,-.22,2.63)
+   poses0['vai_'+s0]=(si*.94,1.75,.51);poses1['vai_'+s0]=(si*2.54,.34,6.61)
+   rots['goi_'+s0]=(0,0,si*pi*.46);rots['vai_'+s0]=(0,si*.13,0)
+  original_state={}
+  for name,items in marks.items():
+   pe=root('khop_'+name);pe.location=Vector(poses0[name]);pe.location.z-=z0
+   for o in items:
+    M=o.matrix_world.copy();M.translation.z-=z0;o.parent=None;o.matrix_world=M;bind(o,pe)
+    original_state[o.name]=[round(c,5) for row in M for c in row]
+   start=Vector(pe.location);end=Vector(poses1[name]);r=Euler(rots[name])
+   dis=Vector(start);lift=Vector(end)
+   if name=='lung':dis.y+=.45;dis.z+=.68;lift.y+=.50;lift.z+=.29
+   if name=='khung_sau':dis.y+=.29;dis.z+=.89;lift.y+=.44;lift.z+=.20
+   if name.startswith(('vai_','goi_')):
+    si=1 if name.endswith('L') else -1
+    dis.x+=si*.46;dis.z+=.31
+    lift.x+=si*.23
+   if name=='nguc':dis.z+=.68;dis.y-=.40;lift.y-=.57
+   pe['V1_chuc_nang']='Mốc diễn hoạt; không phải thiết kế robot chế tạo.'
+   for fr,v,a in [(1,start,Euler((0,0,0))),(12,dis,Euler((0,0,0))),(31,lift,r),(47,end,r),(61,end,r),(77,lift,r),(94,dis,Euler((0,0,0))),(105,start,Euler((0,0,0)))]:
+    pe.location=v;pe.rotation_euler=a;pe.keyframe_insert('location',frame=fr);pe.keyframe_insert('rotation_euler',frame=fr)
+  for o in obs:
+   name=o.name.removeprefix(code+'_')
+   # Protect original identifying geometry. Remove small over-modeled details only from tire copies.
+   if o.type=='MESH' and o.parent.name.startswith(code+'_khop_') and o.parent.name.split('_khop_')[1].startswith(('goi_','vai_')):
+    if len(o.data.polygons)>180:
+     d=o.modifiers.new('Giam luoi ban dien hoat','DECIMATE');d.ratio=.63
+  black=mat('noi_khop_tram',(.053,.052,.046),.56,.60)
+  brow=weather(mat('thep_cam_cu',(.28,.079,.027),.52,.59),(.14,.066,.046),.49,.78,8)
+  def piece(n,at,hidden_at):
+   r=root('mo_rong_'+n);r.location=at
+   def finalize():
+    for fr,factor,v in [(1,.001,hidden_at),(14,.001,hidden_at),(27,.46,at),(47,1,at),(61,1,at),(81,.46,at),(94,.001,hidden_at),(105,.001,hidden_at)]:
+     r.location=v;r.scale=(factor,)*3;r.keyframe_insert('location',frame=fr);r.keyframe_insert('scale',frame=fr)
+   return r,finalize
+  torso,on=piece('than',(0,0,5.13),(0,.32,.96))
+  box('giuong_chau',(0,0,4.39),(2.49,1.18,.62),dark,.12,link=torso)
+  box('soi_lung',(0,.02,5.27),(1.94,1.15,1.88),alloy,.14,link=torso)
+  box('mang_bung',(0,-.44,5.08),(1.54,.31,1.22),brow,.086,link=torso)
+  for j in range(4):box('khe_bung',(0,-.632,4.66+j*.247),(1.44,.10,.13),dark,.021,link=torso)
+  on()
+  head,on=piece('dau',(0,-.18,8.40),(0,-1.07,1.18))
+  cyl('co_tron',(0,-.11,7.86),.35,.49,black,'z',20,head)
+  box('mu_dau',(0,-.11,8.45),(1.02,.90,1.07),alloy,.116,link=head)
+  box('mat_ngan',(0,-.55,8.35),(.81,.22,.50),dark,.062,link=head)
+  box('kinh_hien_thi',(0,-.685,8.52),(.676,.048,.125),amber,.033,link=head)
+  for s0 in (-1,1):box('op_mang',(s0*.48,-.10,8.43),(.21,.76,.79),brow,.066,link=head)
+  on()
+  for side in (-1,1):
+   sx=float(side);sideword='R' if side<0 else 'L'
+   legs,on=piece('chan_'+sideword,(sx*.89,0,2.05),(sx*.43,1.08,.69))
+   box('dui_tam',(sx*.89,0,3.73),(1.16,1.08,1.29),brow,.119,link=legs)
+   box('cap_dui',(sx*.89,-.46,3.75),(.87,.39,.98),alloy,.074,link=legs)
+   cyl('khop_goi_tach',(sx*.89,0,2.80),.30,.70,dark,'x',20,legs)
+   box('ong_chan',(sx*.93,.13,1.55),(1.21,1.12,1.91),alloy,.13,link=legs)
+   box('giuong_ong_chan',(sx*.98,-.44,1.62),(.84,.31,1.31),brow,.086,link=legs)
+   box('de_chan',(sx*.94,-.40,.35),(1.35,1.74,.69),dark,.13,link=legs)
+   box('mui_chan',(sx*.94,-.97,.27),(1.27,.78,.48),alloy,.10,link=legs)
+   for j in range(3):box('gai_chan',(sx*.94,-1.296+j*.25,.105),(1.28,.12,.16),rubber,.025,link=legs)
+   on()
+   arm,on=piece('tay_'+sideword,(sx*2.41,.01,6.03),(sx*.71,1.06,.84))
+   box('vai_op',(sx*1.96,.06,6.80),(1.12,1.49,1.22),brow,.14,link=arm)
+   box('tay_tren',(sx*2.32,.003,5.99),(.82,.91,1.33),alloy,.10,link=arm)
+   cyl('cui_cho_tach',(sx*2.40,.00,5.29),.32,.58,black,'x',20,arm)
+   box('tay_duoi',(sx*2.54,-.16,4.64),(.85,.96,1.37),brow,.095,link=arm)
+   box('ban_tay',(sx*2.64,-.15,3.93),(.71,.57,.48),dark,.088,link=arm)
+   for j in range(4):box('ngon_tach_tao_hinh',(sx*2.65+(j-1.5)*.146,-.24,3.63),(.112,.34,.35),alloy,.027,link=arm)
+   on()
+  # Keep cabin, glasses and lamps unchanged; simplify bolts, tires and non-identity panels in the derivative only.
+  bpy.context.view_layer.update()
+  decs=[]
+  def tri_count(o):
+   dg=bpy.context.evaluated_depsgraph_get();e=o.evaluated_get(dg);m=e.to_mesh();m.calc_loop_triangles();q=len(m.loop_triangles);e.to_mesh_clear();return q
+  for o in model.objects:
+   if o.type not in {'MESH','CURVE','FONT'}:continue
+   nm=o.name.removeprefix(code+'_')
+   if nm.startswith(('cabin','mat_den','chao_den','vien_den')) or any(x.material and 'kinh' in x.material.name for x in o.material_slots):continue
+   if o.type in ('CURVE','FONT'):
+    if o.type=='CURVE':o.data.bevel_resolution=0
+    else:o.data.resolution_u=3
+    continue
+   for d in o.modifiers:
+    if d.type=='BEVEL':d.segments=1
+   bpy.context.view_layer.update()
+   n=tri_count(o)
+   if n>44:
+    x=o.modifiers.new('Gioi han 20k ban V1','DECIMATE');x.ratio=.51 if n>90 else .63
+    decs.append(x)
+  for k0 in range(3):
+   bpy.context.view_layer.update()
+   tris=sum(tri_count(o) for o in model.objects if o.type in {'MESH','CURVE','FONT'})
+   if tris<=19600:break
+   for d in decs:d.ratio*=.82
+  sc.frame_start=1;sc.frame_end=105;sc.render.fps=24
+  sc.timeline_markers.new('DANG_XE',frame=1);sc.timeline_markers.new('DANG_ROBOT',frame=47);sc.timeline_markers.new('GAP_VE_XE',frame=105)
+  sc.frame_set(51)
+  sc['kieu_chuyen_dong']='Keyframe phong cách điện ảnh, không mô phỏng tải trọng hoặc cấu tạo thật.'
+  previous=dest/'pose-metrics.json';previous.write_text(json.dumps({'source_geometry_count':len(obs),'start_end_matrix_preservation_targets':original_state},ensure_ascii=False)+'\n')
+ elif 9<=k<=17:
+  # Picture vehicles: clustered static film props, no functional systems.
+  conf={9:(2.50,8.18,.53,2.94,burg),10:(2.52,8.12,.53,2.64,busgreen),11:(2.49,7.85,.54,2.79,burg),
+        12:(2.47,9.50,.52,3.15,busgreen),13:(2.38,7.42,.48,2.62,ivory),14:(1.98,5.45,.47,2.18,ochre),
+        15:(2.42,7.86,.54,2.69,orange),16:(2.62,8.75,.56,2.73,ochre),17:(2.55,8.24,.55,2.81,orange)}
+  width,length,r,top,paint=conf[k]; front=-length*.50; rear=length*.50
+  qz=r*1.87;wx=width*.475
+  yfront=front+length*(.26 if k in (9,17) else .185)
+  yrear=rear-length*.19
+  use_long=k in (9,12,16,17);axles=[yfront,yrear] if not use_long else [yfront,yrear-1.12,yrear+.14]
+  def norm_donor(n,how):
+   os1,data=glb(n)
+   def matches(o,M,bb):
+    x,y,z=(bb[1][i]-bb[0][i] for i in range(3))
+    if how=='rails':return y>3.85 and z<.90 and x<3.1
+    return y>2.28 and z>.04 and z<2.35 and bb[0][2]>1.18
+   picked=sorted([x for x in data if matches(*x)],key=lambda x:-((x[2][1][0]-x[2][0][0])*(x[2][1][1]-x[2][0][1])))[:(2 if how=='rails' else 1)]
+   if not picked: picked=sorted(data,key=lambda x:-(x[2][1][1]-x[2][0][1]))[:1]
+   assert picked
+   retain(picked,os1,lambda o,b:dark if how=='rails' else paint)
+   active=[q[0] for q in picked];bounds=[bbox(o) for o in active]
+   mn=Vector(tuple(min(v[0][i] for v in bounds) for i in range(3)));mx=Vector(tuple(max(v[1][i] for v in bounds) for i in range(3)));dim=mx-mn
+   nominal=Vector((width*.61,length*.78,.22) if how=='rails' else (width*.91,length*.50,.54))
+   cp=Vector((0,.02,qz) if how=='rails' else (0,1.11,1.65))
+   T=[nominal[i]/max(dim[i],.03) for i in range(3)]
+   from mathutils import Matrix
+   F=Matrix.Translation(cp)@Matrix.Diagonal((*T,1))@Matrix.Translation(-(mn+mx)*.5)
+   for o in active:o.matrix_world=F@o.matrix_world
+  if k==9:
+   norm_donor('xe_san_phang.glb','rails')
+   source='Đầu kéo hư cấu; dùng khối sườn từ xe_san_phang.glb nội bộ, cabin mũi dài và dấu chim én tự vẽ.'
+  if k==17:
+   norm_donor('xe_ben.glb','bed')
+   source='Xe ben hư cấu; tái dùng khối ben từ xe_ben.glb nội bộ; cabin, dây buộc trang trí và bánh lệch màu tự tạo.'
+  for side in (-1,1):
+   x=side*width*.32
+   box('dam_doc',(x,0,qz),(width*.12,length*.87,.23),dark,.021)
+   for y in (front+.63,-.50,.78,rear-.70):box('gia_ngang',(0,y,qz-.035),(width*.73,.13,.145),alloy,.016)
+  for i,y in enumerate(axles):
+   cyl('truc_banh_tach',(0,y,r),.076,width*.91,dark,'x',14)
+   for side in (-1,1):
+    accent=ochre if k==17 and i==len(axles)-1 and side==1 else alloy
+    wheel((side*wx,y,r),r,.255 if k==14 else .34,accent=accent)
+    o=box('chan_bun',(side*width*.49,y+.44,r*1.26),(.20,.083,.27),rubber,.015);o.rotation_euler.x=.12
+  def maincab(nose=False):
+   mid=front+(1.68 if nose else 1.19)
+   frontcab=front+(1.30 if nose else .09)
+   back=front+(3.18 if nose else 2.42)
+   z1=qz-.06
+   shape=[(frontcab,z1),(back,z1),(back,top-.09),(back-.23,top+.095),(frontcab+.39,top+.095),(frontcab+.13,top-.10)]
+   panel('khoi_cabin',shape,width*.88,0,paint,.064)
+   for si in (-1,1):
+    box('kinh_truoc',(si*width*.207,frontcab+.134,top-.52),(width*.377,.052,.59),blackglass,.039,rot=(.20,0,0))
+    box('o_kinh_ben',(si*width*.444,mid+.23,top-.48),(.044,.79,.52),blackglass,.039)
+    box('tay_nam',(si*width*.448,mid+.49,top-1.04),(.034,.25,.076),alloy,.024)
+    box('bac_len',(si*width*.46,mid+.33,qz-.13),(.21,.92,.13),alloy,.019)
+    tube('guong',[(si*width*.43,frontcab+.23,top-.73),(si*width*.61,frontcab+.32,top-.71),(si*width*.60,frontcab+.32,top-.39)],.030,dark)
+    box('guong_ngoai',(si*width*.60,frontcab+.35,top-.42),(.16,.065,.25),dark,.021)
+   lamp_y=front+.068 if nose else frontcab-.044;lamp_z=top-.99 if nose else qz+.33
+   if nose:
+    box('mui_dai',(0,front+.73,qz+.45),(width*.73,1.51,.76),paint,.08)
+    box('mat_luoi',(0,front+.035,qz+.55),(width*.54,.10,.57),dark,.032)
+    for i in range(8):box('thanh_mat_luoi',(0,front-.026,qz+.31+i*.065),(width*.49,.032,.026),alloy,.003)
+   else:
+    box('mat_luoi',(0,frontcab-.025,qz+.31),(width*.39,.051,.31),dark,.026)
+    for i in range(5):box('suon_mat_luoi',(0,frontcab-.057,qz+.20+i*.049),(width*.34,.024,.013),alloy,.003)
+   box('can_xe',(0,front+.08,qz+.064),(width*1.01,.23,.22),dark,.047)
+   for si in (-1,1):cyl('den_pha_gia',(si*width*.32,lamp_y-.057,lamp_z),.145 if k!=14 else .109,.11,amber,'y',20)
+   return back
+  if k==12:
+   panel('vo_xe_buyt',[(front,qz-.08),(rear,qz-.08),(rear,top-.09),(rear-.2,top+.07),(front+.37,top+.07),(front+.06,top-.22)],width*.96,0,paint,.088)
+   for j in range(7):
+    y=front+.83+j*(length-.95)/7
+    for si in (-1,1):
+     box('o_kinh_buyt',(si*width*.485,y,top-.50),(.07,.97,.61),blackglass,.048)
+     box('tam_che',(si*width*.51,y+.14,top-.56),(.047,.38,.42),alloy,.016)
+   for si in (-1,1):box('kinh_lai',(si*width*.23,front+.006,top-.47),(width*.40,.043,.62),blackglass,.039)
+   for si in (-1,1):
+    tube('ray_hanh_ly',[(si*width*.38,front+1.5,top+.17),(si*width*.38,rear-.74,top+.17)],.041,dark)
+    cyl('den_buyt',(si*width*.34,front-.028,qz+.24),.149,.10,amber,'y',20)
+   for j in range(8):tube('thanh_gia',[(-width*.39,front+1.5+j*.88,top+.16),(width*.39,front+1.5+j*.88,top+.16)],.031,alloy)
+  else:
+   back=maincab(nose=k in (9,17))
+   mid=(back+rear)/2;body=rear-back
+   if k==9:
+    box('san_dau_keo',(0,mid,qz+.075),(width*.97,body,.13),dark,.026)
+    cyl('dia_trang_tri',(0,mid+.24,qz+.19),.67,.17,alloy,'z',24)
+    for si in (-1,1):
+     tube('ong_chrome',[(si*width*.47,back-.35,qz+.18),(si*width*.48,back-.25,top+.27),(si*width*.47,back-.35,top+.34)],.054,alloy)
+     # Original two-stroke swallow mark, no external logo.
+     x=si*width*.454;y=back-1.07;z=top-.98
+     tube('chim_en_net_tren',[(x,y-.37,z+.13),(x,y-.19,z+.08),(x,y-.02,z-.034),(x,y+.12,z+.013),(x,y+.34,z+.14)],.023,ivory)
+     tube('chim_en_net_duoi',[(x,y-.29,z-.12),(x,y-.08,z-.023),(x,y+.069,z-.049),(x,y+.24,z-.14)],.016,ivory)
+   elif k==10:
+    cy=cyl('bon_nuoc',(0,mid,qz+1.02),width*.422,body*.91,paint,'y',40);cy.scale.z=.91
+    for y in (back+.62,mid,rear-.51):tube('dai_chan_bon',[(width*.43*cos(j*pi/24),y,qz+1.02+width*.43*sin(j*pi/24)) for j in range(48)],.032,alloy,closed=True)
+    for si in (-1,1):tube('thang_sau',[(si*.22,rear+.05,qz+.11),(si*.22,rear+.05,qz+1.99)],.036,alloy)
+    for j in range(6):tube('bac_sau',[(-.22,rear+.05,qz+.28+j*.29),(.22,rear+.05,qz+.28+j*.29)],.020,alloy)
+    tube('voi_dong_tao_hinh',[(.68,rear-.08,qz+.79),(.68,rear+.22,qz+.79),(.68,rear+.22,qz+.56)],.058,ochre)
+   elif k==11:
+    box('than_cuu_hoa',(0,mid,qz+.77),(width*.96,body-.11,1.46),burg,.065)
+    for si in (-1,1):
+     for dy in (-.92,.77):box('cua_khoang',(si*width*.487,mid+dy,qz+.73),(.036,1.26,.87),alloy,.026)
+    a=back-.49;b=rear-.18
+    for z in (qz+1.59,qz+1.79):
+     for si in (-1,1):tube('thanh_thang_gap',[(si*.27,a,z),(si*.27,b,z)],.042,alloy)
+     for j in range(15):tube('bac_thang',[(-.27,a+(b-a)*j/14,z),(.27,a+(b-a)*j/14,z)],.020,alloy)
+    cyl('cuon_voi_trang_tri',(.57,mid,qz+1.56),.31,.24,rubber,'y',24)
+   elif k in (13,15):
+    bodypaint=ivory if k==13 else paint
+    box('san_thung',(0,mid,qz+.17),(width*.96,body-.10,.18),dark,.037)
+    box('noc_thung',(0,mid,qz+1.83),(width*.98,body-.10,.14),bodypaint,.043)
+    for ss0 in (-1,1):box('hong_thung',(ss0*width*.45,mid,qz+1.01),(.145,body-.13,1.69),bodypaint,.036)
+    box('vach_truoc_thung',(0,back+.07,qz+1.01),(width*.90,.12,1.69),bodypaint,.035)
+    for ss0 in (-1,1):
+     hh=root('moc_canh_sau');hh.location=(ss0*width*.45,rear-.057,qz+.98)
+     box('canh_sau_tach_khoi',(ss0*width*.223,rear-.063,qz+.98),(width*.455,.102,1.61),bodypaint,.035,link=hh)
+     hh.rotation_euler.z=ss0*(-.98 if k==13 else -.54)
+    if k==13:
+     box('giuong_gap_goi',(-.43,rear-.72,qz+.70),(.53,.81,.125),ivory,.032)
+     box('chan_giuong_gap',(-.44,rear-.71,qz+.39),(.40,.55,.41),alloy,.025)
+    else:
+     for yy in (back+.63,mid,rear-.74):
+      box('may_phat_phong_can_tinh',(-.39,yy,qz+.75),(.54,.62,1.01),dark,.046)
+      for j in range(4): box('o_hien_thi_tinh',(-.103,yy,qz+.51+j*.146),(.025,.38,.074),alloy,.008)
+     box('tu_ngan_trang_tri',(.53,rear-.83,qz+.51),(.74,.73,.55),dark,.037)
+    for si in (-1,1):
+     box('vien_duoi',(si*width*.49,mid,qz+.33),(.047,body*.86,.117),alloy,.013)
+     if k==13:
+      box('cuaso_yte',(si*width*.485,mid-.48,qz+1.36),(.05,.79,.58),blackglass,.036)
+      for zz,yy,w,h in [(1.30,.72,.55,.135),(1.30,.72,.135,.54)]:
+       box('dau_cong_phan_loai',(si*width*.492,mid+yy,qz+zz),(.033,w,h),busgreen,.009)
+      box('giuong_gap_mau',(si*.41,rear-.53,qz+.72),(.56,.82,.13),ivory,.023)
+     else:
+      for j in range(5):box('khe_loa',(si*width*.489,mid-.69+j*.11,qz+1.23),(.024,.054,.42),dark,.006)
+    if k==15:
+     for x,y,h in ((-.65,mid+.10,.91),(.41,rear-.53,.59)):
+      tube('angten_gap_tinh',[(x,y,qz+1.91),(x,y+.06,qz+2.11),(x+.18,y+.31,qz+1.91+h)],.027,alloy)
+     box('hop_phu_radio_tinh',(0,rear-.81,qz+1.94),(.53,.48,.23),dark,.032)
+   elif k==14:
+    box('san_ban_tai',(0,mid,qz+.16),(width*.96,body,.19),paint,.029)
+    for si in (-1,1):box('thanh_thung_thap',(si*width*.45,mid,qz+.49),(.14,body*.96,.57),paint,.033)
+    box('nap_duoi',(0,rear-.04,qz+.47),(width*.86,.13,.58),paint,.037)
+    tube('thanh_den_noi',[(-.69,back-.55,top+.17),(.69,back-.55,top+.17)],.043,dark)
+    for i in range(4):cyl('den_tren_noc',(-.48+i*.32,back-.63,top+.23),.087,.15,amber,'y',18)
+    tube('angten_ngan',[(.59,back+.12,top-.11),(.66,back+.30,top+.68)],.023,alloy)
+   elif k==16:
+    box('sau_xe_cau',(0,mid,qz+.19),(width*.98,body,.28),dark,.039)
+    cyl('de_cau_tinh',(0,mid+.21,qz+.385),.62,.26,alloy,'z',24)
+    box('vo_cau_ha',(0,mid+.05,qz+1.14),(1.11,1.24,1.02),paint,.072)
+    box('can_cau_gap',(0,mid-.61,qz+1.57),(.63,body*.84,.43),paint,.053,rot=(.08,0,0))
+    box('can_thu_mau',(0,mid-.67-body*.31,qz+1.52),(.47,body*.40,.32),alloy,.036,rot=(.080,0,0))
+    tube('moc_mau_gap_tinh',[(0,back-.58,qz+1.46),(0,back-.61,qz+1.22),(0,back-.48,qz+1.11),(0,back-.31,qz+1.16),(0,back-.31,qz+1.28)],.057,alloy)
+    for y in (back+.61,rear-.46):
+     for si in (-1,1):
+      box('chan_chong_gap',(si*width*.40,y,qz+.076),(.55,.27,.27),alloy,.034)
+      box('ban_chan_gap',(si*width*.54,y,qz-.17),(.39,.30,.11),dark,.022)
+   else:
+    # Reused dump core; give it distinct sides, tie line and asymmetrical wheels.
+    for si in (-1,1):
+     box('mat_ben_cu',(si*width*.453,mid,qz+.79),(.16,body,.76),paint,.045)
+     for j in range(4):box('gan_ben',(si*width*.505,back+.39+j*body*.21,qz+.77),(.099,.14,.73),dark,.021)
+    for yy in (back+.04,rear-.05):box('vang_thung',(0,yy,qz+.79),(width*.82,.16,.76),paint,.047)
+    for x in (-.48,.44):
+     tube('day_buoc_trang_tri',[(x,front+.15,qz+.68),(x,front+.21,qz+.94),(x,front+1.39,qz+.89)],.033,dark)
  elif k in (18,22):
   objects,data=glb('xe_san_phang.glb')
   wheelbase=[(o,m,b) for o,m,b in data if b[1][2]<=1.5 and (b[1][1]-b[0][1]>4 or b[1][0]-b[0][0]<.65)]
@@ -359,7 +647,7 @@ def build(code,where):
  p_floor=box('san_thu',(0,0,-.055),(220,220,.11),foot,0,link=False);relink(p_floor,stage)
  target=targets[k]
  def look(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
- adjust=8 if k==54 else 1
+ adjust=8 if k==54 else (1.65 if k==3 else 1)
  for i,(co,en,col,size) in enumerate([((4,-5,7),2410,(1,.84,.69),5),((-4,-1,4.8),1550,(.64,.78,1),4.0),((2,5,6),2670,(.73,.86,1),4.2)]):
   ld=bpy.data.lights.new(code+'_studio_'+str(i),'AREA');ld.energy=en*adjust**2;ld.size=size*adjust;ld.color=col
   l=bpy.data.objects.new(ld.name,ld);stage.objects.link(l);l.location=Vector(co)*adjust;look(l,target)
@@ -367,7 +655,7 @@ def build(code,where):
  p=world.node_tree.nodes['Background'];p.inputs[0].default_value=(.27,.30,.33,1);p.inputs[1].default_value=.39
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
  cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=450
- poses={54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
+ poses={3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
  cam.location=poses.get(k,(6.6,-9.6,4.85));look(cam,target)
  sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=28;sc.cycles.use_denoising=False
  sc.render.threads_mode='FIXED';sc.render.threads=3

@@ -1,0 +1,33 @@
+{
+  "ma": "MAY-003",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Giữ đúng cabin, đèn, bánh và khối gốc MAY-001; diễn hoạt biến hình bằng keyframe nghệ thuật, không có thiết kế cơ khí thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Dạng 9 m, giữ cabin/đèn gốc. Khôi phục đúng ma trận xe; kiểm 24 khung và ba cặp mảng tách nhau.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 24.32,
+    "ram_dinh_mib": 280.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      5.99,
+      3.77,
+      8.98
+    ],
+    "code": "MAY-003",
+    "tam_giac": 19236,
+    "rong_m": 5.99,
+    "dai_m": 3.767,
+    "cao_m": 8.98,
+    "khung_da_kiem": 24,
+    "so_khoi_goc": 479,
+    "sai_lech_cung_khung": 0.0,
+    "sai_lech_voi_nguon": 4.994430542026862e-06,
+    "so_cap_khong_cat": 3
+  }
+}

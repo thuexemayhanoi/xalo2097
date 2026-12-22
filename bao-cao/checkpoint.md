@@ -153,3 +153,6 @@
 
 - Đợt 3/7 · V1 · lô 45: VL-003, VL-009, VL-014, VL-027, VL-059, QA 40. Tổng 279/698 Đạt; 2 lỗi; còn 419.
 - Kế tiếp: lô MAY-003, 009, 010, 011, 012, 013, 014, 015, 016, 017; kiểm phụ thuộc MAY-003 dùng MAY-001. GIONG-005/011 đợi xử lý sau vòng đầu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 46: MAY-003, MAY-009, MAY-010, MAY-011, MAY-012, MAY-013, MAY-014, MAY-015, MAY-016, MAY-017 QA 40; 289/698 Đạt, 2 lỗi, 409 chưa Đạt.
+- Kế tiếp các mã MAY đợt 3 trong Excel; ưu tiên lô cùng loại. Chưa viết kịch bản khi chưa đủ 698.

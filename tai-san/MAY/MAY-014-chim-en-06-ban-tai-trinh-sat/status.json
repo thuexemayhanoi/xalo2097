@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-014",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Bán tải gầm cao, nóc có bốn đèn và ăng-ten tĩnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.85,
+    "ram_dinh_mib": 241.1,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.54,
+      5.54,
+      2.87
+    ],
+    "code": "MAY-014",
+    "tam_giac": 8880,
+    "rong_m": 2.536,
+    "dai_m": 5.541,
+    "cao_m": 2.865
+  }
+}

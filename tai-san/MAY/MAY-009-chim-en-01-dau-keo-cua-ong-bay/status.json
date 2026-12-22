@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-009",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đầu kéo hư cấu; dùng khối sườn từ xe_san_phang.glb nội bộ, cabin mũi dài và dấu chim én tự vẽ.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Đầu kéo mũi dài, ống crom, nét chim én sơn tay và sàn đĩa kéo.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.75,
+    "ram_dinh_mib": 273.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.16,
+      8.22,
+      3.32
+    ],
+    "code": "MAY-009",
+    "tam_giac": 10644,
+    "rong_m": 3.16,
+    "dai_m": 8.224,
+    "cao_m": 3.325
+  }
+}

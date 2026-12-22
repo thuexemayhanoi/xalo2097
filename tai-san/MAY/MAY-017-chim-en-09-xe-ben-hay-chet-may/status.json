@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-017",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Xe ben hư cấu; tái dùng khối ben từ xe_ben.glb nội bộ; cabin, dây buộc trang trí và bánh lệch màu tự tạo.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Dáng xe ben, dây buộc trên mui và bánh sau lệch màu.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.28,
+    "ram_dinh_mib": 269.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.22,
+      8.31,
+      2.9
+    ],
+    "code": "MAY-017",
+    "tam_giac": 11264,
+    "rong_m": 3.22,
+    "dai_m": 8.314,
+    "cao_m": 2.905
+  }
+}
