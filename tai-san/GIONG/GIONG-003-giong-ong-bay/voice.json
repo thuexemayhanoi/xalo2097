@@ -1,0 +1,89 @@
+{
+  "ma": "GIONG-003",
+  "nhan_vat": "Ông Bảy",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Thiền Tâm Đức",
+  "samples": [
+    {
+      "tep": "GIONG-003-01.wav",
+      "cau": "Chậm thôi. Cái đồng hồ này già hơn tôi.",
+      "cam_xuc": "thuong",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 3.36946
+    },
+    {
+      "tep": "GIONG-003-02.wav",
+      "cau": "Phải lau cái bàn trước đã.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.06752
+    },
+    {
+      "tep": "GIONG-003-03.wav",
+      "cau": "Tôi để kính ở trên đầu à?",
+      "cam_xuc": "gap",
+      "tempo": 0.93,
+      "pitch_semitone": -0.36,
+      "giay": 1.99687
+    },
+    {
+      "tep": "GIONG-003-04.wav",
+      "cau": "Rót cho tôi nửa cốc thôi.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.20308
+    },
+    {
+      "tep": "GIONG-003-05.wav",
+      "cau": "Tờ giấy cũ biết giữ lời hơn tôi.",
+      "cam_xuc": "quyet",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.71612
+    },
+    {
+      "tep": "GIONG-003-06.wav",
+      "cau": "Chờ gió lặng rồi ta tính tiếp.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.625
+    },
+    {
+      "tep": "GIONG-003-07.wav",
+      "cau": "Cái ghế đó hơi lỏng chân.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.865,
+      "pitch_semitone": -0.59,
+      "giay": 2.1324
+    },
+    {
+      "tep": "GIONG-003-08.wav",
+      "cau": "Tôi nhớ lối qua sân sau.",
+      "cam_xuc": "thuong",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.05927
+    },
+    {
+      "tep": "GIONG-003-09.wav",
+      "cau": "Trà còn nóng. Để tôi rót.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 2.33631
+    },
+    {
+      "tep": "GIONG-003-10.wav",
+      "cau": "Cứ cười đi. Tôi cũng thấy buồn cười.",
+      "cam_xuc": "ket",
+      "tempo": 0.89,
+      "pitch_semitone": -0.47,
+      "giay": 3.0121
+    }
+  ]
+}

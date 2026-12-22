@@ -1,0 +1,76 @@
+{
+  "ma": "GIONG-011",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "cap_nhat": "2026-12-23",
+  "nguon": "Mẫu thoại tự viết, preset VieNeu-TTS v3 Turbo, sinh offline. Chưa đưa WAV bản nháp vào kho.",
+  "giay_phep": "VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0.",
+  "qa": "Sau một lần sửa, đối chiếu ASR không dấu còn sai trung bình 23.6%, chỉ 7/10 câu ở ngưỡng ≤20%. Chưa nghe giọng trực tiếp; không chấm Đạt.",
+  "loi_con_lai": [
+    "Khi quay lại dùng seed, ưu tiên sửa rõ lời trước khi thêm hiệu ứng; làm QA độc lập."
+  ],
+  "so_cau_da_kiem": 10,
+  "tep": [
+    {
+      "tep": "GIONG-011-01.wav",
+      "cau": "Xin phép. Tôi đứng đây được chứ?",
+      "asr_tham_khao": "Tiền Phép, tôi đứng đây được chứ?",
+      "wer_khong_dau": 0.143
+    },
+    {
+      "tep": "GIONG-011-02.wav",
+      "cau": "Cảm ơn anh đã giữ chỗ.",
+      "asr_tham_khao": "Cảm ơn anh đã giữ cho.",
+      "wer_khong_dau": 0.0
+    },
+    {
+      "tep": "GIONG-011-03.wav",
+      "cau": "Tôi chỉ cần hỏi một câu.",
+      "asr_tham_khao": "đối với hài mượt gâu.",
+      "wer_khong_dau": 1.0
+    },
+    {
+      "tep": "GIONG-011-04.wav",
+      "cau": "Xin đừng mở phong bì lúc này.",
+      "asr_tham_khao": "Xin đừng mở phong mỳ lúc này.",
+      "wer_khong_dau": 0.143
+    },
+    {
+      "tep": "GIONG-011-05.wav",
+      "cau": "Có lẽ chúng ta từng gặp nhau.",
+      "asr_tham_khao": "tôi lại với chúng ta từng gặp nhau.",
+      "wer_khong_dau": 0.429
+    },
+    {
+      "tep": "GIONG-011-06.wav",
+      "cau": "Tôi từng thấy đèn màu xanh.",
+      "asr_tham_khao": "Tôi từng thấy đèn màu xanh.",
+      "wer_khong_dau": 0.0
+    },
+    {
+      "tep": "GIONG-011-07.wav",
+      "cau": "Tôi không muốn làm phiền lâu.",
+      "asr_tham_khao": "Tôi không muốn làm phiền lâu. Chào!",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-011-08.wav",
+      "cau": "Xin gửi lời chào của tôi.",
+      "asr_tham_khao": "Xin ngửi lời cha của tôi.",
+      "wer_khong_dau": 0.333
+    },
+    {
+      "tep": "GIONG-011-09.wav",
+      "cau": "Nếu tiện, anh để sách lại đây.",
+      "asr_tham_khao": "Giấu tiền anh để sách lại đây.",
+      "wer_khong_dau": 0.143
+    },
+    {
+      "tep": "GIONG-011-10.wav",
+      "cau": "Hẹn gặp lại vào một ngày yên gió.",
+      "asr_tham_khao": "Hẹn gặp lại vào một ngày yên gió.",
+      "wer_khong_dau": 0.0
+    }
+  ]
+}

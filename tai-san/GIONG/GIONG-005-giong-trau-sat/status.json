@@ -1,0 +1,76 @@
+{
+  "ma": "GIONG-005",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "cap_nhat": "2026-12-23",
+  "nguon": "Mẫu thoại tự viết, preset VieNeu-TTS v3 Turbo, sinh offline. Chưa đưa WAV bản nháp vào kho.",
+  "giay_phep": "VieNeu-TTS (Phạm Nguyễn Ngọc Bảo), Apache-2.0.",
+  "qa": "Sau một lần sửa, đối chiếu ASR không dấu còn sai trung bình 25.7%, chỉ 6/10 câu ở ngưỡng ≤20%. Chưa nghe giọng trực tiếp; không chấm Đạt.",
+  "loi_con_lai": [
+    "Khi quay lại dùng seed, ưu tiên sửa rõ lời trước khi thêm hiệu ứng; làm QA độc lập."
+  ],
+  "so_cau_da_kiem": 10,
+  "tep": [
+    {
+      "tep": "GIONG-005-01.wav",
+      "cau": "Tôi đã nghe thấy tiếng anh.",
+      "asr_tham_khao": "Tôi đã nghe thấy tiền anh.",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-005-02.wav",
+      "cau": "Hộp dụng cụ đang ở đây.",
+      "asr_tham_khao": "Phục sụng cụ đang ở đây.",
+      "wer_khong_dau": 0.333
+    },
+    {
+      "tep": "GIONG-005-03.wav",
+      "cau": "Tôi đứng yên ở trong gara.",
+      "asr_tham_khao": "Tố đừng yên lại trong ca ra.",
+      "wer_khong_dau": 0.667
+    },
+    {
+      "tep": "GIONG-005-04.wav",
+      "cau": "Cánh cửa trước đã mở rồi.",
+      "asr_tham_khao": "Cảnh cửa chức đã mở rồi.",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-005-05.wav",
+      "cau": "Hai ngọn đèn vẫn còn sáng.",
+      "asr_tham_khao": "Hai gọn đề vẫn còn sáng.",
+      "wer_khong_dau": 0.333
+    },
+    {
+      "tep": "GIONG-005-06.wav",
+      "cau": "Tôi sẽ đợi anh ở đây.",
+      "asr_tham_khao": "Tôi sẽ đợt anh ở đây.",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-005-07.wav",
+      "cau": "Đoạn đường trước mặt rất hẹp.",
+      "asr_tham_khao": "đọa đường trước mặt rất hẹp.",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-005-08.wav",
+      "cau": "Khải, anh hãy nhìn lại.",
+      "asr_tham_khao": "Khai, anh anh nhìn là...",
+      "wer_khong_dau": 0.4
+    },
+    {
+      "tep": "GIONG-005-09.wav",
+      "cau": "Tôi đã nhận được tín hiệu.",
+      "asr_tham_khao": "tôi đã nhận được tìm hiệu.",
+      "wer_khong_dau": 0.167
+    },
+    {
+      "tep": "GIONG-005-10.wav",
+      "cau": "Động cơ vẫn chạy bình thường.",
+      "asr_tham_khao": "Động cơ vẫn chạy bình thường.",
+      "wer_khong_dau": 0.0
+    }
+  ]
+}

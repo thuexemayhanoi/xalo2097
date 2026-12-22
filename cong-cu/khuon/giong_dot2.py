@@ -1,0 +1,70 @@
+"""Năm bộ mẫu giọng tham chiếu V1. Chỉ dùng preset nội bộ VieNeu-TTS, không dùng mẫu người thật."""
+from pathlib import Path
+import json,sys,subprocess,tempfile,os,math
+import numpy as np
+SETS={
+2:('An','Ngọc Huyền',1.04,.36,[
+'Em đã đánh dấu đường về.', 'Tấm bản đồ này chưa khô mực.', 'Nhanh lên, cửa sắp khép rồi!',
+'Đợi em một nhịp. Chưa đến lượt mình.', 'Để em tự đọc con số cuối.', 'Tôi nghe có tiếng gõ bên kia.',
+'Đừng cất cuốn sổ ấy vội.', 'Chỉ cần thay viên pin nhỏ thôi.', 'Nghe rõ. Em sẽ quay lại ngay.', 'Mình đi cùng nhau nhé.']),
+3:('Ông Bảy','Thiền Tâm Đức',.89,-.47,[
+'Chậm thôi. Cái đồng hồ này già hơn tôi.', 'Phải lau cái bàn trước đã.', 'Tôi để kính ở trên đầu à?',
+'Rót cho tôi nửa cốc thôi.', 'Tờ giấy cũ biết giữ lời hơn tôi.', 'Chờ gió lặng rồi ta tính tiếp.',
+'Cái ghế đó hơi lỏng chân.', 'Tôi nhớ lối qua sân sau.', 'Trà còn nóng. Để tôi rót.', 'Cứ cười đi. Tôi cũng thấy buồn cười.']),
+5:('Trâu Sắt','Xuân Vĩnh',.95,-2.1,[
+'Tôi đã nghe thấy tiếng anh.', 'Hộp dụng cụ đang ở đây.', 'Tôi đứng yên ở trong gara.', 'Cánh cửa trước đã mở rồi.', 'Hai ngọn đèn vẫn còn sáng.',
+'Tôi sẽ đợi anh ở đây.', 'Đoạn đường trước mặt rất hẹp.', 'Khải, anh hãy nhìn lại.', 'Tôi đã nhận được tín hiệu.', 'Động cơ vẫn chạy bình thường.']),
+6:('Điều Phối','Minh Đức',1.01,-.24,[
+'Xin chào. Đèn hành lang đã bật.', 'Xin chờ đúng thứ tự.', 'Mức sáng đã được điều chỉnh.',
+'Thông báo này không cần hồi đáp.', 'Lối bên trái hiện đang trống.', 'Vui lòng đọc lại ký hiệu.',
+'Xin giữ khoảng cách với cửa.', 'Yêu cầu đã được tiếp nhận.', 'Đồng hồ đang được đồng bộ.', 'Kết thúc thông báo. Xin cảm ơn.']),
+11:('Vị khách bí ẩn','Thanh Bình',.94,.26,[
+'Xin phép. Tôi đứng đây được chứ?', 'Cảm ơn anh đã giữ chỗ.', 'Tôi chỉ cần hỏi một câu.',
+'Xin đừng mở phong bì lúc này.', 'Có lẽ chúng ta từng gặp nhau.', 'Tôi từng thấy đèn màu xanh.',
+'Tôi không muốn làm phiền lâu.', 'Xin gửi lời chào của tôi.', 'Nếu tiện, anh để sách lại đây.', 'Hẹn gặp lại vào một ngày yên gió.']),
+}
+MOODS=['thuong','y_nhi','gap','giu_nhip','quyet','quan_sat','ha_giong','thuong','nhe_nhom','ket']
+def ff(args,**kw):return subprocess.run(['ffmpeg','-nostdin','-v','error','-y',*map(str,args)],check=True,**kw)
+def build(code,where,t=None):
+ from vieneu import Vieneu
+ r=Path(where);r.mkdir(parents=True,exist_ok=True)
+ k=int(code[-3:]);name,voice,base,shift,lines=SETS[k]
+ t=t or Vieneu(device='cpu',backend='onnx',precision=os.getenv('XALO_VIENEUPREC','int8'),threads=3)
+ key=t.resolve_voice_name(voice)
+ assert key and len(lines)==10,(voice,'preset not found')
+ meta=[]
+ with tempfile.TemporaryDirectory() as td:
+  raw=Path(td)/'r.wav'
+  for j,line in enumerate(lines,1):
+   mood=MOODS[j-1]
+   speed=base+((.10 if k==2 else .04) if mood=='gap' else -.025 if mood=='ha_giong' else 0)
+   sem=shift+(.11 if mood=='gap' else -.12 if mood=='ha_giong' else 0)
+   if k in (5,6):speed=base;sem=shift
+   pitch=2**(sem/12)
+   seed=2097+k*101+j
+   np.random.seed(seed)
+   arr=t.infer(line,voice=key)
+   t.save(arr,str(raw))
+   chain=f'aresample=48000,asetrate={round(48000*pitch)},aresample=48000,atempo={speed/pitch:.6f},highpass=f={56 if k==5 else 72}'
+   if k==3:chain+=',equalizer=f=510:t=q:w=1:g=2,lowpass=f=7400'
+   if k==5:chain+=',equalizer=f=115:t=q:w=1.2:g=2.5,lowpass=f=6800,tremolo=f=22:d=0.10,aecho=0.90:0.85:24:0.08'
+   if k==6:chain+=',equalizer=f=1300:t=q:w=1.7:g=2,lowpass=f=6200'
+   if k==11:chain+=',lowpass=f=6800'
+   y=np.frombuffer(ff(['-i',raw,'-af',chain,'-ac',1,'-f','f32le','pipe:1'],stdout=subprocess.PIPE).stdout,'<f4').copy()
+   z=np.flatnonzero(abs(y)>max(.003,.032*np.max(abs(y))));assert len(z)>900,(code,j)
+   y=y[max(0,z[0]-3600):min(len(y),z[-1]+6600)]
+   if len(y)/48000>6.25: raise ValueError(f'{code}: câu {j} dài hơn 6,25 s')
+   y=np.pad(y,(3000,4100))
+   v=min(10**((-24 if k==11 else -21)/20)/max(float(np.sqrt(np.mean(y*y))),1e-8),.640/max(1e-8,float(max(abs(y)))))
+   y*=v;f=r/f'{code}-{j:02d}.wav'
+   ff(['-f','f32le','-ar',48000,'-ac',1,'-i','pipe:0','-c:a','pcm_s24le',f],input=y.astype('<f4').tobytes())
+   meta.append(dict(tep=f.name,cau=line,cam_xuc=mood,tempo=speed,pitch_semitone=sem,seed=seed,giay=round(len(y)/48000,5)))
+   print('sample',code,j,meta[-1]['giay'],flush=True)
+  clips=''.join(f"file '{r.resolve()}/{a['tep']}'\n" for a in meta)
+  lst=Path(td)/'concat.txt';lst.write_text(clips)
+  ff(['-f','concat','-safe','0','-i',lst,'-lavfi','showspectrumpic=s=640x360:legend=disabled:fscale=log',r/'preview.png'])
+ (r/'voice.json').write_text(json.dumps(dict(ma=code,nhan_vat=name,engine='VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU',precision=os.getenv('XALO_VIENEUPREC','int8'),preset=key,samples=meta),ensure_ascii=False,indent=2)+'\n')
+if __name__=='__main__':
+ from vieneu import Vieneu
+ t=Vieneu(device='cpu',backend='onnx',precision=os.getenv('XALO_VIENEUPREC','int8'),threads=3)
+ for c,w in zip(sys.argv[1::2],sys.argv[2::2]):build(c,w,t)

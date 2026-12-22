@@ -1,0 +1,89 @@
+{
+  "ma": "GIONG-002",
+  "nhan_vat": "An",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Ngọc Huyền",
+  "samples": [
+    {
+      "tep": "GIONG-002-01.wav",
+      "cau": "Em đã đánh dấu đường về.",
+      "cam_xuc": "thuong",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.45331
+    },
+    {
+      "tep": "GIONG-002-02.wav",
+      "cau": "Tấm bản đồ này chưa khô mực.",
+      "cam_xuc": "y_nhi",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.51633
+    },
+    {
+      "tep": "GIONG-002-03.wav",
+      "cau": "Nhanh lên, cửa sắp khép rồi!",
+      "cam_xuc": "gap",
+      "tempo": 1.1400000000000001,
+      "pitch_semitone": 0.47,
+      "giay": 1.57888
+    },
+    {
+      "tep": "GIONG-002-04.wav",
+      "cau": "Đợi em một nhịp. Chưa đến lượt mình.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 2.18771
+    },
+    {
+      "tep": "GIONG-002-05.wav",
+      "cau": "Để em tự đọc con số cuối.",
+      "cam_xuc": "quyet",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.7274
+    },
+    {
+      "tep": "GIONG-002-06.wav",
+      "cau": "Tôi nghe có tiếng gõ bên kia.",
+      "cam_xuc": "quan_sat",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.60765
+    },
+    {
+      "tep": "GIONG-002-07.wav",
+      "cau": "Đừng cất cuốn sổ ấy vội.",
+      "cam_xuc": "ha_giong",
+      "tempo": 1.0150000000000001,
+      "pitch_semitone": 0.24,
+      "giay": 1.56158
+    },
+    {
+      "tep": "GIONG-002-08.wav",
+      "cau": "Chỉ cần thay viên pin nhỏ thôi.",
+      "cam_xuc": "thuong",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.65615
+    },
+    {
+      "tep": "GIONG-002-09.wav",
+      "cau": "Nghe rõ. Em sẽ quay lại ngay.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.96037
+    },
+    {
+      "tep": "GIONG-002-10.wav",
+      "cau": "Mình đi cùng nhau nhé.",
+      "cam_xuc": "ket",
+      "tempo": 1.04,
+      "pitch_semitone": 0.36,
+      "giay": 1.25567
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "ma": "GIONG-006",
+  "nhan_vat": "Điều Phối",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Minh Đức",
+  "samples": [
+    {
+      "tep": "GIONG-006-01.wav",
+      "cau": "Xin chào. Đèn hành lang đã bật.",
+      "cam_xuc": "thuong",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 2.4191
+    },
+    {
+      "tep": "GIONG-006-02.wav",
+      "cau": "Xin chờ đúng thứ tự.",
+      "cam_xuc": "y_nhi",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.541
+    },
+    {
+      "tep": "GIONG-006-03.wav",
+      "cau": "Mức sáng đã được điều chỉnh.",
+      "cam_xuc": "gap",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.77721
+    },
+    {
+      "tep": "GIONG-006-04.wav",
+      "cau": "Thông báo này không cần hồi đáp.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 2.04054
+    },
+    {
+      "tep": "GIONG-006-05.wav",
+      "cau": "Lối bên trái hiện đang trống.",
+      "cam_xuc": "quyet",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 2.09427
+    },
+    {
+      "tep": "GIONG-006-06.wav",
+      "cau": "Vui lòng đọc lại ký hiệu.",
+      "cam_xuc": "quan_sat",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.64129
+    },
+    {
+      "tep": "GIONG-006-07.wav",
+      "cau": "Xin giữ khoảng cách với cửa.",
+      "cam_xuc": "ha_giong",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.90619
+    },
+    {
+      "tep": "GIONG-006-08.wav",
+      "cau": "Yêu cầu đã được tiếp nhận.",
+      "cam_xuc": "thuong",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.51904
+    },
+    {
+      "tep": "GIONG-006-09.wav",
+      "cau": "Đồng hồ đang được đồng bộ.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 1.76292
+    },
+    {
+      "tep": "GIONG-006-10.wav",
+      "cau": "Kết thúc thông báo. Xin cảm ơn.",
+      "cam_xuc": "ket",
+      "tempo": 1.01,
+      "pitch_semitone": -0.24,
+      "giay": 2.1801
+    }
+  ]
+}
