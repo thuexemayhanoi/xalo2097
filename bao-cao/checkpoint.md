@@ -128,3 +128,6 @@
 
 - Đợt 2/7 · V1 · lô 37: DAOCU-109, DAOCU-110, DAOCU-111, DAOCU-112, DAOCU-113, DAOCU-114, DAOCU-116, DAOCU-117, DAOCU-118, DAOCU-119, đã QA 40. Lũy kế 222/698 Đạt, 0 lỗi, 476 chưa Đạt.
 - Kế tiếp: DAOCU-120, 121, 123, 124, 125, 142, sáu đạo cụ cuối của đợt 2. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 38: DAOCU-120, DAOCU-121, DAOCU-123, DAOCU-124, DAOCU-125, DAOCU-142, đã QA 40. Lũy kế 228/698 Đạt, 0 lỗi, 470 chưa Đạt.
+- Kế tiếp: KX-004, 006, 007, 011, 015, 016, 027. Thử được chuyển động, hiệu ứng chỉ là hình ảnh hư cấu. Chưa viết kịch bản đến khi đủ 698 món.
