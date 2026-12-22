@@ -72,3 +72,6 @@
 
 - Đợt 1/7 · V1 · lô 20: DAOCU-019 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 110/698 Đạt; 0 lỗi; 588 chưa Đạt (gồm lỗi).
 - Kế tiếp: KX-026, rồi lô SFX-082..116. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 21: KX-026 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 111/698 Đạt; 0 lỗi; 587 chưa Đạt (gồm lỗi).
+- Kế tiếp: SFX-082, 090, 094, 106, 107, 110, 113, 114, 115, 116; tái dùng khuôn am_gara, kiểm WAV và ảnh phổ. Chưa viết kịch bản đến khi đủ 698 món.
