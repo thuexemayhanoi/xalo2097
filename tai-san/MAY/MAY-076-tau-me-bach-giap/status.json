@@ -1,0 +1,19 @@
+{
+  "ma": "MAY-076",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 2097076,
+  "nguon": "Hình học và shader nguyên bản của dự án; tự dựng bằng MAY-076.py.",
+  "giay_phep": "Tự dựng thuộc chủ dự án.",
+  "qa": "Mở ảnh render thật 640×360 sau một lần sửa: đúng bóng tàu mẹ trắng/xám, hai dải xanh lạnh dưới bụng; Blender mở được. Gồm collection 3.000 m và mảng gầm riêng.",
+  "loi_con_lai": [
+    "V2: thêm dấu mòn lớn hợp lý; thử mảng gầm ở góc nhìn gần trong cảnh phim."
+  ],
+  "metrics": {
+    "giay": 1.63,
+    "ram_dinh_mib": 243.4
+  },
+  "cap_nhat": "2026-12-23",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU"
+}
