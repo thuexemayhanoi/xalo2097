@@ -18,5 +18,15 @@
   "tong_s": 59.353,
   "rss_dinh_mib": 247.6,
   "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1."
+  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
+  "kiem_cau_mat_phang": {
+    "file": "kiem-cau-mat-phang.png",
+    "oidn": true,
+    "giay_render": 11.48
+  },
+  "bo_tham_so_do_rieng": [
+    "V2_Do_ban",
+    "V2_Do_xuoc",
+    "normal chi tiết theo tỷ lệ vật thể"
+  ]
 }
