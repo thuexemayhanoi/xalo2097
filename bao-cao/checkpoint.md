@@ -18,3 +18,6 @@
 
 - Đợt 1 / V1, lô 05: CANH-001, CANH-004, CANH-009. Lũy kế 27/640 đạt, 1 lỗi; lỗi trong lô: không.
 - Kế tiếp: NGUOI-001, NGUOI-021, NGUOI-022.
+
+- Đợt 1 / V1, lô 06: NGUOI-001, NGUOI-021, NGUOI-022. Lũy kế 27/640 đạt, 4 lỗi; lỗi trong lô: NGUOI-001, NGUOI-021, NGUOI-022.
+- Kế tiếp: DAOCU-001..DAOCU-010.
