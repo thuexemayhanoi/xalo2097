@@ -1,0 +1,44 @@
+{
+  "ma": "SFX-063",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 4428,
+  "nguon": "Tổng hợp nguyên bản. Các mã máy dựa phương pháp dao động và tiếng động trong nguon-co-san/trau-sat-gara/audio.py; cửa dùng hsfx.py của chủ dự án.",
+  "giay_phep": "Tự dựng thuộc chủ dự án",
+  "phien_ban_cong_cu": "NumPy/SciPy/FFmpeg",
+  "loi_con_lai": [
+    "V2: phối âm nổi, thử trong cảnh và cập nhật biến thể theo phối cảnh."
+  ],
+  "cap_nhat": "2026-12-22",
+  "bien_the": [
+    {
+      "ten": "SFX-063-01.wav",
+      "seed": 4428,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.95,
+      "lech_noi_vong": null,
+      "dinh_dbfs_do_lai": -3.16
+    },
+    {
+      "ten": "SFX-063-02.wav",
+      "seed": 4429,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -22.01,
+      "lech_noi_vong": null,
+      "dinh_dbfs_do_lai": -3.16
+    },
+    {
+      "ten": "SFX-063-03.wav",
+      "seed": 4430,
+      "thoi_luong": 2.5,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -22.12,
+      "lech_noi_vong": null,
+      "dinh_dbfs_do_lai": -3.16
+    }
+  ],
+  "qa": "Đã mở ảnh phổ và đo decode, định dạng, thời lượng, đỉnh và mối nối của từng biến thể."
+}

@@ -8,7 +8,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -51,6 +51,41 @@ def asset(code,out):
    x=.52*hs.door_creak(2.5,rng,pitch=.73+a*.07,intensity=.77)+.65*tap(.27,192,.12)+.38*tap(1.42,260,.11)
   elif k==29:
    x=.59*hs.door_slam(2.5,rng)+.39*tap(.83,110,.19)+.17*tap(.85,292,.10)
+  elif k==56:
+   hum=signal.sawtooth(2*np.pi*(100+a*8)*t); crack=noise*(rng.random(n)<.014)
+   x=(.37*hum+.93*crack+.14*bp(2050,7200))*(.60+.32*np.sin(2*np.pi*.40*t)**2)
+  elif k==57:
+   f=1480+220*np.sin(t*math.tau/4);x=.44*np.sin(math.tau*np.cumsum(f)/SR)+.93*bp(2700,10400)
+   x*=.38+.46*np.sin(t*math.tau/2.5)**4
+  elif k==58:
+   f=330+42*np.sin(t*math.tau/5);ph=math.tau*np.cumsum(f)/SR
+   x=(.24*np.sin(ph)+.12*np.sin(2.53*ph)+.60*bp(1100,3400))*(.55+.44*np.sin(t*math.tau/4+.4)**2)
+  elif k==59:
+   x=np.zeros(n)
+   for at,amp in [(.23,1),(.70,.84),(1.21,.92)]:
+    for f,pow in [(235,.8),(921,.52),(1630,.35),(2730,.19)]:x+=amp*pow*tap(at+a*.019,f*(1+a*.025),.12 if f<1000 else .055)
+  elif k==60:
+   x=np.zeros(n)
+   for t0 in [.26,.95]:
+    for j in range(8):x+=(1-j*.05)*tap(t0+j*(.051+a*.004),306+(j%3)*190,.019)
+   x+=.12*bp(450,1650)*e([(0,0),(.26,0),(.30,1),(1.3,1),(1.40,0),(2.5,0)])
+  elif k==61:
+   x=np.zeros(n)
+   for t0 in [.33,.97,1.55]:
+    for j in range(4):x+=.40*tap(t0+j*.056,980+j*140+a*10,.018)
+  elif k==62:
+   x=np.zeros(n)
+   for j,at in enumerate([.22,.35,.45,.53,.62,.70,.77,.82]):
+    x+=sum((.81**j)*gain*tap(at+a*.019,hz*(1+.028*j),.057) for hz,gain in [(1270,.56),(2330,.42),(4010,.21)])
+  elif k==63:
+   x=.8*tap(.36,76,.23)+.54*tap(.36,160,.27)+.41*tap(.37,620,.14)+.25*tap(.40,1380,.07)
+   x+=.48*tap(.68,107,.19)+.30*tap(.69,483,.10)+.09*hs.chains(2.5,rng,density=4)
+  elif k==64:
+   x=.64*hs.metal_scrape(2.5,rng)*e([(0,0),(.21,0),(.27,.7),(.63,.9),(1.23,.41),(1.65,.8),(2.3,0),(2.5,0)])
+   x+=.26*tap(.23,361,.12)+.31*tap(1.67,520,.089)
+  elif k==65:
+   x=.54*hs.chains(2.5,rng,density=11)*e([(0,0),(.29,0),(.49,.82),(1.4,1),(1.6,.1),(2.5,0)])
+   x+=.46*tap(1.26,640+a*20,.14)+.25*tap(1.27,1240,.10)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

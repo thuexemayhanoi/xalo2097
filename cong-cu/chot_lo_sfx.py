@@ -4,6 +4,8 @@ from openpyxl import load_workbook
 import subprocess,sys,json,hashlib
 from PIL import Image
 import numpy as np
+lot=sys.argv[1] if len(sys.argv)>1 else '13'
+ke_tiep=sys.argv[2] if len(sys.argv)>2 else 'SFX-056..SFX-065'
 w=load_workbook('Kho-tai-san-55-phim.xlsx'); s=w['Tài sản']; mcount=0
 all_hash=[]
 for i in range(2,642):
@@ -29,5 +31,5 @@ for i in range(2,642):
 assert len(all_hash)==len(set(all_hash))
 w.save('Kho-tai-san-55-phim.xlsx')
 count={val:sum(s.cell(i,9).value==val for i in range(2,642)) for val in ('Đạt','Lỗi','Chưa làm')}
-with open('bao-cao/checkpoint.md','a') as f:f.write(f"\n- Đợt 1 / V1, lô 13: {mcount} SFX, {len(all_hash)} biến thể WAV. Lũy kế {count['Đạt']}/640 đạt, {count['Lỗi']} lỗi.\n- Kế tiếp: SFX-056..SFX-065, trước khi sang các nhóm khác.\n")
+with open('bao-cao/checkpoint.md','a') as f:f.write(f"\n- Đợt 1 / V1, lô {lot}: {mcount} SFX, {len(all_hash)} biến thể WAV. Lũy kế {count['Đạt']}/640 đạt, {count['Lỗi']} lỗi.\n- Kế tiếp: {ke_tiep}, trước khi sang các nhóm khác.\n")
 print(count)
