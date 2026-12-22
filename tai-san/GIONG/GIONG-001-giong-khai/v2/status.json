@@ -1,0 +1,10 @@
+{
+  "ma": "GIONG-001",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Kịch thoại tự viết cho dự án, preset tổng hợp Thiện Minh.",
+  "giay_phep": "VieNeu-TTS v3 Turbo Apache-2.0 theo danh mục voice_director; không clone giọng hoặc dùng bản thu ngoài.",
+  "ghi_chu": "Đã soát thông số âm lượng và định dạng. Cần đối chiếu phát âm thực tế, nhất là Trâu Sắt và tên thành phố."
+}
