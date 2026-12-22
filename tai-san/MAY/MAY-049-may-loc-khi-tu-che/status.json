@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-049",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Máy lọc tượng trưng ghép 12 két, có ống trang trí.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.1,
+    "ram_dinh_mib": 249.5,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.23,
+      1.38,
+      1.67
+    ],
+    "code": "MAY-049",
+    "tam_giac": 8516,
+    "rong_m": 2.233,
+    "dai_m": 1.38,
+    "cao_m": 1.669
+  }
+}

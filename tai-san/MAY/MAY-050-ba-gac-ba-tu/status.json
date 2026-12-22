@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-050",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Ba gác ba bánh, thùng gỗ cũ và đèn màu ấm.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.18,
+    "ram_dinh_mib": 237.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      1.4,
+      2.68,
+      1.46
+    ],
+    "code": "MAY-050",
+    "tam_giac": 3240,
+    "rong_m": 1.403,
+    "dai_m": 2.685,
+    "cao_m": 1.463
+  }
+}

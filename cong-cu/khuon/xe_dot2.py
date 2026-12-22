@@ -112,8 +112,8 @@ def build(code,where):
   ids={i[0] for i in keep}
   for o in allobs:
    if o not in ids:bpy.data.objects.remove(o,do_unlink=True)
- targets={**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
- spans={**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
+ targets={19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
+ spans={19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
  source='Hình học và vật liệu thủ tục tự tạo cho dự án.'
  if k==4:
   source='Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.'
@@ -427,6 +427,154 @@ def build(code,where):
     for yy in (back+.04,rear-.05):box('vang_thung',(0,yy,qz+.79),(width*.82,.16,.76),paint,.047)
     for x in (-.48,.44):
      tube('day_buoc_trang_tri',[(x,front+.15,qz+.68),(x,front+.21,qz+.94),(x,front+1.39,qz+.89)],.033,dark)
+ elif k in (19,20,23,25,27,49,50,51,77,79):
+  # Film-only models. Antennas, drones, stage machinery, and cockpit gestures are sculpted props; nothing is operational.
+  def ring_light(name,x,y,z,r,axis='z',m=None):
+   C=[(x+r*cos(j*pi/16),y+r*sin(j*pi/16),z) if axis=='z' else (x+r*cos(j*pi/16),y,z+r*sin(j*pi/16)) for j in range(32)]
+   return tube(name,C,.034 if r<1 else .053,m or alloy,closed=True)
+  def callout(text,p,size,m):
+   cu=bpy.data.curves.new(code+'_bang','FONT');cu.body=text;cu.align_x='CENTER';cu.align_y='CENTER';cu.size=size;cu.extrude=.0012
+   o=bpy.data.objects.new(cu.name,cu);model.objects.link(o);o.data.materials.append(m);o.location=p;o.rotation_euler.x=pi/2;bind(o,anchor);return o
+  if k in (19,20,23):
+   span=8.7 if k==23 else 7.8; front=-span/2; rear=span/2; w=2.43; h=2.86
+   if k in (19,20):
+    oo,dd=glb('xe_san_phang.glb')
+    ds=[v for v in dd if v[2][1][1]-v[2][0][1]>4 and v[2][1][2]<1.7]
+    if not ds:ds=sorted(dd,key=lambda p:-(p[2][1][1]-p[2][0][1]))[:1]
+    retain(ds[:2],oo,lambda o,b:dark)
+    source='Chassis nguyên bản dùng khối sườn từ xe_san_phang.glb nội bộ; tạo hình không vận hành.'
+   for x in (-.72,.72):box('dam_chinh',(x,0,.93),(.22,span*.90,.25),dark,.027)
+   for y in (front+1.46,rear-1.24):
+    for si in (-1,1):wheel((si*1.11,y,.515),.515,.33)
+   if k==23:
+    panel('vo_buyt_lien_mach',[(front,.86),(rear,.86),(rear,h-.04),(rear-.18,h+.16),(front+.37,h+.18),(front+.04,h-.22)],w,0,white,.10)
+    for si in (-1,1):
+     for j in range(6):
+      y=front+1.65+j*1.12
+      box('kinh_toi_hong',(si*1.224,y,h-.43),(.058,1.055,.60),blackglass,.044)
+     for j in range(2):box('cua_truot_tach',(si*1.231,front+2.76+j*.54,1.73),(.087,.49,1.78),busgreen,.035)
+     cyl('den_buyt_doc',(si*.87,front-.015,1.11),.127,.094,blue,'y',18)
+    box('kinh_truoc_rong',(0,front+.083,h-.53),(2.01,.104,.75),blackglass,.076,rot=(.17,0,0))
+    box('nen_mang_tuyen',(0,front+.169,h-.055),(1.49,.078,.23),dark,.019)
+    if not bpy.data.materials.get(code+'_manhinh'):textmat=mat('manhinh',(.062,.38,.55),.39,.09,1.4)
+    callout('09  GA LÕI',(0,front+.122,h-.055),.133,textmat)
+   else:
+    paint=ochre if k==19 else busgreen
+    panel('vai_cabin',[(front,.98),(front+2.29,.98),(front+2.25,2.62),(front+1.91,2.76),(front+.29,2.72),(front+.024,2.35)],2.12,0,paint,.078)
+    for si in (-1,1):
+     box('kinh_lai',(si*.51,front+.059,2.25),(.89,.050,.60),blackglass,.044,rot=(.12,0,0))
+     box('kinh_hong',(si*1.079,front+.66,2.24),(.065,.69,.56),blackglass,.043)
+     cyl('den_lai',(si*.79,front-.018,1.24),.132,.081,amber,'y',18)
+    box('can',(0,front+.07,1.02),(2.33,.2,.19),dark,.038)
+    start=front+2.35;dur=rear-start;mid=(start+rear)*.50
+    box('san_phang',(0,mid,1.10),(w,dur,.15),dark,.034)
+    if k==19:
+     box('noc_kho_xuong',(0,mid,2.74),(w,dur-.10,.14),paint,.034)
+     box('vormat',(0,start+.05,1.91),(w,.14,1.61),paint,.034)
+     box('vach_xuong',(-1.139,mid,1.96),(.12,dur,1.67),paint,.039)
+     box('mat_ban_gap',(1.43,mid,1.45),(.74,dur-.15,.13),alloy,.038)
+     for y in (start+.27,rear-.23):tube('chan_ban_gap',[(1.22,y,1.43),(1.73,y,.79)],.049,dark)
+     for i in range(8):
+      yy=start+.40+i*(dur-.62)/7
+      box('khay_do',(-.82,yy,2.03),(.39,.29,.13),alloy,.029)
+      tube('dung_cu_treo_mau',[(-.93,yy,2.51),(-.91,yy+.059,2.24)],.027,alloy)
+    else:
+     for j in range(5):
+      y=start+.44+j*.61
+      for si in (-1,1):
+       box('khoi_pin_gia',(si*.66,y,1.48),(.83,.49,.58),blackglass,.042)
+       box('gan_giu',(si*.66,y,1.78),(.89,.072,.068),alloy,.014)
+     box('hop_may_phat_mau',(0,rear-.66,1.58),(1.59,1.07,.88),paint,.081)
+     for j in range(7):box('khe_goi',(.3+j*.103,rear-.117,1.62),(.065,.037,.34),dark,.010)
+     for j in range(4):ring_light('day_cuon_decor',-.53,rear-.18+j*.034,2.05,.23,'y',rubber)
+  elif k in (25,27):
+   small=(k==25); scale=.61 if small else 1.12
+   z=.53 if small else .43; shell=orange if small else white
+   o=cyl('than_vo_khong_van_hanh',(0,0,z),scale,.53 if small else .34,shell,'z',32);o.scale.x=1.13 if small else 1.46
+   cyl('mat_kinh_lon',(0,-scale*.91,z+.035),scale*.51,.13,blackglass,'y',28)
+   if small:
+    iris=box('mang_mat',(0,-.65,z+.015),(.24,.041,.151),blue,.031)
+    for fr,h in [(1,1),(10,.32),(15,1),(30,.43),(36,1)]:
+     iris.scale.z=h;iris.keyframe_insert('scale',frame=fr)
+    for ss0 in (-1,1):
+     tube('tay_kep_roi',[(ss0*.49,.04,z),(ss0*.76,-.18,z+.12),(ss0*.87,-.36,z-.075)],.063,alloy)
+     for d in (0,.11):tube('kep_trang_tri',[(ss0*.88,-.36,z-.07),(ss0*(.95+d),-.51,z-.074),(ss0*(.93+d),-.57,z-.04)],.033,shell)
+     box('gia_chong_mau',(ss0*.35,.08,.043),(.24,.23,.086),dark,.022)
+   else:
+    for sx in (-1,1):
+     for sy in (-1,1):
+      x=sx*1.68;y=sy*1.02
+      tube('can_khoi_roi',[(sx*.72,sy*.32,.43),(x,y,.49)],.11,white)
+      ring_light('bao_vong_canh',x,y,.53,.52,'z',alloy)
+      for theta in (0,pi/2):
+       box('canh_ro_to_mo_hinh',(x,y,.54),(.78,.097,.023),dark,.027,rot=(0,0,theta))
+    box('cam_vo_quan_sat_tinh',(0,-.66,.23),(.53,.55,.36),white,.11)
+    cyl('ma_mau_cam',(0,-.914,.22),.133,.052,blue,'y',24)
+    for ss0 in (-1,1):tube('chan_tinh',[(ss0*.50,0,.35),(ss0*.50,0,.08),(ss0*.50,-.49,.051)],.049,dark)
+  elif k==49:
+   box('gia_loc_khi_tinh',(0,0,.095),(2.06,1.38,.19),dark,.057)
+   for row in range(3):
+    for col in range(4):
+     x=(col-1.5)*.46;z=.37+row*.47
+     box('ket_nuoc_tinh',(x,.10,z),(.44,.69,.44),alloy,.027)
+     for j in range(5):box('nan_ket_nuoc',(x,-.261,z-.136+j*.068),(.36,.026,.026),dark,.002)
+   for ss0 in (-1,1):tube('ong_cao_su_trang_tri',[(ss0*.88,.31,.27),(ss0*1.04,.41,.57),(ss0*1.051,.41,1.26),(ss0*.79,.40,1.63)],.070,rubber)
+   ring_light('quai_quat_ket',0,-.307,1.27,.24,'y',busgreen)
+  elif k==50:
+   for x,y in ((0,-1.11),(-.59,.68),(.59,.68)):wheel((x,y,.26),.26,.13)
+   box('khung_ba_gac',(0,.17,.53),(1.21,2.20,.137),alloy,.029)
+   wood=weather(mat('go_van_xe',(.28,.148,.066),.79),(.13,.075,.039),.45,.75,7)
+   box('san_go',(0,.58,.68),(1.28,1.43,.14),wood,.031)
+   for ss0 in(-1,1):box('ven_go',(ss0*.61,.58,.88),(.12,1.45,.44),wood,.029)
+   for sy in (-.107,1.26):box('ven_ngang',(0,sy,.88),(1.23,.11,.44),wood,.035)
+   tube('co_tay_lai',[(0,-1.07,.37),(0,-.93,.74),(0,-.81,1.43)],.045,alloy)
+   tube('tay_ngang',[(-.41,-.77,1.40),(0,-.81,1.43),(.41,-.77,1.40)],.033,dark)
+   cyl('den_dau_mau',(0,-1.02,1.16),.13,.31,amber,'z',20)
+  elif k==51:
+   oo,dd=glb('robot_lan.glb');cand=sorted(dd,key=lambda t:-(t[2][1][2]-t[2][0][2]))[:1];retain(cand,oo,lambda o,b:alloy)
+   donor=cand[0][0];bb=bbox(donor);mid=(Vector(bb[0])+Vector(bb[1]))*.5
+   from mathutils import Matrix
+   donor.matrix_world=Matrix.Translation(Vector((0,.09,1.16)))@Matrix.Scale(1.12/max(Vector(bb[1])-Vector(bb[0])),4)@Matrix.Translation(-mid)@donor.matrix_world
+   box('de_hien',(0,0,.30),(2.15,1.30,.58),dark,.104)
+   body=cyl('lo_nung_tao_hinh',(0,0,1.18),.71,1.38,orange,'z',32)
+   box('mieng_lo_tinh',(0,-.72,1.05),(.91,.19,.55),dark,.083)
+   ring_light('vien_am',0,-.832,1.07,.27,'y',amber)
+   for side in (-1,1):
+    tube('can_don_vat_lieu_tinh',[(side*.62,0,1.68),(side*1.17,-.20,1.79),(side*1.39,-.68,1.10)],.131,alloy)
+    cyl('nam_cham_trang_tri',(side*1.39,-.68,1.03),.29,.18,alloy,'z',24)
+   source='Tái dùng một khối từ robot_lan.glb nội bộ, tạo bổ sung dáng lò và hai tay gom sắt hư cấu.'
+  elif k==77:
+   satin=weather(mat('vo_trang_gom',(.51,.58,.61),.38,.42),(.30,.39,.42),.53,.82,6.4)
+   cyanmat=mat('xanh_vien_dia',(.024,.29,.48),.34,.13,1.58)
+   for j,(radius,z0,th) in enumerate([(5.94,.90,.18),(5.14,1.10,.44),(4.25,1.43,.58),(2.75,1.92,.68),(1.69,2.39,.64)]):
+    cyl('vo_dia_anh',(0,0,z0),radius,th,satin,'z',64)
+   ring_light('vien_sang_ngoai',0,0,1.03,5.75,'z',cyanmat)
+   for j in range(11):
+    th=j*2*pi/11;box('o_trang_tri',(4.37*cos(th),4.37*sin(th),1.77),(.19,.81,.09),alloy,.025,rot=(0,0,th))
+   cyl('vo_mat_den',(0,-4.82,1.28),.56,.23,dark,'y',32)
+   cyl('mat_den_toa',(0,-4.964,1.28),.39,.065,cyanmat,'y',28)
+   for fr,ang,z0 in ((1,0.,0.),(17,.135,.32),(35,-.106,.25),(52,0.,0.)):
+    anchor.rotation_euler.y=ang;anchor.location.z=z0
+    anchor.keyframe_insert('rotation_euler',frame=fr);anchor.keyframe_insert('location',frame=fr)
+   sc.frame_start=1;sc.frame_end=52;sc.frame_set(1)
+   source='Đĩa bay hoàn toàn hư cấu, chỉ hình ảnh 3D và đèn trang trí. Không có thiết kế, mô phỏng vận hành, vũ khí hay điều khiển thật.'
+  else:
+   rain=weather(mat('ao_mua_bac',(.23,.38,.42),.67,.04),(.075,.16,.18),.42,.76,9)
+   for ss0 in (-1,1):
+    box('ung_ap_mua',(ss0*.139,-.034,.076),(.225,.306,.152),dark,.057)
+    box('ong_chan_nho',(ss0*.127,0,.27),(.151,.16,.37),white,.041)
+    tube('tay_ao_mua',[(ss0*.176,0,.71),(ss0*.269,.012,.57),(ss0*.297,-.039,.41)],.089,rain)
+   panel('than_ao_mua',[(-.173,.35),(.179,.35),(.142,.733),(.11,.805),(-.141,.805)],.396,0,rain,.041)
+   box('day_ao_mua',(0,-.168,.57),(.022,.021,.403),dark,.004)
+   box('dau_vo_trang',(0,-.018,.923),(.269,.287,.296),white,.057)
+   box('mat_xanh',(0,-.173,.944),(.221,.046,.072),blue,.025)
+   hood=root('mu_ao_an_mo')
+   hood.location=(0,.097,.871)
+   tube('vien_mu_roi',[(-.16,.07,.919),(-.184,-.12,.938),(-.147,-.222,1.055),(0,-.25,1.08),(.147,-.222,1.055),(.184,-.12,.938),(.16,.07,.919)],.046,rain,hood)
+   box('than_mu_sau_roi',(0,.055,1.009),(.381,.226,.281),rain,.091,link=hood)
+   for t,z0 in ((1,0),(18,.89),(36,.89),(46,0)):
+    hood.rotation_euler.x=z0;hood.keyframe_insert('rotation_euler',frame=t)
+   sc.frame_start=1;sc.frame_end=46;sc.frame_set(18)
  elif k in (18,22):
   objects,data=glb('xe_san_phang.glb')
   wheelbase=[(o,m,b) for o,m,b in data if b[1][2]<=1.5 and (b[1][1]-b[0][1]>4 or b[1][0]-b[0][0]<.65)]
@@ -647,7 +795,7 @@ def build(code,where):
  p_floor=box('san_thu',(0,0,-.055),(220,220,.11),foot,0,link=False);relink(p_floor,stage)
  target=targets[k]
  def look(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
- adjust=8 if k==54 else (1.65 if k==3 else 1)
+ adjust=8 if k==54 else (1.65 if k in (3,77) else 1)
  for i,(co,en,col,size) in enumerate([((4,-5,7),2410,(1,.84,.69),5),((-4,-1,4.8),1550,(.64,.78,1),4.0),((2,5,6),2670,(.73,.86,1),4.2)]):
   ld=bpy.data.lights.new(code+'_studio_'+str(i),'AREA');ld.energy=en*adjust**2;ld.size=size*adjust;ld.color=col
   l=bpy.data.objects.new(ld.name,ld);stage.objects.link(l);l.location=Vector(co)*adjust;look(l,target)
@@ -655,7 +803,7 @@ def build(code,where):
  p=world.node_tree.nodes['Background'];p.inputs[0].default_value=(.27,.30,.33,1);p.inputs[1].default_value=.39
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
  cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=450
- poses={3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
+ poses={25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
  cam.location=poses.get(k,(6.6,-9.6,4.85));look(cam,target)
  sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=28;sc.cycles.use_denoising=False
  sc.render.threads_mode='FIXED';sc.render.threads=3

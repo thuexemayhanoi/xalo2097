@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-027",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Drone hoạt hình với bốn vòng cánh giả và mặt camera trang trí, không có điều khiển thật.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.87,
+    "ram_dinh_mib": 235.5,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      4.47,
+      3.15,
+      1.14
+    ],
+    "code": "MAY-027",
+    "tam_giac": 4216,
+    "rong_m": 4.468,
+    "dai_m": 3.148,
+    "cao_m": 1.142
+  }
+}

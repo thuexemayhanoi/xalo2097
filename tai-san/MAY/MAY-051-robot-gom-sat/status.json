@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-051",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng một khối từ robot_lan.glb nội bộ, tạo bổ sung dáng lò và hai tay gom sắt hư cấu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Robot gom sắt thân lò tròn, hai tay gom chỉ để dựng cảnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.04,
+    "ram_dinh_mib": 260.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.36,
+      1.68,
+      1.9
+    ],
+    "code": "MAY-051",
+    "tam_giac": 1804,
+    "rong_m": 3.36,
+    "dai_m": 1.68,
+    "cao_m": 1.901
+  }
+}

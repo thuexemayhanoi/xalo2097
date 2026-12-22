@@ -156,3 +156,6 @@
 
 - Đợt 3/7 · V1 · lô 46: MAY-003, MAY-009, MAY-010, MAY-011, MAY-012, MAY-013, MAY-014, MAY-015, MAY-016, MAY-017 QA 40; 289/698 Đạt, 2 lỗi, 409 chưa Đạt.
 - Kế tiếp các mã MAY đợt 3 trong Excel; ưu tiên lô cùng loại. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 47: MAY-019, MAY-020, MAY-023, MAY-025, MAY-027, MAY-049, MAY-050, MAY-051, MAY-077, MAY-079 QA 40; 299/698 Đạt, 2 lỗi, 399 chưa Đạt.
+- Kế tiếp MAY-080, 081 đợt 3 theo Excel, chỉ tạo hình hư cấu không chức năng thực. Chưa viết kịch bản khi chưa đủ 698.

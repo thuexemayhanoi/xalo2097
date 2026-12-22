@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-019",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Chassis nguyên bản dùng khối sườn từ xe_san_phang.glb nội bộ; tạo hình không vận hành.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Xe xưởng có ô chứa dụng cụ và bàn mở tách khối.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.65,
+    "ram_dinh_mib": 265.7,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.14,
+      8.0,
+      2.81
+    ],
+    "code": "MAY-019",
+    "tam_giac": 6164,
+    "rong_m": 3.136,
+    "dai_m": 8.0,
+    "cao_m": 2.81
+  }
+}

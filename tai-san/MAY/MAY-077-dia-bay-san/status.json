@@ -1,0 +1,28 @@
+{
+  "ma": "MAY-077",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đĩa bay hoàn toàn hư cấu, chỉ hình ảnh 3D và đèn trang trí. Không có thiết kế, mô phỏng vận hành, vũ khí hay điều khiển thật.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 20.000 tam giác. Đĩa bay hình ảnh viễn tưởng rộng khoảng 12 m có vành sáng và keyframe nghiêng rồi về trung tính. Không có vũ khí, điều khiển hoặc cơ chế thực.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.7,
+    "ram_dinh_mib": 239.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      11.88,
+      11.88,
+      1.99
+    ],
+    "code": "MAY-077",
+    "tam_giac": 6232,
+    "rong_m": 11.88,
+    "dai_m": 11.88,
+    "cao_m": 1.99
+  }
+}
