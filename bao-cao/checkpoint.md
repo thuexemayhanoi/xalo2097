@@ -69,3 +69,6 @@
 
 - Đợt 1/7 · V1 · lô 19: NGUOI-022 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 109/698 Đạt; 1 lỗi; 589 chưa Đạt (gồm lỗi).
 - Kế tiếp: DAOCU-019, KX-026, vào nhóm SFX. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 1/7 · V1 · lô 20: DAOCU-019 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 110/698 Đạt; 0 lỗi; 588 chưa Đạt (gồm lỗi).
+- Kế tiếp: KX-026, rồi lô SFX-082..116. Chưa viết kịch bản đến khi đủ 698 món.
