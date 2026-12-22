@@ -1,6 +1,7 @@
 """Tiếng gara V1, tổng hợp nguyên bản; WAV PCM24/48 kHz, không dùng bản ghi."""
 from pathlib import Path
 import sys,subprocess,json,importlib.util,math
+from math import pi
 import numpy as np
 from scipy import signal
 root=Path(__file__).resolve().parents[2]
@@ -8,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -186,6 +187,66 @@ def asset(code,out):
    pulse=.71+.22*np.sin(math.tau*t/5+.9*a)+.04*np.cos(math.tau*t/2.5)
    x=pulse*(.77*np.sin(ph)+.32*np.sin(2*ph+.4)+.13*np.sin(3.05*ph+.8))
    x+=.18*np.sin(2.17*ph)*(.6+.4*np.sin(math.tau*t/10+.5)**2)+.19*bp(44,176)+.05*bp(215,510)
+  elif k==5:
+   # Fictional interior whoosh plus the original truck voice at higher pitch.
+   gate=.85+.12*np.sin(math.tau*t/4)
+   f=32+2.9*np.sin(math.tau*t/5+n*.000001)+a*1.7
+   p=math.tau*np.cumsum(f)/SR
+   x=gate*(truck(f)*.66+.35*bp(180,1650)+.08*bp(680,2450))+.065*np.sin(3*p)*(1+.18*np.sin(math.tau*t/.80))
+  elif k==13:
+   # A quiet electric glide: balanced sparse sinusoidal sidebands and a soft tyre bed.
+   f=184+a*14+18*np.sin(math.tau*t/10)+7*np.sin(math.tau*t/4);p=math.tau*np.cumsum(f)/SR
+   x=(.51*np.sin(p)+.20*np.sin(2.004*p+.53)+.088*np.sin(3.06*p))*((.78+.20*np.sin(math.tau*t/5)**2))
+   x+=.33*bp(205,790)+.16*bp(730,1250)
+  elif k==14:
+   # Layer three different passes, each returning to the low tone at loop start.
+   x=.27*bp(51,390)
+   for j,at in enumerate((4.0,9.2,14.4)):
+    u=t-at-.19*a;bell=np.exp(-.5*(u/(2.10+j*.18))**2)
+    f=24+j*6+6*np.tanh(u/1.15)-2.4*np.tanh((u-2.2)/.85)
+    p=math.tau*np.cumsum(f)/SR
+    x+=bell*(.37*np.sin(p)+.18*np.sin(2*p+.13)+.09*np.sin(4.02*p)+.34*bp(86+j*30,510+j*130))
+  elif k==15:
+   # Stylized prop Foley, not linked to a real vehicle control system.
+   rise=e([(0,0),(.13,.03),(.26,.9),(.81,.95),(1.05,.37),(1.15,0),(2.5,0)])
+   f=e([(0,201),(.28,388+a*37),(.73,522+a*19),(1.16,224),(2.5,204)])
+   x=rise*(.43*np.sin(math.tau*np.cumsum(f)/SR)+.23*bp(980,2330))
+   x+=.42*tap(.91,174+a*11,.16)+.24*tap(.95,608,.074)+.12*tap(1.12,123,.32)
+  elif k==18:
+   gate=.56+.25*np.sin(math.tau*t/5)**2; f=27+a*2+3.4*np.sin(math.tau*t/10)
+   p=math.tau*np.cumsum(f)/SR
+   x=gate*(.62*truck(f)+.33*np.sin(p*7.13)+.17*np.sin(p*11.01)+.19*bp(540,1900))
+   for at in [.36,5.36,10.36,15.36]:x+=.12*tap(at,470+a*21,.14)
+  elif k==24:
+   at=.47+.13*a;u=np.maximum(0,t-at)
+   transient=np.exp(-u/.067)*e([(0,0),(at-.003,0),(at,1),(2.5,1)])
+   ring=e([(0,0),(at,0),(at+.027,.63),(at+.22,.38),(at+.57,0),(2.5,0)])
+   x=(.72*bp(820,5790)+.46*bp(88,331))*transient+.68*tap(at,76+a*17,.13)+.30*ring*bp(1100,3320)
+  elif k==30:
+   gate=e([(0,0),(.18,0),(.26,.38),(.39,.84),(1.87,.90),(2.03,.30),(2.13,0),(2.5,0)])
+   x=(.42*bp(420,2320)+.43*hs.drip(dur,rng,rate=13+a*1.5))*gate
+   x+=.27*tap(.21,1026+a*120,.031)+.30*tap(2.04,681+a*83,.048)
+  elif k==80:
+   spec=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(spec);spec.loader.exec_module(ocean)
+   x=.27*np.roll(ocean.cue('metal_creak',dur,SR),int(.032*a*SR)).astype('float64')
+   for j,at in enumerate((.30,.88,1.37,1.88)):
+    d=max(.041,.19-j*.025);u=np.maximum(0,t-at)
+    p=math.tau*((154+58*j+13*a)*u+(32+j*10)*(1-np.exp(-u*12))*.052)
+    x+=(t>=at)*np.exp(-u/d)*(.39*np.sin(p)+.19*np.sin(2.43*p)+.23*bp(280,1390))
+   x*=e([(0,0),(.28,.7),(.75,.50),(1.17,.72),(1.92,1),(2.5,0)])
+  elif k==101:
+   early=np.zeros(n)
+   for i,at in enumerate([1.1,7.7,13.0,17.1]):
+    response=(.43+.08*(i%2))*hs.door_slam(1.05,rng);start=int(at*SR);end=min(start+len(response),n)
+    early[start:end]+=response[:end-start]
+   x=hs.reverb(np.column_stack([early,early]),rt60=2.2,wet=.68,predelay=.063,damp=3250,seed=seed)[:n].mean(axis=1)+.084*bp(104,510)
+  elif k==105:
+   x=.24*hs.wind(dur,rng,intensity=.21)+.15*bp(200,1240)
+   for j,at in enumerate((1.90,2.28,2.66,8.61,9.12,14.34,14.66,17.90)):
+    u=t-at-(a*.08);u0=np.maximum(0,u);length=.112+.030*(j%3);flag=(u>=0)&(u<length)
+    freq=(1170+110*(j%4)+55*a)*u0+(480+80*(j%2))*u0**2/length
+    x+=.14*flag*np.sin(pi*np.clip(u0/length,0,1))**1.5*(np.sin(math.tau*freq)+.32*np.sin(math.tau*2.11*freq))
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

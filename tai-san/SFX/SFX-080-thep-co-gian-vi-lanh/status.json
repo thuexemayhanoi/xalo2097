@@ -1,0 +1,52 @@
+{
+  "ma": "SFX-080",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/ocean_audio.py / metal_creak.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Cụm tiếng rên kim loại ở trầm/trung tách nhau. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-080-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.367,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 387.54,
+      "chenh_bien_do_phan_vi_db": 35.95,
+      "sha256": "365fa73bb328776e9446dfde1ab1bec4be2a74bd10eab8b9c737d5d661eeed67",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-080-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.828,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 400.95,
+      "chenh_bien_do_phan_vi_db": 36.93,
+      "sha256": "04d39e54aed0c8c12910172314a393acc5e4d6e93aec7b4d2e544bbe23e6a30f",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-080-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.012,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 413.43,
+      "chenh_bien_do_phan_vi_db": 35.22,
+      "sha256": "4a272c53e4a1b679ab715056b5a96cef4b50dfcf8397a6c6f5bcd9aa1af9f6b2",
+      "bytes": 360102
+    }
+  ],
+  "seed": 5057
+}
