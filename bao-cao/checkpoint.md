@@ -12,3 +12,6 @@
 
 - Đợt 1 / V1, lô vật liệu 3: kiểm xong VL-055, VL-057, VL-060. Đạt lũy kế 22/640. Lỗi lô: không.
 - Kế tiếp: MAY-001, MAY-002 (MAY-001 trước).
+
+- Đợt 1 / V1, lô 04 xe: MAY-001 và MAY-002 đã Đạt. Lũy kế 24/640 Đạt, VL-054 Lỗi.
+- Kế tiếp: CANH-001, CANH-004, CANH-009.
