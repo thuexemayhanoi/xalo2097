@@ -1,0 +1,21 @@
+{
+  "ma": "VL-019",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 11,
+  "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara",
+  "giay_phep": "Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã mở preview 640×360; kiểm Blender mở được, mẫu sạch/bẩn, mét và nền trung tính.",
+  "loi_con_lai": [
+    "V2: tăng chi tiết, dùng OpenImageDenoise và kiểm dưới ánh sáng cảnh."
+  ],
+  "cap_nhat": "2026-12-22",
+  "metrics": {
+    "giay": 3.1,
+    "ram_dinh_mib": 255.8,
+    "blender": "4.3.2",
+    "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara"
+  }
+}

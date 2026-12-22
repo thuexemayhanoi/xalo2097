@@ -1,0 +1,8 @@
+# Checkpoint V1
+
+- Đợt 1/7. Lô 01 đang làm: VL-001, 002, 004, 010, 011, 012, 013, 017, 019, 021.
+- Xác minh mốc 381f90c: chưa có checkpoint hoặc tài sản đã đạt; Excel 640 dòng Chưa làm.
+- Đã tra bảng dùng lại; ưu tiên tái sử dụng các hàm vật liệu của gara.
+
+- Đợt 1 / V1, lô vật liệu 1: kiểm xong VL-001, VL-002, VL-004, VL-010, VL-011, VL-012, VL-013, VL-017, VL-019, VL-021. Đạt lũy kế 10/640. Lỗi lô: không.
+- Kế tiếp: VL-023,VL-030,VL-031,VL-034,VL-046,VL-049,VL-050,VL-051,VL-053,VL-054.
