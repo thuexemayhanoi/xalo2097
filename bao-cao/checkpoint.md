@@ -116,3 +116,6 @@
 
 - Đợt 2/7 · V1 · lô 33: DAOCU-028, DAOCU-039, DAOCU-049, DAOCU-051, DAOCU-053, DAOCU-055, DAOCU-056, DAOCU-057, DAOCU-059, DAOCU-060, đã QA 40. Lũy kế 182/698 Đạt, 0 lỗi, 516 chưa Đạt.
 - Kế tiếp: DAOCU-061, 062, 063, 073, 075, 076, 077, 078, 079, 080. Tiếp tục đối chiếu bảng Phụ thuộc trước khi dựng. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 34: DAOCU-061, DAOCU-062, DAOCU-063, DAOCU-073, DAOCU-075, DAOCU-076, DAOCU-077, DAOCU-078, DAOCU-079, DAOCU-080, đã QA 40. Lũy kế 192/698 Đạt, 0 lỗi, 506 chưa Đạt.
+- Kế tiếp: DAOCU-081, 082, 083, 084, 085, 086, 087, 088, 091, 093 (093 dùng lại dong_xe_con.glb). Chưa viết kịch bản đến khi đủ 698 món.
