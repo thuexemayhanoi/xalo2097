@@ -1,0 +1,32 @@
+{
+  "ma": "NGUOI-001",
+  "cap": "V3",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Tài sản dự án NGUOI-001 V2, nâng hình học/vật liệu gốc.",
+  "giay_phep": "Chi tiết tự dựng thuộc dự án; giữ nguyên giấy phép nguồn V2.",
+  "do_dai_m": 1.78,
+  "so_bien_the": 4,
+  "co_anh_can_2k": [
+    2048,
+    1152
+  ],
+  "so_goc_tinh": 8,
+  "so_tu_the_mat_tinh": 3,
+  "render_giay": {
+    "binh-tinh": 4.55,
+    "quyet-tam": 4.69,
+    "chu-y-cau-noi": 4.67,
+    "goc-000": 3.25,
+    "goc-045": 3.34,
+    "goc-090": 3.17,
+    "goc-135": 3.21,
+    "goc-180": 3.35,
+    "goc-225": 3.7,
+    "goc-270": 3.32,
+    "goc-315": 3.45,
+    "can-2k": 44.59
+  },
+  "ram_dinh_mib": 1797.7,
+  "tong_giay": 102.35,
+  "gioi_han": "Không xuất clip biểu cảm 10 giây theo yêu cầu; chưa kiểm chuyển động và biểu cảm theo thời gian. Không tự chấm hay ghi đạt."
+}
