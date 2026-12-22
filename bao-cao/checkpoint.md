@@ -54,3 +54,6 @@
 - Lấy danh mục từ Excel V1 đã giao. Có 134 mã dùng cho phim 01, gồm mã dùng chung. `bao-cao/v2-phim-01/ma-tran.json` phân biệt nguồn có thể mở từ nhánh GitHub và nguồn còn thiếu; không thay dữ liệu V1.
 - Dùng nhánh riêng `v2-phim-01`, đầu vào V1 từ GitHub `7f05e90`; V1 đầy đủ `69ec483` chưa có trên GitHub và bản làm việc trước không còn xuất hiện trên máy. Không đồng nhất hai mốc. Kết quả mới nằm trong `v2/` của từng tài sản.
 - Thứ tự: vật liệu trước, sau đó xe chủ chốt, cảnh và nhân vật. Chỉ ghi Đạt khi có QA độc lập đạt ít nhất 85; các món đang dựng không làm thay đổi trạng thái V1.
+
+- Đợt 1/7 · V1 · lô 16: VL-054 đã QA 40. Lô theo loại, chỉ còn ít mục ở loại này. Lũy kế 105/698 Đạt; 4 lỗi; 593 chưa Đạt (gồm lỗi).
+- Kế tiếp: MAY-076, rồi NGUOI-001 (từ bản khai-v2). Chưa viết kịch bản đến khi đủ 698 món.

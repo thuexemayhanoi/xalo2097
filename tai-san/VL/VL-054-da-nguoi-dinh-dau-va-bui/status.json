@@ -1,21 +1,19 @@
 {
   "ma": "VL-054",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": 0,
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
   "seed": 11,
-  "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara",
-  "giay_phep": "Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
-  "qa": "Đã mở preview 640×360; kiểm Blender mở được, mẫu sạch/bẩn, mét và nền trung tính.",
+  "nguon": "Mạng shader nguyên bản trong v2/VL-054.blend; phòng mẫu V1 dùng lại phương pháp cong-cu/v2/bang_vat_lieu.py.",
+  "giay_phep": "Tự dựng thuộc chủ dự án.",
+  "qa": "Mở ảnh render thật 640×360: cầu và mặt phẳng da sạch/da có dầu và bụi, độ nhám và vùng bẩn tách được; mở lại .blend, đơn vị mét. Không chấm V2/V3.",
   "loi_con_lai": [
-    "Mẫu ảnh chưa nhận ra đúng chất liệu."
+    "V2: kiểm vật liệu trong cảnh có ánh sáng đổi hướng."
   ],
-  "cap_nhat": "2026-12-22",
   "metrics": {
-    "giay": 3.16,
-    "ram_dinh_mib": 262.5,
-    "blender": "4.3.2",
-    "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara"
-  }
+    "giay": 21.74,
+    "ram_dinh_mib": 220.6
+  },
+  "cap_nhat": "2026-12-23",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU"
 }
