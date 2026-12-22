@@ -1,0 +1,20 @@
+{
+  "ma": "DAOCU-031",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 2097,
+  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.",
+  "giay_phep": "Tài sản gốc và biến thể thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "loi_con_lai": [
+    "V2: nâng chi tiết bề mặt và kiểm lại trong cảnh phim."
+  ],
+  "cap_nhat": "2026-12-22",
+  "metrics": {
+    "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.",
+    "giay": 3.06,
+    "ram_dinh_mib": 254.9,
+    "blender": "4.3.2"
+  }
+}

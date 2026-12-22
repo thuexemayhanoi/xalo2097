@@ -168,6 +168,70 @@ def build(code,dest):
   tube('nap',(0,0,.626),(0,0,.65),.235,m,N=48)
   tube('nut',(.10,0,.649),(.10,0,.675),.039,chrome,N=24)
   box('nhan',(0,-.234,.39),(.21,.013,.095),p,.002)
+ elif i==21:
+  tube('pheu',(0,0,.12),(0,0,.345),.027,p,r2=.139,N=40)
+  tube('ong',(0,0,.006),(0,0,.129),.028,p,N=25)
+  arc('mieng',(0,0,.347),.145,.011,0,2*math.pi,m)
+  tube('long_toi',(0,0,.345),(0,0,.351),.131,dark,N=40)
+  wires('moc_treo',[(.13,0,.338),(.22,0,.33),(.23,0,.286),(.16,0,.274)],.008,m)
+ elif i==22:
+  leather=g['simple'](code+'_da',(.12,.075,.043),.63,0,.45,45,.3,.003)
+  for side in [-1,1]:
+   x=side*.086
+   box('long_tay',(x,.01,.019),(.088,.11,.035),leather,.012)
+   box('co_tay',(x,.077,.016),(.096,.042,.029),leather,.008)
+   for j in range(4):
+    off=(j-1.5)*.019;l=[.066,.079,.084,.062][j]
+    tube('ngon',(x+off,-.036,.017),(x+off*1.05,-.036-l,.014),.010,leather,r2=.0085)
+   tube('ngon_cai',(x+side*.038,.025,.017),(x+side*.089,-.015,.015),.013,leather,r2=.009)
+ elif i==23:
+  box('hop',(0,0,.042),(.085,.082,.079),p,.013)
+  box('nut',(0,-.012,.086),(.036,.024,.009),dark,.003)
+  box('bang_thuoc',(0,-.137,.009),(.018,.195,.012),g['CREAM'],.002)
+  for j in range(10):box('vach',(0,-.047-j*.018,.0155),(.016 if j%5==0 else .008,.0017,.001),dark,0)
+  box('moc_day',(0,-.236,.013),(.024,.012,.026),m,.002)
+ elif i==24:
+  for x in [-.52,.52]:
+   box('tru',(x,0,.48),(.067,.64,.92),rust,.01)
+  o=box('ban_nghieng',(0,0,.93),(1.28,.75,.070),wood,.012);o.rotation_euler.x=.24
+  o=box('ban_ve',(0,-.043,.974),(.91,.51,.009),g['CREAM'],.002);o.rotation_euler.x=.24
+  for j in range(4):box('ke',(0,-.24+j*.104,.929+j*.025),(.73,.007,.003),dark,0)
+ elif i==25:
+  box('vo',(0,0,.224),(.68,.09,.43),rust,.031)
+  box('man',(0,-.055,.24),(.585,.022,.30),dark,.012)
+  d=bpy.data.curves.new(code+'_so','FONT');d.body='07:00';d.align_x='CENTER';d.size=.18;d.extrude=.002
+  o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=(0,-.079,.176);o.rotation_euler.x=math.pi/2;d.materials.append(led)
+  for x in (-.29,.29):box('tai_treo',(x,0,.447),(.037,.035,.033),m,.004)
+ elif i==26:
+  o=box('tam_giap',(0,0,.366),(.83,.065,.70),g['PATCH'],.018)
+  for x in [-.31,.31]:
+   for z in [.10,.60]:tube('bu_long',(x,-.044,z),(x,-.065,z),.029,m,N=6)
+  for j in range(9):box('duong_han',(-.26+j*.063,-.042,.12),(.047,.010,.011),g['BEAD'],.004)
+ elif i==27:
+  # Cùng tiết diện lốp MAY-001, chi tiết mặt gai V1 rời.
+  bpy.ops.mesh.primitive_torus_add(major_segments=56,minor_segments=20,major_radius=.355,minor_radius=.120,location=(0,0,.476),rotation=(math.pi/2,0,0))
+  o=bpy.context.object;o.name=code+'_lop';o.data.materials.append(g['RUB'])
+  for j in range(26):
+   a=j*math.tau/26
+   o=box('gai',(.463*math.cos(a),0,.476+.463*math.sin(a)),(.080,.17,.027),dark,.006);o.rotation_euler.y=-a+math.pi/2
+ elif i==30:
+  box('binh',(0,0,.146),(.35,.21,.29),dark,.013);box('nap',(0,0,.296),(.36,.22,.025),rust,.006)
+  for x,tm in [(-.113,m),(.113,p)]:tube('coc',(x,-.062,.306),(x,-.062,.341),.026,tm,N=8)
+  for x in [-.09,.09]:box('mui ten',(x,-.107,.21),(.053,.009,.041),m,.004)
+ elif i==31:
+  box('binh_dau',(0,0,.21),(.65,.25,.37),rust,.057)
+  for x in [-.19,.20]:box('dai_thep',(x,0,.21),(.029,.254,.375),m,.016)
+  tube('ong',(0,.03,.395),(0,.03,.464),.043,m)
+  tube('nap',(0,.03,.464),(0,.03,.494),.060,chrome,N=12)
+ elif i==33:
+  box('than_may',(0,0,.26),(.55,.78,.44),rust,.045)
+  box('dau_cyl',(0,0,.52),(.57,.81,.11),dark,.021)
+  box('nap_dau',(0,0,.597),(.49,.68,.079),p,.019)
+  for j in range(4):
+   y=(j-1.5)*.159
+   wires('co_xa',[(.24,y,.437),(.37,y,.437),(.39,y,.346),(.42,y,.306),(.48,y,.301)],.032,m)
+  tube('buray',(0,-.36,.26),(0,-.46,.26),.18,dark,N=30)
+  tube('tam_buray',(0,-.461,.26),(0,-.49,.26),.09,chrome,N=24)
  else:raise ValueError(i)
  meshes=[o for o in s.objects if o.type in ('MESH','CURVE')]
  bpy.context.view_layer.update()
@@ -181,7 +245,7 @@ def build(code,dest):
  for j,(x,y,z1,e,cl) in enumerate([(1,-2,3,440,(1,.83,.64)),(-2,-1,1.8,345,(.62,.76,1)),(0,2,2,420,(1,.9,.8))]):
   l=bpy.data.lights.new(code+'_den','AREA');l.energy=e*max(size,.35)**2;l.color=cl;l.size=size*1.8;o=bpy.data.objects.new(l.name,l);s.collection.objects.link(o);o.location=(x*size,y*size,z1*size);aim(o,(0,0,z))
  w=bpy.data.worlds.new(code+'_world');s.world=w;w.use_nodes=True;w.node_tree.nodes['Background'].inputs[0].default_value=(.23,.25,.28,1)
- cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.42 if i in (12,13,16,17,19,20) else 2.15 if i in (2,5) else 1.64)
+ cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=size*(2.42 if i in (12,13,16,17,19,20,21,24,25,27,30,31,33) else 2.15 if i in (2,5) else 1.64)
  cam.location=(size*.94,-size*1.47,size*(2 if i in (1,2,9) else 1.26));aim(cam,(0,0,z))
  s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=20;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=8
  s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100;s.render.image_settings.file_format='PNG'
