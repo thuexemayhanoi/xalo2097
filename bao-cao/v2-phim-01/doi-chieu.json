@@ -1,7 +1,7 @@
 {
   "tong": 134,
   "co_ban_nang": 131,
-  "chung_nhan_V2": 0,
+  "chung_nhan_V2": 1,
   "so_wav_dung_dinh_dang": 305,
   "loi_ky_thuat": [],
   "nhom": {
@@ -9,61 +9,70 @@
       "Chờ QA độc lập": 2,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 1,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "DAOCU": {
       "Chờ QA độc lập": 44,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "GIONG": {
       "Chờ QA độc lập": 1,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "KX": {
       "Chờ QA độc lập": 4,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "MAY": {
-      "Chờ QA độc lập": 1,
+      "Chờ QA độc lập": 0,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 1,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 1
     },
     "NGUOI": {
       "Chờ QA độc lập": 3,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "NHAC": {
       "Chờ QA độc lập": 8,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 1,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "SFX": {
       "Chờ QA độc lập": 45,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     },
     "VL": {
       "Chờ QA độc lập": 23,
       "Cần tối ưu": 0,
       "Chờ điều kiện": 0,
-      "Chưa kết xuất": 0
+      "Chưa kết xuất": 0,
+      "Đạt": 0
     }
   },
   "danh_muc": {
     "MAY-001": {
       "loai": "MAY",
-      "trang_thai": "Chờ QA độc lập",
+      "trang_thai": "Đạt",
       "ten": "Trâu Sắt dạng gốc, xe tải đời 1998",
       "trang_thai_v1": "Đạt",
       "ref": "tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/v2/status.json",

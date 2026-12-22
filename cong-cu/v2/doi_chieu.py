@@ -16,7 +16,11 @@ for a in rs:
   continue
  record=json.loads(st.read_text())
  if record['ma']!=c or record['cap']!='V2':issues.append([c,'Sai mã/cấp trong status.json'])
- if record['trang_thai']=='Đạt':issues.append([c,'Không ghi Đạt khi chưa có QA độc lập'])
+ if record['trang_thai']=='Đạt':
+  qa=record.get('qa_doc_lap',{})
+  media=p/str(qa.get('tep',''))
+  if not (qa.get('dat_chinh_thuc') and qa.get('diem',0)>=85 and media.is_file()):
+   issues.append([c,'Không ghi Đạt khi chưa có QA độc lập kèm bằng chứng'])
  for f in p.glob('*.png'):
   try:
    with Image.open(f) as im:
@@ -41,16 +45,18 @@ for a in rs:
  if a['group']=='KX' and not (p/'fx-alpha.png').exists():issues.append([c,'Thiếu ảnh RGBA'])
  level=record['trang_thai'];out[c]={'loai':a['group'],'trang_thai':level,'ten':a['name'],'trang_thai_v1':a['v1'],'ref':str(st.relative_to(root)), 'bo_sung_can_xem':record.get('yeu_cau_con_thieu')}
  counts[a['group'],level]+=1
-states=['Chờ QA độc lập','Cần tối ưu','Chờ điều kiện','Chưa kết xuất']
-res=dict(tong=134,co_ban_nang=sum(1 for x in out.values() if x['trang_thai'] in states[:2]),chung_nhan_V2=0,so_wav_dung_dinh_dang=wav_count,loi_ky_thuat=issues,nhom={g:{j:counts[g,j] for j in states} for g in sorted({a['group'] for a in rs})},danh_muc=out)
+states=['Chờ QA độc lập','Cần tối ưu','Chờ điều kiện','Chưa kết xuất','Đạt']
+res=dict(tong=134,co_ban_nang=sum(1 for x in out.values() if x['trang_thai'] in (*states[:2],'Đạt')),chung_nhan_V2=sum(x['trang_thai']=='Đạt' for x in out.values()),so_wav_dung_dinh_dang=wav_count,loi_ky_thuat=issues,nhom={g:{j:counts[g,j] for j in states} for g in sorted({a['group'] for a in rs})},danh_muc=out)
 (folder/'doi-chieu.json').write_text(json.dumps(res,ensure_ascii=False,indent=2)+'\n')
 if len(sys.argv)>2:
  w=load_workbook(sys.argv[1]);s=w['Tài sản'];changed=[]
  for i in range(2,s.max_row+1):
   c=s.cell(i,1).value
   if c not in out:continue
-  if out[c]['trang_thai'] in states[:2] and s.cell(i,10).value not in ('Đạt','Đang làm'):
-   old=tuple(c.value for c in s[i]);s.cell(i,10,'Đang làm')
+  level=out[c]['trang_thai']
+  target='Đạt' if level=='Đạt' else ('Đang làm' if level in states[:2] else None)
+  if target and s.cell(i,10).value!=target and s.cell(i,10).value!='Đạt':
+   old=tuple(c.value for c in s[i]);s.cell(i,10,target)
    now=tuple(c.value for c in s[i]);assert [j for j,(x,y) in enumerate(zip(old,now)) if x!=y]==[9];changed.append(c)
  w.save(sys.argv[2]);w.close()
  check=load_workbook(sys.argv[2],read_only=True);assert sum(r[8]=='Đạt' for r in list(check['Tài sản'].values)[1:])==640

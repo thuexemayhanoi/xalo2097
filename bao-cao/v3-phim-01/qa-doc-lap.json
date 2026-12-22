@@ -27,6 +27,19 @@
         ],
         "certified": false,
         "note": "Bản sửa sơn và gỗ; 4 ảnh, 9 mốc và 15.858 tam giác hiển thị. Còn thiếu turn.mp4 bắt buộc. MAY-002/CANH-009 chưa mở."
+      },
+      "final_turn": {
+        "score": 90,
+        "breakdown": [
+          19,
+          18,
+          17,
+          12,
+          14,
+          10
+        ],
+        "certified": true,
+        "note": "Đạt V2 của riêng MAY-001. Clip kiểm được duyệt: 4,000 s, 384×216 H.264, 12 fps, 48/48, không audio và không lặp/cắt; mô hình V2 gốc chưa lưu dịch chuyển thân xe. Hai mã phụ thuộc mở ở V2, vẫn đóng ở V3."
       }
     }
   },
