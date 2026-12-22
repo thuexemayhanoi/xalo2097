@@ -1,0 +1,22 @@
+{
+  "ma": "KX-005",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "nguon": "Sương và ánh cửa sổ theo fog.c; hạt bụi tái hiện bằng hình học và chuyển động chậm.; thuộc chủ dự án.",
+  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
+  "ten": "Bụi xưởng",
+  "render_giay": [
+    31.02,
+    35.42,
+    15.56
+  ],
+  "tong_giay": 82.16,
+  "ram_dinh_mib": 498.0,
+  "preset": [
+    0.65,
+    1.1
+  ],
+  "layer": "Beauty + FX_RGBA",
+  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
+  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+}
