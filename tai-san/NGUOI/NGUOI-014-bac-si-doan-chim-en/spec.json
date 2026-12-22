@@ -1,0 +1,23 @@
+{
+  "ma": "NGUOI-014",
+  "nhan_vat": "Bac si Chim En",
+  "cap": "V1",
+  "seed": 2097014,
+  "chieu_cao_m": 1.732,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short04",
+    "male_worksuit01",
+    "middleage_asian_male",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-014_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}

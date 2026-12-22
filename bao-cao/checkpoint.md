@@ -165,3 +165,6 @@
 
 - Đợt 3/7 · V1 · lô 49: CANH-003, CANH-005 QA 40; CANH-007 và CANH-008 chưa đạt do mảnh lưới xuyên sàn. 303/698 Đạt, 4 lỗi, 395 chưa Đạt.
 - Kế tiếp NGUOI-008, 014, 015, 016, 023, 024, 029 đợt 3. Không dùng mặt người thật. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 50: NGUOI-008, NGUOI-014, NGUOI-015, NGUOI-016, NGUOI-023, NGUOI-024, NGUOI-029 QA 40; 310/698 Đạt, 4 lỗi, 388 chưa Đạt.
+- Kế tiếp nhóm DAOCU đợt 3: 032, 040, 050, 065, 066, 069, 070, 072, 089, 090. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.

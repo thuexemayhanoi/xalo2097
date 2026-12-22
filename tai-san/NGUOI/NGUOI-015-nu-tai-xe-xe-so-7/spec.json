@@ -1,0 +1,23 @@
+{
+  "ma": "NGUOI-015",
+  "nhan_vat": "Nu tai xe 07",
+  "cap": "V1",
+  "seed": 2097015,
+  "chieu_cao_m": 1.682,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short04",
+    "female_casualsuit01",
+    "middleage_asian_female",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-015_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}

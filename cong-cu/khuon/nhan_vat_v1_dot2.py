@@ -1,7 +1,7 @@
 """Năm nhân vật hư cấu MPFB2 + bộ nền CC0, phụ kiện nguyên bản, V1."""
 from pathlib import Path
 from math import pi,sin,cos
-import bpy,sys,tempfile,shutil,subprocess,math,time,random,json,resource
+import bpy,sys,tempfile,shutil,subprocess,math,time,random,json,resource,os
 from mathutils import Vector,Quaternion
 from mathutils.bvhtree import BVHTree
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'nguon-co-san/nguoi-va-giong'))
@@ -11,7 +11,14 @@ CFG={
  3:('Ong Bay',1.,.84,.56,.38,'short03','male_casualsuit03','old_asian_male',1.66,(.134,.077,.047)),
  7:('Hang xom',1.,.50,.48,.57,'short01','male_casualsuit03','middleage_asian_male',1.74,(.342,.358,.315)),
  11:('Vi khach',1.,.55,.55,.57,'short02','male_elegantsuit01','middleage_asian_male',1.78,(.132,.157,.175)),
- 25:('Dan vung bang',.0,.59,.61,.55,'short04','male_worksuit01','middleage_asian_female',1.72,(.29,.34,.38))
+ 25:('Dan vung bang',.0,.59,.61,.55,'short04','male_worksuit01','middleage_asian_female',1.72,(.29,.34,.38)),
+ 8:('Nguoi loai bot',1.,.595,.50,.57,'short01','male_elegantsuit01','middleage_asian_male',1.741,(.215,.175,.15)),
+ 14:('Bac si Chim En',1.,.607,.52,.53,'short04','male_worksuit01','middleage_asian_male',1.732,(.205,.291,.266)),
+ 15:('Nu tai xe 07',0.,.391,.48,.58,'short04','female_casualsuit01','middleage_asian_female',1.682,(.089,.173,.311)),
+ 16:('Tai xe 09 22 tuoi',1.,.396,.44,.62,'short03','male_casualsuit03','middleage_asian_male',1.781,(.311,.198,.081)),
+ 23:('Tai xe nam',1.,.558,.62,.61,'short02','male_worksuit01','middleage_asian_male',1.772,(.12,.155,.19)),
+ 24:('Tai xe nu',0.,.432,.57,.57,'short04','female_casualsuit01','middleage_asian_female',1.663,(.215,.214,.183)),
+ 29:('Ky thuat vien',1.,.559,.51,.51,'short01','male_worksuit01','middleage_asian_male',1.749,(.240,.203,.112)),
 }
 def one(code,out):
  t=time.monotonic();out=Path(out);out.mkdir(parents=True,exist_ok=True);k=int(code[-3:]);rng=random.Random(2097000+k)
@@ -158,7 +165,7 @@ def one(code,out):
   torso=bone('spine02',True)
   for j in range(5):orb('nut_so_mi',(-.006,-.119,torso.z+.085-j*.064),(.010,.008,.011),seam,'spine02')
   box('tui_so_mi',(.108,-.122,torso.z+.078),(.092,.013,.106),clothmat,.016,'spine02')
- if k in (2,25):
+ if k in (2,15,23,24,25,29):
   # Separate fitted fabric sleeves, controlled by each existing arm bone.
   def sleeve(n,A,B,r0,r1,b):
    A=Vector(A);B=Vector(B);axis=(B-A).normalized();d=Vector((0,1,0));d=(d-axis*d.dot(axis)).normalized();e=axis.cross(d);pts=[]
@@ -172,8 +179,8 @@ def one(code,out):
    line(n+'_cuff',[[tuple(B+d*r1*cos(j*pi/10)+e*r1*sin(j*pi/10)) for j in range(21)]],.006,fur if k==25 else seam,b)
   for side in ('L','R'):
    U=bone('upperarm01.'+side);E=bone('lowerarm01.'+side);W=bone('wrist.'+side);n='upperarm01.'+side
-   sleeve('tay_ao_tren',U.lerp(E,.05),E.lerp(U,.025),.061 if k==2 else .073,.052 if k==2 else .062,n)
-   sleeve('tay_ao_duoi',E.lerp(U,.056),W.lerp(E,.02),.055 if k==2 else .063,.034 if k==2 else .049,'lowerarm01.'+side)
+   sleeve('tay_ao_tren',U.lerp(E,.05),E.lerp(U,.025),.063 if k in (2,15,24) else .073,.052 if k in (2,15,24) else .062,n)
+   sleeve('tay_ao_duoi',E.lerp(U,.056),W.lerp(E,.02),.055 if k in (2,15,24) else .063,.035 if k in (2,15,24) else .047,'lowerarm01.'+side)
    if k==25:
     mid=W.lerp(bone('wrist.'+side,True),.63);orb('gang_len',mid,(.034,.031,.050),fur,'wrist.'+side)
  if k in (11,25):
@@ -208,6 +215,104 @@ def one(code,out):
    box('va_li_kim_loai',(wr.x,wr.y,wr.z-.237),(.35,.17,.29),metal,.052,'hand.R',rot=(.07,-.08,.03))
    for si in (-1,1):box('gau_va_li',(wr.x+si*.135,wr.y-.093,wr.z-.253),(.034,.025,.249),black,.014,'hand.R')
    line('quai_xach', [[(wr.x-.09,wr.y,wr.z-.07),(wr.x-.085,wr.y,wr.z-.018),(wr.x+.081,wr.y,wr.z-.018),(wr.x+.093,wr.y,wr.z-.075)]],.013,black,'hand.R')
+ if k in (8,14,15,16,23,24,29):
+  chest=bone('spine02',True)
+  coat=next(o for o in rig.children_recursive if cloth in o.name.lower())
+  dg=bpy.context.evaluated_depsgraph_get();ev=coat.evaluated_get(dg);me=ev.to_mesh()
+  tree=BVHTree.FromPolygons([ev.matrix_world@v.co for v in me.vertices],[f.vertices[:] for f in me.polygons]);ev.to_mesh_clear()
+  def face(x,z,offset=-.009):
+   hit,*_=tree.ray_cast(Vector((x,-.8,z)),Vector((0,1,0)),1.45)
+   return (hit.y if hit is not None else -.147)+offset
+  def patch(n,x,z,w,t,m,bevel=.011,tilt=0):
+   return box(n,(x,face(x,z),z),(w,.020,t),m,bevel,'spine02',rot=(0,tilt,0))
+  def mark(n,x,z,s0,m):
+   patch(n+'_ngang',x,z,s0,.025,m,.003)
+   patch(n+'_doc',x,z,.025,s0,m,.003)
+  def loop(n,radx,rady,z,m,r):
+   return line(n,[[(h.x+radx*cos(i*pi/20),h.y+rady*sin(i*pi/20),z+.010*sin(i*pi/20)) for i in range(41)]],r,m,'head')
+  def cap(name,color,brim=True):
+   f0=top.z-.014
+   a=orb(name,(h.x,h.y+.012,f0),(.121,.117,.059),color,'head')
+   o=[a,loop('vien_noc_'+name,.108,.114,f0-.012,seam,.010)]
+   if brim:
+    o.append(box('luoi_trai_'+name,(h.x,h.y-.122,f0-.037),(.185,.122,.024),color,.011,'head',rot=(.12,0,0)))
+   else:
+    o.append(orb('lan_mu_'+name,(h.x,h.y+.003,f0+.013),(.103,.111,.060),color,'head'))
+   return o
+  def scarf(name,m,theta=0):
+   z=bone('neck03').z-.012
+   a=line(name+'_vong',[[(.106*cos(j*pi/18),-.017+.113*sin(j*pi/18),z+.014*sin(j*pi/18+theta)) for j in range(37)]],.019 if k==24 else .024,m,'spine02')
+   side=.09 if theta>=0 else -.085
+   b=box(name+'_duoi',(side,face(side,z-.175,-.033),z-.151),(.094,.028,.253),m,.023,'spine02',rot=(0,theta*.15 or -.17,0));return [a,b]
+  def variant(label,items,show):
+   cc=bpy.data.collections.new(code+'_bien_the_'+label);actor.children.link(cc)
+   for q in items:relink(q,cc)
+   cc.hide_render=not show;cc.hide_viewport=not show
+   cc['cach_chon']='Bật một bộ phụ kiện cùng lúc; ba bộ dùng chung rig.'
+  green=mat('chu_thap_hu_cau',(.105,.373,.260),.77,0,True)
+  yellow=mat('phan_quang_dong_phuc',(.72,.496,.103),.43,.19,True)
+  graypatch=mat('vet_bui_vai',(.303,.231,.155),.82,0,True)
+  red=mat('vai_dac_trung',(.27,.092,.055),.81,0,True)
+  if k==8:
+   z=chest.z-.057
+   patch('ca_vat_cu',0,z,.061,.267,fabric,.012,-.067)
+   patch('nut_that',0,z+.151,.071,.064,fabric,.011,.14)
+   for si in (-1,1):
+    patch('ve_vest',si*.073,z+.071,.062,.222,seam,.011,si*.23)
+    patch('vet_bui_vai_vest',si*.108,z-.148,.063,.041,graypatch,.013,si*.24)
+   rotate('oris03.L',(0,1,0),2.8);rotate('oris03.R',(0,1,0),-2.8)
+   rotate('oculi01.L',(0,1,0),3);rotate('oculi01.R',(0,1,0),-3)
+   rotate('head',(1,0,0),-3)
+  elif k==14:
+   z=chest.z-.071
+   x=-.139
+   bag=box('tui_y_te_cu',(x,face(x,z-.19,-.081),z-.19),(.229,.151,.273),seam,.052,'spine02')
+   line('day_tui_y_te',[[(-.16,face(-.16,z-.121,-.08),z-.125),(-.013,face(-.013,z+.055,-.034),z+.055),
+                        (.15,face(.15,z+.244,-.026),z+.244),(.17,.031,z+.229)]],.017,graypatch,'spine02')
+   x0=bone('upperarm01.L').lerp(bone('lowerarm01.L'),.32);ang=-.19
+   box('bang_tay_y_te',(x0.x,x0.y-.062,x0.z),(.12,.038,.108),seam,.028,'upperarm01.L',rot=(0,ang,.012))
+   box('dau_y_te_ngang',(x0.x,x0.y-.085,x0.z),(.078,.009,.029),green,.006,'upperarm01.L',rot=(0,ang,.012))
+   box('dau_y_te_doc',(x0.x,x0.y-.085,x0.z),(.029,.009,.076),green,.006,'upperarm01.L',rot=(0,ang,.012))
+   y=face(x,z-.19,-.159)
+   box('dau_tui_ngang',(x,y,z-.188),(.091,.007,.026),green,.005,'spine02')
+   box('dau_tui_doc',(x,y,z-.188),(.024,.007,.089),green,.005,'spine02')
+  elif k==15:
+   patch('khoa_ao_day',0,chest.z-.073,.018,.28,seam,.004)
+   for ss in (-1,1):patch('tui_ao_khoac_xanh',ss*.103,chest.z-.155,.091,.079,seam,.017,ss*.09)
+   z0=eye.z-.019
+   line('quai_tai_nghe', [[(h.x+.112*cos(i*pi/25),eye.y+.093,z0+.183*sin(i*pi/25)) for i in range(26)]],.016,black,'head')
+   for side in (-1,1):
+    orb('op_tai_radio',(h.x+side*.112,eye.y+.083,z0),(.032,.058,.065),black,'head')
+    box('tam_op_tai',(h.x+side*.136,eye.y+.08,z0),(.019,.079,.060),metal,.011,'head')
+   line('can_micro_tinh',[[(h.x-.125,eye.y+.062,z0-.049),(h.x-.115,eye.y-.047,z0-.094),(h.x-.049,eye.y-.094,z0-.097)]],.010,black,'head')
+   for side in (-1,1):patch('day_ao_radio',side*.103,chest.z-.073,.027,.228,seam,.008,-side*.155)
+  elif k==16:
+   for side in (-1,1):
+    patch('tui_ao_rong',side*.109,chest.z-.131,.139,.13,seam,.025,side*.10)
+    nm='lowerarm01.'+('L' if side>0 else 'R');wname='wrist.'+('L' if side>0 else 'R')
+    w0=bone(wname);b0=bone(nm);ax=(w0-b0).normalized();a=Vector((0,1,0));d=(ax.cross(a)).normalized();e=ax.cross(d).normalized()
+    for j in range(3):
+     p=w0-ax*(.024+.013*j)
+     line('vien_gang_rach',[[p+d*.046*cos(i*pi/13)+e*.038*sin(i*pi/13) for i in range(23)]],.008,black,nm)
+    box('mieng_gang_rach',(w0.x,w0.y-.018,w0.z-.039),(.061,.047,.060),black,.016,'hand.'+('L' if side>0 else 'R'))
+  elif k==23:
+   patch('doc_khoa_ao',0,chest.z-.074,.027,.243,seam,.006)
+   variant('01_mu_vai',cap('mu_vai_tx',seam)+[patch('vi_nguc',.132,chest.z-.092,.080,.093,red)],True)
+   variant('02_mu_len',cap('mu_len_tx',fabric,False)+scarf('khan_xuong',seam,.7),False)
+   variant('03_mu_nang',cap('mu_nang_tx',graypatch)+[patch('the_so_xe',-.10,chest.z-.018,.127,.076,metal)],False)
+  elif k==24:
+   patch('duong_ao_khoac',0,chest.z-.12,.019,.253,seam,.004)
+   variant('01_khan_co',scarf('khan_co',fabric,-.9)+[patch('nap_tui',.102,chest.z-.124,.096,.041,graypatch)],True)
+   variant('02_khan_toi',scarf('khan_toi',seam,.8)+cap('mu_nhe',black,False),False)
+   variant('03_khan_do',scarf('khan_do_nau',red,-.4)+[patch('nap_tui_gio',-.103,chest.z-.128,.129,.075,graypatch)],False)
+  elif k==29:
+   for side in (-1,1):
+    zs=chest.z
+    ps=(side*.119,face(side*.119,zs-.146,-.018),zs-.146)
+    patch('vai_phan_quang',side*.111,zs-.039,.048,.301,yellow,.011,side*.21)
+    patch('lung_phan_quang',side*.102,zs-.263,.168,.038,yellow,.009,side*.095)
+   patch('bang_ten_trong',.105,chest.z+.008,.104,.050,metal,.008)
+   patch('hop_dong_ho_tinh',-.127,chest.z-.111,.098,.108,black,.020)
  def cap_images():
   bpy.ops.outliner.orphans_purge(do_recursive=True);bpy.ops.file.pack_all()
   py=shutil.which("python") or shutil.which("python3")
@@ -248,11 +353,32 @@ else:i.convert('RGB').save(p,format='JPEG',quality=88,optimize=True)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;sc.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.19,.23,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.36
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
  cam.location=(.93,-4.8,1.58);aim(cam,(0,-.02,mh*.50));cam.data.type='ORTHO';cam.data.ortho_scale=mh*2.03
- sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=36;sc.cycles.use_denoising=False;sc.render.threads_mode='FIXED';sc.render.threads=4
+ sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=36;sc.cycles.use_denoising=False;sc.render.threads_mode='FIXED';sc.render.threads=3
  sc.render.resolution_x=640;sc.render.resolution_y=360;sc.render.resolution_percentage=100
  sc.render.image_settings.file_format='PNG';sc.render.filepath='//preview.png'
  bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True)
- (out/'spec.json').write_text(json.dumps(dict(ma=code, nhan_vat=name, cap='V1', chieu_cao_m=mh, nguon_co_the='MPFB2 MakeHuman CC0', tai_san_nen=[hair,cloth,skin,'shoes04'], truc_truoc='-Y', rig=rig.name, so_xuong=len(rig.data.bones), khung_kiem_rig=[1,14,32], ghi_chu='Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim.'),ensure_ascii=False,indent=2)+'\n')
- (out/'metrics.json').write_text(json.dumps(dict(giay=round(time.monotonic()-t,2),ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,1),blender=bpy.app.version_string,kich_thuoc_m=mh,nguon='Nền và trang phục CC0 MPFB2 / MakeHuman (tương đương công cụ nền dùng cho Khải); thiết kế, phụ kiện, vật liệu và chỉnh pose nguyên bản của Xá Lộ 2097.'),ensure_ascii=False)+'\n')
+ oidn=os.getenv('XALO_OIDN_CPU');denoise='Không bật trong build Blender'
+ if oidn and Path(oidn).is_file():
+  cmd=r"""from pathlib import Path
+from PIL import Image
+import sys,subprocess,numpy as np
+p=Path(sys.argv[1]); oidn=sys.argv[2]; inpf=Path(sys.argv[3]); outpf=inpf.with_name('o.pfm')
+with Image.open(p) as im:
+ a=np.asarray(im.convert('RGB')).astype('<f4')/255.
+with inpf.open('wb') as f:
+ h,w,_=a.shape
+ f.write(f'PF\n{w} {h}\n-1.0\n'.encode()); f.write(np.flipud(a).astype('<f4').tobytes())
+subprocess.run([oidn,'--device','cpu','--threads','2','--ldr',str(inpf),'--srgb','-q','high','-o',str(outpf)],check=True,capture_output=True)
+with outpf.open('rb') as f:
+ assert f.readline().strip()==b'PF';w,h=map(int,f.readline().split());scale=float(f.readline())
+ b=np.frombuffer(f.read(),dtype='<f4' if scale<0 else '>f4').reshape(h,w,3)
+assert np.isfinite(b).all()
+Image.fromarray(np.rint(np.clip(np.flipud(b),0,1)*255).astype('uint8'),'RGB').save(p,optimize=True)
+"""
+  with tempfile.TemporaryDirectory() as td:
+   subprocess.run([shutil.which('python') or shutil.which('python3'),'-c',cmd,str(out/'preview.png'),oidn,str(Path(td)/'in.pfm')],check=True)
+  denoise='Open Image Denoise CPU hậu xử lý preview'
+ (out/'spec.json').write_text(json.dumps(dict(ma=code, nhan_vat=name, cap='V1', seed=2097000+k, chieu_cao_m=mh, nguon_co_the='MPFB2 MakeHuman CC0', tai_san_nen=[hair,cloth,skin,'shoes04'], truc_truoc='-Y', rig=rig.name, so_xuong=len(rig.data.bones), khung_kiem_rig=[1,14,32], ghi_chu='Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim.'),ensure_ascii=False,indent=2)+'\n')
+ (out/'metrics.json').write_text(json.dumps(dict(giay=round(time.monotonic()-t,2),ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,1),blender=bpy.app.version_string,kich_thuoc_m=mh,preview_denoise=denoise,nguon='Nền và trang phục CC0 MPFB2 / MakeHuman (tương đương công cụ nền dùng cho Khải); thiết kế, phụ kiện, vật liệu và chỉnh pose nguyên bản của Xá Lộ 2097.'),ensure_ascii=False)+'\n')
 if __name__=='__main__':
  a=sys.argv[sys.argv.index('--')+1:];one(a[0],a[1])
