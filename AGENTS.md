@@ -26,6 +26,25 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 
 ## 2. Phong cách chung
 
+### 2.0. Chốt phong cách: đọc trước khi dựng bất cứ món nào
+
+> **Stylized Cinematic Sci-Fi 3D**: phim viễn tưởng 3D điện ảnh cách điệu, bán chân thực.
+
+- Áp dụng cho cả 55 phim và toàn bộ phần hình của 640 món. Không agent nào tự đổi sang phong cách khác.
+- **Thứ tự ưu tiên:** nếu Excel, README, skill hoặc câu lệnh cũ ghi khác (ví dụ "tả thực", "photoreal", "hoạt hình") thì làm theo mục 2 này.
+- **Công thức:** vật liệu và ánh sáng giống thật, hình khối và màu sắc cách điệu.
+
+| Giữ giống thật | Được cách điệu |
+|---|---|
+| Thép, gỉ, kính, cao su, bê tông, bụi bắt sáng đúng chất | Hình khối: làm to, rõ bộ phận chính để nhìn xa vẫn nhận ra |
+| Máy móc có khớp, bánh, bản lề chạy được | Màu: mỗi cảnh một cặp nóng và lạnh, theo bảng màu mùa |
+| Trọng lượng, quán tính, tiếp đất | Quy mô: công trình khổng lồ, người và xe nhỏ bên cạnh |
+| Ánh sáng đi ra từ nguồn có trong cảnh | Mảng sáng tối dứt khoát, ít chi tiết vụn |
+
+**Ranh giới hai đầu:** thật tới mức phải soi lỗ chân lông là quá tay. Mắt to, đầu to, da nhựa, màu kẹo là hoạt hình, cũng loại.
+
+Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật, 2.2 là cách làm từng loại, 2.3 là phiếu kiểm trước khi chấm điểm.
+
 - **Stylized Cinematic Sci-Fi 3D (Industrial Semi-Realism)**: 3D điện ảnh khoa học viễn tưởng bán tả thực, lấy chất công nghiệp hoen gỉ và vật liệu có cảm giác thật làm nền; cách điệu có kiểm soát về silhouette, màu, ánh sáng và diễn xuất để có bản sắc riêng, giảm cảm giác máy móc ở nhân vật. Không làm hoạt hình hài hước, low-poly lộ mặt, bề mặt bóng như đồ chơi hoặc mô phỏng phong cách độc quyền của phim khác.
 - **Trâu Sắt:** cam bạc màu, vá thép, hai đèn pha tròn vàng ấm. Ở mọi dạng, cabin 1998 và cặp đèn phải nhận ra được.
 - **Máy của Điều Phối:** trắng, nhẵn, ánh xanh lạnh, không có chỗ cho người.
@@ -42,6 +61,39 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 - **CPU-first:** tiếp tục Blender/Cycles CPU theo mục 9; dùng instancing, LOD, kitbash bằng tài sản tự dựng/CC0, texture atlas, cache và render shot có checkpoint. Đo thời gian mỗi khung, RAM đỉnh, chất lượng thật; không thêm API trả phí hoặc yêu cầu GPU. Tối ưu nghệ thuật bằng ánh sáng, bố cục và chuyển động trước khi tăng số polygon hay mẫu render.
 - **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥70 chỉ là bản thô; V2 ≥85 đủ chất lượng phim; V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
 - **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 640 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
+
+### 2.2. Áp dụng cho từng loại
+
+| Loại | Phải có | Không được |
+|---|---|---|
+| **Xe, robot** (`MAY`) | Dáng nhận ra ngay khi chỉ còn bóng đen. Mảng thép lớn trước, bu lông và vết xước sau. Đèn là điểm nhấn màu | Bề mặt bóng đều, gai góc rối mắt, giống robot phim có sẵn |
+| **Thành phố, bối cảnh** (`CANH`) | Ba lớp gần, giữa, xa. Có người hoặc xe nhỏ để thấy quy mô. Nhiều khối nhà lặp lại nhưng khác chiều cao và đèn cửa sổ. Có dấu hiệu năm 2097 | Phố trông như thời nay, nền trống, khói che hết kiến trúc |
+| **Nhân vật** (`NGUOI`) | Cơ thể theo tỷ lệ người thật. Nét mặt gọn, mắt có hồn, da sạch mảng lớn, tóc theo lọn, quần áo có nếp và vết dầu | Mắt to kiểu hoạt hình, da nhựa, mặt đơ, nhái người thật |
+| **Tàu, trạm vũ trụ, Mặt Trăng** | Cùng chất công nghiệp với Trâu Sắt: tấm ghép, ống, vết cháy, đèn vàng nhỏ. Chỉ dùng trong phim có ghi ở cột **Phim dùng** | Đưa tàu vũ trụ hoặc hành tinh lạ vào phim khác cho đẹp |
+| **Đạo cụ, vật liệu** (`DAOCU`, `VL`) | Đọc ra đúng chất liệu ở kích thước nhỏ, dấu dùng có lý do | Phủ nhiễu, gỉ hoặc xước đều khắp bề mặt |
+| **Kỹ xảo** (`KX`) | Khói, lửa, tia lửa có hình dáng rõ và chiếu sáng vật xung quanh | Khói che chủ thể, vệt lóa ngang kéo hết khung, chớp quá 3 lần mỗi giây |
+
+**Nhân vật cần nhớ thêm:**
+
+- Dòng Nhân vật ở trang **Tiêu chuẩn** của Excel ghi "tóc sợi" và "lỗ chân lông". Theo phong cách này thì đổi thành tóc theo lọn và da mảng lớn, chỉ thêm chi tiết da nhẹ ở V3.
+- Skill `realistic-human-3d` chỉ dùng để dựng nền cơ thể, sau đó chỉnh theo bảng trên.
+- Khi mặt chưa đạt V3 thì không quay cận mặt. Dùng trung cảnh, ngược sáng, mũ hoặc kính bảo hộ.
+
+**Máy quay:** không rung máy để tạo kịch tính. Xe được phép rung khi nổ máy hoặc va chạm, máy quay vẫn mượt.
+
+**Ảnh tham khảo:** chỉ học không khí, màu và bố cục. Không chép hình dáng, không đưa ảnh vào phim hoặc vào kho.
+
+### 2.3. Phiếu kiểm phong cách
+
+Trả lời 5 câu trước khi chấm dòng "Hợp phong cách chung" ở mục 8. Mỗi câu đạt được 3 điểm.
+
+1. Thu ảnh còn 160 px ngang, vẫn nhận ra là món gì?
+2. Chuyển ảnh sang đen trắng, chủ thể vẫn tách khỏi nền?
+3. Màu đúng bảng màu của mùa hoặc phe? Riêng bối cảnh và cảnh phim: có cặp nóng và lạnh rõ?
+4. Nhìn ra đúng chất liệu, vết gỉ và bẩn có lý do?
+5. Đặt cạnh Trâu Sắt trông như cùng một phim?
+
+Loại ngay nếu trông giống đồ chơi, hoạt hình trẻ em hoặc một phim đã có. Tiếng động, nhạc và giọng chỉ xét câu: nghe có hợp thế giới công nghiệp năm 2097 không.
 
 ## 3. Thư mục
 
@@ -131,7 +183,7 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 | Nhận ra ngay là món gì | 20 | 25 |
 | Tỷ lệ, dáng, chuyển động đúng | 20 | 20 (thời lượng, nhịp) |
 | Vật liệu, chi tiết | 20 | 20 (độ dày, không giả) |
-| Hợp phong cách chung và món cùng nhóm | 15 | 15 |
+| Hợp phong cách chung (phiếu kiểm mục 2.3) và món cùng nhóm | 15 | 15 |
 | Kỹ thuật: gốc tọa độ, tên, giới hạn, không lỗi lưới | 15 | 10 (không vỡ tiếng, vòng lặp liền) |
 | Đủ file giao, nguồn, giấy phép | 10 | 10 |
 
@@ -155,7 +207,7 @@ Nếu có sẵn các skill sau thì dùng, không viết lại từ đầu:
 | Loại | Skill |
 |---|---|
 | Xe, bối cảnh, đạo cụ | `world3d-blender-builder` |
-| Nhân vật | `realistic-human-3d`, `character-consistency`, `facial-expression-director`, `natural-character-motion` |
+| Nhân vật (chỉnh theo mục 2.2) | `realistic-human-3d`, `character-consistency`, `facial-expression-director`, `natural-character-motion` |
 | Máy quay, render | `camera-path-3d`, `cinematic-render-pipeline` |
 | Tiếng động, nhạc | `horror-sound-design`, `horror-music-composer` (chỉ lấy phần tổng hợp âm thanh, đổi sang chất hành động) |
 | Giọng nói | `vieneu-tts`, `emotional-voice-acting` |
