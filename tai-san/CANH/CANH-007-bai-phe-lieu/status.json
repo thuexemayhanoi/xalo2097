@@ -1,0 +1,13 @@
+{
+  "ma": "CANH-007",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Hình thử đã nhận diện đúng bãi phế liệu, nhưng mảnh xe ép cắt xuống dưới mặt sàn tới khoảng 0,50 m sau một lượt sửa.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097; chưa giao file nháp.",
+  "giay_phep": "Nguồn nội bộ dự án.",
+  "loi_con_lai": [
+    "Làm sạch giao nhau với sàn khi quay lại lỗi sau vòng đầu."
+  ],
+  "cap_nhat": "2026-12-23"
+}

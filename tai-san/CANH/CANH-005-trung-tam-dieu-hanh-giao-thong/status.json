@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-005",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình phòng điều hành hư cấu. Dùng một vỏ module từ pho_cao_tang.glb nội bộ, hệ màn hình chỉ là hình minh họa tạo trong repo.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 100.000 tam giác. Phòng điều hành có 14 màn hình lớn, tám tủ máy, mười ghế trống và dấu hiệu Số 9 năm 2097.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 12.48,
+    "ram_dinh_mib": 271.1,
+    "blender": "4.3.2",
+    "code": "CANH-005",
+    "tam_giac": 27532,
+    "rong_m": 24.005,
+    "dai_m": 19.35,
+    "cao_m": 6.477
+  }
+}

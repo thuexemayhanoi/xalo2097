@@ -162,3 +162,6 @@
 
 - Đợt 3/7 · V1 · lô 48: MAY-080, MAY-081 QA 40; 301/698 Đạt, 2 lỗi, 397 chưa Đạt.
 - Kế tiếp CANH-003, 005, 007, 008 theo Excel và phụ thuộc CANH-001. Đạo cụ và cảnh chỉ phục vụ phim hư cấu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 49: CANH-003, CANH-005 QA 40; CANH-007 và CANH-008 chưa đạt do mảnh lưới xuyên sàn. 303/698 Đạt, 4 lỗi, 395 chưa Đạt.
+- Kế tiếp NGUOI-008, 014, 015, 016, 023, 024, 029 đợt 3. Không dùng mặt người thật. Chưa viết kịch bản khi chưa đủ 698.
