@@ -66,7 +66,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 
 | Loại | Phải có | Không được |
 |---|---|---|
-| **Xe, robot** (`MAY`) | Dáng nhận ra ngay khi chỉ còn bóng đen. Mảng thép lớn trước, bu lông và vết xước sau. Đèn là điểm nhấn màu | Bề mặt bóng đều, gai góc rối mắt, giống robot phim có sẵn |
+| **Xe, robot** (`MAY`) | Dáng nhận ra ngay khi chỉ còn bóng đen. Mảng thép lớn trước, bu lông và vết xước sau. Đèn là điểm nhấn màu | Bóng như nhựa đồ chơi, gai góc rối mắt, giống robot phim có sẵn. Máy của Điều Phối vẫn trắng và nhẵn, nhưng không bóng nhựa |
 | **Thành phố, bối cảnh** (`CANH`) | Ba lớp gần, giữa, xa. Có người hoặc xe nhỏ để thấy quy mô. Nhiều khối nhà lặp lại nhưng khác chiều cao và đèn cửa sổ. Có dấu hiệu năm 2097 | Phố trông như thời nay, nền trống, khói che hết kiến trúc |
 | **Nhân vật** (`NGUOI`) | Cơ thể theo tỷ lệ người thật. Nét mặt gọn, mắt có hồn, da sạch mảng lớn, tóc theo lọn, quần áo có nếp và vết dầu | Mắt to kiểu hoạt hình, da nhựa, mặt đơ, nhái người thật |
 | **Tàu, trạm vũ trụ, Mặt Trăng** | Cùng chất công nghiệp với Trâu Sắt: tấm ghép, ống, vết cháy, đèn vàng nhỏ. Chỉ dùng trong phim có ghi ở cột **Phim dùng** | Đưa tàu vũ trụ hoặc hành tinh lạ vào phim khác cho đẹp |
