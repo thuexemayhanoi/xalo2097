@@ -36,3 +36,6 @@
 
 - Đợt 1 / V1, lô 11: DAOCU-047, DAOCU-048, DAOCU-052, DAOCU-122. Lũy kế 70/640 đạt, 5 lỗi; lỗi trong lô: không.
 - Kế tiếp: KX-001, KX-002, KX-003, KX-005.
+
+- Đợt 1 / V1, lô 12: KX-001, KX-002, KX-003, KX-005. Lũy kế 74/640 đạt, 5 lỗi; lỗi trong lô: không.
+- Kế tiếp: SFX-001, 002, 003, 004, 006, 007, 008, 009, 028, 029.

@@ -1,0 +1,20 @@
+{
+  "ma": "KX-002",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "seed": 2097,
+  "nguon": "Vệt khói loãng theo độ cao, dựa cách bố trí nguồn trong trau-sat-gara/fog.c; thay tốc độ trong tham số khi dựng lại.",
+  "giay_phep": "Tài sản gốc và biến thể thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "loi_con_lai": [
+    "V2: nâng chi tiết bề mặt và kiểm lại trong cảnh phim."
+  ],
+  "cap_nhat": "2026-12-22",
+  "metrics": {
+    "nguon": "Vệt khói loãng theo độ cao, dựa cách bố trí nguồn trong trau-sat-gara/fog.c; thay tốc độ trong tham số khi dựng lại.",
+    "giay": 7.75,
+    "ram_dinh_mib": 232.5,
+    "blender": "4.3.2"
+  }
+}
