@@ -1,0 +1,21 @@
+{
+  "ma": "VL-006",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Shader thủ tục nguyên bản của dự án trong cong-cu/khuon/vat_lieu_dot2.py; không dùng texture ngoài. Kế thừa hàm sơn gara của chính repo (nguon-co-san/trau-sat-gara/scene.py).",
+  "giay_phep": "Nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Mở và xem preview 640×360, kiểm quả cầu/tấm phẳng; mở lại Blender, hệ mét, chất liệu sạch/bẩn và nút điều chỉnh. Sơn trắng lạnh, sạch bóng hoặc nhám/bẩn cục bộ, nhìn rõ như bề mặt công nghiệp.",
+  "loi_con_lai": [
+    "Bản thô V1; chưa chấm vật liệu ở cảnh thật hoặc kiểm tile rộng/cận cảnh theo tiêu chuẩn V2/V3."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.51,
+    "ram_dinh_mib": 237.0,
+    "blender": "4.3.2",
+    "bytes_blend": 158969,
+    "bytes_preview": 372046
+  }
+}

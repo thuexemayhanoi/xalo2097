@@ -95,3 +95,6 @@
 
 - Đợt 1/7 · V1 · lô 26: GIONG-001 đã kiểm đủ 10 WAV. V1 tham chiếu; tên riêng cần nghe/chỉnh ở V2. **Chốt đợt 1: 138/138 Đạt V1.** Tổng 138/698, 0 lỗi, 560 còn lại.
 - Kế tiếp đợt 2, lô VL: VL-005, 006, 007, 015, 018, 020, 022, 024, 025, 026. Chưa viết kịch bản đến khi đủ 698.
+
+- Đợt 2/7 · V1 · lô 27: VL-005, VL-006, VL-007, VL-015, VL-018, VL-020, VL-022, VL-024, VL-025, VL-026, QA 40. Tổng 148/698 Đạt; 0 lỗi; còn 550.
+- Kế tiếp: VL-028, 029, 032, 033, 043, 052, 058. Chưa viết kịch bản đến khi đủ 698 món.

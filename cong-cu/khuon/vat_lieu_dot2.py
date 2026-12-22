@@ -1,0 +1,154 @@
+"""V1: mười vật liệu công nghiệp khác nhau, quả cầu và tấm phẳng, Cycles CPU."""
+from pathlib import Path
+import math, json, sys, time, resource
+import bpy
+from mathutils import Vector
+ROOT=Path(__file__).resolve().parents[2]
+GROUP={
+ 5:((.55,.272,.019),(.14,.074,.038),.46,.55),
+ 6:((.69,.74,.77),(.23,.29,.31),.26,.23),
+ 7:((.51,.54,.56),(.15,.17,.18),.35,.94),
+ 15:((.34,.54,.67),(.075,.116,.147),.42,.70),
+ 18:((.038,.041,.044),(.083,.073,.061),.70,.02),
+ 20:((.49,.315,.109),(.24,.146,.070),.52,.0),
+ 22:((.69,.85,.88),(.24,.37,.41),.11,.0),
+ 24:((.59,.76,.82),(.20,.37,.47),.37,.0),
+ 25:((.047,.051,.055),(.122,.132,.137),.79,.0),
+ 26:((.078,.084,.086),(.18,.146,.108),.87,.0),
+}
+def mat(code,n,c,r=.6,m=0):
+ out=bpy.data.materials.new(code+'_'+n);out.diffuse_color=(*c,1);out.use_nodes=True
+ bs=out.node_tree.nodes['Principled BSDF']
+ bs.inputs['Base Color'].default_value=(*c,1); bs.inputs['Roughness'].default_value=r;bs.inputs['Metallic'].default_value=m
+ return out
+def shader(code,k,amount,paint):
+ a,b,r,metal=GROUP[k]; n='mau_sach' if amount<.25 else 'mau_ban'
+ if k in (5,6):m=paint(code+'_'+n,a,metal,r,.65,6.0,.19,.92)
+ else:m=mat(code,n,a,r,metal)
+ m.name=code+'_'+n
+ m.asset_mark()
+ N=m.node_tree.nodes; L=m.node_tree.links; p=N.get('Principled BSDF')
+ def link(o,d):
+  if isinstance(o,(int,float)):d.default_value=o
+  else:L.new(o,d)
+ def op(typ,a,b):
+  node=N.new('ShaderNodeMath');node.operation=typ;link(a,node.inputs[0]);link(b,node.inputs[1]);return node.outputs[0]
+ def noise(vec,scale,detail):
+  q=N.new('ShaderNodeTexNoise');q.inputs['Scale'].default_value=scale;q.inputs['Detail'].default_value=detail;link(vec,q.inputs['Vector']);return q.outputs['Fac']
+ def remap(v,lo,hi,mn=0,mx=1):
+  q=N.new('ShaderNodeMapRange');link(v,q.inputs[0])
+  for i,val in enumerate((lo,hi,mn,mx),1):q.inputs[i].default_value=val
+  return q.outputs[0]
+ def mix(f,A,B):
+  q=N.new('ShaderNodeMixRGB');link(f,q.inputs[0]);q.inputs[1].default_value=(*A,1);q.inputs[2].default_value=(*B,1);return q.outputs[0]
+ def bump(src,strength,distance):
+  q=N.new('ShaderNodeBump');q.inputs['Strength'].default_value=strength;q.inputs['Distance'].default_value=distance
+  link(src,q.inputs['Height']);link(q.outputs[0],p.inputs['Normal'])
+ def vor(vec,scale):
+  q=N.new('ShaderNodeTexVoronoi');q.feature='DISTANCE_TO_EDGE';q.inputs['Scale'].default_value=scale;link(vec,q.inputs['Vector']);return q.outputs['Distance']
+ uv=N.new('ShaderNodeTexCoord').outputs['Object']
+ knob=N.new('ShaderNodeValue');knob.name=code+'_do_lao_hoa';knob.label='Độ lão hóa chỉnh được (0–1)';knob.outputs[0].default_value=amount
+ dirt=knob.outputs[0]; coarse=noise(uv,4.6,2.4); grain=noise(uv,115 if k in (25,26) else 47,3.3)
+ coverage=op('MULTIPLY',dirt,remap(coarse,.41,.69))
+ if k in (5,6):
+  # Preserve the garage paint base; reveal real exposed metal in worn cells.
+  chips=remap(noise(uv,13.5 if k==5 else 7.5,3.7),.48,.68)
+  wear=op('MULTIPLY',chips,dirt)
+  link(mix(wear,a,b),p.inputs['Base Color']);link(op('ADD',r,op('MULTIPLY',wear,.24)),p.inputs['Roughness'])
+  bump(op('ADD',op('MULTIPLY',wear,.8),op('MULTIPLY',grain,.13)),.37,.014 if k==5 else .006)
+  p.inputs['Coat Weight'].default_value=.19 if k==5 else .68
+ elif k==7:
+  q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(.9,260,55)
+  lines=noise(q.outputs[0],3.6,2.1)
+  link(mix(op('ADD',op('MULTIPLY',lines,.28),op('MULTIPLY',coverage,.6)),a,b),p.inputs['Base Color'])
+  next(x for x in p.inputs if x.name in ('Anisotropic','Anisotropic IOR Level')).default_value=.72
+  link(remap(lines,.2,.8,.23,.54),p.inputs['Roughness']);bump(lines,.43,.0038)
+ elif k==15:
+  frost=remap(noise(uv,14.3,3.8),.38,.70)
+  f=op('MINIMUM',1,op('ADD',frost,coverage))
+  link(mix(f,b,(.65,.79,.85)),p.inputs['Base Color'])
+  link(remap(f,0,1,.84,.12),p.inputs['Metallic']);bump(op('ADD',grain,f),.52,.021)
+ elif k==18:
+  cracks=remap(vor(uv,7.7),.006,.043,1,0)
+  crack=op('MULTIPLY',cracks,remap(coarse,.33,.7,.43,1))
+  link(mix(op('ADD',coverage,op('MULTIPLY',grain,.16)),a,b),p.inputs['Base Color'])
+  bump(op('SUBTRACT',grain,op('MULTIPLY',crack,.96)),.66,.024);p.inputs['Sheen Weight'].default_value=.07
+ elif k==20:
+  tint=op('MINIMUM',1,op('ADD',coverage,op('MULTIPLY',coarse,.30)))
+  link(mix(tint,(.60,.46,.22),b),p.inputs['Base Color'])
+  link(remap(tint,0,1,.35,.69),p.inputs['Roughness']);bump(grain,.24,.004)
+  p.inputs['Subsurface Weight'].default_value=.035
+ elif k in (22,24):
+  p.inputs['Transmission Weight'].default_value=.92 if k==22 else .72;p.inputs['IOR'].default_value=1.46
+  form=remap(vor(uv,7.8),.007,.022,1,0) if k==22 else remap(noise(uv,12.5,4),.36,.68)
+  link(mix(op('ADD',op('MULTIPLY',form,.56),op('MULTIPLY',coverage,.38)),a,b),p.inputs['Base Color'])
+  link(remap(form,0,1,.065,.37 if k==22 else .63),p.inputs['Roughness'])
+  bump(op('ADD',op('MULTIPLY',form,.66),op('MULTIPLY',grain,.34)),.39,.008 if k==22 else .021)
+ elif k in (25,26):
+  rocks=remap(grain,.31,.76); shift=op('ADD',op('MULTIPLY',rocks,.58),op('MULTIPLY',coverage,.24))
+  link(mix(shift,a,b),p.inputs['Base Color'])
+  if k==26:
+   v=N.new('ShaderNodeVectorMath');v.operation='ADD';link(uv,v.inputs[0])
+   dis=N.new('ShaderNodeVectorMath');dis.operation='SCALE';link(noise(uv,6,4),dis.inputs[0]);dis.inputs['Scale'].default_value=.11;link(dis.outputs[0],v.inputs[1])
+   crack=remap(vor(v.outputs[0],3.6),.006,.045,1,0)
+   q=N.new('ShaderNodeMixRGB');link(op('MULTIPLY',crack,.92),q.inputs[0]);link(mix(shift,a,b),q.inputs[1]);q.inputs[2].default_value=(.017,.013,.010,1)
+   link(q.outputs[0],p.inputs['Base Color']);rocks=op('SUBTRACT',rocks,op('MULTIPLY',crack,1.62))
+  bump(rocks,.72,.022)
+ return m
+def make(code,dest):
+ t0=time.monotonic();k=int(code[-3:])
+ bpy.ops.wm.read_factory_settings(use_empty=True)
+ s=bpy.context.scene;s.unit_settings.system='METRIC'
+ original=ROOT/'nguon-co-san/trau-sat-gara/scene.py'
+ ex={'bpy':bpy};lib=original.read_text().split('# ---------- materials\n',1)[1].split('# ---------- geometry helpers',1)[0]
+ if k in (5,6):exec(compile(lib,str(original),'exec'),ex)
+ def box(name,xyz,dim,m,bevel=.025):
+  bpy.ops.mesh.primitive_cube_add(size=1,location=xyz);o=bpy.context.object;o.name=code+'_'+name;o.dimensions=dim
+  bpy.ops.object.transform_apply(location=False,rotation=False,scale=True);o.data.materials.append(m)
+  if bevel:q=o.modifiers.new('Bo canh','BEVEL');q.width=bevel;q.segments=3;o.modifiers.new('Weighted normal','WEIGHTED_NORMAL')
+  return o
+ floor=mat(code,'nen',(.139,.149,.157),.79)
+ box('stage',(0,0,-.055),(150,150,.10),floor,0)
+ for idx,wet in enumerate((.16,.77)):
+  x=(-.72,.72)[idx]; m=shader(code,k,wet,ex.get('painted'))
+  r=.36; z=r
+  bpy.ops.mesh.primitive_uv_sphere_add(segments=48,ring_count=24,radius=r,location=(x,.36,z));o=bpy.context.object;o.name=code+'_cau_'+str(idx);o.data.materials.append(m)
+  for f in o.data.polygons:f.use_smooth=True
+  if k in (22,24):
+   slab=box('kinh_'+str(idx),(x,-.54,.155),(1.03,.67,.045),m,.013);slab.rotation_euler.x=.26
+   back=[mat(code,'nen_kinh_'+str(i),c,.78) for i,c in enumerate(((.43,.36,.26),(.07,.093,.10)))]
+   for j in range(7):box('nen_vach',(x+(j-3)*.133,-.53,.024),(.126,.57,.048),back[j%2],.005)
+   if k==22:
+    ink=mat(code,'duong_ran',(.015,.022,.024),.51)
+    for i,theta in enumerate([.17,.81,1.97,2.57,3.56,4.68,5.43]):
+     cu=bpy.data.curves.new(code+'_rang_'+str(i),'CURVE');cu.dimensions='3D';cu.bevel_resolution=1;cu.bevel_depth=.0046
+     poly=cu.splines.new('POLY');poly.points.add(4)
+     for j,p in enumerate(poly.points):
+      u=j*(.048+.012*abs(math.sin(i))); v=theta+.14*math.sin(j*3+i);dx=u*math.cos(v);dy=u*math.sin(v)
+      p.co=(x+dx,-.54+dy*math.cos(.26),.183+dy*math.sin(.26),1)
+     ob=bpy.data.objects.new(cu.name,cu);s.collection.objects.link(ob);cu.materials.append(ink)
+  elif k==18:
+   box('lop_dem',(x,-.51,.048),(1.08,.69,.095),m,.033)
+   for h in range(5):
+    o=box('gai_mon',(x,-.72+h*.107,.105+(.006 if idx==0 else 0)),(.89,.075,.038),m,.014);o.rotation_euler.z=.10*(-1)**h
+  else:box('tam_'+str(idx),(x,-.58,.047),(1.09,.68,.093),m,.027)
+ def aim(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
+ for i,(p,e,c,sz) in enumerate([((-2.5,-3.2,4.6),415,(1,.86,.72),3.4),((2.7,2.0,3.1),360,(.64,.80,1),2.2),((3,-2,2.3),95,(.85,.90,1),2.35)]):
+  l=bpy.data.lights.new(code+'_den_'+str(i),'AREA');l.energy=e;l.size=sz;l.color=c; o=bpy.data.objects.new(l.name,l);s.collection.objects.link(o);o.location=p;aim(o,(0,0,.35))
+ world=bpy.data.worlds.new(code+'_world');world.use_nodes=True;s.world=world
+ bg=world.node_tree.nodes['Background'];bg.inputs[0].default_value=(.32,.32,.32,1);bg.inputs[1].default_value=.55
+ cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam
+ cam.location=(.54,-4.8,3);aim(cam,(0,-.08,.27));cam.data.type='ORTHO';cam.data.ortho_scale=3.45
+ s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(96 if k in (22,24,32) else 36);s.cycles.use_denoising=False
+ s.render.threads_mode='FIXED';s.render.threads=3
+ s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100
+ s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'
+ bpy.context.preferences.filepaths.save_version=0
+ bpy.ops.outliner.orphans_purge(do_recursive=True)
+ dest=Path(dest);dest.mkdir(exist_ok=True,parents=True)
+ bpy.ops.wm.save_as_mainfile(filepath=str(dest/(code+'.blend')),compress=True)
+ bpy.ops.render.render(write_still=True)
+ (dest/'metrics.json').write_text(json.dumps(dict(giay=round(time.monotonic()-t0,2),ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,1),blender=bpy.app.version_string))+'\n')
+if __name__=='__main__':
+ a=sys.argv[sys.argv.index('--')+1:]
+ for c,d in zip(a[::2],a[1::2]):make(c,d)
