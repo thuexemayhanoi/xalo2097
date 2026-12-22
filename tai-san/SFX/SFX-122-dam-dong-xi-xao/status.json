@@ -1,0 +1,36 @@
+{
+  "ma": "SFX-122",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm tổng hợp của dự án: cong-cu/khuon/am_gara.py; không có bản ghi ngoài.",
+  "giay_phep": "Âm thanh nguyên bản tự tổng hợp thuộc dự án.",
+  "qa": "Mở ảnh phổ 640×360; đối chiếu yêu cầu, đo và giải mã từng tệp PCM24 48 kHz; đo đỉnh, RMS và điểm nối. Không chấm V2.",
+  "loi_con_lai": [
+    "V2: phối âm trong cảnh, không dùng V1 để xuất phim."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-122-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -20.869,
+      "chenh_moi_noi": 9.4e-05,
+      "sha256": "70cb44f2e915f65bb056d2a36e84c3a8efe9af1860835026e1dc2a161b2d8f91",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-122-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.439,
+      "chenh_moi_noi": 5e-05,
+      "sha256": "e2f10587aa0cebf963f8b12ed883173eb329e1b033422709175e9a3461b853f6",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 6611
+}

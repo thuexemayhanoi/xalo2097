@@ -1,0 +1,45 @@
+{
+  "ma": "SFX-118",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm tổng hợp nguyên bản của dự án; dùng ba bản gần từ thư mục v2/ đã có.",
+  "giay_phep": "Âm thanh nguyên bản tự tổng hợp thuộc dự án.",
+  "qa": "Mở ảnh phổ 640×360; đối chiếu yêu cầu, đo và giải mã từng tệp PCM24 48 kHz; đo đỉnh, RMS và điểm nối. Không chấm V2.",
+  "loi_con_lai": [
+    "V2: phối âm trong cảnh, không dùng V1 để xuất phim."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-118-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 2,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.663,
+      "chenh_moi_noi": 0.0,
+      "sha256": "f398fb154431a40df39ea2f17694290c45266edc931e2b634843bd1b0e296a7c",
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-118-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 2,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.597,
+      "chenh_moi_noi": 0.0,
+      "sha256": "2b59d0f235a8154ff356f49320166de9c602761a80e9eb61896ea25b7a22b1f3",
+      "bytes": 720044
+    },
+    {
+      "tep": "SFX-118-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 2,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.836,
+      "chenh_moi_noi": 0.0,
+      "sha256": "3896a1ff045cad991e8ff43b65951e6a6264f9a633d4044c40b457e113c962a7",
+      "bytes": 720044
+    }
+  ]
+}

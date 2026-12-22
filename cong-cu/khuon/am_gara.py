@@ -8,7 +8,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -170,6 +170,22 @@ def asset(code,out):
     u=t-at;x+=((u>=0)&(u<.14))*(.54*np.sin(np.pi*np.clip(u/.14,0,1))*(.8*np.sin(u*math.tau*(570+idx*144+a*20))+.23*np.sin(u*math.tau*1070)))
   elif k==155:
    x=hs.clock(dur,rng,bpm=60 if a==0 else 66)
+  elif k==208:
+   # Fictional ground rumble: bowed low noise and several rock-like transients.
+   env=e([(0,.16),(2,.19),(5,.33),(8,.55),(12,1),(14,.95),(16,.60),(18,.30),(20,.16)])
+   bass=.58*bp(26,103)+.16*bp(98,282)
+   f=32+a*4+7*np.sin(2*np.pi*t/20)
+   x=env*(bass+.15*np.sin(2*np.pi*np.cumsum(f)/SR)+.11*bp(285,955))
+   for pos,gain in [(4.8,.04),(7.6,.09),(10.7,.17),(12.2,.34),(12.8,.19),(15.4,.11)]:
+    at=pos+.18*a
+    x+=gain*(tap(at,57+a*12,.31)+.42*tap(at+.012,281+a*39,.14))
+  elif k==212:
+   # Suspended mothership: stable motor-like partials and slow sidebands, no real source samples.
+   f=38+a*5+.70*np.sin(math.tau*t/10)+.22*np.sin(math.tau*t/4)
+   ph=math.tau*np.cumsum(f)/SR
+   pulse=.71+.22*np.sin(math.tau*t/5+.9*a)+.04*np.cos(math.tau*t/2.5)
+   x=pulse*(.77*np.sin(ph)+.32*np.sin(2*ph+.4)+.13*np.sin(3.05*ph+.8))
+   x+=.18*np.sin(2.17*ph)*(.6+.4*np.sin(math.tau*t/10+.5)**2)+.19*bp(44,176)+.05*bp(215,510)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

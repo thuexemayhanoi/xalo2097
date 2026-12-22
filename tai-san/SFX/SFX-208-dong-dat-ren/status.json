@@ -1,0 +1,36 @@
+{
+  "ma": "SFX-208",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm tổng hợp của dự án: cong-cu/khuon/am_gara.py; không có bản ghi ngoài.",
+  "giay_phep": "Âm thanh nguyên bản tự tổng hợp thuộc dự án.",
+  "qa": "Mở ảnh phổ 640×360; đối chiếu yêu cầu, đo và giải mã từng tệp PCM24 48 kHz; đo đỉnh, RMS và điểm nối. Không chấm V2.",
+  "loi_con_lai": [
+    "V2: phối âm trong cảnh, không dùng V1 để xuất phim."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-208-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -20.971,
+      "chenh_moi_noi": 3.8e-05,
+      "sha256": "c43f34570860ea1f8318d3793194bbc74742de0763fcdf6c52b04f00ee87ca81",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-208-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.063,
+      "chenh_moi_noi": 3.6e-05,
+      "sha256": "cac0cb664b8ba7271c908eaac394964b8fe98cf0f2d5e378f1c9375240787f35",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 9793
+}

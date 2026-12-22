@@ -83,3 +83,6 @@
 - Lấy HEAD mới nhất của cả `main` và `lam-v1`; không dựa vào kho tạm. Ưu tiên clone nông và sparse checkout vì repo có nhiều file âm thanh. Nếu nhánh đã push nhưng chưa gộp, xác minh QA và merge bản đó trước khi dựng lại.
 - Với mỗi lô đã QA: giữ nguyên dòng đã Đạt; chỉ ghi cột trạng thái, điểm QA, nguồn/giấy phép trong Excel, không dùng data_only. Mốc 698 mã của workbook mới thay các mốc 640 trong phần lịch sử. Kiểm lại commit và các tệp giao trên GitHub.
 - Chạy Blender CPU, máy hiện dùng 4.3.2; bản Blender này không có OIDN tích hợp. Giá trị thời gian và RAM là số đo ở bản build dùng thật. Không đánh đồng Đạt V1 với Đạt V2/V3, không lấy ảnh V1 để đăng phim.
+
+- Đợt 1/7 · V1 · lô 23: SFX-117, SFX-118, SFX-122, SFX-154, SFX-155, SFX-208, SFX-212 đã QA. Lũy kế 128/698 Đạt; 0 lỗi; 570 chưa Đạt.
+- Kế tiếp: NHAC-001, 002, 009, 014, 015, 034, 035, 038, 039; 035 phụ thuộc 001. Chưa viết kịch bản tới khi kho đạt đủ 698.
