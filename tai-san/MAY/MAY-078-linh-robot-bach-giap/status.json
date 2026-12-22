@@ -1,0 +1,30 @@
+{
+  "ma": "MAY-078",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Robot 3D nguyên bản, rig cứng 15 xương; chỉ dùng để biểu diễn đi/nhìn/giơ tay, không có vũ khí hay chức năng điều khiển.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Robot trắng không mặt, khe xanh, cao khoảng 2,2 m; không có vũ khí. Rig điều khiển đầu, tay, chân.",
+  "loi_con_lai": [
+    "Rig cơ bản, pose bước/giơ tay để thử; chưa làm chu kỳ bước đạt chất lượng phim."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.01,
+    "ram_dinh_mib": 231.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      1.32,
+      0.45,
+      2.2
+    ],
+    "code": "MAY-078",
+    "objects": 32,
+    "ground_m": 0.001,
+    "height_m": 2.199,
+    "tam_giac": 3260,
+    "bones": 15
+  }
+}

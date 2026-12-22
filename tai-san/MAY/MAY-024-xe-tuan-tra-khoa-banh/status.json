@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-024",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Dáng xe tuần tra thấp, càng kẹp tạo hình tĩnh, đèn xanh có keyframe nhẹ; không mô phỏng cơ cấu.",
+  "loi_con_lai": [
+    "Đạo cụ tĩnh. Chưa mô phỏng khóa bánh, và không phải thiết kế khả dụng."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.85,
+    "ram_dinh_mib": 232.2,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      1.96,
+      4.09,
+      1.11
+    ],
+    "code": "MAY-024",
+    "objects": 19,
+    "ground_m": -0.0,
+    "height_m": 1.11,
+    "tam_giac": 3908
+  }
+}

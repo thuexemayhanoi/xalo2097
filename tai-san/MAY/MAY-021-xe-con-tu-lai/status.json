@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-021",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tách một thân và mui từ nguon-co-san/glb/dong_xe_con.glb; giữ khối thân làm gầm; dựng kính, vỏ, bánh và dấu hiệu thị giác.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Vỏ trắng nhỏ gọn, cảm biến thay đèn xe thường, cửa kính đen và dải xanh.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.78,
+    "ram_dinh_mib": 243.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.12,
+      4.54,
+      1.57
+    ],
+    "code": "MAY-021",
+    "objects": 25,
+    "ground_m": -0.0,
+    "height_m": 1.569,
+    "tam_giac": 4764
+  }
+}

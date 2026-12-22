@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-004",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Cabin và hai đèn gốc nhận diện được, thấy vành/xích, ống và hộp sưởi, dấu mùa đông.",
+  "loi_con_lai": [
+    "Không thay đổi V1 của MAY-001. V2 mới thử quay bánh/xích."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 23.29,
+    "ram_dinh_mib": 278.5,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.97,
+      6.84,
+      3.07
+    ],
+    "code": "MAY-004",
+    "objects": 582,
+    "ground_m": 0.002,
+    "height_m": 3.074,
+    "tam_giac": 18883
+  }
+}

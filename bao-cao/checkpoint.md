@@ -101,3 +101,6 @@
 
 - Đợt 2/7 · V1 · lô 28: VL-028, VL-029, VL-032, VL-033, VL-043, VL-052, VL-058, QA 40. Tổng 155/698 Đạt; 0 lỗi; còn 543.
 - Kế tiếp: MAY-004, 018, 021, 022, 024, 048, 054, 078. MAY-004 dùng đúng cabin và đèn MAY-001 đã Đạt; tra bang-dung-lai.csv cho 018, 021, 022. Chưa viết kịch bản đến khi đủ 698 món.
+
+- Đợt 2/7 · V1 · lô 29: MAY-004, MAY-018, MAY-021, MAY-022, MAY-024, MAY-048, MAY-054, MAY-078, đã QA 40. Lũy kế 163/698 Đạt, 0 lỗi, 535 chưa Đạt.
+- Kế tiếp: SV-002 (cặp khủng long ăn cỏ), sau đó CANH-002, 006, 013. Chưa viết kịch bản đến khi đủ 698 món.

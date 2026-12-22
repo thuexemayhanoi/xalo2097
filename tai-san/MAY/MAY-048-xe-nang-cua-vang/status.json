@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-048",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Xe nâng vàng có khung bảo hộ, đèn nóc và đôi càng giả hình càng cua.",
+  "loi_con_lai": [
+    "V1 dùng thử bố cục, cần kiểm cận cảnh và vật liệu theo V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.7,
+    "ram_dinh_mib": 239.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.08,
+      5.39,
+      2.87
+    ],
+    "code": "MAY-048",
+    "objects": 27,
+    "ground_m": -0.0,
+    "height_m": 2.865,
+    "tam_giac": 5124
+  }
+}

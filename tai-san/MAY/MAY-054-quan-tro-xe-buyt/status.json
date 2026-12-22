@@ -1,0 +1,31 @@
+{
+  "ma": "MAY-054",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Quán trọ hư cấu 18 xe buýt; ba mẫu nguyên bản, các toa còn lại dùng chung mesh. Không có cấu tạo hoặc động cơ hoạt động.",
+  "giay_phep": "Tự tạo hoặc kế thừa nguồn nguyên bản của cùng dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Đã xem ảnh render 640×360 và mở Blender kiểm mô hình, hệ mét, tỷ lệ, tên asset và gốc. Đủ 18 toa buýt, cửa sổ vàng, đường nối; mesh dùng chung giữa các toa.",
+  "loi_con_lai": [
+    "V1 gồm khối toa ngoài, chưa dựng nội thất từng buồng."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 13.13,
+    "ram_dinh_mib": 270.1,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      23.35,
+      57.71,
+      3.01
+    ],
+    "code": "MAY-054",
+    "objects": 535,
+    "ground_m": -0.0,
+    "height_m": 3.007,
+    "tam_giac": 16092,
+    "so_toa": 18,
+    "mesh_than_dung_chung": 3
+  }
+}
