@@ -1,8 +1,8 @@
 {
   "ma": "MAY-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
   "tam_giac": 84295,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -81,5 +81,37 @@
     "turn.mp4": 97.8
   },
   "ram_dinh_mib": 1025.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006",
+  "loi_con_lai": [
+    "Lỗi chính, mâm bánh bên -X (trước và sau): MAY-006_vanh, MAY-006_vanh.001, MAY-006_vanh.002 bị giảm lưới hai lần (hai DECIMATE 0,36 và 0,60), còn 64 mặt, đường kính 0,47-0,51 m; bản MAY-001 V2 là 97 mặt, 0,621 m. Mâm thành miếng lục giác răng cưa lơ lửng giữa lốp, bu lông treo giữa không khí, nhìn xuyên qua bánh. Thấy ngay ở preview, goc-04, can-canh. Sửa: lấy lưới vành của MAY-001 V2 hoặc bỏ DECIMATE thứ hai.",
+    "Cặp đèn không còn nguyên: chóa MAY-006_chao_den và .001 bị giảm lưới méo, cao 0,267-0,269 m thay vì 0,236 m. Từ góc 33 độ bên -X, chóa che 12-16% mặt đèn, bản gốc chỉ 4%, nên đèn trông sứt thành tam giác ở preview và can-canh. Sửa: dùng lại lưới chóa của MAY-001 V2.",
+    "Mái tháp bay: cả bốn trụ dừng ở z = 3,57 m, mái MAY-006_mai_thap không chạm trụ nào, hở 7,2 cm phía cao và 1,4 cm phía thấp. Thấy ở preview, goc-02, goc-04. Cần kéo trụ lên tới mái theo độ dốc.",
+    "Bao cát trên tháp quá nhỏ (15 × 7 × 6 cm), hàng trên lơ lửng 3,6 cm, ở goc-03 trông như ba đĩa bầu dục nâu. Cần phóng to khoảng 3 lần và xếp chồng khít.",
+    "'Thùng mở thành boong' còn yếu: chỉ có cánh gập 1,72 × 0,51 m mỗi bên, vách thùng không mở.",
+    "can-canh không phải cận cảnh: xe nhỏ, nằm lệch góc dưới phải, nền trống nhiều.",
+    "status.json ghi thừa 8.678 tam giác so với file .blend giao (cả ba mã 004, 005, 006 lệch đúng bằng nhau). Cần đo lại sau khi sửa vành.",
+    "Khớp bánh chưa có ràng buộc trục. Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh và 12 khung tách từ turn.mp4.",
+    "Mở .blend: 75.617 tam giác, 2,96 × 6,84 × 3,70 m, đáy z = -0,0002, hệ mét. Object V1 còn đủ tên, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Mọi khớp gắn vào MAY-006_asset_root.",
+    "Đủ yêu cầu: tháp có thang, đèn rọi, ống nhòm; bạt có đường may và miếng vá; lưới lọc có cát đọng; hai cánh boong gập 90 độ, có giới hạn góc.",
+    "Đo khe giữa đầu trụ và mái tháp: 7,2 cm ở hai trụ MAY-006_tru_thap và .002; 1,4 cm ở .001 và .003.",
+    "Đo bao cát trong MAY-006_chan_thap: hàng trên hở hàng dưới 3,6 cm.",
+    "Thu 160 px, đen trắng: nhận ra ngay, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung một khung với Trâu Sắt gốc, chưa ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "35",
+  "cap_nhat": "2026-12-23"
 }

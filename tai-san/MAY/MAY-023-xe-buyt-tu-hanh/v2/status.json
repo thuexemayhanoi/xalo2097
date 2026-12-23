@@ -1,8 +1,8 @@
 {
   "ma": "MAY-023",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 68822,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -64,5 +64,34 @@
     "turn.mp4": 195.7
   },
   "ram_dinh_mib": 908.7,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-023"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-023",
+  "loi_con_lai": [
+    "Dầm gầm MAY-023_dam_chinh và .001 (z 0,77-1,04 m) chắn ngang lòng cửa, cao hơn sàn khoảng 0,3-0,56 m. Trung cảnh đọc ra như ghế, nhưng không dùng được cho cảnh người bước lên xe. Nên hạ dầm hoặc cắt đoạn ở cửa.",
+    "Kính hông bóng như gương: đèn trường quay in thành mảng trắng, ở can-canh gần nửa ô kính trước mất màu tối. Nên tăng độ nhám hoặc dời đèn.",
+    "Khi mở cửa nhìn xuyên hẳn sang bên kia vì hai bên mở cùng lúc, trong xe gần như trống.",
+    "Thân trắng rất phẳng, mặt đầu và đuôi ít chi tiết.",
+    "Còn tệp thừa MAY-023.blend1. Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh và 21 khung tách từ turn.mp4. Dựng 1 ảnh thử nhỏ ở khung 9 nhìn thẳng đầu xe.",
+    "Mở .blend: 68.822 tam giác, 2,55 × 8,77 × 3,11 m, đáy z = 0,0005, hệ mét. Object V1 còn đủ tên, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đã hết: cửa mở ra lỗ thật, bắn tia ở z 1,6 và 2,2 m đi xuyên cả hai bên, khoang rộng khoảng 0,9 m. Đóng lại hai cánh chỉ hở 5 mm, có gioăng tối che. Vỏ cách đất 0,42 m (trước là 0,88 m).",
+    "Chữ '09 · GA LÕI' chạy hết bảng rồi vòng lại sau 24 khung, bị cắt gọn ở mép bảng.",
+    "Khớp đã gắn asset_root; cửa, chữ và khớp lái có giới hạn. Không thấy lốp chạm vỏ trong 8 khung đo. Chữ cũ MAY-023_bang đã ẩn khi render.",
+    "Thu 160 px, đen trắng: nhận ra ngay, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung một khung với Trâu Sắt gốc, chưa ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "35",
+  "cap_nhat": "2026-12-23"
 }

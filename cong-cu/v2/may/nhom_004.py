@@ -142,8 +142,16 @@ def m003(D):
         while p and p.name[8:] not in TJ: p = p.parent
         return p.name[8:] if p else None
     VT = {o.name: vai_tro(o) for o in D.v1}; NH = {}
+    from mathutils.bvhtree import BVHTree
+    bpy.context.view_layer.update(); dg_ = bpy.context.evaluated_depsgraph_get(); KH_ = {}
+    for o in D.v1:   # lưới V1 ở dáng xe, gom theo khớp: chi tiết nhỏ bám theo khối gần nhất
+        n = VT.get(o.name)
+        if n and o.type == 'MESH' and not o.hide_render: V, F = KH_.setdefault(n, ([], [])); k = len(V); M = TJ[n].inverted() @ o.matrix_world; V += [M @ v.co for v in o.data.vertices]; F += [tuple(k + i for i in f.vertices) for f in o.data.polygons]
+    KH_ = {n: BVHTree.FromPolygons(V, F) for n, (V, F) in KH_.items()}
     def moi(q, W, banh_):
         P = [W @ Vector(b) for b in q.bound_box]; c = sum(P, Vector()) / 8
+        if not banh_ and max((a - c).length for a in P) < .16:
+            n = min((h[3], n) for n, t in KH_.items() for h in [t.find_nearest(c)] if h[0])[1]; NH[f'{D.ma}_{q.name[8:]}'] = n; return TJ[n]
         if banh_: n = ('khop_goi_' if c.y < 0 else 'khop_vai_') + ('L' if c.x > 0 else 'R')
         elif c.y > .12 and c.z > 1.31: n = 'khop_lung'
         elif c.y < -.68 and c.z > 1.01: n = 'khop_nguc'
@@ -172,6 +180,11 @@ def m003(D):
     # gân khung dưới sàn thùng: ở dạng robot thành tấm lưng
     TL = TJ['khop_lung']; P_ = [TL.inverted() @ (o.matrix_world @ Vector(b)) for o in D.nhom('box') if VT.get(o.name) == 'khop_lung' and not o.hide_render for b in o.bound_box]; y0, y1, zs = min(p.y for p in P_), max(p.y for p in P_), min(p.z for p in P_); L = Luoi(); w = .98
     [L.box((s * .70, (y0 + y1) / 2, zs - .030), (.11, y1 - y0 - .10, .060), .010, 1, None, 0) for s in (-1, 1)]; [L.box((0, y0 + .14 + (y1 - y0 - .28) * i / 6, zs - .028), (2 * w, .085, .052), .010, 1, None, 0) for i in range(7)]; [L.box((s * .30, y0 + .14 + (y1 - y0 - .28) * (i + .5) / 6, zs - .010), (.46, .24, .014), .008, 1, None, 1 + (i + (s > 0)) % 2) for s in (-1, 1) for i in range(6)]; [L.hexb((s * x, y0 + .14 + (y1 - y0 - .28) * i / 6, zs - .054), .018, .014, (0, 0, -1), 2, False) for s in (-1, 1) for x in (.55, .88) for i in range(7)]; L.v = [TL @ Vector(v) for v in L.v]; D.gan(D.them('gan_lung', L, B['gam'], B['cam'], B['thep'], goc=32), E['khop_lung'])
+    # xà gầm lồng: dạng robot rút ngắn cho khỏi thò xuống giữa hai chân, dạng xe dài đủ như cũ
+    for i, n in enumerate(('box.061', 'box.062')):
+        o = D.o(n); W = o.matrix_world.copy(); P = [W @ v.co for v in o.data.vertices]; tr_ = sum(sorted(P, key=lambda p: -p.z)[:max(4, len(P) // 4)], Vector()) / max(4, len(P) // 4); du_ = sum(sorted(P, key=lambda p: p.z)[:max(4, len(P) // 4)], Vector()) / max(4, len(P) // 4); d_ = du_ - tr_; ti = (tr_.z - 4.05) / -d_.z; q0 = d_.to_track_quat('Z', 'Y'); W0 = Matrix.LocRotScale(tr_, q0, None); W0I = W0.inverted()
+        o.data = o.data.copy(); o.data.transform(W.inverted() @ W0 @ Matrix.Scale(ti, 4, (0, 0, 1)) @ W0I @ W); e = bpy.data.objects.new(f'{D.ma}_khop_xa_{i}', None); D.col.objects.link(e); e.matrix_world = W0; bpy.context.view_layer.update()
+        D.tu_do(e, (lambda t, W0=W0, W0I=W0I, ti=ti: FN['khop_khung_sau'](t) @ W0 @ Matrix.Scale(1 + (1 / ti - 1) * s_(t), 4, (0, 0, 1)) @ W0I)); D.gan(o, e); print('MAY-003 xà', n, round(ti, 3), flush=True)
     # đòn ống lồng nối bánh với chân và lưng, dài ra khi bánh rời chỗ
     def don(ten, n1, a, n2, b, r=.075):
         a, b = Vector(a), Vector(b); e = bpy.data.objects.new(f'{D.ma}_khop_don_{ten}', None); D.col.objects.link(e); d0 = b - a; q0 = d0.to_track_quat('Z', 'Y'); e.matrix_world = Matrix.LocRotScale(a, q0, None); bpy.context.view_layer.update(); l0 = d0.length; L = Luoi(); L.lathe([(0, 0), (r * 1.5, 0), (r * 1.5, .10 * l0), (r, .12 * l0), (r, .55 * l0), (r * .72, .56 * l0), (r * .72, .90 * l0), (r * 1.4, .91 * l0), (r * 1.4, l0), (0, l0)], (0, 0, 0), 'Z', 14, 0); L.v = [e.matrix_world @ Vector(v) for v in L.v]; o = D.them(f'don_{ten}', L, B['thep'], goc=36); W0I = e.matrix_world.inverted()
@@ -187,3 +200,159 @@ def m003(D):
         nam = lambda t, m: m * the(t, .82, .92, .96); kg = D.xoay('ngon_' + h, (si * 2.65, -.17, 3.665), 'X', ten_('ngon_tach_tao_hinh', h), lambda t: -nam(t, 62), ct); D.xoay('dot_ngon_' + h, (si * 2.65, -.17, 3.385), 'X', [TH['dot_ngon_' + h]], lambda t: -nam(t, 84), kg); D.xoay('ngon_cai_' + h, (si * 2.36, -.26, 3.84), 'X', [TH['ngon_cai_' + h]], lambda t: -nam(t, 34), ct)
     D.xoay('co_quay', (0, -.08, 8.0), 'Z', n_('mu_dau', 'mat_ngan', 'kinh_hien_thi') + D.nhom('op_mang') + [TH['vien_mat']], lambda t: -28 * the(t, .81, .88, .93), E['mo_rong_dau'])
     return dict(goc=((-33, 6), (35, 6), (150, 10), (-90, 4)), can=((0, -.6, 6.9), .40, -20, 2), khung=84, thu=True, nguon='Cabin, thùng, gầm, bánh: lưới MAY-001 V2 của dự án; thân, đầu, tay, chân dựng mới bằng mã', note='Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.')
+
+def cabin_goc(D, dich, ten='cab', vai=lambda c: c.y < -.68 and c.z > 1.01):
+    """Nướng cụm cabin 1998 của MAY-001 V2 (cửa kính đã cắt, đèn, lưới, giá nóc) và đặt vào khung bao dich = (lo, hi) của cabin V1."""
+    f = next((nen_goc() / 'tai-san/MAY').glob('MAY-001-*')) / 'v2/MAY-001.blend'
+    with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith('MAY-001_')]
+    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_cab'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N]; D.sc.frame_set(1); bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get()
+    c = next(o for o in N if o.name[8:] == 'cabin'); P = [c.matrix_world @ v.co for v in c.evaluated_get(dg).data.vertices]; lo = Vector([min(p[i] for p in P) for i in range(3)]); hi = Vector([max(p[i] for p in P) for i in range(3)]); a, b = Vector(dich[0]), Vector(dich[1]); T = Matrix.Translation(Vector(((a.x + b.x) / 2 - (lo.x + hi.x) / 2, a.y - lo.y, a.z - lo.z))); R_ = []
+    for o in N:
+        if o.type not in ('MESH', 'CURVE', 'FONT') or o.hide_render: continue
+        Q = [o.matrix_world @ Vector(q) for q in o.bound_box]; q = sum(Q, Vector()) / 8
+        if not vai(q): continue
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), depsgraph=dg); me.transform(T @ o.matrix_world); R_.append((o.name[8:], me))
+    [bpy.data.objects.remove(q) for q in list(tam.objects)]; bpy.data.collections.remove(tam); out = []
+    for m in bpy.data.materials:
+        if m.name.startswith('MAY-001_'): m.name = D.ma + m.name[7:]
+    for n, me in R_:
+        v1 = D.o('cabin') if n == 'cabin' else None
+        if v1: me.transform(v1.matrix_world.inverted()); v1.data = me; [v1.modifiers.remove(m) for m in list(v1.modifiers)]; D.done.add(v1.name); out.append(v1); continue
+        o = bpy.data.objects.new(f'{D.ma}_{ten}_{n}', me); D.col.objects.link(o); D.new.append(o); out.append(o)
+    bpy.context.view_layer.update(); return out, T
+def nen_goc():
+    from pathlib import Path
+    return Path(__file__).resolve().parents[3]
+
+def m007(D):  # tầng đẩy quỹ đạo (đạo cụ phim hư cấu): cabin 1998 trên ba tầng vòng, đủ 40 cụm đẩy, tầng nào cũng tách rời được
+    B = vat_lieu(D); T, G, C, X, CR, KE, CA, KH, ON, DE, VA = (B[k] for k in ('thep', 'gam', 'cam', 'xam', 'crom', 'kem', 'cao', 'khe', 'ong', 'den', 'vang')); rnd = random.Random(7)
+    ngoc = D.paint((.045, .150, .150), (.12, .25, .24), ban=.6, xuoc=.7, gi=.32, tl=.5, seed=6, ten='vo_ngoc'); xam2 = D.paint((.30, .32, .33), (.42, .42, .40), ban=.58, xuoc=.7, gi=.30, tl=.5, seed=8, ten='vo_xam'); chay = D.paint((.045, .038, .034), (.12, .08, .05), ban=.7, xuoc=.4, gi=.35, rough=.6, tl=.4, seed=9, ten='loa_chay'); cach = D.paint((.42, .34, .17), (.55, .47, .28), ban=.35, xuoc=.35, gi=0, rough=.38, tl=.6, seed=11, ten='bat_cach_nhiet'); nong = D.tron('long_loa', (1, .30, .06), .6, 0, 1.6); E = {e.name[8:]: e for e in D.v1 if e.type == 'EMPTY'}; TG = [E[f'tang_san_khau_0{i}'] for i in (1, 2, 3)]; MAU = (xam2, VA, ngoc)
+    # ---- cụm đẩy: x = hướng ra ngoài, gốc ở tâm khối V1
+    def cum(k):
+        L = Luoi(); L.lathe([(.080, -.02), (.165, -.22), (.225, -.39), (.250, -.50), (.264, -.50), (.264, -.46), (.226, -.34), (.176, -.20), (.095, .02)], (0, 0, -.34), 'Z', 16, 1); L.lathe([(.0, -.10), (.105, -.10)], (0, 0, -.34), (0, 0, -1), 12, 6); [L.lathe([(r_, -.014), (r_ + .016, 0), (r_, .014)], (0, 0, -.34 + z), 'Z', 16, 2) for z, r_ in ((-.17, .160), (-.33, .222))]
+        L.lathe([(.150, -.12), (.150, 0), (.180, .01), (.180, .06), (.150, .07)], (0, 0, -.17), 'Z', 16, 3)
+        khoi(L, [(-.10, -.235, .165, -.285, .285), (.02, -.260, .205, -.310, .310), (.58, -.260, .205, -.310, .310), (.78, -.225, .130, -.255, .255)], .085, 0, .018); tam_truoc(L, [(-.21, .21), (.21, .21), (.235, .12), (.235, -.17), (.14, -.24), (-.14, -.24), (-.235, -.17), (-.235, .12)], (.215, 0, .32), .045, 0, .012, 'X'); L.box((.243, 0, .42), (.012, .24, .10), 0, 0, None, 5); [L.box((.243, 0, .16 + .055 * i), (.014, .28 - .04 * i, .022), 0, 0, None, 5) for i in range(2)]; [L.box((-.03, s * .312, .30), (.20, .016, .40), 0, 0, None, 3) for s in (-1, 1)]
+        [L.tube(smooth([(-.04 + .03 * i, s * .20, .02), (.02, s * (.29 + .02 * i), -.10), (.03, s * .24, -.22), (.03, s * .13, -.30)], 1), .022, 5, 4) for s in (-1, 1) for i in range(1)]; L.ell((-.17, .0, -.24), (.085, .11, .11), k=2, u=8, v=5); return L
+    CU = {k: cum(k) for k in range(3)}; K_ = D.nhom('khoi_son_khep'); Z_ = {}
+    for o, d in zip(K_, D.nhom('decal_den_am')):
+        c, lo, hi = D.bb(o); t = 0 if c.z < 2.6 else 1 if c.z < 5.6 else 2; a = math.atan2(c.y, c.x); M = Matrix.Rotation(a, 3, 'Z'); D.thay(o.name, Luoi().nhap(CU[t], None, M, Vector((c.x, c.y, c.z + .06))), MAU[t], chay, T, G, ON, KH, nong, goc=36); L = Luoi().box((.268, 0, -.055), (.020, .19, .050), .006, 1, None, 0); L.box((.258, 0, -.055), (.018, .23, .085), .008, 1, None, 1); D.thay(d.name, Luoi().nhap(L, None, M, Vector((c.x, c.y, c.z + .06)) - Vector((math.cos(a) * .035, math.sin(a) * .035, 0))), DE, G); Z_.setdefault(t, []).append((a, math.hypot(c.x, c.y), c.z))
+    print('MAY-007 cụm đẩy mỗi tầng', {t: len(v) for t, v in Z_.items()}, flush=True); assert sum(len(v) for v in Z_.values()) == 40
+    # ---- vòng sàn và vòng đai mỗi tầng, bồn giữa
+    for t, (o, d) in enumerate(zip(D.nhom('dia_bo_cuc'), D.nhom('dia_day_doc'))):
+        c, lo, hi = D.bb(o); r = hi.x; z0, z1 = lo.z, hi.z; rm = Z_[t][0][1]; n = len(Z_[t]); L = Luoi().lathe([(rm - .62, z0 + .05), (rm - .30, z0 + .05), (rm - .30, z0 + .12), (rm + .30, z0 + .12), (rm + .30, z0 + .05), (r - .06, z0), (r, z0 + .05), (r, z0 + .16), (r - .035, z0 + .18), (r - .035, z1 - .18), (r, z1 - .16), (r, z1 - .05), (r - .06, z1), (rm - .56, z1), (rm - .62, z1 - .06), (rm - .62, z0 + .05)], (0, 0, 0), 'Z', 72, 0)
+        for i in range(n * 2): a = math.tau * (i + .5) / (n * 2); L.nhap(Luoi().box((r - .025, 0, (z0 + z1) / 2), (.05, .06, z1 - z0 - .16), .010, 1), 1, Matrix.Rotation(a, 3, 'Z')); L.hexb(((r - .10) * math.cos(a), (r - .10) * math.sin(a), z1), .026, .022, 'Z', 1, False)
+        for i in range(n):   # sọc cảnh báo trên vành
+            a0 = Z_[t][i][0] + math.pi / n
+            for k in (-1, 0, 1): a = a0 + k * .055; L.raw([((r + .0025) * math.cos(a + q + e * .03), (r + .0025) * math.sin(a + q + e * .03), z0 + .03 + e * .11) for q, e in ((-.012, 0), (.012, 0), (.012, 1), (-.012, 1))], [(0, 1, 2, 3)], 2)
+        D.thay(o.name, L, MAU[t] if t else X, T, KE if t != 1 else KH, goc=34); c, lo, hi = D.bb(d); r2 = hi.x; L = Luoi().lathe([(rm - .56, lo.z), (r2 - .03, lo.z), (r2, lo.z + .03), (r2, hi.z - .03), (r2 - .03, hi.z), (rm - .56, hi.z), (rm - .56, lo.z)], (0, 0, 0), 'Z', 72, 0); [L.nhap(Luoi().box((r2 + .008, 0, (lo.z + hi.z) / 2), (.05, .13, hi.z - lo.z + .04), .012, 1), 1, Matrix.Rotation(Z_[t][i][0] + math.pi / n, 3, 'Z')) for i in range(n)]; [L.hexb(((r2 - .12) * math.cos(a), (r2 - .12) * math.sin(a), hi.z), .022, .020, 'Z', 1, False) for a in [math.tau * i / (n * 2) for i in range(n * 2)]]; D.thay(d.name, L, G, T, goc=34)
+        zt = {0: 3.42, 1: 6.32, 2: 7.80}[t]; rb = rm - .72; L = Luoi().lathe([(0, z0 - .02), (rb * .55, z0 + .02), (rb * .88, z0 + .20), (rb, z0 + .50), (rb, zt - .52), (rb * .88, zt - .20), (rb * .5, zt - .03), (0, zt)], (0, 0, 0), 'Z', 40, 0); [L.lathe([(rb + .002, -.05), (rb + .028, -.04), (rb + .028, .04), (rb + .002, .05)], (0, 0, z), 'Z', 40, 1) for z in np.linspace(z0 + .56, zt - .58, 3)]
+        for i in range(6): a = math.tau * (i + .5) / 6; L.tube([((rb + .05) * math.cos(a), (rb + .05) * math.sin(a), z0 + .40), ((rb + .05) * math.cos(a), (rb + .05) * math.sin(a), zt - .42)], .035, 8, 2)
+        for i in range(n): a = Z_[t][i][0]; e = Vector((math.cos(a), math.sin(a), 0)); zc = Z_[t][i][2]; L.tube(smooth([e * (rm - .24) + Vector((0, 0, zc + .55)), e * (rm - .46) + Vector((0, 0, zc + .74)), e * (rb + .10) + Vector((0, 0, zc + .70)), e * (rb - .02) + Vector((0, 0, zc + .60))], 2), .045, 8, 1 if i % 2 else 2)
+        D.gan_v1(D.them(f'bon_giua_{t + 1}', L, cach, T, ON, goc=40), TG[t]) if hasattr(D, 'gan_v1') else TH7.append((D.them(f'bon_giua_{t + 1}', L, cach, T, ON, goc=40), TG[t]))
+    for o in D.nhom('thanh_canh_canh'):   # thanh nối tầng: ống, tai khớp, vòng tách có sọc
+        c, lo, hi = D.bb(o); a = math.atan2(c.y, c.x); q = math.hypot(c.x, c.y); L = Luoi(); z0, z1 = lo.z, hi.z; l = z1 - z0; L.lathe([(0, 0), (.055, 0), (.075, .05), (.075, l - .05), (.055, l), (0, l)], (0, 0, z0), 'Z', 12, 0); [L.box((0, 0, z), (.16, .10, .13), .015, 1, None, 1) for z in (z0 + .06, z1 - .06)]; L.lathe([(.075, -.12), (.105, -.11), (.105, .11), (.075, .12)], (0, 0, z1 - .42), 'Z', 12, 2); [L.lathe([(.108, z), (.108, z + .035)], (0, 0, z1 - .42), 'Z', 12, 3) for z in (-.085, -.018, .050)]; [L.hexb((.105 * math.cos(b), .105 * math.sin(b), z1 - .42), .016, .018, (math.cos(b), math.sin(b), 0), 1, False) for b in (0, 1.571, 3.142, 4.712)]; D.thay(o.name, Luoi().nhap(L, None, Matrix.Rotation(a, 3, 'Z'), Vector((q * math.cos(a), q * math.sin(a), 0))), T, G, VA, KH, goc=36)
+    # ---- bệ đặt, khung giữ cabin, máng bên, cabin
+    o = D.o('de_dat_canh'); c, lo, hi = D.bb(o); L = Luoi(); w, d = hi.x, hi.y; khoi(L, [(0, -w, w, -d, d), (.30, -w, w, -d, d), (.40, -w + .10, w - .10, -d + .10, d - .10)], .55, 0, .03); L.lathe([(1.62, .40), (2.02, .40), (2.06, .44), (2.06, .47), (1.58, .47), (1.62, .40)], (0, 0, 0), 'Z', 48, 1); L.lathe([(0, .402), (1.60, .402)], (0, 0, 0), 'Z', 40, 4)
+    for i in range(4): a = math.pi / 4 + i * math.pi / 2; e = Matrix.Rotation(a, 3, 'Z'); q = Luoi().box((2.98, 0, .30), (.52, .46, .34), .03, 2, None, 1); q.prism([(-.16, 0), (.16, 0), (.10, .52), (-.02, .58), (-.10, .50)], .18, (3.02, 0, .44), (90, 0, 0), .02, 2); pit(q, (3.20, 0, .40), (3.05, 0, .80), .045, 1, 3); L.nhap(q, None, e, Vector((-.32 * math.cos(a), -.32 * math.sin(a), 0)))
+    for s in (-1, 1): [L.raw([(x + a, s * (d + .002), .06 + b) for a, b in ((0, 0), (.12, 0), (.22, .18), (.10, .18))], [(0, 1, 2, 3) if s < 0 else (3, 2, 1, 0)], 2) for x in [-2.2 + .30 * i for i in range(14)]]
+    D.thay(o.name, L, X, T, VA, CR, KH, goc=32)
+    o = D.o('de_khung_giu_cabin'); c, lo, hi = D.bb(o); L = Luoi(); z0, z1 = lo.z, hi.z; [L.box((x, .35, z1 - .09), (.16, 2.50, .18), .012, 1, None, 0) for x in (-1.10, 1.10)]; [L.box((0, y, z1 - .09), (3.30, .15, .17), .012, 1, None, 0) for y in (-.80, .35, 1.50)]; [dan(L, Vector((x, y, z1 - .16)), Vector((x * .72, y * .62 + .12, z0 - .02)), .13, .13, 1) for x in (-1.45, 1.45) for y in (-.70, .35, 1.40)]; [dan(L, Vector((x, y0, z1 - .16)), Vector((x * .72, y1 * .62 + .12, z0)), .075, .05, 1) for x in (-1.45, 1.45) for y0, y1 in ((-.70, .35), (.35, 1.40), (1.40, .35), (.35, -.70))]; L.lathe([(1.02, z0 - .06), (1.34, z0 - .06), (1.36, z0 - .03), (1.36, z0 + .05), (1.02, z0 + .05), (1.02, z0 - .06)], (0, 0, 0), 'Z', 48, 2); L.box((0, .35, z1 + .008), (2.9, 2.2, .020), .004, 1, None, 0); [L.hexb((x, y, z1 + .018), .022, .018, 'Z', 2, False) for x in (-1.35, -.45, .45, 1.35) for y in (-.65, .35, 1.35)]; D.thay(o.name, L, G, T, C, goc=32)
+    for o in D.nhom('be_vo_xe'): c, lo, hi = D.bb(o); L = Luoi(); khoi(L, [(lo.z, lo.x + .04, hi.x - .04, lo.y, hi.y), (lo.z + .10, lo.x, hi.x, lo.y - .02, hi.y + .02), (hi.z, lo.x + .03, hi.x - .03, lo.y + .05, hi.y - .05)], .07, 0, .015); [L.box((c.x, lo.y + (hi.y - lo.y) * (i + .5) / 6, hi.z + .004), (.30, .22, .014), .005, 1, None, 1) for i in range(6)]; [L.hexb(((hi.x if c.x > 0 else lo.x), lo.y + .2 + .42 * i, c.z), .022, .018, (1 if c.x > 0 else -1, 0, 0), 1, False) for i in range(6)]; D.thay(o.name, L, C, T, goc=32)
+    for o in D.nhom('duong_vien_rong'): o.data.materials.clear(); o.data.materials.append(ON); D.done.add(o.name)
+    cab = D.o('cabin'); _, lo, hi = D.bb(cab); CB, _ = cabin_goc(D, (lo, hi)); zc = lo.z
+    L = Luoi(); [L.lathe([(0, -.62), (.14, -.60), (.21, -.50), (.21, .50), (.14, .60), (.05, .63), (.05, .70), (0, .70)], (x, y, zc + .56), 'Z', 22, 1 if (i + j) % 2 else 0) for i, x in enumerate((-.66, -.22, .22, .66)) for j, y in enumerate((-.06, .42))]; [L.box((0, .18, zc + z), (1.86, 1.00, .07), .012, 1, None, 2) for z in (.22, .88)]; [L.box((s * .95, .18, zc + .52), (.06, 1.00, 1.24), .012, 1, None, 2) for s in (-1, 1)]; [L.tube(smooth([(x, .18, zc + 1.24), (x, .18, zc + 1.38), (x * .6, -.10, zc + 1.44), (x * .4, -.40, zc + 1.36)], 2), .028, 8, 3) for x in (-.66, -.22, .22, .66)]; L.box((0, .74, zc + .56), (1.30, .05, .62), .012, 1, None, 4); L.text('SỐ 9', .36, (0, .768, zc + .56), (90, 0, 180), 5, .006, min_=5); L.box((0, 1.12, zc + .02), (1.7, .56, .30), .03, 2, None, 4); [L.box((x, 1.41, zc + .02), (.34, .02, .18), .006, 1, None, 6) for x in (-.5, 0, .5)]; kk = D.them('khoang_binh_khi', L, xam2, cach, G, ON, C, KE, KH, goc=36)
+    L = Luoi(); [L.tube(smooth([(s * 1.30, -.50, zc - .30), (s * 1.48, -.95, zc - .10), (s * 1.30, -1.30, zc + .10), (s * 1.06, -1.40, zc + .16)], 2), .045, 9, 0) for s in (-1, 1)]; [L.box((s * 1.06, y, zc + .02), (.20, .16, .32), .02, 2, None, 1) for s in (-1, 1) for y in (-1.80, -.75)]; [L.lathe([(0, 0), (.05, 0), (.05, .02), (0, .02)], (s * 1.165, y, zc + .06), 'X', 14, 2) for s in (-1, 1) for y in (-1.80, -.75)]; L.box((0, -1.30, zc - .10), (2.0, 1.60, .10), .02, 1, None, 1); [dan(L, Vector((s * .80, -2.0, zc - .14)), Vector((s * .80, -.80, zc - .62)), .10, .10, 1) for s in (-1, 1)]; kc = D.them('ngam_cabin', L, ON, G, VA, goc=36)
+    mo = lambda t, cao: cao * nhe(t, .06, .38); DI = {TG[1]: 2.4, TG[2]: 4.8, E['can_day']: 7.2}; de_ = [o for o in (D.o('de_dat_canh'),) if o]
+    for e in [TG[0], *DI]:
+        h = DI.get(e, 0.); D.tu_do(e, (lambda t, h=h: Matrix.Translation((0, 0, mo(t, h)))))
+    for o in de_: D.gan(o, TG[0])   # bệ đứng yên cùng tầng dưới, không bay theo cabin
+    for o, e in TH7: D.gan(o, e)
+    TH7.clear(); [D.gan(o, E['can_day']) for o in [q for q in CB if q.name != cab.name] + [kk, kc]]
+    return dict(goc=((-33, 9), (35, 9), (150, 14), (-90, 3)), can=((0, -1.6, 9.0), .34, -30, 6), khung=48, thu=True, nguon='Cabin: lưới MAY-001 V2 của dự án; ba tầng vòng, 40 cụm đẩy, bồn, khung giữ dựng mới bằng mã', note='Đạo cụ phim hư cấu: chỉ có vỏ ngoài và ánh đèn, không mô tả động cơ thật. Ba tầng và cabin tách rời bằng bốn khớp trượt.')
+TH7 = []
+
+F40, DZ40 = 4.4354, -.022   # tỉ lệ đo từ V1: MAY-008 = MAY-003 (dáng robot) x F40
+def m008(D):  # dạng cuối 40 m: lấy nguyên lưới robot 9 m V2, thêm chi tiết cỡ người (thang, lan can, cửa) và mảng vá của cả đoàn xe
+    from mathutils.bvhtree import BVHTree
+    f = next((nen_goc() / 'tai-san/MAY').glob('MAY-003-*')) / 'v2/MAY-003.blend'; cu_m, cu_g = set(bpy.data.materials), set(bpy.data.node_groups)
+    with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith('MAY-003_')]
+    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_003'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N if not o.users_collection]; D.sc.frame_set(1); bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get()
+    q_ = {o.name[8:]: o for o in N}; cp = [(o.matrix_world, q_[o.name[8:]].matrix_world) for o in D.v1 if o.type == 'MESH' and o.name[8:] in q_]; f_ = sorted(a.col[0].length / b.col[0].length for a, b in cp)[len(cp) // 2]; dz_ = sorted(a.translation.z - f_ * b.translation.z for a, b in cp)[len(cp) // 2]; assert abs(f_ - F40) < .01 and abs(dz_ - DZ40) < .05, (f_, dz_); T8 = Matrix.Translation((0, 0, dz_)) @ Matrix.Scale(f_, 4); P3 = lambda *p: tuple(T8 @ Vector(p))
+    NHIP = lambda t: the(t, .04, .40, .55); X_ = 'X'; KH8 = {}
+    for h, si, k in (('L', 1, 1), ('R', -1, 0)):   # chuỗi khớp giống bản 9 m, nhịp chậm và nặng hơn
+        KH8 |= {'hang_' + h: ((si * .89, 0, 4.21), X_, None, (lambda t: -26 * NHIP(t)) if k else (lambda t: 0)), 'goi_gap_' + h: ((si * .89, .06, 2.80), X_, 'hang_' + h, (lambda t: 40 * NHIP(t)) if k else (lambda t: 0)), 'co_chan_' + h: ((si * .94, .06, .62), X_, 'goi_gap_' + h, (lambda t: -12 * NHIP(t)) if k else (lambda t: 0)), 'mui_chan_' + h: ((si * .94, -.70, .24), X_, 'co_chan_' + h, (lambda t: 9 * NHIP(t)) if k else (lambda t: 0)),
+                'vai_vung_' + h: ((si * 2.05, 0, 6.62), X_, None, (lambda t: 14 * NHIP(t)) if k else (lambda t: -30 * NHIP(t))), 'khuyu_' + h: ((si * 2.40, 0, 5.29), X_, 'vai_vung_' + h, (lambda t: -18 * NHIP(t)) if k else (lambda t: -62 * NHIP(t))), 'co_tay_' + h: ((si * 2.62, -.17, 3.98), 'Z', 'khuyu_' + h, (lambda t: 0) if k else (lambda t: -30 * NHIP(t))), 'ngon_' + h: ((si * 2.65, -.17, 3.665), X_, 'co_tay_' + h, lambda t: -46 * the(t, .30, .60, .72)), 'dot_ngon_' + h: ((si * 2.65, -.17, 3.385), X_, 'ngon_' + h, lambda t: -60 * the(t, .30, .60, .72)), 'ngon_cai_' + h: ((si * 2.36, -.26, 3.84), X_, 'co_tay_' + h, lambda t: -26 * the(t, .30, .60, .72))}
+    KH8['co_quay'] = ((0, -.08, 8.0), 'Z', None, lambda t: 24 * the(t, .10, .50, .70)); KE_ = {'khop_goi_L': 'hang_L', 'khop_goi_R': 'hang_R', 'khop_don_goi_L': 'hang_L', 'khop_don_goi_R': 'hang_R'}
+    J = {}; [J.__setitem__(n, D.xoay(n, P3(*g), tr, [], fn, J.get(ch))) for n, (g, tr, ch, fn) in KH8.items()]
+    def khop_cua(o):
+        while o:
+            n = o.name[8:]
+            if n in KE_: return KE_[n]
+            if n.startswith('khop_') and n[5:] in KH8: return n[5:]
+            o = o.parent
+    GOM, VT8, TR = {}, {}, {o.name[8:]: o for o in D.v1 if o.type != 'EMPTY'}; lech = 0
+    for q in N:
+        if q.type not in ('MESH', 'CURVE', 'FONT'): continue
+        n = q.name[8:]; W = T8 @ q.matrix_world; o = TR.get(n); j = khop_cua(q)
+        if not o and max(q.dimensions) > 12: print('MAY-008 bỏ phông', n, flush=True); continue
+        d = bpy.data.meshes.new_from_object(q.evaluated_get(dg), depsgraph=dg) if q.type == 'MESH' and q.modifiers else q.data
+        if o and o.type == q.type:
+            lech = max(lech, max(abs(o.matrix_world[a][b] - W[a][b]) for a in range(3) for b in range(4))); [o.modifiers.remove(m) for m in list(o.modifiers)]
+            o.data = d; o.hide_render = q.hide_render; D.done.add(o.name)
+        else:
+            if q.hide_render: continue
+            assert not o, n; o = bpy.data.objects.new(f'{D.ma}_{n}', d); o.matrix_world = W; D.col.objects.link(o); D.new.append(o)
+        d.name = o.name; VT8[o.name] = j
+        if o.type == 'MESH' and not o.hide_render: V, F = GOM.setdefault(j, ([], [])); k = len(V); V += [W @ v.co for v in d.vertices]; F += [tuple(k + i for i in p.vertices) for p in d.polygons]
+    print('MAY-008 lệch gốc V1', round(lech, 4), 'm', flush=True); assert lech < .05
+    [bpy.data.objects.remove(q) for q in list(tam.objects)]; bpy.data.collections.remove(tam); bpy.context.view_layer.update()
+    for n, j in VT8.items(): j and D.gan(bpy.data.objects[n], J[j])
+    for m in set(bpy.data.materials) - cu_m:   # vân sơn, xước, gỉ mịn hơn theo cỡ khổng lồ
+        m.name = m.name.replace('MAY-003_', D.ma + '_')
+        for g in (m.node_tree.nodes if m.node_tree else ()):
+            if g.type == 'GROUP' and 'Ti_le' in g.inputs: g.inputs['Ti_le'].default_value = min(10, g.inputs['Ti_le'].default_value * 2.6)
+    for g in set(bpy.data.node_groups) - cu_g: g.name = g.name.replace('MAY-003_', D.ma + '_')
+    CAY = {j: BVHTree.FromPolygons(V, F) for j, (V, F) in GOM.items()}
+    def cham(j, p, d):
+        h = CAY[j].ray_cast(Vector(p), Vector(d).normalized()); assert h[0], (j, p, d); return h[0], h[1] if h[1].dot(Vector(d)) < 0 else -h[1]
+    def khung(o, n, len_=(0, 0, 1)):   # hệ trục tại điểm chạm: x ngang, y đứng, z ra ngoài
+        n = n.normalized(); x = Vector(len_).cross(n).normalized(); y = n.cross(x); return Matrix((x, y, n)).transposed(), o
+    B = vat_lieu(D); THEP, G, C, X, CR, KE, CA, KHE, ON, DE, VA = (B[k] for k in ('thep', 'gam', 'cam', 'xam', 'crom', 'kem', 'cao', 'khe', 'ong', 'den', 'vang')); rnd = random.Random(8)
+    ngoc = D.paint((.045, .150, .150), (.12, .25, .24), ban=.6, xuoc=.7, gi=.32, tl=.5, seed=6, ten='va_ngoc'); do = D.paint((.24, .040, .030), (.34, .12, .08), ban=.6, xuoc=.7, gi=.35, tl=.5, seed=12, ten='va_do'); kem = D.paint((.52, .47, .36), (.60, .56, .46), ban=.6, xuoc=.7, gi=.25, tl=.5, seed=13, ten='va_kem'); mau = (ngoc, VA, kem, do, X)
+    CH = {}   # chi tiết gom theo khớp: 0 thép, 1 gầm, 2 vàng cảnh báo, 3 đèn, 4 khe tối, 5 ống, 6 crôm, 7 cam
+    def Lk(j): return CH.setdefault(j, Luoi())
+    def tam_va(j, p, d, w, h, m, so=None, day=.10):   # mảng vá của xe bạn: bám mặt giáp, bắt bu lông, có số hiệu
+        o, n = cham(j, p, d); M, o = khung(o, n); L = Luoi(); c = min(w, h) * .16; P = [(-w / 2 + c, -h / 2), (w / 2, -h / 2), (w / 2, h / 2 - c), (w / 2 - c, h / 2), (-w / 2, h / 2), (-w / 2, -h / 2 + c)]; L.prism(P, day, (0, 0, .02), bev=.022, k=0); [L.lathe([(.050, 0), (.046, .03), (0, .036)], (x, y, day / 2 + .02), 'Z', 8, 1) for x in (-w / 2 + .15, 0, w / 2 - .15) for y in (-h / 2 + .15, h / 2 - .15) if not (abs(x) < .01 and w < 1.3)]
+        L.box((0, 0, -.12), (w * .72, h * .72, .22), 0, 0, None, 1); so and L.text(so, h * .42, (0, 0, day / 2 + .024), (0, 0, 0), 2, .006, min_=4); q = D.them(f'mang_va_{len(VA8)}', Luoi().nhap(L, None, M, o), m, THEP, KE if m not in (kem, VA) else KHE); VA8.append(q); j and D.gan(q, J[j]); return q
+    VA8 = []
+    def thang(j, p0, p1, n, w=.55):   # thang trèo cỡ người: hai thành, bậc cách 0,34 m, vòng bảo hộ
+        L = Lk(j); p0, p1, n = Vector(p0), Vector(p1), Vector(n).normalized(); u = (p1 - p0).normalized(); x = u.cross(n).normalized(); l = (p1 - p0).length; [L.tube([p0 + x * s * w / 2, p1 + x * s * w / 2 + u * .5], .045, 5, 2) for s in (-1, 1)]; [L.tube([p0 + u * (.2 + .34 * i) - x * w / 2, p0 + u * (.2 + .34 * i) + x * w / 2], .024, 4, 2) for i in range(int((l - .2) / .34) + 1)]
+        m = max(2, int(l / 2.2)); [L.tube([p0 + u * (l * (i + .5) / m) + x * s * w / 2, p0 + u * (l * (i + .5) / m) + x * s * w / 2 - n * .40], .036, 4, 1) for i in range(m) for s in (-1, 1)]
+        if l > 5: V_ = [[p0 + u * z + x * (w * .72 * math.cos(a)) + n * (.08 + .72 * math.sin(a)) for a in np.linspace(0, math.pi, 7)] for z in np.arange(2.3, l, 1.35)]; [L.tube(v, .026, 4, 2) for v in V_]; [L.tube([v[i] for v in V_], .020, 4, 2) for i in (1, 3, 5)]
+    def cua(j, p, d):   # cửa kiểm tra 0,9 x 2,0 m có khung, tay nắm, đèn vàng, bục đứng và lan can
+        o, n = cham(j, p, d); n = Vector((n.x, n.y, 0)).normalized(); M, o = khung(o, n); L = Luoi(); L.box((0, 1.0, -.02), (1.24, 2.40, .30), .03, 1, None, 0); L.box((0, 1.0, .10), (.92, 2.02, .14), .03, 1, None, 7); L.box((0, 1.55, .175), (.44, .34, .03), .01, 1, None, 3); [L.box((-.40, 1.0 + s * .62, .18), (.10, .22, .06), .01, 1, None, 6) for s in (-1, 1)]; L.tube([(.30, .92, .17), (.30, .92, .24), (.30, 1.16, .24), (.30, 1.16, .17)], .020, 5, 6); L.box((0, 2.34, .16), (.46, .13, .16), .02, 1, None, 3); L.box((0, -.10, .55), (1.9, .09, 1.15), .02, 1, None, 1); [L.box((x, -.054, .55), (.05, .012, 1.05), 0, 0, None, 0) for x in np.linspace(-.8, .8, 7)]; [L.prism([(0, 0), (.95, 0), (0, -.75)], .07, (x, -.14, .02), (0, -90, 0), .008, 1) for x in (-.8, .8)]
+        T_ = [(-.90, -.06, .10), (-.90, -.06, 1.08), (.90, -.06, 1.08), (.90, -.06, .10)]; [L.tube([Vector(T_[i]) + Vector((0, y, 0)) for i in range(4)], .026, 4, 2) for y in (.55, 1.05)]; [L.tube([(x, -.06, z), (x, 1.05, z)], .028, 4, 2) for x, z in ((-.90, .10), (-.90, 1.08), (0, 1.08), (.90, 1.08), (.90, .10))]; Lk(j).nhap(L, None, M, o)
+    def den_(j, p, d, r=.16):   # đèn báo vàng
+        o, n = cham(j, p, d); L = Lk(j); L.lathe([(r * 1.35, -.05), (r * 1.35, .06), (r, .08), (0, .08)], o, tuple(n), 12, 1); L.ell(o + n * .12, (r, r, r), k=3, u=10, v=6)
+    for h, si in (('L', 1), ('R', -1)):
+        a = lambda *q: (si * q[0], q[1], q[2])
+        # cẳng chân: thang mặt ngoài lên đầu gối, cửa kiểm tra, mảng vá
+        jc = 'goi_gap_' + h; xs = [cham(jc, a(15, .75, z), (-si, 0, 0))[0] for z in np.linspace(3.6, 10.2, 9)]; xm = max(abs(p.x) for p in xs) + .42; thang(jc, a(xm, .75, 3.1), a(xm, .75, 10.6), (si, 0, 0)); cua(jc, a(15, -.95, 5.2), (-si, 0, 0)); tam_va(jc, a(4.75, -15, 7.6), (0, 1, 0), 1.25, 1.1, mau[0 if si > 0 else 3], '41' if si > 0 else '17'); tam_va(jc, a(2.75, -15, 6.2), (0, 1, 0), 1.0, 1.5, mau[1 if si > 0 else 2]); [den_(jc, a(15, y, 10.0), (-si, 0, 0)) for y in (-.6, 1.9)]
+        jd = 'hang_' + h; tam_va(jd, a(5.3, -15, 17.9), (0, 1, 0), 1.6, 1.2, mau[2 if si > 0 else 0], '26' if si > 0 else '08'); tam_va(jd, a(15, .3, 16.6), (-si, 0, 0), 2.0, 2.2, mau[3 if si > 0 else 1], '9'); den_(jd, a(15, 1.4, 18.6), (-si, 0, 0))
+        jk = 'khuyu_' + h; tam_va(jk, a(11.4, -15, 22.0), (0, 1, 0), 1.7, 1.1, mau[1 if si > 0 else 0], '33' if si > 0 else '52'); tam_va(jk, a(18, -.6, 20.0), (-si, 0, 0), 1.4, 1.9, mau[4 if si > 0 else 2]); den_(jk, a(18, .4, 23.0), (-si, 0, 0)); jt = 'vai_vung_' + h; tam_va(jt, a(18, .1, 25.3), (-si, 0, 0), 1.5, 1.1, mau[0 if si > 0 else 3], '09')
+        jb = 'co_chan_' + h; [den_(jb, a(x, 15, 1.2), (0, -1, 0), .13) for x in (3.0, 5.2)]
+        # vai: sàn đi bộ và lan can bám theo lưng giáp vai
+        L = Lk(None); Q = [cham(None, a(x, y, 45), (0, 0, -1))[0] for y in (-1.6, .9) for x in np.linspace(6.7, 10.2, 8)]; A_, B_ = Q[:8], Q[8:]
+        for i in range(7): z_ = Vector((0, 0, .10)); L.raw([A_[i] + z_, A_[i + 1] + z_, B_[i + 1] + z_, B_[i] + z_, A_[i] + z_ * 2.2, A_[i + 1] + z_ * 2.2, B_[i + 1] + z_ * 2.2, B_[i] + z_ * 2.2], [(3, 2, 1, 0), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)], 1)
+        for R_ in (A_, B_): [L.tube([p + Vector((0, 0, .1)), p + Vector((0, 0, 1.30))], .038, 4, 2) for p in R_]; [L.tube([p + Vector((0, 0, z)) for p in R_], .030, 4, 2) for z in (.72, 1.30)]
+        L.tube([A_[-1] + Vector((0, 0, 1.30)), B_[-1] + Vector((0, 0, 1.30))], .030, 4, 2); den_(None, a(10.6, -.3, 45), (0, 0, -1), .22)
+        # ống xả đứng sau vai, miệng cháy đen, có chụp
+        x = 5.55; L.lathe([(0, 26.6), (.62, 26.6), (.62, 34.6), (.70, 34.7), (.70, 35.2), (.52, 35.3), (.52, 37.1), (.58, 37.2), (.46, 37.2), (.42, 35.4), (0, 35.3)], a(x, 5.35, 0), 'Z', 20, 0); [L.lathe([(.62, z), (.72, z + .05), (.72, z + .30), (.62, z + .35)], a(x, 5.35, 0), 'Z', 20, 1) for z in (27.4, 30.2, 33.0)]; [L.tube([a(x - .1, 5.0, z), a(x - .75, 4.2, z - .15)], .13, 7, 1) for z in (27.6, 30.4, 33.2)]; [L.box(a(x + .60, 5.35, 28.6 + .42 * i), (.06, .55, .16), .01, 1, None, 4) for i in range(9)]
+        for y in (1.55, 2.35): L.tube(smooth([a(6.4, y, 29.0), a(6.0, y + .5, 26.8), a(5.0, y + .4, 24.6), a(4.4, y - .3, 22.8)], 2), .19, 8, 5)
+    # lưng: thang giữa có vòng bảo hộ, cửa kiểm tra, biển số hiệu
+    yb = max(cham(None, (0.0, 25, z), (0, -1, 0))[0].y for z in np.linspace(19.5, 34.0, 14)); thang(None, (0, yb + .42, 17.8), (0, yb + .42, 35.2), (0, 1, 0), .62)
+    n_ = lambda *q: [o for o in (D.o(x) for x in q) if o]
+    for j, L in CH.items(): q = D.them('chi_tiet_' + (j or 'than'), L, THEP, G, VA, DE, KHE, ON, CR, C, goc=36); j and D.gan(q, J[j])
+    mi = [o for o in D.v1 if 'mieng_son_phim' in o.name]
+    for o in mi: c, lo, hi = D.bb(o); s_ = 1 if c.x > 0 else -1; hit, n = cham(None, (c.x, -40, c.z), (0, 1, 0)); M, p = khung(hit, n); L = Luoi().nhap(Luoi().box((0, 0, 0), (.56, .46, .05), .02, 1), 0, M @ Matrix.Rotation(.26 * s_, 3, 'Z'), p); D.thay(o.name, L, VA)
+    return dict(goc=((-33, 5), (35, 5), (150, 9), (-90, 3)), can=((0, -2.6, 29.8), .36, -20, 0), khung=72, thu=True, nguon='Lưới MAY-003 V2 của dự án phóng đúng tỉ lệ V1 (4,4354 lần), thêm chi tiết cỡ người và mảng vá dựng bằng mã', note='Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng.')

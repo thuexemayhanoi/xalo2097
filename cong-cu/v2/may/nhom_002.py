@@ -13,16 +13,17 @@ def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0, dat=None, moi=None):
     dat(object V1) → ma trận từ chỗ của nó trên xe tới chỗ hiện tại (robot); moi(chi tiết V2, là bánh nào) → ma trận tương ứng."""
     f = next((ROOT / 'tai-san/MAY').glob('MAY-001-*')) / 'v2/MAY-001.blend'; cu = set(bpy.data.objects)
     with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith('MAY-001_')]
-    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_goc'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N]; D.sc.frame_set(1); bpy.context.view_layer.update(); T = {o.name[8:]: o for o in N}; dai = lambda o: [o.matrix_world @ Vector(c) for c in o.bound_box]; con = []; TD = (lambda o: dat(o)) if dat else (lambda o: Matrix())
+    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_goc'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N]; D.sc.frame_set(1); bpy.context.view_layer.update(); T = {o.name[8:]: o for o in N}; dai = lambda o: [o.matrix_world @ v.co for v in o.data.vertices] if o.type == 'MESH' and o.data.vertices else [o.matrix_world @ Vector(c) for c in o.bound_box]; con = []; dg_g = bpy.context.evaluated_depsgraph_get(); TD = (lambda o: dat(o)) if dat else (lambda o: Matrix())
     def khac(o, q): I_ = TD(o).inverted(); A, B = [I_ @ p for p in dai(o)], [p + Vector((0, 0, dz if dat else 0)) for p in dai(q)]; return max((min(p[i] for p in A) - min(p[i] for p in B)).__abs__() + (max(p[i] for p in A) - max(p[i] for p in B)).__abs__() for i in range(3))
     for o in D.v1:
         if o.type == 'EMPTY': continue
         q = T.get(o.name[8:]); v = q is not None and q.type == o.type and khac(o, q) < .12 and o.name[8:] not in bo_qua
         if not v: con.append(o.name[8:]); continue
-        d = q.data; M = o.matrix_world.inverted() @ TD(o) @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
+        nuong = q.type == 'MESH' and len(q.modifiers) > 0   # lấy hình đã tính xong của MAY-001: giảm lưới chạy lại trên xe khác sẽ méo mâm, chóa đèn
+        d = bpy.data.meshes.new_from_object(q.evaluated_get(dg_g), depsgraph=dg_g) if nuong else q.data; M = o.matrix_world.inverted() @ TD(o) @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
         if any(abs(M[i][j] - (i == j)) > 1e-5 for i in range(4) for j in range(4)): d = d.copy(); d.transform(M)
         o.data = d; d.name = o.name; [o.modifiers.remove(m) for m in list(o.modifiers)]; o.hide_render = q.hide_render
-        for m in q.modifiers:
+        for m in (() if nuong else q.modifiers):
             m2 = o.modifiers.new(m.name, m.type)
             for p in m.bl_rna.properties:
                 if not p.is_readonly and p.identifier not in ('name', 'type'):

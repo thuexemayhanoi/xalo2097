@@ -1,8 +1,8 @@
 {
   "ma": "MAY-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 61620,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -55,5 +55,34 @@
     "turn.mp4": 176.6
   },
   "ram_dinh_mib": 885.8,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021",
+  "loi_con_lai": [
+    "Lỗi chính, hai gương bay: MAY-021_guong_cam_bien và .001, đầu tay gương dừng ở (±0,79; -0,72; 1,13), cách kính 4 cm. Ở can-canh thấy rõ cả hai bên tay gương cụt giữa không khí; preview cũng thấy bên trái ảnh. Sửa: kéo dài tay gương ít nhất 5 cm vào trong, cho ngập vào thân.",
+    "Góc dưới cản trước bên +X lộ mặt trong của vỏ MAY-021_bas_vo quanh (0,79; -1,98; 0,38), ra một mảnh xanh đen nhọn ở can-canh. Nên bịt đáy cản.",
+    "Hai gân trắng trên ca-pô nhô lên quá mép kính thành hai đầu nhọn (can-canh). Nên dừng trước mép kính.",
+    "Kính đục hoàn toàn, không có nội thất: 'không vô lăng' chỉ đúng vì không nhìn được vào trong.",
+    "Còn tệp thừa MAY-021.blend1. Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh và 12 khung tách từ turn.mp4.",
+    "Mở .blend: 61.620 tam giác, 1,94 × 4,49 × 1,57 m, đáy z = 0,0005, hệ mét. Object V1 còn đủ tên, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đã hết: kính trước cong đều, dốc 27-30 độ, thoải dần còn 23 ở sát mui, không còn hai múi. Mép kính áp ca-pô 0-1,8 mm (trước là 17-36 mm). Khớp và treo bánh đã gắn asset_root; khớp lái có giới hạn góc. Khối Mesh_3 không còn cắt lốp.",
+    "Va chạm lốp và vỏ theo 8 khung: chỉ khung 7 có 5 cặp mặt chạm nhẹ, nhìn không thấy.",
+    "Đo gương: chân hai gương cách thân xe gần nhất 4,0 cm, không điểm nào chạm.",
+    "Thu 160 px, đen trắng: nhận ra ngay, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung một khung với Trâu Sắt gốc, chưa ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "35",
+  "cap_nhat": "2026-12-23"
 }
