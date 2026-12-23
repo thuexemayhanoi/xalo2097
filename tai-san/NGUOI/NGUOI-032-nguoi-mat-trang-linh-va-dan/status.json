@@ -1,0 +1,52 @@
+{
+  "ma": "NGUOI-032",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Bốn dáng và rig riêng khác nhau từ nền MPFB2 / MakeHuman CC0, phục trang mỏ và mũ kính nguyên bản. Chia sẻ các texture giống nhau theo byte.",
+  "giay_phep": "Nền và trang phục MPFB2/MakeHuman CC0; phụ kiện và chỉnh dáng nguyên bản thuộc dự án.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, vật liệu có đóng gói, xương ngón tay và chuyển pose ở khung 1/14/32. Bốn người khác dáng và rig riêng, hai nam hai nữ với lớp mũ kính; một ảnh chung.",
+  "loi_con_lai": [
+    "Nhân vật hư cấu V1; biểu cảm, cận mặt và chuyển động phim sẽ duyệt ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.92,
+    "ram_dinh_mib": 963.1,
+    "blender": "4.3.2",
+    "so_bien_the": 4,
+    "kenh_morph_baked": [
+      "NGUOI-032_v4_Nguoi Mat Trang bon",
+      "NGUOI-032_v3_Nguoi Mat Trang ba"
+    ],
+    "bytes_blend": 9554318,
+    "code": "NGUOI-032",
+    "forms": [
+      {
+        "rig": "NGUOI-032_v1_rig",
+        "day_m": 0.0,
+        "cao_m": 1.842,
+        "so_xuong": 163
+      },
+      {
+        "rig": "NGUOI-032_v2_rig.001",
+        "day_m": 0.0,
+        "cao_m": 1.854,
+        "so_xuong": 163
+      },
+      {
+        "rig": "NGUOI-032_v3_rig.002",
+        "day_m": 0.0,
+        "cao_m": 1.763,
+        "so_xuong": 163
+      },
+      {
+        "rig": "NGUOI-032_v4_rig.003",
+        "day_m": 0.0,
+        "cao_m": 1.789,
+        "so_xuong": 163
+      }
+    ],
+    "fingers": "verified"
+  }
+}

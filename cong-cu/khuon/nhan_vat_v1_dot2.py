@@ -7,6 +7,8 @@ from mathutils.bvhtree import BVHTree
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'nguon-co-san/nguoi-va-giong'))
 import mpfblib as mpfb
 CFG={
+ 4:('Linh phi hanh gia',0.,.532,.447,.61,'short04','female_casualsuit01','middleage_asian_female',1.694,(.343,.363,.346)),
+ 32:('Nguoi Mat Trang',1.,.52,.415,.65,'short02','male_worksuit01','middleage_asian_male',1.842,(.323,.317,.264)),
  9:('Ky su ngu dong',1.,.548,.53,.58,'short01','male_casualsuit03','middleage_asian_male',1.735,(.248,.304,.300)),
  10:('Cha cua Khai',1.,.462,.56,.58,'short04','male_worksuit01','middleage_asian_male',1.772,(.258,.191,.136)),
  19:('Tho lan gia',1.,.78,.65,.54,'short03','male_worksuit01','old_asian_male',1.761,(.162,.166,.117)),
@@ -38,6 +40,13 @@ CFG={
 def one(code,out):
  t=time.monotonic();out=Path(out);out.mkdir(parents=True,exist_ok=True);k=int(code[-3:]);rng=random.Random(2097000+k)
  name,gender,age,weight,height,hair,cloth,skin,mh,shade=CFG[k]
+ if k==32:
+  va=int(os.environ.get('XALO_NV32_VARIANT','0'));assert 0<=va<=3
+  name,gender,age,weight,height,hair,cloth,skin,mh,shade=[
+   CFG[k],('Nguoi Mat Trang hai',1.,.71,.54,.64,'short03','male_worksuit01','old_asian_male',1.854,(.182,.294,.288)),
+   ('Nguoi Mat Trang ba',0.,.43,.43,.66,'short04','female_casualsuit01','middleage_asian_female',1.763,(.339,.291,.223)),
+   ('Nguoi Mat Trang bon',0.,.58,.50,.64,'short01','female_casualsuit01','middleage_asian_female',1.789,(.247,.287,.338))
+  ][va]
  bpy.ops.wm.read_factory_settings(use_empty=True);mpfb.enable()
  sc=bpy.context.scene;sc.unit_settings.system='METRIC'
  human=mpfb.make_person(code+'_'+name,gender=gender,age=age,asian=.92,weight=weight,height=height,muscle=.48,hair=(hair,),clothes=(cloth,'shoes04'),skin=(skin,),rig='default')
@@ -460,6 +469,69 @@ def one(code,out):
     part=bpy.data.collections.new(code+'_bien_the_'+str(j+1));actor.children.link(part)
     for ob in set(actor.objects)-obset:actor.objects.unlink(ob);part.objects.link(ob)
     part.hide_render=(j!=0);part.hide_viewport=(j!=0)
+ if k in (4,32):
+  torso=bone('spine02',True);waist=bone('spine01',True)
+  mask=mat('vo_mu_van_ho',(.421,.481,.493),.72,.33,True)
+  visor=mat('kinh_mat_mo',(.105,.226,.275),.20,.16)
+  P=visor.node_tree.nodes['Principled BSDF']
+  P.inputs['Transmission Weight'].default_value=(.31 if k==32 else .67)
+  patch=mat('mau_vai_doi_mo',tuple(min(.9,.25+x*.70) for x in shade),.76,0,True)
+  chin_c=(h.x,h.y-.031,eye.z-.073)
+  if k==4:
+   # Open raised visor keeps both eyes and hairstyle readable.
+   orb('bui_toc_buoc_thap',(h.x,h.y+.108,h.z+.04),(.055,.077,.094),black,'head')
+   orb('day_buoc_toc',(h.x,h.y+.082,h.z+.088),(.059,.020,.020),metal,'head')
+   side=mat('nhua_mu_cu',(.34,.31,.27),.72,.25,True)
+   orb('mu_tren_doc',(h.x,h.y-.023,top.z-.011),(.123,.154,.048),mask,'head')
+   for sx in [-1,1]:orb('chot_kinh_treo',(h.x+sx*.103,h.y-.024,eye.z+.013),(.025,.04,.047),side,'head')
+   rotate('spine02',(1,0,0),-4)
+   rotate('head',(0,1,0),-3)
+  else:
+   for sx in [-1,1]:
+    orb('vien_kinh_mo',(h.x+sx*.052,h.y-.091,eye.z),(.072,.036,.054),mask,'head')
+    orb('mat_kinh_mo',(h.x+sx*.052,h.y-.116,eye.z+.009),(.059,.018,.037),visor,'head')
+   orb('vanh_mu_mo',(h.x,h.y+.023,top.z-.025),(.119,.123,.072),mask,'head')
+   box('mieng_canh_mu',chin_c,(.138,.047,.048),mask,.021,'head')
+  co=next(o for o in rig.children_recursive if cloth in o.name.lower())
+  dg=bpy.context.evaluated_depsgraph_get();ev=co.evaluated_get(dg);me=ev.to_mesh()
+  BV=BVHTree.FromPolygons([ev.matrix_world@v.co for v in me.vertices],[f.vertices[:] for f in me.polygons]);ev.to_mesh_clear()
+  def front(x,z,add=0):
+   hit,*_=BV.ray_cast(Vector((x,-.90,z)),Vector((0,1,0)),1.7)
+   return (hit.y if hit is not None else -.13)+add
+  waistcoat=mat('mang_ao_bay_da_dung',(.214,.269,.281) if k==4 else tuple(min(.9,c*.72+.041) for c in shade),.81,0,True)
+  panel=mat('nep_vai_phong',(.45,.222,.122) if k==4 else (.38,.318,.228),.79,0,True)
+  for j in range(3):
+   z=torso.z+.073-.073*j
+   x=.126 if j==1 else .142
+   for side in (-1,1):
+    box('phoi_vai_mem',(x*side,front(x*side,z,-.006),z),(.078+(j%2)*.022,.017,.069),waistcoat,.014,'spine02',rot=(0,side*(.106+.058*j),0))
+  for z in (waist.z-.268,waist.z-.228):
+   line('lung_nep_vai',[[(x,front(x,z,-.009),z) for x in [-.166,-.11,0,.11,.166]]],.009,waistcoat,'spine01')
+  if k==4:
+   for x in (-.121,.121):
+    box('day_ao_bay_xuoc',(x,front(x,torso.z-.022,-.022),torso.z-.022),(.046,.028,.221),panel,.013,'spine02')
+   orb('mang_mu_treo_sau',(h.x,h.y+.055,top.z-.011),(.108,.112,.043),waistcoat,'head')
+   # Folded cloth around collar; keep face readable in a first-pass frontal preview.
+   line('co_ao_bay_xam',[[(.132*sin(j*pi/12),-.114*cos(j*pi/12),torso.z+.141+.012*sin(j*pi/12)) for j in range(25)]],.011,waistcoat,'spine02')
+  else:
+   for si,sg in (('L',1),('R',-1)):
+    pt=bone('upperarm01.'+si);z=pt.z-.102
+    box('mau_vai_mo_rieng',(pt.x+.022*sg,pt.y-.061,z),(.075,.016,.14 if va in (0,2) else .088),panel if sg>0 else waistcoat,.015,'upperarm01.'+si,rot=(0,.16*sg,0))
+   if va in (1,3):
+    line('nep_tren_nguc',[[(x,front(x,torso.z-.105,-.012),torso.z-.105+.032*sin(10*x)) for x in (-.128,-.078,0,.08,.129)]],.011,panel,'spine02')
+  jmax=4 if k==4 else 6
+  for j in range(jmax):
+   x=(-1 if j%2 else 1)*(.092+j*.006);z=torso.z+.11-j*.065
+   w=.061+.012*sin(j*1.1)
+   box('vai_va_ngoai',(x,front(x,z,-.009),z),(w,.022,.063),patch if j%3==0 else seam,.012,'spine02',rot=(0,.31*cos(j),0))
+  pts=[]
+  for j in range(15):
+   z=waist.z-.19+(torso.z-waist.z+.30)*j/14
+   pts.append((0,front(0,z,-.007),z))
+  lockline=line('duong_khoa_ao_ngoai',[pts],.0045,sm,'spine02')
+  for j in range(3):
+   z=torso.z+.097-.065*j
+   box('kep_ao_tho_rieng',(0,front(0,z,-.017),z),(.053,.012,.022),metal,.0055,'spine02')
  if k in (8,14,15,16,23,24,29):
   chest=bone('spine02',True)
   coat=next(o for o in rig.children_recursive if cloth in o.name.lower())
@@ -601,9 +673,9 @@ else:i.convert('RGB').save(p,format='JPEG',quality=88,optimize=True)
  sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=36;sc.cycles.use_denoising=False;sc.render.threads_mode='FIXED';sc.render.threads=3
  sc.render.resolution_x=640;sc.render.resolution_y=360;sc.render.resolution_percentage=100
  sc.render.image_settings.file_format='PNG';sc.render.filepath='//preview.png'
- bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True)
+ bpy.context.preferences.filepaths.save_version=0;bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True) if not (k==32 and os.getenv('XALO_NV32_COMBINE')) else None
  oidn=os.getenv('XALO_OIDN_CPU');denoise='Không bật trong build Blender'
- if oidn and Path(oidn).is_file():
+ if oidn and Path(oidn).is_file() and (out/'preview.png').is_file():
   cmd=r"""from pathlib import Path
 from PIL import Image
 import sys,subprocess,numpy as np

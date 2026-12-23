@@ -384,3 +384,6 @@
 
 - Đợt 7/7 · V1 · lô 107: CANH-036, CANH-037, CANH-038, CANH-039, CANH-040, CANH-041, CANH-042 QA 40; 648/698 Đạt, 19 lỗi, 50 chưa Đạt.
 - Kế tiếp NGUOI-004 và NGUOI-032 đợt 7. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 108: NGUOI-004, NGUOI-032 QA 40; 650/698 Đạt, 19 lỗi, 48 chưa Đạt.
+- Kế tiếp nhóm DAOCU đợt 7 theo thứ tự Excel. Chưa viết kịch bản khi chưa đủ 698.

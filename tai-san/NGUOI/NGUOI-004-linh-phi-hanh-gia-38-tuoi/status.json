@@ -1,0 +1,30 @@
+{
+  "ma": "NGUOI-004",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nền và trang phục CC0 MPFB2 / MakeHuman (tương đương công cụ nền dùng cho Khải); thiết kế, phụ kiện, vật liệu và chỉnh pose nguyên bản của Xá Lộ 2097.",
+  "giay_phep": "Nền và trang phục MPFB2/MakeHuman CC0; phụ kiện và chỉnh dáng nguyên bản thuộc dự án.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, vật liệu có đóng gói, xương ngón tay và chuyển pose ở khung 1/14/32. Linh với tóc buộc, mũ mở và quần áo cũ có mảng vá, mặt còn đọc được.",
+  "loi_con_lai": [
+    "Nhân vật hư cấu V1; biểu cảm, cận mặt và chuyển động phim sẽ duyệt ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 13.57,
+    "ram_dinh_mib": 430.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": 1.694,
+    "preview_denoise": "Không bật trong build Blender",
+    "code": "NGUOI-004",
+    "forms": [
+      {
+        "rig": "NGUOI-004_rig",
+        "day_m": 0.0,
+        "cao_m": 1.6786,
+        "so_xuong": 163
+      }
+    ],
+    "fingers": "verified"
+  }
+}

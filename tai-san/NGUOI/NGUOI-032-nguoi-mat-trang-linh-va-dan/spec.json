@@ -1,0 +1,105 @@
+{
+  "ma": "NGUOI-032",
+  "cap": "V1",
+  "seed": 2097032,
+  "truc_truoc": "-Y",
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "bien_the": [
+    {
+      "ma": "NGUOI-032",
+      "nhan_vat": "Nguoi Mat Trang",
+      "cap": "V1",
+      "seed": 2097032,
+      "chieu_cao_m": 1.842,
+      "nguon_co_the": "MPFB2 MakeHuman CC0",
+      "tai_san_nen": [
+        "short02",
+        "male_worksuit01",
+        "middleage_asian_male",
+        "shoes04"
+      ],
+      "truc_truoc": "-Y",
+      "rig": "NGUOI-032_rig",
+      "so_xuong": 163,
+      "khung_kiem_rig": [
+        1,
+        14,
+        32
+      ],
+      "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+    },
+    {
+      "ma": "NGUOI-032",
+      "nhan_vat": "Nguoi Mat Trang hai",
+      "cap": "V1",
+      "seed": 2097032,
+      "chieu_cao_m": 1.854,
+      "nguon_co_the": "MPFB2 MakeHuman CC0",
+      "tai_san_nen": [
+        "short03",
+        "male_worksuit01",
+        "old_asian_male",
+        "shoes04"
+      ],
+      "truc_truoc": "-Y",
+      "rig": "NGUOI-032_rig",
+      "so_xuong": 163,
+      "khung_kiem_rig": [
+        1,
+        14,
+        32
+      ],
+      "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+    },
+    {
+      "ma": "NGUOI-032",
+      "nhan_vat": "Nguoi Mat Trang ba",
+      "cap": "V1",
+      "seed": 2097032,
+      "chieu_cao_m": 1.763,
+      "nguon_co_the": "MPFB2 MakeHuman CC0",
+      "tai_san_nen": [
+        "short04",
+        "female_casualsuit01",
+        "middleage_asian_female",
+        "shoes04"
+      ],
+      "truc_truoc": "-Y",
+      "rig": "NGUOI-032_rig",
+      "so_xuong": 163,
+      "khung_kiem_rig": [
+        1,
+        14,
+        32
+      ],
+      "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+    },
+    {
+      "ma": "NGUOI-032",
+      "nhan_vat": "Nguoi Mat Trang bon",
+      "cap": "V1",
+      "seed": 2097032,
+      "chieu_cao_m": 1.789,
+      "nguon_co_the": "MPFB2 MakeHuman CC0",
+      "tai_san_nen": [
+        "short01",
+        "female_casualsuit01",
+        "middleage_asian_female",
+        "shoes04"
+      ],
+      "truc_truoc": "-Y",
+      "rig": "NGUOI-032_rig",
+      "so_xuong": 163,
+      "khung_kiem_rig": [
+        1,
+        14,
+        32
+      ],
+      "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+    }
+  ]
+}

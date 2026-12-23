@@ -1,0 +1,23 @@
+{
+  "ma": "NGUOI-004",
+  "nhan_vat": "Linh phi hanh gia",
+  "cap": "V1",
+  "seed": 2097004,
+  "chieu_cao_m": 1.694,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short04",
+    "female_casualsuit01",
+    "middleage_asian_female",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-004_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}
