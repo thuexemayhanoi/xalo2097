@@ -207,6 +207,197 @@ def build(code,where):
   for x in (4.0,5.0):cylinder('banh_mau',(x,-.4,.28),.265,.17,black,stage,'X')
   shade_anim(aqua,[(1,2.7),(44,4.65),(86,3.3),(120,2.7)])
   sc_target=(0,.05,1.55);pos=(0,-18,10.3);span=14.7;prev=44
+ elif k in (8,9,10,12,13,14,19,22,23,25):
+  sc_target=(0,.02,1.30);pos=(5.1,-8.5,4.7);span=5.85;prev=39
+  warm=mat('ho_phach_gia',(.74,.206,.026),.51,.11,1.9)
+  hot=mat('vang_cam_tao_hinh',(.91,.42,.103),.54,.10,2.05)
+  cyan=mat('anh_lanh_gia',(.08,.39,.69),.42,.18,1.1)
+  pale=mat('trang_tan_sang',(.57,.68,.746),.73,.02,.32)
+  def child(n,h=False):
+   b=coll(n);s.collection.children.unlink(b);effects.children.link(b);b.hide_render=h;b.hide_viewport=h;return b
+  def strip(n,verts,faces,ma,x=None):
+   if x is None:x=extra
+   me=bpy.data.meshes.new(code+'_'+n);me.from_pydata(verts,[],faces);me.update();me.materials.append(ma)
+   for f in me.polygons:f.use_smooth=True
+   o=bpy.data.objects.new(me.name,me);x.objects.link(o);return o
+  def phrase(n,txt,p,size,ma,x=None):
+   if x is None:x=extra
+   q=bpy.data.curves.new(code+'_'+n,'FONT');q.body=txt;q.size=size;q.align_x='CENTER';q.align_y='CENTER';q.resolution_u=4;q.materials.append(ma)
+   o=bpy.data.objects.new(q.name,q);x.objects.link(o);o.location=p;o.rotation_euler.x=pi/2;return o
+  def ghost(n,color,mixlevel,em):
+   h=mat(n,color,.52,0,em);N=h.node_tree.nodes;L=h.node_tree.links;a=N['Principled BSDF'];c=N['Material Output']
+   tr=N.new('ShaderNodeBsdfTransparent');m=N.new('ShaderNodeMixShader');m.inputs[0].default_value=mixlevel
+   L.new(tr.outputs[0],m.inputs[1]);L.new(a.outputs[0],m.inputs[2]);L.new(m.outputs[0],c.inputs['Surface'])
+   return h
+  if k in (8,9):
+   # Artistic smoke/flash choreography only. No fire, combustion, fuel or blast physics.
+   if k==8:
+    for i in range(6):block('be_mat_mau',((i-2.5)*.51,.28,.19),(.217,.43,.19),steel,stage)
+   def colored_flame(n,low,high,energy):
+    a=mat(n,low,.49,.0,energy)
+    N=a.node_tree.nodes;L=a.node_tree.links;bs=N['Principled BSDF']; co=N.new('ShaderNodeTexCoord');sep=N.new('ShaderNodeSeparateXYZ');L.new(co.outputs['Generated'],sep.inputs[0])
+    ramp=N.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.20;ramp.color_ramp.elements[0].color=(*low,1)
+    ramp.color_ramp.elements[1].position=.91;ramp.color_ramp.elements[1].color=(.16,.017,.008,1)
+    m0=ramp.color_ramp.elements.new(.53);m0.color=(*high,1);L.new(sep.outputs[2],ramp.inputs[0]);L.new(ramp.outputs[0],bs.inputs['Base Color']);L.new(ramp.outputs[0],bs.inputs['Emission Color'])
+    return a
+   red0=colored_flame('sac_cam_trong_phim',(.83,.29,.041),(.92,.408,.097),1.57)
+   hot0=colored_flame('vang_phan_quang',(.91,.54,.111),(.99,.621,.227),1.87)
+   options=[('dam_chay_hinh_anh',1.0,False)] if k==8 else [('co_nho',.64,True),('co_vua',1.,False),('co_lon',1.49,True)]
+   for nm,scv,hide in options:
+    extra=child(nm,hide); smoke=fog(nm+'_dam_mau',(.28,.238,.20),2.3 if k==8 else 2.95,4.5)
+    for j in range(10 if k==8 else 8):
+     a=j*1.78;x=.98*sin(a);y=.57*cos(a);z=.40+.046*j
+     o=ball('chop_lua_ao',(0,0,0),(1,1,1),hot0 if j%3==0 else red0,steps=16)
+     for v in o.data.vertices:
+      p=v.co.z;v.co.x=v.co.x*(.97-.67*max(0,p))+.56*max(0,p)**1.6*((j%3)-1);v.co.y*=.94-.40*max(0,p);v.co.z+=.27*max(0,p)**2
+     for f,L in [(1,.10),(13,.18),(24,1.2),(41,.77),(62,.98),(82,.51),(105,.57),(120,.46)]:
+      if k==9:L*=max(.014,1-abs(f-25)/38)
+      rr=(.23+.16*abs(sin(a+f*.038)))*scv;L*=.60+.51*sin(a+f*.045)**2
+      if k==8:keys(o,f,(x*scv*(.94+.05*sin(f*.061)),y*scv,scv*(z+.29+.55*L)),(rr*max(.04,L),rr*max(.04,L),.81*L*scv),(0,.23*sin(a+f*.044),0))
+      else:keys(o,f,(x*scv*(.38+f*.008),y*scv*(.62+f*.006),scv*(.45+.61*L+.29*sin(a))),(rr*L*1.85,rr*L*1.74,.46*L*scv),(.21*sin(a),.54*cos(a),0))
+    if k==9:
+     for jj in range(18):
+      aa=jj*2.399;az=.13+.59*sin(jj*1.41)
+      st=ball('hat_sang_do_hoa',(0,0,0),(1,1,1),hot0,steps=8)
+      for FF,rad,sz in [(1,.03,.001),(17,.28,.006),(25,.71,.051),(37,1.39,.045),(62,1.76,.010),(93,1.78,.001),(120,1.78,.001)]:
+       keys(st,FF,(scv*rad*cos(aa),scv*rad*sin(aa),.59+scv*max(-.46,az*rad)),(.12*sz/.05,.042*sz/.05,.029*sz/.05),(0,0,aa))
+
+    for j in range(10):
+     o=block('khoi_ao_mang',(0,0,0),(1,1,1),smoke)
+     for f in (1,16,28,43,58,83,103,120):
+      a=(f+8*j)/120 if k==8 else (f-10+j*4)/120;a=max(0,a)
+      w=max(.01,scv*(.12+.64*a)*max(.09,1-.61*a));z=scv*(.58+2.82*a)
+      keys(o,f,(.53*sin(j)*scv+.36*a, .28*cos(j)*scv,z),(w,w*.85,w*.69))
+   pos=(6,-8,4.8);sc_target=(0,0,1.60 if k==8 else 1.31);span=6.65 if k==8 else 5.55;prev=31 if k==9 else 48
+  elif k==10:
+   mist=ghost('mat_khong_khi_mo',(.35,.64,.74),.190,.94)
+   dry=fog('lop_bui_trang_tri',(.52,.418,.321),4.10,5.1)
+   v=[];faces=[]
+   for j in range(48):
+    a=j*pi/24;r=1+.081*sin(a*7)
+    v.extend([(r*cos(a),r*sin(a),.27+.20*sin(a*3)),(1.23*r*cos(a),1.23*r*sin(a),.038)])
+   for i in range(48):faces.append((2*i,2*((i+1)%48),2*((i+1)%48)+1,2*i+1))
+   wave=strip('mang_mo_ao',v,faces,mist)
+   for j in range(16):
+    a=j*pi/8
+    o=block('cum_bui_vong',(0,0,0),(1,1,1),dry)
+    for f,rr,w0 in [(1,.20,.013),(14,.74,.065),(27,1.36,.239),(44,2.08,.351),(70,2.99,.25),(104,3.7,.07),(120,3.91,.012)]:
+     keys(o,f,(rr*cos(a),rr*sin(a),.14+w0*.34),(w0*.89,w0*1.52,w0*.65),(0,0,a))
+   for f,r0 in [(1,.20),(14,.55),(27,1.03),(44,1.70),(70,2.48),(104,3.14),(120,3.51)]:
+    keys(wave,f,(0,0,.03),(r0,r0,max(.22,1-(f/135))))
+   sc_target=(0,0,.39);pos=(4,-7,5.6);span=6.4;prev=48
+  elif k==12:
+   # Staged abstract debris animation, no model of real-world failure, force or attack.
+   extra=child('manh_lon'); cement=mat('be_tong_vo_gia',(.245,.232,.213),.88,.05)
+   for j in range(8):
+    x=(j%4-1.5)*.56;z=.63+(j//4)*.75;angle=rng.uniform(-.18,.18)
+    o=strip('manh_da_lon',[(-.23,-.16,-.28),(.26,-.19,-.17),(.22,-.15,.27),(.05,-.16,.38),(-.16,-.15,.14),(-.17,.18,-.20),(.28,.17,-.14),(.17,.17,.34),(-.08,.166,.28),(-.18,.16,.08)],[(0,1,2,3,4),(5,9,8,7,6),(0,5,6,1),(1,6,7,2),(2,7,8,3),(3,8,9,4),(4,9,5,0)],cement)
+    for poly in o.data.polygons:poly.use_smooth=False
+    n0=cement.node_tree.nodes;l0=cement.node_tree.links
+    if not n0.get('net_da'):
+     n=n0.new('ShaderNodeTexNoise');n.name='net_da';n.inputs['Scale'].default_value=31;n.inputs['Detail'].default_value=2.5
+     t0=n0.new('ShaderNodeBump');t0.inputs['Strength'].default_value=.47;t0.inputs['Distance'].default_value=.035;l0.new(n.outputs['Fac'],t0.inputs['Height']);l0.new(t0.outputs[0],n0['Principled BSDF'].inputs['Normal'])
+    for f,yy,dz,rr in [(1,0,0,0),(22,0,0,0),(39,-.37,-.25,angle*2),(59,-1.18,-.46,angle*6),(89,-1.62,-.60,angle*7),(120,-1.62,-.60,angle*7)]:
+     keys(o,f,(x+yy*.16,yy,.34+max(0,z+dz-.40)),rot=(rr,rr*.51,angle+rr))
+   extra=child('manh_nho')
+   for j in range(25):
+    x=rng.uniform(-1.2,1.2);ys=rng.uniform(-1.49,.88);rr=rng.uniform(.037,.104);z0=rng.uniform(.43,1.61)
+    o=block('soi_phim',(0,0,0),(rr,rr*.61,rr*.49),cement)
+    for f,q,e in [(1,0,.001),(19,0,.001),(34,.26,.9),(51,.62,1),(75,1,1),(120,1,1)]:
+     keys(o,f,(x+ys*.34*q,ys*q,(1-q)*z0+.061),(rr*e,rr*.73*e,rr*.57*e),(.7*q,.93*j*q,.15*j*q))
+   extra=child('bui_tach_lop');h=fog('bui_sap',(.46,.432,.379),3.8,5.2)
+   for j in range(7):
+    o=block('vol_mong',(0,0,0),(1,1,1),h)
+    for f,w0 in [(1,.005),(21,.005),(40,.29),(61,.58),(87,.41),(120,.17)]:
+     keys(o,f,(.31*sin(j),-.31-.23*j-.007*f,.16+.087*j+.003*f),(w0,w0*.74,w0*.5))
+   sc_target=(0,-.52,.83);prev=46;span=4.75
+  elif k==13:
+   steel0=mat('thep_kim_cu',(.27,.32,.355),.37,.79); p0=steel0.node_tree.nodes['Principled BSDF'];p0.inputs['Coat Weight'].default_value=.31
+   for ss in (-1,1):block('go_thu_chat_lieu',(ss*2.22,.19,.41),(.153,.38,.41),steel,stage)
+   for si in(-1,1):
+    v=[(si*j*.155,-.12*cos(i*pi/7),.122*i+.091*sin(j*.68+i)) for j in range(11) for i in range(9)]
+    fs=[(j*9+i,(j+1)*9+i,(j+1)*9+i+1,j*9+i+1) for j in range(10) for i in range(8)]
+    o=strip('thep_mang_bien_dang',v,fs,steel0)
+    mo=o.modifiers.new('day_mau_tao_hinh','SOLIDIFY');mo.thickness=.074
+    o.shape_key_add(name='Chua_Uon');bend=o.shape_key_add(name='Uon_Gia')
+    for i,v0 in enumerate(bend.data):v0.co.y+=.35*sin((i//9)*pi/10);v0.co.z+=.081*cos(i*.42)
+    for f,q,path in [(1,0,0),(22,0,0),(42,.88,0),(62,1,.26),(78,.77,.34),(110,.76,.43),(120,.76,.43)]:
+     bend.value=q;bend.keyframe_insert('value',frame=f)
+     keys(o,f,(si*path,.05,.66),rot=(0,si*path*.42,si*path*.26))
+   sc_target=(0,0,1.08);span=4.85;prev=77
+  elif k==14:
+   proto=ball('hat_tuyet_hinh_goc',(0,0,0),(.028,.024,.027),pale,steps=8)
+   for n,L,hide in [('nhe',25,True),('vua',58,False),('day',104,True)]:
+    extra=child(n,hide)
+    for j in range(L):
+     q=proto.copy();extra.objects.link(q);q.name=code+'_'+n+'_hat'+str(j)
+     xyz0=(rng.uniform(-2.38,2.38),rng.uniform(-1.1,2.6),rng.uniform(0,2.6))
+     for f in range(1,122,4):
+      u=((f+4.2*j)%120)/120
+      keys(q,f,(xyz0[0]+.43*u+.071*sin(j+5*u),xyz0[1]-.17*u,(xyz0[2]+3.3-2.6*u)%3.3))
+   bpy.data.objects.remove(proto,do_unlink=True)
+   for x in (-1.72,1.72):block('cot_mau_tuyet',(x,.27,.64),(.138,.12,.64),steel,stage)
+   pos=(4,-7,4);sc_target=(0,.27,1.16);span=5.5;prev=54
+  elif k==19:
+   extra=child('giot_roi');water=ghost('giot_thin',(.23,.53,.73),.35,.72)
+   for j in range(55):
+    x=rng.uniform(-2.24,2.12);y=rng.uniform(-1.43,2.1);z=rng.uniform(0,2.8)
+    o=block('vet_mua',(0,0,0),(.013,.012,.091),pale)
+    for f in range(1,121,4):
+     u=((f+1.8*j)%120)/120
+     keys(o,f,(x+.17*u,y,(z+3.1-4.8*u)%3.1),rot=(0,.18,0))
+   extra=child('vet_tren_kinh')
+   screen=block('tam_kinh_mau',(-.69,.43,1.08),(.90,.047,1.02),water,stage)
+   for j in range(23):
+    x=-1.48+j*.073;y=.377;z=rng.uniform(.15,1.82);L=rng.uniform(.06,.20)
+    o=block('duong_nuoc_kinh',(0,0,0),(.009,.007,L),water)
+    for f in (1,26,51,76,101,120):keys(o,f,(x,y,.10+(z-.10+1.95-f*.011)%1.90))
+   extra=child('vet_uot_duong')
+   for j in range(11):
+    a=j*pi/5.5;o=ball('vung_nuoc',(1.0*cos(a),1.22*sin(a),.007),(.39,.31,.004),water,steps=18)
+   pos=(4.8,-7.7,3.9);sc_target=(0,.07,1.19);span=5.75;prev=49
+  elif k==22:
+   # Purely stylized rays and glow; no actual electrical wiring or parameters.
+   extra=child('vet_dien_ao');spark=ghost('anh_dien_trang',(.42,.67,1),.29,2.0)
+   block('hop_kinh_hu_cau',(0,.1,.91),(.83,.31,.84),steel,stage)
+   for j in range(10):
+    ang=j*2.39;pts=[(.37,-.27,.93)]
+    for n in range(1,7):pts.append((.37+.047*n*cos(ang)+.058*sin(j+n),-.27-.026*n,.93+.078*n*sin(ang)+.066*cos(n*3.01+j)))
+    cu=bpy.data.curves.new(code+'_tia_dien','CURVE');cu.dimensions='3D';cu.bevel_depth=.023;cu.bevel_resolution=1
+    vv=cu.splines.new('POLY');vv.points.add(len(pts)-1)
+    for po,xyz in zip(vv.points,pts):po.co=(*xyz,1)
+    cu.materials.append(spark)
+    o=bpy.data.objects.new(code+'_tia_chia_moi',cu);extra.objects.link(o)
+    for f,L in [(1,.07),(19,.12),(34,1),(51,.09),(68,.21),(88,.80),(104,.10),(120,.07)]:keys(o,f,(0,0,0),(L,L,L))
+   L=lamp('anh_em_nhe',(.32,-.31,1.02),32,(.38,.67,1),.30,typ='POINT')
+   for f,v0 in ((1,12),(34,64),(60,14),(88,53),(120,12)):L.data.energy=v0;L.data.keyframe_insert('energy',frame=f)
+   sc_target=(.10,-.11,.91);pos=(3.6,-6.3,3);span=3.85;prev=35
+  elif k==23:
+   boxbase=block('bang_loi_thu',(0,.08,1.28),(1.87,.24,1.02),black,stage)
+   for a,x in enumerate((-.91,.91)):block('ray_xuong',(x,.10,.29),(.085,.11,.28),steel,stage)
+   title=phrase('chu_loi','BẢNG LÕI 09',(0,-.176,1.89),.183,hot)
+   st=phrase('chu_trang_thai','TRẠNG THÁI',(-.81,-.177,1.67),.123,warm)
+   for j in range(7):
+    o=block('vach_gia_tri',(-.82+.27*j,-.164,.90),(.11,.019,.15),warm)
+    for f,z in ((1,.23),(30,.46),(53,.63),(92,.29),(120,.23)):keys(o,f,(-.82+.27*j,-.164,.69+z*.51),(.11,.019,z*(.72+.25*sin(j))))
+   o=phrase('bao_tin','ĐÃ ĐỒNG BỘ',(0,-.172,.37),.129,hot)
+   for f,z in [(1,.001),(43,.001),(61,1),(104,1),(120,.001)]:keys(o,f,(0,-.172,.37),(z,z,z))
+   pos=(1.89,-8.54,3.19);sc_target=(0,.04,1.18);span=5.2;prev=75
+  else:
+   curtain=ghost('mang_cuc_quang',(.128,.48,.40),.26,2.8)
+   for j in range(4):
+    v=[];q=[]
+    for i in range(38):
+     x=-3.25+i*.176;y=(j-1.5)*.37+.38*sin(x*.95+j);z=1.0+.33*sin(x*1.6+j*.82)
+     v.extend([(x,y,z),(x,y+.32+.19*sin(x+j),z+.93+.26*sin(x*.61))])
+    for i in range(37):q.append((2*i,2*i+1,2*i+3,2*i+2))
+    o=strip('rem_cuc_quang',v,q,curtain)
+    for f in (1,31,61,91,120):keys(o,f,(.17*sin(f*.051+j),.25*cos(f*.056+j),.38+.10*sin(f*.09+j)))
+   for j in range(48):
+    x=rng.uniform(-3.14,3.14);y=rng.uniform(-.58,1.53);z=rng.uniform(.42,3.23)
+    o=ball('hat_vang_sang',(0,0,0),(.020,.020,.028),warm if j%8==0 else cyan,steps=8)
+    for f in (1,36,69,102,120):keys(o,f,(x+.54*f/120,y+.14*sin(j+f*.031),(z+f*.004)%3.46))
+   sc_target=(0,.05,1.70);pos=(2.75,-8.3,4.95);span=8.7;prev=58
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28
