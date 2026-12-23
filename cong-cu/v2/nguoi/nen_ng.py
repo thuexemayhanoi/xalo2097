@@ -40,7 +40,7 @@ class Nguoi:
         for k, w in D.items(): TS.load_target(b, str(tat[k]), weight=w, name=k)
         s.thong_so = dict(gioi=gioi, tuoi=tuoi, nang=nang, cao=cao, co=co, chau_a=chau_a, target={k: round(w, 3) for k, w in D.items()}, da=da); HS.set_character_skin(tim('skins', da, 'mhmat'), b, skin_type='MAKESKIN'); s.rig = HS.add_builtin_rig(b, 'default'); s.body = b; s.rig.name = ten_rig or s.ma + '_rig'
         for sub, k, l in (('eyes', 'high-poly', 'Eyes'), ('eyebrows', 'eyebrow001', 'Eyebrows'), ('eyelashes', 'eyelashes01', 'Eyelashes'), ('teeth', 'teeth_base', 'Teeth'), ('tongue', 'tongue01', 'Tongue')): s.them_do(sub, k, l)
-        if cao_m: P = hinh_goc(s)[:13380]; k = (cao_m - .025) / (P[:, 2].max() - P[:, 2].min()); s.rig.scale = (k,) * 3; s.rig.location.z = -P[:, 2].min() * k + .025
+        if cao_m: P = hinh_goc(s)[:13380]; k = (cao_m - .025) / (P[:, 2].max() - P[:, 2].min()); s.rig.scale = (k,) * 3; s.rig.location.z = -P[:, 2].min() * k + .025   # đế giày; chan_phang() sẽ hạ cho chạm sàn
         s.body.color = (.6, .4, .3, 1); return s
     def doc_phu(s):
         """Phụ kiện đang gắn: tên gốc (eyebrow001…) → object."""

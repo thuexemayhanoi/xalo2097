@@ -416,3 +416,6 @@
 - V2 lô 16 (2026-12-23): Đạt KX-001, KX-002, KX-003; Lỗi KX-004, KX-005, KX-026; Chờ QA không. Đạt ≥85: 87 · Lỗi: 13 · Chờ QA: 0 · Còn lại: 598 · Tổng: 698. Kế tiếp: Vật liệu VL-022, 024, 031, 049, 050, 051, 054, 055, 057, 060; nhân vật NGUOI-001, 021, 022.
 - V2 lô 17 (2026-12-23): Đạt không; Lỗi NGUOI-001, NGUOI-021, NGUOI-022; Chờ QA không. Đạt ≥85: 87 · Lỗi: 16 · Chờ QA: 0 · Còn lại: 595 · Tổng: 698. Kế tiếp: VL-022.
 - V2 lô 18 (2026-12-23): Đạt DAOCU-019, DAOCU-055, DAOCU-056, DAOCU-060, DAOCU-076; Lỗi DAOCU-077, DAOCU-078; Chờ QA không. Đạt ≥85: 92 · Lỗi: 15 · Chờ QA: 0 · Còn lại: 591 · Tổng: 698. Kế tiếp: VL-022.
+- V2 lô 19 (2026-12-23): Đạt VL-022, VL-050, VL-051, VL-054, VL-057; Lỗi VL-024, VL-031, VL-049, VL-055, VL-060; Chờ QA không. Đạt ≥85: 97 · Lỗi: 13 · Chờ QA: 0 · Còn lại: 588 · Tổng: 698. Kế tiếp: MAY-002, 076 (lô 20); CANH-001, 009 (lô 21); sửa VL-031, 049, 055, 060; nhân vật NGUOI-001, 021, 022.
+- V2 lô 20 (2026-12-23): Đạt MAY-002; Lỗi MAY-076; Chờ QA không. Đạt ≥85: 98 · Lỗi: 14 · Chờ QA: 0 · Còn lại: 586 · Tổng: 698. Kế tiếp: CANH-001, 009 (lô 21).
+- V2 lô 21 (2026-12-23): Đạt CANH-001; Lỗi CANH-009; Chờ QA không. Đạt ≥85: 99 · Lỗi: 15 · Chờ QA: 0 · Còn lại: 584 · Tổng: 698. Kế tiếp: KX-004, 005, 026 chấm lại; DAOCU-061..070; sửa MAY-076, CANH-009, VL-031, 049, 055, 060; nhân vật NGUOI-001, 021, 022.

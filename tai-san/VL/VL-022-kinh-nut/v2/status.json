@@ -1,8 +1,8 @@
 {
   "ma": "VL-022",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,8 +61,29 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Do_gi là mức nứt",
-    "Vết nứt là hoa văn trong vật liệu, mảnh kính chưa rời ra",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Nhìn từ 4 m, tấm bẩn: đám bụi trắng nổi hơn vết nứt, trông như mây. Nên giảm độ đậm của bụi và làm tia nứt chính dày hơn.",
+    "can-canh: tia nứt trắng đều như sợi chỉ, vài đoạn cung ngắn không nối vào đâu.",
+    "Dãy 5 cầu nhỏ: khó thấy khác nhau giữa các mức Do_gi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
+    "Lỗi cũ (cặp vết nứt to nhỏ giống hệt nhau) đã hết: mặt 6 m có khoảng 10 tâm nứt, vị trí và số tia khác nhau, chỉ vài tâm có vết phụ.",
+    "Đo tương quan trên mặt 6 m: cao nhất 0,08, không thấy lặp.",
+    "Ảnh thử riêng 480×270, 8 mẫu: 3 tấm bẩn 1,3 m với 3 hạt giống khác nhau, nhìn từ khoảng 4 m: vết nứt khác nhau nhưng mảnh và mờ.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "19"
 }

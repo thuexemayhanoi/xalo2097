@@ -1,8 +1,8 @@
 {
   "ma": "VL-054",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -63,12 +63,33 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vân da nền lặp theo ô Voronoi, cận dưới 5 cm thấy đều",
-    "Vệt dầu là hoa văn trong vật liệu, chưa bám theo nếp tay cụ thể",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
+    "Tấm phẳng bẩn ở preview, phía dưới bên phải: còn một dải sáng thẳng đứng mờ.",
+    "can-canh: vân da là lưới đa giác đều, nét sáng, giống da nứt. Phải sửa trước khi lên V3.",
+    "Mẫu cẳng tay ở preview, đoạn trên: vết xước bóng như màng bọc.",
+    "Mặt 1,5 m: đốm nâu đen như da bò, nhưng da người không dùng ở cỡ này."
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
+    "Lỗi cũ (dải mồ hôi như băng dính) đã gần hết.",
+    "Ảnh thử riêng 480×270, 8 mẫu: hai ống dáng cẳng tay, bản bẩn và bản sạch: vệt dầu quệt theo chiều tay, da có sắc hồng, đọc rõ là da dính dầu.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "19"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "VL-024",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,8 +61,29 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Do_gi là độ phủ sương muối",
-    "Hoa băng dồn về mép theo hộp bao của vật, vật cong không có khung thì phân bố theo nhiễu",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Bản bẩn (Do_gi 0,8): vành ngoài trắng đục gần kín, giữa thủng một ô mờ. Thấy ở tấm phẳng bẩn, khung kính sau của preview và ảnh thử. Người xem dễ tưởng bảng trắng.",
+    "Cách sửa: trong v024, giảm phần cộng theo mép (don × 0,34 ở biến g và ở biến suong), hạ mức đục tối đa 0,95 xuống khoảng 0,75, thêm nhiễu lớn vào khoảng cách mép để lỗ giữa không theo hình chữ nhật.",
+    "Vết cào ở tấm bẩn là nét thẳng, sẫm, mảnh như sợi tóc; nên to hơn và trong hơn.",
+    "Mặt 6 m: chỉ có một viền băng quanh mép, giữa là đám loang đều, vì hoa băng tính theo khung bao của vật."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
+    "Lỗi cũ (hoa văn giống lá cọ) đã hết: hoa băng nhỏ, mọc từ mép vào.",
+    "Ảnh thử riêng 480×270, 8 mẫu: 1 tấm sạch và 2 tấm bẩn 1,3 m, nhìn từ khoảng 4 m: hai tấm bẩn trắng đục như bảng trắng, giữa có lỗ mờ hình chữ nhật.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "19"
 }

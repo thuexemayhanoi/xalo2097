@@ -1,0 +1,73 @@
+[
+ {
+  "ma": "CANH-001",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, goc-02, goc-03, ba ảnh mức sáng, 12 ô đường máy và ảnh V1.",
+   "Đủ yêu cầu: xưởng 12 × 18 m, cửa cuốn, hầm sửa xe có cầu thang và đèn, đồng hồ tường, mái tôn thủng có nắng lọt. Đạo cụ kể được chuyện xưởng còn đang làm việc.",
+   "Mở .blend: ba mức sáng đổi thật qua Scene[\"muc_sang\"], 45 bộ điều khiển đèn và màu không hỏng cái nào; chín lỗ mái đều thoáng lên trời.",
+   "Đường máy CANH-001_may_quay_chay chạy đủ khung 1 đến 120, chỗ gần vật nhất còn 1,17 m, không xuyên gì. Ba camera góc đều có.",
+   "Đo 34 đạo cụ: món đặt trên sàn, bàn, kệ hở không quá 1,2 cm; pa-lăng treo ở dầm. 64 object V1 giữ tên và vị trí.",
+   "RAM khi render 1.551 MiB theo hồ sơ (trần 5.120). Tôi không đo lại bằng ảnh đầy đủ.",
+   "Thu 160 px, đen trắng: vẫn ra gara. Dựng 1 ảnh thử nhỏ ở khung 120, ống kính 48 mm: bàn thợ và bảng dụng cụ rõ, đẹp.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt Trâu Sắt vào xưởng, chưa soi được giờ trên đồng hồ kim có khớp 07:00 của đồng hồ số không."
+  ],
+  "loi_con_lai": [
+   "Luồng nắng lệch hướng nắng thật 28 độ: CANH-001_luong_nang nghiêng còn CANH-001_nang gần thẳng đứng. Chân luồng không trùng đốm sáng trên sàn (preview). Cần xoay nắng theo luồng hoặc ngược lại.",
+   "Hoàng hôn vẫn giữ góc nắng như ban ngày; ban đêm còn vệt luồng mờ dù nắng gần tắt. Nên hạ góc nắng ở mức 2 và tắt luồng ở mức 3.",
+   "Ban đêm sáng hơn ban ngày: độ sáng trung bình 71 so với 55/255. Nên tăng sáng trời ở mức 1 hoặc giảm đèn tuýp ở mức 3.",
+   "Đồng hồ đếm ngược DAOCU-025 (x -5,62; y 2,72) cắt vào kệ ke.003 và ke.004; cột kệ và thùng che mất số cuối ở cuối đường máy. Dời khoảng 0,3 m về phía bàn thợ.",
+   "Hai chồng lốp DAOCU-027 (y -6,4) và DAOCU-028 (y -7,0) sát tường phải xuyên vào nhau. Chưa thấy ở góc ảnh nào, sẽ lộ nếu quay về phía đó.",
+   "Trên kệ, DAOCU-017, 032 và 052 lồng vào thùng của hop_tren_ke.",
+   "Mép luồng nắng rõ như ống đặc, đốm nắng trên sàn cháy trắng, vũng dầu mép cứng như miếng cắt.",
+   "Đường máy có lúc đi 0,21 m mỗi khung, khoảng 5 m/giây ở 24 hình/giây. Nên kéo dài khi quay thật.",
+   "DAOCU-066 còn ở V1. Trong v2 còn sót CANH-001.blend1 là bản cũ, nên xóa."
+  ],
+  "nhan_xet": "Bối cảnh rất tốt, nhiều lớp, đúng chất gara và đúng màu mùa 1. Dùng được ở trung cảnh; nên chỉnh hướng nắng và độ sáng ngày đêm trước khi quay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "CANH-009",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, goc-02, goc-03, goc-04, ba ảnh mức sáng, 12 ô đường máy và ảnh V1.",
+   "Đủ yêu cầu: ba đồng hồ, vô lăng bọc da, ghế rách có vá, bảng LÕI 09, bốn chỗ đặt máy. Chữ tiếng Việt, không thấy nhãn hiệu thật.",
+   "Mở .blend: ba mức sáng đổi thật qua Scene[\"muc_sang\"], 51 bộ điều khiển không hỏng cái nào. Lưới riêng 110.160 tam giác. 19 object V1 giữ tên và vị trí.",
+   "Đường máy CANH-009_may_quay_chay chạy đủ khung 1 đến 120, chỗ gần vật nhất còn 16 cm, không xuyên gì.",
+   "Đo và nhìn: DAOCU-061 là bộ hai đèn pin đặt cạnh nhau, 47% số đỉnh nằm ngoài kính trước, xa nhất 22 cm. Đèn thứ nhất chạm khung bảng LÕI ở 140 cặp mặt.",
+   "Dựng 1 ảnh thử nhỏ ở khung 120, ban ngày: thấy rõ đèn pin ghim vào góc bảng LÕI và đèn thứ hai nằm ngoài kính.",
+   "RAM khi render 1.136 MiB theo hồ sơ (trần 5.120). Tôi không đo lại bằng ảnh đầy đủ.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép vào vỏ ngoài MAY-001, chưa thử có diễn viên ngồi ghế."
+  ],
+  "loi_con_lai": [
+   "Lỗi chính, đèn pin DAOCU-061 (đặt tại x 0,12; y -0,69; z 0,85): một cây ghim vào góc trên của bảng LÕI và lơ lửng, cây kia nằm ngoài kính trước, sau cột giữa. Thấy ở preview, goc-03 và cuối đường máy. Chỉ giữ một cây, đặt hẳn trên táp lô hoặc xuống sàn.",
+   "Sổ DAOCU-073 (x 0,30; y -0,69) thò ra ngoài kính trước 14 cm và lồng vào bản đồ DAOCU-072 cùng đèn pin. Dời về phía ghế.",
+   "Khung ảnh gia đình DAOCU-122 (x 0,86; y -0,61) ăn vào cột kính và khung cửa phụ, thò qua kính 5 cm. Dời vào trong khoảng 10 cm.",
+   "Chăn len DAOCU-062 xuyên lưng ghế phụ và vách sau; chai nước DAOCU-054 xuyên ốp cửa phụ. Cần xem lại khi quay ghế phụ.",
+   "Mặt nước ngoài cửa bên lái ở goc-02, goc-04 loang mảng như vải rằn ri, chân trời trống. Nên thêm sương hoặc nhà xa ở phía đó.",
+   "Phần dưới táp lô ban đêm chìm đen (28% ảnh preview dưới mức 16/255).",
+   "Tay lái nằm bên phải xe, giữ theo V1. Cần chốt cho khớp với cảnh ngoài xe.",
+   "Kim đồng hồ và màn hình LÕI đứng yên; DAOCU-061, 062, 072, 073 còn ở V1. Hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Cabin rất có hồn, vật liệu và ánh sáng tốt. Bị kéo xuống dưới 85 vì đèn pin xuyên bảng LÕI và nằm ngoài kính, ngay điểm nhìn chính. Sửa vị trí vài đạo cụ là có thể chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

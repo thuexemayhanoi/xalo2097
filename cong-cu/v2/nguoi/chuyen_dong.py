@@ -2,6 +2,28 @@
 from nen_ng import *
 from bieu_cam import BIEU_CAM, KHAU_HINH, doc
 def muot(t): t = max(0., min(1., t)); return t * t * (3 - 2 * t)
+def _luoi_the_gioi(N, bo=(), mat=False):
+    """Lưới đã tạo dáng của mọi món đang hiện, toạ độ thế giới: (đỉnh, mặt)."""
+    dg = bpy.context.evaluated_depsgraph_get(); V, F, b = [], [], 0
+    for o in N.rig.children_recursive:
+        if o.type != 'MESH' or o.hide_render or o in bo: continue
+        e = o.evaluated_get(dg).data; a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); mw = np.array(o.matrix_world); V.append(a.reshape(-1, 3) @ mw[:3, :3].T + mw[:3, 3]); mat and F.extend(tuple(b + i for i in p.vertices) for p in e.polygons); b += len(e.vertices)
+    return np.concatenate(V), F
+def chan_phang(N):
+    """Xoay cổ chân tới khi đế giày nằm phẳng rồi hạ cả người cho đế chạm sàn (z = 0)."""
+    x0 = N.rig.location.x; ra = {}
+    for v in range(4):
+        bpy.context.view_layer.update(); P, _ = _luoi_the_gioi(N); P = P[P[:, 2] < P[:, 2].min() + .14]
+        for sd, sg in (('L', 1), ('R', -1)):
+            Q = P[(P[:, 0] - x0) * sg > .015]; a = N.diem('foot.' + sd); Q = Q[(Q[:, 1] < a.y + .11) & (Q[:, 1] > a.y - .26)]; y0, y1 = Q[:, 1].min(), Q[:, 1].max(); m = Q[(Q[:, 1] > y0 + .18 * (y1 - y0)) & (Q[:, 1] < y0 + .48 * (y1 - y0))]; g = Q[Q[:, 1] > y1 - .24 * (y1 - y0)]; m, g = m[m[:, 2].argmin()], g[g[:, 2].argmin()]; d = math.degrees(math.atan2(g[2] - m[2], g[1] - m[1])); ra[sd] = round(float(g[2] - m[2]) * 1000, 1)
+            if abs(d) > .1: N.xoay('foot.' + sd, (1, 0, 0), -d, None, True)
+    bpy.context.view_layer.update(); N.rig.location.z -= float(_luoi_the_gioi(N)[0][:, 2].min()); bpy.context.view_layer.update(); print('CHAN', N.ma, 'gót - mũi (mm)', ra, 'z', round(N.rig.location.z, 4), flush=True); return N
+def ho_tay(N, sd, bv):
+    """Khe hở (m) giữa các đốt ngón, lòng bàn tay và mặt đùi; âm = lún."""
+    R_ = []
+    for b in ['wrist'] + [f'finger{i}-{j}' for i in range(1, 6) for j in (1, 2, 3)]:
+        for p, r in ((N.diem(f'{b}.{sd}', True), .0085 if b[0] == 'f' else .015),): h = bv.ray_cast(p + Vector((0, 0, .5)), Vector((0, 0, -1)))[0]; h and R_.append(p.z - r - h.z)
+    return R_
 class ChanIK:
     def __init__(s, N):
         s.N = N; s.rig = N.rig; s.E = {}; bpy.context.view_layer.update(); s.goc = {}
@@ -22,7 +44,7 @@ class ChanIK:
             if khung is not None: c.keyframe_insert('influence', frame=khung)
     def dat(s, sd, p, doc_=0., khung=None, cheo=0.):
         """Đặt cổ chân: p là độ dời so với dáng gốc; doc_ > 0 nhón gót quanh mũi bàn chân, < 0 chạm gót."""
-        e, k = s.E[sd]; G = s.goc[sd]; a = G.translation; z = a.z; tam = Vector((a.x, a.y - .125, .018)) if doc_ > 0 else Vector((a.x, a.y + .045, .018)); Q = Quaternion((1, 0, 0), R(doc_)); e.location = tam + Q @ (a - tam) + Vector(p); e.rotation_quaternion = Q @ G.to_quaternion(); k.location = Vector((a.x * 1.12 + p[0], a.y - .75 + p[1], .62))
+        e, k = s.E[sd]; G = s.goc[sd]; a = G.translation; z = a.z; tam = Vector((a.x, a.y - .125, .004)) if doc_ > 0 else Vector((a.x, a.y + .045, .004)); Q = Quaternion((1, 0, 0), R(doc_)); e.location = tam + Q @ (a - tam) + Vector(p); e.rotation_quaternion = Q @ G.to_quaternion(); k.location = Vector((a.x * 1.12 + p[0], a.y - .75 + p[1], .62))
         if khung is not None: e.keyframe_insert('location', frame=khung); e.keyframe_insert('rotation_quaternion', frame=khung); k.keyframe_insert('location', frame=khung)
     def ngon(s, sd, do, khung):
         for i in range(1, 6): s.N.xoay(f'toe{i}-1.{sd}', (1, 0, 0), -do, khung)
@@ -60,7 +82,7 @@ def xoay_vai(N, sd, them, khung, mo=0.):
     c, a, b = tay_nghi(N)[sd]; c += mo; sg = 1 if sd == 'L' else -1; Q = Quaternion((1, 0, 0), R(a + them)) @ Quaternion((0, 1, 0), R(sg * c)); ax, g = Q.to_axis_angle(); N.xoay('upperarm01.' + sd, tuple(ax), math.degrees(g), khung)
 def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
     """Đi thẳng về -Y. nhip = số khung một chu kỳ hai bước, sai = chiều dài một bước (m)."""
-    rig = N.rig; y0 = rig.location.y; v = 2 * sai / nhip; ST = .61; ha = [-.030 + .020 * math.cos(4 * math.pi * f / nhip + .5) for f in range(n + 1)]
+    rig = N.rig; y0 = rig.location.y; v = 2 * sai / nhip; ST = .61; ha = [-.020 + .014 * math.cos(4 * math.pi * (f / nhip - .28)) for f in range(n + 1)]   # hông cao nhất khi chân trụ thẳng đứng, thấp nhất lúc hai chân doãng
     def chan(f, khung):   # đặt hai bàn chân ở khung f; trả vị trí cổ chân
         ph = f / nhip
         for sd, lech in (('L', 0.), ('R', .5)):
@@ -95,11 +117,18 @@ def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42):
         F = f0 + f; t = f / n; k = muot(t / den); g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1)
         hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, 0), F); N.xoay('neck03', (0, 0, 1), 10 * muot((t - .62) / .3), F)
         for sd, sg in (('L', 1), ('R', -1)):
-            ik.dat(sd, (sg * .035, 0, 0), 0, F); T = tuple(tay_truc(N, sd)); c0, a0, b0 = tay_nghi(N)[sd]; (c1, a1, b1), p1 = N.ngoi0.get(sd, ((c0, a0, b0), 0)); nhac = math.sin(math.pi * sau); xoay_vai(N, sd, -26 * g * (1 - sau) + (a1 - a0) * sau - 10 * nhac, F, (c1 - c0) * sau - 6 * nhac); N.xoay('lowerarm01.' + sd, T, b0 * (1 - sau) - 32 * g * (1 - sau) + b1 * sau - 42 * nhac, F); xoay_ban(N, sd, N.ban0[sd] * (1 - sau) + p1 * sau, F, -20 * sau)
+            ik.dat(sd, (sg * .035, 0, 0), 0, F); T = tuple(tay_truc(N, sd)); c0, a0, b0 = tay_nghi(N)[sd]; (c1, a1, b1), p1, gap = N.ngoi0.get(sd, ((c0, a0, b0), 0, -20)); nhac = math.sin(math.pi * sau); xoay_vai(N, sd, -26 * g * (1 - sau) + (a1 - a0) * sau - 10 * nhac, F, (c1 - c0) * sau - 6 * nhac); N.xoay('lowerarm01.' + sd, T, b0 * (1 - sau) - 32 * g * (1 - sau) + b1 * sau - 42 * nhac, F); xoay_ban(N, sd, N.ban0[sd] * (1 - sau) + p1 * sau, F, gap * sau)
     khung_(n, False); N.sc.frame_set(f0 + n); bpy.context.view_layer.update(); IM = N.rig.matrix_world.inverted()   # đo đùi ở dáng ngồi rồi mới đặt tay lên
+    V_, F_ = _luoi_the_gioi(N, (N.body,), True); bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if V_[f[0]][2] < cao + .24]); KQ = {}
     for sd, sg in (('L', 1), ('R', -1)):
-        m = N.rig.pose.bones['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = N.rig.pose.bones['upperleg01.' + sd].head; g1 = N.rig.pose.bones['lowerleg01.' + sd].head; k = .60 if sd == 'L' else .70; dich = h1.lerp(g1, k) + Vector((0, .015, .108)); vai = D @ N.rig.data.bones['upperarm01.' + sd].head_local; goc = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .10, .07, -.05))); N.ngoi0[sd] = (goc, up_tay(N, sd, goc, (0, -.1, -1), D))
-    print('NGOI', N.ngoi0, flush=True)
+        m = N.rig.pose.bones['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = N.rig.pose.bones['upperleg01.' + sd].head; g1 = N.rig.pose.bones['lowerleg01.' + sd].head; k = .60 if sd == 'L' else .70; dich = h1.lerp(g1, k) + Vector((0, .015, .108)); vai = D @ N.rig.data.bones['upperarm01.' + sd].head_local; gap = -20
+        for vong in range(6):   # nâng cổ tay và chỉnh độ gập tới khi ngón vừa chạm mặt đùi
+            goc = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .10, .07, -.05))); up = up_tay(N, sd, goc, (0, -.1, -1), D); thu = []
+            for g_ in ([max(-42, min(28, gap + e)) for e in (-24, -12, 0, 12, 24)] if vong < 2 else [gap]):
+                N.ngoi0[sd] = (goc, up, g_); khung_(n, False); N.sc.frame_set(f0 + n); bpy.context.view_layer.update(); H_ = ho_tay(N, sd, bv); thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
+            _, gap, thap = min(thu); N.ngoi0[sd] = (goc, up, gap); KQ[sd] = round(thap * 1000, 1)
+            if vong < 5: dich = dich + Vector((0, 0, (.002 - thap) / N.rig.scale.x))
+    print('NGOI', N.ngoi0, 'khe tay-đùi (mm)', KQ, flush=True)
     for f in range(n + 1): khung_(f, True)
 def dang_dung(N, khung=None, lech=1.0):
     """Đứng nghỉ tự nhiên: dồn chân trái, vai hơi nghiêng, hai tay khác nhau."""

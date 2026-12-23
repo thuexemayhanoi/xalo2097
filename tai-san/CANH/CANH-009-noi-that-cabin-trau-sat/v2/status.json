@@ -1,8 +1,8 @@
 {
   "ma": "CANH-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac_luoi_rieng": 110160,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 181361,
   "kich_thuoc_v2_m": [
@@ -66,7 +66,36 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-009",
   "ghi_chu": "Bốn chỗ đặt máy: sau vai phụ, trước táp lô nhìn ghế, mắt tài xế, cửa phụ. Trần, cửa và kính là object riêng, tắt được khi cần lùi máy",
   "loi_con_lai": [
-    "Kim đồng hồ và màn hình Lõi đứng yên trong cảnh mẫu",
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Lỗi chính, đèn pin DAOCU-061 (đặt tại x 0,12; y -0,69; z 0,85): một cây ghim vào góc trên của bảng LÕI và lơ lửng, cây kia nằm ngoài kính trước, sau cột giữa. Thấy ở preview, goc-03 và cuối đường máy. Chỉ giữ một cây, đặt hẳn trên táp lô hoặc xuống sàn.",
+    "Sổ DAOCU-073 (x 0,30; y -0,69) thò ra ngoài kính trước 14 cm và lồng vào bản đồ DAOCU-072 cùng đèn pin. Dời về phía ghế.",
+    "Khung ảnh gia đình DAOCU-122 (x 0,86; y -0,61) ăn vào cột kính và khung cửa phụ, thò qua kính 5 cm. Dời vào trong khoảng 10 cm.",
+    "Chăn len DAOCU-062 xuyên lưng ghế phụ và vách sau; chai nước DAOCU-054 xuyên ốp cửa phụ. Cần xem lại khi quay ghế phụ.",
+    "Mặt nước ngoài cửa bên lái ở goc-02, goc-04 loang mảng như vải rằn ri, chân trời trống. Nên thêm sương hoặc nhà xa ở phía đó.",
+    "Phần dưới táp lô ban đêm chìm đen (28% ảnh preview dưới mức 16/255).",
+    "Tay lái nằm bên phải xe, giữ theo V1. Cần chốt cho khớp với cảnh ngoài xe.",
+    "Kim đồng hồ và màn hình LÕI đứng yên; DAOCU-061, 062, 072, 073 còn ở V1. Hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, ba ảnh mức sáng, 12 ô đường máy và ảnh V1.",
+    "Đủ yêu cầu: ba đồng hồ, vô lăng bọc da, ghế rách có vá, bảng LÕI 09, bốn chỗ đặt máy. Chữ tiếng Việt, không thấy nhãn hiệu thật.",
+    "Mở .blend: ba mức sáng đổi thật qua Scene[\"muc_sang\"], 51 bộ điều khiển không hỏng cái nào. Lưới riêng 110.160 tam giác. 19 object V1 giữ tên và vị trí.",
+    "Đường máy CANH-009_may_quay_chay chạy đủ khung 1 đến 120, chỗ gần vật nhất còn 16 cm, không xuyên gì.",
+    "Đo và nhìn: DAOCU-061 là bộ hai đèn pin đặt cạnh nhau, 47% số đỉnh nằm ngoài kính trước, xa nhất 22 cm. Đèn thứ nhất chạm khung bảng LÕI ở 140 cặp mặt.",
+    "Dựng 1 ảnh thử nhỏ ở khung 120, ban ngày: thấy rõ đèn pin ghim vào góc bảng LÕI và đèn thứ hai nằm ngoài kính.",
+    "RAM khi render 1.136 MiB theo hồ sơ (trần 5.120). Tôi không đo lại bằng ảnh đầy đủ.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép vào vỏ ngoài MAY-001, chưa thử có diễn viên ngồi ghế."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "21",
+  "cap_nhat": "2026-12-23"
 }

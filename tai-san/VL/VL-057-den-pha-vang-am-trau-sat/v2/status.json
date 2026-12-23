@@ -1,8 +1,8 @@
 {
   "ma": "VL-057",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 90,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -69,11 +69,33 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Độ sáng giữ cố định, muốn nhấp nháy phải đặt khóa trong cảnh",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
+    "Cuong_do 4 và dãy cầu nhỏ ở preview: màu cháy sang trắng hồng, mất vàng ấm. Nên dùng từ 0,5 đến 1.",
+    "Trong ảnh thử, đèn gần như không hắt sáng xuống sàn. Cảnh phim cần thêm đèn thật đi kèm.",
+    "can-canh: dây tóc là một hình chữ nhật trơn.",
+    "Hoa văn chóa đèn tính quanh gốc của vật với bán kính 11,5 cm. Gắn lên đèn khác cỡ phải chỉnh Ti_le và đặt gốc ở tâm đèn."
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
+    "Lần đầu chấm V2. Cuong_do có nối dây và chỉnh được.",
+    "Ảnh thử riêng 480×270, 8 mẫu: 4 đèn ở Cuong_do 0,15; 0,5; 1; 4 trong cảnh tối: mỗi mức khác nhau rõ, 0,15 đến 1 giữ được vàng ấm.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "19"
 }

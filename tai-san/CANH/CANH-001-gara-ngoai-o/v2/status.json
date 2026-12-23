@@ -1,8 +1,8 @@
 {
   "ma": "CANH-001",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac_luoi_rieng": 107970,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 611700,
   "kich_thuoc_v2_m": [
@@ -83,6 +83,37 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-001",
   "ghi_chu": "Tường trước là object riêng, tắt sẵn; bật hide_render khi quay ngược ra cửa",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Luồng nắng lệch hướng nắng thật 28 độ: CANH-001_luong_nang nghiêng còn CANH-001_nang gần thẳng đứng. Chân luồng không trùng đốm sáng trên sàn (preview). Cần xoay nắng theo luồng hoặc ngược lại.",
+    "Hoàng hôn vẫn giữ góc nắng như ban ngày; ban đêm còn vệt luồng mờ dù nắng gần tắt. Nên hạ góc nắng ở mức 2 và tắt luồng ở mức 3.",
+    "Ban đêm sáng hơn ban ngày: độ sáng trung bình 71 so với 55/255. Nên tăng sáng trời ở mức 1 hoặc giảm đèn tuýp ở mức 3.",
+    "Đồng hồ đếm ngược DAOCU-025 (x -5,62; y 2,72) cắt vào kệ ke.003 và ke.004; cột kệ và thùng che mất số cuối ở cuối đường máy. Dời khoảng 0,3 m về phía bàn thợ.",
+    "Hai chồng lốp DAOCU-027 (y -6,4) và DAOCU-028 (y -7,0) sát tường phải xuyên vào nhau. Chưa thấy ở góc ảnh nào, sẽ lộ nếu quay về phía đó.",
+    "Trên kệ, DAOCU-017, 032 và 052 lồng vào thùng của hop_tren_ke.",
+    "Mép luồng nắng rõ như ống đặc, đốm nắng trên sàn cháy trắng, vũng dầu mép cứng như miếng cắt.",
+    "Đường máy có lúc đi 0,21 m mỗi khung, khoảng 5 m/giây ở 24 hình/giây. Nên kéo dài khi quay thật.",
+    "DAOCU-066 còn ở V1. Trong v2 còn sót CANH-001.blend1 là bản cũ, nên xóa."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, ba ảnh mức sáng, 12 ô đường máy và ảnh V1.",
+    "Đủ yêu cầu: xưởng 12 × 18 m, cửa cuốn, hầm sửa xe có cầu thang và đèn, đồng hồ tường, mái tôn thủng có nắng lọt. Đạo cụ kể được chuyện xưởng còn đang làm việc.",
+    "Mở .blend: ba mức sáng đổi thật qua Scene[\"muc_sang\"], 45 bộ điều khiển đèn và màu không hỏng cái nào; chín lỗ mái đều thoáng lên trời.",
+    "Đường máy CANH-001_may_quay_chay chạy đủ khung 1 đến 120, chỗ gần vật nhất còn 1,17 m, không xuyên gì. Ba camera góc đều có.",
+    "Đo 34 đạo cụ: món đặt trên sàn, bàn, kệ hở không quá 1,2 cm; pa-lăng treo ở dầm. 64 object V1 giữ tên và vị trí.",
+    "RAM khi render 1.551 MiB theo hồ sơ (trần 5.120). Tôi không đo lại bằng ảnh đầy đủ.",
+    "Thu 160 px, đen trắng: vẫn ra gara. Dựng 1 ảnh thử nhỏ ở khung 120, ống kính 48 mm: bàn thợ và bảng dụng cụ rõ, đẹp.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt Trâu Sắt vào xưởng, chưa soi được giờ trên đồng hồ kim có khớp 07:00 của đồng hồ số không."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "21",
+  "cap_nhat": "2026-12-23"
 }

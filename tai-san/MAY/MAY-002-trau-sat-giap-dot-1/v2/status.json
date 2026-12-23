@@ -1,8 +1,8 @@
 {
   "ma": "MAY-002",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 88904,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -59,7 +59,31 @@
   "ram_dinh_mib": 1010.9,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-002",
   "loi_con_lai": [
-    "Khớp cửa, bánh lái và ben chưa có điều khiển kiểu rig, chỉ có gốc xoay",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Đồ trên nóc cabin còn hở mái: chân giá nóc tube.008, 009, 010 hở 3,5, 2,4 và 1,2 cm; ba đèn nóc box.055 đến 057 hở 4,6 đến 6,3 cm; trụ còi box.058, 059 hở khoảng 4,8 cm. Thấy khi phóng to preview và goc-02. Lỗi có sẵn từ MAY-001, nên sửa cả hai.",
+    "La-zăng có nếp bóng hình sao, vành lốp hơi gãy góc ở goc-04. Cũng có sẵn từ MAY-001.",
+    "Lưới kính trước cách kính 10 đến 14 cm, bản lề hở vỏ ít nhất 1,7 cm. Nhìn chéo thấy khung lưới lệch khỏi ô kính.",
+    "Đèn pha còn trắng kem, chưa vàng ấm rõ; chóa đèn hơi gãy cạnh.",
+    "Cửa, bánh lái và ben cày chưa có khớp điều khiển, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1 và ảnh MAY-001 V2 đặt cạnh; xem đủ 24 khung thật của turn.mp4.",
+    "Cabin 1998, cặp đèn tròn, biển TRÂU SẮT và lưới tản nhiệt giữ đúng MAY-001 V2. Thu 160 px, đen trắng vẫn nhận ra ngay.",
+    "Đủ yêu cầu: giáp tấm nhiều màu có đường hàn tay, lưới mắt cáo kính trước và cửa hông, cản cày chữ V.",
+    "Mở .blend: 88.904 tam giác theo hồ sơ (ngưỡng 150.000), 2,95 × 7,29 × 3,04 m, đáy chạm z = 0, hệ mét; tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo bằng máy: cày không chạm cản, bánh không chạm giáp, tay đẩy hay cabin; mũi cày cách đất 18 cm; bốn khớp bánh có trục đúng tâm.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt vào cảnh phim. Clip chỉ có 8 hình mỗi giây nên chưa đánh giá được độ mượt khi bánh lăn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "20",
+  "cap_nhat": "2026-12-23"
 }
