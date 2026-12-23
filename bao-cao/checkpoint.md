@@ -287,3 +287,6 @@
 
 - Đợt 5/7 · V1 · lô 81: DAOCU-054, DAOCU-058, DAOCU-067, DAOCU-068 QA 40; 509/698 Đạt, 14 lỗi, 189 chưa Đạt.
 - Kế tiếp KX-017, KX-018, KX-020 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 82: KX-017, KX-018, KX-020 QA 40; 512/698 Đạt, 14 lỗi, 186 chưa Đạt.
+- Kế tiếp SFX-019, 022, 023, 026, 035, 044, 048, 050, 081, 088 đợt 5. Chưa viết kịch bản khi chưa đủ 698.

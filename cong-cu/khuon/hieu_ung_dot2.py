@@ -550,6 +550,68 @@ def build(code,where):
      keys(o,f,(-.50+r*sin(a)*v,1.48-r*cos(a)*v,2.84+z*sin(pi*v)-1.93*v),(q,q*.87,q*.91))
    lamp('phan_quang_am',(1.15,-1.61,1.75),194,(1,.27,.056),1.88,typ='POINT')
    prev=72;sc_target=(0,.38,2.37);pos=(5.74,-12.3,7.7);span=14.85
+ elif k in (17,18,20):
+  ochre=mat('cat_nau',(.367,.214,.099),.93)
+  beige=mat('hat_cat_sang',(.60,.398,.211),.86)
+  blu=mat('nuoc_xanh',(.119,.366,.451),.19,.12,trans=.57)
+  basin=mat('be_xam',(.135,.179,.188),.74)
+  warm=fog('mui_cat',(.68,.45,.243),1.91 if k==17 else 1.33,5.8)
+  def line82(n,coords,r,m):
+   q=bpy.data.curves.new(code+'_'+n,'CURVE');q.dimensions='3D';q.bevel_depth=r;q.resolution_u=1
+   l=q.splines.new('POLY');l.points.add(len(coords)-1)
+   for p,v in zip(l.points,coords):p.co=(*v,1)
+   o=bpy.data.objects.new(q.name,q);effects.objects.link(o);o.data.materials.append(m);return o
+  if k==17:
+   block('nen_cat',(0,0,.025),(5.2,4.4,.036),ochre,stage)
+   for j in range(9):
+    y=-3.7+j*.95;x=-2.25+.17*sin(j*.8)
+    block('moc_khoang_cach',(x,y,.316),(.13,.13,.30),steel,stage)
+    if j%2==0:ball('cham_den',(x,y,.676),(.079,.079,.062),mat('do_mat_den',(.72,.37,.066),.54,emit=1.5),stage,12)
+   for j in range(38):
+    x=-4.6+(j%12)*.79;y=2.13+(j//12)*.71;p0=(x,y,.49+.480*(j%4))
+    o=block('vet_tuong_bui',p0,(1,1,1),warm)
+    for f,u,v in ((1,0,.03),(34,.16,.36),(69,.49,.91),(97,.83,1),(120,1,.85)):
+     keys(o,f,(x+1.1*u,y-5.7*u,p0[2]+.31*sin(pi*u)+.13*cos(j)),(v*(.56+.23*(j%3)),v*.90,v*(.72+.18*(j%4))))
+   for j in range(37):
+    x=rng.uniform(-4,4);y=rng.uniform(-.9,3.1);z=rng.uniform(.45,2.1)
+    o=ball('net_hat_cat',(0,0,0),(1,1,1),beige,steps=9)
+    for f,u,q in ((1,0,.001),(35,.2,.016),(69,.53,.028),(98,.80,.019),(120,1,.002)):
+     keys(o,f,(x+.92*u,y-3.6*u,z+.21*sin(pi*u)),(q*1.8,q,q*.64))
+   prev=79;pos=(5,-13.4,5.07);sc_target=(.0,0,1.24);span=12.8
+  elif k==18:
+   block('nen_vet_cat',(0,0,.009),(4.32,3.05,.021),ochre,stage)
+   root=token('moc_toc_do');root['gia_tri_minh_hoa']=1.0
+   wheel=cylinder('banh_mau',(-1.10,-.21,.58),.58,.342,black,stage,'X',36)
+   hub=cylinder('mam_mau',(-1.29,-.21,.58),.24,.053,steel,stage,'X',24)
+   for j in range(52):
+    at=12+j%29;a0=rng.uniform(.4,.98);rel=rng.uniform(.32,1.71)
+    code0=ball('hat_tung',(0,0,0),(1,1,1),beige if j%2 else ochre,steps=10)
+    for f,u,q in ((1,0,.001),(at,0,.013),(at+13,.46,.037),(at+32,1,.020),(115,1,.001)):
+     keys(code0,f,(-1.07+u*rel,-.16+u*(.96+.67*a0)+.12*sin(j),.06+.16*u+sin(u*pi)*a0*(1.1+(j%3)*.34)),(q,q*.61,q*.75))
+   for j in range(12):
+    x=-1.+.08*j
+    o=block('bung_bui_banh',(0,0,0),(1,1,1),warm)
+    for f,u,v in ((1,0,.034),(34,.27,.26),(63,.64,.61),(92,.91,.43),(120,1,.11)):keys(o,f,(x+u*.50,.04+u*1.75,.11+.47*sin(pi*u)+.09*sin(j)),(v,v*.60,v*.31))
+   prev=46;pos=(2.75,-6.9,3.48);sc_target=(-.27,.36,.67);span=6.15
+  else:
+   block('nen_ho',(0,.22,.019),(3.71,2.61,.038),basin,stage)
+   for x in (-1.56,1.56):block('vien_be_doc',(x,.32,.13),(.16,1.98,.26),basin,stage)
+   block('bo_tan',(0,1.91,.13),(1.57,.14,.25),basin,stage)
+   pool=block('nuoc_tran',(0,.51,.044),(1.55,1.51,.023),blu)
+   for f,v,q in ((1,.22,.04),(31,.43,.30),(60,.68,.71),(86,1,.96),(120,1,1)):
+    keys(pool,f,(0,.86-.28*v,.038),(1.53*v,1.47*q,.033))
+   p=ring('song_bien_do',(0,.12,.091),.61,.021,blu)
+   for f,q in ((1,.01),(34,.21),(56,1.10),(81,1.38),(120,1.61)):keys(p,f,None,(q,q,1))
+   for j in range(39):
+    a=2*pi*j/39;z1=.31+.62*rng.random();rad=.52+rng.random()*.83
+    o=ball('giot_nuoc',(0,0,0),(1,1,1),blu,steps=13)
+    at=23+(j%13)*3
+    for f,u,q in ((1,0,.002),(at,0,.017),(at+16,.55,.044),(at+35,1,.023),(120,1,.001)):
+     keys(o,f,(rad*cos(a)*u,.17+rad*sin(a)*u,.09+z1*sin(pi*u)),(q,q,q*1.26))
+   for j in range(5):
+    a=.37*j
+    line82('vet_tia_nuoc',[(.08*cos(a),.19+.07*sin(a),.09),(.29*cos(a),.19+.31*sin(a),.56),(.54*cos(a),.21+.63*sin(a),.46),(.99*cos(a),.26+1.12*sin(a),.086)],.017,blu)
+   prev=59;pos=(4.2,-7.41,4.45);sc_target=(0,.41,.36);span=6.88
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28
