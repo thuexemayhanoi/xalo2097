@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-010",
+  "nhan_vat": "Cha của Khải",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Minh Đức",
+  "samples": [
+    {
+      "tep": "GIONG-010-01.wav",
+      "cau": "Tôi biết anh đang nghe.",
+      "cam_xuc": "thuong",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3108,
+      "giay": 1.39677
+    },
+    {
+      "tep": "GIONG-010-02.wav",
+      "cau": "Cái máy vẫn còn chạy.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3109,
+      "giay": 1.61565
+    },
+    {
+      "tep": "GIONG-010-03.wav",
+      "cau": "Đừng bỏ tờ giấy ở lại.",
+      "cam_xuc": "gap",
+      "tempo": 0.99,
+      "pitch_semitone": -0.05,
+      "seed": 3110,
+      "giay": 1.56615
+    },
+    {
+      "tep": "GIONG-010-04.wav",
+      "cau": "Tôi đã nhìn thấy ánh đèn.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3111,
+      "giay": 1.60879
+    },
+    {
+      "tep": "GIONG-010-05.wav",
+      "cau": "Cứ đứng yên ở đó.",
+      "cam_xuc": "quyet",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3112,
+      "giay": 1.3744
+    },
+    {
+      "tep": "GIONG-010-06.wav",
+      "cau": "Anh mở cửa khi cần.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3113,
+      "giay": 1.57721
+    },
+    {
+      "tep": "GIONG-010-07.wav",
+      "cau": "Tôi nhớ cái xe cũ.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9249999999999999,
+      "pitch_semitone": -0.28,
+      "seed": 3114,
+      "giay": 1.6304
+    },
+    {
+      "tep": "GIONG-010-08.wav",
+      "cau": "Ta gặp nhau ở cuối đường.",
+      "cam_xuc": "thuong",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3115,
+      "giay": 1.71117
+    },
+    {
+      "tep": "GIONG-010-09.wav",
+      "cau": "Để tôi nói thêm một câu.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3116,
+      "giay": 1.7765
+    },
+    {
+      "tep": "GIONG-010-10.wav",
+      "cau": "Tôi sẽ chờ anh ở đây.",
+      "cam_xuc": "ket",
+      "tempo": 0.95,
+      "pitch_semitone": -0.16,
+      "seed": 3117,
+      "giay": 1.61002
+    }
+  ]
+}

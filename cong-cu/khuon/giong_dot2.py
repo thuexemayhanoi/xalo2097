@@ -3,6 +3,15 @@ from pathlib import Path
 import json,sys,subprocess,tempfile,os,math
 import numpy as np
 SETS={
+9:('Kỹ sư ngủ đông','Mai Anh',.90,-.14,[
+'Tôi đã tỉnh rồi.', 'Cho tôi xem ánh đèn.', 'Căn phòng lạnh quá.', 'Để tôi thở một lúc.',
+'Tôi tìm cái hộp màu xanh.', 'Hình như tôi đã nhớ ra.', 'Tôi cần xem lại trang cuối.',
+'Ta cứ đi theo đường sáng.', 'Tôi sẽ đi cùng mọi người.', 'Bây giờ thì phải bắt đầu.']),
+10:('Cha của Khải','Minh Đức',.95,-.16,[
+'Tôi biết anh đang nghe.', 'Cái máy vẫn còn chạy.', 'Đừng bỏ tờ giấy ở lại.',
+'Tôi đã nhìn thấy ánh đèn.', 'Cứ đứng yên ở đó.', 'Anh mở cửa khi cần.',
+'Tôi nhớ cái xe cũ.', 'Ta gặp nhau ở cuối đường.', 'Để tôi nói thêm một câu.', 'Tôi sẽ chờ anh ở đây.']),
+
 12:('Trưởng trạm thu phí','Hải Đăng',.97,-.29,[
 'Đến lượt tôi nói rồi.', 'Chẳng ai bảo phải vội.', 'Anh nhìn kỹ thêm đi.', 'Cái biển này nói rõ rồi.',
 'Tôi vẫn đang đợi đấy.', 'Cửa bên này đã đóng.', 'Tôi tưởng anh đã biết.', 'Chưa đến giờ đâu nhé.',
@@ -109,6 +118,8 @@ def build(code,where,t=None):
    if k==13:chain+=',lowpass=f=6950'
    if k==17:chain+=',equalizer=f=3300:t=q:w=1.5:g=-1.1'
    if k==19:chain+=',equalizer=f=1240:t=q:w=1.4:g=2.2,aecho=0.95:0.92:16:0.068,lowpass=f=7240'
+   if k==9 and j<5:chain+=',lowpass=f=6350'
+   if k==10:chain+=',highpass=f=135,lowpass=f=5940,aecho=0.96:0.90:17:0.062'
    y=np.frombuffer(ff(['-i',raw,'-af',chain,'-ac',1,'-f','f32le','pipe:1'],stdout=subprocess.PIPE).stdout,'<f4').copy()
    z=np.flatnonzero(abs(y)>max(.003,.032*np.max(abs(y))));assert len(z)>900,(code,j)
    y=y[max(0,z[0]-3600):min(len(y),z[-1]+6600)]
