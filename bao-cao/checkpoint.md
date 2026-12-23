@@ -365,3 +365,10 @@
 - Đợt 6/7 · V1 · lô 102: GIONG-009, GIONG-010 đã QA 40; chờ sửa không có, 627/698 Đạt, 18 lỗi, 71 chưa Đạt. Đợt 6: 85/89 Đạt.
 - Giọng: VieNeu-TTS 3.8.7, tokenizers 0.22.2, ONNX CPU offline. ASR chỉ hỗ trợ QA V1, không thay người nghe trước V2.
 - Tiếp tục đợt 7: VL-048 và VL-056. Theo mục 6, các lỗi đã sửa một lần vẫn chưa đạt được ghi riêng, quay lại sau vòng làm đủ mã. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 103: VL-056, QA 40. Tổng 628/698 Đạt; 18 lỗi; còn 70.
+- Kế tiếp: lô MAY-007, 008, 041, 042, 043, 044, 045, 072, 073, 074 đợt 7. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 7/7 · V1 · lô 103: VL-048 giữ Lỗi sau lần sửa; tổng 628/698 Đạt, 19 lỗi, 70 chưa Đạt.
+  - VL-048: Đã xem hai phiên bản, shader thủ tục mở được và có tấm thử 50 m. Sau lần chỉnh ảnh vẫn giống lớp nền nứt vảy hơn đất xám hạt mịn của Mặt Trăng. Chưa giao bản nháp; sẽ sửa ở vòng xử lý lỗi.
+- Kế tiếp: nhóm MAY đợt 7 theo Excel. Chưa viết kịch bản khi chưa đủ 698.

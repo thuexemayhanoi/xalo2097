@@ -5,6 +5,7 @@ import bpy
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2]
 GROUP={
+ 56:((.64,.663,.638),(.346,.391,.403),.70,.0),
  44:((.196,.104,.050),(.048,.024,.012),.58,.0),
  45:((.023,.142,.193),(.004,.038,.079),.08,.0),
  47:((.155,.077,.032),(.062,.224,.041),.86,.0),
@@ -165,6 +166,16 @@ def shader(code,k,amount,paint):
    link(mix(op('MAXIMUM',op('MULTIPLY',bark,.26),co),a,b),p.inputs['Base Color'])
    link(remap(co,0,1,.89,.68),p.inputs['Roughness'])
    bump(op('ADD',op('MULTIPLY',bark,.74),op('MULTIPLY',grit,.30)),.82,.037)
+ elif k==56:
+  thread=[]
+  for axis in ('X','Y'):
+   q=N.new('ShaderNodeTexWave');q.bands_direction=axis;q.inputs['Scale'].default_value=8.8;q.inputs['Distortion'].default_value=.19;link(uv,q.inputs['Vector']);thread.append(q.outputs['Fac'])
+  lay=op('MULTIPLY',thread[0],thread[1]);lay=remap(lay,.21,.73,.06,.94)
+  holes=remap(vor(uv,88),.002,.026,1,0)
+  shade=op('ADD',op('MULTIPLY',lay,.76),op('MULTIPLY',coverage,.32))
+  link(mix(shade,a,b),p.inputs['Base Color'])
+  p.inputs['Sheen Weight'].default_value=.34;p.inputs['Sheen Roughness'].default_value=.69
+  bump(op('SUBTRACT',op('MULTIPLY',lay,.61),op('MULTIPLY',holes,.47)),.62,.014)
  elif k==8:
   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(2,105,29)
   brush=noise(q.outputs[0],6,2)
@@ -351,6 +362,15 @@ def make(code,dest):
      o.rotation_euler.z=.11*math.sin(2.2*j)
    if idx==1:
     proxy=box('sample_50m',(0,75,.06),(50,50,.12),m,.003);proxy.hide_render=True
+  elif k in (48,56):
+   t=box('mat_dat_vai',(x,-.58,.042),(1.10,.67,.082),m,.015)
+   if k==48 and idx==1:
+    proxy=box('sample_50m',(0,75,.042),(50,50,.084),m,.003);proxy.hide_render=True
+   if k==56:
+    thread=mat(code,'chi_xam_tho',(.34,.37,.389),.79)
+    for j in range(9):
+     o=box('duong_keo_chi_vai',(x-.455+j*.111,-.75+.018*math.sin(j),.084),(.074,.021,.021),thread,.008);o.rotation_euler.z=.3*math.cos(j)
+    for j in range(2):box('lop_vai_nep_gio',(x,-.59+j*.043,.069),(.98,.054,.051),m,.026)
   elif k in (39,40,41,42):
    tr=box('mat_cat_muoi',(x,-.58,.060),(1.08,.68,.120),m,.011);tr['qa_material_surface_m']=50.
    if idx==1:

@@ -1,0 +1,13 @@
+{
+  "ma": "VL-048",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Đã xem hai phiên bản, shader thủ tục mở được và có tấm thử 50 m. Sau lần chỉnh ảnh vẫn giống lớp nền nứt vảy hơn đất xám hạt mịn của Mặt Trăng. Chưa giao bản nháp; sẽ sửa ở vòng xử lý lỗi.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "loi_con_lai": [
+    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+  ],
+  "cap_nhat": "2026-12-23"
+}
