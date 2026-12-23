@@ -1,0 +1,81 @@
+{
+  "ma": "MAY-051",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 137868,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.36,
+    1.68,
+    1.901
+  ],
+  "kich_thuoc_v2_m": [
+    3.364,
+    2.061,
+    2.428
+  ],
+  "object_v1_giu_ten": 10,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 24,
+  "khop": [
+    "MAY-051_khop_than_lo",
+    "MAY-051_khop_nap_khoi",
+    "MAY-051_khop_mi_mat_T",
+    "MAY-051_khop_mi_mat_P",
+    "MAY-051_khop_vai_T",
+    "MAY-051_khop_khuyu_T",
+    "MAY-051_khop_nam_cham_T",
+    "MAY-051_khop_xi_lanh_vai_T_1",
+    "MAY-051_khop_xi_lanh_vai_T_2",
+    "MAY-051_khop_vai_P",
+    "MAY-051_khop_khuyu_P",
+    "MAY-051_khop_nam_cham_P",
+    "MAY-051_khop_xi_lanh_vai_P_1",
+    "MAY-051_khop_xi_lanh_vai_P_2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-051.blend"
+  ],
+  "vat_lieu": [
+    "MAY-051_VL-001",
+    "MAY-051_VL-002",
+    "MAY-051_VL-010",
+    "MAY-051_VL-017",
+    "MAY-051_VL-019",
+    "MAY-051_day_dong",
+    "MAY-051_gam_xe",
+    "MAY-051_la_non",
+    "MAY-051_long_lo",
+    "MAY-051_nen_so",
+    "MAY-051_ong_xa_chay",
+    "MAY-051_sat_gi",
+    "MAY-051_so_son_tay",
+    "MAY-051_son_dam",
+    "MAY-051_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 51,
+  "giay_render": {
+    "preview.png": 29.61,
+    "goc-02.png": 19.88,
+    "goc-03.png": 19.68,
+    "goc-04.png": 24.97,
+    "can-canh.png": 45.77,
+    "turn.mp4": 187.4
+  },
+  "ram_dinh_mib": 1023.5,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-051",
+  "ghi_chu": "Robot Gom Sắt thân lò nung. Khớp: thân xoay trên mâm, vai, khuỷu, nam châm giữ thẳng đứng, hai mi mắt, nắp ống khói.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "ma": "MAY-034",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 49155,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.415,
+    3.884,
+    2.057
+  ],
+  "kich_thuoc_v2_m": [
+    2.424,
+    3.916,
+    2.354
+  ],
+  "object_v1_giu_ten": 29,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 21,
+  "khop": [
+    "MAY-034_khop_lai_khung_truoc",
+    "MAY-034_khop_trong_truoc",
+    "MAY-034_khop_trong_sau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-034.blend"
+  ],
+  "vat_lieu": [
+    "MAY-034_VL-001",
+    "MAY-034_VL-010",
+    "MAY-034_VL-017",
+    "MAY-034_co_dai",
+    "MAY-034_ong_xa_chay",
+    "MAY-034_reu.001",
+    "MAY-034_reu_vang",
+    "MAY-034_son_dam",
+    "MAY-034_son_vo",
+    "MAY-034_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 34,
+  "giay_render": {
+    "preview.png": 55.75,
+    "goc-02.png": 29.44,
+    "goc-03.png": 20.72,
+    "goc-04.png": 27.82,
+    "can-canh.png": 65.23,
+    "turn.mp4": 129.8
+  },
+  "ram_dinh_mib": 966.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-034",
+  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

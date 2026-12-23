@@ -65,5 +65,8 @@
   },
   "ram_dinh_mib": 1010.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-049",
-  "ghi_chu": "Máy lọc khí ghép từ 12 két nước cũ. Khớp: quạt két trước, quạt hút sau."
+  "ghi_chu": "Máy lọc khí ghép từ 12 két nước cũ. Khớp: quạt két trước, quạt hút sau.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

@@ -1,0 +1,68 @@
+{
+  "ma": "MAY-035",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 94340,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    8.23,
+    32.238,
+    29.66
+  ],
+  "kich_thuoc_v2_m": [
+    8.322,
+    31.184,
+    30.9
+  ],
+  "object_v1_giu_ten": 44,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 42,
+  "khop": [
+    "MAY-035_khop_quay_dinh",
+    "MAY-035_khop_cap_dung_dua"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-035.blend"
+  ],
+  "vat_lieu": [
+    "MAY-035_VL-001",
+    "MAY-035_VL-002",
+    "MAY-035_VL-021",
+    "MAY-035_be_tong_cu",
+    "MAY-035_co_dai",
+    "MAY-035_da_cu",
+    "MAY-035_gam_xe",
+    "MAY-035_long_chim_bien",
+    "MAY-035_nen_so",
+    "MAY-035_reu",
+    "MAY-035_reu_vang",
+    "MAY-035_son_dam",
+    "MAY-035_son_vo",
+    "MAY-035_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 35,
+  "giay_render": {
+    "preview.png": 19.22,
+    "goc-02.png": 13.41,
+    "goc-03.png": 13.22,
+    "goc-04.png": 10.62,
+    "can-canh.png": 23.32,
+    "turn.mp4": 106.7
+  },
+  "ram_dinh_mib": 1001.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-035",
+  "ghi_chu": "Cần trục cảng già cao 30 m: cáp chùng, móc nặng vẫn đung đưa. Khớp: đỉnh quay, cáp và móc đung đưa.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

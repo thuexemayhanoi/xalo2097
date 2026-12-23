@@ -357,6 +357,7 @@ def m008(D):  # dạng cuối 40 m: lấy nguyên lưới robot 9 m V2, thêm ch
     yb = max(cham(None, (0.0, 25, z), (0, -1, 0))[0].y for z in np.linspace(19.5, 34.0, 14)); thang(None, (0, yb + .42, 17.8), (0, yb + .42, 35.2), (0, 1, 0), .62)
     n_ = lambda *q: [o for o in (D.o(x) for x in q) if o]
     for j, L in CH.items(): q = D.them('chi_tiet_' + (j or 'than'), L, THEP, G, VA, DE, KHE, ON, CR, C, goc=36); j and D.gan(q, J[j])
+    va_mon = D.paint((.26, .13, .022), (.36, .22, .065), rough=.7, ban=.9, xuoc=.8, gi=.55, tl=.5, seed=8.8, ten='tam_va_vang_mon', chip=.02)
     mi = [o for o in D.v1 if 'mieng_son_phim' in o.name]
-    for o in mi: c, lo, hi = D.bb(o); s_ = 1 if c.x > 0 else -1; hit, n = cham(None, (c.x, -40, c.z), (0, 1, 0)); M, p = khung(hit, n); L = Luoi().nhap(Luoi().box((0, 0, 0), (.56, .46, .05), .02, 1), 0, M @ Matrix.Rotation(.26 * s_, 3, 'Z'), p); D.thay(o.name, L, VA)
+    for o in mi: c, lo, hi = D.bb(o); s_ = 1 if c.x > 0 else -1; hit, n = cham(None, (c.x, -40, c.z), (0, 1, 0)); M, p = khung(hit, n); Q_ = Luoi(); Q_.box((0, 0, 0), (.50, .40, .06), .02, 1, None, 0); [Q_.hexb((x * .19, y * .14, .030), .035, .030, 'Z', 1) for x in (-1, 1) for y in (-1, 1)]; Q_.box((0, 0, .034), (.22, .10, .010), .004, 1, None, 2); L = Luoi().nhap(Q_, None, M @ Matrix.Rotation(.10 * s_, 3, 'Z'), p); D.thay(o.name, L, va_mon, THEP, KHE)
     return dict(goc=((-33, 5), (35, 5), (150, 9), (-90, 3)), can=((0, -2.6, 29.8), .36, -20, 0), khung=72, thu=True, nguon='Lưới MAY-003 V2 của dự án phóng đúng tỉ lệ V1 (4,4354 lần), thêm chi tiết cỡ người và mảng vá dựng bằng mã', note='Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng.')

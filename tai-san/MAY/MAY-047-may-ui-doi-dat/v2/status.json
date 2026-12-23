@@ -1,0 +1,71 @@
+{
+  "ma": "MAY-047",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 100669,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.68,
+    5.477,
+    1.95
+  ],
+  "kich_thuoc_v2_m": [
+    4.176,
+    6.153,
+    3.003
+  ],
+  "object_v1_giu_ten": 55,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 24,
+  "khop": [
+    "MAY-047_khop_den_xoay_noc",
+    "MAY-047_khop_moc_xoi",
+    "MAY-047_khop_vo_moc",
+    "MAY-047_khop_ty_moc",
+    "MAY-047_khop_luoi_ui",
+    "MAY-047_khop_vo_nang",
+    "MAY-047_khop_ty_nang"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-047.blend"
+  ],
+  "vat_lieu": [
+    "MAY-047_VL-001",
+    "MAY-047_VL-001.001",
+    "MAY-047_VL-010",
+    "MAY-047_VL-017",
+    "MAY-047_VL-019",
+    "MAY-047_da_cu",
+    "MAY-047_dat_bam",
+    "MAY-047_dat_kho",
+    "MAY-047_gam_xe",
+    "MAY-047_nen_so",
+    "MAY-047_ong_xa_chay",
+    "MAY-047_sat_gi",
+    "MAY-047_so_son_tay",
+    "MAY-047_son_dam",
+    "MAY-047_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 47,
+  "giay_render": {
+    "preview.png": 37.31,
+    "goc-02.png": 29.48,
+    "goc-03.png": 27.19,
+    "goc-04.png": 30.86,
+    "can-canh.png": 22.39,
+    "turn.mp4": 211.8
+  },
+  "ram_dinh_mib": 997.7,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-047",
+  "ghi_chu": "Máy ủi Đội Đất lưỡi rộng 4,1 m. Khớp: tay đẩy nâng hạ lưỡi, móc xới, đèn xoay; xi lanh co duỗi theo."
+}
