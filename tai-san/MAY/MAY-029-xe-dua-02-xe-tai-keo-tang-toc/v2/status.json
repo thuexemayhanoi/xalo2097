@@ -1,8 +1,8 @@
 {
   "ma": "MAY-029",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 126460,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,6 +70,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-029",
   "ghi_chu": "Xe đua 02 vô chủ: đầu kéo mũi dài hạ nóc, máy nén lộ, bốn lốp trơn lớn, dù hãm và càng chống bốc đầu. Khớp: sáu bánh lăn, hai bánh trước lái. Máy chỉ là vỏ hình phim.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Hai lốp sau mỗi bên xuyên vào nhau 16,8 cm (lop_banh.002 với .004, .003 với .005, chỗ y khoảng 1,62), thấy rõ vệt cắt ở goc-04.png và khi xe quay ngang trong clip. Sửa: tăng khoảng cách hai trục từ 0,99 lên khoảng 1,20 m, hoặc giảm bán kính lốp từ 0,58 xuống khoảng 0,48 m.",
+    "Miệng khoét cho máy nén trên nắp ca pô (ma_truoc, y khoảng -2,27, z 1,38) có mặt bịt cùng kiểu MAY-028; máy nén che gần hết nên ít lộ. Sửa cùng hàm vo_ho.",
+    "Nếp lốp trơn làm viền lốp sau hơi gợn ở goc-04.png."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 126.460 tam giác, 3,10 × 6,37 × 2,57 m, đáy lốp từ -0,3 đến 0,2 cm. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh và khung clip. Bốn bánh sau lớn, hai ống xả đứng, máy nén, số 2 sơn tay: đúng yêu cầu.",
+    "Đo lốp sau: bánh trước của cụm y 0,543 đến 1,701; bánh sau của cụm y 1,533 đến 2,691; cùng bề ngang. Hai lốp ăn vào nhau 16,8 cm ở cả hai bên. Nền V1 đã có lỗi này.",
+    "Đánh lái ±18 độ: lốp trước không chạm chắn bùn hay thân ở 8 khung đã thử.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }

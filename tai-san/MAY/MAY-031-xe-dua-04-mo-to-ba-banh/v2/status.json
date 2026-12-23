@@ -1,8 +1,8 @@
 {
   "ma": "MAY-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 92656,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -63,6 +63,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-031",
   "ghi_chu": "Xe đua 04 vô chủ: ba bánh đuôi dài, yên trống võng dấu người ngồi, mũ bảo hiểm bỏ lại treo ở quai đuôi. Khớp: ba bánh lăn, cụm lái quay quanh cổ nghiêng. Máy chỉ là vỏ hình phim. Bản V1 đã dựng lại trước khi nâng V2.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Gai lốp trước đâm qua thành bên chắn bùn, đáy đèn pha chìm vào chắn bùn (x 0, y -1,2, z 0,84 đến 0,86), thấy ở can-canh.png; tránh quay cận bánh trước. Sửa: nâng chắn bùn và đèn khoảng 4 cm, nới thành bên 2 đến 3 cm.",
+    "Mặt kính đèn pha gãy góc chữ V, thấy ở can-canh.png. Sửa: tăng số vòng chỏm kính trong mat_dua.",
+    "Hai ống đứng của day_xe (x ±0,22, y 0,54 đến 0,64) nhô quá thanh khung, đầu trên cụt ở z 0,90, thấy ở can-canh.png. Sửa: cắt ngang thanh khung hoặc nối vào vỏ đuôi.",
+    "Mép sau yên giao với vỏ đuôi thành đường răng cưa ở can-canh.png. Sửa: hạ vỏ đuôi hoặc thêm nẹp che.",
+    "Bánh trước lún 1,9 cm khi đánh lái hết cỡ. Sửa: bù cao theo góc lái."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 92.656 tam giác, 2,04 × 3,63 × 1,50 m, đáy z 0,2 cm. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh và 9 khung clip. Ba bánh, đuôi dài, yên trống có mũ bảo hiểm bỏ lại, số 4: đúng yêu cầu.",
+    "Đánh lái: tay lái không chạm bình xăng ở 8 khung đã thử; bánh trước lún tối đa 1,9 cm.",
+    "Bánh trước đứng yên đã chạm lưới chắn bùn (372 cặp mặt), phuộc (142 và 78), đáy đèn (100). Ở trung cảnh trông như chắn bùn ôm sát, không lộ.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }

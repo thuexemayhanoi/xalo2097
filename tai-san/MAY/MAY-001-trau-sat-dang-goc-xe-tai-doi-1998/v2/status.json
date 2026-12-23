@@ -54,5 +54,9 @@
   "lo_v2": "0",
   "cap_nhat": "2026-12-23",
   "sua_sau_duyet": "2026-12-23: vân gỉ, bẩn, xước đọc theo vị trí ghi trong lưới nên bám theo xe khi chạy; hình khối và ảnh lúc đứng yên không đổi (đo lệch ảnh trung bình dưới 0,5/255, dời xe 1 m lệch 0).",
-  "sua_sau_qa": "23/12/2026: dựng lại lưới hai đèn pha (chóa, kính, viền) vì phép giảm lưới cũ làm mặt đèn vỡ; giữ tên, vị trí, cỡ, vật liệu. Bốn ảnh chụp lại cùng góc máy. turn.mp4 quay trước khi sửa. Script: cong-cu/v2/may/may001_den_pha.py. Chờ QA độc lập xem lại chỗ sửa."
+  "sua_sau_qa": "23/12/2026: dựng lại lưới hai đèn pha (chóa, kính, viền) vì phép giảm lưới cũ làm mặt đèn vỡ; giữ tên, vị trí, cỡ, vật liệu. Bốn ảnh chụp lại cùng góc máy. turn.mp4 quay trước khi sửa. Script: cong-cu/v2/may/may001_den_pha.py.",
+  "qa_cho_sua": {
+    "chap_nhan": true,
+    "nhan_xet": "Hai đèn pha đã liền: mặt kính tròn, kín trong viền, hết mảnh vỡ ở goc-04.png và ở 1 ảnh thử chụp gần. So file trước và sau khi vá: đủ 543 object, cùng tên, cha, vật liệu, ma trận; chỉ sáu lưới chao_den, vien_den, mat_den đổi, mép ngoài viền lệch không quá 3 mm. Ảnh chỉ khác ở vùng đèn. Lưu ý: turn.mp4 quay trước khi vá nên trong clip đèn vẫn là bản cũ, nên quay lại khi tiện."
+  }
 }

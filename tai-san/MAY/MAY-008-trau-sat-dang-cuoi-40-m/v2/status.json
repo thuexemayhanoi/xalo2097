@@ -1,8 +1,8 @@
 {
   "ma": "MAY-008",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 117670,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -77,6 +77,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-008",
   "ghi_chu": "Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Mặt hai đèn pha ở cabin ngực bị vỡ (MAY-008_mat_den, chao_den, vien_den và bản .001; tâm khoảng x ±3,5, y -7,3, z 25,4 m), thấy ngay ở can-canh.png. Sửa: chạy cách vá của may001_den_pha.py cho sáu lưới này theo tỉ lệ 4,4354, rồi chụp lại ảnh và clip.",
+    "Bốn ô vàng ở hai góc dưới kính lái trông như giấy dán. Sửa: thu nhỏ, thêm mép sơn mòn hoặc bỏ.",
+    "Ảnh không có người hay xe bên cạnh nên cỡ 40 m khó thấy. Nên chụp thêm một ảnh có người 1,7 m đứng cạnh chân.",
+    "Hồ sơ lệch số đo: ghi 117.670 tam giác và sâu 17,669 m; đo được 108.992 (cộng 424 ẩn) và 18,176 m. Cần ghi lại."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, đo 108.992 tam giác hiện cộng 424 ẩn, cao 39,83 m, đáy z = -0,02 m. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, 4 ảnh khớp và các khung rải đều của clip 9 giây.",
+    "Cabin 1998 ở giữa ngực, biển TRÂU SẮT đọc được, đèn vàng ấm, thang, lan can, cửa, mảng vá số 52 và 33.",
+    "Hai đèn pha là lưới cũ: chao_den 144, vien_den 118, mat_den 240 mặt, đúng số mặt của MAY-001 trước khi vá. Ảnh thử gần thấy mặt đèn mép răng cưa, lộ mảnh cam trong viền.",
+    "Đáy bàn chân đo 9 mốc trong 72 khung: chân trái đứng yên; chân bước từ -0,17 đến +0,17 m, nhỏ so với cỡ 40 m.",
+    "Khớp đều có giới hạn góc. Chưa dò va chạm giữa các tấm giáp ở mọi khung.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }

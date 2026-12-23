@@ -1,13 +1,13 @@
 {
   "ma": "MAY-031",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": null,
-  "qa": "Đủ ba bánh nhưng sau lần chỉnh mảnh tay nắm phía đuôi vẫn nổi tách thân trong hình 640×360. Không giao bản thử.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Nhận ra ba bánh, yên trống, đuôi dài. Đo 2,08 × 3,57 × 1,29 m, đáy z 0, đầu về -Y, 3.568 tam giác, mở được, có ảnh, nguồn, giấy phép. Lỗi cũ đã hết: tay nắm đuôi chạm thân. Còn thô: hai bánh sau cách khung 16,7 cm, chưa có trục nối. Trạng thái và lời QA trong status.json V1 vẫn là bản Lỗi cũ, cần ghi lại.",
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản thô V1"
   ],
   "cap_nhat": "2026-12-23",
   "metrics": {

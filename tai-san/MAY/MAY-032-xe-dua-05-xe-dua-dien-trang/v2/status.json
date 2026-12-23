@@ -1,8 +1,8 @@
 {
   "ma": "MAY-032",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 77091,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -59,6 +59,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-032",
   "ghi_chu": "Xe đua 05, đối thủ chính: điện, kín gió, không ghế lái, không cửa. Khớp: bốn bánh lăn, hai bánh trước lái, bản cánh sau dựng lên hãm gió. Bản V1 đã dựng lại trước khi nâng V2.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Vệt đen nhỏ trên đỉnh chắn bùn trước hai bên (x ±0,95 đến ±1,00, y -1,55 đến -1,60), thấy ở preview.png, can-canh.png, goc-02.png. Đó là mép tấm lót hốc bánh màu tối đâm qua vỏ trắng. Sửa: hạ tấm lót này 2 đến 3 cm.",
+    "Khe ghép trên vỏ đứt giữa chừng, đọc như vết xước. Sửa: kéo khe hết tấm hoặc bỏ đoạn cụt.",
+    "Số 5 xám trên nền trắng khó đọc từ xa. Nên đậm hơn một mức."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 77.091 tam giác, 2,60 × 4,82 × 1,28 m, đáy lốp từ -0,1 đến 0 cm. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, 8 khung clip và 1 ảnh thử gần vòm bánh.",
+    "Thân trắng kín gió, kính đen, không ghế, không cửa, dải sáng xanh lạnh, số 5: đúng yêu cầu và hợp phe Bạch Giáp, không bóng kiểu đồ chơi.",
+    "Mọi chi tiết liền một cụm khi dò khe 1,2 cm. Lốp trước không lòi qua vỏ ở đủ 24 khung đánh lái.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }

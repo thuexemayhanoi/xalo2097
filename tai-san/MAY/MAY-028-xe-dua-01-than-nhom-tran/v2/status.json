@@ -1,8 +1,8 @@
 {
   "ma": "MAY-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "tam_giac": 124610,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -68,6 +68,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-028",
   "ghi_chu": "Xe đua 01 vô chủ: thân nhôm trần tán đinh, ghế trống, hộp tự lái giữ vô lăng, một mắt cảm biến ở mũi, bốn bánh hở. Khớp: bốn bánh lăn, hai bánh trước lái cùng vô lăng. Máy chữ V chỉ là vỏ hình phim.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Khoang lái bị bịt bằng một tấm nhôm: ghế và vô lăng như mọc lên từ mặt kim loại, giữa có vết hội tụ hình nan quạt (MAY-028_than_dua, tâm x 0, y 0,10, z 0,82; thấy ở can-canh.png, goc-03.png). Có vẻ do hàm vo_ho trong nhom_028.py: danh sách T bị xóa dần trong vòng lặp nên các ô bên trong miệng không được bỏ. Sửa: giữ một bản T gốc để xét ô cần bỏ, dựng lại, bắn tia thử phải chạm ghế hoặc sàn z 0,40.",
+    "Miệng khoang máy sau cũng bị bịt cùng kiểu (y khoảng 1,27 đến 1,32, z 0,81), máy như cắm xuyên tấm nhôm. Sửa cùng lúc.",
+    "Hai giảm xóc trước lơ lửng: đầu trên ở x ±0,33, y -1,38, z 0,80 cách vỏ 4 cm (thấy ở preview.png). Sửa: thêm tai bắt chạm vỏ.",
+    "Mặt kính đèn mũi gãy thành góc chữ V, chưa cong tròn. Sửa: tăng số vòng của chỏm kính trong mat_dua."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 124.610 tam giác, 2,44 × 4,54 × 1,37 m, đáy lốp từ -0,2 đến 0,4 cm khi lăn. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, khung clip và 1 ảnh thử nhìn từ trên vào khoang lái.",
+    "Thân thấp tán đinh, bánh hở, số 1 sơn tay: đúng yêu cầu.",
+    "Bắn tia từ trên xuống lòng khoang lái: 11 × 14 điểm đều gặp vỏ nhôm ở z khoảng 0,76 đến 0,86 m, trong khi sàn khoang ở z 0,40 m. Hai mặt lưới lớn 0,36 m² mỗi mặt đang bịt miệng khoang.",
+    "Đầu hai giảm xóc trước cách vỏ thân 4,0 cm, không có tai bắt.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }

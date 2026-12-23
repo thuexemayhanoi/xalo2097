@@ -181,7 +181,7 @@ def m051(D):  # robot Gom Sắt: thân lò nung tráng men, miệng lò cười,
     for s in (-1, 1): L.tube(bo_goc([(s * .30, -.60, .27), (s * .30, -.70, .27), (s * .30, -.70, .20), (s * .30, -.63, .20)], .03, 4, kin=False), .016, 9, 5); L.box((s * .30, -.60, .24), (.10, .03, .16), .008, 1, None, 1)
     L.box((0, -.632, .425), (.62, .018, .135), .006, 1, (-24, 0, 0), 2); [L.hexb((x, -.640 + (z - .425) * -.45, z), .010, .008, (0, -1, .42), 5) for x in (-.285, .285) for z in (.385, .465)]
     L.lathe([(.46, .49), (.665, .49), (.675, .50), (.675, .535), (.655, .545), (.60, .550), (.60, .60), (.46, .60)], (0, 0, 0), 'Z', 72, 4); [L.hexb((math.cos(a) * .635, math.sin(a) * .635, .546), .013, .010, 'Z', 5) for a in [math.tau * i / 24 for i in range(24)]]; D.thay('de_hien', L, B['son'], B['va'], B['den'], B['gi'], B['gam'], B['thep'], goc=38)
-    L = Luoi(); L.text('GOM SẮT', .088, (0, -.6475, .4165), (66, 0, 0), 0, .002, min_=8); D.them('chu_gom_sat', L, B['trang'], goc=40)
+    L = Luoi(); L.text('GOM SẮT', .088, (0, -.6524, .4055), (66, 0, 0), 0, .002, min_=8); D.them('chu_gom_sat', L, B['trang'], goc=40)
     # thân lò: khoét miệng cười thật, có lòng lò gạch và than hồng bên trong
     rm, am_ = .71, 40.0; pt = lambda a, z, r=rm: Vector((math.sin(R(a)) * r, -math.cos(R(a)) * r, z)); zu = lambda a: 1.085 + .010 * (a / am_) ** 2; zl = lambda a: .835 + .240 * abs(a / am_) ** 1.8; RB = [(.60, .600), (.645, .612), (.680, .645), (.700, .690), (rm, .740)] + [(rm, .76 + .02 * i) for i in range(33)] + [(rm * math.cos(f), 1.41 + .46 * math.sin(f)) for f in [R(90) * i / 13 for i in range(1, 13)]]; n = 120; L = Luoi(); V = [pt(360 * j / n - 180, z, r) for r, z in RB for j in range(n)] + [Vector((0, 0, 1.872))]; F = []; m = len(RB)
     for i in range(m - 1):

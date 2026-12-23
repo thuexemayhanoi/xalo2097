@@ -1,0 +1,185 @@
+[
+ {
+  "ma": "MAY-008",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, đo 108.992 tam giác hiện cộng 424 ẩn, cao 39,83 m, đáy z = -0,02 m. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh, 4 ảnh khớp và các khung rải đều của clip 9 giây.",
+   "Cabin 1998 ở giữa ngực, biển TRÂU SẮT đọc được, đèn vàng ấm, thang, lan can, cửa, mảng vá số 52 và 33.",
+   "Hai đèn pha là lưới cũ: chao_den 144, vien_den 118, mat_den 240 mặt, đúng số mặt của MAY-001 trước khi vá. Ảnh thử gần thấy mặt đèn mép răng cưa, lộ mảnh cam trong viền.",
+   "Đáy bàn chân đo 9 mốc trong 72 khung: chân trái đứng yên; chân bước từ -0,17 đến +0,17 m, nhỏ so với cỡ 40 m.",
+   "Khớp đều có giới hạn góc. Chưa dò va chạm giữa các tấm giáp ở mọi khung.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mặt hai đèn pha ở cabin ngực bị vỡ (MAY-008_mat_den, chao_den, vien_den và bản .001; tâm khoảng x ±3,5, y -7,3, z 25,4 m), thấy ngay ở can-canh.png. Sửa: chạy cách vá của may001_den_pha.py cho sáu lưới này theo tỉ lệ 4,4354, rồi chụp lại ảnh và clip.",
+   "Bốn ô vàng ở hai góc dưới kính lái trông như giấy dán. Sửa: thu nhỏ, thêm mép sơn mòn hoặc bỏ.",
+   "Ảnh không có người hay xe bên cạnh nên cỡ 40 m khó thấy. Nên chụp thêm một ảnh có người 1,7 m đứng cạnh chân.",
+   "Hồ sơ lệch số đo: ghi 117.670 tam giác và sâu 17,669 m; đo được 108.992 (cộng 424 ẩn) và 18,176 m. Cần ghi lại."
+  ],
+  "nhan_xet": "Dáng robot khổng lồ và cabin ngực đúng yêu cầu, chất liệu cùng nhà Trâu Sắt. Chưa đạt vì mặt đèn pha, chi tiết nhận diện chính, còn vỡ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-028",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 124.610 tam giác, 2,44 × 4,54 × 1,37 m, đáy lốp từ -0,2 đến 0,4 cm khi lăn. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh, khung clip và 1 ảnh thử nhìn từ trên vào khoang lái.",
+   "Thân thấp tán đinh, bánh hở, số 1 sơn tay: đúng yêu cầu.",
+   "Bắn tia từ trên xuống lòng khoang lái: 11 × 14 điểm đều gặp vỏ nhôm ở z khoảng 0,76 đến 0,86 m, trong khi sàn khoang ở z 0,40 m. Hai mặt lưới lớn 0,36 m² mỗi mặt đang bịt miệng khoang.",
+   "Đầu hai giảm xóc trước cách vỏ thân 4,0 cm, không có tai bắt.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Khoang lái bị bịt bằng một tấm nhôm: ghế và vô lăng như mọc lên từ mặt kim loại, giữa có vết hội tụ hình nan quạt (MAY-028_than_dua, tâm x 0, y 0,10, z 0,82; thấy ở can-canh.png, goc-03.png). Có vẻ do hàm vo_ho trong nhom_028.py: danh sách T bị xóa dần trong vòng lặp nên các ô bên trong miệng không được bỏ. Sửa: giữ một bản T gốc để xét ô cần bỏ, dựng lại, bắn tia thử phải chạm ghế hoặc sàn z 0,40.",
+   "Miệng khoang máy sau cũng bị bịt cùng kiểu (y khoảng 1,27 đến 1,32, z 0,81), máy như cắm xuyên tấm nhôm. Sửa cùng lúc.",
+   "Hai giảm xóc trước lơ lửng: đầu trên ở x ±0,33, y -1,38, z 0,80 cách vỏ 4 cm (thấy ở preview.png). Sửa: thêm tai bắt chạm vỏ.",
+   "Mặt kính đèn mũi gãy thành góc chữ V, chưa cong tròn. Sửa: tăng số vòng của chỏm kính trong mat_dua."
+  ],
+  "nhan_xet": "Thân nhôm và số sơn tay rất đẹp, nhận ra ngay. Chưa đạt vì khoang lái bị bịt kín, nhìn trung cảnh từ trên xuống là thấy.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-029",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 126.460 tam giác, 3,10 × 6,37 × 2,57 m, đáy lốp từ -0,3 đến 0,2 cm. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh và khung clip. Bốn bánh sau lớn, hai ống xả đứng, máy nén, số 2 sơn tay: đúng yêu cầu.",
+   "Đo lốp sau: bánh trước của cụm y 0,543 đến 1,701; bánh sau của cụm y 1,533 đến 2,691; cùng bề ngang. Hai lốp ăn vào nhau 16,8 cm ở cả hai bên. Nền V1 đã có lỗi này.",
+   "Đánh lái ±18 độ: lốp trước không chạm chắn bùn hay thân ở 8 khung đã thử.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai lốp sau mỗi bên xuyên vào nhau 16,8 cm (lop_banh.002 với .004, .003 với .005, chỗ y khoảng 1,62), thấy rõ vệt cắt ở goc-04.png và khi xe quay ngang trong clip. Sửa: tăng khoảng cách hai trục từ 0,99 lên khoảng 1,20 m, hoặc giảm bán kính lốp từ 0,58 xuống khoảng 0,48 m.",
+   "Miệng khoét cho máy nén trên nắp ca pô (ma_truoc, y khoảng -2,27, z 1,38) có mặt bịt cùng kiểu MAY-028; máy nén che gần hết nên ít lộ. Sửa cùng hàm vo_ho.",
+   "Nếp lốp trơn làm viền lốp sau hơi gợn ở goc-04.png."
+  ],
+  "nhan_xet": "Đầu kéo đua chắc, rõ dáng, sơn đỏ mòn có lý do. Chưa đạt vì hai lốp lớn, điểm nhấn của món, đang lồng vào nhau.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-030",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 108.633 tam giác, 2,52 × 4,58 × 2,15 m, đáy z 0,5 cm ở tư thế đứng. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh và khung clip. Khung ống, giảm xóc dài đỏ, số 3, dàn đèn nóc, cờ: đúng yêu cầu.",
+   "Càng, phuộc và bánh nhún theo nhau, có giới hạn; lái ±20 độ.",
+   "Đo đáy lốp từng khung: từ -10,4 đến +9,5 cm trong khi sàn phẳng và thân xe đứng yên.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bánh xuyên sàn 10,4 cm và nhấc hở 9,5 cm khi nhún: khung blend 4 và 15 (bánh 1, 4 lún), 10 và 21 (bánh 2, 3 lún). Trong turn.mp4 khoảng khung 9 lốp trước bị sàn cắt phẳng. Sửa: cho thân nhún, nghiêng còn bánh giữ sàn; hoặc đặt gò cát dưới bánh.",
+   "Đế cột cờ co_hieu (x -0,67, y 1,78, z 0,98 đến 1,08) cách khung gần nhất 4,5 cm, như lơ lửng cạnh ống xả ở goc-03.png. Sửa: thêm tai kẹp vào ống.",
+   "Mặt kính đèn mũi gãy góc chữ V. Sửa cùng hàm mat_dua."
+  ],
+  "nhan_xet": "Bọ cát rõ dáng, chi tiết cơ khí tốt, ảnh tĩnh dùng được. Chưa đạt vì chuyển động nhún làm bánh lún và bay khỏi sàn.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-031",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 92.656 tam giác, 2,04 × 3,63 × 1,50 m, đáy z 0,2 cm. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh và 9 khung clip. Ba bánh, đuôi dài, yên trống có mũ bảo hiểm bỏ lại, số 4: đúng yêu cầu.",
+   "Đánh lái: tay lái không chạm bình xăng ở 8 khung đã thử; bánh trước lún tối đa 1,9 cm.",
+   "Bánh trước đứng yên đã chạm lưới chắn bùn (372 cặp mặt), phuộc (142 và 78), đáy đèn (100). Ở trung cảnh trông như chắn bùn ôm sát, không lộ.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Gai lốp trước đâm qua thành bên chắn bùn, đáy đèn pha chìm vào chắn bùn (x 0, y -1,2, z 0,84 đến 0,86), thấy ở can-canh.png; tránh quay cận bánh trước. Sửa: nâng chắn bùn và đèn khoảng 4 cm, nới thành bên 2 đến 3 cm.",
+   "Mặt kính đèn pha gãy góc chữ V, thấy ở can-canh.png. Sửa: tăng số vòng chỏm kính trong mat_dua.",
+   "Hai ống đứng của day_xe (x ±0,22, y 0,54 đến 0,64) nhô quá thanh khung, đầu trên cụt ở z 0,90, thấy ở can-canh.png. Sửa: cắt ngang thanh khung hoặc nối vào vỏ đuôi.",
+   "Mép sau yên giao với vỏ đuôi thành đường răng cưa ở can-canh.png. Sửa: hạ vỏ đuôi hoặc thêm nẹp che.",
+   "Bánh trước lún 1,9 cm khi đánh lái hết cỡ. Sửa: bù cao theo góc lái."
+  ],
+  "nhan_xet": "Mô tô ba bánh rất rõ, có câu chuyện ở yên trống và mũ bỏ lại. Vừa đủ dùng ở trung cảnh, chưa quay cận bánh trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Nhận ra ba bánh, yên trống, đuôi dài. Đo 2,08 × 3,57 × 1,29 m, đáy z 0, đầu về -Y, 3.568 tam giác, mở được, có ảnh, nguồn, giấy phép. Lỗi cũ đã hết: tay nắm đuôi chạm thân. Còn thô: hai bánh sau cách khung 16,7 cm, chưa có trục nối. Trạng thái và lời QA trong status.json V1 vẫn là bản Lỗi cũ, cần ghi lại."
+  }
+ },
+ {
+  "ma": "MAY-032",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 77.091 tam giác, 2,60 × 4,82 × 1,28 m, đáy lốp từ -0,1 đến 0 cm. Có nguồn và giấy phép.",
+   "Đã xem 5 ảnh, 8 khung clip và 1 ảnh thử gần vòm bánh.",
+   "Thân trắng kín gió, kính đen, không ghế, không cửa, dải sáng xanh lạnh, số 5: đúng yêu cầu và hợp phe Bạch Giáp, không bóng kiểu đồ chơi.",
+   "Mọi chi tiết liền một cụm khi dò khe 1,2 cm. Lốp trước không lòi qua vỏ ở đủ 24 khung đánh lái.",
+   "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vệt đen nhỏ trên đỉnh chắn bùn trước hai bên (x ±0,95 đến ±1,00, y -1,55 đến -1,60), thấy ở preview.png, can-canh.png, goc-02.png. Đó là mép tấm lót hốc bánh màu tối đâm qua vỏ trắng. Sửa: hạ tấm lót này 2 đến 3 cm.",
+   "Khe ghép trên vỏ đứt giữa chừng, đọc như vết xước. Sửa: kéo khe hết tấm hoặc bỏ đoạn cụt.",
+   "Số 5 xám trên nền trắng khó đọc từ xa. Nên đậm hơn một mức."
+  ],
+  "nhan_xet": "Xe đối thủ gọn, lạnh, tách hẳn các xe gỉ còn lại. Dùng được ở trung cảnh, chỉ cần dọn vệt đen trên vòm bánh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Nhận ra xe đua trắng thấp, kín, không ghế. Đo 2,69 × 4,72 × 1,23 m, đáy z 0, đầu về -Y, 4.492 tam giác, mở được, có ảnh, nguồn, giấy phép. Lỗi cũ đã hết: mui kính chạm khoang (khe 0,2 cm), khoang chạm thân. Còn thô: hai dải đèn trước nổi 6,6 cm trên nắp. Trạng thái và lời QA trong status.json V1 vẫn là bản Lỗi cũ, cần ghi lại."
+  }
+ }
+]

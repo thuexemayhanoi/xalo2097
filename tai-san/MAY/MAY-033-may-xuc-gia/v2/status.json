@@ -1,0 +1,74 @@
+{
+  "ma": "MAY-033",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 63949,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.618,
+    6.946,
+    3.773
+  ],
+  "kich_thuoc_v2_m": [
+    2.54,
+    7.002,
+    3.849
+  ],
+  "object_v1_giu_ten": 90,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 18,
+  "khop": [
+    "MAY-033_khop_mam_quay",
+    "MAY-033_khop_can_may",
+    "MAY-033_khop_tay_gau",
+    "MAY-033_khop_vo_nang",
+    "MAY-033_khop_ty_nang",
+    "MAY-033_khop_vo_tay",
+    "MAY-033_khop_ty_tay",
+    "MAY-033_khop_vo_gau",
+    "MAY-033_khop_ty_gau",
+    "MAY-033_khop_gau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-033.blend"
+  ],
+  "vat_lieu": [
+    "MAY-033_VL-001",
+    "MAY-033_VL-010",
+    "MAY-033_VL-017",
+    "MAY-033_VL-021",
+    "MAY-033_co_dai",
+    "MAY-033_da_cu",
+    "MAY-033_gam_xe",
+    "MAY-033_long_chim",
+    "MAY-033_ong_xa_chay",
+    "MAY-033_reu",
+    "MAY-033_reu_vang",
+    "MAY-033_rom",
+    "MAY-033_son_dam",
+    "MAY-033_son_vo",
+    "MAY-033_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 33,
+  "giay_render": {
+    "preview.png": 45.6,
+    "goc-02.png": 29.55,
+    "goc-03.png": 29.73,
+    "goc-04.png": 28.3,
+    "can-canh.png": 60.56,
+    "turn.mp4": 128.9
+  },
+  "ram_dinh_mib": 997.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-033",
+  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo."
+}

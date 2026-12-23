@@ -1,8 +1,8 @@
 {
   "ma": "MAY-030",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 108633,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -87,6 +87,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-030",
   "ghi_chu": "Xe đua 03 vô chủ: bọ cát khung ống, thùng tôn vàng cháy, ghế trống. Khớp: bốn bánh lăn, hai bánh trước lái, bốn góc treo nhún độc lập kéo theo càng và phuộc.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bánh xuyên sàn 10,4 cm và nhấc hở 9,5 cm khi nhún: khung blend 4 và 15 (bánh 1, 4 lún), 10 và 21 (bánh 2, 3 lún). Trong turn.mp4 khoảng khung 9 lốp trước bị sàn cắt phẳng. Sửa: cho thân nhún, nghiêng còn bánh giữ sàn; hoặc đặt gò cát dưới bánh.",
+    "Đế cột cờ co_hieu (x -0,67, y 1,78, z 0,98 đến 1,08) cách khung gần nhất 4,5 cm, như lơ lửng cạnh ống xả ở goc-03.png. Sửa: thêm tai kẹp vào ống.",
+    "Mặt kính đèn mũi gãy góc chữ V. Sửa cùng hàm mat_dua."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 108.633 tam giác, 2,52 × 4,58 × 2,15 m, đáy z 0,5 cm ở tư thế đứng. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh và khung clip. Khung ống, giảm xóc dài đỏ, số 3, dàn đèn nóc, cờ: đúng yêu cầu.",
+    "Càng, phuộc và bánh nhún theo nhau, có giới hạn; lái ±20 độ.",
+    "Đo đáy lốp từng khung: từ -10,4 đến +9,5 cm trong khi sàn phẳng và thân xe đứng yên.",
+    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "40",
+  "cap_nhat": "2026-12-23"
 }
