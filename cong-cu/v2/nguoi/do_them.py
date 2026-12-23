@@ -25,6 +25,23 @@ def bam_truoc(s, D, cao=.008, n=60):
 def mo_mat(s, key, tren=.040, rong=.052):
     """Cắt mái tóc CC0 che mắt: bỏ mảng tóc nằm trước mặt, thấp hơn lông mày."""
     o = s.phu[key]; H = G.hinh_goc(s, o); L, Rr = G.moc_mat(s); xau = lambda p, k=0.: p[1] < L.y + .030 + k * .6 and abs(p[0]) < rong + k and p[2] < L.z + tren + k; s.xau_toc = xau; return o
+def ha_rang(s, tren=.0036, duoi=.0030):
+    """Hạ hai hàm răng vài mm để há miệng thấy cả răng trên; lúc ngậm miệng môi vẫn che kín."""
+    o = s.phu.get('teeth_base')
+    if o is None: return
+    g = phan(o); P = G.hinh_goc(s, o); tb = {i: P[g == i][:, 2].mean() for i in np.unique(g)}; giua = np.median(P[:, 2]); d = np.array([-(tren if tb[i] > giua else duoi) for i in g]); kb = o.data.shape_keys.key_blocks if o.data.shape_keys else None
+    for D in ([k.data for k in kb] if kb else [o.data.vertices]):
+        for i, v in enumerate(D): v.co = v.co + Vector((0, 0, d[i]))
+def ep_toc(s, key, k=.22, tu=.009):
+    """Ép khối tóc CC0 sát đầu và cổ hơn, bớt phồng kiểu mũ bảo hiểm."""
+    o = s.phu[key]; H = G.hinh_goc(s, o); bv = cay(s, False); n = len(H); D = np.zeros((n, 3))
+    for i, p in enumerate(H):
+        h, nn, _, d = bv.find_nearest(Vector(p))
+        if h and d > tu: D[i] = np.array(h - Vector(p)) / d * (d - tu) * (1 - k)
+    E = np.array([tuple(e.vertices) for e in o.data.edges]); C = np.maximum(np.bincount(E.ravel(), minlength=n), 1)[:, None]
+    for _ in range(12): A = np.zeros_like(D); np.add.at(A, E[:, 0], D[E[:, 1]]); np.add.at(A, E[:, 1], D[E[:, 0]]); D = .4 * D + .6 * A / C
+    for i, v in enumerate(o.data.vertices): v.co = v.co + Vector(D[i])
+    o.data.update()
 def cat_the(s, key, le=.030):
     """Sau khi đã mọc sợi: bỏ hẳn mảng thẻ tóc quanh vùng mặt, chỉ còn sợi thật tạo đường mái."""
     o = s.phu[key]; H = G.hinh_goc(s, o); bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm, geom=[bm.verts[i] for i, p in enumerate(H) if s.xau_toc(p, le)], context='VERTS'); bm.to_mesh(o.data); bm.free()
@@ -35,6 +52,7 @@ def nen_da_dau(s, key, mau):
         if P[i][2] > L.z - .06 and P[i][1] > L.y + (.012 if P[i][2] > L.z + .055 else .062):
             h = th.find_nearest(Vector(P[i]), .022)
             if h[0]: v[i] = 1 if P[i][1] > L.y + .10 else min(1, al(h[0], h[2]) * 1.2)
+    if key == 'short01': i = np.nonzero((P[:, 2] > L.z - .06) & (np.arange(len(P)) < 13380))[0]; v[i] = np.clip((G.lam_mem(P[i], P[i], v[i], .014) - .30) * 2.4, 0, 1)
     G.thuoc_tinh(s, 'da_dau', v)
     for sl in s.body.material_slots:
         N, K, b = G._nut(sl.material)
@@ -200,16 +218,25 @@ def day_deo(s, ten, mt, diem, r=.012, det=.0035, n=60, ao=True):
     for a, b in zip(D, D[1:]): tg.append(tg[-1] + (b - a).length)
     for i in range(n + 1):
         t = tg[-1] * i / n; k = max(q for q in range(len(D) - 1) if tg[q] <= t + 1e-9); p = D[k].lerp(D[k + 1], (t - tg[k]) / max(1e-6, tg[k + 1] - tg[k])); h, nn, _, d = bv.find_nearest(p); P.append((h + nn * .003 if d < .09 else p, nn))
-    for _ in range(3): P = [P[0]] + [((P[i - 1][0] + P[i][0] * 2 + P[i + 1][0]) / 4, P[i][1]) for i in range(1, n)] + [P[-1]]
-    for i, (p, nn) in enumerate(P):   # không cho dây chìm vào áo
-        h, n2, _, d = bv.find_nearest(p); cao_ = .0045 + .10 * r
-        if h and d < .05:
-            n2 = (n2 + nn).normalized() if n2.dot(nn) > 0 else n2; q = bv.ray_cast(p + n2 * .05, -n2, .09)[0] or h
-            if (p - q).dot(n2) < cao_: P[i] = (q + n2 * cao_, n2)
-    for _ in range(3): P = [P[0]] + [((P[i - 1][0] + P[i][0] * 2 + P[i + 1][0]) / 4, (P[i - 1][1] + P[i][1] + P[i + 1][1]).normalized()) for i in range(1, n)] + [P[-1]]
+    muot_ = lambda P, k: [P[0]] + [((P[i - 1][0] * k + P[i][0] * 2 + P[i + 1][0] * k) / (2 + 2 * k), (P[i - 1][1] + P[i][1] + P[i + 1][1]).normalized()) for i in range(1, n)] + [P[-1]]
+    for vong in range(7):   # dây căng: kéo thẳng qua chỗ lõm rồi chỉ đẩy ra ở chỗ chạm áo
+        for _ in range(8 if vong < 6 else 2): P = muot_(P, 1.0)
+        if vong == 6: break
+        for i, (p, nn) in enumerate(P):
+            h, n2, _, d = bv.find_nearest(p); cao_ = .0045 + .10 * r
+            if h and d < .05:
+                n2 = (n2 + nn).normalized() if n2.dot(nn) > 0 else n2; q = bv.ray_cast(p + n2 * .05, -n2, .09)[0] or h
+                if (p - q).dot(n2) < cao_: P[i] = (q + n2 * cao_, n2)
     BB = [(P[min(n, i + 1)][0] - P[max(0, i - 1)][0]).normalized().cross(P[i][1]).normalized() for i in range(n + 1)]
     for i in range(1, n + 1): BB[i] = -BB[i] if BB[i].dot(BB[i - 1]) < 0 else BB[i]
     for _ in range(6): BB = [BB[0]] + [(BB[i - 1] + BB[i] + BB[i + 1]).normalized() for i in range(1, n)] + [BB[-1]]
+    na = [0.] * (n + 1)   # cả bề ngang dây phải nằm trên mặt áo, kể cả chỗ ve áo gồ lên
+    for i, ((p, nn), B) in enumerate(zip(P, BB)):
+        for e in (-1.15, -.6, 0, .6, 1.15):
+            q = p + B * r * e; h = bv.ray_cast(q + nn * .05, -nn, .075)[0]
+            if h: na[i] = max(na[i], min(.022, .0035 + (h - q).dot(nn)))
+    for _ in range(10): na = [max(na[i], (na[max(0, i - 1)] + na[min(n, i + 1)]) / 2 * .985) for i in range(n + 1)]
+    P = [(p + nn * k, nn) for (p, nn), k in zip(P, na)]
     V = []
     for (p, nn), B in zip(P, BB): V += [p - B * r, p + B * r]
     return trong_so(s, vat(s, ten, V, [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(n)], mt, day=det))
@@ -286,7 +313,7 @@ def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma
     q = _soi(s, 'rau_soi', Q, mau, .00010); return bo_xuong(s, q, xuong)
 def toc_dai(s, key, n=15000, mau=(.020, .013, .010), dai=(.10, .19), seed=5, pt=12, phan_ngoi=0., ban_kinh=.00011, buoc_toc=None, goc_buoc=None):
     """Tóc dài từng sợi chạy trên bề mặt kiểu tóc CC0: rẽ ngôi, xuôi theo trọng lực; goc_buoc = điểm buộc thì sợi phần sọ hướng về đó."""
-    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n)
+    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < .035; ng[bay_] += G_.uniform(.002, .008, int(bay_.sum()))
     for i in range(n):
         p = Vector(X[i]); h, nn, fi, _ = bv.find_nearest(p)
         if al(p, fi) < .35: continue

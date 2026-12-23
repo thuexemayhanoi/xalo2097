@@ -7,17 +7,18 @@ BIEU_CAM = {
  'cuoi_lon': {M+'upward-retraction': .72, M+'open': .15, M+'corner-puller': .35, M+'elevation': .42, N+'elevation': .15, E+'slit': .48, B+'up': .12, N+'dilatation': .2},
  'buon': {B+'inner-up': .85, M+'depression': .62, E+'closure': .12, N+'depression': .2},
  'khoc_nen': {B+'inner-up': 1.0, B+'down': .35, E+'slit': .75, M+'depression': .55, M+'depression-retraction': .22, M+'compression': .30, N+'elevation': .35, 'neck-platysma': .5},
- 'gian': {B+'down': 1.0, E+'opened-up': .42, M+'parling': .55, M+'elevation': .40, M+'depression': .45, M+'open': .05, N+'dilatation': .9, N+'elevation': .55, 'neck-platysma': .35},
- 'quat': {B+'down': 1.0, E+'opened-up': .2, M+'open': .56, M+'depression-retraction': .10, M+'elevation': .62, N+'dilatation': .9, N+'elevation': .55, 'neck-platysma': .8},
- 'so': {B+'inner-up': .85, B+'up': .55, E+'opened-up': .95, M+'retraction': .30, M+'parling': .45, M+'open': .12, M+'elevation': .22, 'neck-platysma': .7},
- 'hoang_hot': {B+'inner-up': .7, B+'up': .9, E+'opened-up': 1.1, M+'open': .50, M+'retraction': .06, M+'elevation': .45, 'neck-platysma': .9},
+ 'gian': {B+'down': 1.0, E+'opened-up': .42, M+'parling': .55, M+'elevation': .40, M+'depression': .45, M+'open': .05, N+'dilatation': .9, N+'elevation': .55, 'neck-platysma': .08},
+ 'quat': {B+'down': 1.0, E+'opened-up': .2, M+'open': .56, M+'depression-retraction': .10, M+'elevation': .62, N+'dilatation': .9, N+'elevation': .55, 'neck-platysma': .0},
+ 'so': {B+'inner-up': .85, B+'up': .55, E+'opened-up': .95, M+'retraction': .30, M+'parling': .45, M+'open': .12, M+'elevation': .22, 'neck-platysma': .15},
+ 'hoang_hot': {B+'inner-up': .7, B+'up': .9, E+'opened-up': 1.1, M+'open': .50, M+'retraction': .06, M+'elevation': .45, 'neck-platysma': .0},
  'ngac_nhien': {B+'up': 1.0, E+'opened-up': .8, M+'open': .30, M+'protusion': .18},
  'ghe_tom': {N+'elevation': .95, N+'compression': .5, B+'down': .55, E+'slit': .40, M+'elevation': .45, M+'depression': .25},
- 'dau_don': {B+'down': .75, B+'inner-up': .45, E+'slit': 1.0, M+'part-later': .42, M+'upward-retraction': .18, N+'elevation': .5, 'neck-platysma': .5},
+ 'dau_don': {B+'down': .75, B+'inner-up': .45, E+'slit': 1.0, M+'part-later': .42, M+'upward-retraction': .18, N+'elevation': .5, 'neck-platysma': .15},
  'met_moi': {E+'closure': .52, B+'inner-up': .60, M+'depression': .42, M+'parling': .38, M+'open': .05, N+'depression': .25},
  'nghi_ngo': {B+'left-extern-up': .95, B+'left-up': .45, B+'right-down': .70, E+'right-slit': .45, E+'left-slit': .12, M+'pursing': .22, M+'compression': .22},
  'quyet_tam': {B+'down': .42, B+'extern-up': .30, E+'slit': .16, M+'compression': .95, M+'corner-puller': .12, N+'dilatation': .55},
 }
+# neck-platysma kéo rách khoé miệng khi đang há: chỉ dùng mạnh lúc ngậm miệng
 KHAU_HINH = {
  'nghi': {}, 'A': {M+'open': .52, M+'parling': .20}, 'AW': {M+'open': .32, M+'parling': .25}, 'E': {M+'open': .26, M+'retraction': .60, M+'parling': .20}, 'EE': {M+'open': .13, M+'retraction': .75, M+'parling': .30}, 'I': {M+'open': .05, M+'retraction': .85, M+'parling': .30},
  'O': {M+'open': .36, M+'protusion': .50, M+'pursing': .25}, 'OO': {M+'open': .20, M+'protusion': .60, M+'pursing': .50}, 'U': {M+'open': .07, M+'protusion': .55, M+'pursing': .78}, 'UW': {M+'open': .05, M+'retraction': .42, M+'parling': .45, M+'depression': .10}, 'OW': {M+'open': .34, M+'part-later': .25, M+'parling': .10, M+'depression': .12},

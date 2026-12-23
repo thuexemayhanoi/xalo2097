@@ -1,8 +1,8 @@
 {
   "ma": "VL-055",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 78,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,47 +51,14 @@
   "mat_rong_m": 1.5,
   "ti_le_bang": 0.14,
   "giay_render": {
-    "preview.png": 33.7,
-    "kiem-lap.png": 7.25,
-    "can-canh.png": 13.36
+    "preview.png": 32.12,
+    "kiem-lap.png": 11.88,
+    "can-canh.png": 19.4
   },
-  "tong_giay": 54.76,
+  "tong_giay": 63.87,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 866.4,
+  "ram_dinh_mib": 862.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "kiem-lap: hai vệt sáng hình nón đối đỉnh cắt ngang tâm mặt phẳng. Thấy ngay.",
-    "Hai tấm phẳng ở preview: vân xòe như chong chóng quanh tâm tấm.",
-    "Cách sửa hai lỗi trên: trong v055, nút Tangent đang để RADIAL quanh trục Z của vật. Đổi sang hướng theo UV, và kéo nhiễu sợi theo UV thay vì theo trục Z.",
-    "Hai cầu lớn ở preview: giống gỗ đánh bóng, không giống tóc.",
-    "can-canh: giống da hoặc vỏ cây, không thấy sợi.",
-    "Cầu nhỏ 4 và 5 (Do_gi cao): tóc bạc thành đốm trắng thay vì sợi bạc."
-  ],
-  "anh_ban_nhap_cu": [
-    "kiem-cau-mat-phang.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
-    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
-    "Lần đầu chấm V2.",
-    "Mẫu sợi thật (tóc dài và râu) ở preview trông tốt: có lọn, bóng dọc sợi.",
-    "Script vai_da.py sửa sau khi lưu .blend, nhưng nhóm nút vẫn khớp.",
-    "Không render ảnh thử thêm vì lỗi đã rõ ở ảnh giao.",
-    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "19"
+  "loi_con_lai": []
 }

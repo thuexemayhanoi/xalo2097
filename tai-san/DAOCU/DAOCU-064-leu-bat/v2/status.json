@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-064",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
   "tam_giac": 19564,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,12 +42,42 @@
   "ram_dinh_mib": 779.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chữ \"LỀU SỐ 9\" (nhan_leu, x0+0,62; y -1,57; z 1,73 đến 1,96) lệch khỏi diềm: hơn nửa chữ treo trong không khí trên mép mái, thấy ở preview. Hạ chữ khoảng 0,10 m, thu cỡ chữ còn khoảng 0,07 và nghiêng 22,7 độ theo mái.",
+    "Ống sắt ngắn treo từ nóc xuống giữa cửa rồi cụt ở z 1,74 m (y -1,44), không đỡ gì. Kéo xuống đất hoặc bỏ.",
+    "Kèo sắt suon_mai_0, suon_mai_1 ở hai đầu xuyên lên trên mái bạt 39 đến 78 mm, thấy ở goc-2. Hạ kèo hoặc cho mái căng qua kèo.",
+    "Chân vách hở 8 mm nên có vệt sáng trắng ngoằn ngoèo quanh sàn, trông như dây thả trên đất. Kéo vạt bạt chạm đất.",
+    "Phải đặt lại máy can-canh và dựng lại ảnh.",
+    "Trong lều đen đặc, cảnh quay trong lều cần đèn riêng.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 31,
     "con_ho": []
   },
-  "ghi_chu": "Thêm vách sau, cửa cuộn, cọc neo; cột và mái giữ vị trí V1"
+  "ghi_chu": "Thêm vách sau, cửa cuộn, cọc neo; cột và mái giữ vị trí V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
+    "Mở .blend: 19.564 tam giác, 7,371×3,672×2,146 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Ảnh can-canh hỏng: máy quay v2_camera_can đặt cách lều khoảng 67 m, lều chỉ còn một góc nhỏ. Không có ảnh cận nào dùng được.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu ở cửa lều mới để thay: thấy chữ và ống sắt lỗi.",
+    "Đo chữ: 130/208 đỉnh ở lều mới và 172/208 đỉnh ở lều cũ không có vải phía sau.",
+    "Đo kèo so với mái: kèo nhô lên trên mặt bạt tới 39 mm ở lều mới, 78 mm ở lều cũ.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "23"
 }

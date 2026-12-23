@@ -1,0 +1,77 @@
+[
+ {
+  "ma": "NGUOI-001",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh, trang-phuc. Tách 20 khung và 24 cận miệng ở clip biểu cảm; 16 khung toàn cảnh, 14 khung bàn chân, 12 khung tay ở clip đi và ngồi.",
+   "So người với V1: 4.226 đỉnh vùng đầu lệch trung bình 0,00 mm, lớn nhất 0,09 mm. Đúng là Khải đã khóa, không đổi người, không thành búp bê.",
+   "Mở .blend: hệ mét, 163 xương, 34 khóa cơ mặt, không thiếu ảnh ngoài, không nút lỗi, không vật liệu trống. Đáy cảnh z = 0.",
+   "Lỗi cũ miếng vá ngực: đã hết. Hai miếng vá cách mặt vải 1,3 đến 3,5 mm, không đỉnh nào chìm, nằm trọn trên yếm.",
+   "Lỗi cũ cười chỉ thấy răng dưới: đã hết, thấy đủ hai hàm.",
+   "Lỗi cũ tay lún vào đùi: tư thế cuối đã hết (khung 391 cách vải 5 đến 6 mm, có dựng 1 ảnh thử 480×270, 8 mẫu). Đoạn đang ngồi xuống thì vẫn lún.",
+   "Đo đoạn ngồi, khung .blend 340 đến 362: hai bàn tay lún trong đùi 29 đến 68 mm, sâu nhất ở khung 346. Cổ tay xuống tới 0,39 m ở khung 355 rồi vọt lên 0,82 m ở khung 367.",
+   "Đi: bàn chân trụ nằm đúng z = 0, mũi chân lúc đẩy lún tối đa 12 mm, không trượt, hai chân không cùng rời đất.",
+   "15 biểu cảm đủ và phân biệt được. 16 khẩu hình: A, O, OO, U, MBP rõ; UW, PHV gần như một.",
+   "Clip nói: môi khép ở quanh khung 164 đúng chỗ âm M. Clip không có tiếng.",
+   "Thu 160 px và đen trắng: vẫn nhận ra thợ máy mặc yếm, tách khỏi nền. Phiếu 2.3: câu 1, 2, 3, 5 đạt; câu 4 đạt một phần vì tay thợ máy sạch.",
+   "Chưa kiểm được: khớp miệng với tiếng nói thật (clip câm); đi và ngồi của bộ đồ 2, 3, 4; chạy lại script với cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: đoạn ngồi xuống, khung .blend 340 đến 362 (giây 2,6 đến 3,5 của di-ngoi.mp4). Hai tay buông xuyên qua đùi, đầu ngón tay trái ló ra dưới đùi trái ở khung 354 đến 358. Sau đó hai tay bật lên ngang bụng ở khung 364 đến 368 như đánh đàn rồi mới hạ xuống. Cần cho cổ tay đi vòng phía trước và trên đùi, không thấp hơn mặt đùi, đặt thẳng lên đùi từ khoảng khung 350, bỏ cú vọt.",
+   "Vết dầu trên tay là yêu cầu của Excel nhưng vẫn không thấy, kể cả ảnh thử phóng to mu bàn tay. Lớp Khai_oil_mask có trong vật liệu nhưng quá nhạt. Tăng đậm ở mu tay, kẽ ngón, quanh móng.",
+   "Tóc: đường trán thẳng và dày, nhìn xa như mũ. Có đốm trắng nhấp nháy trên đỉnh đầu ở clip ngồi (khung clip 86 đến 87, 92 đến 93). Làm thưa mép trán, giảm độ bóng hoặc tăng mẫu.",
+   "Clip di-ngoi ghi 24 hình/giây nhưng mỗi hình lặp hai lần, thực chỉ khoảng 12 hình/giây, xem bị giật.",
+   "Vai áo thun phồng tròn, ít nếp (bộ 1 và bộ 4).",
+   "Bộ 4: cán đồ nghề ở hông trái nhân vật chạm sát hoặc cắm vào cẳng tay ở góc chụp trang-phuc. Chưa đo.",
+   "Răng ở khẩu hình O, OO và CHX dài và xám, chỉ thấy khi cận mặt."
+  ],
+  "nhan_xet": "Đúng người, mặt và 4 bộ đồ dùng được ở trung cảnh, miếng vá và răng đã sửa xong. Chưa đạt vì tay xuyên đùi rồi bật lên khi ngồi xuống, và tay thợ máy vẫn không có vết dầu.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-021",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở cỡ gốc: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong. Tách 16 khung clip biểu cảm, 16 khung toàn cảnh và 9 khung ngồi ở clip đi và ngồi; phóng to mặt, tay, bàn chân, vai áo.",
+   "Mở .blend: hệ mét, 3 bộ xương 163 xương, không thiếu ảnh ngoài, không nút lỗi, không vật liệu trống.",
+   "Lỗi cũ lơ lửng 22 mm: đã hết. Đế giày cả 3 người và cả 3 bản nhẹ nằm ở z = 0.",
+   "Lỗi cũ áo ghi lê rách răng cưa: phần lớn đã hết, hai vạt trước liền, có túi, nối lên vai. Còn hở ở đỉnh vai.",
+   "Bản nhẹ: có thật, 12.000 / 12.000 / 11.999 tam giác. Liệt kê vật liệu: bản nhẹ 1 và 2 không có mặt lưới tóc nào; đỉnh cao nhất đúng bằng đỉnh sọ (1,715 m và 1,644 m). Bản nhẹ 3 có tóc và mũ.",
+   "Đo đoạn ngồi, khung 340 đến 362: tay cả 3 người lún trong đùi tới 57 đến 65 mm. Tư thế cuối thì tay đã đặt trên đùi, người 1 và 3 gần như không lún.",
+   "Đi: chân trụ đúng z = 0, mũi chân lún tối đa 12 mm, không trượt.",
+   "15 biểu cảm đủ cho cả 3 người, phân biệt được. Bảng khẩu hình và clip biểu cảm chỉ có người 1.",
+   "Thu 160 px và đen trắng: nhận ra 3 người khác nhau; ở ảnh bản nhẹ vẫn thấy ngay hai người trọc. Phiếu 2.3: câu 1, 2, 3 đạt; câu 4 không đạt vì vải trơn; câu 5 đạt một phần.",
+   "Chưa kiểm được: khớp miệng với tiếng nói thật (clip câm); khẩu hình của người 2 và 3; bản nhẹ khi ngồi; chạy lại script với cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: bản nhẹ của người 1 và người 2 mất tóc, đầu trọc chỉ còn mảng sẫm trên da. Đây là yêu cầu chính của món. Bản nhẹ không lấy tóc sợi và lưới tóc nền short01, short04 đang bị ẩn. Gộp một lưới tóc thấp (khoảng 500 đến 800 tam giác) vào bản nhẹ trước khi giảm lưới, rồi chụp lại ban-nhe-dam-dong.png cho đủ bàn chân.",
+   "LỖI CHÍNH: đoạn ngồi xuống, khung .blend 340 đến 362. Tay cả 3 người xuyên qua đùi rồi bật lên ngang bụng ở khung 364 đến 368, cả ba làm giống hệt nhau. Sửa cùng chỗ với NGUOI-001 và cho lệch nhịp vài khung.",
+   "Tóc người 1: mép trán loang lổ, lộ da đầu thành vệt nâu; mảng tóc đen vuông trước tai trái. Người 1 và 2 có cụm tóc xù quanh tai trông như đeo tai nghe, thấy rõ ở can-mat và bảng biểu cảm.",
+   "Áo ghi lê người 2: hai cầu vai vểnh khỏi áo, lộ mặt trong đen ở preview và xoay-8-goc; gấu nách sau có góc gãy. Ép sát vai, nối kín với thân sau.",
+   "Áo thun người 1 vai và tay áo phồng như bơm hơi; áo người 1, 3 và quần gần như không nếp, không dấu dùng, trông như ma nơ canh.",
+   "Mũ người 3 trơn như nhựa, có vài đốm sẫm ở đỉnh mũ khi nhìn gần, có thể do tóc xuyên qua. Chưa đo.",
+   "Clip di-ngoi thực chỉ khoảng 12 hình/giây vì lặp hình.",
+   "Hồ sơ ghi trang_phuc 3 nhưng spec chỉ có một bộ mỗi người; không ghi lỗi mất tóc ở bản nhẹ."
+  ],
+  "nhan_xet": "Chân đã chạm đất, áo ghi lê đã liền, 3 người khác nhau rõ. Chưa đạt vì bản nhẹ cho đám đông có hai người trọc đầu và tay xuyên đùi khi ngồi xuống.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

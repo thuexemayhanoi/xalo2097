@@ -1,0 +1,44 @@
+{
+  "ma": "KX-011",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 4860,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "0.65 MB",
+    "b": "1.32 MB"
+  },
+  "goc_dat": "KX-011_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-011.blend"
+  ],
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 11,
+  "giay_moi_khung": 8.48,
+  "tong_giay_render": 1035,
+  "ram_dinh_mib": 862.5,
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
+  "cap_nhat": "2026-12-23",
+  "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
+  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau"
+}

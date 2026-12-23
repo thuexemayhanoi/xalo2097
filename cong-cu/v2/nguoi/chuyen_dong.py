@@ -6,7 +6,7 @@ def _luoi_the_gioi(N, bo=(), mat=False):
     """Lưới đã tạo dáng của mọi món đang hiện, toạ độ thế giới: (đỉnh, mặt)."""
     dg = bpy.context.evaluated_depsgraph_get(); V, F, b = [], [], 0
     for o in N.rig.children_recursive:
-        if o.type != 'MESH' or o.hide_render or o in bo: continue
+        if o.type != 'MESH' or o.hide_render or o in bo or 'cam_tay' in o.constraints: continue
         e = o.evaluated_get(dg).data; a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); mw = np.array(o.matrix_world); V.append(a.reshape(-1, 3) @ mw[:3, :3].T + mw[:3, 3]); mat and F.extend(tuple(b + i for i in p.vertices) for p in e.polygons); b += len(e.vertices)
     return np.concatenate(V), F
 def chan_phang(N):
@@ -17,7 +17,16 @@ def chan_phang(N):
         for sd, sg in (('L', 1), ('R', -1)):
             Q = P[(P[:, 0] - x0) * sg > .015]; a = N.diem('foot.' + sd); Q = Q[(Q[:, 1] < a.y + .11) & (Q[:, 1] > a.y - .26)]; y0, y1 = Q[:, 1].min(), Q[:, 1].max(); m = Q[(Q[:, 1] > y0 + .18 * (y1 - y0)) & (Q[:, 1] < y0 + .48 * (y1 - y0))]; g = Q[Q[:, 1] > y1 - .24 * (y1 - y0)]; m, g = m[m[:, 2].argmin()], g[g[:, 2].argmin()]; d = math.degrees(math.atan2(g[2] - m[2], g[1] - m[1])); ra[sd] = round(float(g[2] - m[2]) * 1000, 1)
             if abs(d) > .1: N.xoay('foot.' + sd, (1, 0, 0), -d, None, True)
-    bpy.context.view_layer.update(); N.rig.location.z -= float(_luoi_the_gioi(N)[0][:, 2].min()); bpy.context.view_layer.update(); print('CHAN', N.ma, 'gót - mũi (mm)', ra, 'z', round(N.rig.location.z, 4), flush=True); return N
+    bpy.context.view_layer.update(); N.rig.location.z -= float(_luoi_the_gioi(N)[0][:, 2].min()); bpy.context.view_layer.update()
+    for o in N.rig.children_recursive:   # gậy chống: co giãn nhẹ cho đầu gậy vừa chạm sàn
+        if o.type == 'MESH' and 'cam_tay' in o.constraints and o.dimensions.z > .6:
+            mw = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).matrix_world; z0 = min((mw @ v.co).z for v in o.data.vertices); g = mw.translation.z
+            if -.15 < z0 < .06 and g > .3:
+                f = g / (g - z0)
+                for v in o.data.vertices:
+                    if v.co.z < 0: v.co.z *= f
+                o.data.update()
+    print('CHAN', N.ma, 'gót - mũi (mm)', ra, 'z', round(N.rig.location.z, 4), flush=True); return N
 def ho_tay(N, sd, bv):
     """Khe hở (m) giữa các đốt ngón, lòng bàn tay và mặt đùi; âm = lún."""
     R_ = []

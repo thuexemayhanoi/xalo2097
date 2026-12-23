@@ -1,8 +1,8 @@
 {
   "ma": "VL-060",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -63,46 +63,16 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 80.49,
-    "kiem-lap.png": 25.2,
-    "can-canh.png": 67.18
+    "preview.png": 76.32,
+    "kiem-lap.png": 45.41,
+    "can-canh.png": 62.36
   },
-  "tong_giay": 173.26,
+  "tong_giay": 184.47,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 910.4,
+  "ram_dinh_mib": 862.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Bản bẩn (Do_nong 0,62) ở preview và ảnh thử: lớp vảy đáng ra tối lại tự sáng nâu hổ phách đều, lõi thành mảng hồng cam phẳng. Nóng hơn mà trông tối hơn bản sạch.",
-    "Cách sửa: trong v060, vảy đang giữ lại 6 đến 16% độ sáng và tăng theo nhiệt. Hạ còn khoảng 1 đến 2%, bỏ phần tăng theo t, cho vảy nguội hơn lõi. Thêm độ nổi ở mép vảy.",
-    "Mặt 6 m: đốm rải đều như vải rằn ri, nên có vùng nóng và vùng nguội lớn.",
-    "Hồ sơ ghi sai: status.json bảo đặt khóa Do_gi để nguội dần, nhưng Do_gi không có tác dụng. Phải là Do_nong."
-  ],
-  "anh_ban_nhap_cu": [
-    "kiem-cau-mat-phang.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
-    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
-    "Lần đầu chấm V2. Do_nong và Cuong_do có nối dây, đổi màu từ đen tới trắng.",
-    "Đo tương quan trên mặt 6 m: cao nhất 0,05, không thấy lặp.",
-    "Ảnh thử riêng 480×270, 8 mẫu: 4 thanh thép bản bẩn ở Do_nong 0,35; 0,5; 0,62; 0,8: hai mức thấp giống thép nung, hai mức cao giống dung nham hoặc sơn bong.",
-    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "19"
+  "loi_con_lai": []
 }

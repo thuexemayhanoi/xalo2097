@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-061",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 18750,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,11 +41,37 @@
   "ram_dinh_mib": 778.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chưa có bản mới như cột yêu cầu: vỏ DAOCU-061_vo_tay_cam và dau_lon của đèn mới có gỉ cam ở gân, đầu đèn và vết xước trắng như đèn cũ. Nhôm sơn cũng không ra gỉ cam. Phải tắt hẳn lớp gỉ trong nhom_den_moi, giảm xước mép.",
+    "Năm gân trên nút vàng nhô hai đầu như răng lược, thấy ở can-canh. Cắt ngắn còn khoảng 5 mm hoặc hạ sâu 1,5 mm.",
+    "Chữ \"SỐ 9\" ở đuôi nhỏ và gãy nét, chỉ đọc được khi rất gần.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
+    "Mở .blend: 18.750 tam giác, 0,727×0,159×0,097 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu từ mặt trước -Y: đèn mới (x = -0,2) và đèn cũ (x = +0,2) gỉ gần như nhau. Ảnh can-canh chụp đúng đèn mới, gỉ cam và xước thấy rõ.",
+    "Đọc vật liệu: nhom_den_moi đặt Do_gi = 0, Do_ban = 0,08 nhưng vẫn ra gỉ cam.",
+    "Đo nút bấm: 5 gân ngang rộng 9 mm nằm trên lưng nút tròn, hai đầu gân hở khoảng 1 mm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "23"
 }

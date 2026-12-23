@@ -209,6 +209,12 @@ def anh_alpha(o):
     def f_(p, f):
         q = o.data.polygons[f]; W = [1 / ((Vector(p) - H[v]).length + 1e-5) ** 2 for v in q.vertices]; t = sum(W); u = sum(uv[l].uv[0] * k for l, k in zip(q.loop_indices, W)) / t; v = sum(uv[l].uv[1] * k for l, k in zip(q.loop_indices, W)) / t; return float(a[int(v % 1 * h) % h, int(u % 1 * w) % w])
     return f_
+def lam_mem(Q, X, v, r):
+    """Trung bình giá trị v của các điểm X trong bán kính r quanh từng điểm Q (đường chân tóc liền, không loang đốm)."""
+    from mathutils.kdtree import KDTree
+    k = np.arange(len(X)) if len(X) < 9000 else np.random.default_rng(3).choice(len(X), 9000, replace=False); t = KDTree(len(k)); [t.insert(Vector(X[i]), j) for j, i in enumerate(k)]; t.balance(); w = np.asarray(v)[k]; ra = np.zeros(len(Q))
+    for i, q in enumerate(Q): h = [j for _, j, _ in t.find_range(Vector(q), r)]; ra[i] = w[h].mean() if h else 0.
+    return ra
 def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True):
     """Tóc ngắn từng sợi: mọc trên da đầu nơi kiểu tóc CC0 phủ, chải theo hướng, chụm lọn ở ngọn. kieu: vuot (vuốt sau), re (rẽ ngôi), dung (húi cua)."""
     G = np.random.default_rng(seed); o = s.phu[key]; P = hinh_goc(s); H = hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .085, L.z + .02)); gi = s.body.vertex_groups['body'].index if 'body' in s.body.vertex_groups else None
@@ -222,7 +228,7 @@ def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lec
     elif kieu == 're': d = np.stack([np.where(X[:, 0] < -.028, -1.0, 1.0), np.full(n, .35), np.zeros(n)], 1)
     else: d = np.stack([G.normal(0, .5, n), G.normal(.3, .5, n), np.zeros(n)], 1)
     d2 = np.stack([np.sign(X[:, 0]) * .05, np.full(n, .55), np.full(n, -1.0)], 1); d = d * tren[:, None] + d2 * (1 - tren)[:, None]; d += G.normal(0, .13, (n, 3)); d -= (d * Z).sum(1)[:, None] * Z; d /= np.linalg.norm(d, axis=1)[:, None] + 1e-9
-    Ln = (dai[0] * tren + dai[1] * (1 - tren) * (1 - gay) + dai[2] * gay) * G.uniform(.62, 1.18, n); al = anh_alpha(o); mep = np.array([1.0 if sau(p) else (lambda h: al(h[0], h[2]))(th.find_nearest(Vector(p))) for p in X]); giu_ = G.random(n) * .55 + .12 < mep; Up = nang * tren + .0028 * (1 - tren)
+    Ln = (dai[0] * tren + dai[1] * (1 - tren) * (1 - gay) + dai[2] * gay) * G.uniform(.62, 1.18, n); al = anh_alpha(o); mep = np.array([1.0 if sau(p) else (lambda h: al(h[0], h[2]))(th.find_nearest(Vector(p))) for p in X]); mep = np.clip((lam_mem(X, X, mep, .011) - .24) * 3.2, 0, 1) if kieu == 'dung' else mep; giu_ = G.random(n) * .55 + .12 < mep; Up = nang * tren + .0028 * (1 - tren)
     da_ = BVHTree.FromPolygons([Vector(p) for p in P], [tuple(q.vertices) for q in F]); Q = np.zeros((n, pt, 3)); Q[:, 0] = X - Z * .001; D = d.copy(); pos = X.copy(); st = Ln / (pt - 1)
     for j in range(1, pt):
         t = j / (pt - 1); pos = pos + D * st[:, None]; h_ = Up * np.sin(np.pi * min(1, t * .86 + .06)) ** .8 * G.uniform(.75, 1.2, n)

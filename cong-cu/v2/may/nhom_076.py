@@ -38,20 +38,20 @@ def tam(L, s, y0, y1, v0, v1, o, k, nx=6, ny=5, vat=3.0, xien=0.0, kv=None, day=
     L.raw(V, F, kv if kv is not None else k); eu, ev = vat / abs(y1 - y0), dv / (v1 - v0)
     g = [be(s, Y(eu + (1 - 2 * eu) * i / nx, ev + (1 - 2 * ev) * j / ny), v0 + (v1 - v0) * (ev + (1 - 2 * ev) * j / ny), o) for j in range(ny + 1) for i in range(nx + 1)]; q = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]; L.raw(g, q if s > 0 else [f[::-1] for f in q], k)
 
-def vl_vo(D, ten, mau=(.86, .885, .90), o=(27., 36., 14.), re=.9, nham=.40, ban=.22):
+def vl_vo(D, ten, mau=(.86, .885, .90), o=(58., 104., 36.), re=.9, nham=.40, ban=.22):
     """Vỏ sứ trắng: ô tấm nhỏ sáng tối lệch nhau rất nhẹ, đường ghép mảnh, vệt bụi kéo dọc thân, khe tối nhờ AO."""
     v = Vl(D, ten); P = v.g('ShaderNodeTexCoord', ra='Object'); S = v.g('ShaderNodeSeparateXYZ', P, ra=None); N = v.g('ShaderNodeSeparateXYZ', v.g('ShaderNodeNewGeometry', ra='Normal'), ra=None); nz = v.mt('ABSOLUTE', N.outputs[2]); phang = v.map(nz, .55, .60); dk = []; oo = []
     for i, w in enumerate(o):
         q = v.mt('DIVIDE', S.outputs[i], w); f = v.mt('ABSOLUTE', v.mt('SUBTRACT', v.mt('FRACT', q), .5)); dk.append(v.map(f, .5 - re / w, .5 - re / w * .35)); oo.append(v.mt('FLOOR', q))
     ngang = v.g('ShaderNodeMix', phang, dk[2], dk[0], data_type='FLOAT') if False else v.mt('ADD', v.mt('MULTIPLY', dk[0], phang), v.mt('MULTIPLY', dk[2], v.mt('SUBTRACT', 1.0, phang))); duong = v.mt('MAXIMUM', dk[1], ngang)
     c = v.g('ShaderNodeCombineXYZ', v.mt('MULTIPLY', oo[0], phang), oo[1], v.mt('MULTIPLY', oo[2], v.mt('SUBTRACT', 1.0, phang))); ran = v.g('ShaderNodeTexWhiteNoise', c, ra='Value'); keo = v.nhieu(v.g('ShaderNodeVectorMath', P, (1 / o[0] * .55, 1 / o[1] * .05, 1 / o[2] * .55), operation='MULTIPLY'), 1.0, 5, .6); to = v.nhieu(P, 1 / o[1] * .22, 4, .6); ao = v.g('ShaderNodeAmbientOcclusion', Distance=o[1] * .35, ra='AO', samples=4)
-    k = v.mt('MULTIPLY', v.map(ran, 0, 1, .86, 1.06), v.map(to, .3, .7, .90, 1.05)); k = v.mt('MULTIPLY', k, v.mt('SUBTRACT', 1.0, v.mt('MULTIPLY', duong, .42))); k = v.mt('MULTIPLY', k, v.map(ao, .25, .85, .5, 1.0)); k = v.mt('MULTIPLY', k, v.mt('SUBTRACT', 1.0, v.mt('MULTIPLY', v.map(keo, .52, .72), ban)))
+    k = v.mt('MULTIPLY', v.map(ran, 0, 1, .86, 1.06), v.map(to, .3, .7, .90, 1.05)); k = v.mt('MULTIPLY', k, v.mt('SUBTRACT', 1.0, v.mt('MULTIPLY', duong, .30))); k = v.mt('MULTIPLY', k, v.map(ao, .25, .85, .5, 1.0)); k = v.mt('MULTIPLY', k, v.mt('SUBTRACT', 1.0, v.mt('MULTIPLY', v.map(keo, .52, .72), ban)))
     b = v.N.new('ShaderNodeBsdfPrincipled'); m = v.g('ShaderNodeVectorMath', (*mau,), v.g('ShaderNodeCombineXYZ', k, k, k), operation='MULTIPLY'); v.K.new(m, b.inputs['Base Color']); v.K.new(v.map(ran, 0, 1, nham - .07, nham + .10), b.inputs['Roughness']); b.inputs['Specular IOR Level'].default_value = .5; v.m.diffuse_color = (*mau, 1); return v.xong(b.outputs[0])
 def vl_sang(D, ten, mau, manh):
     v = Vl(D, ten); x = v.xong(v.sang((*mau, 1), manh)); x.cycles.emission_sampling = 'FRONT_BACK'; x.diffuse_color = (*mau, 1); return x
 
 def m076(D):
-    rnd = random.Random(76); VO = vl_vo(D, 'vo_su_trang'); LOT = vl_vo(D, 'lop_lot', (.30, .335, .37), (18., 24., 9.), .8, .50, .25); KHE = vl_vo(D, 'khe_sau', (.040, .052, .066), (9., 12., 6.), .6, .55, .2); XAM = vl_vo(D, 'tam_xam_lanh', (.40, .455, .50), (27., 36., 14.), .9, .42, .3); XANH = vl_sang(D, 'khe_xanh', (.16, .58, 1.0), 9.0); MO = vl_sang(D, 'den_nho', (.45, .78, 1.0), 14.0); vat = (VO, LOT, KHE, XAM, XANH, MO)
+    rnd = random.Random(76); VO = vl_vo(D, 'vo_su_trang'); LOT = vl_vo(D, 'lop_lot', (.60, .635, .665), (46., 82., 30.), .8, .46, .22); KHE = vl_vo(D, 'khe_sau', (.040, .052, .066), (9., 12., 6.), .6, .55, .2); XAM = vl_vo(D, 'tam_xam_lanh', (.50, .555, .60), (58., 104., 36.), .9, .42, .3); XANH = vl_sang(D, 'khe_xanh', (.16, .58, 1.0), 9.0); MO = vl_sang(D, 'den_nho', (.45, .78, 1.0), 14.0); vat = (VO, LOT, KHE, XAM, XANH, MO)
     L = Luoi(); Y = [-1500 + 3000 * i / 110 for i in range(111)]
     for s in (-1, 1): L.grid(84, 30, lambda u, v: be(s, -1500 + 3000 * u, v), 1) if s > 0 else L.grid(84, 30, lambda u, v: be(s, 1500 - 3000 * u, v), 1)
     for y in (-1500, 1500): r = [be(1, y, i / 22) for i in range(23)] + [be(-1, y, 1 - i / 22) for i in range(1, 22)]; L.raw(r, [tuple(range(len(r)))[::-1] if y > 0 else tuple(range(len(r)))], 1)
@@ -65,7 +65,8 @@ def m076(D):
                 if e - y > 50: tam(L, s, y, e - 7, v0, v1, o * rnd.choice((1, 1, .72)), 3 if rnd.random() < .10 else 0, max(3, int((e - y) / 62)), nv, 3.4, xi, 1)
                 y = e
     for s in (-1, 1):   # bụng: tấm trắng ôm quanh các khe sáng và hốc đón tàu
-        for v0, v1, ya, yb, o in ((.150, .218, -1270, -720, 5), (.224, .300, -1270, -720, 7), (.306, .427, -1270, -505, 6), (.150, .218, 725, 1235, 5), (.224, .300, 725, 1235, 7), (.306, .427, 560, 1235, 6), (.085, .145, 1215, 1240, 4)):
+        for v0, v1, ya, yb, o in ((.150, .218, -1270, -720, 5), (.224, .300, -1270, -720, 7), (.306, .427, -1270, -505, 6), (.150, .218, 725, 1235, 5), (.224, .300, 725, 1235, 7), (.306, .427, 560, 1235, 6), (.085, .145, 1215, 1240, 4),
+                                 (.010, .078, -1290, -1090, 5), (.082, .146, -1290, -1010, 6), (.152, .222, -712, -480, 5), (.228, .300, -712, -505, 6), (.120, .205, -505, 640, 4), (.152, .222, 560, 718, 5), (.228, .300, 640, 718, 6), (.010, .078, 1206, 1244, 4)):
             y = ya
             while y < yb - 20: l = rnd.choice((118, 150, 196)); e = yb if yb - y < l * 1.5 else y + l; tam(L, s, y, e - 7, v0, v1, o * rnd.choice((1, 1, .7)), 3 if rnd.random() < .12 else 0, 3, 2, 3.2, 14, 1); y = e
     D.thay('vo', L, *vat, goc=28); L = Luoi()
@@ -122,7 +123,7 @@ def m076(D):
         for o in bpy.data.objects:
             if o.name.startswith('MAY-076_nen_'): o.hide_render = (o.name.startswith('MAY-076_nen_gan')) != g
         if g: q.data.lens = 22; q.location = Vector((5.6, -13.5, -5.6)); q.rotation_euler = (Vector((-1.6, 1.0, 1.9)) - q.location).to_track_quat('-Z', 'Y').to_euler(); q.data.clip_start = .1; q.data.clip_end = 60000
-    return dict(goc=((-37, -6.5), (24, -21), (152, -7), (-62, 13)), lens=42, canh_nen=nen_troi, truoc=truoc, khung=24, phong=1.10, note='Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử.')
+    return dict(goc=((-37, -6.5), (24, -21), (152, -7), (-62, 13)), lens=42, cao_clip=-13, canh_nen=nen_troi, truoc=truoc, khung=24, phong=1.10, note='Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử.')
 
 def gan_bung(D, vat):
     """Mảng bụng gần 29 × 20 m: tấm trắng nhiều lớp, khe sáng có lá chắn, nắp tròn, ray bảo dưỡng, dải cảnh báo."""
@@ -157,6 +158,7 @@ def nen_troi(D, B, san):
     sc = D.sc; rnd = random.Random(9)
     for o in B.col.objects:
         if o.type in ('MESH', 'LIGHT') and o is not san: o.hide_render = True
+    hat = bpy.data.objects.new('MAY-076_nen_hat_sang', bpy.data.lights.new('hat_sang', 'SUN')); B.col.objects.link(hat); hat.data.energy = 8.5; hat.data.color = (.86, .90, 1.0); hat.data.angle = R(120); hat.data.use_shadow = False; hat.rotation_euler = (R(168), R(8), 0)   # sáng hắt từ mặt đất lên bụng tàu
     w = bpy.data.worlds.new('MAY-076_troi'); w.use_nodes = True; sc.world = w; v = Vl.__new__(Vl); v.m = w; v.N, v.K = w.node_tree.nodes, w.node_tree.links; v.N.clear(); P = v.g('ShaderNodeTexCoord', ra='Generated'); S = v.g('ShaderNodeSeparateXYZ', P, ra=None); z = S.outputs[2]
     tr = v.dai(v.map(z, -.10, .75), [(0, (.310, .290, .285)), (.118, (.310, .290, .285)), (.20, (.40, .345, .315)), (.38, (.235, .29, .34)), (1, (.085, .13, .185))]); a = v.g('ShaderNodeVectorMath', P, (-.62, .76, .06), operation='DOT_PRODUCT', ra='Value'); mo = v.map(z, 0, .14, 0, 1, 'SMOOTHSTEP'); g = v.mt('MULTIPLY', v.mt('POWER', v.map(a, .2, 1.0), 3.0), mo); c = v.g('ShaderNodeVectorMath', tr, v.g('ShaderNodeVectorMath', (1.5, .62, .20), Scale=g, operation='SCALE'), operation='ADD')
     q = v.g('ShaderNodeVectorMath', P, v.g('ShaderNodeCombineXYZ', 1, 1, 5.0), operation='MULTIPLY'); m = v.mt('MULTIPLY', v.map(v.nhieu(q, 2.6, 7, .62), .48, .70, 0, .55, 'SMOOTHSTEP'), mo); mix = v.g('ShaderNodeMix', data_type='RGBA', ra=None); v.K.new(m, mix.inputs[0]); v.K.new(c, mix.inputs[6]); mix.inputs[7].default_value = (.42, .40, .39, 1); bg = v.g('ShaderNodeBackground', mix.outputs[2], .95); o = v.N.new('ShaderNodeOutputWorld'); v.K.new(bg, o.inputs[0])

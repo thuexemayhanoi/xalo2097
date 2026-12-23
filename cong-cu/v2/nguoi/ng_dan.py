@@ -6,9 +6,9 @@ import do_dung as DD, chuyen_dong as CD
 AM, AF, YM, YF, OM, OF = 'middleage_asian_male', 'middleage_asian_female', 'young_asian_male', 'young_asian_female', 'old_asian_male', 'old_asian_female'
 DEN = (.020, .013, .010); NAU = (.045, .024, .014); MUOI = (.17, .155, .145); BAC = (.46, .44, .41)
 def co_ban(ma, tao, toc=('short04', 'vuot', {}), da={}, mau_toc=DEN, giay=('shoes04', (.050, .036, .026)), rig=None):
-    N = Nguoi(ma).tao(ten_rig=rig, **tao); N.co_mat(); G.da(N, **{**dict(nhan=(.74, .60, .48)), **da}); G.mat_uot(N); key, kieu, kw = toc; N.them_do('hair', key, 'Hair'); N.key_toc = key; cat = key in ('bob01', 'bob02', 'short03', 'short02', 'long01', 'braid01'); cat and T.mo_mat(N, key, .027 if key == 'braid01' else .040); T.nen_da_dau(N, key, mau_toc)
+    N = Nguoi(ma).tao(ten_rig=rig, **tao); N.co_mat(); G.da(N, **{**dict(nhan=(.74, .60, .48)), **da}); G.mat_uot(N); key, kieu, kw = toc; N.them_do('hair', key, 'Hair'); N.key_toc = key; T.ha_rang(N); key.startswith('bob') and T.ep_toc(N, key); cat = key in ('bob01', 'bob02', 'short03', 'short02', 'long01', 'braid01'); cat and T.mo_mat(N, key, .027 if key == 'braid01' else .040); T.nen_da_dau(N, key, mau_toc)
     if kieu == 'dai': T.toc_dai(N, key, mau=mau_toc, **kw)
-    else: G.toc_soi(N, key, kieu, mau=mau_toc, **kw)
+    else: G.toc_soi(N, key, kieu, mau=mau_toc, **{'the_an': not cat, **kw})
     if cat: T.cat_the(N, key, .006 if key == 'braid01' else .010)
     if giay: o = N.them_do('clothes', giay[0], 'Clothes'); o.data.materials.clear(); o.data.materials.append(vai_moi(N, 'giay', giay[1], ban=.4, bac=.4, nhau=.25, nham=.62, det=300))
     return N
@@ -25,7 +25,7 @@ def ten_nhom(N, ten):
 
 def n021(tam):
     ma = 'NGUOI-021'; L = []
-    A = co_ban(ma + '_1', dict(gioi=1., tuoi=.37, nang=.46, cao=.52, co=.46, da=YM, cao_m=1.74, mat={'head-oval': .5, 'nose-scale-horiz-incr': .35, 'mouth-scale-horiz-incr': .2, 'eye-scale-incr': .15, 'chin-height-incr': .2}), ('short01', 'dung', dict(dai=(.030, .012, .010))), dict(rau=.10), rig=ma + '_rig_1')
+    A = co_ban(ma + '_1', dict(gioi=1., tuoi=.37, nang=.46, cao=.52, co=.46, da=YM, cao_m=1.74, mat={'head-oval': .5, 'nose-scale-horiz-incr': .35, 'mouth-scale-horiz-incr': .2, 'eye-scale-incr': .15, 'chin-height-incr': .2}), ('short01', 'dung', dict(n=64000, dai=(.028, .013, .010))), dict(rau=.10), rig=ma + '_rig_1')
     mac(A, 'male_casualsuit04', [1, 0], [vai_moi(A, 'ao_thun', (.105, .165, .215), ban=.25, bac=.35, nhau=.5, seed=1), vai_moi(A, 'quan', (.060, .062, .068), ban=.35, dau=.15, nhau=.8, seed=2)])
     T.mieng(A, 'va_ao', vai_moi(A, 'va', (.22, .13, .06), ban=.3), (.075, T.z_(A, .66)), .075, .065, day=.0016); L.append(A)
     B = co_ban(ma + '_2', dict(gioi=1., tuoi=.60, nang=.60, cao=.44, co=.52, da=AM, cao_m=1.67, mat={'head-square': .55, 'nose-volume-incr': .4, 'nose-hump-incr': .3, 'chin-width-incr': .4, 'mouth-angles-down': .3, 'eye-bag-incr': .5, 'cheek-volume-incr': .25, 'eyebrows-trans-down': .2}), ('short04', 're', {}), dict(rau=.22), mau_toc=(.075, .062, .055), rig=ma + '_rig_2')

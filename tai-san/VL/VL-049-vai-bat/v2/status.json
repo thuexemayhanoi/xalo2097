@@ -1,8 +1,8 @@
 {
   "ma": "VL-049",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,16 @@
   "mat_rong_m": 1.5,
   "ti_le_bang": 0.12,
   "giay_render": {
-    "preview.png": 48.31,
-    "kiem-lap.png": 24.42,
-    "can-canh.png": 44.08
+    "preview.png": 65.55,
+    "kiem-lap.png": 21.02,
+    "can-canh.png": 43.46
   },
-  "tong_giay": 117.86,
+  "tong_giay": 131.6,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 924.1,
+  "ram_dinh_mib": 921.1,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Bản bẩn trên tấm 3 m và ở kiem-lap: vết ố nước là đường viền sáng, mảnh, khép kín như đường biên trên bản đồ. Người xem thấy ngay.",
-    "Cách sửa: trong v049, biến tide có mép ngoài quá gắt (0,553 đến 0,561). Nới thành khoảng 0,53 đến 0,565, hạ độ đậm 0,52 xuống khoảng 0,25, cắt đứt viền bằng nhiễu lớn, thêm vệt chảy xuống.",
-    "can-canh: sợi vải là ô vuông nhỏ đều, giống gạch khảm, chưa thấy sợi đan trên dưới.",
-    "Tấm phẳng bẩn và cầu bẩn ở preview: vết nâu là một vòm trơn, mép gọn.",
-    "Hai mẫu phủ ở preview: đỉnh sáng bạc, viền gắt, hơi giống bánh."
-  ],
-  "anh_ban_nhap_cu": [
-    "kiem-cau-mat-phang.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 14,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
-    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
-    "Lỗi cũ (nếp gấp thành ô đều 30 cm, sợi quá to) đã đỡ: sợi 0,8 mm, nếp cách nhau không đều, có chỗ đứt.",
-    "Ảnh thử riêng 480×270, 8 mẫu: tấm bạt bẩn 3 m có nếp võng: viền ố nước sáng, khép kín, phủ khắp tấm.",
-    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "19"
+  "loi_con_lai": []
 }

@@ -18,6 +18,8 @@ class May(DaoCu):
         s.v1 = [o for o in s.v1 if o not in bo]; s.aux += bo; s.size0 = s.dims([o for o in s.v1 if not o.hide_render and o.type != 'EMPTY']); s.tl = 1.0; s.khop = []
         for o in s.v1:
             if o.hide_render: s.done.add(o.name)
+        for o in s.sc.objects:   # hoạt hình V1 vẫn giữ trong file, chỉ không gán để khớp V2 không bị kéo lệch
+            if o.type != 'ARMATURE' and o.animation_data and o.animation_data.action: a = o.animation_data.action; a.use_fake_user = True; W = o.matrix_basis.copy(); o.animation_data.action = None; o.matrix_basis = W
     def o(s, ten): return bpy.data.objects.get(f'{s.ma}_{ten}')
     def nhom(s, goc):
         """Các object V1 cùng tên gốc, xếp theo số."""
@@ -42,7 +44,7 @@ class May(DaoCu):
                 if tt: v = [0, 0, 0]; v[i] = q; e.location = g + Vector(v); e.keyframe_insert('location', index=i, frame=f)
                 else: e.rotation_euler[i] = R(q); e.keyframe_insert('rotation_euler', index=i, frame=f)
         s.sc.frame_start, s.sc.frame_end = 1, N; s.sc.frame_set(1); bpy.context.view_layer.update()
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
@@ -84,7 +86,7 @@ class May(DaoCu):
             truoc(n, q); t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (960, 540) if n in ('preview.png', 'can-canh.png') else (800, 450); cy.samples = 7 if fast else 11; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
         clip = None; truoc('preview.png', C[0][0])
         if N and not fast:
-            tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, 12, c, rad, lens); mid = []
+            tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, cao_clip, c, rad, lens); mid = []
             for f in (1, N // 4, N // 2, 3 * N // 4):
                 sc.frame_set(f); bpy.context.view_layer.update()
                 for o in vis:

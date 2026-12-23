@@ -37,7 +37,9 @@
   "giay_moi_khung": 8.47,
   "tong_giay_render": 1033,
   "ram_dinh_mib": 1010.4,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-004 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "Xe chạy về -Y: đỉnh bánh đi tới trước, mặt đất và nhà xa trôi về +Y đúng tốc độ; a 2,3 m/s (8 km/h), b 5,3 m/s (19 km/h), góc quay bánh = quãng đường / 0,478 m"

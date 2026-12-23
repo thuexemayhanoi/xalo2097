@@ -35,8 +35,15 @@
   "giay_moi_khung": 13.54,
   "tong_giay_render": 1651,
   "ram_dinh_mib": 1011.3,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-23",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa"
+  "ghi_chu": "Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa",
+  "anh_ban_nhap_cu": [
+    "cache-v2.json",
+    "preset-ro.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

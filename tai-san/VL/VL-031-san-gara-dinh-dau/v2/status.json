@@ -1,8 +1,8 @@
 {
   "ma": "VL-031",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,16 @@
   "mat_rong_m": 20.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 62.97,
-    "kiem-lap.png": 53.57,
-    "can-canh.png": 69.79
+    "preview.png": 51.65,
+    "kiem-lap.png": 63.51,
+    "can-canh.png": 109.58
   },
-  "tong_giay": 187.02,
+  "tong_giay": 225.36,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 818.0,
+  "ram_dinh_mib": 810.4,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Mẫu sàn ở preview, góc dưới bên phải (nửa bẩn): dầu mới phản chiếu thành 5 đến 6 mảng trắng xanh, mép sắc, trông như lỗ thủng hoặc vũng nước.",
-    "Cách sửa: trong v031, nới ngưỡng biến vung (0,700 đến 0,722) cho mép mềm, giảm bóng ở vùng wet (nhám 0,34 lên khoảng 0,45, coat 0,16 xuống khoảng 0,06), giữ màu nâu đen khi nhìn nghiêng.",
-    "Mặt 20 m: đốm đen rải đều khắp như vải rằn ri. Nên gom dầu theo chỗ đỗ xe, chừa vùng sạch lớn.",
-    "Cầu và tấm phẳng: đốm nâu đen trên nền trắng giống da bò."
-  ],
-  "anh_ban_nhap_cu": [
-    "kiem-cau-mat-phang.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 14,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
-    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
-    "Lỗi cũ (hồ sơ ghi sai Do_gi) đã sửa. Vết dầu nay thấy rõ.",
-    "Đo tương quan trên mặt 20 m: cao nhất 0,21, không có ô lặp.",
-    "Ảnh thử riêng 480×270, 8 mẫu: sàn 14 m bản bẩn, máy cao 1,6 m: ra đúng sàn gara dính dầu, có khe sàn, vết bánh, vết nứt.",
-    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "19"
+  "loi_con_lai": []
 }

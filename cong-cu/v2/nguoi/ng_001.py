@@ -49,7 +49,7 @@ def N_vl(N, ten, mau, nham, kim=0.): return G.vl(N, ten, mau, nham, kim)
 def mac(N, i): N.rig['trang_phuc'] = i; N.rig.update_tag(); bpy.context.scene.frame_set(bpy.context.scene.frame_current); bpy.context.view_layer.update()
 
 def dung(tam):
-    N = Nguoi('NGUOI-001').khai(tam); N.them_do('tongue', 'tongue01', 'Tongue'); N.co_mat(); G.da(N, tan=.10); G.mat_uot(N); G.toc_soi(N, 'short04', n=24000, ban_kinh=.00010, giu=.58, the_an=False); va_om_vai(N); bo_do(N)
+    N = Nguoi('NGUOI-001').khai(tam); N.them_do('tongue', 'tongue01', 'Tongue'); N.co_mat(); G.da(N, tan=.10); G.mat_uot(N); G.toc_soi(N, 'short04', n=24000, ban_kinh=.00010, giu=.58, the_an=False); T.ha_rang(N); va_om_vai(N); bo_do(N)
     for sl in N.phu['shoes04'].material_slots: G.vai(sl.material, ban=.45, dau=.2, bac=.5, nhau=.3, nham=.6)
     for b in N.rig.pose.bones: b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = (1, 0, 0, 0)
     CD.dang_dung(N); return CD.chan_phang(N)

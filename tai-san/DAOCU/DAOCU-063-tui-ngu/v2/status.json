@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-063",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 73,
   "tam_giac": 19806,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,11 +41,37 @@
   "ram_dinh_mib": 778.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Dáng căng tròn, bịt kín, đọc ra kén sâu hoặc quả dưa. Phải làm dẹt hơn (cao khoảng 0,15 m), khóa kéo mở một đoạn, lật mép thấy lót cam.",
+    "Miệng túi như cổ lọ: vòng viền vien_mu_goi (y 0,54 đến 0,74) hở khỏi vải, lót cam chỉ là cái bát nông. Phải làm mũ trùm có chỗ gối đầu.",
+    "Dài 1,40 m, người lớn nằm không vừa. Muốn dùng cạnh diễn viên phải kéo lên khoảng 2,0 m; đổi tỷ lệ so với V1 nên cần người điều phối quyết.",
+    "Vải bóng mịn như cao su, không có nhăn dọc đường may. Đường may ngang ở túi mới gần như chìm mất, ở túi cũ đứt đoạn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
+    "Mở .blend: 19.806 tam giác, 1,518×1,400×0,335 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo một túi: dài 1,40 m, rộng 0,52 m, cao 0,32 m. Người lớn cần khoảng 2,0 đến 2,2 m. V1 cũng dài 1,41 m.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu từ phía đầu túi: miệng túi là hố lõm nhỏ, vòng viền bắc ngang trên không như quai xô.",
+    "Thu còn 160 px: giống cái kén hoặc quả dưa, khó đoán là túi ngủ. Đen trắng vẫn tách nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "23"
 }

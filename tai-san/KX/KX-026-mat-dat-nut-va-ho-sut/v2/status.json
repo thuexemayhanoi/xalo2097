@@ -37,7 +37,9 @@
   "giay_moi_khung": 13.92,
   "tong_giay_render": 1699,
   "ram_dinh_mib": 1036.3,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-026 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động"

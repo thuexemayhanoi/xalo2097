@@ -37,7 +37,9 @@
   "giay_moi_khung": 5.61,
   "tong_giay_render": 685,
   "ram_dinh_mib": 1039.8,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-006 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a phụt đều 3,4 giây rồi yếu dần, b xì theo hai đợt"
