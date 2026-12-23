@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-152",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Khối biểu tượng niêm phong trong phim và vải phông rời. Không phải mô hình vũ khí, không có linh kiện hoặc chức năng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Đạo cụ trừu tượng niêm phong, khối trang trí và vải phông rời; không phải mô hình vũ khí và không có cơ chế.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.72,
+    "ram_dinh_mib": 260.1,
+    "blender": "4.3.2",
+    "tam_giac": 524,
+    "code": "DAOCU-152",
+    "kich_thuoc_m": [
+      8.0,
+      1.8,
+      2.06
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

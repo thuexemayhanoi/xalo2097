@@ -343,3 +343,6 @@
 - Bổ sung đợt 6/7 · V1 · lô 95: DAOCU-131 giữ Lỗi sau lần sửa; tổng 589/698 Đạt, 18 lỗi, 109 chưa Đạt.
   - DAOCU-131: Bản sửa đã đúng dáng giấy mỏng và chữ Việt, nhưng góc 640×360 thấy vé còn lơ lửng khỏi mép đỡ. Không bàn giao bản nháp, kiểm lại bằng ảnh và Blender sau lượt đầu.
 - Kế tiếp: DAOCU-135 và DAOCU-152 đợt 6. Tạo hình tượng trưng, không tái tạo vũ khí. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 96: DAOCU-135, DAOCU-152 QA 40; 591/698 Đạt, 18 lỗi, 107 chưa Đạt.
+- Kế tiếp KX-021 và KX-030, hiệu ứng nước hư cấu. Chưa viết kịch bản khi chưa đủ 698.

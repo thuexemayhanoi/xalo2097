@@ -106,7 +106,7 @@ def build(code,where):
   line('quai_radio',[(-.10,.019,.165),(-.10,.02,.212),(.099,.02,.212),(.099,.019,.165)],.013,dark)
   target=(.02,0,.182);span=.77
  else:
-  sp={102: 0.84, 103: 1.3, 104: 0.79, 105: 0.78, 106: 1.72, 128: 5.93, 129: 2.6, 130: 6.24, 131: 0.221, 133: 1.54,54:.115,58:1.15,67:.58,68:.373,29:1.19,42:1.00,64:3.68,71:.19,74:1.05,115:1.62,132:.68,134:.52,139:1.80,151:4.30,92:1.94,136:2.46,137:1.47,138:1.27,140:4.23,141:.34,143:2.83,32:1.40,40:.55,50:.75,65:.73,66:.31,69:.27,70:.52,72:.56,89:2.63,90:2.88,51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
+  sp={135: 0.57, 152: 3.83,102: 0.84, 103: 1.3, 104: 0.79, 105: 0.78, 106: 1.72, 128: 5.93, 129: 2.6, 130: 6.24, 131: 0.221, 133: 1.54,54:.115,58:1.15,67:.58,68:.373,29:1.19,42:1.00,64:3.68,71:.19,74:1.05,115:1.62,132:.68,134:.52,139:1.80,151:4.30,92:1.94,136:2.46,137:1.47,138:1.27,140:4.23,141:.34,143:2.83,32:1.40,40:.55,50:.75,65:.73,66:.31,69:.27,70:.52,72:.56,89:2.63,90:2.88,51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
   for worn in ((0,1) if twin else (0,)):
    parent=origin('ban_da_dung' if worn else 'ban_moi',((-.52 if not worn else .52)*sp) if twin else 0)
    cm=md('vo_cu' if worn else 'vo_moi',(.52,.191,.055) if k in (51,59) else (.16,.257,.212),.54,.42,(.122,.094,.073) if worn else None)
@@ -1201,7 +1201,23 @@ def build(code,where):
     box('man_hinh_buong',(0,-.774,.483),(.58,.031,.096),black if 'black' in locals() else dark,.022)
     badge('ct_hu_cau','BUỒNG NGỦ',(0,-.800,.480),.056)
     for x in (-.48,.48):line('nep_sang_buong',[(x,-.706,.40),(x,-.775,.46),(x,-.775,1.10)],.033,amber)
-  highs={102: 0.46, 103: 0.18, 104: 0.16, 105: 0.201, 106: 1.38, 128: 0.44, 129: 0.32, 130: 0.46, 131: 0.12, 133: 1.26,54:.282,58:.36,67:.50,68:.304,29:1.10,42:.52,64:2.14,71:.13,74:.27,115:1.28,132:.24,134:.71,139:1.69,151:4.0,92:.94,136:2.07,137:1.13,138:.92,140:4.07,141:.15,143:1.85,32:.49,40:.21,50:.32,65:.27,66:.61,69:.38,70:.34,72:.10,89:1.19,90:2.18,51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
+   elif k==135:
+    brass=md('chan_den_dong',(.427,.267,.095),.53,.62)
+    clear=md('kinh_hai_dang',(.64,.80,.82),.16,0,trans=.72)
+    lathe('than_bong_den',(0,0,0),[(.085,0),(.095,.035),(.095,.115),(.082,.143)],brass,steps=26)
+    lathe('vo_bong_den_kinh',(0,0,0),[(.081,.137),(.130,.178),(.145,.266),(.130,.347),(.095,.404),(.020,.436)],clear,steps=32)
+    line('anh_vang_trung_tam',[(.019*cos(i*pi/11),.020*sin(i*pi/11),.171+i*.0039) for i in range(54)],.011,amber)
+   elif k==152:
+    # Khối mỹ thuật trừu tượng để ghép cảnh, không phải mô hình vũ khí hoặc vỏ chứa.
+    stone=md('gan_phong_niem_dung_canh',(.072,.080,.088),.87,.08,(.115,.111,.119))
+    cloth=md('vai_phong_cat_roi',(.324,.301,.263),.92,0,(.139,.126,.101))
+    red=md('son_bieu_tuong_do',(.53,.042,.022),.74,0,glow=.91)
+    box('phien_niem_phong_tuong_trung',(0,0,1.030),(8.0,.78,2.06),stone,.21)
+    box('bien_bao_do_hoa',(0,-.432,1.03),(3.38,.083,.63),red,.105)
+    badge('chu_chi_canh','NIÊM PHONG',(0,-.488,1.05),.383,cream)
+    for j in range(7):
+     a=j*pi/7;box('vai_bo_san',(2.01+.51*cos(a),.79+.29*sin(a),.046),(.41,.35,.028),cloth,.009,rotation=(.023,.026,a))
+  highs={135: 0.44, 152: 2.41,102: 0.46, 103: 0.18, 104: 0.16, 105: 0.201, 106: 1.38, 128: 0.44, 129: 0.32, 130: 0.46, 131: 0.12, 133: 1.26,54:.282,58:.36,67:.50,68:.304,29:1.10,42:.52,64:2.14,71:.13,74:.27,115:1.28,132:.24,134:.71,139:1.69,151:4.0,92:.94,136:2.07,137:1.13,138:.92,140:4.07,141:.15,143:1.85,32:.49,40:.21,50:.32,65:.27,66:.61,69:.38,70:.34,72:.10,89:1.19,90:2.18,51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
   span=max(sp*2.20,highs[k]*2.38,3.37 if k==63 else 0,5.80 if k==93 else 0,1.23 if k==91 else 0,13.6 if k==84 else 0, 13.7 if k==97 else 0, 3.76 if k==116 else 0, 2.4 if k==111 else 0)
  def number(o,dg):
   e=o.evaluated_get(dg);m=e.to_mesh();m.calc_loop_triangles();n=len(m.loop_triangles);e.to_mesh_clear();return n
@@ -1239,7 +1255,7 @@ def build(code,where):
  s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'
  bpy.context.preferences.filepaths.save_version=0
  bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True)
- sources={106:"Lấy một khối ngoài từ mo_neo_la_ban.glb, thêm thân và vết gỉ theo dáng riêng.",29:"Mô hình tháo rời, tỷ lệ theo bánh MAY-001 đã Đạt; có khối chuẩn căn chỉnh ẩn.",42:"Vỏ tời và dây trang trí, đúng tỷ lệ gầm xe hư cấu V1, không có cơ chế vận hành.",71:"Tạo mặt hình và dùng lại quai vỏ từ mo_neo_la_ban.glb nội bộ.",139:"Ăng-ten bối cảnh Bạch Giáp, vỏ trắng và đèn lam; không chức năng truyền nhận.",138:'Tái dùng một vỏ hình từ phao_song_am.glb nội bộ và tạo thủ công các đường phổ để dựng cảnh. Không có cơ chế cảm biến thật.',141:'Thẻ lệnh hư cấu, khối đặc chỉ có chữ và màu; không mã thật hay dữ liệu.',40:'Dùng nguyên vỏ còi từ MAY-001 đã Đạt; canh1.blend không đọc được, chiếc còi giống hệt phần dùng trong gara. Phần gá mới chỉ để trình diễn.',32:'Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.',69:'Đèn tín hiệu điện ảnh giả, khối đặc, không chứa nhiên liệu, cơ chế cháy hay vận hành.',70:'Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.',62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
+ sources={152:"Khối biểu tượng niêm phong trong phim và vải phông rời. Không phải mô hình vũ khí, không có linh kiện hoặc chức năng.",106:"Lấy một khối ngoài từ mo_neo_la_ban.glb, thêm thân và vết gỉ theo dáng riêng.",29:"Mô hình tháo rời, tỷ lệ theo bánh MAY-001 đã Đạt; có khối chuẩn căn chỉnh ẩn.",42:"Vỏ tời và dây trang trí, đúng tỷ lệ gầm xe hư cấu V1, không có cơ chế vận hành.",71:"Tạo mặt hình và dùng lại quai vỏ từ mo_neo_la_ban.glb nội bộ.",139:"Ăng-ten bối cảnh Bạch Giáp, vỏ trắng và đèn lam; không chức năng truyền nhận.",138:'Tái dùng một vỏ hình từ phao_song_am.glb nội bộ và tạo thủ công các đường phổ để dựng cảnh. Không có cơ chế cảm biến thật.',141:'Thẻ lệnh hư cấu, khối đặc chỉ có chữ và màu; không mã thật hay dữ liệu.',40:'Dùng nguyên vỏ còi từ MAY-001 đã Đạt; canh1.blend không đọc được, chiếc còi giống hệt phần dùng trong gara. Phần gá mới chỉ để trình diễn.',32:'Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.',69:'Đèn tín hiệu điện ảnh giả, khối đặc, không chứa nhiên liệu, cơ chế cháy hay vận hành.',70:'Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.',62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
           93:'Thân dưới từ dong_xe_con.glb cùng repo; vỏ và chi tiết mới tự dựng.',
           94:'Tách donor GLB mẫu B khác DAOCU-093; tạo hình và vật liệu mới.',
           96:'Dáng container theo cấu trúc CANH-002; hình, vật liệu và lưới mới, thân 6,058 m.',
