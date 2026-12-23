@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-033",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Máy xúc cũ, gầu mòn và ổ chim tạo hình.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.88,
+    "ram_dinh_mib": 265.7,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.62,
+      6.94,
+      3.77
+    ],
+    "code": "MAY-033",
+    "tam_giac": 13896,
+    "day_m": 0.0,
+    "rong_m": 2.618,
+    "dai_m": 6.943,
+    "cao_m": 3.773
+  }
+}

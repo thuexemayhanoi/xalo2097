@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-038",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tàu kéo cũ: dùng GLB tau_keo nội bộ, chỉnh ở tỷ lệ thô cho dáng nằm nghiêng trên bùn.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Tàu kéo nhỏ nghiêng trên bùn, dựa GLB nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.54,
+    "ram_dinh_mib": 255.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      16.96,
+      33.51,
+      17.31
+    ],
+    "code": "MAY-038",
+    "tam_giac": 3424,
+    "day_m": 0.0,
+    "rong_m": 16.962,
+    "dai_m": 33.505,
+    "cao_m": 17.314
+  }
+}

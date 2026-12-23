@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-036",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Máy gặt vàng phai; trục guồng có đoạn khuyết.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.2,
+    "ram_dinh_mib": 243.6,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.92,
+      6.89,
+      2.05
+    ],
+    "code": "MAY-036",
+    "tam_giac": 6424,
+    "day_m": -0.0,
+    "rong_m": 3.92,
+    "dai_m": 6.89,
+    "cao_m": 2.045
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-039",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Giữ mô-típ cabin xe_ben.glb nội bộ để thiết kế cabin; thân trộn, gờ bồn và chuyển động nhìn thấy là hình nguyên bản.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Xe trộn với bồn minh họa quay nhẹ và khối cabin nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.68,
+    "ram_dinh_mib": 257.3,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.64,
+      5.59,
+      2.68
+    ],
+    "code": "MAY-039",
+    "tam_giac": 7068,
+    "day_m": -0.0,
+    "rong_m": 2.637,
+    "dai_m": 5.593,
+    "cao_m": 2.685
+  }
+}

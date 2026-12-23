@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-035",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình cẩu cảng hư cấu 30 m, mượn khối tháp nội bộ can_truc_thap.glb, cáp biểu diễn tĩnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Cần trục cảng cao 30 m, cáp trùng dưới cần.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.37,
+    "ram_dinh_mib": 270.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      8.23,
+      32.24,
+      29.66
+    ],
+    "code": "MAY-035",
+    "tam_giac": 2008,
+    "day_m": 0.0,
+    "rong_m": 8.23,
+    "dai_m": 32.238,
+    "cao_m": 29.66
+  }
+}
