@@ -352,3 +352,6 @@
 
 - Đợt 6/7 · V1 · lô 98: SFX-020, SFX-046, SFX-047, SFX-049, SFX-093, SFX-099, SFX-100, SFX-104, SFX-142, SFX-176 đã QA 40; 603/698 Đạt, 18 lỗi, 95 chưa Đạt.
 - Kế tiếp: SFX-177, 178, 179, 180, 181, 182, 183, 184, 185, 186 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 99: SFX-177, SFX-178, SFX-179, SFX-180, SFX-181, SFX-182, SFX-183, SFX-184, SFX-185, SFX-186 đã QA 40; 613/698 Đạt, 18 lỗi, 85 chưa Đạt.
+- Kế tiếp: SFX-187, 188, 189, 190, 192, 193, 194, 195, 206, 211 đợt 6. Chưa viết kịch bản khi chưa đủ 698.

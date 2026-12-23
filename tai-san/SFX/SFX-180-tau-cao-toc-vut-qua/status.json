@@ -1,0 +1,52 @@
+{
+  "ma": "SFX-180",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / impact_whoosh.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Tàu bay qua là vệt cắt cao độ và gió. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-180-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -21.203,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 3320.2,
+      "chenh_bien_do_phan_vi_db": 48.5,
+      "sha256": "43292c8d049b2ac4a1d7461b5f119c072a9a6cbe89dd6695d9ba20b9296e6515",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-180-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -22.017,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 3301.06,
+      "chenh_bien_do_phan_vi_db": 49.55,
+      "sha256": "7af8d041940a84db87d578bc281e7cba660abf4901df56ad1a199dcad944343a",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-180-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -20.948,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 3311.55,
+      "chenh_bien_do_phan_vi_db": 48.94,
+      "sha256": "f7da62bf092877a7b3ba92fb659ff8ceccb321016a1dea1ba335aed5c443c59e",
+      "bytes": 360102
+    }
+  ],
+  "seed": 8757
+}

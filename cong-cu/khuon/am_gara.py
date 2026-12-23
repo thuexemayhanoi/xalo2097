@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214,20,46,49,99,100,104,176);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7,47:18.4,142:16}.get(k,2.5))
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214,20,46,49,99,100,104,176,179,182,186);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7,47:18.4,142:16}.get(k,2.5))
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k in (205,209) else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -856,6 +856,44 @@ def asset(code,out):
    p=math.tau*np.cumsum(f)/SR
    x=(.39*np.sin(p)+.13*np.sin(2*p)+.32*bp(78,866)+(.09 if k==179 else .19)*bp(1100,4470))*(.83+.18*np.cos(math.tau*t/5)+.12*np.sin(math.tau*t/4))
    for j in range(31 if k!=179 else 19):x+=(.08 if k==179 else .14)*tap(.22+j*(.611 if k!=179 else .93),197+j%7*31,.11)
+  elif k in (179,182):
+   hz={176:42,179:104,182:274}[k]+a*(.9 if k==176 else 6.1);f=hz*(1+.024*np.sin(math.tau*t/10)+.019*np.sin(math.tau*t/4))
+   p=math.tau*np.cumsum(f)/SR
+   x=(.39*np.sin(p)+.13*np.sin(2*p)+.32*bp(78,866)+(.09 if k==179 else .19)*bp(1100,4470))*(.83+.18*np.cos(math.tau*t/5)+.12*np.sin(math.tau*t/4))
+   for j in range(31 if k!=179 else 19):x+=(.08 if k==179 else .14)*tap(.22+j*(.611 if k!=179 else .93),197+j%7*31,.11)
+  elif k in (177,183):
+   ats=[.39,.54,.72,1.12,1.35] if k==177 else [.29,.41,.81,1.19,1.52,1.80]
+   x=np.zeros(n)
+   for j,at in enumerate(ats):
+    v=at+.017*a;u=np.maximum(0,t-v)
+    x+=(t>=v)*np.exp(-u/(.104 if k==177 else .057))*(.32*bp(82,550)+.34*bp(632,4300))
+    x+=.45*tap(v,(117 if k==177 else 297)+(j%4)*61,.14/(1+j*.18))
+  elif k in (178,181):
+   f=473+a*29+(280 if k==178 else 663)*e([(0,1),(.39,1),(.77,.81),(1.18,.41),(1.65,.64),(2.5,0)])
+   p=math.tau*np.cumsum(f)/SR
+   g=e([(0,0),(.21,0),(.41,1),(.91,.73),(1.28,.77),(1.53,.51),(2.2,0),(2.5,0)])
+   if k==181:g*=.23+.77*np.sin(math.tau*t/.32)**4
+   x=(.40*np.sin(p)+.18*np.sin(2.24*p)+.61*bp(669,5310))*g
+  elif k==180:
+   y=hs.impact_whoosh(dur,rng)
+   u=np.maximum(0,t-.4);f=357+a*16-88*np.clip(u/.86,0,1)
+   p=math.tau*np.cumsum(f)/SR
+   x=.57*y+(.30*np.sin(p)+.36*bp(71,1306))*e([(0,0),(.34,0),(.72,.36),(.98,1),(1.10,.41),(1.43,.16),(2.5,0)])
+  elif k==184:
+   x=np.zeros(n)
+   for j,(at,L) in enumerate(((.18,.71),(1.20,.86))):
+    u=np.clip(t-at,0,L);g=np.sin(pi*u/L)**.78
+    hz=211+a*7+18*j
+    x+=g*(.52*np.sin(math.tau*hz*u)+.38*np.sin(math.tau*(hz*1.37)*u)+.15*np.sin(math.tau*(hz*2.31)*u))
+  elif k==185:
+   p=math.tau*np.cumsum(173+.68*t*19+a*11)/SR
+   x=(.18*np.sin(p)+.48*bp(359,2130))*e([(0,0),(.26,0),(.39,.79),(.79,.47),(1.13,.64),(1.43,0),(2.5,0)])
+   x+=.38*tap(.31,271,.09)+.36*tap(1.15,239,.11)
+  elif k==186:
+   v=.48+.29*np.sin(math.tau*t/10)+.103*np.cos(math.tau*t/4)
+   x=(.54*bp(45,396)+.51*bp(470,2208)+.10*bp(2110,4460))*(.29+.77*v*v)
+   for i in range(6):
+    z=1.1+i*3.25;u=np.maximum(0,t-z);x+=(t>=z)*np.exp(-u/.74)*.102*bp(403,3330)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

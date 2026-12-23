@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-179",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Nền tàu cao tốc nghe từ bên trong, tần cao nhẹ lọc. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-179-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -12.654,
+      "chenh_moi_noi": 0.0004122,
+      "trong_tam_pho_hz": 164.16,
+      "chenh_bien_do_phan_vi_db": 4.57,
+      "sha256": "a245542bcca1af0e69c774d6dee449f10432188a43d33be95594c6e9fa0eda88",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-179-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -12.429,
+      "chenh_moi_noi": 0.0004952,
+      "trong_tam_pho_hz": 170.27,
+      "chenh_bien_do_phan_vi_db": 4.57,
+      "sha256": "18c27e68cca14baaa1fba728e2ab43f0f498fa7017e1ae2f3a732f502528afc0",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 8720
+}
