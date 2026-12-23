@@ -1,6 +1,6 @@
 """Bộ dựng xe, robot V2 (≤150.000 tam giác): thay lưới trong object V1, thêm khớp điều khiển, chụp 4 góc, clip xoay.
 blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-010 ... [--kiem dựng thử|--nhanh]"""
-import bpy, sys, json, math, time, resource, importlib, random, subprocess, tempfile, shutil
+import bpy, os, sys, json, math, time, resource, importlib, random, subprocess, tempfile, shutil
 from pathlib import Path
 from mathutils import Vector, Matrix
 HERE = Path(__file__).resolve().parent
@@ -42,7 +42,7 @@ class May(DaoCu):
                 if tt: v = [0, 0, 0]; v[i] = q; e.location = g + Vector(v); e.keyframe_insert('location', index=i, frame=f)
                 else: e.rotation_euler[i] = R(q); e.keyframe_insert('rotation_euler', index=i, frame=f)
         s.sc.frame_start, s.sc.frame_end = 1, N; s.sc.frame_set(1); bpy.context.view_layer.update()
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=36, lens=55, nguon='', trai=1.0, thu=None):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
@@ -68,13 +68,16 @@ class May(DaoCu):
         t = can or (c, .42); q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
         N = khung if s.khop else 0
         if N: s.khoa(N)
-        sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .05; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 5; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 5; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'
+        sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .09; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 5; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'
         try: sc.view_settings.look = 'AgX - Medium High Contrast'
         except TypeError: pass
         sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
+        if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
+            for q, n, az in (C[0], C[2]): san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
+            print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
             if fast and n in ('goc-02.png', 'goc-04.png'): continue
-            t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (1120, 630) if n == 'preview.png' else (960, 540); cy.samples = 14 if fast else 26; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
+            t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (960, 540) if n in ('preview.png', 'can-canh.png') else (800, 450); cy.samples = 7 if fast else 11; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
         clip = None
         if N and not fast:
             tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, 12, c, rad, lens); mid = []
@@ -84,9 +87,9 @@ class May(DaoCu):
                     if o.type == 'MESH': mid += [o.matrix_world @ Vector(b) for b in o.bound_box]
             r_ = max((Vector((p.x - c.x, p.y - c.y, 0))).length for p in mid); zt = max(p.z for p in mid); fit(q, [Vector((c.x + r_ * math.cos(a), c.y + r_ * math.sin(a), z)) for a in [math.tau * i / 16 for i in range(16)] for z in (lo.z, zt)], .94); W = q.matrix_world.copy() if False else None; san.rotation_euler.z = 0; q.parent = san; q.matrix_parent_inverse = Matrix.Translation(san.location).inverted()
             for f in range(1, N + 1): san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai; san.keyframe_insert('rotation_euler', index=2, frame=f)
-            sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 8; t0 = time.monotonic()
+            sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 480, 270; cy.samples = 6; t0 = time.monotonic()
             for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '12', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '8', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
             for i, f in enumerate((1, N // 3, 2 * N // 3, N)): shutil.copy(tmp / f'{f:04d}.png', out / f'khop-{i + 1}.png') if thu else None
             shutil.rmtree(tmp); sc.frame_set(1)
         san.rotation_euler.z = 0; sc.camera = C[0][0]; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True)
@@ -103,7 +106,7 @@ def dang_ky(mod):
         if n.startswith('m') and n[1:].isdigit(): BANG[int(n[1:])] = getattr(mod, n)
 if __name__ == '__main__':
     import nen_may as G
-    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else '--nhanh' in a
+    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else 'xem' if '--xem' in a else '--nhanh' in a
     for f in sorted(HERE.glob('nhom_*.py')): G.dang_ky(importlib.import_module(f.stem))
     for ma in [x for x in a if x.startswith('MAY-')]:
         try: random.seed(int(ma[-3:])); D = G.May(ma); kw = G.BANG[int(ma[-3:])](D) or {}; D.xong(fast, **kw)

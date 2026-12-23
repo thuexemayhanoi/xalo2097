@@ -1,5 +1,5 @@
 """Bộ phận xe tải dùng chung: bánh, cầu, nhíp, khung gầm, cabin, kính, đèn, gương, cản, hình chim én."""
-import math, random, bpy
+import math, random, bpy, bmesh
 from nen import Luoi, R, Vector, Matrix
 from lo_001 import arc, smooth
 from lo_011 import ngoac
@@ -10,10 +10,10 @@ from lo_101 import nz_, loft, deu
 from nen_may import MX
 
 SON = dict(do_cu=((.30, .040, .026), (.42, .13, .085)), xanh_xe_cu=((.045, .15, .135), (.13, .25, .22)), son_trang_cu=((.50, .47, .39), (.60, .57, .49)), vang_cu=((.46, .27, .035), (.55, .38, .12)), cam_xuong=((.46, .125, .022), (.56, .25, .10)), son_xanh=((.035, .085, .20), (.10, .17, .30)), reu=((.10, .16, .05), (.18, .23, .10)))
-def bo(D, mau='cam_xuong', ban=.50, xuoc=.55, gi=.45, seed=0.0):
+def bo(D, mau='cam_xuong', ban=.50, xuoc=.50, gi=.26, seed=0.0):
     """Bảng vật liệu chung của một chiếc xe cũ."""
     c0, c1 = SON[mau] if isinstance(mau, str) else mau
-    return dict(son=D.paint(c0, c1, ban=ban, xuoc=xuoc, gi=gi, tl=.8, seed=seed, ten='son_vo'), son2=D.paint(tuple(x * .62 for x in c0), c0, ban=ban + .1, xuoc=xuoc, gi=gi, tl=.8, seed=seed + 3, ten='son_dam'), va=D.vl('002', .5, .55, .45, .8, seed + 1), gam=D.paint((.022, .023, .025), (.055, .054, .052), ban=.65, xuoc=.4, gi=.45, rough=.6, tl=.9, seed=seed + 2, ten='gam_xe'), thep=D.vl('001', .5, .55, .30, .8, seed), crom=D.vl('010', .45, .45, .25), cao=D.vl('017', .55, .5, 0, 1, seed), den=D.vl('019', .5, .45, 0), kinh=D.vl('021', .30, .25, 0), trong=kinh_mat(D, .12, 'kinh_den_xe'), am=D.tron('den_am', (1, .60, .24), .4, 0, 14), hp=D.tron('xi_nhan', (1, .22, .015), .3, 0, 1.2), do=D.tron('den_hau', (.62, .012, .008), .25, 0, .8), chu=D.paint((.58, .55, .46), ban=.45, xuoc=.65, gi=.1, rough=.7, coat=0, ten='chu_son'), toi=D.tron('khe_toi', (.006, .006, .007), .95), vang=D.vl('005', .5, .5, .1), go=D.vl('034', .6, .5, 0, 1.2, seed), dong=D.vl('009', .45, .45, .2), nhom=D.vl('007', .5, .55, .15), vai=D.vl('049', .55, .4, 0, 1.4, seed))
+    return dict(son=D.paint(c0, c1, ban=ban, xuoc=xuoc, gi=gi, tl=.42, seed=seed, ten='son_vo'), son2=D.paint(tuple(x * .62 for x in c0), c0, ban=ban + .1, xuoc=xuoc, gi=gi + .1, tl=.5, seed=seed + 3, ten='son_dam'), va=D.vl('002', .5, .55, .45, .8, seed + 1), gam=D.paint((.022, .023, .025), (.055, .054, .052), ban=.65, xuoc=.4, gi=.45, rough=.6, tl=.9, seed=seed + 2, ten='gam_xe'), thep=D.vl('001', .5, .55, .30, .8, seed), crom=D.vl('010', .45, .45, .25), cao=D.vl('017', .55, .5, 0, 1, seed), den=D.vl('019', .5, .45, 0), kinh=D.vl('021', .16, .20, 0), trong=kinh_mat(D, .12, 'kinh_den_xe'), am=D.tron('den_am', (1, .60, .24), .4, 0, 14), hp=D.tron('xi_nhan', (.80, .17, .012), .25, 0, .25), do=D.tron('den_hau', (.42, .008, .006), .2, 0, .12), chu=D.paint((.58, .55, .46), ban=.45, xuoc=.65, gi=.1, rough=.7, coat=0, ten='chu_son'), toi=D.tron('khe_toi', (.006, .006, .007), .95), vang=D.vl('005', .5, .5, .1), go=D.vl('034', .6, .5, 0, 1.2, seed), dong=D.vl('009', .45, .45, .2), nhom=D.vl('007', .5, .55, .15), vai=D.vl('049', .55, .4, 0, 1.4, seed))
 
 def bo_goc(P, r, n=4, kin=True):
     """Bo từng góc của đa giác bằng cung mềm bán kính r (số hoặc danh sách)."""
@@ -24,14 +24,24 @@ def bo_goc(P, r, n=4, kin=True):
         a, b = P[i - 1] - p, P[(i + 1) % m] - p; da, db = min(rr, a.length * .46), min(rr, b.length * .46); a, b = p + a.normalized() * da, p + b.normalized() * db
         Q += [a * (1 - t) ** 2 + p * 2 * t * (1 - t) + b * t * t for t in [j / n for j in range(n + 1)]]
     return Q
-def vo_dun(L, P, hw, r=.06, n=4, cx=0, k=0, f=None, kin=(True, True)):
+def vo_dun(L, P, hw, r=.06, n=4, cx=0, k=0, f=None, kin=(True, True), cat=None):
     """Vỏ đùn theo x từ biên dạng (y, z), mép bo tròn bán kính r; f(x, y, z) -> hệ số thu bề rộng."""
     P = [Vector((p[0], p[1])) for p in P]; m = len(P); A = sum(P[i].x * P[(i + 1) % m].y - P[(i + 1) % m].x * P[i].y for i in range(m)); sg = 1 if A > 0 else -1; N = []
     for i in range(m): d = (P[(i + 1) % m] - P[i - 1]); d = d.normalized() if d.length > 1e-9 else Vector((1, 0)); N.append(Vector((-d.y, d.x)) * sg)
     H = [(-hw + r * (1 - math.sin(R(90 * j / n))), r * (1 - math.cos(R(90 * j / n)))) for j in range(n, -1, -1)]; H = [(-hw + r * (1 - math.cos(R(90 * j / n))), r * (1 - math.sin(R(90 * j / n)))) for j in range(n + 1)]; H = H + [(-x, d) for x, d in H[::-1]]; V = []
     for x, d in H:
-        for p, q in zip(P, N): y, z = p + q * d; fx = f(x, y, z) if f else 1; V.append(Vector((cx + x * fx, y, z)))
-    c = len(H); F = [(j * m + i, j * m + (i + 1) % m, (j + 1) * m + (i + 1) % m, (j + 1) * m + i) for j in range(c - 1) for i in range(m)]; F += ([tuple(range(m))[::-1]] if kin[0] else []) + ([tuple(range((c - 1) * m, c * m))] if kin[1] else []); return L.raw(V, F, k)
+        for p, q in zip(P, N): y, z = p + q * d; V.append(Vector((x, y, z)))
+    c = len(H); F = [(j * m + i, j * m + (i + 1) % m, (j + 1) * m + (i + 1) % m, (j + 1) * m + i) for j in range(c - 1) for i in range(m)]; F += ([tuple(range(m))[::-1]] if kin[0] else []) + ([tuple(range((c - 1) * m, c * m))] if kin[1] else [])
+    if f:  # chia lưới theo lát cắt trước khi thu bề rộng, tránh mặt n-cạnh bị vênh
+        bm = bmesh.new(); vs = [bm.verts.new(v) for v in V]
+        for q in F:
+            try: bm.faces.new([vs[i] for i in q])
+            except ValueError: pass
+        y0, y1 = min(v.y for v in V), max(v.y for v in V); z0, z1 = min(v.z for v in V), max(v.z for v in V); zs, ys = cat or ([z0 + (z1 - z0) * i / 12 for i in range(1, 12)], [y0 + .10, y0 + .20, y0 + .30, y0 + .42])
+        for t, no in [((0, 0, z), (0, 0, 1)) for z in zs] + [((0, y, 0), (0, 1, 0)) for y in ys]: bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=t, plane_no=no, dist=1e-5)
+        for v in bm.verts: v.co.x = cx + v.co.x * f(v.co.x, v.co.y, v.co.z)
+        return L.bm(bm, k)
+    return L.raw([Vector((v.x + cx, v.y, v.z)) for v in V], F, k)
 def tam_cong(L, P, off=0, day=.006, k=0):
     """Tấm phẳng từ danh sách điểm 3D đồng phẳng (n-gon), dày theo pháp tuyến."""
     P = [Vector(p) for p in P]; c = sum(P, Vector()) / len(P); n = Vector()
@@ -151,6 +161,33 @@ def va_dan(D, ten, cho, B, son=None):
                     x, y = (-w / 2 + .025) + (w - .05) * i / q[0], (-h / 2 + .025) + (h - .05) * j / q[1]
                     if abs(x) + abs(y) < w / 2 + h / 2 - e - .02: L.lathe([(0, .0055), (.0065, .0045), (.0095, 0)], c + n * .007 + ux * x + uy * y, tuple(n), 8, 1)
     D.them(ten, L, son or B['va'], B['thep']); return L
-def xe_tai(D, mau, so, ten_cab='khoi_cabin', kb_banh={}, kb_cab={}, kb_gam={}, lai=22, ban=.5, gi=.45, chu=None):
+def xe_tai(D, mau, so, ten_cab='khoi_cabin', kb_banh={}, kb_cab={}, kb_gam={}, lai=22, ban=.5, gi=.26, chu=None):
     """Khung chung của mười hai xe Chim Én: bánh, gầm, cabin, đèn, gương, cản, bậc."""
     B = bo(D, mau, ban=ban, gi=gi, seed=int(D.ma[-2:]) * 1.7); W = cum_banh(D, B, **kb_banh); gam(D, B, W, **kb_gam); C = cabin(D, D.o(ten_cab), B, W, so=so, **kb_cab); luoi_tan(D, B); guong(D, B, C); can(D, B, C, bien=f'CHIM ÉN {so}'); bac_chan(D, B); [den_pha(D, o, B) for o in D.nhom('den_pha_gia')]; khop_banh(D, W, lai=lai); return B, W, C
+
+def mui(D, o, B, W, C, so=None, nap=True):
+    """Mũi dài: nắp capô thuôn, khe thông hơi hông, sống giữa, chắn bùn trước, hốc bánh."""
+    c, lo, hi = D.bb(o); hw = (hi.x - lo.x) / 2; yf, yb, zb, zt = lo.y, hi.y, lo.z, hi.z; l = yb - yf; w = min(W, key=lambda q: abs(q['c'].y - (yf + yb) / 2)); wy, wz, Ra = w['c'].y, w['c'].z, w['R'] * 1.17; Q = bo_goc([(yf + .02, zb), (yf, zb + .10), (yf + .015, zt - .20), (yf + .14, zt - .065), (yb, zt + .02), (yb, zb)], [.03, .05, .12, .16, .0, .0], 5); fx = lambda x, y, z: (.80 + .20 * min(1, max(0, (y - yf) / l)) ** .8) * (1 - .10 * max(0, (z - (zb + .45 * (zt - zb))) / (zt - zb)) ** 1.5)
+    D.thay(o.name, vo_dun(Luoi(), Q, hw, .075, 5, c.x, 0, fx, cat=([zb + (zt - zb) * i / 10 for i in range(1, 10)], [yf + l * i / 7 for i in range(1, 7)])), B['son'], goc=40); xw = lambda y, z: hw * fx(0, y, z); L = Luoi(); zm = zt - .30
+    for s in (-1, 1):
+        for i in range(8): y = yf + l * .34 + .078 * i; L.box((c.x + s * (xw(y, zm) + .002), y, zm - .04), (.012, .040, .26), .003, 1, (0, 0, -s * 5), 1)
+        L.tube([Vector((c.x + s * (xw(y, zt - .115) + .001), y, zt - .115 - .055 * max(0, 1 - (y - yf) / .3))) for y in [yf + .05 + (l - .08) * i / 14 for i in range(15)]], .0055, 5, 1); [L.box((c.x + s * (xw(yf + l * t, zt - .13) + .014), yf + l * t, zt - .125), (.022, .035, .10), .006, 1, None, 2) for t in (.22, .80)]
+    L.tube([Vector((c.x, y, z)) for y, z in [(yf + .13, zt - .062), (yf + l * .5, zt - .022), (yb - .02, zt + .022)]], .011, 7, 2); L.box((c.x, yf + .10, zt - .055), (.05, .07, .06), .012, 2, (28, 0, 0), 2); D.them('khe_capo', L, B['son'], B['toi'], B['crom']); G = Luoi(); hb = abs(w['c'].x) + w['hw'] * 1.02
+    for s in (-1, 1):
+        a0, a1 = -12, 192; R1 = Ra + .02; xi, xo = xw(wy, zb + .2) * .86, hb
+        def cb(u, v, of=0): a = R(a0 + (a1 - a0) * u); rr = R1 + of - .10 * max(0, v - .72) ** 2 / .0784 * .55; y, z = wy - rr * math.cos(a), wz + rr * math.sin(a) * (1.0 if math.sin(a) > 0 else 1.0); return Vector((c.x + s * (xi + (xo - xi) * v), y, max(z, wz - .02)))
+        G.grid(22, 7, cb, 0); G.grid(22, 1, lambda u, v: cb(u, 1, -.0 - .035 * v) + Vector((s * .004 * (1 - v), 0, 0)), 0); G.grid(22, 4, lambda u, v: cb(u, v * .98, -.018), 1); G.tube([cb(i / 22, 1, -.036) for i in range(23)], .012, 6, 1)
+    D.them('chan_bun_truoc', G, B['son'], B['toi'], goc=60); return dict(yf=yf, yb=yb, xw=xw, zt=zt, zb=zb, hw=hw)
+def thung_kin(D, B, noc='noc_thung', hong='hong_thung', truoc='vach_truoc_thung', cua='canh_sau_tach_khoi', gan=.46, mau=None, moc='moc_canh_sau'):
+    """Thùng kín: vách có gân dập, khung nhôm bo góc, đinh tán, hai cánh cửa sau có bản lề và thanh khóa, sàn trong."""
+    son = mau or B['son']; N = D.o(noc); c, lo, hi = D.bb(N); L = Luoi().nhap(hop_tron(hi.x - lo.x, hi.y - lo.y, hi.z - lo.z, .07, lo.z, 1, .035, 5, None, 3), 0, None, (0, c.y, 0)); [L.box((0, y, hi.z + .004), (hi.x - lo.x - .12, .035, .012), .004, 1, None, 0) for y in [lo.y + .3 + .62 * i for i in range(int((hi.y - lo.y - .4) / .62) + 1)]]; D.thay(N.name, L, son, goc=40); H = {}
+    for o in D.nhom(hong):
+        ch, l_, h_ = D.bb(o); s = 1 if ch.x > 0 else -1; xo = h_.x if s > 0 else l_.x; L = Luoi().box((xo - s * .03, ch.y, ch.z), (.06, h_.y - l_.y, h_.z - l_.z), .006, 1, None, 0); n = int((h_.y - l_.y) / gan); [L.prism([(-.030, 0), (.030, 0), (.020, .016), (-.020, .016)], h_.z - l_.z - .20, (xo - s * .001, l_.y + (h_.y - l_.y) * (i + .5) / n, ch.z), Matrix(((0, s, 0), (1, 0, 0), (0, 0, 1))), 0, 0) for i in range(n)]
+        for z in (l_.z + .05, h_.z - .05): L.box((xo + s * .004, ch.y, z), (.022, h_.y - l_.y, .085), .005, 1, None, 1); [L.lathe([(0, .006), (.008, .004), (.011, 0)], (xo + s * .015, l_.y + .10 + .20 * i, z), (s, 0, 0), 7, 2) for i in range(int((h_.y - l_.y - .15) / .20))]
+        [L.box((xo + s * .002, y, ch.z), (.030, .055, h_.z - l_.z), .012, 2, None, 1) for y in (l_.y + .02, h_.y - .02)]; L.box((xo - s * .064, ch.y, ch.z), (.006, h_.y - l_.y - .02, h_.z - l_.z - .02), 0, 1, None, 3); D.thay(o.name, L, son, B['nhom'], B['thep'], B['vai'] if False else B['nhom']); H[s] = (xo, l_, h_)
+    o = D.o(truoc)
+    if o: ct, l_, h_ = D.bb(o); L = Luoi().box(ct, (h_.x - l_.x, h_.y - l_.y, h_.z - l_.z), .012, 2); [L.box((x, l_.y - .006, ct.z), (.05, .014, h_.z - l_.z - .2), .005, 1) for x in (-.7, -.35, 0, .35, .7)]; D.thay(o.name, L, son)
+    KH = []
+    for o in D.nhom(cua):
+        W_ = o.matrix_world.copy(); I = W_.inverted(); P = [Vector(b) for b in o.bound_box]; a = Vector([min(p[i] for p in P) for i in range(3)]); b = Vector([max(p[i] for p in P) for i in range(3)]); d = b - a; i0 = min(range(3), key=lambda i: d[i]); iw = [i for i in (0, 1) if i != i0][0]; w, h, t = d[iw], d.z, d[i0]; m = (a + b) / 2; ex = Vector([1 if i == iw else 0 for i in range(3)]); en = Vector([1 if i == i0 else 0 for i in range(3)]); WM = W_.to_3x3(); nn = (WM @ en).normalized(); si = 1 if nn.y > 0 or (abs(nn.y) < .2 and nn.x * (W_ @ m).x > 0) else -1; en = en * si; M = Matrix((ex, en, Vector((0, 0, 1)))).transposed(); q = Luoi().box((0, 0, 0), (w, .05, h), .010, 1, None, 0); [q.box((x * w * .5, .028, 0), (.05, .016, h - .02), .005, 1, None, 1) for x in (-.93, .93)]; [q.box((0, .028, z * h * .5), (w - .02, .016, .06), .005, 1, None, 1) for z in (-.95, .95)]; [q.box((x * w, .034, 0), (.026, .026, h + .02), .008, 2, None, 2) for x in (-.18, .20)]; [q.box((x * w, .036, z * h), (.07, .030, .05), .006, 1, None, 2) for x in (-.18, .20) for z in (-.42, 0, .42)]; [q.tube([(x * w, .05, -h * .08), (x * w + .02, .075, -h * .08), (x * w + .16, .075, -h * .09), (x * w + .18, .055, -h * .09)], .009, 7, 2) for x in (-.18, .20)]; [q.box((-w / 2 * (1 if True else -1), .022, z * h), (.10, .030, .055), .006, 1, None, 2) for z in (-.38, -.13, .13, .38)]; q.box((0, -.028, 0), (w - .06, .006, h - .06), 0, 1, None, 3); D.thay(o.name, Luoi().nhap(q, None, WM @ M, W_ @ m), son, B['nhom'], B['thep'], B['nhom'])
+    z0 = min(v[1].z for v in H.values()); x0, x1 = -min(abs(v[0]) for v in H.values()), min(abs(v[0]) for v in H.values()); y0, y1 = H[1][1].y, H[1][2].y; L = Luoi().box((0, (y0 + y1) / 2, z0 - .035), (x1 - x0, y1 - y0, .07), .01, 1, None, 0); [L.box((0, y0 + (y1 - y0) * (i + .5) / 14, z0 + .004), (x1 - x0 - .14, .010, .008), 0, 1, None, 1) for i in range(14)]; L.box((0, y1 + .02, z0 - .03), (x1 - x0, .06, .13), .012, 1, None, 1); D.them('san_thung', L, B['gam'], B['thep']); return H

@@ -174,11 +174,15 @@ class Shader(G):
         return s.nt
 
 
-def attach(mat, group, values):
+def attach(mat, group, values, nhe=None):
     """Thay ruột vật liệu bằng nhóm nút V2, giữ nguyên tên và mọi chỗ đang dùng vật liệu."""
     mat.use_nodes = True; nt = mat.node_tree; nt.nodes.clear()
     o = nt.nodes.new('ShaderNodeOutputMaterial'); o.location = (300, 0)
     q = nt.nodes.new('ShaderNodeGroup'); q.node_tree = group; q.name = 'THONG_SO'; q.label = 'Thông số chỉnh'; q.width = 240
     for a, v in values.items():
         if a in q.inputs: q.inputs[a].default_value = v
-    nt.links.new(q.outputs[0], o.inputs['Surface']); return q
+    nt.links.new(q.outputs[0], o.inputs['Surface'])
+    if nhe:  # tia khuếch tán phụ chỉ đọc màu trung bình: ảnh gần như không đổi, đỡ khoảng 40% thời gian tính
+        lp = nt.nodes.new('ShaderNodeLightPath'); d = nt.nodes.new('ShaderNodeBsdfDiffuse'); d.inputs[0].default_value = (*nhe, 1); x = nt.nodes.new('ShaderNodeMixShader'); lp.location, d.location, x.location = (-300, 300), (-60, 220), (120, 60)
+        nt.links.new(lp.outputs['Is Diffuse Ray'], x.inputs[0]); nt.links.new(q.outputs[0], x.inputs[1]); nt.links.new(d.outputs[0], x.inputs[2]); nt.links.new(x.outputs[0], o.inputs['Surface'])
+    return q

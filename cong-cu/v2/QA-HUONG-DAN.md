@@ -13,6 +13,9 @@ Bạn không tham gia dựng. Chỉ nhìn sản phẩm, yêu cầu và số đo.
 4. Trả lời 5 câu của mục 2.3.
 5. Âm thanh: đo tần số lấy mẫu, bit, đỉnh, độ dài, mép vòng lặp, phổ. Ghi rõ là đo bằng máy, không nghe được bằng tai.
 
+## Làm gọn
+Chạy `cong-cu/v2/kiem_ky_thuat.py` một lần cho cả lô: nó in số đo từng mã và ghép một ảnh `<mã>.jpg` (ô đầu là V1, các ô sau là ảnh V2 theo thứ tự `anh_ghep`), kèm `<mã>-clip.jpg` nếu có clip. Mở từng ảnh ghép đó để xem. Chỉ mở ảnh gốc hoặc render thêm khi thấy điểm đáng ngờ hoặc khi điểm nằm quanh 82 đến 88. Mỗi mã thường chỉ cần một đến ba lượt mở.
+
 ## Chấm
 Sáu tiêu chí, chấm riêng từng mã theo thực tế, không làm tròn lên cho đủ ngưỡng, không trừ cho có.
 - Hình: `nhan_ra` 20, `ty_le_dang_chuyen_dong` 20, `vat_lieu_chi_tiet` 20, `phong_cach` 15, `ky_thuat` 15, `ho_so` 10.
