@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-122",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 954,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,7 +37,13 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Hồ sơ: đưa nguồn ảnh vào mục nguon, ghi rõ nhân vật dựng trên nền MakeHuman CC0. Hiện mục này sai so với sản phẩm.",
+    "Script chụp và ghép ảnh không có trong repo, chỉ thấy ở thư mục nháp (scratchpad/anh/chup.py, ghep.py). Mất nháp là không tạo lại được ảnh. Cần chép vào cong-cu/v2/dc/ kèm ảnh nguồn hoặc cách chụp.",
+    "Dây tạp dề của người phụ nữ rách răng cưa ở vai trái trong ảnh, thấy ở can-canh.",
+    "Tóc người đàn ông bên trái như mũ úp, tai phải có mảng tối. Ba khuôn mặt khá giống nhau, còn nét nhân vật máy tính.",
+    "Khe tối giữa tấm bo giấy và khung ở cạnh trên và cạnh trái.",
+    "Mặt lưng ở goc-2 trông như kim loại xước, không ra nhung hay bìa.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -54,5 +60,27 @@
       ]
     ]
   },
-  "ghi_chu": "Ảnh ba người chụp từ nhân vật 3D của dự án (NGUOI-001, 021, 022), không dùng ảnh hay mặt người thật; V1 để bóng trơn"
+  "ghi_chu": "Ảnh ba người chụp từ nhân vật 3D của dự án (NGUOI-001, 021, 022), không dùng ảnh hay mặt người thật; V1 để bóng trơn",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 954 tam giác, 0,390×0,123×0,295 m; hệ mét, đáy chạm đất, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ người như bóng cắt, cổ áo như cánh dơi, màu lạnh, ảnh lệch: HẾT. Nay là ảnh ba người cười nhẹ, nâu ấm, nằm giữa khung.",
+    "Ảnh DAOCU-122-gia-dinh.jpg (1280×896, 217.988 byte) ĐÃ đóng gói trong .blend và có bản rời ở cong-cu/v2/dc/anh/.",
+    "So với can-mat.png và preview.png của NGUOI-001, 021, 022: mặt, tóc, khăn cổ, áo ghi-lê, tạp dề khớp với nhân vật của dự án. Không thấy dấu hiệu ảnh người thật.",
+    "Nguồn ảnh CÓ ghi trong status.json, nhưng chỉ ở ghi_chu. Mục nguon vẫn viết là chỉ dùng vật liệu thủ tục.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "32"
 }

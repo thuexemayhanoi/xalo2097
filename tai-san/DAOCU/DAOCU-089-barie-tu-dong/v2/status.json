@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-089",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 9023,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,7 +41,10 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Đèn báo trên nóc và đèn đỏ ở bảng cháy sáng thành khối hồng cá hồi, không thấy kính hay bóng bên trong (preview, can-canh). Nên giảm cường độ, giữ màu đỏ.",
+    "Lúc cần đang lên (khung 9), đối trọng còn chạm nhẹ mép khe mặt trái trụ (x -0,146). Khó thấy, nên nới khe vài mm.",
+    "Đầu gốc cần để hở, nhìn thấy ruột rỗng ở cận cảnh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -49,5 +52,26 @@
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Cần, đèn cần, trục và đối trọng cùng gắn vào ban_le_canh nên quay một khối; nắp trụ xẻ rãnh cho cần quay; thêm trụ đỡ đầu cần"
+  "ghi_chu": "Cần, đèn cần, trục và đối trọng cùng gắn vào ban_le_canh nên quay một khối; nắp trụ xẻ rãnh cho cần quay; thêm trụ đỡ đầu cần",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 9.023 tam giác, 2,378×0,384×1,079 m; hệ mét, đáy chạm đất, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đèn và đối trọng không quay theo cần: HẾT. Cả ba cùng gắn vào ban_le_canh. Đo ở khung 1, 9, 15, 21, 22: cần lên 74,5 độ ở khung 21, đèn cần và đối trọng đi theo.",
+    "Lỗi cũ cần đâm nắp trụ khi nâng: HẾT. Render thử khung 21: cần đi qua rãnh nắp, không thấy tấm nào xuyên. Đối trọng không chạm đèn báo trên nóc ở các khung đã đo.",
+    "Trụ đỡ đầu cần mới có chạc, đứng yên khi cần nâng.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "32"
 }

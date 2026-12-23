@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-081",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 9878,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 10923,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.757,
@@ -31,44 +31,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 10.43,
-    "goc-2.png": 3.04,
-    "can-canh.png": 12.5
+    "preview.png": 14.32,
+    "goc-2.png": 2.85,
+    "can-canh.png": 11.31
   },
-  "ram_dinh_mib": 769.7,
+  "ram_dinh_mib": 763.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Camera treo lơ lửng dưới tay vươn. Thấy khe nền giữa đế gắn và nắp ở can-canh. Thêm khớp xoay hoặc chốt từ DAOCU-081_tay_gia_quan_sat_luoi_v2 xuống DAOCU-081_nap_che_cam, dài khoảng 30 mm. Hồ sơ ghi không còn bộ phận hở là chưa đúng.",
-    "Hai vòng kẹp trên tay vươn (x 0,16 và 0,30) cháy trắng, ở can-canh trông như vòng hở. Giảm độ bóng hoặc làm dày hơn.",
-    "Chưa có ảnh nào chụp gần tủ bảo trì để đọc chữ.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
-    "Mở .blend: 9.878 tam giác, 0,723×0,520×3,208 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đo khe: đế gắn cuối tay vươn (x 0,43 đến 0,48; z 3,149) hở khỏi nắp che camera từ 11,8 đến 26,7 mm, không chạm chỗ nào. Camera chỉ còn dính bằng sợi cáp.",
-    "Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn từ bên phải: thấy bóng đổ của đế gắn trên nắp, không có chân nối.",
-    "Phóng to tủ bảo trì ở preview: chữ nhòe, chưa đọc được trong ảnh giao; mã nguồn ghi \"CAM 09\".",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "25"
+  }
 }

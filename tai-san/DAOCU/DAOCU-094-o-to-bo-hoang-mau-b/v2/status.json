@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-094",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 19735,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,12 +42,38 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Vệt bong sơn hai bên hông vẫn kéo ngang dài, hơi giống vân gỗ.",
+    "Khối máy là các hộp đen trơn khi nhìn gần.",
+    "Mép nắp máy bên phải nhọn và mỏng như tấm bìa ở can-canh.",
+    "Đèn trước nhô 38–96 mm so với thân, vành ngoài sát góc xe. Với đèn tròn kiểu cũ vẫn chấp nhận được.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.8,
     "da_khep": 26,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 19.735 tam giác, 2,223×4,531×1,571 m; hệ mét, đáy chạm đất, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đèn hậu bay khỏi thân: HẾT. Đèn nằm ở góc đuôi, mặt ngoài nhô 14–16 mm, lưng chìm vào thân.",
+    "Lỗi cũ hở sàn sau dưới kính hậu: HẾT. Tia dò từ trên xuống ở y 2,00–2,15 gặp mặt đuôi z 0,94–0,97.",
+    "Lỗi cũ nẹp nóc lơ lửng: HẾT, lệch -2,4 đến +2,0 mm. Lỗ kính vỡ nay không đều.",
+    "Khoang máy đã thấy khối máy, đèn tròn có kính và vành.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "32"
 }

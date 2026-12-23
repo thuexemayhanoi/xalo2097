@@ -1,4 +1,5 @@
 """Đi, đứng, ngồi bằng khóa bàn chân (IK) và diễn mặt theo thời gian. Bàn chân đặt đâu đứng yên đó nên không trượt."""
+import os
 from nen_ng import *
 from bieu_cam import BIEU_CAM, KHAU_HINH, doc
 def muot(t): t = max(0., min(1., t)); return t * t * (3 - 2 * t)
@@ -84,7 +85,7 @@ def tranh_than(N, TA, them=0.):
         h.normalize(); q = bv.ray_cast(p + h * .5, -h, 1.0); return max(0., r + .5 - q[3]) if q[0] else 0.
     def do_(vai, e, co):
         """vai, khuỷu, cổ tay → tổng độ chìm có trọng số."""
-        X = [lun(vai.lerp(e, .78), .047 + them), lun(e, .044 + them), lun(e.lerp(co, .22), .043 + them), lun(e.lerp(co, .45), .040 + them), lun(e.lerp(co, .70), .034 + them)]; return max(X) * 1.6 + sum(X) * .35, max(X)
+        X = [lun(vai.lerp(e, .80), .026 + them), lun(e, .030 + them), lun(e.lerp(co, .22), .036 + them), lun(e.lerp(co, .45), .036 + them), lun(e.lerp(co, .70), .030 + them)]; return max(X) * .9 + sum(X) * .15, max(X)
     return do_
 def voi(N, sd, D, dich, khuyu, c_=range(20, 64, 2), a_=range(-60, 34, 3), b_=range(-105, 34, 4), tranh=None):
     """Tìm (dạng, vai, khuỷu) để cổ tay tới điểm dich, khuỷu gần điểm khuyu (cùng hệ bộ xương). D = biến đổi của xương mẹ."""
@@ -95,7 +96,7 @@ def voi(N, sd, D, dich, khuyu, c_=range(20, 64, 2), a_=range(-60, 34, 3), b_=ran
             for a in a_:
                 Qa = Dr @ Quaternion((1, 0, 0), R(a)) @ Qc; e = vai + Qa @ u; k = .5 * (e - khuyu).length
                 for b in b_:
-                    co = e + Qa @ (Quaternion(t, R(b)) @ w); q = (co - dich).length + k + .0004 * max(0, b - 14)
+                    co = e + Qa @ (Quaternion(t, R(b)) @ w); q = 3.2 * (co - dich).length + k + .004 * max(0, b - 14)
                     if tranh and (bo is None or q < bo[0]): q += tranh(vai, e, co)[0]
                     if bo is None or q < bo[0]: bo = (q, c, a, b)
         _, c, a, b = bo; c_, a_, b_ = [c + i * .5 for i in range(-4, 5)], [a + i * .75 for i in range(-4, 5)], [b + i for i in range(-4, 5)]
@@ -175,6 +176,7 @@ def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
             for g_ in ([max(-42, min(28, gap + e)) for e in (-24, -12, 0, 12, 24)] if vong < 2 else [gap]):
                 tay(sd, goc, up, g_, f0 + n); dung_(f0 + n); H_ = ho_tay(N, sd, bv) or [.25]; thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
             _, gap, thap = min(thu); KQ[sd] = round(thap * 1000, 1)
+            if os.environ.get('SOI'): co_ = D @ B['upperarm01.' + sd].head_local; print('SOI', sd, vong, 'góc', goc, 'khe', round(thap, 3), 'đích', [round(v, 3) for v in dich], 'vai', [round(v, 3) for v in vai], 'cổ tay', [round(v, 3) for v in PB['wrist.' + sd].head], 'chìm', TR[n](vai, PB['lowerarm01.' + sd].head, PB['wrist.' + sd].head), flush=True)
             if vong < 5: dich = dich + Vector((0, 0, (.002 - thap) / N.rig.scale.x))
         L_ = PB['upperleg01.' + sd].matrix.inverted(); CU[sd] = (goc, up, gap, L_ @ dich, L_.to_3x3() @ Vector((0, 0, 1)), (B['lowerleg01.' + sd].head_local - B['upperleg01.' + sd].head_local).length); N.ngoi0[sd] = (goc, up, gap)
     G_ = {sd: [] for sd in 'LR'}; S_ = {}; Q_ = {}

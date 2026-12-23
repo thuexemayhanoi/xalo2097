@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-090",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 10351,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,12 +42,37 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Mặt bên ở góc khung vẫn là khối đen đặc: hai đầu thanh ngang tại x = ±1,025, z 0,94–1,00 và 2,04–2,10. Thấy ở góc trái dưới của preview và hai góc dưới của goc-2. Đo thấy đầu thanh ngang trùng mặt phẳng với thanh đứng ở z 0,985–1,005; chưa xác định đó có phải nguyên nhân.",
+    "Khe đen rộng giữa tấm LED và khung ở cạnh trên và cạnh trái, màn trông như chưa lắp khít.",
+    "Mặt sau phẳng, chỉ có hai quạt và một dây.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 106,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 10.351 tam giác, 2,180×0,580×2,130 m; hệ mét, đáy chạm đất, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ chữ gãy góc: HẾT. Hai dòng chữ có 380 và 325 đỉnh, chữ U và O tròn.",
+    "Lỗi cũ bốn ô đen trên cột: HẾT. Cột trái là giấy dán, cột phải là nắp cửa có khung và bốn vít.",
+    "Lỗi cũ góc khung đen: ĐỠ. Mặt trước đã có bốn tấm ốp góc bằng thép gỉ, mặt bên còn đen.",
+    "Đọc rõ TUYẾN SỐ 9 và CHUYẾN KẾ · 06:42.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "32"
 }

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-087",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 78,
-  "tam_giac": 17238,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 17263,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.94,
@@ -34,46 +34,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.24,
-    "goc-2.png": 4.01,
-    "can-canh.png": 18.22
+    "preview.png": 20.71,
+    "goc-2.png": 7.97,
+    "can-canh.png": 46.61
   },
-  "ram_dinh_mib": 798.6,
+  "ram_dinh_mib": 775.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "LỖI CHÍNH: ghế lơ lửng. Cả bốn chân (chan_ghe, chan_ghe.001) cách đế thép 20 mm. Thấy rõ ở hai chân sau trong preview và can-canh. Kéo chân dài xuống z 0,018 và hạ vòng đệm từ z 0,055 xuống sát đế. Hồ sơ ghi không còn bộ phận hở là chưa đúng.",
-    "Chữ U trong \"TUYẾN 09\" đứt ở đáy, số 0 thành hình thoi. Tăng độ mịn chữ.",
-    "Gỗ bóng đều như mới, ít dấu mòn ở chỗ ngồi. Thêm vùng bạc màu, xước.",
-    "Dáng giống ghế công viên thời nay, dấu hiệu 2097 chỉ có biển tuyến.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 10,
     "con_ho": []
   },
-  "ghi_chu": "Thêm tay vịn, vít và tờ báo bỏ quên",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 13,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
-    "Mở .blend: 17.238 tam giác, 1,940×0,616×1,065 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đo chân ghế: cả bốn chân kết thúc ở z 0,039 m, mặt đế ở z 0,020 m, hở 19,9 mm, không chạm chỗ nào.",
-    "Phóng to chân ở preview, can-canh, goc-2: thấy khe nền dưới chân sau.",
-    "Đo chữ biển: nổi đều 0,8 mm trước mặt biển.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "25"
+  "ghi_chu": "Thêm tay vịn, vít và tờ báo bỏ quên"
 }

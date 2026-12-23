@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-092",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 18652,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,12 +41,38 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Mũi yên còn khe đen hình lưỡi liềm ở mép đầu phải trong preview (x khoảng -0,07, z 0,80–0,87). Lưới yên còn 140 cạnh hở. Đỡ hơn trước nhưng chưa kín.",
+    "Xích trông như dây thừng gỉ, không thấy mắt xích. Đoạn treo cắt qua nan hoa bánh sau (93 cặp mặt).",
+    "Ống khung ít cạnh, thấy rõ mặt phẳng ở can-canh.",
+    "Ống khung sau còn cắt nhẹ lốp sau (24 cặp mặt), khó thấy.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 3,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 18.652 tam giác, 1,832×0,556×0,902 m; hệ mét, đáy chạm đất, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ xích lơ lửng: HẾT. Xích móc ở líp sau rồi nằm trên đất, điểm thấp nhất z = 2 mm.",
+    "Lỗi cũ lốp sau hở đất: HẾT. Lốp sau z = 0, lốp trước z = 0,5 mm. Có thêm chân chống chạm đất.",
+    "Lỗi cũ càng trước xuyên lốp: HẾT. Đo không còn cặp mặt nào cắt nhau (trước là 53).",
+    "Có thêm biển SỐ 9 · 2071 đọc được.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "32"
 }
