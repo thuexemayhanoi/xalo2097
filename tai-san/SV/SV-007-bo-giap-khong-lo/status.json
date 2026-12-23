@@ -1,0 +1,24 @@
+{
+  "ma": "SV-007",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình mới từ hàm lưới và vật liệu của SV-002, thuộc dự án; không chèn mô hình hoặc ảnh ngoài.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và kích thước, xương khớp hoạt cảnh. Bọ giáp nâu cỡ lớn, có sáu khớp chân và một nhân bản cùng lưới.",
+  "loi_con_lai": [
+    "Chuyển động khảo sát V1; chưa chấm diễn hoạt, giao tiếp mặt đất hoặc kỹ xảo môi trường ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "elapsed": 7.49,
+    "peak_mib": 261.63,
+    "version": "4.3.2",
+    "code": "SV-007",
+    "tam_giac_ban_goc": 4016,
+    "rong_m": 2.62,
+    "dai_m": 3.167,
+    "cao_m": 1.408,
+    "so_khop_da_kiem": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "ma": "SV-008",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình mới từ hàm lưới và vật liệu của SV-002, thuộc dự án; không chèn mô hình hoặc ảnh ngoài.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và kích thước, xương khớp hoạt cảnh. Sinh vật màng cánh 4 m, bản xa nhẹ tách riêng và bản gần chỉnh khớp được.",
+  "loi_con_lai": [
+    "Chuyển động khảo sát V1; chưa chấm diễn hoạt, giao tiếp mặt đất hoặc kỹ xảo môi trường ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "elapsed": 6.86,
+    "peak_mib": 261.63,
+    "version": "4.3.2",
+    "code": "SV-008",
+    "tam_giac_ban_goc": 2672,
+    "rong_m": 4.039,
+    "dai_m": 2.207,
+    "cao_m": 1.13,
+    "so_khop_da_kiem": 2
+  }
+}

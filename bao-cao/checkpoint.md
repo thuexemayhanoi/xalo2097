@@ -271,3 +271,6 @@
 
 - Đợt 5/7 · V1 · lô 77: MAY-061, MAY-062, MAY-082 QA 40; 491/698 Đạt, 13 lỗi, 207 chưa Đạt.
 - Kế tiếp SV-006, 007, 008 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 78: SV-006, SV-007, SV-008 QA 40; 494/698 Đạt, 13 lỗi, 204 chưa Đạt.
+- Kế tiếp CANH-019, 020, 021, 022, 023, 024, 025 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
