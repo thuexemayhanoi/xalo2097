@@ -5,6 +5,8 @@ import numpy as np
 root=Path(__file__).resolve().parents[2]
 hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
 params={
+ 11:(25.,'drone','A',73,.13,[45,45,52,50,55,47,52,45]),
+ 40:(4.,'granular','F',56,.10,[65,62,60,57]),
  42:(26.0, 'folk_lament', 'D', 71, 0.21, [50, 57, 62, 55, 65, 62, 59, 57]),
 
  18:(24.0, 'pulse', 'F', 138, 0.25, [41, 48, 53, 46, 48, 55, 49, 46]),
@@ -143,6 +145,21 @@ def make(code,out):
    add(at,n0,2.45,.16 if i%2==0 else .10,'soft')
    add(at+.27,n0-12,2.90,.12,'drive')
    if i in (1,3,6):add(at+.79,n0+7,1.69,.10,'soft')
+ if k==11:
+  gen=np.random.default_rng(9211)
+  for j in range(30):
+   at=.67+j*.762+(.042 if j%2 else 0);z=int(SR*at);m=min(n-z,int(.27*SR))
+   if m<1:continue
+   u=np.arange(m)/SR
+   hit=np.sin(math.tau*(86*u-92*u*u))*np.exp(-u/.090)
+   x=gen.standard_normal(m)*np.exp(-u/.028)*.13
+   y[z:z+m]+=(hit+x)*(.29 if j%4==0 else .176)
+   if j%3==1:add(at+.136,notes[j%len(notes)],.56,.093,'soft')
+   if j%8==6:add(at+.27,notes[j%len(notes)]+12,.37,.057,'tick')
+ if k==40:
+  for i,m in enumerate(notes):add(.13+i*.68,m,1.08,.19 if i==0 else .106,'soft')
+  tt=np.minimum(d-.0001,np.maximum(0,t+.009*np.sin(math.tau*t*2.3)))
+  y=np.interp(tt,t,y)
  y-=np.mean(y)
  fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
  y*=.660/max(.0001,np.max(np.abs(y)))

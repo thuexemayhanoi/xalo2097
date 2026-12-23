@@ -299,3 +299,6 @@
 
 - Đợt 5/7 · V1 · lô 85: SFX-174, SFX-205, SFX-207, SFX-214 đã QA 40; 536/698 Đạt, 14 lỗi, 162 chưa Đạt.
 - Kế tiếp: NHAC-011 và NHAC-040, chỉ sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 86: NHAC-011, NHAC-040 đã QA 40, bản nhạc tự tổng hợp không dùng bản thu; 538/698 Đạt, 14 lỗi, 160 chưa Đạt.
+- Kế tiếp: GIONG-012, 013, 017, 019 đợt 5. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.
