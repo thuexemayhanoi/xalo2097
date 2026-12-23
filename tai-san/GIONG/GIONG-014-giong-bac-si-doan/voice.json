@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-014",
+  "nhan_vat": "Bác sĩ đoàn",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Mai Anh",
+  "samples": [
+    {
+      "tep": "GIONG-014-01.wav",
+      "cau": "Chậm thôi. Anh cứ ngồi xuống.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3512,
+      "giay": 2.02862
+    },
+    {
+      "tep": "GIONG-014-02.wav",
+      "cau": "Để tôi đo lại một lần.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3513,
+      "giay": 1.69419
+    },
+    {
+      "tep": "GIONG-014-03.wav",
+      "cau": "Túi nhỏ nằm ngay cạnh ghế.",
+      "cam_xuc": "gap",
+      "tempo": 0.98,
+      "pitch_semitone": 0.13,
+      "seed": 3514,
+      "giay": 1.92142
+    },
+    {
+      "tep": "GIONG-014-04.wav",
+      "cau": "Mời chị nghỉ một lát.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3515,
+      "giay": 1.46458
+    },
+    {
+      "tep": "GIONG-014-05.wav",
+      "cau": "Bình tĩnh, tôi đang ở đây.",
+      "cam_xuc": "quyet",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3516,
+      "giay": 1.78327
+    },
+    {
+      "tep": "GIONG-014-06.wav",
+      "cau": "Anh có nghe rõ không?",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3517,
+      "giay": 1.40738
+    },
+    {
+      "tep": "GIONG-014-07.wav",
+      "cau": "Xin giữ yên tay một chút.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9149999999999999,
+      "pitch_semitone": -0.09999999999999999,
+      "seed": 3518,
+      "giay": 1.75498
+    },
+    {
+      "tep": "GIONG-014-08.wav",
+      "cau": "Tôi sẽ kiểm lại ngay.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3519,
+      "giay": 1.58756
+    },
+    {
+      "tep": "GIONG-014-09.wav",
+      "cau": "Giờ thì mọi người yên tâm.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3520,
+      "giay": 1.80329
+    },
+    {
+      "tep": "GIONG-014-10.wav",
+      "cau": "Anh nhớ giữ ấm nhé.",
+      "cam_xuc": "ket",
+      "tempo": 0.94,
+      "pitch_semitone": 0.02,
+      "seed": 3521,
+      "giay": 1.48398
+    }
+  ]
+}

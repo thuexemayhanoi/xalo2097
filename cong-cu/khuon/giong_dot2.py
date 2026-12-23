@@ -3,6 +3,23 @@ from pathlib import Path
 import json,sys,subprocess,tempfile,os,math
 import numpy as np
 SETS={
+14:('Bác sĩ đoàn','Mai Anh',.94,.02,[
+'Chậm thôi. Anh cứ ngồi xuống.', 'Để tôi đo lại một lần.', 'Túi nhỏ nằm ngay cạnh ghế.', 'Mời chị nghỉ một lát.',
+'Bình tĩnh, tôi đang ở đây.', 'Anh có nghe rõ không?', 'Xin giữ yên tay một chút.', 'Tôi sẽ kiểm lại ngay.',
+'Giờ thì mọi người yên tâm.', 'Anh nhớ giữ ấm nhé.']),
+15:('Nữ tài xế 07','Đoan Trang',1.08,.09,[
+'Tôi nghe rõ. Đến lượt anh.', 'Đường trước mặt đang trống.', 'Giữ khoảng cách với xe sau.',
+'Tôi sẽ dừng ở mái hiên.', 'Đừng quên chiếc radio.', 'Xin nhắc lại con số cuối.',
+'Ta đến đúng giờ rồi.', 'Vặn đèn thấp xuống một chút.', 'Đã rõ. Tôi tiếp tục đi.', 'Tôi chờ ở đầu dãy nhà.']),
+16:('Tài xế 09','Hải Đăng',1.06,.20,[
+'Anh ơi, tôi đến hơi sớm.', 'Cho tôi đôi găng tay.', 'Chờ tôi một chút.',
+'Tôi có nhìn nhầm đèn không?', 'Tôi cất giấy vào túi.', 'Tôi đang nghe đây.',
+'Mọi người đến đủ chưa?', 'Vậy là mình đi đúng lối.', 'Tôi ổn rồi.', 'Anh đi trước, tôi theo sau.']),
+22:('Robot trẻ em Bạch Giáp','Quỳnh Anh',.98,.18,[
+'Ôi, đèn màu xanh.', 'Cái gì ở đó?', 'Cho em nhìn với.', 'Em nghe tiếng gió.',
+'Cái mũ này nhẹ quá.', 'Mình đi đâu nhỉ?', 'Em muốn hỏi nữa.', 'Cái hộp này sáng kìa.',
+'Em nhớ đường rồi.', 'Mai mình gặp lại nhé.']),
+
 2:('An','Ngọc Huyền',1.04,.36,[
 'Em đã đánh dấu đường về.', 'Tấm bản đồ này chưa khô mực.', 'Nhanh lên, cửa sắp khép rồi!',
 'Đợi em một nhịp. Chưa đến lượt mình.', 'Để em tự đọc con số cuối.', 'Tôi nghe có tiếng gõ bên kia.',

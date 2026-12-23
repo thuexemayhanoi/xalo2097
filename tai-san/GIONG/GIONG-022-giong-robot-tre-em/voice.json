@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-022",
+  "nhan_vat": "Robot trẻ em Bạch Giáp",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Quỳnh Anh",
+  "samples": [
+    {
+      "tep": "GIONG-022-01.wav",
+      "cau": "Ôi, đèn màu xanh.",
+      "cam_xuc": "thuong",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4320,
+      "giay": 1.23079
+    },
+    {
+      "tep": "GIONG-022-02.wav",
+      "cau": "Cái gì ở đó?",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4321,
+      "giay": 1.20371
+    },
+    {
+      "tep": "GIONG-022-03.wav",
+      "cau": "Cho em nhìn với.",
+      "cam_xuc": "gap",
+      "tempo": 1.02,
+      "pitch_semitone": 0.29,
+      "seed": 4322,
+      "giay": 1.28077
+    },
+    {
+      "tep": "GIONG-022-04.wav",
+      "cau": "Em nghe tiếng gió.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4323,
+      "giay": 1.3296
+    },
+    {
+      "tep": "GIONG-022-05.wav",
+      "cau": "Cái mũ này nhẹ quá.",
+      "cam_xuc": "quyet",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4324,
+      "giay": 1.50575
+    },
+    {
+      "tep": "GIONG-022-06.wav",
+      "cau": "Mình đi đâu nhỉ?",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4325,
+      "giay": 1.16073
+    },
+    {
+      "tep": "GIONG-022-07.wav",
+      "cau": "Em muốn hỏi nữa.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.955,
+      "pitch_semitone": 0.06,
+      "seed": 4326,
+      "giay": 1.17092
+    },
+    {
+      "tep": "GIONG-022-08.wav",
+      "cau": "Cái hộp này sáng kìa.",
+      "cam_xuc": "thuong",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4327,
+      "giay": 1.54158
+    },
+    {
+      "tep": "GIONG-022-09.wav",
+      "cau": "Em nhớ đường rồi.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4328,
+      "giay": 1.31004
+    },
+    {
+      "tep": "GIONG-022-10.wav",
+      "cau": "Mai mình gặp lại nhé.",
+      "cam_xuc": "ket",
+      "tempo": 0.98,
+      "pitch_semitone": 0.18,
+      "seed": 4329,
+      "giay": 1.40237
+    }
+  ]
+}

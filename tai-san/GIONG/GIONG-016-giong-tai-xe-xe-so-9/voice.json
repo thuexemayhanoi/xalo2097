@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-016",
+  "nhan_vat": "Tài xế 09",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Hải Đăng",
+  "samples": [
+    {
+      "tep": "GIONG-016-01.wav",
+      "cau": "Anh ơi, tôi đến hơi sớm.",
+      "cam_xuc": "thuong",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3714,
+      "giay": 1.55994
+    },
+    {
+      "tep": "GIONG-016-02.wav",
+      "cau": "Cho tôi đôi găng tay.",
+      "cam_xuc": "y_nhi",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3715,
+      "giay": 1.28812
+    },
+    {
+      "tep": "GIONG-016-03.wav",
+      "cau": "Chờ tôi một chút.",
+      "cam_xuc": "gap",
+      "tempo": 1.1,
+      "pitch_semitone": 0.31,
+      "seed": 3716,
+      "giay": 0.93471
+    },
+    {
+      "tep": "GIONG-016-04.wav",
+      "cau": "Tôi có nhìn nhầm đèn không?",
+      "cam_xuc": "giu_nhip",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3717,
+      "giay": 1.35808
+    },
+    {
+      "tep": "GIONG-016-05.wav",
+      "cau": "Tôi cất giấy vào túi.",
+      "cam_xuc": "quyet",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3718,
+      "giay": 1.42887
+    },
+    {
+      "tep": "GIONG-016-06.wav",
+      "cau": "Tôi đang nghe đây.",
+      "cam_xuc": "quan_sat",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3719,
+      "giay": 0.9924
+    },
+    {
+      "tep": "GIONG-016-07.wav",
+      "cau": "Mọi người đến đủ chưa?",
+      "cam_xuc": "ha_giong",
+      "tempo": 1.0350000000000001,
+      "pitch_semitone": 0.08000000000000002,
+      "seed": 3720,
+      "giay": 1.19627
+    },
+    {
+      "tep": "GIONG-016-08.wav",
+      "cau": "Vậy là mình đi đúng lối.",
+      "cam_xuc": "thuong",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3721,
+      "giay": 1.48188
+    },
+    {
+      "tep": "GIONG-016-09.wav",
+      "cau": "Tôi ổn rồi.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3722,
+      "giay": 1.01083
+    },
+    {
+      "tep": "GIONG-016-10.wav",
+      "cau": "Anh đi trước, tôi theo sau.",
+      "cam_xuc": "ket",
+      "tempo": 1.06,
+      "pitch_semitone": 0.2,
+      "seed": 3723,
+      "giay": 1.49473
+    }
+  ]
+}

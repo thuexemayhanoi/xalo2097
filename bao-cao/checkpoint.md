@@ -201,3 +201,7 @@
 
 - Đợt 3/7 · V1 · lô 61: NHAC-004, NHAC-006, NHAC-008, NHAC-016, NHAC-026, NHAC-027, NHAC-032, NHAC-036 đã QA 40, tám bản nhạc tự tổng hợp không dùng bản thu; 403/698 Đạt, 5 lỗi, 295 chưa Đạt.
 - Kế tiếp: GIONG-014, 015, 016, 022. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 62: GIONG-014, GIONG-015, GIONG-016, GIONG-022 đã QA 40; chờ sửa không có, 407/698 Đạt, 5 lỗi, 291 chưa Đạt. Đợt 3: 133/136 Đạt.
+- Giọng: VieNeu-TTS 3.8.7, tokenizers 0.22.2, ONNX CPU offline. ASR chỉ hỗ trợ QA V1, không thay người nghe trước V2.
+- Tiếp tục đợt 4: VL-008, 035, 036, 037, 038. Theo mục 6, các lỗi đã sửa một lần vẫn chưa đạt được ghi riêng, quay lại sau vòng làm đủ mã. Chưa viết kịch bản khi chưa đủ 698.

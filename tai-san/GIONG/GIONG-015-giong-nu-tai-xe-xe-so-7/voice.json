@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-015",
+  "nhan_vat": "Nữ tài xế 07",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Đoan Trang",
+  "samples": [
+    {
+      "tep": "GIONG-015-01.wav",
+      "cau": "Tôi nghe rõ. Đến lượt anh.",
+      "cam_xuc": "thuong",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3613,
+      "giay": 1.86717
+    },
+    {
+      "tep": "GIONG-015-02.wav",
+      "cau": "Đường trước mặt đang trống.",
+      "cam_xuc": "y_nhi",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3614,
+      "giay": 1.47408
+    },
+    {
+      "tep": "GIONG-015-03.wav",
+      "cau": "Giữ khoảng cách với xe sau.",
+      "cam_xuc": "gap",
+      "tempo": 1.12,
+      "pitch_semitone": 0.2,
+      "seed": 3615,
+      "giay": 1.5189
+    },
+    {
+      "tep": "GIONG-015-04.wav",
+      "cau": "Tôi sẽ dừng ở mái hiên.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3616,
+      "giay": 1.56829
+    },
+    {
+      "tep": "GIONG-015-05.wav",
+      "cau": "Đừng quên chiếc radio.",
+      "cam_xuc": "quyet",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3617,
+      "giay": 1.45442
+    },
+    {
+      "tep": "GIONG-015-06.wav",
+      "cau": "Xin nhắc lại con số cuối.",
+      "cam_xuc": "quan_sat",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3618,
+      "giay": 1.66917
+    },
+    {
+      "tep": "GIONG-015-07.wav",
+      "cau": "Ta đến đúng giờ rồi.",
+      "cam_xuc": "ha_giong",
+      "tempo": 1.0550000000000002,
+      "pitch_semitone": -0.03,
+      "seed": 3619,
+      "giay": 1.41233
+    },
+    {
+      "tep": "GIONG-015-08.wav",
+      "cau": "Vặn đèn thấp xuống một chút.",
+      "cam_xuc": "thuong",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3620,
+      "giay": 1.43735
+    },
+    {
+      "tep": "GIONG-015-09.wav",
+      "cau": "Đã rõ. Tôi tiếp tục đi.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3621,
+      "giay": 1.7101
+    },
+    {
+      "tep": "GIONG-015-10.wav",
+      "cau": "Tôi chờ ở đầu dãy nhà.",
+      "cam_xuc": "ket",
+      "tempo": 1.08,
+      "pitch_semitone": 0.09,
+      "seed": 3622,
+      "giay": 1.63271
+    }
+  ]
+}
