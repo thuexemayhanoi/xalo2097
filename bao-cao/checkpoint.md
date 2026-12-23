@@ -198,3 +198,6 @@
 
 - Đợt 3/7 · V1 · lô 60: SFX-170, SFX-171, SFX-172, SFX-175, SFX-201, SFX-202, SFX-213 đã QA 40; 395/698 Đạt, 5 lỗi, 303 chưa Đạt.
 - Kế tiếp: Nhóm NHAC đợt 3 theo Excel, chỉ tự tổng hợp và không dùng bản thu ngoài. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 61: NHAC-004, NHAC-006, NHAC-008, NHAC-016, NHAC-026, NHAC-027, NHAC-032, NHAC-036 đã QA 40, tám bản nhạc tự tổng hợp không dùng bản thu; 403/698 Đạt, 5 lỗi, 295 chưa Đạt.
+- Kế tiếp: GIONG-014, 015, 016, 022. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.

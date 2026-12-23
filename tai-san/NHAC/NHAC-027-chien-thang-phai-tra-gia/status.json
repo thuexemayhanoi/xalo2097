@@ -1,0 +1,24 @@
+{
+  "ma": "NHAC-027",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nhạc V1 tổng hợp 100% từ nốt và tín hiệu trong cong-cu/khuon/nhac_dot2.py cùng thuật toán hmusic.py nội bộ. Không lấy bản thu, nhạc YouTube hoặc tệp nhạc có sẵn.",
+  "giay_phep": "Mô-típ và phần tổng hợp mới thuộc dự án Xá Lộ 2097.",
+  "loi_con_lai": [
+    "Chưa hòa âm theo cảnh và chưa duyệt nghe trên video hoàn chỉnh."
+  ],
+  "qa": "Đã mở ảnh phổ và kiểm cấu trúc nhịp, WAV mono PCM24/48 kHz, độ dài, fade và âm đỉnh. Giai điệu tách nốt rồi nhỏ dần về cuối. Chưa duyệt nghe trực tiếp.",
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "seed": 3906,
+    "bpm_cau_hinh": 77,
+    "dur": 26.0,
+    "loai": "folk_lament",
+    "key": "A",
+    "nguon_noi_bo": null,
+    "dinh_dbfs": -3.609,
+    "bytes": 3744102,
+    "sha256": "4ce6221fa39fb6c2547ad4a60256f641183eff398c7ba9396f06ba8d8b7af519"
+  }
+}

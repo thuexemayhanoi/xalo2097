@@ -5,6 +5,15 @@ import numpy as np
 root=Path(__file__).resolve().parents[2]
 hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
 params={
+ 4:(25.,'folk_lament','G',64,.15,[55,62,57,59,62,64,62,55]),
+ 6:(21.,'musicbox','C',126,.18,[72,76,79,74,77,84,79,76]),
+ 8:(27.,'pulse','D',105,.25,[50,57,55,59,57,62,64,62]),
+ 16:(20.,'pulse','F',124,.30,[41,48,53,48,55,57,60,53]),
+ 26:(28.,'tension_bed','E',132,.29,[40,47,43,55,52,47,59,55]),
+ 27:(26.,'folk_lament','A',77,.18,[57,64,69,72,67,64,60,57]),
+ 32:(24.,'pulse','G',92,.22,[43,43,50,47,45,43,50,55]),
+ 36:(29.,'tension_bed','D',66,.22,[38,38,41,36,38,45,43,41,50,53,55,48]),
+
  3:(27.,'granular','A',65,.20,[69,72,76,71,69,67,64,67]),
  7:(25.,'pulse','D',80,.29,[]),
  10:(28.,'tension_bed','E',52,.16,[76,83,88,81]),
@@ -53,8 +62,25 @@ def make(code,out):
    bt=60/bpm;a=.72+i*bt*1.5+(.045 if i%2 else 0);m=notes[(i+(1 if i>=12 else 0))%len(notes)]
    add(a,m,.57,.14,'tick')
    if i%3==0:add(a+.15,m-12,.31,.099,'tick')
- else:
+ elif k==29:
   for i,at in enumerate([2.1,7.7,13.9,19.1,25.3]):add(at,notes[i],2.7,.15 if i==0 else .09)
+ if k in (4,6,8,16,26,27,32,36):
+  # Written-from-scratch notes only; NHAC-036 cites the accepted NHAC-001 eight-note motif.
+  y-=.025*hm['sine'](hz(36),d)
+  for i in range(round(d*bpm/60)-1):
+   at=.68+i*60/bpm
+   if k in (4,36) and i%2:continue
+   if k==6:at+=.051*(i%2)
+   m=notes[(i if k not in (4,36) else i//2)%len(notes)]
+   length={4:1.35,6:.39,8:.66,16:.52,26:.58,27:1.04,32:.59,36:1.37}[k]
+   gain=.16 if k in (8,16,26) else .123
+   if k==27:gain*=max(.30,1-.65*at/d)
+   if k==16:gain*=.34+.66*min(at/11,1)
+   add(at,m,length,gain,'drive' if k in (8,16,26) else 'tick' if k in (6,32) else 'soft')
+   if k in (8,16,26,32) and i%4 in (0,2):add(at+.10,m-12,.54,gain*.73,'drive')
+   if k in (26,36) and i%6==0:add(at+.22,m+12,.84,gain*.70,'soft')
+  if k==27:y*=np.interp(t,[0,10,17,d],[.74,1,.66,.24])
+  if k==16:y*=np.interp(t,[0,5,8,14,d],[.28,.49,.72,1,.47])
  y-=np.mean(y)
  fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
  y*=.660/max(.0001,np.max(np.abs(y)))

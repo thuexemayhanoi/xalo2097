@@ -1,0 +1,24 @@
+{
+  "ma": "NHAC-036",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nhạc V1 tổng hợp 100% từ nốt và tín hiệu trong cong-cu/khuon/nhac_dot2.py cùng thuật toán hmusic.py nội bộ. Không lấy bản thu, nhạc YouTube hoặc tệp nhạc có sẵn.",
+  "giay_phep": "Mô-típ và phần tổng hợp mới thuộc dự án Xá Lộ 2097.",
+  "loi_con_lai": [
+    "Chưa hòa âm theo cảnh và chưa duyệt nghe trên video hoàn chỉnh."
+  ],
+  "qa": "Đã mở ảnh phổ và kiểm cấu trúc nhịp, WAV mono PCM24/48 kHz, độ dài, fade và âm đỉnh. Dựng lại tám nốt của mô-típ NHAC-001 trên lớp tổng hợp mới, không dùng lại WAV. Chưa duyệt nghe trực tiếp.",
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "seed": 4509,
+    "bpm_cau_hinh": 66,
+    "dur": 29.0,
+    "loai": "tension_bed",
+    "key": "D",
+    "nguon_noi_bo": null,
+    "dinh_dbfs": -3.609,
+    "bytes": 4176102,
+    "sha256": "2aa84cdc6bcd66011637a4bf26fab049ddccd14d2246abcf656018c0fa4167d1"
+  }
+}
