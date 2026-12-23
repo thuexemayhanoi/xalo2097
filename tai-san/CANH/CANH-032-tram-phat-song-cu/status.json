@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-032",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Trạm phát sóng cũ là phòng máy và ăng-ten tĩnh tạo hình, không phải hệ thống phát thật.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Trạm phát sóng cũ, radio và cột ăng-ten, tạo hình tĩnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.91,
+    "ram_dinh_mib": 238.5,
+    "blender": "4.3.2",
+    "code": "CANH-032",
+    "tam_giac": 6948,
+    "rong_m": 46.0,
+    "dai_m": 41.0,
+    "cao_m": 18.905
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ma": "CANH-028",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Mặt êm và mặt động có khóa chuyển được, nhưng sau lần sửa lớp sóng động vẫn xuyên mặt đế khoảng 0,193 m; ở ảnh 640×360 thấy các khoảng xám cắt mặt nước. Không giao bản nháp, xét lại sau vòng đầu.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "loi_con_lai": [
+    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+  ],
+  "cap_nhat": "2026-12-23"
+}

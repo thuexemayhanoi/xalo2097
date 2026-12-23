@@ -323,3 +323,10 @@
 
 - Đợt 6/7 · V1 · lô 91: SV-009, SV-010 QA 40; 564/698 Đạt, 16 lỗi, 134 chưa Đạt.
 - Kế tiếp CANH-026, 027, 028, 029, 030, 031, 032, 033, 034, 035 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 92: CANH-026, CANH-027, CANH-029, CANH-030, CANH-031, CANH-032, CANH-033, CANH-034, CANH-035 QA 40; 573/698 Đạt, 16 lỗi, 125 chưa Đạt.
+- Kế tiếp CANH-044 rừng cây ngoài hành tinh. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 6/7 · V1 · lô 92: CANH-028 giữ Lỗi sau lần sửa; tổng 573/698 Đạt, 17 lỗi, 125 chưa Đạt.
+  - CANH-028: Mặt êm và mặt động có khóa chuyển được, nhưng sau lần sửa lớp sóng động vẫn xuyên mặt đế khoảng 0,193 m; ở ảnh 640×360 thấy các khoảng xám cắt mặt nước. Không giao bản nháp, xét lại sau vòng đầu.
+- Kế tiếp: CANH-044 rừng ngoài hành tinh đợt 6. Sau lượt đầu mới quay lại các lỗi. Chưa viết kịch bản khi chưa đủ 698.

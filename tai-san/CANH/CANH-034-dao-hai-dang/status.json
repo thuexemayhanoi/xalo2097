@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-034",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đảo gềnh dùng địa hình nội bộ; đèn, cầu thang xoắn, kính và tháp thiết kế riêng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Hải đăng, thang xoắn, phòng đèn và đảo đá.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.7,
+    "ram_dinh_mib": 292.1,
+    "blender": "4.3.2",
+    "code": "CANH-034",
+    "tam_giac": 10048,
+    "rong_m": 84.0,
+    "dai_m": 77.0,
+    "cao_m": 26.895
+  }
+}

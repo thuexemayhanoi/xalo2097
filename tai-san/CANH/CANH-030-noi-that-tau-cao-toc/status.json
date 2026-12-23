@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-030",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Sàn lấy mô-đun GLB nội bộ, hai toa cắt mái và phòng lái; ánh sáng ngoài cửa sổ chạy bằng khung thời gian.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Hai toa khách cắt mái, phòng lái và ánh ngoài cửa chuyển động.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.09,
+    "ram_dinh_mib": 258.8,
+    "blender": "4.3.2",
+    "code": "CANH-030",
+    "tam_giac": 10032,
+    "rong_m": 41.0,
+    "dai_m": 33.18,
+    "cao_m": 3.27
+  }
+}

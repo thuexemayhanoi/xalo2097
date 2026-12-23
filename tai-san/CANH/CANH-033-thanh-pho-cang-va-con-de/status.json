@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-033",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dãy thành phố và tấm đê dùng các khối GLB nội bộ; tuyến đê tạo hình 2 km chưa hoàn tất và nước keyframe.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Cảng và các đoạn đê chưa ghép đủ, nước hoạt cảnh theo độ cao.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 37.55,
+    "ram_dinh_mib": 346.1,
+    "blender": "4.3.2",
+    "code": "CANH-033",
+    "tam_giac": 82120,
+    "rong_m": 2500.0,
+    "dai_m": 928.5,
+    "cao_m": 123.29
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-035",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Cảng bùn, ba khối tàu từ repo và 300 dấu kích cỡ máy bối cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Bến bùn và 300 vị trí máy, ba tàu từ nguồn nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.11,
+    "ram_dinh_mib": 280.1,
+    "blender": "4.3.2",
+    "code": "CANH-035",
+    "tam_giac": 16320,
+    "rong_m": 164.0,
+    "dai_m": 125.0,
+    "cao_m": 7.05
+  }
+}

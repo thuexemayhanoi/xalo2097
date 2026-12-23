@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-026",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Ba tàu GLB cùng repo, cầu cảng, cẩu phim và khu hàn bằng khối tự dựng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Cầu cảng, năm cần trục, xưởng hàn ngoài trời và ba mẫu tàu nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.08,
+    "ram_dinh_mib": 255.1,
+    "blender": "4.3.2",
+    "code": "CANH-026",
+    "tam_giac": 8168,
+    "rong_m": 139.0,
+    "dai_m": 85.0,
+    "cao_m": 16.685
+  }
+}
