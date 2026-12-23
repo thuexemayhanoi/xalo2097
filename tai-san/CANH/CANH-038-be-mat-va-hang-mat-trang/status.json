@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-038",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hai lưới đá GLB nội bộ tái tạo thành địa hình và cửa hang dung nham. Tuyến 900 km để tham chiếu, preview lấy đoạn cuối với đèn đường.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Cửa hang và đèn hai bên; đo đường tham chiếu 900 km ở tầm bản đồ, không tô vẽ một triệu chi tiết.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.34,
+    "ram_dinh_mib": 263.4,
+    "blender": "4.3.2",
+    "code": "CANH-038",
+    "tam_giac": 57667,
+    "min_z": 0.0,
+    "rong_m": 156.0,
+    "dai_m": 84.64,
+    "cao_m": 16.42
+  }
+}

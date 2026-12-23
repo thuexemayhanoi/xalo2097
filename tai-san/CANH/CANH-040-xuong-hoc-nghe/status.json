@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-040",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái bố cục bàn, kệ và đèn V1 CANH-001 đã Đạt (canh1.blend nội bộ lỗi header trên Blender 4.3), bố trí 200 ghế thực có ID, bảng đen và dãy bàn thợ trong cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đếm đủ 200 chỗ, nhiều dãy bàn thợ, bảng đen và đèn treo.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.05,
+    "ram_dinh_mib": 300.5,
+    "blender": "4.3.2",
+    "code": "CANH-040",
+    "tam_giac": 71104,
+    "min_z": 0.0,
+    "rong_m": 33.2,
+    "dai_m": 39.0,
+    "cao_m": 8.25
+  }
+}

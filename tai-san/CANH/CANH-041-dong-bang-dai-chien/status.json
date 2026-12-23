@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-041",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Địa hình 4 km: lưới chia 10.000 ô × 100 đèn, preview đại diện từng nhóm. Dùng địa hình cát nội bộ, không mô tả chiến thuật, vị trí hay vũ khí.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đồng bằng 4 km, 10.000 ô dữ liệu cho tổng một triệu điểm; bản xem chỉ thể hiện điểm đại diện.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 61.88,
+    "ram_dinh_mib": 331.0,
+    "blender": "4.3.2",
+    "code": "CANH-041",
+    "tam_giac": 39420,
+    "min_z": 0.0,
+    "rong_m": 4000.0,
+    "dai_m": 2564.7,
+    "cao_m": 46.0
+  }
+}

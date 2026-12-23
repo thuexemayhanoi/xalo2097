@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-039",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Quả địa cầu, mặt trời và bụi sao tạo bằng shader thủ tục, không ảnh ngoài; nguồn nắng hướng cố định.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Địa cầu nguyên bản, Mặt trời, bụi sao và một nguồn nắng cố định.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.77,
+    "ram_dinh_mib": 246.9,
+    "blender": "4.3.2",
+    "code": "CANH-039",
+    "tam_giac": 11508,
+    "min_z": 0.0,
+    "rong_m": 111.57,
+    "dai_m": 90.0,
+    "cao_m": 53.04
+  }
+}

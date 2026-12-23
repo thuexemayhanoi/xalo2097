@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-037",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Giàn giáo GLB nội bộ tái bố cục với bệ trưng bày và xe hậu cần hư cấu. Chỉ bối cảnh trang trí, không mô tả bộ phận phóng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Giàn giáo tháo lớp bao bệ phim và tám xe hậu cần, chỉ bố cục trưng bày.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.58,
+    "ram_dinh_mib": 245.2,
+    "blender": "4.3.2",
+    "code": "CANH-037",
+    "tam_giac": 6128,
+    "min_z": 0.0,
+    "rong_m": 94.0,
+    "dai_m": 64.0,
+    "cao_m": 9.31
+  }
+}

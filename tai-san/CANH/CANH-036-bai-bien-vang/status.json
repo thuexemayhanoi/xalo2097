@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-036",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đã đổi góc, bố cục và chất liệu GLB ghềnh đá của dự án; thêm mặt cát lõm, sóng vẽ và vệt kéo khoang nguyên bản.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Bãi xám với cồn, ba làn bọt và vệt ôm khoang, dùng ghềnh đá nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.89,
+    "ram_dinh_mib": 286.8,
+    "blender": "4.3.2",
+    "code": "CANH-036",
+    "tam_giac": 31380,
+    "min_z": 0.0,
+    "rong_m": 119.0,
+    "dai_m": 82.89,
+    "cao_m": 3.4
+  }
+}

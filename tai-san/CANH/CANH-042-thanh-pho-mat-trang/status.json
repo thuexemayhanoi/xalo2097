@@ -1,0 +1,24 @@
+{
+  "ma": "CANH-042",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Vòm hình khối ghép kiểu khu mỏ hư cấu, bố cục đường và đèn tự tạo, địa cầu trên nền trời không ảnh ngoài.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Vòm ghép, lối đi, đèn đường và địa cầu, không ảnh bên ngoài.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 3.54,
+    "ram_dinh_mib": 242.9,
+    "blender": "4.3.2",
+    "code": "CANH-042",
+    "tam_giac": 26376,
+    "min_z": 0.0,
+    "rong_m": 140.0,
+    "dai_m": 121.0,
+    "cao_m": 37.1
+  }
+}
