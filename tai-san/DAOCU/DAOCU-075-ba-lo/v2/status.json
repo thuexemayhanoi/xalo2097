@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-075",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac": 19840,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -44,11 +44,41 @@
   "ram_dinh_mib": 769.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: đầu dưới bốn quai đeo (DAOCU-075_quai_deo_luoi_v2 và .001 đến .003) lơ lửng sau lưng. Thấy ở goc-2, nhất là quai phải. Kéo đầu dưới vào thân tại z khoảng 0,07 và thêm miếng khâu.",
+    "LỖI CHÍNH: bình nước DAOCU-075_binh_1 đâm thủng túi hông DAOCU-075_tui_hong.003, lộ mảng cam ở nửa dưới túi. Thấy ở goc-2. Dời bình vào trong khoảng 6 mm hoặc giảm bán kính. Ba lô mới cũng chớm xuyên 2,5 mm ở z 0,10.",
+    "Đai dọc trước (DAOCU-075_dai_nap_0, _1) ghép từ các miếng phẳng so le như bậc thang. Đoạn trên bắt đầu và kết thúc giữa thân, không nối với nắp hay khóa. Rõ ở can-canh. Dựng một dải liền ôm theo mặt vải.",
+    "Đầu khóa kéo trên chìa thẳng ra khỏi thân ở x -0,12, thấy ở preview.",
+    "Thân căng nhẵn như nhựa đúc, thiếu nếp vải ở đáy và quanh quai. Miếng vá cam bị đai che gần nửa.",
+    "Hồ sơ ghi không còn chỗ hở, chưa nêu quai thõng và bình xuyên túi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 52,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 19.840 tam giác, 1,002×0,385×0,654 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo quai đeo: đầu dưới của cả bốn quai (z 0,083; y 0,107) cách thân ba lô 11 đến 17 mm, không khâu vào đâu.",
+    "Bắn tia từ bên phải: bình nước ba lô cũ xuyên ra ngoài vải túi hông tới 3,7 mm ở z 0,12 đến 0,16; y khoảng -0,01.",
+    "Đo khóa kéo trên: đầu phía túi hông phải hở khỏi thân 5,8 mm (ba lô mới, x -0,12) và 5,3 mm (ba lô cũ, x 0,12).",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn từ phía sau: thấy rõ quai thõng và mảng cam ở túi hông.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "34"
 }

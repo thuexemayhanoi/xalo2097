@@ -27,17 +27,29 @@ class May(DaoCu):
         return sorted((o for o in s.v1 if re.fullmatch(re.escape(f'{s.ma}_{goc}') + r'(\.\d+|_\d+)*', o.name)), key=lambda o: (len(o.name), o.name))
     def bb(s, o): lo, hi = s.dims([o]); return (lo + hi) / 2, lo, hi
     def gan(s, o, cha):
-        W = o.matrix_world.copy(); o.parent = cha; o.matrix_parent_inverse = Matrix.Translation(s._goc(cha)).inverted(); o.matrix_basis = W
+        W = o.matrix_world.copy(); o.parent = cha; o.matrix_parent_inverse = s._M0(cha).inverted(); o.matrix_basis = W
     def _goc(s, e): return Vector(e['goc_khop'])
+    def _M0(s, e): m = e.get('goc_M'); return Matrix([m[i * 4:i * 4 + 4] for i in range(4)]) if m else Matrix.Translation(s._goc(e))
+    def tu_do(s, e, fn, cha=None):
+        """Dùng một EMPTY có sẵn làm khớp tự do (dời, xoay, co giãn): fn(t) là ma trận biến đổi so với dáng gốc, fn(0) = đơn vị."""
+        W = e.matrix_world.copy(); e['goc_khop'] = tuple(W.translation); e['goc_M'] = [c for h in W for c in h]
+        for c in e.children: c.matrix_parent_inverse = W.inverted() @ (W @ c.matrix_parent_inverse)
+        if cha: e.parent = cha; e.matrix_parent_inverse = s._M0(cha).inverted(); e.matrix_basis = W
+        s.khop.append((e, 'M', fn)); return e
     def xoay(s, ten, goc, truc, obs, fn, cha=None):
         """Khớp: EMPTY đặt tại tâm quay, fn(t) là độ quay theo thời gian 0..1 (fn(0) = 0). Truyền truc dạng ('Y','T') để trượt theo mét."""
         e = bpy.data.objects.new(f'{s.ma}_khop_{ten}', None); s.col.objects.link(e); e.empty_display_size = .2; e['goc_khop'] = tuple(goc); e.location = Vector(goc)
-        if cha: e.parent = cha; e.matrix_parent_inverse = Matrix.Translation(s._goc(cha)).inverted()
+        if cha: e.parent = cha; e.matrix_parent_inverse = s._M0(cha).inverted()
         for o in obs: s.gan(o, e)
         s.khop.append((e, truc, fn)); return e
     def khoa(s, N):
         """Ghi khóa hoạt hình thử khớp vào file, khung 1 là dáng gốc."""
         for e, tr, fn in s.khop:
+            if tr == 'M':
+                M0 = s._M0(e); e.rotation_mode = 'QUATERNION'; cu = None
+                for f in range(1, N + 1):
+                    l, q, c = (fn((f - 1) / (N - 1)) @ M0).decompose(); q = -q if cu and q.dot(cu) < 0 else q; cu = q; e.location = l; e.rotation_quaternion = q; e.scale = c; [e.keyframe_insert(k, frame=f) for k in ('location', 'rotation_quaternion', 'scale')]
+                continue
             tt = isinstance(tr, tuple); i = 'XYZ'.index(tr[0]); g = s._goc(e)
             for f in range(1, N + 1):
                 t = (f - 1) / (N - 1); q = fn(t)
@@ -55,7 +67,7 @@ class May(DaoCu):
     def gioi_han(s, N=24):
         """Ghi giới hạn khớp vào file theo khoảng chuyển động đã thử; bánh lăn tròn thì để tự do."""
         for e, tr, fn in s.khop:
-            if not e.parent: continue
+            if not e.parent or tr == 'M': continue
             tt = isinstance(tr, tuple); x = tr[0].lower(); q = [fn(i / (N * 4)) for i in range(N * 4 + 1)]; a, b = min(q), max(q)
             if not tt and b - a >= 180: continue
             c = e.constraints.new('LIMIT_LOCATION' if tt else 'LIMIT_ROTATION'); c.name = 'gioi_han_khop'; c.owner_space = 'LOCAL'; k = s._goc(e)['XYZ'.index(tr[0])] if tt else 0; f = (lambda v: k + v) if tt else R
@@ -96,7 +108,7 @@ class May(DaoCu):
         sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
         if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
             for q, n, az in ((C[0],) if os.environ.get("XEM_1") else C if canh_nen else (C[0], C[2])): truoc(n, q); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
-            if not os.environ.get("XEM_1") and any(abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
+            if not os.environ.get("XEM_1") and any(x == 'M' or abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
                 truoc('preview.png', C[0][0]); s.khoa(3); sc.frame_set(2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:

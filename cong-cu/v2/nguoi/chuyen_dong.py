@@ -87,23 +87,23 @@ def tranh_than(N, TA, them=0.):
         """vai, khuỷu, cổ tay → tổng độ chìm có trọng số."""
         X = [lun(vai.lerp(e, .80), .026 + them), lun(e, .030 + them), lun(e.lerp(co, .22), .036 + them), lun(e.lerp(co, .45), .036 + them), lun(e.lerp(co, .70), .030 + them)]; return max(X) * .9 + sum(X) * .15, max(X)
     return do_
-def voi(N, sd, D, dich, khuyu, c_=range(20, 64, 2), a_=range(-60, 34, 3), b_=range(-105, 34, 4), tranh=None):
+def voi(N, sd, D, dich, khuyu, c_=range(20, 64, 2), a_=range(-60, 34, 3), b_=range(-105, 34, 4), tranh=None, xo=0., diem=False):
     """Tìm (dạng, vai, khuỷu) để cổ tay tới điểm dich, khuỷu gần điểm khuyu (cùng hệ bộ xương). D = biến đổi của xương mẹ."""
-    sg = 1 if sd == 'L' else -1; t = tay_truc(N, sd); B = N.rig.data.bones; v0 = B['upperarm01.' + sd].head_local; u = B['lowerarm01.' + sd].head_local - v0; w = B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local; vai = D @ v0; Dr = D.to_quaternion(); bo = None
+    sg = 1 if sd == 'L' else -1; t = tay_truc(N, sd); B = N.rig.data.bones; v0 = B['upperarm01.' + sd].head_local; u = B['lowerarm01.' + sd].head_local - v0; w = B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local; vai = D @ v0; Dr = D.to_quaternion(); bo = None; Qx = Quaternion(u.normalized(), R(sg * xo))   # xo = cánh tay xoay trong quanh trục của nó
     for vong in range(2):
         for c in c_:
             Qc = Quaternion((0, 1, 0), R(sg * c))
             for a in a_:
                 Qa = Dr @ Quaternion((1, 0, 0), R(a)) @ Qc; e = vai + Qa @ u; k = .5 * (e - khuyu).length
                 for b in b_:
-                    co = e + Qa @ (Quaternion(t, R(b)) @ w); q = 3.2 * (co - dich).length + k + .004 * max(0, b - 14)
+                    co = e + Qa @ (Qx @ (Quaternion(t, R(b)) @ w)); q = 3.2 * (co - dich).length + k + .004 * max(0, b - 14)
                     if tranh and (bo is None or q < bo[0]): q += tranh(vai, e, co)[0]
                     if bo is None or q < bo[0]: bo = (q, c, a, b)
         _, c, a, b = bo; c_, a_, b_ = [c + i * .5 for i in range(-4, 5)], [a + i * .75 for i in range(-4, 5)], [b + i for i in range(-4, 5)]
-    return bo[1:]
-def up_tay(N, sd, goc, huong, D=None):
+    return bo if diem else bo[1:]
+def up_tay(N, sd, goc, huong, D=None, xo=0.):
     """Góc xoay cẳng tay để lòng bàn tay quay về hướng cho trước."""
-    c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).normalized(); d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); p = ngon_truc(N, 3, sd).cross(d); p = (p - w * p.dot(w)).normalized(); Q = (D.to_quaternion() if D else Quaternion()) @ Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)) @ Quaternion(tay_truc(N, sd), R(b)); h = Q.inverted() @ Vector(huong); h = (h - w * h.dot(w)).normalized(); return max(-85, min(85, math.degrees(math.atan2(p.cross(h).dot(w), p.dot(h)))))
+    c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).normalized(); d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); p = ngon_truc(N, 3, sd).cross(d); p = (p - w * p.dot(w)).normalized(); Q = (D.to_quaternion() if D else Quaternion()) @ Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)) @ Quaternion((B['lowerarm01.' + sd].head_local - B['upperarm01.' + sd].head_local).normalized(), R(sg * xo)) @ Quaternion(tay_truc(N, sd), R(b)); h = Q.inverted() @ Vector(huong); h = (h - w * h.dot(w)).normalized(); return max(-85, min(85, math.degrees(math.atan2(p.cross(h).dot(w), p.dot(h)))))
 def xoay_ban(N, sd, goc, khung, gap=0.):
     w = tuple((N.rig.data.bones['wrist.' + sd].head_local - N.rig.data.bones['lowerarm01.' + sd].head_local).normalized()); N.xoay('lowerarm02.' + sd, w, goc * .62, khung); N.xoay('wrist.' + sd, w, goc * .38, khung); gap and N.xoay('wrist.' + sd, tuple(tay_truc(N, sd)), gap, khung, True)
 def tay_nghi(N):
@@ -113,8 +113,8 @@ def tay_nghi(N):
         for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * .062, -.050, -.985 * (u + w))), v0 + Vector((sg * .066, .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
         print('TAY', N.tay0, N.ban0, flush=True)
     return N.tay0
-def xoay_vai(N, sd, them, khung, mo=0.):
-    c, a, b = tay_nghi(N)[sd]; c += mo; sg = 1 if sd == 'L' else -1; Q = Quaternion((1, 0, 0), R(a + them)) @ Quaternion((0, 1, 0), R(sg * c)); ax, g = Q.to_axis_angle(); N.xoay('upperarm01.' + sd, tuple(ax), math.degrees(g), khung)
+def xoay_vai(N, sd, them, khung, mo=0., xo=0.):
+    c, a, b = tay_nghi(N)[sd]; c += mo; sg = 1 if sd == 'L' else -1; Q = Quaternion((1, 0, 0), R(a + them)) @ Quaternion((0, 1, 0), R(sg * c)); B = N.rig.data.bones; u = (B['lowerarm01.' + sd].head_local - B['upperarm01.' + sd].head_local).normalized(); Q = Q @ Quaternion(u, R(sg * xo * .35)); ax, g = Q.to_axis_angle(); N.xoay('upperarm01.' + sd, tuple(ax), math.degrees(g), khung); (xo or getattr(N, 'co_xo', 0)) and N.xoay('upperarm02.' + sd, tuple(u), sg * xo * .65, khung)
 def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
     """Đi thẳng về -Y. nhip = số khung một chu kỳ hai bước, sai = chiều dài một bước (m)."""
     rig = N.rig; y0 = rig.location.y; v = 2 * sai / nhip; ST = .61; ha = [-.020 + .014 * math.cos(4 * math.pi * (f / nhip - .28)) for f in range(n + 1)]   # hông cao nhất khi chân trụ thẳng đứng, thấp nhất lúc hai chân doãng
@@ -157,42 +157,46 @@ def lun_tay(N, sd):
     return tot
 def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
     """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng, hai tay lên mặt đùi rồi trượt theo đùi, dựng lưng."""
-    den += (0, .05, -.03)[kieu % 3]; kL, kR = ((.60, .70), (.72, .56), (.54, .64))[kieu % 3]; tre = ((.00, .05), (.06, .01), (.02, .09))[kieu % 3]
+    den += (0, .05, -.03)[kieu % 3]; kL, kR = ((.74, .82), (.84, .70), (.70, .78))[kieu % 3]; tre = ((.00, .05), (.06, .01), (.02, .09))[kieu % 3]
     h = (N.rig.matrix_world @ N.rig.data.bones['upperleg01.L'].head_local).z; xuong = h - cao - .085; tay_nghi(N); N.ngoi0 = {}; PB = N.rig.pose.bones; B = N.rig.data.bones; ph = 1.9 * kieu
     def than(f):
         F = f0 + f; t = f / n; g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1 + ph)
         hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, ph), F); N.xoay('neck03', (0, 0, 1), (10, -8, 5)[kieu % 3] * muot((t - .62) / .3), F)
         for sd, sg in (('L', 1), ('R', -1)): ik.dat(sd, (sg * .035, 0, 0), 0, F)
-    def tay(sd, goc, up, gap, F): c0, a0, b0 = tay_nghi(N)[sd]; c1, a1, b1 = goc; xoay_vai(N, sd, a1 - a0, F, c1 - c0); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), b1, F); xoay_ban(N, sd, up, F, gap)
+    N.co_xo = 1
+    def tay(sd, goc, up, gap, F, xo=0.): c0, a0, b0 = tay_nghi(N)[sd]; c1, a1, b1 = goc; xoay_vai(N, sd, a1 - a0, F, c1 - c0, xo); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), b1, F); xoay_ban(N, sd, up, F, gap)
     def dung_(F): N.sc.frame_set(F); bpy.context.view_layer.update()
     TR = {}; rong = getattr(N, 'ao_rong', None); rong and rong(True); TA = than_ao(N)   # thân áo ở từng khung (bộ dày nhất) để khuỷu tay luôn nằm ngoài
     for f in range(n + 1): than(f); dung_(f0 + f); TR[f] = tranh_than(N, TA, getattr(N, 'tay_day', 0.))
     rong and rong(False); than(n); dung_(f0 + n)   # đo đùi ở dáng ngồi rồi mới đặt tay lên
     V_, F_ = _luoi_the_gioi(N, (N.body,), True); bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if V_[f[0]][2] < cao + .24]); KQ = {}; CU = {}
     for sd, sg in (('L', 1), ('R', -1)):
-        m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = PB['upperleg01.' + sd].head; g1 = PB['lowerleg01.' + sd].head; dich = h1.lerp(g1, kL if sd == 'L' else kR) + Vector((0, .015, .108)); vai = D @ B['upperarm01.' + sd].head_local; gap = -20
-        for vong in range(6):   # nâng cổ tay và chỉnh độ gập tới khi ngón vừa chạm mặt đùi
-            goc = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .12, .06, -.05)), tranh=TR[n]); up = up_tay(N, sd, goc, (0, -.1, -1), D); thu = []
+        m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = PB['upperleg01.' + sd].head; g1 = PB['lowerleg01.' + sd].head; dich = h1.lerp(g1, kL if sd == 'L' else kR) + Vector((sg * .024, .015, .108)); vai = D @ B['upperarm01.' + sd].head_local; gap = -20
+        kh_ = (vai + dich) / 2 + Vector((sg * .09, .08, -.05)); xo1 = min((voi(N, sd, D, dich, kh_, range(20, 64, 4), range(-60, 34, 6), range(-105, 34, 8), tranh=TR[n], xo=x_, diem=True)[0] + .0011 * x_, x_) for x_ in range(0, 61, 10))[1]; print('XOAY TRONG', sd, xo1, flush=True)
+        cu_ = (0., 0.)
+        for vong in range(7):   # nâng cổ tay và chỉnh độ gập tới khi ngón vừa chạm mặt đùi
+            goc = voi(N, sd, D, dich, kh_, tranh=TR[n], xo=xo1); up = up_tay(N, sd, goc, (0, -.1, -1), D, xo1); thu = []
             for g_ in ([max(-42, min(28, gap + e)) for e in (-24, -12, 0, 12, 24)] if vong < 2 else [gap]):
-                tay(sd, goc, up, g_, f0 + n); dung_(f0 + n); H_ = ho_tay(N, sd, bv) or [.25]; thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
+                tay(sd, goc, up, g_, f0 + n, xo1); dung_(f0 + n); H_ = ho_tay(N, sd, bv) or [.25]; thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
             _, gap, thap = min(thu); KQ[sd] = round(thap * 1000, 1)
             if os.environ.get('SOI'): co_ = D @ B['upperarm01.' + sd].head_local; print('SOI', sd, vong, 'góc', goc, 'khe', round(thap, 3), 'đích', [round(v, 3) for v in dich], 'vai', [round(v, 3) for v in vai], 'cổ tay', [round(v, 3) for v in PB['wrist.' + sd].head], 'chìm', TR[n](vai, PB['lowerarm01.' + sd].head, PB['wrist.' + sd].head), flush=True)
-            if vong < 5: dich = dich + Vector((0, 0, (.002 - thap) / N.rig.scale.x))
-        L_ = PB['upperleg01.' + sd].matrix.inverted(); CU[sd] = (goc, up, gap, L_ @ dich, L_.to_3x3() @ Vector((0, 0, 1)), (B['lowerleg01.' + sd].head_local - B['upperleg01.' + sd].head_local).length); N.ngoi0[sd] = (goc, up, gap)
+            doc_ = max(.8, min(3., (thap - cu_[1]) / (dich.z - cu_[0]))) if vong > 1 and abs(dich.z - cu_[0]) > 1e-4 else 1.9; cu_ = (dich.z, thap)   # nâng cổ tay 1 cm thì đầu ngón lên doc_ cm
+            if vong < 6: dich = dich + Vector((0, 0, (.002 - thap) / doc_ / N.rig.scale.x))
+        L_ = PB['upperleg01.' + sd].matrix.inverted(); CU[sd] = (goc, up, gap, L_ @ dich, L_.to_3x3() @ Vector((0, 0, 1)), (B['lowerleg01.' + sd].head_local - B['upperleg01.' + sd].head_local).length, xo1); N.ngoi0[sd] = (goc, up, gap)
     G_ = {sd: [] for sd in 'LR'}; S_ = {}; Q_ = {}
     for f in range(n + 1):   # đích của cổ tay: buông theo trọng lực -> mặt trước đùi -> trượt theo đùi xuống chỗ đặt cuối
         than(f); dung_(f0 + f); t = f / n
         for sd, sg, tr in (('L', 1, tre[0]), ('R', -1, tre[1])):
-            goc1, up1, gap1, dl, nl, dai = CU[sd]; s = muot((t - tr - .02) / (den * .74)); truot = muot((t - tr) / (den * 1.12)); m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); M = PB['upperleg01.' + sd].matrix; vai = D @ B['upperarm01.' + sd].head_local; n_ = (M.to_3x3() @ nl).normalized()
+            goc1, up1, gap1, dl, nl, dai, xo1 = CU[sd]; s = muot((t - tr - .02) / (den * .74)); truot = muot((t - tr) / (den * 1.12)); m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); M = PB['upperleg01.' + sd].matrix; vai = D @ B['upperarm01.' + sd].head_local; n_ = (M.to_3x3() @ nl).normalized()
             p0 = vai + (_vai_vao(N, sd, tay_nghi(N)[sd]) - B['upperarm01.' + sd].head_local); tr_ = (PB['lowerleg01.' + sd].head - PB['upperleg01.' + sd].head).normalized(); p1 = M @ dl - tr_ * dai * .30 * (1 - truot); vong_ = math.sin(math.pi * s); P = p0.lerp(p1, s) + n_ * (.050 * vong_ + .012 * (1 - truot)) + Vector((sg * .030 * vong_, 0, 0)); c, a, b = G_[sd][-1][:3] if f else tay_nghi(N)[sd]
             r = lambda x, k, d: [x + d * i for i in range(-k, k + 1)]
-            goc = voi(N, sd, D, P, (vai + P) / 2 + Vector((sg * .12, .06, -.05)) * (.35 + .65 * s), r(c, 3, 3), r(a, 4, 3), r(b, 4, 4), tranh=TR[f]) if 0 < s else tay_nghi(N)[sd]
-            huong = Vector((-sg, .30, 0)).normalized().lerp(-n_ + Vector((0, -.1, 0)), s).normalized(); up = up_tay(N, sd, goc, huong, D) if s > 0 else N.ban0[sd]; G_[sd].append([*goc, up, gap1 * s])
+            goc = voi(N, sd, D, P, (vai + P) / 2 + Vector((sg * .09, .08, -.05)) * (.35 + .65 * s), r(c, 3, 3), r(a, 4, 3), r(b, 4, 4), tranh=TR[f], xo=xo1 * s) if 0 < s else tay_nghi(N)[sd]
+            huong = Vector((-sg, .30, 0)).normalized().lerp(-n_ + Vector((0, -.1, 0)), s).normalized(); up = up_tay(N, sd, goc, huong, D, xo1 * s) if s > 0 else N.ban0[sd]; G_[sd].append([*goc, up, gap1 * s, xo1 * s])
     lam = lambda A, k=1.6: np.array([(lambda w: (w[:, None] * A).sum(0) / w.sum())(np.exp(-((np.arange(len(A)) - i) / k) ** 2 / 2)) for i in range(len(A))])
-    for sd in 'LR': A = np.array(G_[sd]); c = np.array([*CU[sd][0], CU[sd][1], CU[sd][2]]); e = np.array([muot((f / n - den) / .25) for f in range(n + 1)])[:, None]; A = A * (1 - e) + c * e; G_[sd] = np.concatenate([A[:1], lam(A)[1:-1], A[-1:]])
+    for sd in 'LR': A = np.array(G_[sd]); c = np.array([*CU[sd][0], CU[sd][1], CU[sd][2], CU[sd][6]]); e = np.array([muot((f / n - den) / .25) for f in range(n + 1)])[:, None]; A = A * (1 - e) + c * e; G_[sd] = np.concatenate([A[:1], lam(A)[1:-1], A[-1:]])
     for vong in range(3):   # còn lún vào quần thì nâng cẳng tay ở đúng khung đó, làm mượt lại
         x = 0.
-        for f in range(n + 1): [tay(sd, G_[sd][f][:3], G_[sd][f][3], G_[sd][f][4], f0 + f) for sd in 'LR']
+        for f in range(n + 1): [tay(sd, G_[sd][f][:3], G_[sd][f][3], G_[sd][f][4], f0 + f, G_[sd][f][5]) for sd in 'LR']
         T_ = {sd: np.zeros(n + 1) for sd in 'LR'}
         for f in range(4, n - 6, 3):
             dung_(f0 + f)

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-074",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 78,
   "tam_giac": 16356,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,11 +37,37 @@
   "ram_dinh_mib": 759.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: dây gãy khúc đột ngột ở hai chỗ mỗi cuộn. Cuộn mới: (-0,63; -0,18; 0,03) và (-0,75; 0,12; 0,035). Cuộn cũ: (0,466; -0,185; 0,03) và (0,353; 0,12; 0,035). Thấy rõ giữa mặt trước ở can-canh và cạnh phải cuộn cũ ở goc-2. Do \"k % 1.7\" trong hàm duong của d074 (cong-cu/v2/dc/lo_071.py) làm bán kính nhảy khoảng 51 mm. Thay bằng hàm trơn.",
+    "LỖI CHÍNH: bốn đai (DAOCU-074_dai_vai đến .003) rộng hơn bó dây, nửa trong là vòng rỗng treo ngoài không khí. Rõ ở can-canh. Thu đai ôm sát bó, hở không quá 3 mm.",
+    "Tao dây trơn, to và cứng như sợi mây, không thấy thớ. Rõ nhất ở cuộn mới. Thêm vân sợi chạy theo tao và ít xơ.",
+    "Hai cuộn cùng một dáng, chỉ khác màu và xơ tua.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 16.356 tam giác, 1,694×0,430×0,063 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo góc gãy của từng tao: cả sáu tao đều gập 46 đến 60 độ trong một đoạn, tại hai chỗ mỗi cuộn.",
+    "Đo đai: bó dây ở y = 0 rộng 81 đến 104 mm, cao khoảng 50 mm. Vòng đai rộng 132 mm, cao 63 mm; mặt đai cách dây trung bình 17 đến 21 mm, chỗ xa nhất 43 mm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "34"
 }

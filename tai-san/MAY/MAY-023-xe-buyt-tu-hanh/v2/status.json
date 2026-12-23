@@ -1,9 +1,9 @@
 {
   "ma": "MAY-023",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 70738,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 68822,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.671,
@@ -19,7 +19,7 @@
   "object_v1_chua_thay_luoi": [
     "MAY-023_bang"
   ],
-  "object_them": 4,
+  "object_them": 5,
   "khop": [
     "MAY-023_khop_cua_T_truoc",
     "MAY-023_khop_cua_T_sau",
@@ -43,10 +43,12 @@
     "MAY-023.blend"
   ],
   "vat_lieu": [
+    "MAY-023_VL-004",
     "MAY-023_VL-006",
     "MAY-023_VL-007",
     "MAY-023_VL-017",
     "MAY-023_VL-019",
+    "MAY-023_VL-019.001",
     "MAY-023_lot_xam"
   ],
   "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
@@ -54,44 +56,13 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 23,
   "giay_render": {
-    "preview.png": 40.35,
-    "goc-02.png": 19.56,
-    "goc-03.png": 17.84,
-    "goc-04.png": 19.25,
-    "can-canh.png": 46.11,
-    "turn.mp4": 191.2
+    "preview.png": 55.32,
+    "goc-02.png": 44.35,
+    "goc-03.png": 24.25,
+    "goc-04.png": 17.03,
+    "can-canh.png": 48.93,
+    "turn.mp4": 195.7
   },
-  "ram_dinh_mib": 901.0,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-023",
-  "loi_con_lai": [
-    "Lỗi chính, cửa trượt: cửa mở ra vẫn là vách xe, thấy cửa sổ và dải xanh chạy liền phía sau (turn.mp4 khoảng khung 7 đến 20). Cần khoét lỗ cửa trên MAY-023_vo_buyt_lien_mach, bỏ kính .001 và .007 ở ô đó, thêm khoang tối, sàn và bậc.",
-    "Lúc đóng, hai cánh cửa vẫn hở 6 cm, nhìn thấy kính và dải xanh phía sau (can-canh, goc-04). Cần thêm gioăng đen hoặc cho hai cánh khít nhau.",
-    "Thân xe quá cao so với bánh, gầm trống giữa hai trục, trông như xe bị kích lên (goc-04). Nên kéo vỏ dưới xuống còn khoảng 0,35 đến 0,45 m và che gầm.",
-    "Chữ '09 · GA LÕI' chỉ lắc, chưa phải bảng chạy chữ. Nên cho chữ chạy hết bảng và lặp liền.",
-    "Khớp cửa, ray cửa, khớp chữ, khớp lái, khớp bánh sau, treo bánh, cản và kính sau không gắn vào MAY-023_asset_root. Dời gốc xe thì các phần này ở lại.",
-    "Khớp chưa có giới hạn trong file. Object chữ cũ MAY-023_bang vẫn còn bên trong hộp bảng. Vật liệu thủ tục chưa nướng ra ảnh."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1, 12 khung tách từ turn.mp4 và 4 khung phóng to lúc cửa mở.",
-    "Mở .blend: 70.738 tam giác (ngưỡng 150.000), 2,55 × 8,77 × 3,11 m, đáy z = 0,0005, hệ mét. Tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Dò tia vào giữa ô cửa khi cửa mở hết, cả hai bên: ở cao 1,2, 1,5 và 1,9 m đều gặp vỏ MAY-023_vo_buyt_lien_mach, ở 2,5 m gặp kính MAY-023_kinh_toi_hong.001 và .007. Không có lỗ cửa.",
-    "Đo chữ tuyến: chỉ lắc qua lại 20 cm mỗi bên, không chạy hết bảng rộng 1,66 m.",
-    "Đo gầm: vỏ cách đất 0,88 m, mép dưới cửa cách đất 0,93 m, không có bậc lên.",
-    "Bánh lăn đúng chiều tiến, bánh trước lái ±14 độ, lốp không chạm vỏ ở 8 khung đã đo.",
-    "Thu 160 px, đen trắng: nhận ra xe buýt, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt, chưa ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "28",
-  "cap_nhat": "2026-12-23"
+  "ram_dinh_mib": 908.7,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-023"
 }

@@ -1,0 +1,80 @@
+{
+  "ma": "MAY-004",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 145912,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.966,
+    6.839,
+    3.075
+  ],
+  "kich_thuoc_v2_m": [
+    2.966,
+    6.839,
+    3.074
+  ],
+  "object_v1_giu_ten": 591,
+  "object_v1_chua_thay_luoi": [
+    "MAY-004_vanh",
+    "MAY-004_vanh.001",
+    "MAY-004_vanh.002",
+    "MAY-004_tube",
+    "MAY-004_tube.001",
+    "MAY-004_tube.002",
+    "MAY-004_tube.003",
+    "MAY-004_tube.004",
+    "MAY-004_tube.005",
+    "MAY-004_ten",
+    "MAY-004_tube.006",
+    "MAY-004_tube.007",
+    "MAY-004_tube.008",
+    "MAY-004_tube.009",
+    "MAY-004_tube.010",
+    "MAY-004_tube.011",
+    "MAY-004_tube.012",
+    "MAY-004_tube.013",
+    "MAY-004_tube.014",
+    "MAY-004_tube.015"
+  ],
+  "object_them": 52,
+  "khop": [
+    "MAY-004_khop_banh_P1",
+    "MAY-004_khop_banh_P2",
+    "MAY-004_khop_banh_T1",
+    "MAY-004_khop_banh_T2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-004.blend"
+  ],
+  "vat_lieu": [
+    "MAY-004_VL-001",
+    "MAY-004_VL-003",
+    "MAY-004_VL-009",
+    "MAY-004_gang_den",
+    "MAY-004_son_lo",
+    "MAY-004_tay_van",
+    "MAY-004_vai_boc"
+  ],
+  "nguon": "Thân gốc MAY-001 V2 của dự án; xích, lò sưởi, ống nhiệt, băng tuyết dựng mới bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 4,
+  "giay_render": {
+    "preview.png": 43.83,
+    "goc-02.png": 41.01,
+    "goc-03.png": 13.52,
+    "goc-04.png": 13.29,
+    "can-canh.png": 21.65,
+    "turn.mp4": 82.1
+  },
+  "ram_dinh_mib": 1043.6,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-004"
+}

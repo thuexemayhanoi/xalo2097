@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-086",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
   "tam_giac": 10827,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -40,7 +40,15 @@
   "ram_dinh_mib": 775.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: nắp vồng lên rời khỏi viền của chính nó. Khe hình lưỡi liềm ở mép trước (y -0,245; z 0,803 đến 0,826) và mép sau (y 0,235, rộng hơn), nhìn xuyên qua thùng. Thấy ở preview, rõ nhất ở goc-2. Cho mặt vồng của DAOCU-086_nap_thung về 0 tại hai mép y, hoặc thêm vách kín xuống viền.",
+    "LỖI CHÍNH: thùng lơ lửng phía trước. Đáy trước cách đất 44,5 mm, không có gì đỡ, thật thì thùng đổ. Thấy bóng hở dưới đáy ở preview. Thêm hai chân đế ở (±0,15; -0,14) từ z 0 đến 0,045, hoặc kéo đáy trước xuống đất.",
+    "LỖI CHÍNH: trục và hai bánh (truc_banh, banh_keo, banh_keo.001) không gắn vào thân, hở 6,8 mm. Thêm hai gối đỡ tại x ±0,15; y 0,175 đến 0,205; z 0,076.",
+    "Chữ C trong \"RÁC\" còn gãy khúc ở can-canh.",
+    "Túi rác đen (DAOCU-086_tui_rac) nhìn như cục nhựa chảy, thiếu nếp túi.",
+    "Mục loi_con_lai của hồ sơ chưa nêu chỗ hở 6,8 mm dù công cụ đã báo.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.0,
@@ -51,5 +59,28 @@
         6.8
       ]
     ]
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 10.827 tam giác, 0,522×0,560×0,899 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ lô 25 đã hết: miệng thùng không còn xuyên nắp (0 cặp mặt giao), ba gân đã uốn theo nắp, hai thanh góc đã ôm thân, chữ cách thân 0,5 đến 1,2 mm.",
+    "Đo đáy: thân thùng thấp nhất ở z 0,0445. Chỉ hai bánh sau (y 0,126 đến 0,276) chạm đất.",
+    "Đo trục bánh: hở thân 6,8 mm, lưới không giao nhau. Công cụ của người dựng cũng ghi còn hở 6,8 mm trong status.json.",
+    "Bắn tia ngang từ trước ra sau ở z 0,820, x -0,1 đến 0,1: đi xuyên hẳn qua dưới nắp.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, góc thấp: thấy ánh sáng lọt qua dưới nắp.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "34"
 }

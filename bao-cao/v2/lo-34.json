@@ -1,0 +1,280 @@
+[
+ {
+  "ma": "DAOCU-072",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 7.576 tam giác, 0,882×0,309×0,048 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo 10 ghim cam: cách mặt giấy dưới 0,8 mm, không ghim nào treo rời.",
+   "Dò bộ phận rời: không có mảnh hở. Đủ bản mới và bản đã dùng, chữ \"KHU SỐ 9\" hư cấu.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Đường phố xám vẽ đè qua khối nhà, tuyến đỏ không theo đường phố. Thấy ở can-canh khi quay gần. Tránh nhà khi rải khối, hoặc cho tuyến đỏ chạy theo đường.",
+   "Ghim là viên bi cam tròn, không có chân kim. Ở bản cũ bi bóng như hạt nhựa (DAOCU-072_moc_quan_sat.005 đến .009).",
+   "Hai bản dùng cùng một hình vẽ, chỉ khác màu giấy và nếp gấp.",
+   "Viền khung và tuyến đỏ đứt đoạn vài milimét ở các nếp gấp ngang (y khoảng -0,07 và 0).",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Giấy cong, nếp gấp và mép sờn thuyết phục, hơn V1 rất nhiều. Dùng tốt ở trung cảnh, chưa nên cận nội dung bản đồ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-073",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 10.134 tam giác, 0,543×0,324×0,089 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo bút chì và vết cốc: nằm sát bìa, cách dưới 1 mm.",
+   "Chữ trên tem đọc được: \"SỔ KHO\", \"SỐ 9 · QUYỂN 14\", \"SỐ 9 · QUYỂN 2\". Không nhãn hiệu thật.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bìa sổ cũ (DAOCU-073_bia.003) có một vạch đỏ thẳng chạy suốt từ mép trên xuống mép dưới, chui dưới tem. Nhìn như vệt bút sáp, không ra nếp gãy. Làm mờ hoặc bẻ cong.",
+   "Vết cốc (DAOCU-073_vet_coc) là vòng mảnh đều nét, nhìn như sợi dây. Cho đứt quãng và loang.",
+   "Dấu hỏi của chữ \"SỔ\" chạm vạch kẻ trên của tem, cả hai cuốn. Hạ chữ khoảng 3 mm.",
+   "Mép giấy chia khoảng 26 lớp dày, quay sát thấy như bìa gợn sóng.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Gáy da có gân, góc bọc da, dây đánh dấu và bút chì đều đẹp. Phân biệt rõ sổ mới và sổ cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-074",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 16.356 tam giác, 1,694×0,430×0,063 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo góc gãy của từng tao: cả sáu tao đều gập 46 đến 60 độ trong một đoạn, tại hai chỗ mỗi cuộn.",
+   "Đo đai: bó dây ở y = 0 rộng 81 đến 104 mm, cao khoảng 50 mm. Vòng đai rộng 132 mm, cao 63 mm; mặt đai cách dây trung bình 17 đến 21 mm, chỗ xa nhất 43 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: dây gãy khúc đột ngột ở hai chỗ mỗi cuộn. Cuộn mới: (-0,63; -0,18; 0,03) và (-0,75; 0,12; 0,035). Cuộn cũ: (0,466; -0,185; 0,03) và (0,353; 0,12; 0,035). Thấy rõ giữa mặt trước ở can-canh và cạnh phải cuộn cũ ở goc-2. Do \"k % 1.7\" trong hàm duong của d074 (cong-cu/v2/dc/lo_071.py) làm bán kính nhảy khoảng 51 mm. Thay bằng hàm trơn.",
+   "LỖI CHÍNH: bốn đai (DAOCU-074_dai_vai đến .003) rộng hơn bó dây, nửa trong là vòng rỗng treo ngoài không khí. Rõ ở can-canh. Thu đai ôm sát bó, hở không quá 3 mm.",
+   "Tao dây trơn, to và cứng như sợi mây, không thấy thớ. Rõ nhất ở cuộn mới. Thêm vân sợi chạy theo tao và ít xơ.",
+   "Hai cuộn cùng một dáng, chỉ khác màu và xơ tua.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Từ xa vẫn ra cuộn dây. Ở trung cảnh thấy ngay chỗ gãy và đai rỗng, nên chưa dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-075",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 19.840 tam giác, 1,002×0,385×0,654 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo quai đeo: đầu dưới của cả bốn quai (z 0,083; y 0,107) cách thân ba lô 11 đến 17 mm, không khâu vào đâu.",
+   "Bắn tia từ bên phải: bình nước ba lô cũ xuyên ra ngoài vải túi hông tới 3,7 mm ở z 0,12 đến 0,16; y khoảng -0,01.",
+   "Đo khóa kéo trên: đầu phía túi hông phải hở khỏi thân 5,8 mm (ba lô mới, x -0,12) và 5,3 mm (ba lô cũ, x 0,12).",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn từ phía sau: thấy rõ quai thõng và mảng cam ở túi hông.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: đầu dưới bốn quai đeo (DAOCU-075_quai_deo_luoi_v2 và .001 đến .003) lơ lửng sau lưng. Thấy ở goc-2, nhất là quai phải. Kéo đầu dưới vào thân tại z khoảng 0,07 và thêm miếng khâu.",
+   "LỖI CHÍNH: bình nước DAOCU-075_binh_1 đâm thủng túi hông DAOCU-075_tui_hong.003, lộ mảng cam ở nửa dưới túi. Thấy ở goc-2. Dời bình vào trong khoảng 6 mm hoặc giảm bán kính. Ba lô mới cũng chớm xuyên 2,5 mm ở z 0,10.",
+   "Đai dọc trước (DAOCU-075_dai_nap_0, _1) ghép từ các miếng phẳng so le như bậc thang. Đoạn trên bắt đầu và kết thúc giữa thân, không nối với nắp hay khóa. Rõ ở can-canh. Dựng một dải liền ôm theo mặt vải.",
+   "Đầu khóa kéo trên chìa thẳng ra khỏi thân ở x -0,12, thấy ở preview.",
+   "Thân căng nhẵn như nhựa đúc, thiếu nếp vải ở đáy và quanh quai. Miếng vá cam bị đai che gần nửa.",
+   "Hồ sơ ghi không còn chỗ hở, chưa nêu quai thõng và bình xuyên túi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Mặt trước nhìn xa khá đẹp, nhận ra ngay. Mặt sau và túi hông sai rõ, chưa dùng được cho 8 phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-080",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 14.362 tam giác, 1,964×0,598×0,730 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo móc hai đầu và cốt thép: đều cắm vào bê tông, không thanh nào treo rời.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, sát góc trái trên.",
+   "So lỗi cũ lô 25: tấm phản quang đã có gân nổi, vệt lốp đã tách thành nhiều sọc và nhạt hơn, đã thêm đèn cảnh báo dùng pin mặt trời. Chỗ sứt và chữ mờ mới sửa một phần.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vệt lốp (DAOCU-080_vet_lop, z 0,06 đến 0,24) nay là các nét hình thoi đều nhau, mép cứng, giống nét bút hoặc vết cào hơn vệt cao su. Làm mờ mép, cho độ đậm không đều.",
+   "Chỗ sứt vẫn mềm như đất nặn. Rõ nhất ở chân trước (-0,35; -0,30; 0,02) và góc trái trên (-0,93; -0,11; 0,66), nơi có thêm một khe đen do lưới gấp. Hai cốt thép vẫn như que đặt trên mặt nhẵn.",
+   "Chữ \"SỐ 9 · 14\" vàng nhạt, nét mảnh, tương phản thấp với bê tông.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Dáng, màu và rỗ bê tông đúng chất, đèn pin mặt trời giúp ra năm 2097. Vừa đủ cho trung cảnh, không quay sát chỗ sứt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-081",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 10.923 tam giác, 0,723×0,520×3,208 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ lô 25 đã hết: tay vươn nối với nắp che bằng chốt và khớp cầu (lưới giao nhau 120 cặp mặt với nắp, 55 với thân camera). Can-canh không còn khe nền.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, chụp gần tủ bảo trì: chữ \"CAM 09\" và \"KHU SỐ 9 · 2097\" đọc được, sơn bong và gỉ hợp lý.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai vòng kẹp trên tay vươn (x 0,16 và 0,30; z 3,185) vẫn cháy trắng nửa bên phải, nhìn như vòng chữ C hở. Lỗi cũ chưa sửa. Giảm độ bóng.",
+   "Mảng sơn bong che mất vài chữ số của \"2097\" trên tủ.",
+   "Bộ ảnh giao vẫn chưa có ảnh gần tủ bảo trì.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Camera đã gắn chắc, ống kính, nắp che nắng và tủ điện đều đẹp. Dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-085",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 19.492 tam giác, 0,967×0,648×2,115 (công cụ báo sâu 0,671 vì tính cả chữ V1 đã tắt) m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Bắn 3.920 tia từ phía trước: phần bên phải kính đã có tấm tôn kín, chỉ còn hai điểm lọt ở kẽ x ±0,392; z 0,241.",
+   "Lỗi cũ lô 25: hốc rỗng bên phải đã hết, bốn ô đen lớn ở vỏ tủ đã hết, quanh cửa lấy hàng đã kín, số 0 đã tròn.",
+   "Đo khung cửa: nẹp đứng và nẹp ngang của DAOCU-085_mat_truoc vẫn trùng mặt phẳng y -0,324.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Còn sáu ô vuông đen 30 mm ở chỗ nẹp giao nhau của DAOCU-085_mat_truoc: x -0,39 và 0,13; z 0,275; 0,505; 1,930. Nằm trên khung tối nên nhìn như đầu bu lông, nhưng là lỗi lưới chồng. Lùi nẹp ngang 1 mm.",
+   "Kẽ hở nhỏ dưới chân hai nẹp ngoài (x ±0,39; z 0,241) nhìn lọt tới lưng tủ, chỉ thấy khi quay sát.",
+   "19.492 tam giác, sát trần 20.000.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa xong. Chai lon, kệ, đèn trong, kính nứt và bảng phím gỉ rất đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-086",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 10.827 tam giác, 0,522×0,560×0,899 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ lô 25 đã hết: miệng thùng không còn xuyên nắp (0 cặp mặt giao), ba gân đã uốn theo nắp, hai thanh góc đã ôm thân, chữ cách thân 0,5 đến 1,2 mm.",
+   "Đo đáy: thân thùng thấp nhất ở z 0,0445. Chỉ hai bánh sau (y 0,126 đến 0,276) chạm đất.",
+   "Đo trục bánh: hở thân 6,8 mm, lưới không giao nhau. Công cụ của người dựng cũng ghi còn hở 6,8 mm trong status.json.",
+   "Bắn tia ngang từ trước ra sau ở z 0,820, x -0,1 đến 0,1: đi xuyên hẳn qua dưới nắp.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, góc thấp: thấy ánh sáng lọt qua dưới nắp.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: nắp vồng lên rời khỏi viền của chính nó. Khe hình lưỡi liềm ở mép trước (y -0,245; z 0,803 đến 0,826) và mép sau (y 0,235, rộng hơn), nhìn xuyên qua thùng. Thấy ở preview, rõ nhất ở goc-2. Cho mặt vồng của DAOCU-086_nap_thung về 0 tại hai mép y, hoặc thêm vách kín xuống viền.",
+   "LỖI CHÍNH: thùng lơ lửng phía trước. Đáy trước cách đất 44,5 mm, không có gì đỡ, thật thì thùng đổ. Thấy bóng hở dưới đáy ở preview. Thêm hai chân đế ở (±0,15; -0,14) từ z 0 đến 0,045, hoặc kéo đáy trước xuống đất.",
+   "LỖI CHÍNH: trục và hai bánh (truc_banh, banh_keo, banh_keo.001) không gắn vào thân, hở 6,8 mm. Thêm hai gối đỡ tại x ±0,15; y 0,175 đến 0,205; z 0,076.",
+   "Chữ C trong \"RÁC\" còn gãy khúc ở can-canh.",
+   "Túi rác đen (DAOCU-086_tui_rac) nhìn như cục nhựa chảy, thiếu nếp túi.",
+   "Mục loi_con_lai của hồ sơ chưa nêu chỗ hở 6,8 mm dù công cụ đã báo.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Đã sửa hết lỗi cũ, thân nhựa và chữ đẹp. Nhưng nắp hở xuyên và thùng không đứng trên đất nên chưa dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-087",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+   "Mở .blend: 17.263 tam giác, 1,940×0,616×1,065 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ lô 25 đã hết: bốn chân xuống z 0,016, đế thép cao tới z 0,020, lưới giao nhau 120 cặp mặt mỗi bên. Preview, goc-2, can-canh không còn khe nền dưới chân.",
+   "Chữ \"TUYẾN 09\" liền nét, số 0 tròn.",
+   "Đo tờ báo: nằm sát nan ghế, không treo rời.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Dáng vẫn giống ghế công viên thời nay, dấu hiệu 2097 chỉ có biển tuyến. Có thể thêm dải đèn hoặc màn hình giờ xe nhỏ khi làm lại.",
+   "Mặt gỗ còn bóng đều, ít dấu mòn ở chỗ ngồi.",
+   "Chữ trên tờ báo là các vạch đen dày, quay sát sẽ lộ.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Ghế đã đứng vững, gỗ, khung ống tróc sơn và tờ báo bỏ quên đều đẹp. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

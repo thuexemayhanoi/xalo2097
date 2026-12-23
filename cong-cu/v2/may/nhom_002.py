@@ -8,17 +8,18 @@ from lo_081 import X90
 from nen_may import MX
 from bo_phan import *
 
-def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0):
-    """Chép thân gốc MAY-001 V2. Object V1 của D trùng tên và trùng vị trí nhận lưới V2; chi tiết V2 thêm được chép kèm. Trả về danh sách object chưa có lưới mới."""
+def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0, dat=None, moi=None):
+    """Chép thân gốc MAY-001 V2. Object V1 của D trùng tên và trùng vị trí nhận lưới V2; chi tiết V2 thêm được chép kèm. Trả về danh sách object chưa có lưới mới.
+    dat(object V1) → ma trận từ chỗ của nó trên xe tới chỗ hiện tại (robot); moi(chi tiết V2, là bánh nào) → ma trận tương ứng."""
     f = next((ROOT / 'tai-san/MAY').glob('MAY-001-*')) / 'v2/MAY-001.blend'; cu = set(bpy.data.objects)
     with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith('MAY-001_')]
-    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_goc'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N]; D.sc.frame_set(1); bpy.context.view_layer.update(); T = {o.name[8:]: o for o in N}; dai = lambda o: [o.matrix_world @ Vector(c) for c in o.bound_box]; con = []
-    def khac(o, q): A, B = dai(o), dai(q); return max((min(p[i] for p in A) - min(p[i] for p in B)).__abs__() + (max(p[i] for p in A) - max(p[i] for p in B)).__abs__() for i in range(3))
+    N = [o for o in b.objects if o]; tam = bpy.data.collections.new('tam_goc'); D.sc.collection.children.link(tam); [tam.objects.link(o) for o in N]; D.sc.frame_set(1); bpy.context.view_layer.update(); T = {o.name[8:]: o for o in N}; dai = lambda o: [o.matrix_world @ Vector(c) for c in o.bound_box]; con = []; TD = (lambda o: dat(o)) if dat else (lambda o: Matrix())
+    def khac(o, q): I_ = TD(o).inverted(); A, B = [I_ @ p for p in dai(o)], [p + Vector((0, 0, dz if dat else 0)) for p in dai(q)]; return max((min(p[i] for p in A) - min(p[i] for p in B)).__abs__() + (max(p[i] for p in A) - max(p[i] for p in B)).__abs__() for i in range(3))
     for o in D.v1:
         if o.type == 'EMPTY': continue
         q = T.get(o.name[8:]); v = q is not None and q.type == o.type and khac(o, q) < .12 and o.name[8:] not in bo_qua
         if not v: con.append(o.name[8:]); continue
-        d = q.data; M = o.matrix_world.inverted() @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
+        d = q.data; M = o.matrix_world.inverted() @ TD(o) @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
         if any(abs(M[i][j] - (i == j)) > 1e-5 for i in range(4) for j in range(4)): d = d.copy(); d.transform(M)
         o.data = d; d.name = o.name; [o.modifiers.remove(m) for m in list(o.modifiers)]; o.hide_render = q.hide_render
         for m in q.modifiers:
@@ -34,7 +35,7 @@ def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0):
         if n.startswith('v2_quay_banh'): B4[n] = (q.matrix_world.translation + Vector((0, 0, dz)), [c.name[8:] for c in q.children_recursive])
     for n, q in T.items():
         if n.startswith('v2_') and q.type not in ('EMPTY', 'CAMERA', 'LIGHT') and not q.hide_render:
-            W = Matrix.Translation((0, 0, dz)) @ q.matrix_world; q.parent = None; q.animation_data_clear(); q.matrix_world = W; q.name = f'{D.ma}_{n}'; tam.objects.unlink(q); D.col.objects.link(q); D.new.append(q); T[n] = None
+            W = Matrix.Translation((0, 0, dz)) @ q.matrix_world; W = moi(q, W, next((k for k, (_, c_) in B4.items() if n in c_), None)) @ W if moi else W; q.parent = None; q.animation_data_clear(); q.matrix_world = W; q.name = f'{D.ma}_{n}'; tam.objects.unlink(q); D.col.objects.link(q); D.new.append(q); T[n] = None
     [bpy.data.objects.remove(q) for q in list(tam.objects)]; bpy.data.collections.remove(tam)
     for m in bpy.data.materials:
         if m.name.startswith('MAY-001_'): m.name = D.ma + m.name[7:]

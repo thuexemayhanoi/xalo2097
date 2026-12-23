@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-081",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
   "tam_giac": 10923,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,11 +38,36 @@
   "ram_dinh_mib": 763.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Hai vòng kẹp trên tay vươn (x 0,16 và 0,30; z 3,185) vẫn cháy trắng nửa bên phải, nhìn như vòng chữ C hở. Lỗi cũ chưa sửa. Giảm độ bóng.",
+    "Mảng sơn bong che mất vài chữ số của \"2097\" trên tủ.",
+    "Bộ ảnh giao vẫn chưa có ảnh gần tủ bảo trì.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 10.923 tam giác, 0,723×0,520×3,208 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ lô 25 đã hết: tay vươn nối với nắp che bằng chốt và khớp cầu (lưới giao nhau 120 cặp mặt với nắp, 55 với thân camera). Can-canh không còn khe nền.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, chụp gần tủ bảo trì: chữ \"CAM 09\" và \"KHU SỐ 9 · 2097\" đọc được, sơn bong và gỉ hợp lý.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "34"
 }

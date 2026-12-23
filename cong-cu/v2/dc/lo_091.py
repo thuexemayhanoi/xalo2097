@@ -1,5 +1,5 @@
 """DAOCU-091..100: nắp hố ga, xe đạp hỏng, hai ô tô bỏ hoang, xe đẩy, container, pallet, thùng gỗ, giá kệ."""
-import math, random, bpy
+import math, random, bpy, numpy as np
 from nen import Luoi, R, Vector, Matrix, noise
 from lo_001 import arc, smooth
 from lo_011 import ngoac
@@ -130,9 +130,12 @@ def can_truoc(D, c, ten, y, e, z, h, vat, mieng=None, cong=0):
 def vat_xe(D, c0, c1, gi): return dict(son=D.paint(c0, c1, ban=.62, xuoc=.60, gi=gi, coat=0, rough=.62, ten='son_xe_cu', tl=1.3), son2=D.paint(c0, c1, ban=.62, xuoc=.60, gi=min(1, gi + .10), coat=0, rough=.62, ten='son_xe_cu', tl=1.3, seed=7), toi=D.tron('khoang_toi', (.014, .014, .013), .9), thep=D.vl('002', .55, .5, .45, 1.2, 2), kinh=D.vl('023', .30, .35, 0, 1.2), cao=D.vl('018', .65, .5, 0), mam=D.vl('002', .6, .45, .55, 1.2, 4), ghe=D.vl('051', .7, .7, 0, 1.3))
 
 def d093(D):  # ô tô bỏ hoang mẫu A: sedan ba khoang, ca-pô móp hé, một đèn mất, kính vỡ dần, lốp xẹp, gỉ ăn sàn, lá khô đọng
-    V = vat_xe(D, (.235, .265, .215), (.40, .42, .355), .66); den = D.vl('019', .6, .6, 0); lk = nhua_trong(D, 'kinh_den', (.92, .92, .84), .12, .9); crom = D.vl('010', .5, .5, .6); do = nhua_trong(D, 'den_hau', (.75, .04, .02), .2, .7)
+    V = vat_xe(D, (.235, .265, .215), (.40, .42, .355), .66); den = D.vl('019', .6, .6, 0); lk = nhua_trong(D, 'kinh_den', (.70, .78, .78), .05, 1.0); crom = D.vl('010', .5, .5, .6); do = nhua_trong(D, 'den_hau', (.75, .04, .02), .2, .7)
     c = dict(W=.925, wy=(-1.40, 1.39), rw=.300, zc=.315, zs=.255, belt=.905, top=[(-2.20, .700), (-1.95, .765), (-.80, .905), (1.36, .925), (2.05, .895), (2.20, .840)], Y=(-2.16, 2.16), hood=(-2.10, -.86), la=42, ny=48, cab=(-.84, -.375, .72, 1.36), zr=1.455, wr=.635, khe=(-.86, .10, .98), cop=True, mo=4.5, lech=1.2, bet=True, seed=93, vo=(.60, 0, 1, 0, .35, .85), mop=[((-.35, -1.75, .80), .34, .060, (.1, .2, -1)), ((.90, -1.95, .62), .30, .085, (-1, .5, 0)), ((-.93, .55, .66), .28, .045, (1, 0, 0)), ((.2, .25, 1.46), .35, .035, (0, 0, -1))], ten=dict(than='sanh_xe_nguon', capo='nap_capo_mop', mai='mui_day', kinh='khoang_kinh', lop='lop_xe_bo', mam='mam_cu'), **V); K = xe(D, c); Y = -2.215
-    def vao(L, x, dy=None, a=13.5): Mq = Matrix.Rotation(R(math.copysign(a, x)), 3, 'Z'); O_ = Vector((x, Y, 0)); dy = .066 if dy is None else dy; L.v = [O_ + Mq @ (Vector(v) - O_) + Vector((0, dy, 0)) for v in L.v]; return L   # xoay hộp đèn theo mặt cong đầu xe, ấn vào hốc
+    from mathutils.bvhtree import BVHTree   # uốn hộp đèn theo đúng mặt cong đầu xe đã móp, chìa ra 7 mm
+    vo_ = next(o for o in D.new + D.v1 if 'sanh_xe_nguon' in o.name and o.type == 'MESH' and not o.hide_render); bv_ = BVHTree.FromPolygons([vo_.matrix_world @ v.co for v in vo_.data.vertices], [tuple(q.vertices) for q in vo_.data.polygons]); CG = {}
+    for s_ in (-1, 1): X_ = np.linspace(.47, .78, 13) * s_; Y_ = [np.mean([q[0].y for z_ in (.575, .618, .66) for q in (bv_.ray_cast(Vector((x_, -3.2, z_)), Vector((0, 1, 0))),) if q[0]] or [Y]) for x_ in X_]; CG[s_] = np.polyfit(X_, Y_, 3); print('MẶT ĐẦU XE', s_, np.round(Y_, 3), flush=True)
+    def vao(L, x, dy=0.): L.v = [Vector((v[0], v[1] - Y + float(np.polyval(CG[1 if x > 0 else -1], v[0])) + .015 + dy, v[2])) for v in L.v]; return L
     can_truoc(D, c, 'can_xe_cong', -2.225, -1, .390, .140, crom, cong=.5); can_truoc(D, c, 'can_sau', 2.205, 1, .430, .140, den); L = Luoi().box((0, Y - .004, .612), (.90, .030, .150), .008, 1, None, 0); D.thay('khe_ket_nhiet_cu', L, V['toi'])
     for j, o in enumerate(E3(D, 'ga_gi')): x = -.36 + .72 * j / 6; D.thay(o.name, Luoi().box((x + (.02 if j == 4 else 0), Y - .024, .612 - (.02 if j == 4 else 0)), (.020, .014, .136), .003, 1, (0, (18 if j == 4 else 0), 0)), crom)
     for nm, x, vo_ in (('vo_den_thieu', -.625, 1), ('vo_den_vo_trai', .625, 0)): L = Luoi().nhap(hop_tron(.300, .150, .070, .024, 0, 1, .006, 3, None, 1), 0, X90, (x, Y + .045, .618)); L.nhap(hop_tron(.264, .118, .010, .018, 0, 1, .002, 3, None, 1), 1, X90, (x, Y - .022, .618)); D.thay(nm, vao(L, x), den, V['toi'])
@@ -146,7 +149,7 @@ def d093(D):  # ô tô bỏ hoang mẫu A: sedan ba khoang, ca-pô móp hé, m�
             p = o_; an = a + rnd.uniform(-15, 15)
             for _ in range(5): an += rnd.uniform(-24, 24); q = (min(.96, max(.04, p[0] + math.cos(R(an)) * .035)), min(.95, max(.05, p[1] + math.sin(R(an)) * .10))); L.tube([T_(*p), T_(*q)], .0011, 4); p = q
         D.thay(nm, L, nut)
-    L = Luoi().box((0, -1.62, .690), (.60, .62, .22), .03, 1, None, 0); L.box((-.05, -1.70, .800), (.46, .30, .06), .02, 1, None, 1); L.box((.40, -1.86, .735), (.18, .20, .17), .012, 1, None, 0); L.cyl((-.40, -1.90, .775), .070, .09, 'Z', 14, .008, 1); [L.tube(smooth([(-.18 + .12 * i, -1.38, .81), (-.12 + .12 * i, -1.22, .835), (-.08 + .13 * i, -1.06, .78)], 2), .013, 6, 0) for i in range(3)]; D.them('khoi_may', L, den, V['thep']); la_kho(D, K, c, 93); return dict(goc=(-34, 16), can=((.50, -2.1, .72), .22, -38, 12), phong=1.05)
+    L = Luoi().box((0, -1.62, .690), (.60, .62, .22), .03, 1, None, 0); L.box((-.05, -1.70, .800), (.46, .30, .06), .02, 1, None, 1); L.box((.40, -1.86, .735), (.18, .20, .17), .012, 1, None, 0); L.cyl((-.40, -1.90, .775), .070, .09, 'Z', 14, .008, 1); [L.tube(smooth([(-.18 + .12 * i, -1.38, .81), (-.12 + .12 * i, -1.22, .835), (-.08 + .13 * i, -1.06, .78)], 2), .013, 6, 0) for i in range(3)]; D.them('khoi_may', L, D.paint((.30, .31, .30), (.42, .42, .40), ban=.55, xuoc=.5, gi=.35, rough=.6, tl=1.2, ten='khoi_nhom'), V['thep']); la_kho(D, K, c, 93); return dict(goc=(-34, 16), can=((.50, -2.1, .72), .22, -38, 12), phong=1.05)
 
 def la_kho(D, K, c, seed):
     """Lá khô và đất đọng ở chân kính, khe ca-pô, dưới gầm: dấu thời gian."""
