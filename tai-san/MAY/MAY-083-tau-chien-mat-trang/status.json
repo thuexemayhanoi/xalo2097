@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-083",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hai bộ hình tĩnh nguyên bản 90 m, gợi thân ghép từ thiết bị mỏ vụn của phim. Không mô hình hóa vũ khí, hệ thống thật hoặc cơ chế vận hành.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Dáng thân 90 m từ mảng thiết bị mỏ, hai biến thể hình tĩnh, không có chi tiết vũ khí.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 9.0,
+    "ram_dinh_mib": 254.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      16.91,
+      89.81,
+      12.15
+    ],
+    "code": "MAY-083",
+    "tam_giac": 6944,
+    "day_m": 0.0,
+    "rong_m": 16.908,
+    "dai_m": 89.806,
+    "cao_m": 12.15
+  }
+}

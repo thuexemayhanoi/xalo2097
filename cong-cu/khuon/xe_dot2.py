@@ -112,8 +112,8 @@ def build(code,where):
   ids={i[0] for i in keep}
   for o in allobs:
    if o not in ids:bpy.data.objects.remove(o,do_unlink=True)
- targets={7: (0, 0, 5), 8: (0, 0, 19.6), 41: (0, 0, 1.07), 42: (0, 0, 1.12), 43: (0, 0, 0.98), 44: (0, 0, 1.02), 45: (0, 0, 1.13), 72: (0, 0, 1.5), 73: (0, 0, 0.76), 74: (0, 0, 2.46),63: (0, 2.0, 5.0), 64: (0, 82, 1.8), 65: (0, -2.9, 1.4), 66: (0, 1, 4.25), 67: (0, 0.02, 1.33), 68: (0, 42, 1.8), 69: (0, 0.3, 52.9), 70: (0, 0, 1.98), 71: (0, 0, 2.14),33: (0, -0.61, 1.6), 34: (0, 0, 1.02), 35: (0, -5, 13.6), 36: (0, -0.75, 1.2), 37: (0, 0.15, 1.17), 38: (0, 0.16, 1.28), 39: (0, 0.42, 1.49), 40: (0, -0.13, 0.81), 46: (0, -0.48, 1.82), 47: (0, -0.6, 1.42),61: (0, 0, 1.2), 62: (0, 0, 0.83), 82: (0, 0, 1.45),6: (0, 0.54, 1.83), 26: (0, 0, 0.23), 28: (0, 0, 0.59), 29: (0, 0, 0.91), 30: (0, 0, 0.8), 31: (0, 0, 0.56), 32: (0, 0, 0.59), 58: (0, 0, 1.59), 59: (0, 0, 29.0), 60: (0, 0, 1.44),5:(0,.39,1.42),52:(0,0,1.31),53:(0,0,1.53),55:(0,.14,1.12),56:(0,0,1.69),57:(0,-1.5,2.30),80:(0,0,194),81:(0,0,14.4),19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
- spans={7: 20, 8: 78, 41: 4.5, 42: 5.1, 43: 4.5, 44: 4.5, 45: 4.8, 72: 7.8, 73: 5.6, 74: 10.8,63: 38.6, 64: 183, 65: 15.52, 66: 19.1, 67: 4.7, 68: 105, 69: 180, 70: 7.13, 71: 7.54,33: 9.44, 34: 5.15, 35: 55.1, 36: 8.15, 37: 7.55, 38: 25, 39: 7.84, 40: 2.6, 46: 10.6, 47: 8.7,61: 4.21, 62: 8.1, 82: 4.35,6: 10, 26: 3.0, 28: 5.8, 29: 8.1, 30: 5.9, 31: 5.32, 32: 6.6, 58: 10.45, 59: 87, 60: 4.7,5:9.85,52:4.75,53:14.8,55:4.68,56:6.23,57:39.5,80:767,81:60.6,19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
+ targets={75: (0, 0, 9.4), 83: (0, 0, 6.2),7: (0, 0, 5), 8: (0, 0, 19.6), 41: (0, 0, 1.07), 42: (0, 0, 1.12), 43: (0, 0, 0.98), 44: (0, 0, 1.02), 45: (0, 0, 1.13), 72: (0, 0, 1.5), 73: (0, 0, 0.76), 74: (0, 0, 2.46),63: (0, 2.0, 5.0), 64: (0, 82, 1.8), 65: (0, -2.9, 1.4), 66: (0, 1, 4.25), 67: (0, 0.02, 1.33), 68: (0, 42, 1.8), 69: (0, 0.3, 52.9), 70: (0, 0, 1.98), 71: (0, 0, 2.14),33: (0, -0.61, 1.6), 34: (0, 0, 1.02), 35: (0, -5, 13.6), 36: (0, -0.75, 1.2), 37: (0, 0.15, 1.17), 38: (0, 0.16, 1.28), 39: (0, 0.42, 1.49), 40: (0, -0.13, 0.81), 46: (0, -0.48, 1.82), 47: (0, -0.6, 1.42),61: (0, 0, 1.2), 62: (0, 0, 0.83), 82: (0, 0, 1.45),6: (0, 0.54, 1.83), 26: (0, 0, 0.23), 28: (0, 0, 0.59), 29: (0, 0, 0.91), 30: (0, 0, 0.8), 31: (0, 0, 0.56), 32: (0, 0, 0.59), 58: (0, 0, 1.59), 59: (0, 0, 29.0), 60: (0, 0, 1.44),5:(0,.39,1.42),52:(0,0,1.31),53:(0,0,1.53),55:(0,.14,1.12),56:(0,0,1.69),57:(0,-1.5,2.30),80:(0,0,194),81:(0,0,14.4),19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
+ spans={75: 95, 83: 135,7: 20, 8: 78, 41: 4.5, 42: 5.1, 43: 4.5, 44: 4.5, 45: 4.8, 72: 7.8, 73: 5.6, 74: 10.8,63: 38.6, 64: 183, 65: 15.52, 66: 19.1, 67: 4.7, 68: 105, 69: 180, 70: 7.13, 71: 7.54,33: 9.44, 34: 5.15, 35: 55.1, 36: 8.15, 37: 7.55, 38: 25, 39: 7.84, 40: 2.6, 46: 10.6, 47: 8.7,61: 4.21, 62: 8.1, 82: 4.35,6: 10, 26: 3.0, 28: 5.8, 29: 8.1, 30: 5.9, 31: 5.32, 32: 6.6, 58: 10.45, 59: 87, 60: 4.7,5:9.85,52:4.75,53:14.8,55:4.68,56:6.23,57:39.5,80:767,81:60.6,19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
  source='Hình học và vật liệu thủ tục tự tạo cho dự án.'
  if k==4:
   source='Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.'
@@ -1714,6 +1714,74 @@ def build(code,where):
   for i in range(51):
    phase=i*.61;g=1.25+i*.055;rr=1.8+.42*(i%2);p=(rr*cos(phase),rr*sin(phase),g)
    box('dau_cu_khac',p,(.086,.028,.029),sparks if i==41 else dark,.009,rot=(0,0,phase))
+ if k==75:
+  pre,data=glb('tram_vu_tru.glb')
+  mesh_names=('Mesh_14','Mesh_29','Mesh_42','Mesh_12')
+  keep=[v for v in data if v[0].name in mesh_names];assert len(keep)==4
+  retain(keep,pre,lambda o,b:white)
+  original={o.name.split(code+'_',1)[1]:(o,b) for o,m,b in keep}
+  for n,(o,b) in original.items():o.location=Vector(tuple(o.location[i]-(b[0][i]+b[1][i])*.5 for i in range(3)))
+  body=root('tam_tram')
+  def instance(n,loc,d=(1,1,1),rz=0,ry=0,parent=None,mat0=white):
+   base0=original[n][0];o=base0.copy();o.data=base0.data.copy();o.name=code+'_modul_'+n
+   model.objects.link(o);o.parent=None;o.location=loc;o.rotation_euler=(0,ry,rz);o.scale=d
+   o.data.materials.clear();o.data.materials.append(mat0);bind(o,parent or body);return o
+  z=13.12
+  instance('Mesh_29',(0,0,z),(1.18,1.18,1.7))
+  linkstep=17.8
+  for j in range(6):
+   a=pi*j/3+.24
+   pivot=root('khoi_thao_roi_'+str(j));pivot.location=(linkstep*cos(a),linkstep*sin(a),z+3*sin(j*pi/3));bind(pivot,body)
+   x,y,zz=pivot.location
+   instance('Mesh_42',(x*.58,y*.58,z+2*sin(j*pi/3)),(.89,.78,.74),a,0,pivot,alloy)
+   instance('Mesh_14',(x,y,zz),(1.06,1.06,1.24),a,pi/2,pivot,white if j%2==0 else alloy)
+   b=mat('tam_ngoc_xanh'+str(j),(.064,.21,.362),.35,.70)
+   for dx in (-1,1):
+    xx=x+dx*-sin(a)*6.15; yy=y+dx*cos(a)*6.15
+    instance('Mesh_12',(xx,yy,zz+.77),(.52,.60,1),a+pi/2,.12*cos(j),pivot,b)
+    for zt in (-1,+1):
+     tube('vien_tam_xanh',[(xx,yy,zz+.77),(xx-2.84*cos(a),yy-2.84*sin(a),zz+.77+.22*zt)],.041,ochre,pivot)
+   p0=pivot.location.copy()
+   pivot.location=p0;pivot.keyframe_insert('location',frame=1)
+   dst=Vector((cos(a)*(.95+j*.39),sin(a)*(.95+j*.39),.85*cos(a)))
+   pivot.location=p0+dst;pivot.keyframe_insert('location',frame=32)
+  for o,_ in original.values():bpy.data.objects.remove(o,do_unlink=True)
+  cyl('vong_quan_sat',(0,0,z+2.8),4.04,1.064,ochre,'z',64,body)
+  for j in range(15):
+   a=2*pi*j/15
+   box('den_cua_so',(4.01*cos(a),4.01*sin(a),z+2.9),(.084,.266,.227),amber,.04,rot=(0,0,a),link=body)
+  box('de_mo_hinh',(0,0,.103),(4.1,4.1,.206),dark,.08)
+  cyl('tru_tiem_canh',(0,0,z/2),.62,z,alloy)
+  sc.frame_end=32;sc.frame_set(1)
+  source='Bốn chi tiết hình khối từ glb/tram_vu_tru.glb của dự án, xây lại bố cục lục giác và biến thể mô-đun có pose tách rời trong Blender. Chỉ mô hình trình bày.'
+ if k==83:
+  # Salvaged silhouettes only, with no weapon-like appendages, mechanisms or code.
+  soot=weather(mat('vo_bui_mo',(.194,.196,.18),.73,.53),(.095,.10,.088),.4,.78,14)
+  dust=weather(mat('mang_va_mo',(.30,.288,.228),.72,.54),(.128,.115,.109),.39,.85,11)
+  for version in range(2):
+   layer=root('bien_the_mo_'+str(version+1))
+   expose=(version==0)
+   hull=[(-45,3.7),(-41,1.8),(-34,0),(30,0),(42,3.8),(45,5.2),(43,6.6),(31,9.4),(-19,9.8),(-31,8.1),(-41,6.2)]
+   panel('than_mo_sua',hull,15.8 if expose else 14.0,0,soot,.2,layer)
+   for si in (-1,1):
+    for j in range(8):
+     x=si*(7.89 if expose else 7.)
+     y=-32+j*8.2
+     box('tam_vo_dan', (x,y,4.97+1.08*sin(j*.73+si)),(.36,5.01,4.31),dust if (j+si+version)%3 else alloy,.26,rot=(.03*sin(j),0,.02*sin(j+si)),link=layer)
+     for dz in (0,1.17):
+      box('khe_kinh_do',(x+si*.29,y+1.38,5.82+dz),(.063,1.02,.21),amber,.054,link=layer)
+    for j in range(5 if expose else 4):
+     x=si*(4.52+1.17*sin(j+version));y=-25.8+j*12.6
+     box('danh_dau_manh_mo',(x,y,9.96),(4.55,8.33,1.01),alloy,.38,rot=(0,si*.075,0),link=layer)
+    tube('vien_canh_son_mo',[(si*6.71,-41.8,5.82),(si*8.34,-18.2,7.53),(si*8.34,24,8.10),(si*7.45,38,6.15)],.114,ochre,layer)
+   for j in range(3 if expose else 5):
+    x=(j-(1 if expose else 2))*(3.6 if expose else 2.45)
+    box('cam_hung_khoang_tho_mo',(x,-5.6+1.1*j,10.46),(2.75,13.9,2.43),dust,.48,rot=(.037*j,0,.02*j),link=layer)
+   if not expose:
+    layer.hide_render=True;layer.hide_viewport=True
+    for o in layer.children_recursive:
+     o.hide_render=True;o.hide_viewport=True
+  source='Hai bộ hình tĩnh nguyên bản 90 m, gợi thân ghép từ thiết bị mỏ vụn của phim. Không mô hình hóa vũ khí, hệ thống thật hoặc cơ chế vận hành.'
  bpy.context.view_layer.update()
  geo=[o for o in model.objects if o.type in {'MESH','CURVE','FONT'} and not o.hide_render]
  vv=[o.matrix_world@Vector(a) for o in geo for a in o.bound_box];B0=Vector(tuple(min(p[i] for p in vv) for i in range(3))); B1=Vector(tuple(max(p[i] for p in vv) for i in range(3)))
@@ -1737,7 +1805,7 @@ def build(code,where):
    ev=new.evaluated_get(DG);me=ev.to_mesh();me.calc_loop_triangles();nt=len(me.loop_triangles);ev.to_mesh_clear()
    if nt>34 and new.name!=code+'_cabin' and not any(z.material and 'kinh' in z.material.name for z in new.material_slots):
     dec=new.modifiers.new('gioi han luoi V1','DECIMATE');dec.ratio=.40 if nt>120 else .60
- if k in (55,56,26,28,29,30,31,32,58,59,60,61,62,82,7,8,41,42,43,44,45,72,73,74,33,34,35,36,37,38,39,40,46,47,63,64,65,66,67,68,69,70,71):
+ if k in (55,56,26,28,29,30,31,32,58,59,60,61,62,82,75,83,7,8,41,42,43,44,45,72,73,74,33,34,35,36,37,38,39,40,46,47,63,64,65,66,67,68,69,70,71):
   al=root('can_day')
   # Keep a zero origin. Adjust only content inside the derivative's hierarchy.
   for ob in list(anchor.children):
@@ -1756,7 +1824,7 @@ def build(code,where):
  p_floor=box('san_thu',(0,0,-.055),((4500 if k==80 else 1200 if k==81 else 940 if k in (64,68) else 220),(4500 if k==80 else 1200 if k==81 else 940 if k in (64,68) else 220),.11),foot,0,link=False);relink(p_floor,stage)
  target=targets[k]
  def look(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
- adjust=(65 if k==80 else 5.5) if k in (80,81) else 13.0 if k in (64,68) else 18 if k==69 else 4.9 if k==63 else 4.6 if k==35 else 3.1 if k==38 else 6.2 if k==8 else 2.2 if k==7 else 10 if k==59 else 6 if k==57 else 2.3 if k==53 else 8 if k==54 else (1.65 if k in (3,77) else 1)
+ adjust=(65 if k==80 else 5.5) if k in (80,81) else 13.0 if k in (64,68) else 18 if k==69 else 4.9 if k==63 else 4.6 if k==35 else 3.1 if k==38 else 6.2 if k==8 else 2.2 if k==7 else 7.3 if k in (75,83) else 10 if k==59 else 6 if k==57 else 2.3 if k==53 else 8 if k==54 else (1.65 if k in (3,77) else 1)
  for i,(co,en,col,size) in enumerate([((4,-5,7),2410,(1,.84,.69),5),((-4,-1,4.8),1550,(.64,.78,1),4.0),((2,5,6),2670,(.73,.86,1),4.2)]):
   ld=bpy.data.lights.new(code+'_studio_'+str(i),'AREA');ld.energy=en*adjust**2;ld.size=size*adjust;ld.color=col
   l=bpy.data.objects.new(ld.name,ld);stage.objects.link(l);l.location=Vector(co)*adjust;look(l,target)
@@ -1765,8 +1833,8 @@ def build(code,where):
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
  cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=5200 if k==80 else 450
  poses={63:(18,-43,24),64:(191,-51,81),66:(15,-22,14),68:(122,-37,58),69:(119,-126,103),70:(4,-9.3,4.2),71:(4,-9.3,4.2),5:(5.3,-9.52,5.0),52:(3.25,-7.28,3.62),53:(9.88,-14,9),55:(3.37,-7.92,4.45),56:(4.0,-6.8,3.8),57:(23,-33,22),80:(310,-724,250),81:(38,-76,33),25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
- cam.location=poses.get(k,(23,-59,37) if k==8 else (7,-21,12) if k==7 else  (34,-41,24) if k==35 else (27,-34,15) if k==38 else (43,-74,53) if k==59 else (6.6,-9.6,4.85));look(cam,target)
- if k in (55,56,26,28,29,30,31,32,58,59,60,61,62,82,7,8,41,42,43,44,45,72,73,74,33,34,35,36,37,38,39,40,46,47,63,64,65,66,67,68,69,70,71):
+ cam.location=poses.get(k,(49,-74,48) if k in (75,83) else (23,-59,37) if k==8 else (7,-21,12) if k==7 else  (34,-41,24) if k==35 else (27,-34,15) if k==38 else (43,-74,53) if k==59 else (6.6,-9.6,4.85));look(cam,target)
+ if k in (55,56,26,28,29,30,31,32,58,59,60,61,62,82,75,83,7,8,41,42,43,44,45,72,73,74,33,34,35,36,37,38,39,40,46,47,63,64,65,66,67,68,69,70,71):
   bpy.context.view_layer.update();P=cam.matrix_world.inverted()
   projected=[P@v for v in pts];L=min(v.x for v in projected);R=max(v.x for v in projected);B=min(v.y for v in projected);T=max(v.y for v in projected)
   cam.location+=cam.matrix_world.to_3x3()@Vector(((L+R)*.5,(B+T)*.5,0))

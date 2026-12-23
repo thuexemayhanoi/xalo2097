@@ -375,3 +375,6 @@
 
 - Đợt 7/7 · V1 · lô 104: MAY-007, MAY-008, MAY-041, MAY-042, MAY-043, MAY-044, MAY-045, MAY-072, MAY-073, MAY-074 QA 40; 638/698 Đạt, 19 lỗi, 60 chưa Đạt.
 - Kế tiếp MAY-075 và 083 đợt 7, chỉ tạo hình hư cấu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 105: MAY-075, MAY-083 QA 40; 640/698 Đạt, 19 lỗi, 58 chưa Đạt.
+- Kế tiếp SV-011 đợt 7. Chưa viết kịch bản khi chưa đủ 698.
