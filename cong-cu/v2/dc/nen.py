@@ -106,7 +106,7 @@ class Luoi:
     def grid(s, nx, ny, fn, k=None, closeu=False):
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
     def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=2):
-        c = bpy.data.curves.new('chu', 'FONT'); c.body = t; c.size = size; c.extrude = depth; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); return s.raw(vs, fs, k, s.rot(rot), loc)
+        c = bpy.data.curves.new('chu', 'FONT'); c.body = t; c.size = size; c.extrude = depth if depth >= .0005 else 0; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); return s.raw(vs, fs, k, s.rot(rot), loc)
     def thit(s, voxel=.003, tron=6, ti_le=1.0, day=None, k=0):
         """Hòa các khối thành một da liền (remesh thể tích + làm mượt), dùng cho da, vải, đệm, tay cầm."""
         me = bpy.data.meshes.new('tam'); me.from_pydata(s.v, [], s.f); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new('tam', me); bpy.context.scene.collection.objects.link(o)
@@ -128,7 +128,7 @@ class DaoCu:
     def __init__(s, ma):
         s.ma = ma; s.d = next((ROOT / 'tai-san' / ma.split('-')[0]).glob(ma + '-*')); bpy.ops.wm.open_mainfile(filepath=str(s.d / (ma + '.blend')), load_ui=False); s.sc = bpy.context.scene; bpy.context.view_layer.update()
         s.old = {o.name: [tuple(r) for r in o.matrix_world] for o in s.sc.objects}; s.v1 = [o for o in s.sc.objects if o.type not in ('CAMERA', 'LIGHT') and 'nen' not in o.name.lower().split('_')[-1] and not o.name.endswith(('_nen', '_san_preview', '_stage'))]; s.aux = [o for o in s.sc.objects if o not in s.v1]
-        s.size0 = s.dims(s.v1); s.col = s.v1[0].users_collection[0]; s.done = set(); s.groups = {}; s.mats = {}; s.note = []; s.new = []; s.hid = []; s.xem = []; s.tl = max(.28, min(1.0, (s.size0[1] - s.size0[0]).length / 1.1))
+        s.size0 = s.dims([o for o in s.v1 if not o.hide_render]); s.col = s.v1[0].users_collection[0]; s.done = set(); s.groups = {}; s.mats = {}; s.note = []; s.new = []; s.hid = []; s.xem = []; s.tl = max(.28, min(1.0, (s.size0[1] - s.size0[0]).length / 1.1))
     def dims(s, obs):
         P = [o.matrix_world @ c for o in obs for c in ([v.co for v in o.data.vertices] if o.type == 'MESH' and len(o.data.vertices) else [Vector(q) for q in o.bound_box])]; lo = Vector([min(p[i] for p in P) for i in range(3)]); hi = Vector([max(p[i] for p in P) for i in range(3)]); return lo, hi
     def vl(s, code, ban=.3, xuoc=.3, gi=.15, tl=1.0, seed=0.0, ten=None, **kw):
@@ -190,9 +190,9 @@ class DaoCu:
                     p = W @ v.co
                     if p.z < 0: p.z = 0; v.co = I @ p
             bpy.context.view_layer.update()
-        tr = s.tri(); vis = s.v1 + s.new; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'
+        tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'
         if fast == 'kiem':  # chỉ dựng lưới, đếm, không render
-            print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
+            print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S)
         [B.col.objects.link(o) for o in s.xem]
@@ -204,7 +204,9 @@ class DaoCu:
             q = bpy.data.objects.new(f'{s.ma}_v2_{name}', bpy.data.cameras.new(name)); B.col.objects.link(q); q.data.lens = lens; hf = math.atan(18 / lens * 9 / 16); dist = r / math.sin(hf) * .98; a, e = R(az), R(el); d = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))); q.location = Vector(tgt) + d * dist; q.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); q.data.clip_start = .002; q.data.clip_end = 200; return q
         pts = []
         for o in vis:
-            if o.type != 'MESH': continue
+            if o.type != 'MESH':
+                if o.type == 'CURVE' and o.data.bevel_depth > 0: pts += [o.matrix_world @ Vector(q) for q in o.bound_box]
+                continue
             st = max(1, len(o.data.vertices) // 60); pts += [o.matrix_world @ o.data.vertices[i].co for i in range(0, len(o.data.vertices), st)] + [o.matrix_world @ Vector(q) for q in o.bound_box]
         def fit(q, margin=.86):  # khung vừa khít vật, có chừa lề
             hx = 18 / q.data.lens; hy = hx * 9 / 16; M = q.rotation_euler.to_matrix().transposed(); P = [M @ p for p in pts]; lo_, hi_ = 0, 0; x0, x1, y0, y1 = min(p.x for p in P), max(p.x for p in P), min(p.y for p in P), max(p.y for p in P); cx, cy_ = (x0 + x1) / 2, (y0 + y1) / 2
@@ -216,7 +218,7 @@ class DaoCu:
         for q, n, w, h, spp in ((c1, 'preview.png', 1120, 630, 26), (c2, 'goc-2.png', 800, 450, 18), (c3, 'can-canh.png', 960, 540, 22)):
             t0 = time.monotonic(); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = 14 if fast else spp; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
         ten_vl = sorted({m.name for m in s.mats.values()}); sc.camera = c1; sc.render.resolution_percentage = 100; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / (s.ma + '.blend')), compress=True)
-        chua = [o.name for o in s.v1 if o.name not in s.done]; ds = lambda a, b: [round(x, 4) for x in (b - a)]
+        chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']; ds = lambda a, b: [round(x, 4) for x in (b - a)]
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=20000, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), vat_lieu=ten_vl, nguon='Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1' + (': ' + nguon if nguon else '') + '; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về', giay_phep='Thuộc chủ dự án', phien_ban_cong_cu='Blender ' + bpy.app.version_string + ' / Cycles CPU + OIDN', seed=11, giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), giu_nguyen='Tên object V1, vị trí, gốc tọa độ, tỉ lệ', cap_nhat='2026-12-23', loi_con_lai=[] if tr <= 20000 else [f'{tr} tam giác, vượt 20.000'])
         if note: j['ghi_chu'] = note
         if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')

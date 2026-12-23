@@ -22,9 +22,11 @@ def grime(s, amount, col=(.055, .043, .031)):
     k = s.add(s.mul(s.ao(.06), .75), s.mul(s.rng(n, .44, .68), .55), s.mul(s.rng(dr, .5, .74), .42))
     return s.clamp(s.mul(k, amount, s.rng(gr, .62, .94, .45, 1.25))), col
 
-def finish(s, col, rough, metal, normal, ban, xuoc, scr=None, **kw):
+def finish(s, col, rough, metal, normal, ban, xuoc, scr=None, mask=None, sr=.12, sc=(.62, .62, .62), **kw):
+    """mask: chỗ đã gỉ, xước không để lại vệt sáng ở đó; sr: xước làm nhám thêm bao nhiêu; sc: màu đáy vết xước."""
     if scr is not None:
-        rough = s.add(rough, s.mul(scr, .12)); col = s.mixc(s.mul(scr, .55), col, (.62, .62, .62))
+        if mask is not None: scr = s.mul(scr, s.mixf(mask, 1.0, .12))
+        rough = s.add(rough, s.mul(scr, sr)); col = s.mixc(s.mul(scr, .55), col, sc)
     g, gc = grime(s, ban)
     col = s.mixc(s.mul(g, .88), col, s.mixc(s.noise(s.P, 40, 3), gc, (.12, .095, .068)))
     return s.out(color=col, rough=s.clamp(s.mixf(g, rough, .84)), metal=s.mul(metal, s.inv(s.mul(g, .85))), normal=normal, **kw)
@@ -52,14 +54,14 @@ def v002(s, nang=False):  # thép gỉ
     return finish(s, col, r, s.mixf(rk, .92, .04), n, s.mul(p['Do_ban'], .7), None, scr)
 def v003(s): return v002(s, True)
 
-def paint(s, c0, c1, primer, rough=.42, chip=0.0, coat=.0, chipscale=5.0, fade=.6, under=None, peel=False):
+def paint(s, c0, c1, primer, rough=.42, chip=0.0, coat=.0, chipscale=5.0, fade=.6, under=None, peel=False, nen=0.0, canh=.30):
     """Sơn thật có bốn lớp: sơn, sơn lót, thép, gỉ. Bong từ cạnh, phai ở mặt ngửa, gỉ chảy từ chỗ bong."""
     p = s.p; q = s.warp(s.P, 14, .03)
     n1 = s.noise(q, chipscale, 9, .66); fine = s.noise(s.P, 42, 4, .6); e = s.edge(.007)
     if peel: n1 = s.add(s.mul(n1, .8), s.mul(s.vor(s.warp(s.P, 7, .1), 8, 'SMOOTH_F1', smooth=.2), .26))
-    lvl = s.add(n1, s.mul(e, s.rng(s.noise(s.P, 9, 4), .3, .7, .05, .30)), s.mul(p['Do_gi'], .30), chip)
+    lvl = s.add(n1, s.mul(e, s.rng(s.noise(s.P, 9, 4), .3, .7, canh * .17, canh)), s.mul(p['Do_gi'], .30), chip)
     bong = s.rng(lvl, .755, .762); lot = s.rng(lvl, .735, .742); vien = s.rng(lvl, .66, .745)
-    fd = s.clamp(s.add(s.mul(s.rng(s.noise(s.P, 1.7, 6, .6), .35, .68), .7), s.mul(s.rng(s.Nz, -.1, .9), .42)))
+    fd = s.clamp(s.add(nen, s.mul(s.rng(s.noise(s.P, 1.7, 6, .6), .35, .68), s.sub(.72, s.mul(nen, .3))), s.mul(s.rng(s.Nz, -.1, .9), .36)))
     col = s.mixc(s.mul(fd, fade), c0, c1); col = s.bright(col, s.rng(fine, .3, .7, .93, 1.05))
     chalk = s.mul(s.rng(s.noise(s.vm(s.P, (13, 13, .8)), 1.0, 5, .6), .5, .72), .30); col = s.mixc(s.mul(chalk, fade), col, s.mixc(.55, c1, (.72, .64, .54)))
     stain = s.mul(vien, s.rng(s.noise(s.vm(s.P, (30, 30, 1.0)), 1.0, 4, .6), .42, .66)); col = s.mixc(s.mul(stain, .62), col, (.17, .062, .02))
@@ -70,7 +72,7 @@ def paint(s, c0, c1, primer, rough=.42, chip=0.0, coat=.0, chipscale=5.0, fade=.
     n = s.bump(s.noise(s.P, 130, 2, .5), .00025); n = s.bump(s.add(s.mul(lot, -.4), s.mul(bong, -.6), s.mul(s.mul(bong, rh), .3)), .0014, n); n = s.bump(s.mul(scr, -1.0), .0004, n, .8)
     return finish(s, col, r, s.mul(bong, .55), n, p['Do_ban'], None, None, coat=s.mul(coat, s.inv(lot)), coat_r=s.add(.09, s.mul(p['Do_ban'], .25)))
 
-def v004(s): return paint(s, (.56, .105, .010), (.60, .215, .070), (.33, .30, .27), .44, .0, .06, 4.2, .85)
+def v004(s): return paint(s, (.54, .118, .018), (.56, .250, .115), (.33, .30, .27), .47, .0, .05, 4.2, .90, nen=.38, canh=.42)
 def v005(s): return paint(s, (.72, .37, .012), (.74, .48, .11), (.30, .11, .06), .36, .025, .12, 6.0, .55, peel=True)
 
 def v006(s):  # trắng bóng Điều Phối: men gốm lạnh, vỏ cam nhẹ, vệt nước bẩn mảnh
@@ -107,13 +109,15 @@ def v009(s):  # đồng oxy hóa: nâu cà phê, lõi đồng ở cạnh cọ, x
     r = s.mixf(pat, s.mixf(shine, s.rng(a, .3, .75, .52, .27), .18), .9); n = s.bump(s.add(s.mul(pat, .6), s.mul(s.mul(f, pat), .7)), .0014); n = s.bump(s.noise(s.P, 25, 3), .0003, n)
     return finish(s, col, r, s.mixf(pat, .96, .0), n, s.mul(p['Do_ban'], .5), None, scr)
 
-def v010(s):  # crom cũ: soi gương, rỗ gỉ li ti, mờ thành mảng
-    p = s.p; haze = s.rng(s.noise(s.P, 2.6, 7, .64), .46, .66); pv = s.sep(s.vor(s.warp(s.P, 60, .006), 95, 'F1', 'Color')); pit = s.mul(s.rng(s.vor(s.warp(s.P, 60, .006), 95, 'F1'), s.mul(pv[1], .10), s.add(s.mul(pv[1], .30), .02), 1, 0), s.m('GREATER_THAN', pv[0], .35)); where = s.rng(s.add(s.noise(s.P, 5, 7, .66), s.mul(s.ao(.05), .12), s.mul(p['Do_gi'], .34)), .60, .74)
-    pit = s.mul(pit, where); lvl = s.add(s.noise(s.warp(s.P, 20, .03), 7, 8, .68), s.mul(p['Do_gi'], .24), s.mul(s.edge(.006), .10)); bong = s.rng(lvl, .765, .775); vien = s.rng(lvl, .70, .765)
-    rc, rr, rh = rust_layer(s, s.P, 10); col = s.mixc(s.mul(haze, .5), (.66, .67, .675), (.43, .42, .39)); col = s.mixc(s.mul(vien, .5), col, (.36, .25, .14)); col = s.mixc(s.mx(pit, bong), col, rc)
-    scr = s.mul(s.scratch(s.UV, 1.2, 1, p['Do_xuoc']), .7); r = s.add(.035, s.mul(haze, s.mixf(p['Do_ban'], .05, .22)), s.mul(vien, .15)); r = s.mixf(s.mx(pit, bong), r, .85)
-    n = s.bump(s.add(s.mul(pit, .6), s.mul(bong, s.add(.4, s.mul(rh, .6)))), .0011); n = s.bump(s.noise(s.P, 6, 2), .0009, n, .25)
-    return finish(s, col, r, s.mixf(s.mx(pit, bong), 1.0, .05), n, s.mul(p['Do_ban'], .45), None, scr)
+def v010(s):  # crom cũ: soi gương, xước mờ thành mạng, rỗ gỉ sẫm li ti mọc cụm, bong tới thép gỉ
+    p = s.p; haze = s.rng(s.noise(s.P, 2.6, 7, .64), .46, .66); where = s.rng(s.add(s.noise(s.P, 5, 7, .66), s.mul(s.ao(.05), .12), s.mul(p['Do_gi'], .34)), .60, .78)
+    dot = s.add(s.mul(s.noise(s.P, 190, 5, .74), .72), s.mul(s.noise(s.warp(s.P, 40, .01), 58, 4, .66), .28)); pit = s.mul(s.rng(s.add(dot, s.mul(where, .125)), .655, .685), s.rng(where, .05, .35))
+    lvl = s.add(s.noise(s.warp(s.P, 20, .03), 7, 8, .68), s.mul(p['Do_gi'], .24), s.mul(s.edge(.006), .10)); bong = crisp(s, lvl, .765, .785, .07); vien = s.rng(lvl, .69, .775)
+    rc, rr, rh = rust_layer(s, s.P, 10); col = s.mixc(s.mul(haze, .5), (.66, .67, .675), (.43, .42, .39)); col = s.mixc(s.mul(vien, .78), col, (.115, .066, .034)); col = s.mixc(pit, col, (.040, .021, .012)); col = s.mixc(bong, col, rc); k = s.mx(pit, bong)
+    tay = s.scratch(s.UV, 1.2, 1, p['Do_xuoc']); mo = s.mul(s.scratch(s.va(s.UV, (3.3, 1.7, 0)), 2.6, .45, p['Do_xuoc']), .55); scr = s.mx(tay, mo); lau = s.mul(s.rng(s.noise(s.vm(s.rot(s.UV, 24), (4, 60, 1)), 1.0, 4, .6), .50, .72), p['Do_xuoc'])
+    r = s.add(.035, s.mul(haze, s.mixf(p['Do_ban'], .05, .22)), s.mul(vien, .34), s.mul(lau, .17)); r = s.mixf(k, r, .88)
+    n = s.bump(s.add(s.mul(pit, -.30), s.mul(bong, s.add(-.35, s.mul(rh, .55)))), .00045); n = s.bump(s.noise(s.P, 6, 2), .0009, n, .25); n = s.bump(s.mul(scr, s.mixf(k, -1.0, 0.0)), .00035, n)
+    return finish(s, col, r, s.mixf(k, 1.0, .05), n, s.mul(p['Do_ban'], .45), None, scr, mask=k, sr=.42, sc=(.40, .40, .40))
 
 def v011(s):  # mối hàn: VL_uv.x = khoảng cách tới tâm đường hàn, VL_uv.y = dọc đường hàn
     p = s.p; u, vv, _ = s.sep(s.UV); d = s.ab(u); j = s.noise(s.cmb(0.0, vv, 0.0), 45, 2); half = .0072
@@ -131,11 +135,11 @@ def v011(s):  # mối hàn: VL_uv.x = khoảng cách tới tâm đường hàn, 
 def zinc(s, cell=26, tone=(.46, .475, .49)):
     q = s.warp(s.P, 18, .02); cid = s.vor(q, cell, 'F1', 'Color'); a, b, c = s.sep(cid); fern = s.noise(s.vm(s.rot(q, 35), (90, 320, 90)), 1.0, 3)
     return s.bright(tone, s.add(s.rng(a, 0, 1, .70, 1.18), s.rng(fern, .3, .7, -.08, .08))), s.add(.30, s.mul(b, .20)), s.vor(q, cell, 'DISTANCE_TO_EDGE'), a
-def v012(s):  # dây thép mạ kẽm của lưới: mạ sần, gỉ ở nút giao
+def v012(s):  # dây thép mạ kẽm của lưới: ánh kim xám, hoa kẽm mờ, gỉ dồn vào nút giao và rỉ xuống
     p = s.p; c, r, ed, a = zinc(s, 60, (.40, .415, .425)); die = s.noise(s.vm(s.P, (150, 150, 9)), 1.0, 3); rc, rr, rh = rust_layer(s, s.P, 14)
-    lvl = s.add(s.noise(s.P, 9, 8, .68), s.mul(s.ao(.012), .26), s.mul(p['Do_gi'], .36)); rk = crisp(s, lvl, .75, .81, .14); white = s.mul(s.rng(lvl, .60, .74), s.inv(rk))
-    col = s.bright(c, s.rng(die, .3, .7, .82, 1.1)); col = s.mixc(s.mul(white, .5), col, (.52, .52, .50)); col = s.mixc(rk, col, rc)
-    n = s.bump(s.add(s.mul(die, .4), s.mul(rk, s.mul(rh, 1.2))), .0007); return finish(s, col, s.mixf(rk, s.add(r, s.mul(white, .25)), rr), s.mixf(rk, s.mixf(white, .9, .4), .05), n, s.mul(p['Do_ban'], .8), None, s.scratch(s.UV, 1, .5, p['Do_xuoc']))
+    nut_ = s.ao(.018); lvl = s.add(s.mul(s.noise(s.P, 9, 8, .68), .86), s.mul(nut_, .50), s.mul(p['Do_gi'], .36)); rk = crisp(s, lvl, .74, .80, .14); quang = s.mul(s.rng(lvl, .60, .75), s.inv(rk)); muoi = s.mul(s.rng(s.add(s.noise(s.P, 30, 7, .72), s.mul(p['Do_ban'], .10)), .66, .74), s.inv(rk))
+    col = s.bright(c, s.rng(die, .3, .7, .82, 1.1)); col = s.mixc(s.mul(quang, .55), col, (.17, .115, .075)); col = s.mixc(s.mul(muoi, .34), col, (.46, .46, .44)); col = s.mixc(rk, col, rc); scr = s.mx(s.scratch(s.UV, 1, .8, p['Do_xuoc']), s.mul(s.scratch(s.va(s.UV, (2.1, .7, 0)), 1.8, .4, p['Do_xuoc']), .7))
+    n = s.bump(s.add(s.mul(die, .4), s.mul(rk, s.mul(rh, 1.2))), .0007); n = s.bump(s.mul(scr, s.mixf(rk, -1.0, 0.0)), .0004, n); return finish(s, col, s.mixf(rk, s.add(r, s.mul(quang, .16), s.mul(muoi, .22)), rr), s.mixf(rk, s.mixf(muoi, .94, .72), .05), n, s.mul(p['Do_ban'], .8), None, scr, mask=rk, sr=.10, sc=(.70, .71, .72))
 def v013(s):  # tôn sóng: hoa kẽm, gỉ ăn từ mép dưới và lỗ vít, vệt nước dọc sóng
     p = s.p; c, r, ed, a = zinc(s, 24, (.42, .43, .435)); x, y, z = s.sep(s.raw); u, vv, _ = s.sep(s.UV); rc, rr, rh = rust_layer(s, s.P, 5)
     drip = s.rng(s.noise(s.vm(s.P, (15, 15, .55)), 1.0, 5, .62), .46, .70); big = s.noise(s.warp(s.P, 7, .08), 2.7, 9, .68)
@@ -160,9 +164,9 @@ def v015(s):  # thép phủ băng: Do_gi = độ phủ băng. Sương giá mản
     return finish(s, col, r, s.mixf(s.mx(fk, ice), .93, .0), n, s.mul(p['Do_ban'], .22), None, s.mul(s.scratch(s.UV, 1, 1, p['Do_xuoc']), s.inv(frost)), coat=s.mul(ice, .95), coat_r=.05, sss=s.mul(ice, .25), sss_s=.01)
 
 def v016(s):  # thép phủ cát: Do_ban = độ phủ cát, đọng mặt ngửa và khe; mặt đứng bị cát mài
-    p = s.p; base, st, c = steel_base(s, (.36, .35, .335)); up = s.rng(s.Nz, .05, .92); big = s.noise(s.warp(s.P, 6, .08), 3.4, 8, .62); grain = s.white(s.v('FLOOR', s.vs(s.P, 700.0)), True); gr = s.sep(grain)[0]; gn = s.noise(s.P, 420, 2, .6)
+    p = s.p; base, st, c = steel_base(s, (.36, .35, .335)); up = s.rng(s.Nz, .05, .92); big = s.noise(s.warp(s.P, 6, .08), 3.4, 8, .62); gr = s.sep(s.vor(s.P, 620, 'F1', 'Color'))[0]; gn = s.noise(s.P, 420, 2, .6)
     lvl = s.add(big, s.mul(up, .24), s.mul(s.ao(.06), .22), s.mul(p['Do_ban'], .36), -.12); sand = s.rng(s.add(lvl, s.mul(s.sub(gn, .5), .20)), .60, .68); film = s.rng(lvl, .42, .70)
-    dn = s.noise(s.P, 13, 7, .62); sc = s.mixc(gr, (.36, .20, .10), (.70, .47, .27)); sc = s.bright(sc, s.rng(dn, .3, .7, .78, 1.10)); gb = s.sep(s.vor(s.P, 210, 'F1', 'Color')); gs = s.mul(s.rng(s.vor(s.P, 210, 'F1'), .20, .36, 1, 0), s.m('GREATER_THAN', gb[0], .90)); sc = s.mixc(gs, sc, s.mixc(gb[1], (.12, .075, .05), (.80, .66, .50))); col = s.mixc(s.mul(film, .62), base, (.47, .31, .18)); col = s.mixc(sand, col, sc); rc, rr, rh = rust_layer(s, s.P, 8); rk = s.mul(s.rng(s.add(s.noise(s.P, 6, 8, .7), s.mul(p['Do_gi'], .38)), .74, .82), s.inv(sand)); col = s.mixc(rk, col, rc)
+    dn = s.noise(s.P, 13, 7, .62); sc = s.mixc(gr, (.42, .25, .13), (.64, .42, .24)); sc = s.bright(sc, s.rng(dn, .3, .7, .78, 1.10)); gb = s.sep(s.vor(s.P, 210, 'F1', 'Color')); gs = s.mul(s.rng(s.vor(s.P, 210, 'F1'), .20, .36, 1, 0), s.m('GREATER_THAN', gb[0], .90)); sc = s.mixc(gs, sc, s.mixc(gb[1], (.12, .075, .05), (.80, .66, .50))); col = s.mixc(s.mul(film, .62), base, (.47, .31, .18)); col = s.mixc(sand, col, sc); rc, rr, rh = rust_layer(s, s.P, 8); rk = s.mul(s.rng(s.add(s.noise(s.P, 6, 8, .7), s.mul(p['Do_gi'], .38)), .74, .82), s.inv(sand)); col = s.mixc(rk, col, rc)
     r = s.mixf(sand, s.add(s.rng(st, .2, .8, .34, .5), s.mul(film, .25)), .95); rip = s.noise(s.vm(s.P, (9, 42, 9)), 1.0, 3)
     n = s.bump(s.mul(sand, s.add(.7, s.mul(gn, .35), s.mul(rip, .9), s.mul(dn, 1.4), s.mul(gs, .30))), .0048); n = s.bump(st, .0004, n)
     return s.out(color=col, rough=r, metal=s.mul(s.inv(s.mx(sand, rk)), s.mixf(film, .92, .4)), normal=n)

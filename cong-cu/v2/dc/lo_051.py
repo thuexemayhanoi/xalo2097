@@ -11,7 +11,7 @@ def tr(L, x=0, y=0, z=0): L.v = [v + Vector((x, y, z)) for v in L.v]; return L
 def mop(L, P):
     """Móp: P = [(tâm, bán kính, sâu, hướng)]."""
     P = [(Vector(c), r, d, Vector(h)) for c, r, d, h in P]; L.v = [v + sum((h * d * math.exp(-((v - c).length / r) ** 2) for c, r, d, h in P), Vector()) for v in L.v]; return L
-def hop_tron(w, d, h, r, z0, nz, b, n=6, f=None):
+def hop_tron(w, d, h, r, z0, nz, b, n=6, f=None, kb=4):
     """Vỏ hộp bo góc, lưới đều để móp được: rộng w, sâu d, cao h, bo góc r, bo mép b."""
     q = []
     for cx, cy, a0 in ((w / 2 - r, d / 2 - r, 0), (-w / 2 + r, d / 2 - r, 90), (-w / 2 + r, -d / 2 + r, 180), (w / 2 - r, -d / 2 + r, 270)): q += [(cx, cy, math.cos(R(a0 + 90 * i / n)), math.sin(R(a0 + 90 * i / n)), r) for i in range(n + 1)]
@@ -19,7 +19,7 @@ def hop_tron(w, d, h, r, z0, nz, b, n=6, f=None):
     for i, a in enumerate(q):  # chia nhỏ cạnh thẳng
         P.append(a); c = q[(i + 1) % len(q)]; A = Vector((a[0] + a[2] * r, a[1] + a[3] * r)); B = Vector((c[0] + c[2] * r, c[1] + c[3] * r)); m = int((B - A).length / .036)
         if m > 1: P += [(a[0] + (c[0] - a[0]) * t / m, a[1] + (c[1] - a[1]) * t / m, a[2], a[3], r) for t in range(1, m)]
-    Z = [(z0 + b - b * math.cos(R(90 * i / 4)), -b + b * math.sin(R(90 * i / 4))) for i in range(5)] + [(z0 + b + (h - 2 * b) * i / nz, 0) for i in range(1, nz)] + [(z0 + h - b + b * math.sin(R(90 * i / 4)), -b + b * math.cos(R(90 * i / 4))) for i in range(5)]; m = len(P); L = Luoi(); vs = [(p[0] + p[2] * (r + o), p[1] + p[3] * (r + o), z) for z, o in Z for p in P]
+    Z = [(z0 + b - b * math.cos(R(90 * i / kb)), -b + b * math.sin(R(90 * i / kb))) for i in range(kb + 1)] + [(z0 + b + (h - 2 * b) * i / nz, 0) for i in range(1, nz)] + [(z0 + h - b + b * math.sin(R(90 * i / kb)), -b + b * math.cos(R(90 * i / kb))) for i in range(kb + 1)]; m = len(P); L = Luoi(); vs = [(p[0] + p[2] * (r + o), p[1] + p[3] * (r + o), z) for z, o in Z for p in P]
     L.raw(vs, [(j * m + i, j * m + (i + 1) % m, (j + 1) * m + (i + 1) % m, (j + 1) * m + i) for j in range(len(Z) - 1) for i in range(m)] + [tuple(range(m))[::-1], tuple(range((len(Z) - 1) * m, len(Z) * m))]); return L
 
 def can(D, x0, cu, n, w, d, h, y0, vo, nap, thep, ten_vo, chu):
@@ -69,7 +69,9 @@ def d053(D):  # thùng nước nhựa xanh: gân ngang, vai tròn, nắp ren, kh
     cap(D, .333, f); return dict(goc=(-24, 18), can=((.333, -.10, .24), .32, -18, 10))
 
 def nhua_trong(D, ten, col, rough, tr_=.95):
-    m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Transmission Weight'].default_value = tr_; b.inputs['Roughness'].default_value = rough; b.inputs['IOR'].default_value = 1.33; return m
+    m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Transmission Weight'].default_value = tr_; b.inputs['Roughness'].default_value = rough; b.inputs['IOR'].default_value = 1.33
+    nt = m.node_tree; N, K = nt.nodes, nt.links; lp = N.new('ShaderNodeLightPath'); t = N.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (*[min(1, q * .55 + .42) * tr_ for q in col], 1); mx = N.new('ShaderNodeMixShader'); out = N['Material Output']; K.new(lp.outputs['Is Shadow Ray'], mx.inputs[0]); K.new(b.outputs[0], mx.inputs[1]); K.new(t.outputs[0], mx.inputs[2]); K.new(mx.outputs[0], out.inputs['Surface'])  # ánh sáng lọt qua để vật bên trong không tối
+    return m
 
 def d054(D):  # chai nước 700 ml: chai nhựa có eo, gân dọc, đáy năm cánh, nước bên trong, nắp khía, nhãn; bản cũ móp cạn
     vo = [nhua_trong(D, 'nhua_trong_moi', (.86, .95, .97), .04), nhua_trong(D, 'nhua_trong_cu', (.78, .84, .80), .22)]; nuoc = nhua_trong(D, 'nuoc', (.72, .90, .95), .0, 1.0); nap = [D.paint((.10, .33, .42), ban=.05, xuoc=.08, gi=0, rough=.4, ten='nap_moi'), D.paint((.12, .28, .34), ban=.5, xuoc=.6, gi=0, rough=.6, ten='nap_cu')]; nh = [D.paint((.62, .58, .46), ban=.05, xuoc=.03, gi=0, rough=.6, coat=.05, ten='nhan_moi'), D.paint((.55, .47, .32), ban=.55, xuoc=.55, gi=0, rough=.85, coat=0, ten='nhan_cu')]; ch = D.tron('muc', (.03, .10, .14), .6)
