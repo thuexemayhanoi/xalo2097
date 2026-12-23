@@ -1,36 +1,93 @@
 {
   "ma": "VL-023",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "nguon-co-san/trau-sat-gara/scene.py / GLASS; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-023_ban",
-    "VL-023_nen_ke",
-    "VL-023_nen_ke.001",
-    "VL-023_nen_ke.002",
-    "VL-023_nen_ke.003",
-    "VL-023_vat_lieu"
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-023_vat_lieu",
+    "VL-023_ban"
   ],
-  "cau_hinh": "kinh_bui",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 98.918,
-  "tong_s": 99.495,
-  "rss_dinh_mib": 247.6,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 14.87
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.3,
+    "Do_xuoc": 0.1,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.8,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 48.07,
+    "kiem-lap.png": 24.49,
+    "can-canh.png": 55.98
+  },
+  "tong_giay": 128.91,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 808.1,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Bản bẩn (Do_ban 0,8) đục gần hoàn toàn. Khung kính phía sau trông như tấm bảng hoặc tường sơn kem, năm thanh màu đặt sau bị che kín. Thấy ngay trong preview.",
+    "Cầu bẩn và tấm phẳng bẩn giống gốm hoặc nhựa trắng kem, không còn dấu hiệu kính.",
+    "Vệt quệt tay là các vết xám sẫm cụt, cùng một hướng, giống vết cọ bẩn. Rõ nhất ở mặt rộng 6 m.",
+    "Bụi không dày dần xuống mép dưới khung, không có vệt nước chảy đọc được ở bản bẩn.",
+    "Ảnh cận phẳng, mờ, chỉ có vài chấm và vệt nhạt, không thấy hạt bụi.",
+    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 1.880 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 11 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
+    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 139 nút và mọi dây.",
+    "Dò dây từ đầu vào tới đầu ra: Do_ban, Do_xuoc, Ti_le, Hat_giong đều nối. Do_gi không nối, status.json có ghi rõ.",
+    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,09 ngoài bán kính 50 px, nhìn không thấy lặp.",
+    "Tấm phẳng bẩn RGB 183, 179, 172, bão hòa 0,06, gần như một màu. Phóng to khung kính bẩn trong preview."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "10"
 }

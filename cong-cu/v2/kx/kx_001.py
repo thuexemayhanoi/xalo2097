@@ -14,7 +14,7 @@ def k001(D):  # tia lửa hàn: hạt nóng nảy sàn, tắt dần từ trắng
     D.them('moi_han', L, den_); D.dat('DAOCU-017', (-1.05, .62, 0), 30); D.dat('DAOCU-012', (.92, .70, 0), -25)
     F_ = 120; g = 9.81; Q = []
     def quy(k):  # quỹ đạo cả đám hạt cùng lúc, nảy sàn và nảy tấm thép
-        a_ = k == 'a'; rnd = np.random.default_rng(11 if a_ else 12); n = 2600 if a_ else 1000; t0 = np.sort(rnd.uniform(-.6, 5.0, n)); v = rnd.gamma(3.2, .62 if a_ else .42, n); a = rnd.uniform(0, math.tau, n); e = np.arccos(rnd.uniform(-.15, .98, n)); u = np.stack([np.sin(e) * np.cos(a), -np.abs(np.sin(e) * np.sin(a)) * .95 - .12, np.cos(e)], 1) * v[:, None]; p = np.stack([.045 + .05 * np.sin(t0 * .7), np.full(n, .062), np.full(n, .050)], 1); doi = rnd.uniform(.35, 1.25, n); s0 = rnd.uniform(.55, 1, n); w = rnd.uniform(.0006, .0015, n); dt = 1 / 96; T = []
+        a_ = k == 'a'; rnd = np.random.default_rng(11 if a_ else 12); n = 5600 if a_ else 2000; t0 = np.sort(rnd.uniform(-.6, 5.0, n)); v = rnd.gamma(3.2, .62 if a_ else .42, n); a = rnd.uniform(0, math.tau, n); e = np.arccos(rnd.uniform(-.15, .98, n)); u = np.stack([np.sin(e) * np.cos(a), -np.abs(np.sin(e) * np.sin(a)) * .95 - .12, np.cos(e)], 1) * v[:, None]; p = np.stack([.045 + .05 * np.sin(t0 * .7), np.full(n, .062), np.full(n, .050)], 1); doi = rnd.uniform(.35, 1.25, n); s0 = rnd.uniform(.55, 1, n); w = rnd.uniform(.0004, .0010, n); dt = 1 / 96; T = []
         for _ in range(int(1.26 / dt)):
             T.append((p.copy(), u.copy())); u[:, 2] -= g * dt; u *= 1 - .55 * dt; p = p + u * dt; z0 = np.where((np.abs(p[:, 0]) < .55) & (p[:, 1] > -.45) & (p[:, 1] < .1), .034, .004); b = (p[:, 2] < z0) & (u[:, 2] < 0); p[b, 2] = z0[b]; m = int(b.sum()); u[b, 2] *= -rnd.uniform(.25, .55, m); u[b, :2] = u[b, :2] * rnd.uniform(.5, .9, (m, 1)) + rnd.normal(0, .10, (m, 2)); c = (p[:, 1] > .080) & (np.abs(p[:, 0]) < .55) & (p[:, 2] < .6) & (u[:, 1] > 0); u[c, 1] *= -.4
         return t0, doi, s0, w, np.stack([q[0] for q in T]), np.stack([q[1] for q in T])
@@ -22,12 +22,12 @@ def k001(D):  # tia lửa hàn: hạt nóng nảy sàn, tắt dần từ trắng
     for k in 'ab':
         H = quy(k)
         def khung(f, H=H):
-            t0, doi, s0, w, P, V = H; q = (f - 1) / 24 - t0; I = np.nonzero((q >= 0) & (q < doi))[0]; J = np.minimum(len(P) - 1, (q[I] * 96).astype(int)); return D.vet(P[J, I], V[J, I], w[I], .034, s0[I] * (1 - q[I] / doi[I]) ** .75)
+            t0, doi, s0, w, P, V = H; q = (f - 1) / 24 - t0; I = np.nonzero((q >= 0) & (q < doi))[0]; J = np.minimum(len(P) - 1, (q[I] * 96).astype(int)); return D.vet(P[J, I], V[J, I], w[I], .045, s0[I] * (1 - q[I] / doi[I]) ** .75)
         D.hat(k, 'hat_tia_lua', khung, vl)
-    q = bpy.data.lights.new('KX-001_anh_han', 'POINT'); q.color = (.72, .84, 1); q.shadow_soft_size = .012; o = bpy.data.objects.new(q.name, q); D.cl.objects.link(o); o.location = (.045, .040, .075); no = np.random.default_rng(5).random(400); nh = lambda f: .72 + .28 * math.sin(f / 24 * math.tau * 1.3) * math.sin(f / 24 * math.tau * .37 + 1) + .05 * (no[f] - .5); D.dong(q, 'energy', lambda f: 62 * max(.35, nh(f))); D.dong(o, 'location', lambda f: .045 + .05 * math.sin((f - 1) / 24 * .7), 0, 3)
-    hq = D.tron('ho_quang_vl', (.8, .9, 1), .5, 0, 220); hq.cycles.emission_sampling = 'NONE'; L = Luoi().ell((0, 0, 0), (.016, .016, .016), u=12, v=8); h = D.them('ho_quang', L, hq); h.location = (.045, .060, .052); D.dong(h, 'location', lambda f: .045 + .05 * math.sin((f - 1) / 24 * .7), 0, 3); D.cs.objects.unlink(h); D.cf['a'].objects.link(h); D.gia(D.sc.view_settings, 'exposure', .3, .3) if False else None
+    q = bpy.data.lights.new('KX-001_anh_han', 'POINT'); q.color = (.72, .84, 1); q.shadow_soft_size = .012; o = bpy.data.objects.new(q.name, q); D.cl.objects.link(o); o.location = (.045, .040, .075); no = np.random.default_rng(5).random(400); nh = lambda f: .72 + .28 * math.sin(f / 24 * math.tau * 1.3) * math.sin(f / 24 * math.tau * .37 + 1) + .05 * (no[f] - .5); D.dong(q, 'energy', lambda f: 30 * max(.35, nh(f))); D.dong(o, 'location', lambda f: .045 + .05 * math.sin((f - 1) / 24 * .7), 0, 3)
+    hq = D.tron('ho_quang_vl', (.8, .9, 1), .5, 0, 90); hq.cycles.emission_sampling = 'NONE'; L = Luoi().ell((0, 0, 0), (.016, .016, .016), u=12, v=8); h = D.them('ho_quang', L, hq); h.location = (.045, .060, .052); D.dong(h, 'location', lambda f: .045 + .05 * math.sin((f - 1) / 24 * .7), 0, 3); D.cs.objects.unlink(h); D.cf['a'].objects.link(h); D.gia(D.sc.view_settings, 'exposure', .3, .3) if False else None
     p = bpy.data.lights.new('KX-001_anh_tia_lua', 'POINT'); p.color = (1, .50, .16); p.shadow_soft_size = .25; o = bpy.data.objects.new(p.name, p); D.cl.objects.link(o); o.location = (.05, -.35, .22); D.gia(p, 'energy', 9, 4)
-    D.den('den_mat', 'AREA', (-2.4, -2.2, 2.8), 26, (.45, .62, 1), 1.6, (0, 0, .2)); D.den('den_ven', 'AREA', (1.8, 2.6, 2.0), 45, (1, .62, .32), 1.0, (0, 0, .3)); D.choi = (1.0, 7, -.55)
+    D.den('den_mat', 'AREA', (-2.4, -2.2, 2.8), 26, (.45, .62, 1), 1.6, (0, 0, .2)); D.den('den_ven', 'AREA', (1.8, 2.6, 2.0), 45, (1, .62, .32), 1.0, (0, 0, .3)); D.choi = (1.2, 6, -.72)
     return dict(goc=((1.15, -1.75, .62), (.04, -.02, .22), 42), phoi=.35, spp=5, spn=4, anh=(52, 70), note='Biến thể a bắn mạnh, b hàn nhẹ. Ánh hàn dao động chậm dưới 3 lần mỗi giây')
 
 def k002(D):  # khói xả diesel: ống xả đứng của Trâu Sắt, khói đen loãng dần; a nổ tại chỗ, b tăng tốc
@@ -39,7 +39,7 @@ def k002(D):  # khói xả diesel: ống xả đứng của Trâu Sắt, khói �
 
 def goc_xuong(D, w=1100, bui=.0):
     """Góc xưởng tối: tường gạch, cửa sổ chia ô, bàn thợ, nắng chiếu xiên qua ô cửa; trả về đèn nắng và hướng nắng."""
-    tuong = D.vl('030', .5, .4); go = D.vl('034', .5, .5, 0, 1.2); thep = D.vl('002', .5, .5, .4); toi = D.vl('028', .5, .4) if False else D.vl('001', .6, .5, .5); San = D.vl('031', .6, .5, .4); y = 1.9
+    tuong = D.vl('030', .5, .4); go = D.vl('034', .5, .5, 0, 1.2); thep = D.vl('002', .5, .5, .4); toi = D.vl('028', .5, .4); San = D.vl('031', .6, .5, .4); y = 1.9
     D.xa(D.them('san_xuong', Luoi().grid(2, 2, lambda u, v: Vector((-8 + 18 * u, -7 + 8.9 * v, 0))), San)); L = Luoi()
     for c, d in (((-4.45, y + .1, 2.1), (7.1, .2, 4.2)), ((5.45, y + .1, 2.1), (9.1, .2, 4.2)), ((0, y + .1, .62), (1.8, .2, 1.24)), ((0, y + .1, 3.37), (1.8, .2, 1.66))): L.box(c, d, 0, 1)
     L.box((-3.4, -1.0, 1.6), (.2, 6, 3.2), 0, 1); D.them('tuong_gach', L, tuong); L = Luoi().box((0, y - .02, 1.23), (1.96, .34, .05), .008, 2); [L.box((x, y + .06, 1.89), (.045, .06, 1.30), .006, 1) for x in (-.90, -.45, 0, .45, .90)]; [L.box((0, y + .06, z), (1.84, .055, .045), .006, 1) for z in (1.27, 1.68, 2.10, 2.52)]; D.them('khung_cua_so', L, go)

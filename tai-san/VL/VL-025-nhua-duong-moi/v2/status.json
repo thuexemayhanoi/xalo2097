@@ -1,0 +1,93 @@
+{
+  "ma": "VL-025",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-025_mau_sach",
+    "VL-025_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.6,
+    "Do_xuoc": 0.4,
+    "Do_gi": 0.3,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 20.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 44.93,
+    "kiem-lap.png": 15.7,
+    "can-canh.png": 26.42
+  },
+  "tong_giay": 87.47,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 821.9,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Do_xuoc vô hiệu mà status.json không ghi. Bản bẩn đặt 0,4 nhưng không có tác dụng. Cần nối hoặc ghi rõ.",
+    "Đá dăm là các chấm trắng nhỏ, tròn, rải thưa như hạt xốp. Nhựa đường thật có đá góc cạnh, xếp dày, phủ nhựa đen.",
+    "Trên mảng đường mẫu không thấy đá, chỉ có vân nhăn hơi dọc như da dập.",
+    "Mặt rộng 20 m rất tối, vệt dọc dày và mảnh, mảng bụi cỡ gần đều.",
+    "status.json không ghi các lỗi trên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 5 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
+    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 110 nút và mọi dây.",
+    "Dò dây từ đầu vào tới đầu ra: chỉ Do_ban, Ti_le, Hat_giong có nối. Do_xuoc và Do_gi không có dây; status.json chỉ ghi Do_gi. Có 27 nút thừa không tới đầu ra.",
+    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
+    "Mặt rộng 20 m: tự tương quan cao nhất 0,19 ngoài bán kính 50 px, nhìn không thấy lặp.",
+    "Yêu cầu riêng của mã là không lộ vết lặp ở 20 m: đạt. Mối nối mẻ trải cách 3,6 m, đúng cỡ làn đường.",
+    "Phóng to mảng đường có cọc tiêu và ảnh mặt rộng: đường đen mới, có mối nối, bụi nâu thành mảng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "10"
+}

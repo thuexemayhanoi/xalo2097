@@ -1,0 +1,74 @@
+{
+  "ma": "DAOCU-050",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
+  "tam_giac": 11411,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.464,
+    0.1615,
+    0.29
+  ],
+  "kich_thuoc_v2_m": [
+    0.462,
+    0.2563,
+    0.29
+  ],
+  "object_v1_giu_ten": 15,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 5,
+  "vat_lieu": [
+    "DAOCU-050_VL-004",
+    "DAOCU-050_VL-007",
+    "DAOCU-050_VL-008",
+    "DAOCU-050_VL-009",
+    "DAOCU-050_VL-019",
+    "DAOCU-050_VL-059",
+    "DAOCU-050_son_den"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 20.28,
+    "goc-2.png": 5.04,
+    "can-canh.png": 27.44
+  },
+  "ram_dinh_mib": 765.0,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Mất nhãn \"LÕI 09\": chữ có dựng nhưng nằm sau mặt màn nên không hiện. Món chỉ còn là màn hình viễn tưởng chung chung. Đưa chữ ra trước mặt màn khoảng 1 mm. Hồ sơ chưa ghi lỗi này.",
+    "Bảy cột dữ liệu cháy trắng, thành các ô vuông trắng rời. Nên giảm độ sáng để còn màu xanh, cam.",
+    "Hai lớp hình chồng nhau: ô mờ, đường kẻ và biểu đồ của ảnh nền nằm sau các cột mà không thẳng hàng. Vòng đo ở góc phải dưới bị cắt.",
+    "Món này cần V3 nên màn hình phải gọn và đọc được."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 139,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 11.411 tam giác, 0,462×0,276×0,290 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Dò che khuất: lưới chữ \"LÕI 09\" nằm ở y = -0,0616 m, mặt màn ở y = -0,0620 m. Chữ bị màn che 100%, chìm 0,4 mm.",
+    "Đối chiếu V1: chữ \"LÕI 09\" hiện rõ trên màn. Ở cả ba ảnh V2 không thấy chữ.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "11"
+}

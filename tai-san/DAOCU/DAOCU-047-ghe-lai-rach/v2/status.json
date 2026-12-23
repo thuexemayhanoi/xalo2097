@@ -1,22 +1,74 @@
 {
   "ma": "DAOCU-047",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "khung_den": "019",
-    "son_kem": "004"
-  },
-  "tam_giac": 432,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 18820,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.51,
+    0.614,
+    0.7658
   ],
-  "giay_render": 37.55,
-  "bo_nho_dinh_mib": 487.6,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.5468,
+    0.6304,
+    0.7712
+  ],
+  "object_v1_giu_ten": 4,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 6,
+  "vat_lieu": [
+    "DAOCU-047_VL-001",
+    "DAOCU-047_VL-019",
+    "DAOCU-047_VL-051",
+    "DAOCU-047_VL-051.001",
+    "DAOCU-047_bang_keo",
+    "DAOCU-047_mut",
+    "DAOCU-047_son_xam"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 14.25,
+    "goc-2.png": 4.26,
+    "can-canh.png": 38.48
+  },
+  "ram_dinh_mib": 765.7,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Góc trên lưng ghế có một lỗ đen nhỏ, thấy ở cả preview và goc-2. Nên khép mép giữa hai nửa vỏ.",
+    "Mép vết rách có mấy ô vuông đen, thấy rõ ở can-canh. Nên thay bằng mép da cuộn hoặc lấp mút phía dưới.",
+    "Băng dính phẳng, trắng đều, chưa có bẩn.",
+    "Đệm không lún, đúng như hồ sơ đã ghi."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 13,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 18.820 tam giác, 0,547×0,630×0,771 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Phóng to đỉnh lưng, vết rách, băng dính. Dựng 1 ảnh thử 480×270, 8 mẫu: lỗ đen ở góc đỉnh lưng vẫn còn.",
+    "Đo lưới lưng ghế: 456 cạnh hở, trong đó 142 cạnh ở mép trên.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "11"
 }

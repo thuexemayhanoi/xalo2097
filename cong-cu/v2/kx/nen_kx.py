@@ -15,10 +15,11 @@ from nen_canh import Canh
 class Kx(Canh):
     def __init__(s, ma, cache=None):
         Canh.__init__(s, ma); sc = s.sc; s.ck = s.d / 'v2' / 'cache'; s.cs = s.cb; s.cs.name = f'{ma}_nen_boi_canh'; s.col = s.cs; s.cf = {}; s.hat_ = []; s.dem_ = {}
-        for k in 'ab': c = bpy.data.collections.new(f'{ma}_hieu_ung_{k}'); sc.collection.children.link(c); s.cf[k] = c
+        s.bt = 'abc' if ma in ('KX-009', 'KX-014', 'KX-027') else 'ab'
+        for k in s.bt: c = bpy.data.collections.new(f'{ma}_hieu_ung_{k}'); sc.collection.children.link(c); s.cf[k] = c
         s.cx = bpy.data.collections.new(f'{ma}_nen_xa'); sc.collection.children.link(s.cx)
         for o in s.v1 + s.aux: o.hide_render = True; o.hide_viewport = True; s.done.add(o.name)
-        g = bpy.data.objects.new(f'{ma}_goc', None); s.cf['a'].objects.link(g); g.empty_display_size = .3; s.goc = g; sc['bien_the'] = 1; sc.id_properties_ui('bien_the').update(min=1, max=2, description='1 biến thể a, 2 biến thể b'); sc.render.fps = 24; sc.frame_start, sc.frame_end = 1, 120
+        g = bpy.data.objects.new(f'{ma}_goc', None); s.cf['a'].objects.link(g); g.empty_display_size = .3; s.goc = g; sc['bien_the'] = 1; sc.id_properties_ui('bien_the').update(min=1, max=len(s.bt), description='1, 2, 3 ứng với biến thể a, b, c'); sc.render.fps = 24; sc.frame_start, sc.frame_end = 1, 120
         for m in list(bpy.data.objects):
             if m.animation_data and m.name.startswith(ma): pass
     def xa(s, o):
@@ -28,10 +29,10 @@ class Kx(Canh):
     # ---- biến thể
     def chon(s, o, k):
         if k not in s.cf: return
-        d = o.driver_add('hide_render').driver; v = d.variables.new(); v.name = 'b'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = '["bien_the"]'; d.expression = f'b != {1 if k == "a" else 2}'
-    def gia(s, idb, path, a, b, i=-1):
-        """Một thông số có hai giá trị theo biến thể."""
-        d = (idb.driver_add(path, i) if i >= 0 else idb.driver_add(path)).driver; v = d.variables.new(); v.name = 'b'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = '["bien_the"]'; d.expression = f'{a:.5g} if b < 1.5 else {b:.5g}'
+        d = o.driver_add('hide_render').driver; v = d.variables.new(); v.name = 'b'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = '["bien_the"]'; d.expression = f'b != {s.bt.index(k) + 1}'
+    def gia(s, idb, path, a, b, i=-1, c=None):
+        """Một thông số có giá trị riêng theo biến thể."""
+        d = (idb.driver_add(path, i) if i >= 0 else idb.driver_add(path)).driver; v = d.variables.new(); v.name = 'b'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = '["bien_the"]'; d.expression = f'{a:.5g} if b < 1.5 else {b:.5g}' if c is None else f'{a:.5g} if b < 1.5 else ({b:.5g} if b < 2.5 else {c:.5g})'
     def vao(s, o, k, che=True):
         s.cf[k if k in s.cf else 'a'].objects.link(o); o.parent = s.goc; s.chon(o, k); s.new.append(o); return o
     # ---- khói, lửa từ mô phỏng
@@ -113,21 +114,42 @@ class Kx(Canh):
                 q, _, n = path.rpartition('.'); setattr(dulieu.path_resolve(q) if q else dulieu, n, g)
             dulieu.keyframe_insert(path, index=i, frame=f)
     # ---- hai lớp render và ghép
+    def nhe(s):
+        """Tia phụ và lớp khoét chỉ thấy bản màu trung bình của vật liệu bối cảnh; tia nhìn thẳng ở lớp Nen mới tính đủ chi tiết."""
+        kho, O = set(), list(s.cs.all_objects) + list(s.cx.all_objects)
+        while O:
+            o = O.pop(); c = getattr(o, 'instance_collection', None)
+            if c and c.name not in kho: kho.add(c.name); O += list(c.all_objects)
+            if o.type in ('MESH', 'CURVE'): s.vl_nen_ |= {x.material for x in o.material_slots if x.material}
+        M = []
+        for m in sorted(s.vl_nen_, key=lambda m: m.name):
+            if m.library or not m.use_nodes or 'nhe_toa_do' in m.node_tree.nodes: continue
+            nt = m.node_tree; o = next((n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL' and n.is_active_output), None); kieu = {n.type for n in nt.nodes}; con = [n.node_tree for n in nt.nodes if n.type == 'GROUP' and n.node_tree]; kieu |= {n.type for g in con for n in g.nodes}
+            if o and o.inputs['Surface'].links and not o.inputs['Volume'].links and not kieu & {'BSDF_TRANSPARENT', 'BSDF_GLASS', 'BSDF_REFRACTION', 'HOLDOUT'} and kieu & {'TEX_NOISE', 'TEX_VORONOI', 'GROUP'}: M.append((m, o))
+        if not M: return
+        sc = bpy.data.scenes.new('do_mau'); me = bpy.data.meshes.new('o_mau'); me.from_pydata([(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)], [], [(0, 1, 2, 3)]); w = bpy.data.worlds.new('trang'); w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (1, 1, 1, 1); sc.world = w; n = len(M); O = []
+        for i, (m, _) in enumerate(M): d = me.copy(); d.materials.append(m); q = bpy.data.objects.new('o_mau', d); q.location = (i, 0, 0); sc.collection.objects.link(q); O.append(q)
+        cd = bpy.data.cameras.new('do_mau'); cd.type = 'ORTHO'; cd.ortho_scale = n; cam = bpy.data.objects.new('do_mau', cd); cam.location = (n / 2, .5, 3); sc.collection.objects.link(cam); sc.camera = cam; r = sc.render; r.engine = 'CYCLES'; sc.cycles.samples = 2; sc.cycles.use_denoising = False; sc.cycles.max_bounces = 1; r.resolution_x, r.resolution_y = 16 * n, 16; r.resolution_percentage = 100; sc.view_settings.view_transform = 'Raw'; r.image_settings.file_format = 'OPEN_EXR'; t = Path(tempfile.mkdtemp()) / 'mau.exr'; r.filepath = str(t); bpy.ops.render.render(write_still=True, scene=sc.name); im = bpy.data.images.load(str(t)); px = np.empty(16 * n * 16 * im.channels, np.float32); im.pixels.foreach_get(px); px = px.reshape(16, n, 16, im.channels).mean((0, 2)); bpy.data.images.remove(im); shutil.rmtree(t.parent)
+        for q in O + [cam]: bpy.data.objects.remove(q)
+        bpy.data.scenes.remove(sc); bpy.data.worlds.remove(w)
+        for (m, o), c in zip(M, px):
+            nt = m.node_tree; N, K = nt.nodes, nt.links; cu = o.inputs['Surface'].links[0].from_socket; b = N.new('ShaderNodeBsdfDiffuse'); b.name = 'nhe_mau'; b.inputs[0].default_value = (*[float(min(.9, max(0, x))) for x in c[:3]], 1); lp = N.new('ShaderNodeLightPath'); lp.name = 'nhe_toa_do'; at = N.new('ShaderNodeAttribute'); at.attribute_type = 'VIEW_LAYER'; at.attribute_name = 'day_du'; f = N.new('ShaderNodeMath'); f.operation = 'MULTIPLY'; K.new(lp.outputs['Is Camera Ray'], f.inputs[0]); K.new(at.outputs['Fac'], f.inputs[1]); x = N.new('ShaderNodeMixShader'); K.new(f.outputs[0], x.inputs[0]); K.new(b.outputs[0], x.inputs[1]); K.new(cu, x.inputs[2]); K.new(x.outputs[0], o.inputs['Surface'])
     def lop(s, spp, spn):
+        s.vl_nen_ = set(); s.nhe()
         sc = s.sc; sc.view_layers[0].name = 'Nen'; a = sc.view_layers['Nen']; b = sc.view_layers.new('HieuUng'); a.samples, b.samples = spn, spp; nen_ = {s.cs.name}
         for vl in (a, b):
             for lc in vl.layer_collection.children:
                 n = lc.name
-                if n in (s.cf['a'].name, s.cf['b'].name): lc.indirect_only = vl is a
+                if n in [c.name for c in s.cf.values()]: lc.indirect_only = vl is a
                 elif n == s.cs.name: lc.holdout = vl is b
                 elif n == s.cx.name: lc.exclude = vl is b and not s.san_khoet
-            vl.use_pass_combined = True; vl.cycles.denoising_store_passes = False
+            vl['day_du'] = 1.0 if vl is a else 0.0; vl.use_pass_combined = True; vl.cycles.denoising_store_passes = False
         sc.use_nodes = True; nt = sc.node_tree; N, K = nt.nodes, nt.links; N.clear(); r1 = N.new('CompositorNodeRLayers'); r1.layer = 'Nen'; r1.name = 'lop_nen'; r2 = N.new('CompositorNodeRLayers'); r2.layer = 'HieuUng'; r2.name = 'lop_hieu_ung'; ov = N.new('CompositorNodeAlphaOver'); K.new(r1.outputs[0], ov.inputs[1]); ra = ov.outputs[0]
         dn = N.new('CompositorNodeDenoise'); dn.name = 'khu_nhieu_alpha'; dn.prefilter = 'NONE'; dn.use_hdr = False; K.new(r2.outputs['Alpha'], dn.inputs['Image']); bw = N.new('CompositorNodeRGBToBW'); K.new(dn.outputs[0], bw.inputs[0]); sa = N.new('CompositorNodeSetAlpha'); sa.mode = 'REPLACE_ALPHA'; K.new(r2.outputs[0], sa.inputs[0]); K.new(bw.outputs[0], sa.inputs[1]); K.new(sa.outputs[0], ov.inputs[2])  # kênh alpha của khói cũng khử nhiễu
         if s.choi: g = N.new('CompositorNodeGlare'); g.glare_type = 'FOG_GLOW'; g.quality = 'MEDIUM'; g.threshold = s.choi[0]; g.size = s.choi[1]; g.mix = s.choi[2]; g.name = 'quang_sang'; K.new(ra, g.inputs[0]); ra = g.outputs[0]
         c = N.new('CompositorNodeComposite'); K.new(ra, c.inputs[0]); fo = N.new('CompositorNodeOutputFile'); fo.name = 'xuat_alpha'; fo.format.file_format = 'PNG'; fo.format.color_mode = 'RGBA'; fo.format.color_depth = '8'; fo.file_slots[0].path = 'fx-'; K.new(sa.outputs[0], fo.inputs[0]); s.fo = fo; [setattr(n, 'location', (i * 260, 0)) for i, n in enumerate(N)]
     choi = None; san_khoet = False  # san_khoet: hiệu ứng chui xuống dưới sàn nên sàn phải khoét
-    def xong(s, fast=False, goc=None, note=None, nguon='', phoi=0.0, spp=10, spn=4, anh=(48, 90), canh2=None, buoc_b=2, vsteps=192, nay=0, co=(480, 270), buoc_tich=2.5):
+    def xong(s, fast=False, goc=None, note=None, nguon='', phoi=0.0, spp=10, spn=4, anh=(48, 90), canh2=None, buoc_a=2, buoc_b=2, vsteps=192, nay=0, co=(480, 270), buoc_tich=2.5):
         """goc = (vị trí, điểm nhìn, tiêu cự); anh = hai khung làm ảnh tĩnh."""
         out = s.d / 'v2'; out.mkdir(exist_ok=True); sc = s.sc; q = s.may(1, *goc); s.lop(spp, spn); cy = sc.cycles; sc.render.engine = 'CYCLES'; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .08; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 2; cy.transparent_max_bounces = 24; cy.volume_bounces = nay; cy.volume_max_steps = vsteps; cy.volume_step_rate = buoc_tich; cy.sample_clamp_indirect = 3; cy.caustics_reflective = cy.caustics_refractive = False; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = phoi; sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = True; sc.unit_settings.system = 'METRIC'; sc.camera = q; tm = []; tam = Path(tempfile.mkdtemp(prefix=s.ma)); s.fo.base_path = str(tam)
         def chup(f, ra, bt, w, h, n=None):
@@ -138,13 +160,13 @@ class Kx(Canh):
             for i, (f, bt) in enumerate(eval(os.environ.get('XEM_KX', '((30,1),(75,1),(115,1),(75,2))'))): a = chup(f, X / f'{s.ma}-{i + 1}.png', bt, *co); shutil.copy(a, X / f'{s.ma}-{i + 1}-alpha.png')
             print('V2_XEM', s.ma, tm, 'cache KB', {k: round(v / 1024) for k, v in s.dem_.items()}, 'RAM', round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), flush=True); shutil.rmtree(tam); return
         N = sc.frame_end
-        for k, bt, b in (('a', 1, 1), ('b', 2, buoc_b)):
+        for k, bt, b in [('a', 1, buoc_a), ('b', 2, buoc_b), ('c', 3, buoc_b)][:len(s.bt)]:
             p = tam / k; p.mkdir(); al = tam / f'{k}-alpha'; al.mkdir()
             for i, f in enumerate(range(1, N + 1, b)): shutil.move(chup(f, p / f'{i + 1:04d}.png', bt, *co), al / f'{i + 1:04d}.png')
             fr = str(24 // b); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', fr, '-i', str(p / '%04d.png'), '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out / f'clip-{k}.mp4')], check=True)
             if k == 'a':
                 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', fr, '-i', str(al / '%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-crf', '24', '-b:v', '0', '-threads', '2', str(out / 'lop-alpha.webm')], check=True)
-        chup(anh[0], out / 'preview.png', 1, 960, 540, spp * 2); shutil.move(tam / f'fx-{anh[0]:04d}.png', out / 'fx-alpha.png'); chup(anh[1], out / 'bien-the-b.png', 2, 960, 540, spp * 2); s.fo.mute = True; sc.render.use_compositing = True
+        chup(anh[0], out / 'preview.png', 1, 960, 540, spp * 2); shutil.move(tam / f'fx-{anh[0]:04d}.png', out / 'fx-alpha.png'); [chup(anh[1], out / f'bien-the-{k}.png', i + 2, 960, 540, spp * 2) for i, k in enumerate(s.bt[1:])]; s.fo.mute = True; sc.render.use_compositing = True
         sc['bien_the'] = 1; sc.update_tag(); sc.frame_set(anh[0]); sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.filepath = '//khung-'; s.fo.base_path = '//lop-alpha/'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True); ram = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1); shutil.rmtree(tam)
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac_boi_canh=s.tri(), lop=dict(Nen='bối cảnh nhận ánh sáng và bóng của hiệu ứng', HieuUng='chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA'), bien_the=dict(chon='Scene["bien_the"]: 1 là a, 2 là b'), bo_nho_dem={k: f'{round(v / 1048576, 2)} MB' for k, v in s.dem_.items()}, goc_dat=f'{s.ma}_goc (kéo để đặt hiệu ứng vào cảnh khác)', khung=f'1–{N} ở 24 khung/giây', tep=['preview.png', 'bien-the-b.png', 'fx-alpha.png', 'clip-a.mp4', 'clip-b.mp4', 'lop-alpha.webm', f'{s.ma}.blend'] + (['cache/'] if s.dem_ else []), object_v1='giữ nguyên tên trong file, ẩn khi render', dao_cu_con_o_v1=s.thieu, nguon=nguon or 'Tự mô phỏng và dựng bằng mã trong dự án', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy', seed=int(s.ma[-3:]), giay_moi_khung=round(sum(tm) / len(tm), 2), tong_giay_render=round(sum(tm)), ram_dinh_mib=ram, loi_con_lai=[], cap_nhat=time.strftime('%Y-%m-%d'))
         if note: j['ghi_chu'] = note

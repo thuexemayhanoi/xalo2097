@@ -1,8 +1,8 @@
 {
   "ma": "VL-016",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,40 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 129.53,
-    "kiem-lap.png": 60.01,
-    "can-canh.png": 116.75
+    "preview.png": 112.28,
+    "kiem-lap.png": 46.6,
+    "can-canh.png": 82.85
   },
-  "tong_giay": 306.67,
-  "ram_dinh_mib": 955.2,
+  "tong_giay": 242.25,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 809.3,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Không có xước. Do_xuoc hiện trong bảng thông số và status.json (bản bẩn đặt 0,5) nhưng không nối vào đâu. Chuẩn V2 yêu cầu có xước. Nhận ra: đổi Do_xuoc từ 0 sang 1, ảnh y nguyên.",
-    "Bản bẩn trên tấm phẳng phủ cát 100%, không còn chút thép nào. Preview trông như ván ép hoặc bìa, can-canh như bảng bần ghim đinh, kiem-lap như vải nỉ nâu có sợi ngang.",
-    "Vì cát che kín nên Do_gi vô hiệu trên mặt ngửa bản bẩn, chưa đạt ý \"chỉnh được độ gỉ\". Không ảnh giao nào cho thấy rõ gỉ.",
-    "Phần thép hở là vệt dọc nhòe, giống ảnh bị rung, thiếu vết cát mài và xước.",
-    "Vùng chuyển từ cát sang thép trên tấm đứng nhăn như sơn rộp.",
-    "status.json để loi_con_lai trống, không ghi Do_xuoc vô hiệu. Thư mục v2/ chưa có VL-016.py để dựng lại."
+    "Thép hở bản sạch còn sọc dọc nhòe, thấy trên cầu và hộp sạch, giống ảnh bị rung.",
+    "Ảnh cận: hạt cát ở vùng chuyển tiếp dài và cong như con giòi, vài hạt tròn đen trắng rải rời như bi.",
+    "Mặt rộng 6 m: các mảng thép hở cỡ gần đều nhau.",
+    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 16,
+    "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
+    "vat_lieu_chi_tiet": 17,
     "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 8
+    "ky_thuat": 14,
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to tấm bu lông và cặp cầu, tấm phẳng.",
-    "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 4804 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (158 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
-    "Đọc nhóm nút trong .blend: đầu vào Do_xuoc có 0 dây nối. Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 0,0% điểm ảnh.",
-    "Do_gi có nối, nhưng 0 lên 1 trên tấm phẳng bản bẩn đổi 0,0% điểm ảnh vì cát che kín. Do_ban, Ti_le, Hat_giong có tác dụng rõ.",
-    "Có thêm một ảnh thử hộp bản sạch: cát dày, mép vón, viền cát trên cạnh hộp trông thật.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,07, không thấy lặp.",
-    "Chưa kiểm được: Do_gi trên phần thép hở (đã dừng dựng để nhường máy). Chưa kiểm được: gắn lên xe hay cảnh thật."
+    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 5 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
+    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 222 nút và mọi dây.",
+    "Dò dây từ đầu vào tới đầu ra: cả Do_ban, Do_xuoc, Do_gi, Ti_le, Hat_giong đều nối. Chỉ dò dây, không dựng ảnh từng mức.",
+    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,1 ngoài bán kính 50 px, nhìn không thấy lặp.",
+    "Đối chiếu lỗi cũ: Do_xuoc đã nối, thấy xước mảnh trên thép hở; tấm phẳng bẩn đã hở thép; gỉ hiện rõ ở tấm đứng và mặt rộng; đã có VL-016.py để dựng lại; vùng chuyển cát sang thép hết nhăn như sơn rộp.",
+    "Phóng to tấm bu lông: cát đọng trên gờ ngang, quanh bu lông và chân tấm, gỉ loang có mảng."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "3"
+  "lan_kiem": 2,
+  "lo_v2": "10"
 }

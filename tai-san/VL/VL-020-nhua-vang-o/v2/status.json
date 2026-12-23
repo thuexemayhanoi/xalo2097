@@ -1,0 +1,91 @@
+{
+  "ma": "VL-020",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-020_mau_sach",
+    "VL-020_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.15,
+    "Do_gi": 0.15,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.5,
+    "Do_xuoc": 0.45,
+    "Do_gi": 0.75,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 46.21,
+    "kiem-lap.png": 20.17,
+    "can-canh.png": 40.79
+  },
+  "tong_giay": 107.54,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 825.2,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Bản bẩn phủ kín mạng nứt nâu sẫm, ô khoảng 8 đến 10 cm. Cầu bẩn và tấm phẳng bẩn giống gốm rạn men hoặc đất nung, không giống nhựa. Thấy ngay trong preview.",
+    "Ảnh cận: vết nứt uốn lượn như sông trên bản đồ, nhiều đoạn viền kép nhòe. Nhựa già thường nứt mảnh, ngắn, gần thẳng, tỏa từ lỗ vít.",
+    "Màu bản bẩn ngả cam nâu như caramen, quá tay so với nhựa ố vàng.",
+    "Vết ố nâu trên tấm đứng thành vòng ngoằn ngoèo, nhìn xa giống đá cẩm thạch vàng.",
+    "Theo script v020, vết nứt tăng cùng độ ố (Do_gi) và Do_xuoc, nên nhựa ố đậm luôn kèm nứt, không tách riêng được.",
+    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 5 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
+    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 155 nút và mọi dây.",
+    "Dò dây từ đầu vào tới đầu ra: cả Do_ban, Do_xuoc, Do_gi, Ti_le, Hat_giong đều nối. Chỉ dò dây, không dựng ảnh từng mức.",
+    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,19 ngoài bán kính 50 px, nhìn không thấy lặp.",
+    "Tấm phẳng sạch RGB 206, 190, 167; tấm bẩn RGB 182, 148, 104, bão hòa 0,43. Phóng to tấm bu lông trong preview."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "10"
+}

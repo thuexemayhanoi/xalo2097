@@ -2,7 +2,7 @@
   "ma": "VL-014",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,40 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 69.24,
-    "kiem-lap.png": 31.65,
-    "can-canh.png": 57.96
+    "preview.png": 53.69,
+    "kiem-lap.png": 30.76,
+    "can-canh.png": 50.83
   },
-  "tong_giay": 159.27,
-  "ram_dinh_mib": 972.7,
+  "tong_giay": 135.78,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 817.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vết rộp là các chấm tròn bóng rời nhau, trông như giọt nước đọng. Thấy ngay trên cầu và tấm bẩn trong preview, rõ hơn ở ảnh cận.",
-    "Màu tím và xanh lam quá đậm, phủ cả tấm. Bản sạch và tấm đứng giống sơn đổi màu hoặc titan mạ hơn thép cháy xém.",
-    "Muội xám nâu, mờ, ranh giới mềm, trên cầu bẩn giống bùn khô phủ lên sơn xanh. Chưa có cảm giác than đen.",
-    "Mặt rộng 6 m thành mảng loang nhiều màu như bản đồ nhiệt.",
-    "Mặt phẳng đi qua gốc vật thể có nếp gãy thẳng ở đúng tâm, do các lớp nhiễu cùng trùng tại gốc. Nhận ra: phóng to giữa tấm phẳng. Hat_giong khác 0 thì tránh được.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Mảng bong là các đa giác góc cạnh, cỡ gần bằng nhau, có viền sáng mảnh chạy kín quanh. Trông như đá dăm hoặc mảnh kính vẽ viền, không giống vảy thép bong. Thấy ngay trên cầu bẩn, tấm đứng và hai bi cuối dải quét.",
+    "Ảnh cận: viền sáng nhòe, chạy đều quanh mảnh, có mảnh chỉ còn viền rỗng.",
+    "Bản sạch vàng nâu óng cả mặt, dễ nhầm đồng thau hoặc đồng cũ. Sắc thép xám chỉ còn ở một vệt trên tấm phẳng.",
+    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 16,
     "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
-    "ky_thuat": 13,
+    "ky_thuat": 14,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 9 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 36.736 tam giác cả bảng mẫu.",
-    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,995 với preview đã giao.",
-    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_gi 25,3; Do_ban 8,8; Do_xuoc 3,1. Dải Do_gi đi từ vàng rơm, tím, xanh tới muội kín.",
-    "Thứ tự màu nhiệt đúng: vàng rơm, nâu, tím, xanh, xám, muội.",
-    "Đo màu preview: tấm đứng bão hòa trung bình 0,55, hộp sạch 0,63, 10% điểm trên 0,77 đến 0,82. Muội trên cầu bẩn RGB 47, 45, 43.",
-    "Nhóm nút trong file trùng script hiện tại (179 nút).",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,06 ngoài bán kính 60 px, không thấy lặp."
+    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 5 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
+    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 216 nút và mọi dây.",
+    "Dò dây từ đầu vào tới đầu ra: cả Do_ban, Do_xuoc, Do_gi, Ti_le, Hat_giong đều nối. Chỉ dò dây, không dựng ảnh từng mức.",
+    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,03 ngoài bán kính 50 px, nhìn không thấy lặp.",
+    "Đối chiếu lỗi cũ: hết chấm rộp tròn như giọt nước; bão hòa tấm phẳng sạch nay 0,38 (lần trước tấm đứng 0,55, hộp sạch 0,63, khác vị trí đo); muội đã đen, RGB 49, 46, 45; mặt rộng hết giống bản đồ nhiệt; script đã dời gốc nhiễu khỏi tâm vật.",
+    "Phóng to tấm đứng và hai tấm phẳng trong preview."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "2"
+  "lan_kiem": 2,
+  "lo_v2": "10"
 }

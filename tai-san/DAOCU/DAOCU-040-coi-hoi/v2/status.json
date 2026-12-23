@@ -1,0 +1,72 @@
+{
+  "ma": "DAOCU-040",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 6766,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.16,
+    0.465,
+    0.207
+  ],
+  "kich_thuoc_v2_m": [
+    0.2055,
+    0.5128,
+    0.207
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 2,
+  "vat_lieu": [
+    "DAOCU-040_VL-001",
+    "DAOCU-040_VL-004",
+    "DAOCU-040_VL-009",
+    "DAOCU-040_VL-010",
+    "DAOCU-040_VL-017",
+    "DAOCU-040_son_den"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 44.81,
+    "goc-2.png": 7.75,
+    "can-canh.png": 32.49
+  },
+  "ram_dinh_mib": 761.5,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vòng kẹp trước rộng hơn thân loa khoảng 6 mm, nhìn xuyên qua khe được ở preview và can-canh. Nên thu bán kính trong còn khoảng 25,5 mm hoặc thêm đệm cao su. Hồ sơ chưa ghi lỗi này.",
+    "Hộp van chỉ dính vào loa bằng ống nhỏ, không có tai gá.",
+    "Dây hơi cắt cụt, đúng như hồ sơ đã ghi."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 6.766 tam giác, 0,205×0,513×0,207 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp: vòng kẹp trước bán kính trong 31,5 mm, thân loa chỗ đó 25,3 mm, hở khoảng 6 mm quanh vòng. Vòng sau hở khoảng 1,5 mm.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn ngang: ở cỡ trung cảnh loa vẫn trông có giá đỡ.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "11"
+}

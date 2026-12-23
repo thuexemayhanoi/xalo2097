@@ -10,7 +10,7 @@ class Khi:
     def __init__(s, n, dx, dt=1 / 24, buoc=2, seed=0, goc=(0, 0, 0)):
         s.n, s.dx, s.buoc, s.dt = tuple(n), dx, buoc, dt / buoc; s.u = [np.zeros(n, F) for _ in range(3)]; s.d = np.zeros(n, F); s.h = np.zeros(n, F); s.rng = np.random.default_rng(seed); s.t = 0.0; s.goc = np.array(goc, F)
         s.I = np.meshgrid(*[np.arange(k, dtype=F) for k in n], indexing='ij'); s.X = [s.I[i] * dx + dx / 2 + s.goc[i] for i in range(3)]  # tọa độ mét của tâm ô
-        E = [2 * np.cos(np.pi * np.arange(k) / k) - 2 for k in n]; s.eig = (E[0][:, None, None] + E[1][None, :, None] + E[2][None, None, :]).astype(F); s.eig[0, 0, 0] = 1; s.vat = None; s.mep = np.ones(n, F)
+        E = [2 * np.cos(np.pi * np.arange(k) / k) - 2 for k in n]; s.eig = (E[0][:, None, None] + E[1][None, :, None] + E[2][None, None, :]).astype(F); s.eig[0, 0, 0] = 1; s.vat = None; s.phun = None; s.mep = np.ones(n, F)
         for i, k in enumerate(n):
             w = np.minimum(np.arange(k), np.arange(k)[::-1]).astype(F); w = np.clip(w / (.07 * k), 0, 1)
             if i == 2: w[:k // 2] = 1
@@ -29,6 +29,7 @@ class Khi:
             for i in range(3): s.u[i] *= s.vat
         dv = np.zeros(s.n, F)
         for i in range(3): dv += s.u[i]; a = [slice(None)] * 3; b = [slice(None)] * 3; a[i] = slice(1, None); b[i] = slice(None, -1); dv[tuple(a)] -= s.u[i][tuple(b)]
+        if s.phun is not None: dv -= s.phun  # nguồn nở: khối khí phình ra khi nổ, m/s mỗi ô
         q = fft.dctn(dv, type=2, workers=2, overwrite_x=True) / s.eig; q[0, 0, 0] = 0; p = fft.idctn(q, type=2, workers=2, overwrite_x=True).astype(F)
         for i in range(3): a = [slice(None)] * 3; b = [slice(None)] * 3; a[i] = slice(None, -1); b[i] = slice(1, None); s.u[i][tuple(a)] -= p[tuple(b)] - p[tuple(a)]
     def xoay(s, k):
