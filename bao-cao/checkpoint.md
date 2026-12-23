@@ -247,3 +247,6 @@
 
 - Đợt 4/7 · V1 · lô 71: SFX-086, SFX-087, SFX-102, SFX-153, SFX-159, SFX-203, SFX-204, SFX-209, SFX-210 đã QA 40; 460/698 Đạt, 11 lỗi, 238 chưa Đạt.
 - Kế tiếp: NHAC-018, 019, 021, 022, 023, 024, 025, 030, 031, 041 đợt 4, sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 72: NHAC-018, NHAC-019, NHAC-021, NHAC-022, NHAC-023, NHAC-024, NHAC-025, NHAC-030, NHAC-031, NHAC-041 đã QA 40, bản nhạc tự tổng hợp không dùng bản thu; 470/698 Đạt, 11 lỗi, 228 chưa Đạt.
+- Kế tiếp: NHAC-042: bản lớn và bản dịu cho con non. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.

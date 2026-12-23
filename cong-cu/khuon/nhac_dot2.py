@@ -5,6 +5,17 @@ import numpy as np
 root=Path(__file__).resolve().parents[2]
 hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
 params={
+ 18:(24.0, 'pulse', 'F', 138, 0.25, [41, 48, 53, 46, 48, 55, 49, 46]),
+ 19:(24.0, 'tension_bed', 'E', 58, 0.2, [40, 52, 43, 38]),
+ 21:(26.0, 'granular', 'C', 71, 0.14, [60, 62, 67, 69, 72, 76]),
+ 22:(26.0, 'drone', 'G', 78, 0.13, [55, 58, 63, 57, 62, 53, 60, 56]),
+ 23:(22.0, 'folk_lament', 'A', 53, 0.0, [57, 60, 55, 62, 57, 52, 55]),
+ 24:(27.0, 'folk_lament', 'F', 63, 0.2, [53, 57, 60, 65, 69, 67, 65, 60]),
+ 25:(24.0, 'musicbox', 'G', 95, 0.17, [67, 71, 74, 76, 79, 78, 74, 72]),
+ 30:(28.0, 'drone', 'D', 48, 0.19, [50, 57, 62, 65, 69, 62]),
+ 31:(23.0, 'pulse', 'B', 155, 0.25, [47, 47, 54, 50, 57, 54, 59, 50]),
+ 41:(26.0, 'pulse', 'C', 100, 0.19, [36, 36, 43, 39, 36, 46, 41, 38]),
+
  4:(25.,'folk_lament','G',64,.15,[55,62,57,59,62,64,62,55]),
  6:(21.,'musicbox','C',126,.18,[72,76,79,74,77,84,79,76]),
  8:(27.,'pulse','D',105,.25,[50,57,55,59,57,62,64,62]),
@@ -81,6 +92,49 @@ def make(code,out):
    if k in (26,36) and i%6==0:add(at+.22,m+12,.84,gain*.70,'soft')
   if k==27:y*=np.interp(t,[0,10,17,d],[.74,1,.66,.24])
   if k==16:y*=np.interp(t,[0,5,8,14,d],[.28,.49,.72,1,.47])
+ if k in (18,19,21,22,23,24,25,30,31,41):
+  if k in (18,31,41):
+   for i in range(round((d-.8)*bpm/60)):
+    at=.4+i*60/bpm;n0=notes[i%len(notes)]
+    add(at,n0,.35 if k!=41 else .67,.22 if i%4==0 else .125,'drive')
+    if k==18 and i%2:add(at+.17,n0+19,.17,.087,'tick')
+    if k==31 and i%3==0:add(at+.16,n0+12,.24,.127,'drive')
+    if k==41:
+     add(at+.08,29+(i%2),.32,.17 if i%4==0 else .078,'drive')
+     if i%8 in (2,6):add(at+.17,n0-5,1.05,.106,'soft')
+   if k==31:y*=np.interp(t,[0,5,10,16,20,d],[.39,.56,.70,.95,1,.05])
+  elif k==19:
+   for i,a in enumerate((1.7,6.4,13.9,19.7)):add(a,notes[i],3.38,.155,'soft')
+  elif k==21:
+   for i,n0 in enumerate(notes):
+    at=1.55+i*3.62
+    add(at,n0,2.26,.08+.020*i,'soft')
+    if i>=2:add(at+.38,n0+12,1.63,.062+.009*i,'tick')
+   y*=np.interp(t,[0,6,11,19,24,d],[.32,.43,.73,.96,1,.31])
+  elif k==22:
+   for i in range(12):
+    at=1.03+i*1.86;n0=notes[i%len(notes)]
+    add(at,n0,1.30,.14,'soft')
+    add(at+.64,(64,57,66,62,59,60)[i%6],.64,.13,'tick')
+  elif k==23:
+   y*=0
+   for i,n0 in enumerate(notes):add(1.65+i*2.52,n0,1.78 if i<5 else 2.82,.134,'soft')
+  elif k==24:
+   for i,n0 in enumerate(notes):
+    at=1.36+i*2.8
+    add(at,n0,2.58,.093+.011*i,'soft')
+    if i>=3:add(at+.57,n0-12,2.76,.078+.011*i)
+   y*=np.interp(t,[0,6,13,21,25,d],[.40,.53,.71,.95,1,.37])
+  elif k==25:
+   for i in range(32):
+    at=1+i*.66;n0=notes[i%len(notes)]
+    add(at,n0,.46,.152,'tick')
+    if i%4==2:add(at-.10,n0-12,.69,.091,'soft')
+  elif k==30:
+   for i,n0 in enumerate(notes):
+    at=1.8+i*4.08
+    add(at,n0,4.81,.13,'soft')
+    if i: add(at+.56,n0-12,4.0,.10,'soft')
  y-=np.mean(y)
  fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
  y*=.660/max(.0001,np.max(np.abs(y)))
