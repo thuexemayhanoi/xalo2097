@@ -1,0 +1,52 @@
+{
+  "ma": "SFX-112",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / footsteps.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Bước đặt xuống cát hạt mềm, 4 nhịp. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-112-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -25.902,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 2490.38,
+      "chenh_bien_do_phan_vi_db": 41.07,
+      "sha256": "bb45e966b9f3ac222afb8837d52b371978cf1b259e951370a0c30614903b4ffd",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-112-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -25.14,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 2481.92,
+      "chenh_bien_do_phan_vi_db": 44.83,
+      "sha256": "2249e08ff6180aea72f20791ba04b31b4a820d8b00cbd5a0b4c8608c2d8c0da8",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-112-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -23.877,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 2465.06,
+      "chenh_bien_do_phan_vi_db": 43.43,
+      "sha256": "ef983862a953dfefb37fd28a1b8cd7809ebc4a17cf1524803e78bf2804857b98",
+      "bytes": 360102
+    }
+  ],
+  "seed": 6241
+}

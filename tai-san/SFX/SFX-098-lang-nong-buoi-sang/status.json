@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-098",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / wind + footsteps.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Nền làng sáng, chấm tiếng chim tổng hợp và bước thưa. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-098-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -20.155,
+      "chenh_moi_noi": 4.3e-06,
+      "trong_tam_pho_hz": 489.25,
+      "chenh_bien_do_phan_vi_db": 4.32,
+      "sha256": "a83bd5bc66a3891ccd5178d4c3c95b526d275de3f5947fe94a0d36c39a8b0dee",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-098-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.529,
+      "chenh_moi_noi": 0.0001824,
+      "trong_tam_pho_hz": 494.4,
+      "chenh_bien_do_phan_vi_db": 4.47,
+      "sha256": "b7982cab8ce1eedc7d52375270cb58299a6461791cafd7d0e533aeccbeb23391",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 5723
+}

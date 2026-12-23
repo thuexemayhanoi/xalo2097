@@ -293,3 +293,6 @@
 
 - Đợt 5/7 · V1 · lô 83: SFX-019, SFX-022, SFX-023, SFX-026, SFX-035, SFX-044, SFX-048, SFX-050, SFX-081, SFX-088 đã QA 40; 522/698 Đạt, 14 lỗi, 176 chưa Đạt.
 - Kế tiếp: SFX-089, 097, 098, 103, 112, 140, 141, 161, 162, 173 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 84: SFX-089, SFX-097, SFX-098, SFX-103, SFX-112, SFX-140, SFX-141, SFX-161, SFX-162, SFX-173 đã QA 40; 532/698 Đạt, 14 lỗi, 166 chưa Đạt.
+- Kế tiếp: SFX-174, 205, 207, 214 đợt 5. Chưa viết kịch bản khi chưa đủ 698.

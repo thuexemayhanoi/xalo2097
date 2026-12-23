@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k==209 else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -730,6 +730,59 @@ def asset(code,out):
    else:
     v=.49+.29*np.sin(math.tau*t/10)+.22*np.sin(math.tau*t/5)
     x=(.58*hs.filt(w,'bandpass',[68,2820])+.51*bp(567,6020))*(.63+.40*abs(v))
+  elif k==89:
+   x=(.49*bp(680,3790)+.31*bp(1600,7950))*(.67+.19*np.cos(math.tau*t/5)+.17*np.sin(math.tau*t/4))
+   for j in range(27):x+=.102*tap(.54+j*.71,1483+71*(j%4),.047)
+  elif k in (97,98,103):
+   x=.37*hs.filt(hs.wind(dur,rng,intensity=.39),'lowpass',1040)+.34*bp(83,406)
+   if k==97:
+    y=np.zeros(n)
+    # Synthetic, unintelligible layers. No recordings or personal speech.
+    for j in range(46):
+     at=(.42+j*.42+(.05*rng.random()));u=np.maximum(t-at,0)
+     hz=86+17*(j%7)+21*rng.random()
+     L=.15+.23*rng.random()
+     v=np.sin(pi*np.clip(u/L,0,1))**1.04
+     y+=v*(.15*np.sin(math.tau*(hz*u+.08*np.sin(25*u)))+.12*np.sin(math.tau*2.41*hz*u)+.13*bp(620+j%4*90,1670+j%4*75))
+    x+=y+.14*hs.chains(dur,rng,density=2.17)
+   elif k==98:
+    for j in range(21):
+     at=.38+j*.86+.07*(j%3);u=np.maximum(t-at,0)
+     x+=(t>=at)*np.exp(-u/.12)*(.076*np.sin(math.tau*(1900*u-4660*u*u))+.047*np.sin(math.tau*(2530*u-3660*u*u)))
+    x+=.24*hs.footsteps(dur,rng,surface='gravel',pace=.81,intensity=.43)
+   else:
+    for j in range(8):
+     at=.65+j*2.35;u=np.maximum(t-at,0)
+     x+=(t>=at)*np.exp(-u/.08)*.091*np.sin(math.tau*(3180*u-5900*u*u))
+    x+=.071*bp(641,2920)
+   x*=.89+.16*np.cos(math.tau*t/5)+.077*np.sin(math.tau*t/4)
+  elif k==112:
+   x=.32*hs.footsteps(dur,rng,surface='gravel',pace=1.77+a*.10,intensity=.49)
+   for j,at in enumerate((.25,.82,1.31,1.91)):
+    z=at+a*.022;u=np.maximum(t-z,0)
+    x+=(t>=z)*np.exp(-u/.096)*(.39*bp(87,510)+.72*bp(677,3170))
+  elif k in (140,141):
+   at=.58+a*.04;u=np.maximum(0,t-at)
+   if k==140:
+    x=.46*tap(at,65,.42)+.37*tap(at+.055,179,.27)+.33*tap(at+.079,327,.22)
+    x+=(t>=at)*np.exp(-u/.21)*.54*bp(334,3200)
+    x+=.25*tap(at+.47,202,.17)+.12*tap(at+.64,863,.08)
+   else:
+    x=.41*tap(at,182,.16)+.55*tap(at+.046,405,.18)+.23*tap(at+.050,910,.12)
+    x+=(t>=at)*np.exp(-u/.11)*.45*bp(418,4870)
+    x+=.27*tap(at+.26,382,.12)
+  elif k in (161,162):
+   x=.31*hs.door_creak(dur,rng,pitch=.87 if k==161 else 1.11,intensity=.44)
+   at=.81+a*.045
+   if k==161:x*=e([(0,0),(.31,.19),(.69,.68),(at,1),(1.15,.28),(1.7,0),(2.5,0)]);x+=.38*tap(at,198,.16)+.18*tap(at+.15,533,.08)
+   else:x*=e([(0,0),(.22,.54),(.45,.86),(.96,.72),(1.27,.10),(1.9,0),(2.5,0)]);x+=.34*tap(.29,609,.071)+.22*tap(1.15,416,.11)
+  elif k==173:
+   # Abstract sci-fi fairy buzz; no sound from real aircraft or operational model.
+   x=.43*bp(113,553)
+   for i in range(10):
+    f=75+i*19.7+a*5+2.8*np.sin(math.tau*t/(8+i*.30)+i*.31)
+    x+=.081*np.sin(math.tau*np.cumsum(f)/SR+i*.37)
+   x*=.81+.25*np.cos(math.tau*t/10)-.092*np.cos(math.tau*t/4)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
