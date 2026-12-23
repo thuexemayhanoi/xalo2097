@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-064",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 19656,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -43,7 +43,11 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Nên sửa trước khi đóng hồ sơ: chụp lại can-canh.png, đặt máy cách lều 4–6 m (v2_camera_can đang xa khoảng 67 m).",
+    "Dấu của chữ Ề và Ố thò lên khỏi mép trên diềm mái, không có vải phía sau (x -1,383, z 1,887 và x -1,214, z 1,815; lều cũ x 2,445, z 1,863). Hạ chữ xuống hoặc thu nhỏ.",
+    "Chữ nhỏ, trên lều cũ mờ, chữ LỀU khó đọc ở preview.",
+    "Hai tấm mái chỉ chạm nhau đúng ở nóc nên lộ cây kèo thành vệt sáng dọc nóc (x -1,914 và 1,914), thấy ở goc-2. Nên phủ một dải bạt nóc.",
+    "Mép trên vách sau hở mái 42–61 mm, vách bên hở 17–33 mm. Lòng lều tối đen nên khó thấy ở ảnh hiện có."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,5 +55,27 @@
     "da_khep": 7,
     "con_ho": []
   },
-  "ghi_chu": "Thêm vách sau, cửa cuộn, cọc neo; cột và mái giữ vị trí V1"
+  "ghi_chu": "Thêm vách sau, cửa cuộn, cọc neo; cột và mái giữ vị trí V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 19.656 tam giác, 7,371×3,672×2,146 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ (lô 23, 81 điểm): sườn mái không còn đâm qua bạt (cách 11 mm, 0/304 điểm xuyên); chân bạt cách đất 0,5 mm (trước 8 mm); ống cụt ở cửa đã bỏ; chữ đã dời xuống diềm mái.",
+    "Chữ LỀU SỐ 9 không bị che, thân chữ có vải ở phía sau, cách 1,8 mm.",
+    "Lỗi cũ chưa sửa: máy quay cận v2_camera_can vẫn ở (-32,88; -59,64; 12,83), xa khoảng 67 m, nên can-canh.png chỉ thấy hai lều bé tí. Hồ sơ không nhắc.",
+    "Kết xuất thử 1 khung 480×270, 8 mẫu, góc riêng của người kiểm. Dùng để thay can-canh khi chấm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra lều bạt, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "33"
 }

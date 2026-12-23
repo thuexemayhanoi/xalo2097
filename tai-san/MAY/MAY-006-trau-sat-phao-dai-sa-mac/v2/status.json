@@ -1,0 +1,85 @@
+{
+  "ma": "MAY-006",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 84295,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.966,
+    6.839,
+    3.686
+  ],
+  "kich_thuoc_v2_m": [
+    2.966,
+    6.839,
+    3.696
+  ],
+  "object_v1_giu_ten": 526,
+  "object_v1_chua_thay_luoi": [
+    "MAY-006_vanh",
+    "MAY-006_vanh.001",
+    "MAY-006_vanh.002",
+    "MAY-006_tube",
+    "MAY-006_tube.001",
+    "MAY-006_tube.002",
+    "MAY-006_tube.003",
+    "MAY-006_tube.004",
+    "MAY-006_tube.005",
+    "MAY-006_ten",
+    "MAY-006_tube.006",
+    "MAY-006_tube.007",
+    "MAY-006_tube.008",
+    "MAY-006_tube.009",
+    "MAY-006_tube.010",
+    "MAY-006_tube.011",
+    "MAY-006_tube.012",
+    "MAY-006_tube.013",
+    "MAY-006_tube.014",
+    "MAY-006_tube.015"
+  ],
+  "object_them": 54,
+  "khop": [
+    "MAY-006_khop_banh_P1",
+    "MAY-006_khop_banh_P2",
+    "MAY-006_khop_banh_T1",
+    "MAY-006_khop_banh_T2",
+    "MAY-006_khop_boong_1",
+    "MAY-006_khop_boong_2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-006.blend"
+  ],
+  "vat_lieu": [
+    "MAY-006_VL-001",
+    "MAY-006_VL-002",
+    "MAY-006_VL-034",
+    "MAY-006_bao_cat",
+    "MAY-006_boong_cam",
+    "MAY-006_chu_kem",
+    "MAY-006_day_thung",
+    "MAY-006_gam_den",
+    "MAY-006_vai_bat",
+    "MAY-006_vien_bat"
+  ],
+  "nguon": "Thân gốc MAY-001 V2 của dự án; tháp, bạt, boong gập, lưới lọc dựng mới bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 6,
+  "giay_render": {
+    "preview.png": 19.76,
+    "goc-02.png": 15.82,
+    "goc-03.png": 16.74,
+    "goc-04.png": 15.61,
+    "can-canh.png": 22.78,
+    "turn.mp4": 97.8
+  },
+  "ram_dinh_mib": 1025.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006"
+}

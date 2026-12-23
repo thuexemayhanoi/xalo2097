@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-071",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 14190,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,7 +39,11 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Mỗi la bàn rộng 164 mm, hơn gấp đôi la bàn cầm tay thường gặp (60–80 mm). Có từ V1, cần người điều phối quyết trước khi đặt vào tay nhân vật.",
+    "Vòng khoen_0 (x -0,107 đến -0,091; y -0,092 đến -0,079; z 0,018–0,034) và khoen_1 không luồn qua lỗ tai, nằm rời phía dưới. Cần xoay dựng và luồn qua lỗ.",
+    "Hai kim chỉ hai hướng khác nhau khi đặt cạnh nhau. Nên để cùng hướng, trừ khi kịch bản cần la bàn hỏng.",
+    "Bản mới đã có rỉ xanh ở vành đồng.",
+    "Vành che một phần chữ N và các số phía trước ở góc preview."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -47,5 +51,28 @@
     "da_khep": 8,
     "con_ho": []
   },
-  "ghi_chu": "Thêm nắp lật có khe ngắm nên cao hơn V1"
+  "ghi_chu": "Thêm nắp lật có khe ngắm nên cao hơn V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 14.190 tam giác, 0,362×0,256×0,204 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Chấm V2 lần đầu. Mặt số có B, Đ, N, T và số độ đúng chiều, kim đỏ, vành xoay, nắp lật có khe ngắm. Bản mới và bản cũ khác nhau.",
+    "Đo vỏ la bàn: đường kính 164 mm. Vòng khoen khoen_0 không luồn qua lỗ tai, chỉ nằm sát dưới, cách vỏ 7,2 mm.",
+    "Đo kim: hai la bàn đặt cạnh nhau chỉ hai hướng lệch 62 độ (-24 và 38).",
+    "Kết xuất thử 1 khung 480×270, 8 mẫu, góc riêng của người kiểm.",
+    "Thu còn 160 px và đổi đen trắng: nhận ra ngay la bàn, tách khỏi nền.",
+    "Chưa kiểm: chưa thử gập nắp xuống xem có khít không.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "33"
 }

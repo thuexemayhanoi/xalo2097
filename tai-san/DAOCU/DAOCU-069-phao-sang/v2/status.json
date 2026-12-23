@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-069",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
   "tam_giac": 9734,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,7 +41,11 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Phải sửa: vẫn giống đèn cắm trại, chưa giống pháo sáng. Khung nan, chụp trụ và đế cao su làm lệch món. Nên làm ống trụ thon hơn (hiện dày khoảng 8 cm), bỏ khung nan, phần cháy ở đầu ống có quầng đỏ và khói nhẹ, có nắp giật.",
+    "Phải sửa: dây day_0 và day_1 xuyên qua nắp the_dau_tin_hieu (z 0,327–0,366; x -0,139 đến -0,106 và 0,141 đến 0,174). Cho dây vòng ngoài vai nắp rồi luồn vào khoen.",
+    "Phải sửa: chan_noi_1 và chan_noi_2 chồng khít nhau (x -0,110 đến -0,069; y 0,001–0,020; z 0,154–0,166), dễ nhấp nháy mặt. Bỏ một cái, và rút ngắn chốt đang chìa ngang khoảng 37 mm.",
+    "Phần sáng là mảng hồng cam phẳng, không có độ sâu.",
+    "Số 09 vòng sang bên nên bị cắt ở góc preview; vạch trắng phía dưới bị đứt; dòng chữ nhỏ khó đọc."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -49,5 +53,26 @@
     "da_khep": 5,
     "con_ho": []
   },
-  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong"
+  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong",
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 9.734 tam giác, 0,423×0,132×0,370 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ (lô 23, 75 điểm) đỡ một phần: chữ ĐÈN 09 và TÍN HIỆU CỨU HỘ không còn bị che, độ sáng đã giảm, can-canh thấy chữ.",
+    "Đo dây day_0/day_1: 28/336 đỉnh nằm trong nắp the_dau_tin_hieu. chan_noi_1 và chan_noi_2 trùng khít nhau (cách 0,0 mm) nhưng khác vật liệu.",
+    "Kết xuất thử 1 khung 480×270, 8 mẫu, góc riêng của người kiểm. Thấy rõ dây chui vào vai nắp rồi trồi ra ở mặt trên.",
+    "Thu còn 160 px: đọc ra đèn trụ hoặc đèn cắm trại, chưa ra pháo sáng.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "33"
 }

@@ -68,20 +68,38 @@ def d073(D):  # sổ kho: bìa vải bọc góc da, gáy tròn có gân, ruột 
             D.them('vet_coc', L, D.tron('vet_ca_phe', (.10, .045, .02), .7))
     cap(D, .166, f); return dict(goc=(-26, 32), can=((.166, -.03, .06), .36, -22, 34))
 
+def bao_day(P, r, n):
+    """Vòng đai căng quanh một bó dây: bao lồi các tâm sợi, nới ra r, chia đều n điểm."""
+    P = sorted(set((round(x, 5), round(z, 5)) for x, z in P)); cr = lambda o, a, b: (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]); H = []
+    for Q in (P, P[::-1]):
+        h = []
+        for p in Q:
+            while len(h) > 1 and cr(h[-2], h[-1], p) <= 0: h.pop()
+            h.append(p)
+        H += h[:-1]
+    def sp(a): d = (math.cos(a), math.sin(a)); q = max(H, key=lambda p: p[0] * d[0] + p[1] * d[1]); return (q[0] + d[0] * r, q[1] + d[1] * r)
+    V = [sp(math.tau * i / 720) for i in range(720)]; D_ = [0]
+    for a, b in zip(V, V[1:] + V[:1]): D_.append(D_[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
+    K, j = [], 0
+    for i in range(n):
+        t = D_[-1] * i / n
+        while D_[j + 1] < t: j += 1
+        a, b = V[j], V[(j + 1) % 720]; w = (t - D_[j]) / max(1e-9, D_[j + 1] - D_[j]); K.append((a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w))
+    return K
 def d074(D):  # dây thừng cuộn: ba tao xoắn thật, bốn vòng chồng, đai vải buộc, đầu quấn chỉ; bản cũ xơ tua, bẩn
     soi = [D.paint((.46, .34, .19), (.56, .44, .27), ban=.12, xuoc=.05, gi=0, rough=.95, coat=0, ten='soi_moi'), D.paint((.32, .22, .12), (.42, .31, .19), ban=.6, xuoc=.1, gi=.1, rough=.97, coat=0, ten='soi_cu')]; dai = [nhuom(D, '049', (.10, .22, .20), 'dai_moi', 3.0, .1, .1), nhuom(D, '049', (.20, .20, .13), 'dai_cu', 2.8, .6, .6)]; chi = D.tron('chi_quan', (.62, .55, .40), .9); den = D.vl('019', .3, .3, 0)
     def f(x0, cu, n):
         rnd = random.Random(74 + n); r0 = .0125; T = 5 if False else 4; N = 30; ph = [rnd.uniform(0, 6) for _ in range(6)]
         def duong(t):
-            a = t * math.tau; k = t; rx = .285 - .030 * (k % 1.7) - .012 * k + .006 * math.sin(a * 1.3 + ph[0]); ry = .215 - .022 * (k % 1.7) - .010 * k + .006 * math.sin(a * 1.7 + ph[1]); z = .0155 + .0068 * k + .0040 * math.sin(a * .73 + ph[2])
+            a = t * math.tau; k = t; kd = .85 - .85 * math.cos(k * 1.9); rx = .285 - .030 * kd - .012 * k + .006 * math.sin(a * 1.3 + ph[0]); ry = .215 - .022 * kd - .010 * k + .006 * math.sin(a * 1.7 + ph[1]); z = .0155 + .0068 * k + .0040 * math.sin(a * .73 + ph[2])
             return Vector((x0 + rx * math.cos(a), ry * math.sin(a) + .01, max(.0145, z)))
         P = [duong(T * i / (T * N)) for i in range(T * N + 1)]; e = P[-1]; d = (P[-1] - P[-2]).normalized(); P += [e + d * .05 * i + Vector((-.02 * i * i * .3, 0, -.004 * i)) for i in range(1, 4)]; P = [Vector((p.x, p.y, max(.0145, p.z))) for p in P]; m = len(P); S = [[], [], []]; tw = 0
         for i, p in enumerate(P):
             t = (P[min(i + 1, m - 1)] - P[max(i - 1, 0)]).normalized(); u = t.cross(Vector((0, 0, 1))).normalized(); w = u.cross(t); tw = i * 1.02
             for s in range(3): an = tw + s * math.tau / 3; S[s].append(p + (u * math.cos(an) + w * math.sin(an)) * r0 * .52)
         G = nhom(D, 'tao_thung_soi', n)
-        for nm, q in zip(G, S): D.thay(nm, Luoi().tube(q, r0 * .60, 7), soi[n], goc=80)
-        for nm in nhom(D, 'dai_vai', n): lo, hi = D.dims([bpy.data.objects[nm]]); c = (lo + hi) / 2; e = -1 if c.x < x0 else 1; X = x0 + e * .235; L = Luoi().grid(24, 3, lambda u, v: Vector((X + .066 * math.cos(u * math.tau), (v - .5) * .042 + .006 * math.sin(u * 6), max(.0010, .0290 + .0300 * math.sin(u * math.tau)))), closeu=True); L.box((X, 0, .0605), (.030, .050, .007), .002, 1, None, 1); L.box((X + e * .045, .002, .052), (.045, .036, .0022), .0008, 1, (0, e * 24, 0), 0); D.thay(nm, L, dai[n], den)
+        for nm, q in zip(G, S): L = Luoi().tube(q, r0 * .60, 7); L.v = [Vector(v) for v in L.v]; D.thay(nm, L, soi[n], goc=80)
+        for nm in nhom(D, 'dai_vai', n): lo, hi = D.dims([bpy.data.objects[nm]]); c = (lo + hi) / 2; e = -1 if c.x < x0 else 1; A_ = [q for s_ in S for q in s_ if (q.x - x0) * e > 0 and abs(q.y - .01) < .030]; vo = bao_day([(q.x, q.z) for q in A_], .0105, 32); L = Luoi().grid(32, 3, lambda u, v: (lambda w: Vector((w[0], .01 + (v - .5) * .042 + .003 * math.sin(u * math.tau * 2), max(.0008, w[1]))))(vo[int(round(u * 32)) % 32]), closeu=True); ti = max(range(32), key=lambda i: vo[i][1]); X, zt = vo[ti]; L.box((X, .01, zt + .0030), (.030, .050, .0060), .002, 1, None, 1); L.box((X + e * .020, .012, zt + .0015), (.045, .036, .0020), .0008, 1, (0, e * 10, 0), 0); D.thay(nm, L, dai[n], den)
         L = Luoi(); p = P[-1]; d = (P[-1] - P[-2]).normalized(); q = P[-3]; L.lathe([(.0125, 0), (.0150, .002), (.0150, .030), (.0125, .032)], q, tuple((P[-1] - q).normalized()), 16, 1); [L.ring(tuple(q + (P[-1] - q).normalized() * (.004 + .0040 * i)), .0152, .0014, tuple((P[-1] - q).normalized()), 16, 5, 1) for i in range(7)]
         for i in range(46 if cu else 20): a = rnd.uniform(0, math.tau); r_ = rnd.uniform(0, .010); u = d.cross(Vector((0, 0, 1))); b = p + u * math.cos(a) * r_ + Vector((0, 0, math.sin(a) * r_)); ln = rnd.uniform(.02, .055) if cu else rnd.uniform(.006, .014); g = b + d * ln + u * math.cos(a) * ln * .55 + Vector((0, 0, math.sin(a) * ln * .4 - ln * .25)); g.z = max(.0015, g.z); L.tube([b, b.lerp(g, .5) + Vector((0, 0, .003)), g], .0008, 3, 0)
         D.thay(ngoac(D, 'dau_nut', n), L, soi[n], chi, goc=80)
@@ -106,15 +124,15 @@ def d075(D):  # ba lô vải: thân phồng có nếp, nắp đậy, túi trư�
         T2 = khoi(.142, .036, .082, .330, x0, -.112, 3.0, 3 + n, .16); L = Luoi().grid(28, 14, T2, closeu=True); [L.raw([T2(i / 28, v) for i in range(28)], [tuple(range(28))]) for v in (0, 1)]; D.thay(ngoac(D, 'tui_phu', n), L, phu[n], goc=80)
         for nm, e in zip(nhom(D, 'tui_hong', n), (-1, 1)): T3 = khoi(.029, .072, .072, .300, x0 + e * .182, -.008, 2.8, 5 + e + n, .16); L = Luoi().grid(18, 11, T3, closeu=True); L.raw([T3(i / 18, 0) for i in range(18)], [tuple(range(18))]); L.tube([T3(i / 18, .93) for i in range(18)], .0042, 4, 1, closed=True); D.thay(nm, L, phu[n], day[n], goc=80)
         if True:  # bình nước cắm túi hông
-            c = (x0 + .186, -.008, 0); L = Luoi().lathe([(0, .10), (.026, .10), (.026, .330), (.020, .345), (.012, .350)], c, 'Z', 22, 0); L.lathe([(.0145, .346), (.0145, .368), (0, .370)], c, 'Z', 18, 1); D.them(f'binh_{n}', L, kl[n], den[n])
+            c = (x0 + .1795, -.008, 0); L = Luoi().lathe([(0, .10), (.026, .10), (.026, .330), (.020, .345), (.012, .350)], c, 'Z', 22, 0); L.lathe([(.0145, .346), (.0145, .368), (0, .370)], c, 'Z', 18, 1); D.them(f'binh_{n}', L, kl[n], den[n])
         for nm, e in zip(nhom(D, 'quai_deo', n), (-1, 1)):  # dải quai có đệm sau lưng
-            Q = smooth([(x0 + e * .060, .092, .545), (x0 + e * .080, .150, .560), (x0 + e * .112, .205, .470), (x0 + e * .124, .215, .330), (x0 + e * .128, .170, .190), (x0 + e * .135, .105, .085)], 3); m = len(Q); L = Luoi()
+            Q = smooth([(x0 + e * .060, .092, .545), (x0 + e * .080, .150, .560), (x0 + e * .112, .205, .470), (x0 + e * .124, .215, .330), (x0 + e * .128, .165, .185), (x0 + e * .138, .112, .095), (x0 + e * .140, .074, .068)], 3); m = len(Q); L = Luoi()
             def dai_(u, v): i = v * (m - 1); j = min(int(i), m - 2); p = Q[j].lerp(Q[j + 1], i - j); t = (Q[j + 1] - Q[j]).normalized(); w = Vector((1, 0, 0)); o = t.cross(w).normalized(); a = u * math.tau; W_ = .026 if v < .62 else .012; H_ = .0085 if v < .62 else .0020; return p + w * (W_ * math.copysign(abs(math.cos(a)) ** .5, math.cos(a))) + o * (H_ * math.copysign(abs(math.sin(a)) ** .7, math.sin(a)))
             L.grid(10, 18, dai_, closeu=True, k=0); p = Q[int(m * .62)]; L.box(tuple(p), (.040, .010, .030), .003, 1, (20, 0, 0), 1); D.thay(nm, L, phu[n], den[n], goc=60)
         for nm, e in zip(nhom(D, 'khoa_nhanh', n), (-1, 1)): L = Luoi().box((x0 + e * .098, -.1585, .282), (.036, .010, .020), .003, 2, None, 0); L.box((x0 + e * .098, -.1590, .262), (.030, .008, .018), .003, 1, None, 0); L.box((x0 + e * .098, -.1650, .282), (.012, .003, .012), .001, 1, None, 0); D.thay(nm, L, den[n])
         L = Luoi(); [L.tube([(x0 + e * .098, -.1540, .150), (x0 + e * .098, -.1555, .262)], .0010, 4) for e in ()]
         for e in (-1, 1):
-            Q = [(x0 + e * .098, -.108, .500), (x0 + e * .098, -.116, .440), (x0 + e * .098, -.128, .360), (x0 + e * .098, -.1535, .296), (x0 + e * .098, -.1560, .200), (x0 + e * .098, -.1545, .120)]; q = smooth(Q, 2); [L.box(tuple((a + b) / 2), (.022, .0030, (b - a).length * 1.06), 0, 1, (-math.degrees(math.atan2((b - a).y, -(b - a).z)), 0, 0)) for a, b in zip(q, q[1:])]
+            Q = [(x0 + e * .098, -.108, .500), (x0 + e * .098, -.116, .440), (x0 + e * .098, -.128, .360), (x0 + e * .098, -.1535, .296), (x0 + e * .098, -.1560, .200), (x0 + e * .098, -.1545, .120)]; q = smooth(Q, 2); m_ = len(q); nn = [(lambda t: Vector((0, t.z, -t.y)).normalized())((q[min(i + 1, m_ - 1)] - q[max(i - 1, 0)])) for i in range(m_)]; L.raw([p + Vector((a, 0, 0)) + n__ * b for p, n__ in zip(q, nn) for a, b in ((-.011, -.0015), (.011, -.0015), (.011, .0015), (-.011, .0015))], [(i * 4 + j, i * 4 + (j + 1) % 4, i * 4 + 4 + (j + 1) % 4, i * 4 + 4 + j) for i in range(m_ - 1) for j in range(4)] + [(3, 2, 1, 0), tuple(range(m_ * 4 - 4, m_ * 4))])
         D.them(f'dai_nap_{n}', L, day[n])
         K = nhom(D, 'duong_khoa', n)
         for nm, z in zip(sorted(K, key=lambda k: D.dims([bpy.data.objects[k]])[0].z), (.232, .452)):

@@ -1,0 +1,87 @@
+{
+  "ma": "MAY-005",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 100095,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.966,
+    6.839,
+    3.041
+  ],
+  "kich_thuoc_v2_m": [
+    2.966,
+    6.839,
+    3.041
+  ],
+  "object_v1_giu_ten": 528,
+  "object_v1_chua_thay_luoi": [
+    "MAY-005_vanh",
+    "MAY-005_vanh.001",
+    "MAY-005_vanh.002",
+    "MAY-005_tube",
+    "MAY-005_tube.001",
+    "MAY-005_tube.002",
+    "MAY-005_tube.003",
+    "MAY-005_tube.004",
+    "MAY-005_tube.005",
+    "MAY-005_ten",
+    "MAY-005_tube.006",
+    "MAY-005_tube.007",
+    "MAY-005_tube.008",
+    "MAY-005_tube.009",
+    "MAY-005_tube.010",
+    "MAY-005_tube.011",
+    "MAY-005_tube.012",
+    "MAY-005_tube.013",
+    "MAY-005_tube.014",
+    "MAY-005_tube.015"
+  ],
+  "object_them": 50,
+  "khop": [
+    "MAY-005_khop_banh_P1",
+    "MAY-005_khop_banh_P2",
+    "MAY-005_khop_banh_T1",
+    "MAY-005_khop_banh_T2",
+    "MAY-005_khop_giap_1",
+    "MAY-005_khop_giap_2",
+    "MAY-005_khop_giap_3",
+    "MAY-005_khop_giap_4",
+    "MAY-005_khop_giap_5",
+    "MAY-005_khop_giap_6"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-005.blend"
+  ],
+  "vat_lieu": [
+    "MAY-005_VL-001",
+    "MAY-005_VL-013",
+    "MAY-005_VL-021",
+    "MAY-005_chu_kem",
+    "MAY-005_gam_den",
+    "MAY-005_giap_cam",
+    "MAY-005_giap_vang",
+    "MAY-005_giap_xam"
+  ],
+  "nguon": "Thân gốc MAY-001 V2 của dự án; giáp, bản lề, hộp dịch vụ dựng mới bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 5,
+  "giay_render": {
+    "preview.png": 18.09,
+    "goc-02.png": 14.95,
+    "goc-03.png": 16.49,
+    "goc-04.png": 18.33,
+    "can-canh.png": 20.01,
+    "turn.mp4": 86.3
+  },
+  "ram_dinh_mib": 1016.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-005"
+}

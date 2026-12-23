@@ -152,9 +152,10 @@ def m003(D):
     dz = P1['khop_nguc'].z - 1.79   # V1 nhấc xe lên cho bánh chạm đất
     con = goc_trau_sat(D, khop=False, dz=dz, dat=lambda o: TJ.get(VT.get(o.name), Matrix()), moi=moi); print('MAY-003 dz', round(dz, 4), 'chưa khớp', len([n for n in con if VT.get(f'{D.ma}_{n}')]), [n for n in con if VT.get(f'{D.ma}_{n}')][:12], flush=True)
     TH = dan_robot(D, B); s_ = buoc_bien; pg = lambda n: tuple(P1[n]); po = lambda n: tuple(W51[n].translation)
+    FN = {}
     def noi(n, K, them=None):
         """K = mốc giữa đường; hai đầu lấy đúng dáng robot và đúng dạng xe."""
-        W = W51[n]; e = [math.degrees(q) for q in W.to_euler()]; cuoi = [(1, pg(n), (0, 0, 0), 1)] if n in P1 else []; f = duong([(0, tuple(W.translation), tuple(e), 1)] + K + cuoi); I = W.inverted(); c_ = E[n]; assert not c_.parent or all(abs(a - b) < 1e-4 for x, y in zip(c_.parent.matrix_world @ c_.matrix_parent_inverse, Matrix()) for a, b in zip(x, y)); D.tu_do(E[n], (lambda t: them(t) @ f(s_(t)) @ I) if them else (lambda t: f(s_(t)) @ I))
+        W = W51[n]; e = [math.degrees(q) for q in W.to_euler()]; cuoi = [(1, pg(n), (0, 0, 0), 1)] if n in P1 else []; f = duong([(0, tuple(W.translation), tuple(e), 1)] + K + cuoi); I = W.inverted(); c_ = E[n]; assert not c_.parent or all(abs(a - b) < 1e-4 for x, y in zip(c_.parent.matrix_world @ c_.matrix_parent_inverse, Matrix()) for a, b in zip(x, y)); g_ = (lambda t: them(t) @ f(s_(t)) @ I) if them else (lambda t: f(s_(t)) @ I); D.tu_do(E[n], g_); FN[n] = g_
     noi('khop_nguc', [(.14, (0, -.72, 6.45), (-2, 0, 0), 1), (.32, (0, -1.15, 5.95), (5, 0, 0), 1), (.52, (0, -1.72, 4.25), (3, 0, 0), 1), (.72, (0, -1.85, 2.72), (0, 0, 0), 1), (.88, (0, -1.85, 2.14), (0, 0, 0), 1)])
     noi('khop_lung', [(.14, (0, 1.20, 6.22), (90, 0, 0), 1), (.32, (0, 1.85, 6.00), (78, 0, 0), 1), (.52, (0, 2.05, 4.50), (42, 0, 0), 1), (.72, (0, 1.56, 2.72), (6, 0, 0), 1), (.88, (0, 1.45, 2.11), (0, 0, 0), 1)])
     noi('khop_khung_sau', [(.14, (0, 1.02, 4.52), (84, 0, 0), 1), (.32, (0, 1.18, 4.10), (72, 0, 0), 1), (.52, (0, .80, 2.95), (36, 0, 0), 1), (.72, (0, .16, 1.67), (4, 0, 0), 1), (.88, (0, .11, 1.09), (0, 0, 0), 1)])
@@ -168,6 +169,15 @@ def m003(D):
     noi('mo_rong_than', [(.14, (0, .02, 5.12), (0, 0, 0), .98), (.32, (0, .08, 4.72), (0, 0, 0), .84), (.52, (0, -.02, 3.30), (0, 0, 0), .58), (.72, (0, -.20, 1.72), (0, 0, 0), .38), (.88, (0, -.28, .98), (0, 0, 0), .30), (1, (0, -.30, .80), (0, 0, 0), .26)])
     noi('mo_rong_dau', [(.14, (0, -.42, 7.45), (0, 0, 0), .86), (.32, (0, -1.05, 6.00), (0, 0, 0), .66), (.52, (0, -1.62, 4.15), (0, 0, 0), .56), (.72, (0, -1.74, 2.55), (0, 0, 0), .52), (1, (0, -1.74, 1.78), (0, 0, 0), .50)])
     for o in D.new: o.name in NH and D.gan(o, E[NH[o.name]])
+    # gân khung dưới sàn thùng: ở dạng robot thành tấm lưng
+    TL = TJ['khop_lung']; P_ = [TL.inverted() @ (o.matrix_world @ Vector(b)) for o in D.nhom('box') if VT.get(o.name) == 'khop_lung' and not o.hide_render for b in o.bound_box]; y0, y1, zs = min(p.y for p in P_), max(p.y for p in P_), min(p.z for p in P_); L = Luoi(); w = .98
+    [L.box((s * .70, (y0 + y1) / 2, zs - .030), (.11, y1 - y0 - .10, .060), .010, 1, None, 0) for s in (-1, 1)]; [L.box((0, y0 + .14 + (y1 - y0 - .28) * i / 6, zs - .028), (2 * w, .085, .052), .010, 1, None, 0) for i in range(7)]; [L.box((s * .30, y0 + .14 + (y1 - y0 - .28) * (i + .5) / 6, zs - .010), (.46, .24, .014), .008, 1, None, 1 + (i + (s > 0)) % 2) for s in (-1, 1) for i in range(6)]; [L.hexb((s * x, y0 + .14 + (y1 - y0 - .28) * i / 6, zs - .054), .018, .014, (0, 0, -1), 2, False) for s in (-1, 1) for x in (.55, .88) for i in range(7)]; L.v = [TL @ Vector(v) for v in L.v]; D.gan(D.them('gan_lung', L, B['gam'], B['cam'], B['thep'], goc=32), E['khop_lung'])
+    # đòn ống lồng nối bánh với chân và lưng, dài ra khi bánh rời chỗ
+    def don(ten, n1, a, n2, b, r=.075):
+        a, b = Vector(a), Vector(b); e = bpy.data.objects.new(f'{D.ma}_khop_don_{ten}', None); D.col.objects.link(e); d0 = b - a; q0 = d0.to_track_quat('Z', 'Y'); e.matrix_world = Matrix.LocRotScale(a, q0, None); bpy.context.view_layer.update(); l0 = d0.length; L = Luoi(); L.lathe([(0, 0), (r * 1.5, 0), (r * 1.5, .10 * l0), (r, .12 * l0), (r, .55 * l0), (r * .72, .56 * l0), (r * .72, .90 * l0), (r * 1.4, .91 * l0), (r * 1.4, l0), (0, l0)], (0, 0, 0), 'Z', 14, 0); L.v = [e.matrix_world @ Vector(v) for v in L.v]; o = D.them(f'don_{ten}', L, B['thep'], goc=36); W0I = e.matrix_world.inverted()
+        def g(t): p, q = FN[n1](t) @ a, FN[n2](t) @ b; d = q - p; return Matrix.LocRotScale(p, d.to_track_quat('Z', 'Y'), Vector((1, 1, max(.05, d.length / l0)))) @ W0I
+        D.tu_do(e, g); D.gan(o, e)
+    for h, si in (('L', 1), ('R', -1)): don('goi_' + h, 'mo_rong_chan_' + h, (si * 1.02, .06, 2.98), 'khop_goi_' + h, (si * .91, -.20, 2.64)); don('vai_' + h, 'khop_khung_sau', (si * .62, 1.02, 5.95), 'khop_vai_' + h, (si * 2.30, .34, 6.58))
     n_ = lambda *a: [q for q in (D.o(x) for x in a) if q]; ten_ = lambda g, h: [o for o in D.nhom(g) if (D.bb(o)[0].x > 0) == (h == 'L')]
     for h, si in (('L', 1), ('R', -1)):   # chuỗi khớp tay chân để diễn
         k = h == 'L'; Ch, Ta = E['mo_rong_chan_' + h], E['mo_rong_tay_' + h]

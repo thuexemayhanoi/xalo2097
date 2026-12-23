@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-066",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 12332,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -45,12 +45,36 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Van của bình mới đã có rỉ xanh. Bản mới nên để đồng sạch.",
+    "Đế cao su bình cũ nổi cục như đá lát.",
+    "Vết xước lặp hình tam giác, chữ O còn gãy cạnh ở cận cảnh.",
+    "Thân bình tính ra khoảng 12 lít nhưng nhãn ghi 5 lít.",
+    "can-canh chủ yếu là vai bình trắng, ít thấy van và nhãn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 8,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
+    "Mở .blend: 12.332 tam giác, 0,515×0,273×0,583 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ (lô 23, 80 điểm) đã hết: vai bình cong đều, bán kính giảm dần từ 93,5 mm (z 0,425) xuống 27 mm (z 0,521), không còn loe.",
+    "Chữ OXY 09, KHÍ THỞ 5 LÍT, TRÁNH LỬA đọc được, không bị che. Đồng hồ có vạch chia.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra bình khí, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "33"
 }
