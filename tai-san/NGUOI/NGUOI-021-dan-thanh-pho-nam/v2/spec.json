@@ -1,178 +1,315 @@
 {
   "ma": "NGUOI-021",
-  "nguon": "Lưới loft nhân vật hoàn toàn mới, dùng shader nguyên bản từ scene.py; không dùng mẫu mặt người thật.; thuộc chủ dự án.",
-  "ty_le_m": 1.75,
-  "ban": [
+  "khoa_ngoai_hinh": [
     {
-      "ban": 1,
-      "goc_x": -0.78,
-      "rig": "NGUOI-021_v2_Rig1",
-      "face": "NGUOI-021_v2_Mat_1",
-      "head": "NGUOI-021_van_the_0_Mesh_0",
-      "mau_mat": "nâu sẫm",
-      "chieu_cao_m": 1.75,
-      "objects_deformed": 35
+      "gioi": 1.0,
+      "tuoi": 0.37,
+      "nang": 0.46,
+      "cao": 0.52,
+      "co": 0.46,
+      "chau_a": 0.92,
+      "target": {
+        "head-oval": 0.5,
+        "nose-scale-horiz-incr": 0.35,
+        "mouth-scale-horiz-incr": 0.2,
+        "l-eye-scale-incr": 0.139,
+        "r-eye-scale-incr": 0.143,
+        "chin-height-incr": 0.2,
+        "asym-brown-1-r": 0.25,
+        "asym-brown-1-l": 0.204,
+        "asym-eye-4-r": 0.328,
+        "asym-eye-7-l": 0.184,
+        "asym-jaw-1-r": 0.289,
+        "asym-mouth-1-l": 0.138,
+        "asym-mouth-1-r": 0.313,
+        "asym-nose-1-l": 0.151,
+        "asym-nose-1-r": 0.278,
+        "asym-cheek-1-l": 0.335
+      },
+      "da": "young_asian_male"
     },
     {
-      "ban": 2,
-      "goc_x": 0.0,
-      "rig": "NGUOI-021_v2_Rig2",
-      "face": "NGUOI-021_v2_Mat_2",
-      "head": "NGUOI-021_van_the_1_Mesh_0.001",
-      "mau_mat": "nâu sẫm",
-      "chieu_cao_m": 1.75,
-      "objects_deformed": 35
+      "gioi": 1.0,
+      "tuoi": 0.6,
+      "nang": 0.6,
+      "cao": 0.44,
+      "co": 0.52,
+      "chau_a": 0.92,
+      "target": {
+        "head-square": 0.55,
+        "nose-volume-incr": 0.4,
+        "nose-hump-incr": 0.3,
+        "chin-width-incr": 0.4,
+        "mouth-angles-down": 0.3,
+        "l-eye-bag-incr": 0.556,
+        "r-eye-bag-incr": 0.518,
+        "l-cheek-volume-incr": 0.264,
+        "r-cheek-volume-incr": 0.262,
+        "eyebrows-trans-down": 0.2,
+        "asym-brown-1-r": 0.329,
+        "asym-eye-4-r": 0.303,
+        "asym-eye-4-l": 0.275,
+        "asym-eye-7-r": 0.141,
+        "asym-jaw-1-r": 0.275,
+        "asym-jaw-1-l": 0.345,
+        "asym-mouth-1-r": 0.223,
+        "asym-nose-1-l": 0.268,
+        "asym-cheek-1-r": 0.304
+      },
+      "da": "middleage_asian_male"
     },
     {
-      "ban": 3,
-      "goc_x": 0.78,
-      "rig": "NGUOI-021_v2_Rig3",
-      "face": "NGUOI-021_v2_Mat_3",
-      "head": "NGUOI-021_van_the_2_Mesh_0.002",
-      "mau_mat": "nâu sẫm",
-      "chieu_cao_m": 1.75,
-      "objects_deformed": 35
+      "gioi": 1.0,
+      "tuoi": 0.52,
+      "nang": 0.5,
+      "cao": 0.6,
+      "co": 0.4,
+      "chau_a": 0.92,
+      "target": {
+        "head-rectangular": 0.5,
+        "nose-scale-vert-incr": 0.4,
+        "nose-curve-convex": 0.3,
+        "chin-prominent-incr": 0.3,
+        "l-cheek-bones-incr": 0.46,
+        "r-cheek-bones-incr": 0.471,
+        "mouth-scale-horiz-decr": 0.2,
+        "l-eye-scale-decr": 0.164,
+        "r-eye-scale-decr": 0.154,
+        "asym-brown-1-r": 0.338,
+        "asym-eye-4-r": 0.253,
+        "asym-jaw-1-r": 0.205,
+        "asym-nose-1-l": 0.177,
+        "asym-cheek-1-r": 0.304
+      },
+      "da": "middleage_asian_male"
     }
   ],
-  "cong_tac_mat": [
-    "Mo_mieng",
-    "Keo_khoe",
-    "Nang_may",
-    "Chop"
+  "so_do": [
+    {
+      "chieu_cao_m": 1.737,
+      "khoang_cach_mat_mm": 64.0,
+      "do_cao_mat_m": 1.619,
+      "bo_xuong": "NGUOI-021_rig_1"
+    },
+    {
+      "chieu_cao_m": 1.652,
+      "khoang_cach_mat_mm": 59.9,
+      "do_cao_mat_m": 1.565,
+      "bo_xuong": "NGUOI-021_rig_2"
+    },
+    {
+      "chieu_cao_m": 1.788,
+      "khoang_cach_mat_mm": 62.3,
+      "do_cao_mat_m": 1.678,
+      "bo_xuong": "NGUOI-021_rig_3"
+    }
   ],
-  "preset_bieu_cam": {
-    "binh_tinh": [
-      0.05,
-      0.03,
-      0,
-      0
+  "trang_phuc": [
+    "Trang phục chính"
+  ],
+  "bieu_cam": {
+    "binh_thuong": {},
+    "mim_cuoi": {
+      "mouth-corner-puller": 0.55,
+      "eye-slit": 0.18,
+      "eyebrows-extern-up": 0.1
+    },
+    "cuoi_lon": {
+      "mouth-upward-retraction": 0.72,
+      "mouth-open": 0.22,
+      "mouth-corner-puller": 0.35,
+      "eye-slit": 0.48,
+      "eyebrows-up": 0.12,
+      "nose-dilatation": 0.2
+    },
+    "buon": {
+      "eyebrows-inner-up": 0.85,
+      "mouth-depression": 0.62,
+      "eye-closure": 0.12,
+      "nose-depression": 0.2
+    },
+    "khoc_nen": {
+      "eyebrows-inner-up": 1.0,
+      "eyebrows-down": 0.35,
+      "eye-slit": 0.75,
+      "mouth-depression": 0.55,
+      "mouth-depression-retraction": 0.22,
+      "mouth-compression": 0.3,
+      "nose-elevation": 0.35,
+      "neck-platysma": 0.5
+    },
+    "gian": {
+      "eyebrows-down": 1.0,
+      "eye-opened-up": 0.25,
+      "mouth-compression": 0.55,
+      "mouth-depression": 0.3,
+      "nose-dilatation": 0.8,
+      "nose-elevation": 0.3
+    },
+    "quat": {
+      "eyebrows-down": 1.0,
+      "eye-opened-up": 0.2,
+      "mouth-open": 0.62,
+      "mouth-depression-retraction": 0.45,
+      "mouth-elevation": 0.25,
+      "nose-dilatation": 0.9,
+      "nose-elevation": 0.55,
+      "neck-platysma": 0.8
+    },
+    "so": {
+      "eyebrows-inner-up": 0.85,
+      "eyebrows-up": 0.55,
+      "eye-opened-up": 0.95,
+      "mouth-retraction": 0.55,
+      "mouth-parling": 0.45,
+      "mouth-open": 0.12,
+      "neck-platysma": 0.7
+    },
+    "hoang_hot": {
+      "eyebrows-inner-up": 0.7,
+      "eyebrows-up": 0.9,
+      "eye-opened-up": 1.1,
+      "mouth-open": 0.55,
+      "mouth-retraction": 0.35,
+      "neck-platysma": 0.9
+    },
+    "ngac_nhien": {
+      "eyebrows-up": 1.0,
+      "eye-opened-up": 0.8,
+      "mouth-open": 0.3,
+      "mouth-protusion": 0.18
+    },
+    "ghe_tom": {
+      "nose-elevation": 0.95,
+      "nose-compression": 0.5,
+      "eyebrows-down": 0.55,
+      "eye-slit": 0.4,
+      "mouth-elevation": 0.45,
+      "mouth-depression": 0.25
+    },
+    "dau_don": {
+      "eyebrows-down": 0.75,
+      "eyebrows-inner-up": 0.45,
+      "eye-slit": 1.0,
+      "mouth-part-later": 0.42,
+      "mouth-upward-retraction": 0.18,
+      "nose-elevation": 0.5,
+      "neck-platysma": 0.5
+    },
+    "met_moi": {
+      "eye-closure": 0.34,
+      "eyebrows-inner-up": 0.3,
+      "mouth-depression": 0.22,
+      "mouth-parling": 0.22
+    },
+    "nghi_ngo": {
+      "eyebrows-left-extern-up": 0.95,
+      "eyebrows-left-up": 0.45,
+      "eyebrows-right-down": 0.7,
+      "eye-right-slit": 0.45,
+      "eye-left-slit": 0.12,
+      "mouth-pursing": 0.22,
+      "mouth-compression": 0.22
+    },
+    "quyet_tam": {
+      "eyebrows-down": 0.6,
+      "eye-slit": 0.3,
+      "mouth-compression": 0.72,
+      "nose-dilatation": 0.35
+    }
+  },
+  "khau_hinh": {
+    "nghi": {},
+    "A": {
+      "mouth-open": 0.52,
+      "mouth-parling": 0.2
+    },
+    "AW": {
+      "mouth-open": 0.32,
+      "mouth-parling": 0.25
+    },
+    "E": {
+      "mouth-open": 0.26,
+      "mouth-retraction": 0.6,
+      "mouth-parling": 0.2
+    },
+    "EE": {
+      "mouth-open": 0.13,
+      "mouth-retraction": 0.75,
+      "mouth-parling": 0.3
+    },
+    "I": {
+      "mouth-open": 0.05,
+      "mouth-retraction": 0.85,
+      "mouth-parling": 0.3
+    },
+    "O": {
+      "mouth-open": 0.36,
+      "mouth-protusion": 0.5,
+      "mouth-pursing": 0.25
+    },
+    "OO": {
+      "mouth-open": 0.2,
+      "mouth-protusion": 0.6,
+      "mouth-pursing": 0.5
+    },
+    "U": {
+      "mouth-open": 0.07,
+      "mouth-protusion": 0.55,
+      "mouth-pursing": 0.78
+    },
+    "UW": {
+      "mouth-open": 0.09,
+      "mouth-part-later": 0.2,
+      "mouth-parling": 0.3
+    },
+    "OW": {
+      "mouth-open": 0.24,
+      "mouth-parling": 0.3
+    },
+    "MBP": {
+      "mouth-compression": 0.62
+    },
+    "PHV": {
+      "mouth-compression": 0.22,
+      "mouth-elevation": 0.24,
+      "mouth-open": 0.06
+    },
+    "TDN": {
+      "mouth-open": 0.11,
+      "mouth-parling": 0.35
+    },
+    "KG": {
+      "mouth-open": 0.17,
+      "mouth-parling": 0.18
+    },
+    "CHX": {
+      "mouth-open": 0.06,
+      "mouth-protusion": 0.28,
+      "mouth-part-later": 0.2
+    },
+    "H": {
+      "mouth-open": 0.2,
+      "mouth-parling": 0.12
+    }
+  },
+  "dong_thoi_gian": {
+    "bieu_cam_10s": [
+      1,
+      240
     ],
-    "chu_y": [
-      0.12,
-      0.0,
-      0.2,
-      0.1
+    "di_bo": [
+      261,
+      313
     ],
-    "met": [
-      0.04,
-      -0.04,
-      -0.28,
-      0.14
-    ],
-    "ngac_nhien": [
-      0.72,
-      0,
-      0.77,
-      -0.1
-    ],
-    "lo_lang": [
-      0.22,
-      -0.22,
-      0.42,
-      0.12
-    ],
-    "nghi_ngoi": [
-      0.0,
-      0.22,
-      -0.31,
-      0.92
-    ],
-    "quyet_tam": [
-      0.11,
-      -0.13,
-      -0.37,
-      0.12
-    ],
-    "mim_cuoi": [
-      0.07,
-      0.65,
-      0.04,
-      0.04
-    ],
-    "cuoi_nhe": [
-      0.33,
-      0.8,
-      0.3,
-      0.21
-    ],
-    "kho_chiu": [
-      0.11,
-      -0.62,
-      -0.55,
-      0.22
-    ],
-    "canh_giac": [
-      0.1,
-      -0.17,
-      0.69,
-      0.09
-    ],
-    "phan_lo": [
-      0.37,
-      -0.51,
-      -0.41,
-      0.1
-    ],
-    "quen_loi": [
-      0.18,
-      0.09,
-      0.48,
-      0.14
-    ],
-    "tham_tho": [
-      0.04,
-      -0.16,
-      0.18,
-      0.03
-    ],
-    "nham_mat": [
-      0.0,
-      0,
-      0.03,
-      1.0
+    "ngoi_xuong": [
+      331,
+      391
     ]
   },
-  "khau_hinh_tieng_Viet": {
-    "nghi": [
-      0.0,
-      0.0
-    ],
-    "a": [
-      0.8,
-      0.23
-    ],
-    "e": [
-      0.4,
-      0.64
-    ],
-    "i": [
-      0.22,
-      0.73
-    ],
-    "o": [
-      0.52,
-      -0.53
-    ],
-    "u": [
-      0.33,
-      -0.75
-    ],
-    "m_b_p": [
-      0.0,
-      -0.2
-    ],
-    "f_v": [
-      0.18,
-      0.23
-    ],
-    "l_n_t": [
-      0.2,
-      0.12
-    ],
-    "k_g": [
-      0.33,
-      0.04
-    ]
-  },
-  "kiem": "15 cấu hình mặt và 10 khẩu hình có thông số. Chưa kiểm chuyển động tự nhiên bằng đoạn phim."
+  "thoai_thu": "Trâu Sắt ơi, mình về nhà thôi. Còn xăng, còn đường, thì còn đi được.",
+  "do_dong": {
+    "truot_ban_chan_mm": 0.0,
+    "sai_khoa_co_chan_mm": 0.06
+  }
 }

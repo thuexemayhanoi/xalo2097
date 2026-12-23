@@ -19,9 +19,10 @@ def gang(s, vl_, day=.0016, ten='gang_tay', den=('lowerarm02',), dai=.045):
     o.parent = s.rig; a = o.modifiers.new('xuong', 'ARMATURE'); a.object = s.rig; d = o.modifiers.new('phong', 'DISPLACE'); d.strength = day; d.mid_level = 0; k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0012; k.offset = 1; u = o.modifiers.new('min', 'SUBSURF'); u.levels = u.render_levels = 1; return o
 def luoi(s, ten, L, *mt, goc=35):
     me = bpy.data.meshes.new(f'{s.ma}_{ten}'); me.from_pydata([tuple(v) for v in L.v], [], L.f); [me.materials.append(m) for m in mt]; me.polygons.foreach_set('material_index', L.k); [setattr(p, 'use_smooth', True) for p in me.polygons]; o = bpy.data.objects.new(me.name, me); s.sc.collection.objects.link(o); e = o.modifiers.new('goc', 'EDGE_SPLIT'); e.split_angle = R(goc); return o
-def kinh(s, vien, kinh_, day_, tran=True):
+def kinh(s, vien, kinh_, day_, tran=True, tren=()):
     """Kính bảo hộ đẩy lên trán (tran) hoặc đeo trước mắt; dây ôm quanh đầu."""
     A, B = G.moc_mat(s); d = (A - B).length; P = G.hinh_goc(s); bv = BVHTree.FromPolygons([Vector(p) for p in P], [tuple(q.vertices) for q in s.body.data.polygons if q.vertices[0] < 13380]); z0 = A.z + (.060 if tran else .0); L = Luoi(); t = (A + B) / 2
+    if tren: V_, F_ = [Vector(p) for p in P], [tuple(q.vertices) for q in s.body.data.polygons if q.vertices[0] < 13380]; [(F_.extend(tuple(len(V_) + i for i in q.vertices) for q in o.data.polygons), V_.extend(Vector(p) for p in G.hinh_goc(s, o))) for o in tren]; bv = BVHTree.FromPolygons(V_, F_)   # đeo ngoài mũ, khăn
     for e in (-1, 1):
         p = Vector((e * d * .52, -1, z0)); h = bv.ray_cast(Vector((p.x, -.6, z0)), Vector((0, 1, 0))); c = h[0]; n = (h[1] + Vector((0, -1, 0)) * .8).normalized(); Q = n.to_track_quat('Z', 'Y').to_matrix(); r = d * .40
         for a, b, k, h0, h1 in ((1.0, .86, 0, .004, .020), (1.05, .90, 2, -.001, .006)):

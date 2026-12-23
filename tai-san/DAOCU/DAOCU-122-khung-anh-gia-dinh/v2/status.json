@@ -2,21 +2,47 @@
   "ma": "DAOCU-122",
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "go": "034",
-    "son_kem": "004",
-    "DAOCU-122_in_mo": "034"
-  },
-  "tam_giac": 744,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "diem_qa": null,
+  "tam_giac": 7574,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.39,
+    0.055,
+    0.295
   ],
-  "giay_render": 29.14,
-  "bo_nho_dinh_mib": 487.6,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.39,
+    0.1227,
+    0.295
+  ],
+  "object_v1_giu_ten": 8,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-122_VL-009",
+    "DAOCU-122_VL-021",
+    "DAOCU-122_VL-034",
+    "DAOCU-122_bo_giay",
+    "DAOCU-122_lung_nhung"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 16.48,
+    "goc-2.png": 4.53,
+    "can-canh.png": 30.15
+  },
+  "ram_dinh_mib": 751.2,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 6,
+    "con_ho": []
+  },
+  "ghi_chu": "Ảnh ba người vẽ bằng khối chiếu phẳng, không dùng ảnh hay mặt người thật; V1 để bóng trơn"
 }

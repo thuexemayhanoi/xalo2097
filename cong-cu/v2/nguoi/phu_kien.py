@@ -2,13 +2,17 @@
 from do_them import *
 import do_them as T
 from do_dung import luoi
+from mathutils import Euler
 class Do(dict):
     """Bảng vật liệu hay dùng, chỉ tạo khi gọi tới."""
     def __init__(s, N): super().__init__(); s.N = N
     def __missing__(s, k):
         N = s.N; V = lambda ten, mau, **kw: T.vai_moi(N, ten, mau, **kw); P = lambda ten, mau, nh, kim=0.: _giu(G.vl(N, ten, mau, nh, kim))
-        s[k] = dict(da_nau=lambda: V('da_nau', (.115, .058, .030), det=500, ban=.35, bac=.10, nhau=.4, nham=.55), da_den=lambda: V('da_den', (.026, .024, .023), det=460, ban=.22, bac=.35, nhau=.5, nham=.46), den=lambda: V('vai_den', (.040, .042, .045), ban=.2), thep=lambda: P('thep_xuoc', (.52, .52, .50), .34, 1.), dong=lambda: P('dong_thau', (.46, .30, .13), .36, 1.), toi=lambda: P('thep_toi', (.075, .078, .082), .48, .8), cao_su=lambda: V('cao_su', (.030, .031, .033), ban=.35, bac=.15, nhau=.25, nham=.62, det=260), trang=lambda: P('trang_nga', (.66, .64, .58), .55), kinh=lambda: _kinh(N))[k](); return s[k]
+        s[k] = dict(da_nau=lambda: V('da_nau', (.115, .058, .030), det=500, ban=.35, bac=.10, nhau=.4, nham=.55), da_den=lambda: V('da_den', (.026, .024, .023), det=460, ban=.22, bac=.06, nhau=.5, nham=.46), den=lambda: V('vai_den', (.040, .042, .045), ban=.2), thep=lambda: P('thep_xuoc', (.52, .52, .50), .34, 1.), dong=lambda: kim_cu(N, 'dong_thau', (.40, .255, .105), (.10, .115, .070), .40), toi=lambda: P('thep_toi', (.075, .078, .082), .48, .8), cao_su=lambda: V('cao_su', (.030, .031, .033), ban=.35, bac=.15, nhau=.25, nham=.62, det=260), trang=lambda: P('trang_nga', (.66, .64, .58), .55), kinh=lambda: _kinh(N))[k](); return s[k]
 def _giu(m): m.use_fake_user = True; return m
+def kim_cu(N, ten, mau, ten_xin, nham=.42):
+    """Kim loại cũ: nhám không đều, xỉn và bẩn ở chỗ lõm, sáng ở gờ hay chạm."""
+    m = _giu(G.vl(N, ten, mau, nham, 1.)); n, K, b = G._nut(m); v = G._toado(n); x = G._map(n, K, G._mt(n, K, 'ADD', G._nhieu(n, K, v, 14, 7, .65), G._mt(n, K, 'MULTIPLY', G._nhieu(n, K, v, 60, 4), .35)), .52, .82); K.new(G._tron(n, K, G._mt(n, K, 'MULTIPLY', x, .85), mau, ten_xin), b.inputs['Base Color']); K.new(G._map(n, K, x, 0, 1, nham, .72), b.inputs['Roughness']); K.new(G._map(n, K, x, 0, 1, 1, .45), b.inputs['Metallic']); return m
 def _kinh(N, mau=(.045, .060, .062)): m = _giu(G.vl(N, 'kinh_khoi', mau, .06)); m.node_tree.nodes['Principled BSDF'].inputs['Coat Weight'].default_value = 1; return m
 def kinh_trong(N, ten='kinh_trong', nhuom=(.95, .985, .99), phan=.06):
     """Kính trong nhìn thấy mặt: trong suốt là chính, thêm phản chiếu ở mép."""
@@ -32,17 +36,21 @@ def ao_choang_lung(s, ten, mt, z1, mo=62, loe=.16, nep=.026, day=.003):
         t = j / hang
         for i in range(cot + 1): a = R(mo + (360 - 2 * mo) * i / cot); r = R_[j, i] + loe * t ** 1.3 + nep * min(1, t * 2.2) * math.sin(i / cot * math.tau * 5.5 + ph + .7 * math.sin(2.4 * t)); V.append(Vector((math.sin(a) * r, c.y - math.cos(a) * r, ZZ[j, i])))
     n = cot + 1; F = [(j * n + i, (j + 1) * n + i, (j + 1) * n + i + 1, j * n + i + 1) for j in range(hang) for i in range(cot)]; zh = B['upperleg01.L'].head_local.z
+    if z1 > zh + .05:   # áo choàng ngắn: hai bên theo cánh tay hạ xuống, giữa theo lưng
+        def ngan(p, w):
+            b = max(0, min(1, (abs(p.x) - .085) / .13)); sd = 'L' if p.x > 0 else 'R'; return {'spine01': (1 - b) * .8, 'spine02': (1 - b) * .2, 'clavicle.' + sd: b * .22, 'upperarm01.' + sd: b * .78}
+        return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), True, False, ngan)
     def sua(p, w): k = max(0, min(1, (p.z - zh) / .30)); u = max(0, min(1, (zh - p.z) / .6)); return {'spine01': k * .8, 'spine02': k * .2, 'spine04': (1 - k) * (1 - u) * .7, 'root': (1 - k) * (.3 + .4 * u), 'upperleg01.L': (1 - k) * u * .15, 'upperleg01.R': (1 - k) * u * .15}
     return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), True, False, sua)
 def mu_trum(s, mt, ten='mu_trum', w=.112, cao=.022, tru=.030, sau=.135, day=.004, xuong_=.15):
     """Mũ trùm: ống vải bao đầu, hở mặt, chân mũ phủ lên cổ và vai."""
     bv, c, d = T._dau(s); zt = bv.ray_cast(Vector((0, c.y, c.z + .5)), Vector((0, 0, -1)))[0].z; nv, na, nd = 18, 22, 9; V = []; zc = c.z + .01; H = zt + cao - zc; y0, y1 = c.y - .088 - tru, c.y + sau; zv = c.z - .125 - xuong_ * .55
     for j in range(nv + 1):
-        t = j / nv; y = y0 + (y1 - y0) * t; k = math.sqrt(max(.03, 1 - (max(0, t - .42) / .60) ** 2.3)); mep = -.016 * math.exp(-(t / .06) ** 2)
-        for i in range(nd): q = 1 - i / nd; zz = zv + (zc - zv) * (1 - q); r = w * k * (1 - .20 * math.sin(q * math.pi / 2)) + .030 * max(0, q - .75) * 4 * (1 - .3 * t); V.append(Vector((r + .003 * math.sin(9 * t + 5 * q), y - .030 * q * (1 - t) + .012 * math.sin(q * 7), zz)))
+        t = j / nv; g_ = max(0, t - .38) / .62 * math.pi / 2; y = y0 + (y1 - y0) * (min(t, .38) if t <= .38 else .38 + .62 * math.sin(g_)); k = max(.0, math.cos(g_)) ** .85 if j < nv else 0; mep = -.016 * math.exp(-(t / .06) ** 2)
+        for i in range(nd): q = 1 - i / nd; zz = zv + (zc - zv) * (1 - q); r = w * k * (1 - .20 * math.sin(q * math.pi / 2)) + .030 * k * max(0, q - .75) * 4 * (1 - .3 * t); V.append(Vector((r + .003 * math.sin(9 * t + 5 * q), y - .030 * q * (1 - t) + .012 * math.sin(q * 7), zz)))
         for i in range(na + 1): f = math.pi * i / na; V.append(Vector(((w * k + mep) * math.cos(f), y + .018 * math.sin(f) * (1 - t) * -1, zc + (H * (k ** .8) + mep) * math.sin(f) + .003 * math.sin(6 * f + 5 * t))))
-        for i in range(nd): q = (i + 1) / nd; zz = zv + (zc - zv) * (1 - q); r = w * k * (1 - .20 * math.sin(q * math.pi / 2)) + .030 * max(0, q - .75) * 4 * (1 - .3 * t); V.append(Vector((-r - .003 * math.sin(8 * t + 4 * q), y - .030 * q * (1 - t) + .012 * math.sin(q * 7), zz)))
-    n = 2 * nd + na + 1; F = [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i) for j in range(nv) for i in range(n - 1)]; F.append(tuple(nv * n + i for i in range(n))[::-1]); za, zb = c.z - .045, zv
+        for i in range(nd): q = (i + 1) / nd; zz = zv + (zc - zv) * (1 - q); r = w * k * (1 - .20 * math.sin(q * math.pi / 2)) + .030 * k * max(0, q - .75) * 4 * (1 - .3 * t); V.append(Vector((-r - .003 * math.sin(8 * t + 4 * q), y - .030 * q * (1 - t) + .012 * math.sin(q * 7), zz)))
+    n = 2 * nd + na + 1; F = [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i) for j in range(nv) for i in range(n - 1)]; za, zb = c.z - .045, zv
     def sua(p, w_): k = max(0, min(1, (p.z - (zb + .03)) / (za - zb - .03))); return {'head': k, 'neck01': (1 - k) * .4, 'spine01': (1 - k) * .6}
     return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), False, True, sua)
 def mat_na(s, cao_su, kl, ten='mat_na_tho', loc=True):
@@ -137,5 +145,5 @@ def chia_khoa(s, kl, dong, ben=-1):
     """Chùm chìa khóa lớn treo cạp quần."""
     bv = T.cay(s, True, False); z = T.z_(s, .06); p = bv.ray_cast(Vector((ben * .115, -1, z)), Vector((0, 1, 0)))[0] + Vector((0, -.012, 0)); L = Luoi(); G_ = random.Random(3); L.ring(tuple(p + Vector((0, 0, -.030))), .030, .0026, 'Y', 40, 8, 0); L.tube([p + Vector((0, .006, .030)), p + Vector((0, -.002, .012)), p + Vector((0, 0, -.001))], .0035, 8, 0)
     for i in range(9):
-        g = R(-62 + 15.5 * i); M = Euler((R(G_.uniform(-9, 9)), g, R(G_.uniform(-14, 14)))).to_matrix(); q = p + Vector((math.sin(-g) * .030, -.003 + .0022 * (i % 3), -.030 - math.cos(g) * .030)); l = G_.uniform(.055, .078); W = Luoi(); k = i % 2; W.ring((0, 0, -.012), .010, .0024, 'Y', 24, 6, k); W.cyl((0, 0, -.022 - l / 2), .0026, l, 'Z', 12, .0006, k); [W.box((.006, 0, -.022 - l + .005 + .008 * a), (.011, .0028, .0045), .0005, 1, None, k) for a in range(2 + i % 2)]; L.nhap(W, None, M, q)
+        g = R(-26 + 6.5 * i); M = Euler((R(G_.uniform(-9, 9)), g, R(G_.uniform(-14, 14)))).to_matrix(); q = p + Vector((math.sin(-g) * .030, -.003 + .0022 * (i % 3), -.030 - math.cos(g) * .030)); l = G_.uniform(.055, .078); W = Luoi(); k = i % 2; W.ring((0, 0, -.012), .010, .0024, 'Y', 24, 6, k); W.cyl((0, 0, -.022 - l / 2), .0026, l, 'Z', 12, .0006, k); [W.box((.006, 0, -.022 - l + .005 + .008 * a), (.011, .0028, .0045), .0005, 1, None, k) for a in range(2 + i % 2)]; L.nhap(W, None, M, q)
     return bo_xuong(s, luoi(s, 'chum_chia_khoa', L, kl, dong), 'root')

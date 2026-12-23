@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-019",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 16252,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
+  "tam_giac": 16040,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.2189,
@@ -11,7 +11,7 @@
     0.6873
   ],
   "kich_thuoc_v2_m": [
-    0.2495,
+    0.2523,
     0.1375,
     0.6876
   ],
@@ -29,18 +29,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 11.75,
-    "goc-2.png": 4.76,
-    "can-canh.png": 26.79
+    "preview.png": 9.29,
+    "goc-2.png": 2.81,
+    "can-canh.png": 19.9
   },
-  "ram_dinh_mib": 751.7,
+  "ram_dinh_mib": 746.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vệt dầu dưới bu lông đáy bên trái thò khỏi mép vỏ 10 mm, thành dải xám trong treo giữa không khí. Rất rõ ở can-canh, vẫn thấy ở preview và goc-2. Vệt bên phải đè ngang trước mắt xích. Cắt vệt tại mép nắp (z 0,421) hoặc cho bám theo viền.",
-    "Vệt dầu giữa vỡ thành các ô vuông và gạch thẳng, nhìn như nét vẽ lỗi, không như dầu chảy.",
-    "Các khe tối nhọn trên hông vỏ vẫn như vết rách.",
-    "Số 1 của \"1 TẤN\" đọc như chữ I."
+    "Năm vệt dầu dài ngắn đều nhau, mép thẳng, nhìn gần giống bóng đổ của bu lông.",
+    "Mép ngoài vệt dầu dưới hai bu lông hông treo trước mặt vát tới 13,9 mm. Quay sát từ bên hông có thể lộ.",
+    "Số 1 của \"1000\" không có nét hất, đọc gần như chữ I.",
+    "Nắp sau trơn, không bu lông, không vết dùng."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -52,23 +52,24 @@
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 12,
+    "ky_thuat": 14,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
-    "Mở .blend: 16.252 (có 442 tam giác ẩn) tam giác, 0,250×0,138×0,688 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Lỗi cũ 6 mảnh mũi tên cạnh bu lông: đã hết, 6 lưới son_bong đã ẩn khi dựng, ảnh không còn thấy.",
-    "Lỗi cũ ba thanh dầu đen như khe đục: đã thay bằng vệt mờ chảy từ bu lông và trục.",
-    "Lỗi cũ khe tối nhọn trên hông vỏ: CÒN.",
-    "Lỗi mới, đo được: lưới DAOCU-019_vet_mo_loang phẳng ở y = -0,078, xuống tới z 0,401, trong khi viền vỏ hết ở z 0,411. Hai vệt dưới hai bu lông đáy thừa 10 mm ra ngoài vỏ.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Mở .blend: 16.040 (có 442 tam giác ẩn) tam giác, 0,252×0,138×0,688 m; hệ mét, tỉ lệ 1, đáy cách sàn 1,7 mm, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ vệt dầu thò khỏi mép vỏ: đã hết. Đáy vệt nay ở z 0,4235, trước là 0,401. Ảnh không còn dải treo giữa không khí.",
+    "Lỗi cũ vệt giữa vỡ ô vuông: đã hết, nay là vệt mờ liền từ trục xuống.",
+    "Lỗi cũ khe tối nhọn trên hông: đã hết, nay là rãnh ghép thẳng có mòn cạnh.",
+    "Lỗi cũ chữ \"1 TẤN\": đã đổi thành \"1000 KG\", đọc rõ.",
+    "Đo bằng tia: 44/525 đỉnh vệt dầu cách mặt vỏ hơn 1,5 mm, xa nhất 13,9 mm, ở mép ngoài hai vệt bu lông hông (x ±0,0835, z 0,475). Phần này đã mờ, ảnh giao không thấy hở.",
     "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "13"
+  "lan_kiem": 4,
+  "lo_v2": "18"
 }

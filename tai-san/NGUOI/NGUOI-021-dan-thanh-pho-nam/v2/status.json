@@ -1,17 +1,95 @@
 {
   "ma": "NGUOI-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Lưới loft nhân vật hoàn toàn mới, dùng shader nguyên bản từ scene.py; không dùng mẫu mặt người thật.; thuộc chủ dự án.",
-  "giay_phep": "Ngoại hình gốc của dự án, rig và nét mặt tự dựng.",
-  "so_bien_the": 3,
-  "so_bieu_cam": 15,
-  "so_khau_hinh": 10,
-  "gioi_han": "Chưa thử đi/ngồi tự nhiên hoặc lồng thoại; chưa render clip.",
-  "render_giay": [
-    38.26,
-    27.94
+  "trang_thai": "Lỗi",
+  "diem_qa": 71,
+  "so_ban": 3,
+  "tam_giac_luoi_goc": [
+    57506,
+    57928,
+    58812
   ],
-  "ram_dinh_mib": 521.9,
-  "tong_giay": 74.11
+  "chieu_cao_m": [
+    1.737,
+    1.652,
+    1.788
+  ],
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 3,
+  "soi_toc": [
+    19542,
+    17771,
+    21579
+  ],
+  "truot_ban_chan_mm": 0.0,
+  "sai_khoa_co_chan_mm": 0.06,
+  "blend_mb": 18.5,
+  "tep": [
+    "NGUOI-021.blend",
+    "ban-nhe-dam-dong.png",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15-ban-1.jpg",
+    "bieu-cam-15-ban-2.jpg",
+    "bieu-cam-15-ban-3.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "goc-ben.png",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "status.json",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1134,
+  "tong_giay": 1481,
+  "ram_dinh_mib": 1960.6,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-021",
+  "ban_nhe_tam_giac": [
+    12000,
+    12000,
+    12000
+  ],
+  "loi_con_lai": [
+    "LỖI CHÍNH: cả 3 người lơ lửng khoảng 22 mm. Hạ rig để đáy đế giày về z = 0, cả bản nhẹ (cùng bộ xương), rồi dựng lại ảnh và clip.",
+    "LỖI CHÍNH: áo ghi lê người 2 rách răng cưa ở hai vạt trước, đứt ở ngực trên, không nối lên vai; hai mảnh đen nổi sau cổ áo; gấu áo hở vệt đỏ. Thấy ngay ở trung cảnh. Hồ sơ chỉ ghi là gợn khi nhìn gần, chưa đúng mức. Dựng lại ghi lê bằng lưới riêng, đẩy ra ngoài áo 6 đến 8 mm.",
+    "Tóc người 1 như mũ bơi: mép trán dày, tròn đều, có vệt tóc rơi trên thái dương trái và trán.",
+    "Mũ lưỡi trai người 3: khe đen giữa vành và chỏm, hai đầu vành cắt vuông, trông như nhựa.",
+    "Áo thun, áo dài tay và quần gần như không có nếp, vai phồng, dấu dùng rất ít. Trông như ma nơ canh.",
+    "Cười lớn và quát chỉ thấy răng dưới.",
+    "Hồ sơ ghi trang_phuc 3 nhưng spec chỉ có một bộ mỗi người. Nên ghi rõ là 3 người, mỗi người 1 bộ."
+  ],
+  "anh_ban_nhap_cu": [
+    "goc-ben.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 12,
+    "phong_cach": 11,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở cỡ gốc: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong. Tách 16 khung clip biểu cảm, 20 khung clip đi và ngồi.",
+    "Mở .blend: hệ mét, 3 bộ xương 163 xương, cao theo hồ sơ 1,737 / 1,652 / 1,788 m; bản nhẹ có thật, 12.000 tam giác mỗi người. Không thiếu ảnh ngoài, không nút lỗi.",
+    "Đo đế giày so với sàn z = 0: cả 3 người lơ lửng khoảng 22 mm khi đứng, đi và ngồi. Khe hở và bóng rời chân thấy rõ ở preview, xoay 8 góc và clip.",
+    "Nguồn lỗi: cong-cu/v2/nguoi/nen_ng.py dòng 43 cộng thêm 0,025 m vào rig.location.z.",
+    "Đo áo ghi lê người 2: 223/1.328 đỉnh chìm dưới áo đỏ.",
+    "Đo ngồi khung 391: hai tay cả 3 người lún trong quần áo khoảng 52 đến 73 mm (chỉ số có thể cao hơn mắt thấy); nhìn ảnh thì ngón tay lún vừa.",
+    "15 biểu cảm đủ cho cả 3 người, phân biệt được. Khẩu hình chỉ có ảnh của người 1. Đi không thấy trượt chân.",
+    "Thu 160 px và đen trắng: vẫn thấy 3 người khác áo, khác mũ tóc. Phiếu 2.3: câu 1, 2, 3 đạt; câu 4 không đạt vì vải trơn; câu 5 đạt một phần.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa dựng cạnh Trâu Sắt trong cùng khung (chỉ đặt hai ảnh 160 px cạnh nhau); chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "17",
+  "cap_nhat": "2026-12-23"
 }

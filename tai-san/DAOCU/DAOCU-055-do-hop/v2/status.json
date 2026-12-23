@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-055",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 17260,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,11 +38,39 @@
   "ram_dinh_mib": 769.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Hộp mới: hai đầu nhãn hở 5,6 mm thành vạch đen suốt chiều cao, rõ ở goc-2. Kéo nhãn chồng mép 3 đến 5 mm.",
+    "Hộp cũ: số 9 và chữ \"BÒ HẦM\" rơi vào chỗ móp, ở preview khó đọc. Nên xoay chỗ móp sang bên.",
+    "Mép rách của nhãn cũ là đường cắt thẳng, chưa có xơ giấy.",
+    "Bản đã dùng mới chỉ cũ và móp, chưa có hộp mở nắp (hồ sơ đã ghi)."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 4,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Mở .blend: 17.260 tam giác, 0,334×0,122×0,133 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đĩa đỏ bị giấy đâm xuyên, giống khuôn mặt: đã hết. Nay là hình tô nóng bốc khói, dò tia không còn chỗ bị che.",
+    "Lỗi cũ sọc đỏ bay khỏi mép giấy rách: đã hết. 485 đỉnh sọc cách giấy xa nhất 0,46 mm.",
+    "Lỗi cũ cỡ hộp sai nhãn: đã đổi nhãn sang \"1 kg\", hợp với thân khoảng 1,1 lít.",
+    "Lỗi cũ chữ gãy đoạn: đỡ nhiều, chữ O đã tròn ở trung cảnh.",
+    "Lỗi cũ khe đen ở mép nối nhãn hộp mới: CÒN. Đo khe 5,6 mm, ở góc -40 đến -35 độ, phía sau bên phải.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "18"
 }

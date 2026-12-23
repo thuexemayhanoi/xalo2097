@@ -161,7 +161,7 @@ def moc_mat(s):
     e = hinh_goc(s, s.phu.get('high-poly') or s.phu.get('low-poly')); L, Rr = e[e[:, 0] > 0].mean(0), e[e[:, 0] < 0].mean(0); return Vector(L), Vector(Rr)
 def thuoc_tinh(s, ten, v):
     a = s.body.data.attributes.get(ten) or s.body.data.attributes.new(ten, 'FLOAT', 'POINT'); a.data.foreach_set('value', np.asarray(v, np.float32))
-def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None):
+def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao=1.):
     """Da: tán xạ dưới da nhẹ, lỗ chân lông mịn, vùng trán–mũi hơi bóng, má mũi tai hơi hồng. Không đổi khối mặt."""
     P = hinh_goc(s); L, Rr = moc_mat(s); d = (L - Rr).length; c = (L + Rr) / 2; f = lambda x, y, z, r: np.exp(-(((P - np.array([x, y, z])) / np.array(r)) ** 2).sum(1)); y = c.y - .02
     bong = np.clip(f(0, y - .02, c.z + .75 * d, (.8 * d, .06, .5 * d)) + f(0, y - .035, c.z - .55 * d, (.26 * d, .05, .6 * d)) + .5 * f(0, y - .01, c.z - 2.0 * d, (.4 * d, .05, .25 * d)), 0, 1); hong = np.clip(sum(f(e * .72 * d, y, c.z - .75 * d, (.42 * d, .06, .36 * d)) for e in (-1, 1)) + 1.1 * f(0, y - .035, c.z - .72 * d, (.24 * d, .05, .25 * d)), 0, 1)
@@ -176,6 +176,7 @@ def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None):
         for n in [n for n in N if n.type == 'ATTRIBUTE' and n.attribute_name == 'Khai_stubble']:   # râu lún phún: chấm li ti thay cho mảng xám phẳng
             for l in list(n.outputs['Fac'].links): K.new(_mt(N, K, 'MULTIPLY', at('da_rau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 1700, 1), .47, .60), .42), .10), True), l.to_socket)
         if nhan: col = _tron(N, K, .8, col, nhan, 'MULTIPLY')
+        if bao != 1 and not isinstance(col, tuple): h_ = N.new('ShaderNodeHueSaturation'); h_.inputs['Saturation'].default_value = bao; K.new(col, h_.inputs['Color']); col = h_.outputs[0]
         if not m.name.endswith(('.lips', 'nails')):
             col = _tron(N, K, _mt(N, K, 'MULTIPLY', at('da_hong'), do_ * 2.2), col, (.62, .20, .13), 'SOFT_LIGHT'); g = _map(N, K, _nhieu(N, K, T, 38, 5, .62), .32, .68, .90, 1.08); col = _tron(N, K, 1.0, col, (lambda c_: (K.new(g, c_.inputs[0]), K.new(g, c_.inputs[1]), K.new(g, c_.inputs[2]), c_.outputs[0])[3])(N.new('ShaderNodeCombineXYZ')), 'MULTIPLY')
             if tan: h = _map(N, K, _nhieu(N, K, T, 260, 2), .66, .74, 0, tan); col = _tron(N, K, h, col, (.20, .09, .045))
@@ -208,7 +209,7 @@ def anh_alpha(o):
     def f_(p, f):
         q = o.data.polygons[f]; W = [1 / ((Vector(p) - H[v]).length + 1e-5) ** 2 for v in q.vertices]; t = sum(W); u = sum(uv[l].uv[0] * k for l, k in zip(q.loop_indices, W)) / t; v = sum(uv[l].uv[1] * k for l, k in zip(q.loop_indices, W)) / t; return float(a[int(v % 1 * h) % h, int(u % 1 * w) % w])
     return f_
-def toc_soi(s, key, kieu='vuot', n=24000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00010, giu=.58, xa=.011, an=('Swept lock',)):
+def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True):
     """Tóc ngắn từng sợi: mọc trên da đầu nơi kiểu tóc CC0 phủ, chải theo hướng, chụm lọn ở ngọn. kieu: vuot (vuốt sau), re (rẽ ngôi), dung (húi cua)."""
     G = np.random.default_rng(seed); o = s.phu[key]; P = hinh_goc(s); H = hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .085, L.z + .02)); gi = s.body.vertex_groups['body'].index if 'body' in s.body.vertex_groups else None
     me = s.body.data; F = [q for q in me.polygons if P[q.vertices[0]][2] > L.z - .10 and q.vertices[0] < 13380]; T = []
@@ -231,6 +232,7 @@ def toc_soi(s, key, kieu='vuot', n=24000, dai=(.046, .014, .010), nang=.013, lec
     cd = bpy.data.hair_curves.new(f'{s.ma}_toc_soi'); cd.add_curves([pt] * n); cd.position_data.foreach_set('vector', Q.astype(np.float32).ravel()); ra = cd.attributes.get('radius') or cd.attributes.new('radius', 'FLOAT', 'POINT'); ra.data.foreach_set('value', np.tile(np.linspace(ban_kinh, ban_kinh * .35, pt), n).astype(np.float32)); q = bpy.data.objects.new(cd.name, cd); s.sc.collection.objects.link(q); cd.materials.append(vl_toc(f'{s.ma}_toc', mau)); gan_xuong(s, q, 'head'); s.toc = q
     for sl in o.material_slots:
         N, K, b = _nut(sl.material); [K.remove(l) for l in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value = (*[x * .6 for x in mau], 1); b.inputs['Roughness'].default_value = .85; b.inputs['Specular IOR Level'].default_value = .1
+    if the_an: o.hide_render = o.hide_viewport = True   # mảng thẻ tóc CC0 chỉ dùng làm khuôn mọc sợi
     for x in s.rig.children:
         if x.name.startswith(an): x.hide_render = x.hide_viewport = True
     return n

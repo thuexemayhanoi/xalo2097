@@ -1,0 +1,75 @@
+{
+  "ma": "DAOCU-076",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 14811,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.338,
+    0.377,
+    3.096
+  ],
+  "kich_thuoc_v2_m": [
+    0.336,
+    0.4066,
+    3.082
+  ],
+  "object_v1_giu_ten": 12,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 7,
+  "vat_lieu": [
+    "DAOCU-076_VL-002",
+    "DAOCU-076_VL-005",
+    "DAOCU-076_VL-017",
+    "DAOCU-076_VL-019",
+    "DAOCU-076_giay_dan",
+    "DAOCU-076_son_hop"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 7.74,
+    "goc-2.png": 2.32,
+    "can-canh.png": 11.51
+  },
+  "ram_dinh_mib": 762.1,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Đèn đỏ đang sáng ra màu hồng nhạt, phẳng, mất vân thấu kính; thấy ở preview và can-canh. Giảm mức phát sáng từ 7 xuống khoảng 2 đến 3.",
+    "Số \"09\" dưới đèn xanh bị vành đèn che nửa trên, nhìn như \"U9\". Dời xuống hoặc sang hông hộp.",
+    "Chất 2097 rất ít, trông như đèn giao thông thời nay. Chữ Việt chỉ có \"CHỜ\" nhỏ trên nút, trung cảnh không thấy. Nên thêm biển chữ hoặc màn đếm giây.",
+    "Giấy dán ghi trong hồ sơ không đọc ra là giấy."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "ghi_chu": "Thêm nút người đi bộ, giấy dán cũ; đèn đỏ đang sáng",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Chấm lần đầu. Mở .blend: 14.811 tam giác, 0,336×0,407×3,082 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, vào nút người đi bộ: có chữ \"CHỜ\" đọc được. Tờ giấy dán ở z 1,62 đến 1,82 không nhận ra, lẫn vào thép cột.",
+    "Đo số \"09\": chữ ở z 2,409 đến 2,430, y -0,117; vành đèn xanh xuống tới z 2,423 và nhô ra y -0,148, nên che nửa trên của số.",
+    "Đo vật liệu thấu kính đỏ: phát sáng 7,0, qua AgX bị bạc thành hồng nhạt.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "18"
+}
