@@ -1,8 +1,8 @@
 {
   "ma": "VL-055",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,11 +61,36 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vân sợi là vật liệu cho mảng tóc; cận mặt phải dùng tóc sợi thật như NGUOI-001",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
+    "Trên mặt lưới trông như gỗ: preview.png hai cầu lớn x 125-467, y 120-268 và hai tấm phẳng y 268-378; ảnh thử hình đầu bản bẩn cũng vậy. Giảm chênh màu giữa các dải lọn (nhiễu 120 và 70), giảm độ đậm bụi 0,55 xuống khoảng 0,3, thêm lọn đan chéo và gờ lọn nổi.",
+    "Mép nối ngang đổi hướng vân trên cầu bẩn: preview.png x 330-440, y quanh 165. Trải UV mẫu cầu theo trụ, dồn mép nối ra sau.",
+    "Hai vệt sáng chéo ở kiem-lap.png: từ (0,100) tới (180,0) và từ (400,325) tới (700,170), vệt sau cắt thẳng đứng ở x = 400. Chưa rõ nguyên nhân; thử tắt Rotation 0,25 của lớp bóng dị hướng và lệch hướng bóng theo từng lọn.",
+    "Người ở gần máy phải dùng tóc sợi thật, không dùng bản mặt lưới."
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở: ảnh ghép, preview.png, can-canh.png, kiem-lap.png, so với bản lô 27; đọc shader v055; một ảnh thử 480x270, 8 mẫu, hai khối hình đầu, cùng góc với lần trước. kiem-cau-mat-phang.png là nháp cũ theo status.json, không dùng để chấm.",
+    "Kỹ thuật: .blend 1,74 MB, 9.504 tam giác, hệ mét, object V1 19/19 không lệch, không vật liệu trống, không nút lỗi.",
+    "Lỗi cũ 1, hai vệt sáng chéo ở kiem-lap: ĐỠ. Mờ và mềm hơn, nhưng vẫn thấy cả hai; vệt phải bị cắt thẳng ở x = 400.",
+    "Lỗi cũ 2, cầu lớn giống gỗ đánh bóng và lộ mép nối: CÒN. Bớt bóng nhưng dải màu rộng chạy song song nay giống gỗ óc chó hơn; mép nối ngang trên cầu bẩn rõ hơn.",
+    "Lỗi cũ 3, bụi loang tròn: HẾT trên mặt lưới, bụi nay chạy dọc sợi.",
+    "Lỗi cũ 4, chỉ hợp mảng tóc ở xa: CÒN, status.json đã ghi rõ giới hạn này.",
+    "Điểm tốt: hai mẫu tóc sợi thật ở preview.png đọc ra tóc ngay; can-canh.png sợi mảnh, đúng cỡ.",
+    "Thu 160 px: chỉ hai mẫu sợi thật đọc ra tóc; cầu và tấm phẳng đọc ra gỗ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép chung khung với Trâu Sắt hay cảnh phim thật, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "31"
 }

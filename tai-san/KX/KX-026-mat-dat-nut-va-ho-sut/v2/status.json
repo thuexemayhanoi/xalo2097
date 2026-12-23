@@ -1,8 +1,8 @@
 {
   "ma": "KX-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_boi_canh": 199239,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,36 @@
   "tong_giay_render": 2407,
   "ram_dinh_mib": 1039.3,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Bụi kem đặc che vết nứt ở clip a khung 6-20. Lùi bụi khoảng 8 khung hoặc giảm độ đặc đoạn đầu.",
+    "Bó vỉa trái và vạch mép đường cụt ở y = 11 m: preview.png x 380-435, y 98-110. Kéo dài tới hết khung.",
+    "Vạch chấm trắng mảnh ở mép y = 11 m của bản b.",
+    "Nhà xa là hộp đơn giản, chưa có dấu hiệu năm 2097; cảnh ngả nâu một màu, thiếu cặp nóng lạnh.",
+    "Khoảng nửa số mảng rơi cắm xuyên đáy hố, chỉ lộ nếu quay thẳng xuống lòng hố."
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-026 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động"
+  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở: ảnh ghép, preview.png, bien-the-b.png, fx-alpha.png, clip a và b tách đủ 60 khung, lop-alpha.webm; mở .blend, đo khóa chuyển động và dữ liệu bụi.",
+    "Kỹ thuật: .blend 2,28 MB, 104.857 tam giác, hệ mét, object V1 còn đủ, không vật liệu trống, không nút lỗi. Mỗi biến thể 51 mảng đường; khung 120 không mảng nào nhô trên mặt đường.",
+    "Lỗi cũ 1, lỗ trắng cuối khe ở bản b: HẾT gần hết. Chỉ còn vạch chấm trắng mảnh ở bien-the-b.png x 630-668, y 125-129.",
+    "Lỗi cũ 2, bụi thành cục chạy trước vết nứt: ĐỠ. Nay là dải bụi liền bám vết nứt; đầu gần vẫn đi trước mảng rơi khoảng 8 khung cảnh.",
+    "Lỗi cũ 3, lớp alpha thiếu vách và lòng hố: HẾT.",
+    "Lỗi cũ 4, đất trái bó vỉa loang nâu: HẾT. Lỗi cũ 5, vệt bóng kim loại trên đường: HẾT.",
+    "Đúng yêu cầu: nứt chạy theo đường, mảng gãy, bụi phụt, hố lan dần. Mặt gãy thấy lớp nhựa, đá dăm, đất. Hai biến thể khác rõ.",
+    "Thu 160 px và đen trắng: vẫn đọc rõ hố và vết nứt.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép chung khung với Trâu Sắt hay cảnh phim thật, chưa đo lại thời gian render. Clip chấm qua khung tách ra. Khối VDB không có trong git, phải tạo lại từ npz bằng nen_kx.py; bước tạo lại này chưa thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "30"
 }

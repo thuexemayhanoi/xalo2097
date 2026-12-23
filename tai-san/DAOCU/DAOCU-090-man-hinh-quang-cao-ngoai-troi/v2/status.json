@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-090",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 8559,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 10351,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     2.18,
@@ -26,6 +26,7 @@
     "DAOCU-090_VL-029",
     "DAOCU-090_VL-059",
     "DAOCU-090_giay_dan",
+    "DAOCU-090_khung_son_xam",
     "DAOCU-090_son_xanh_pho"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -33,43 +34,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 12.06,
-    "goc-2.png": 4.06,
-    "can-canh.png": 14.69
+    "preview.png": 14.25,
+    "goc-2.png": 5.96,
+    "can-canh.png": 30.76
   },
-  "ram_dinh_mib": 762.9,
+  "ram_dinh_mib": 767.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Chữ \"TUYẾN SỐ 9\" và \"CHUYẾN KẾ · 06:42\" gãy nét, đáy chữ U nhọn như chữ V. Đây là phần chính của màn hình. Tăng độ mịn chữ như đã làm với số 40 của DAOCU-078.",
-    "Bốn ô vuông đen trên mặt trước hai cột trông như lỗi hình, một ô đè lên giấy dán. Bỏ, hoặc chuyển ra mặt sau chỗ kẹp cáp, hoặc làm thành nắp hộp điện có viền và ốc.",
-    "Bốn góc khung là khối đen đặc, không đọc ra chất liệu."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 106,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
-    "Mở .blend: 8.559 tam giác, 2,180×0,580×2,130 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đếm lưới chữ: \"U\" 12 đỉnh, \"S\" 10, \"9\" 12, \"Ố\" 24; đáy chữ U thành mũi nhọn, lòng số 9 thành hình thoi. Thấy ngay ở preview.",
-    "Đo: bốn miếng đen 50×50 mm gắn mặt trước hai cột, ở z 0,525 đến 0,665, nhô ra khoảng 5 mm. Miếng trên của cột trái đè lên tờ giấy dán.",
-    "Không thấy địa danh thật hoặc nhãn hiệu. Còn dư khoảng 11.000 tam giác.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "26"
+  }
 }

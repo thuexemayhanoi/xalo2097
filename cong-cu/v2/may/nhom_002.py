@@ -8,7 +8,7 @@ from lo_081 import X90
 from nen_may import MX
 from bo_phan import *
 
-def goc_trau_sat(D, bo_qua=(), khop=True):
+def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0):
     """Chép thân gốc MAY-001 V2. Object V1 của D trùng tên và trùng vị trí nhận lưới V2; chi tiết V2 thêm được chép kèm. Trả về danh sách object chưa có lưới mới."""
     f = next((ROOT / 'tai-san/MAY').glob('MAY-001-*')) / 'v2/MAY-001.blend'; cu = set(bpy.data.objects)
     with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith('MAY-001_')]
@@ -18,7 +18,7 @@ def goc_trau_sat(D, bo_qua=(), khop=True):
         if o.type == 'EMPTY': continue
         q = T.get(o.name[8:]); v = q is not None and q.type == o.type and khac(o, q) < .12 and o.name[8:] not in bo_qua
         if not v: con.append(o.name[8:]); continue
-        d = q.data; M = o.matrix_world.inverted() @ q.matrix_world
+        d = q.data; M = o.matrix_world.inverted() @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
         if any(abs(M[i][j] - (i == j)) > 1e-5 for i in range(4) for j in range(4)): d = d.copy(); d.transform(M)
         o.data = d; d.name = o.name; [o.modifiers.remove(m) for m in list(o.modifiers)]; o.hide_render = q.hide_render
         for m in q.modifiers:
@@ -31,10 +31,10 @@ def goc_trau_sat(D, bo_qua=(), khop=True):
         D.done.add(o.name)
     B4 = {}
     for n, q in T.items():
-        if n.startswith('v2_quay_banh'): B4[n] = (q.matrix_world.translation.copy(), [c.name[8:] for c in q.children_recursive])
+        if n.startswith('v2_quay_banh'): B4[n] = (q.matrix_world.translation + Vector((0, 0, dz)), [c.name[8:] for c in q.children_recursive])
     for n, q in T.items():
         if n.startswith('v2_') and q.type not in ('EMPTY', 'CAMERA', 'LIGHT') and not q.hide_render:
-            W = q.matrix_world.copy(); q.parent = None; q.animation_data_clear(); q.matrix_world = W; q.name = f'{D.ma}_{n}'; tam.objects.unlink(q); D.col.objects.link(q); D.new.append(q); T[n] = None
+            W = Matrix.Translation((0, 0, dz)) @ q.matrix_world; q.parent = None; q.animation_data_clear(); q.matrix_world = W; q.name = f'{D.ma}_{n}'; tam.objects.unlink(q); D.col.objects.link(q); D.new.append(q); T[n] = None
     [bpy.data.objects.remove(q) for q in list(tam.objects)]; bpy.data.collections.remove(tam)
     for m in bpy.data.materials:
         if m.name.startswith('MAY-001_'): m.name = D.ma + m.name[7:]

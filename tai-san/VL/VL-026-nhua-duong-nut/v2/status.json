@@ -1,8 +1,8 @@
 {
   "ma": "VL-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,32 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Đá dăm cận cảnh là hạt tròn trắng nổi như giọt nước: can-canh.png x 380-640, y 60-200. Cho hạt góc cạnh, chìm bằng mặt nhựa, bớt trắng. Đến khi sửa, không quay sát dưới khoảng 1 m.",
+    "Nhựa vá ngả xanh như nước khi nhìn xiên: preview.png x 600-900, y 318-385. Tăng nhám từ 0,58 lên khoảng 0,75 và giảm phản xạ.",
+    "Mảng nâu có mép trái thẳng đứng ở tấm phẳng sạch: preview.png quanh x 160, y 325-365. Đặt Hat_giong khác 0 (ví dụ 7,3).",
+    "Vết xước mảnh vẽ đè lên cả nhựa vá và rãnh nứt: can-canh.png góc dưới phải."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở: ảnh ghép, preview.png, can-canh.png, kiem-lap.png, so với bản lô 27; đọc shader v026; một ảnh thử 480x270, 8 mẫu, mặt đường 20 m có khối cỡ xe, cùng góc với lần trước.",
+    "Kỹ thuật: .blend 0,42 MB, 4.804 tam giác, hệ mét, object V1 5/5 không lệch, không nút lỗi, không ảnh ngoài. Năm thông số chỉnh, không thông số nào vô tác dụng theo status.json.",
+    "Lỗi cũ 1, nhựa vá nhăn và lóe bạc: HẾT. Nhựa vá nay phẳng, đen. Phát sinh nhẹ: nhìn xiên thì ngả xanh như vũng nước.",
+    "Lỗi cũ 2, bản bẩn nứt kín 100% như bùn khô: HẾT. Nứt nay theo mảng, xen vùng nhựa lành và vết nứt dài; ảnh thử đọc ra mặt đường hỏng.",
+    "Lỗi cũ 3, đá dăm như giọt nước ở cận cảnh: CÒN.",
+    "Lỗi cũ 4, Hat_giong = 0 làm mảng bẩn cắt thẳng ở trục giữa: ĐỠ. Hat_giong vẫn là 0; còn một mép thẳng nhỏ ở tấm phẳng sạch.",
+    "Kiểm lặp mặt 20 m: tương quan cao nhất 0,055, mắt không thấy ô lặp.",
+    "Thu 160 px và đen trắng: vẫn đọc ra mặt đường nứt.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép chung khung với Trâu Sắt hay cảnh phim thật, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "31"
 }
