@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-054",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 19340,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 19628,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.19,
@@ -29,20 +29,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 16.1,
-    "goc-2.png": 2.69,
-    "can-canh.png": 17.61
+    "preview.png": 16.16,
+    "goc-2.png": 4.45,
+    "can-canh.png": 21.45
   },
-  "ram_dinh_mib": 780.4,
+  "ram_dinh_mib": 763.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "goc-2.png đen, không có ảnh mặt sau để duyệt. Phải kéo camera 2 vào trong phông (hoặc nới phông), dựng lại và mở xem trước khi giao.",
-    "Vết mốc trên nhãn chai cũ là mảng xám mép răng cưa cứng, như lá khô dán lên, đè đúng chữ \"LỌC\" và \"700 ml\".",
-    "Khía nắp chai mới có vệt nâu như gỉ.",
-    "Gân thân chai là các vạch đen mảnh thẳng, chưa thành rãnh nhựa.",
-    "Chân chai không có bóng tiếp xúc, chỉ có quầng sáng, nhìn hơi lơ lửng.",
-    "Chữ \"700 ml\" sát mép nhìn ở ảnh mẫu, khó đọc. 19.340 tam giác, sát trần 20.000."
+    "Vết mốc trên nhãn chai cũ vẫn là mảng xám mép răng cưa cứng, đè chữ \"LỌC\" và \"700 ml\". Không quay cận nhãn này.",
+    "Khía nắp nhựa vẫn có vệt nâu như gỉ, kể cả chai mới.",
+    "Gân thân chai vẫn là vạch đen mảnh.",
+    "Chân chai chỉ có quầng sáng, thiếu bóng tiếp xúc.",
+    "19.628 tam giác, sát trần 20.000. Hồ sơ chưa ghi các lỗi trên."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -56,20 +55,18 @@
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
     "ky_thuat": 12,
-    "ho_so": 7
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
-    "Chấm lần đầu. Mở .blend: 19.340 tam giác, 0,186×0,070×0,272 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Mở goc-2.png: ảnh đen gần như hoàn toàn, độ sáng trung bình 14,8/255, giá trị cao nhất 19. Các mã khác trong lô ở mức 107 đến 131.",
-    "Tìm nguyên nhân: camera 2 trong .blend nằm ngoài phông nền, phông chắn cách ống kính 7 cm. Hồ sơ không ghi lỗi này.",
-    "Dựng 1 ảnh thử 480×270, 8 mẫu từ phía sau, kéo camera vào trong phông: chai vẫn đúng, nhãn chai cũ hở một mảng, nhãn chai mới có khe dán.",
-    "Đo thể tích vỏ 0,64 lít, nước chai mới 0,59 lít, gần đúng cỡ 700 ml. Chữ trên nhãn không bị che.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
+    "Mở .blend: 19.628 tam giác, 0,186×0,066×0,272 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ goc-2 đen: đã hết, độ sáng trung bình 117,7/255 (trước 14,8), thấy rõ hai chai từ phía sau.",
+    "Đặt preview và can-canh cũ cạnh mới: gần như y hệt, tức là các lỗi nhỏ khác chưa được sửa.",
     "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "12"
+  "lan_kiem": 2,
+  "lo_v2": "13"
 }

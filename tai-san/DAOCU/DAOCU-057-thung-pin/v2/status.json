@@ -1,0 +1,80 @@
+{
+  "ma": "DAOCU-057",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
+  "tam_giac": 17988,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    1.1166,
+    0.3101,
+    0.3084
+  ],
+  "kich_thuoc_v2_m": [
+    1.127,
+    0.4104,
+    0.5079
+  ],
+  "object_v1_giu_ten": 43,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-057_VL-001",
+    "DAOCU-057_VL-002",
+    "DAOCU-057_VL-005",
+    "DAOCU-057_VL-005.001",
+    "DAOCU-057_VL-009",
+    "DAOCU-057_VL-009.001",
+    "DAOCU-057_VL-017",
+    "DAOCU-057_VL-019",
+    "DAOCU-057_VL-019.001",
+    "DAOCU-057_cap_do",
+    "DAOCU-057_son_cu",
+    "DAOCU-057_son_moi",
+    "DAOCU-057_tem_cu"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 18.39,
+    "goc-2.png": 4.39,
+    "can-canh.png": 23.73
+  },
+  "ram_dinh_mib": 769.4,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Các nan đen phía sau thò xuống dưới tấm đen, nhìn như sơn chảy (goc-2).",
+    "Mặt ngoài nắp màu đen, mặt trong màu xanh, ngược với thân thùng.",
+    "Dòng chữ nhỏ trên tem khó đọc ở trung cảnh.",
+    "Nắp và dây đứng yên, đúng như hồ sơ đã ghi."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "ghi_chu": "Nắp mở đứng để thấy cell nên cao hơn V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
+    "Mở .blend: 17.988 tam giác, 1,127×0,410×0,508 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Chấm lần đầu. Phóng to cực pin, thanh nối, bản lề, mặt sau: thanh đồng nằm đúng trên đầu cực, nắp dính bằng hai bản lề, không thấy mảnh rời.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "13"
+}

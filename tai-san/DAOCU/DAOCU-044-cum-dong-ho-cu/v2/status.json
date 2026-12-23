@@ -2,8 +2,8 @@
   "ma": "DAOCU-044",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 85,
-  "tam_giac": 10078,
+  "diem_qa": 88,
+  "tam_giac": 10136,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.73,
@@ -29,18 +29,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 23.06,
-    "goc-2.png": 4.95,
-    "can-canh.png": 36.35
+    "preview.png": 35.35,
+    "goc-2.png": 7.48,
+    "can-canh.png": 49.19
   },
-  "ram_dinh_mib": 751.7,
+  "ram_dinh_mib": 759.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vạch dài và số không khớp trên cả hai đồng hồ: số 20, 40, 60, 100, 120 nằm lệch vạch dài. Cận cảnh sẽ lộ. Phải đặt vạch dài đúng góc của số trước khi quay cảnh kim đồng hồ.",
-    "Chữ CỐT, CÒI bị cần gạt che, chữ KHÓA ĐIỆN bị núm che.",
-    "Ô số ở đồng hồ vòng tua trống đen.",
-    "Vết nứt kính mảnh, trắng đều, ở trung cảnh gần như không thấy."
+    "Số 0 trên mặt đồng hồ và ô số thành hình thoi, thấy rõ ở can-canh. Tăng độ mịn nét chữ trước khi quay gần.",
+    "Vết nứt kính cắt qua số 100, số 1 gần như mất; kim che một phần số 0 của 40.",
+    "Chữ công tắc và \"VÒNG ×1000\" quá nhỏ, không đọc được ở trung cảnh."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -50,22 +49,23 @@
   },
   "diem_thanh_phan": {
     "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 14,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 10.078 tam giác, 0,756×0,139×0,570 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đo mặt đồng hồ tốc độ: số cách nhau 43,3 độ nhưng vạch dài cách nhau 34,7 độ (-130; -95; -61; -26; 9; 43; 78; 113). Đồng hồ vòng tua: số cách 86,7 độ, vạch dài cách 69,3 độ. Ở đồng hồ tốc độ chỉ số 0 và 80 trùng vạch dài, ở đồng hồ vòng tua chỉ số 0 trùng.",
-    "Đo công tắc: cần gạt xuống của CỐT và CÒI tới z = 0,041, che đầu chữ; núm khóa điện phủ x từ 0,191 đến 0,239, che dấu chữ KHÓA ĐIỆN.",
-    "Thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
+    "Mở .blend: 10.136 tam giác, 0,756×0,139×0,570 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Chấm lại từ đầu theo ảnh mới.",
+    "Đo vạch dài đồng hồ tốc độ: -130; -86,7; -43,3; 0; 43,3; 86,7; 130 độ, trùng số 0 đến 120. Vòng tua: -130; -43,3; 43,3; 130 độ, trùng số 0 đến 3. Lỗi lệch vạch đã hết.",
+    "Ô số vòng tua đã có số 04183. Chữ CỐT, CÒI, KHÓA ĐIỆN không còn bị che.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "9"
+  "lan_kiem": 2,
+  "lo_v2": "13"
 }

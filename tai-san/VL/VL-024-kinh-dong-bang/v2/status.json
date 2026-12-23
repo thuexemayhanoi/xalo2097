@@ -2,7 +2,7 @@
   "ma": "VL-024",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 74,
+  "diem_qa": 79,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -41,8 +41,8 @@
     "Hat_giong": 0.0
   },
   "gia_tri_ban": {
-    "Do_ban": 0,
-    "Do_xuoc": 0.1,
+    "Do_ban": 0.3,
+    "Do_xuoc": 0.45,
     "Do_gi": 0.8,
     "Ti_le": 1.0,
     "Hat_giong": 0.0
@@ -51,41 +51,39 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 57.02,
-    "kiem-lap.png": 20.91,
-    "can-canh.png": 65.69
+    "preview.png": 130.52,
+    "kiem-lap.png": 42.68,
+    "can-canh.png": 80.89
   },
-  "tong_giay": 144.02,
+  "tong_giay": 254.83,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 821.9,
+  "ram_dinh_mib": 825.1,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Do_ban và Do_xuoc đều vô hiệu. Yêu cầu trong Excel của mã này là chỉnh được độ bẩn và độ xước, nên chưa đạt cả hai ý. Nhận ra: script v024 không dùng hai thông số này.",
-    "status.json ghi thong_so_khong_tac_dung rỗng, sai với hai thông số trên.",
-    "Hoa băng là các gân song song to, đều, đan chéo nhau. Ảnh cận giống lá cọ hoặc giấy dán tường in lá, không giống tinh thể băng.",
-    "Cầu bẩn và khung kính bẩn trông như in hoa văn lá. Thấy ngay trong preview.",
-    "Mặt rộng 6 m thành lưới đan chéo như vải dệt, chỉ có ba hướng cố định; tự tương quan 0,29, cao nhất lô.",
-    "Băng bản sạch mọc thành cụm rải rác, chưa mọc từ mép khung vào."
+    "Hoa băng là hình bông tuyết sáu cánh to bằng bàn tay, nét đều, cùng một mẫu. Trông như giấy dán trang trí Giáng sinh. Thấy ngay trên khung kính và cầu sạch trong preview.",
+    "Bản bẩn trắng đục, bông tuyết nổi lên như kính dập hoa văn.",
+    "Băng trên kính thật mọc từ mép vào, dạng lông chim cong, nhánh mảnh, dày mỏng khác nhau. Nên bỏ mẫu sáu cánh, cho nhánh mọc từ mép và giảm cỡ.",
+    "status.json không ghi lỗi trên."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 12,
-    "ky_thuat": 9,
-    "ho_so": 7
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 11,
+    "ky_thuat": 13,
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 7.436 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 19 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
-    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 139 nút và mọi dây.",
-    "Dò dây từ đầu vào tới đầu ra: chỉ Do_gi, Ti_le, Hat_giong có nối. Do_ban và Do_xuoc không có dây nào.",
-    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,29 ngoài bán kính 50 px.",
-    "Bản bẩn trong cau_hinh.py đặt Do_ban 0 và Do_xuoc 0,1, nên thực ra chỉ khác bản sạch ở lượng băng."
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+    "Lỗi cũ: Do_ban và Do_xuoc nay đều có dây và có tác dụng. Hoa văn lá cọ đã bỏ.",
+    "Thay vào đó là bông tuyết sáu cánh. Trên khung kính rộng khoảng 0,6 m, bông lớn ngang ước chừng 15 đến 20 cm (ước theo ảnh).",
+    "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,09, nhưng cả mặt rải kín hình bông tuyết.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "10"
+  "lan_kiem": 2,
+  "lo_v2": "14"
 }

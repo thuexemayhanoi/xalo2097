@@ -108,7 +108,7 @@ class Luoi:
     def grid(s, nx, ny, fn, k=None, closeu=False):
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
     THAY_CHU = {'Đ': ('D', 1), 'đ': ('d', 2), **{a: (b, 3) for a, b in zip('ƠỜỚỞỠỢ', 'OÒÓỎÕỌ')}, **{a: (b, 4) for a, b in zip('ơờớởỡợ', 'oòóỏõọ')}}  # phông gốc chồng nét nên bị tô đặc ruột: dựng nét gạch và râu riêng
-    def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=2):
+    def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=3):
         c = bpy.data.curves.new('chu', 'FONT'); c.body = ''.join(s.THAY_CHU.get(q, (q,))[0] for q in t); c.size = 1; e = depth / size if depth >= .0005 else 0; c.extrude = e; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; dac = [i for i, q in enumerate(t) if q in s.THAY_CHU]; tam = [bpy.data.materials.new('tam') for _ in range(len(dac) + 1)] if dac else []; [c.materials.append(m) for m in tam]
         for n, i in enumerate(dac): c.body_format[i].material_index = n + 1
         o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; mi = [p.material_index for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); [bpy.data.materials.remove(m) for m in tam]
@@ -287,7 +287,19 @@ class DaoCu:
             for _ in range(6):
                 dist = max(max(abs(p.x - cx) / hx / margin + p.z, abs(p.y - cy_) / hy / margin + p.z) for p in P); u = [((p.x - cx) / (dist - p.z), (p.y - cy_) / (dist - p.z)) for p in P]; mx = (max(a for a, _ in u) + min(a for a, _ in u)) / 2; my = (max(b for _, b in u) + min(b for _, b in u)) / 2; zc = sum(p.z for p in P) / len(P); cx += mx * (dist - zc); cy_ += my * (dist - zc)
             q.location = M.transposed() @ Vector((cx, cy_, dist))
-        c1 = cams('camera_1', goc[0], goc[1], c, rad); fit(c1, .86 * phong); c2 = cams('camera_2', goc[0] + 155, goc[1] + 6, c, rad); fit(c2, .84); bpy.data.objects.remove(cam); t = can or (c, .42); c3 = cams('camera_can', t[2] if len(t) > 2 else goc[0] + 18, t[3] if len(t) > 3 else 30, t[0], rad * t[1], 85)
+        c1 = cams('camera_1', goc[0], goc[1], c, rad); fit(c1, .86 * phong); 
+        bpy.context.view_layer.update(); nen_ = {q.name for q in B.col.objects if 'phong_nen' in q.name}
+        for le in (155, 130, -130, 110, -110, 90, -90):  # góc hai phải đứng trong phông: bắn tia từ vật tới máy quay
+            c2 = cams('camera_2', goc[0] + le, goc[1] + 6, c, rad); fit(c2, .84); d = c2.location - c; hit = False; p0 = c.copy(); u = d.normalized()
+            for _ in range(60):
+                ok, vt, _, _, ob, _ = sc.ray_cast(bpy.context.evaluated_depsgraph_get(), p0, u, distance=(c2.location - p0).length)
+                if not ok: break
+                if ob.name in nen_: hit = True; break
+                p0 = vt + u * 1e-4
+            if not hit: break
+            bpy.data.objects.remove(c2)
+        else: c2 = cams('camera_2', goc[0] + 60, goc[1] + 6, c, rad); fit(c2, .84)
+        bpy.data.objects.remove(cam); t = can or (c, .42); c3 = cams('camera_can', t[2] if len(t) > 2 else goc[0] + 18, t[3] if len(t) > 3 else 30, t[0], rad * t[1], 85)
         sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .09; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 6; cy.seed = 11; cy.caustics_refractive = cy.caustics_reflective = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = 0; sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGB'; sc.render.film_transparent = False; sc.render.resolution_percentage = 50 if fast else 100; bpy.context.preferences.filepaths.save_version = 0; tm = {}
         if fast == 'xem':  # ảnh nháp nhỏ vào thư mục XEM, không đụng v2/
             import os; sc.camera = c1; to = int(os.environ.get('XEM_TO', 1)); sc.render.resolution_x, sc.render.resolution_y = 400 * to, 225 * to; cy.samples = 4 * to; sc.render.filepath = os.environ['XEM'] + f'/{s.ma}.png'; bpy.ops.render.render(write_still=True); print('V2_XEM', s.ma, tr, flush=True); return

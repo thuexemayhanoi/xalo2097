@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-034",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 13789,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 14387,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.438,
@@ -31,17 +31,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 18.29,
-    "goc-2.png": 5.61,
-    "can-canh.png": 27.26
+    "preview.png": 17.32,
+    "goc-2.png": 5.86,
+    "can-canh.png": 35.03
   },
-  "ram_dinh_mib": 761.6,
+  "ram_dinh_mib": 767.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Gân tăng cứng và bu lông bên ngoài đâm xuyên vỏ vào lòng chuông: hơn 10 mẩu kim loại lơ lửng trên nền đen. Thấy ngay giữa ảnh mẫu và cận cảnh. Phải cắt gân tại mặt ngoài vỏ, rút ngắn bu lông sau mặt bích.",
-    "Lòng chuông đen phẳng, không ra chất gang, làm các mẩu lọt vào càng nổi.",
-    "Càng cắt côn là thanh thẳng trơn chạy ngang, chưa rõ chỗ tựa."
+    "Bu lông xả dầu lớn vẫn nằm đè nửa trong nửa ngoài mép nắp cạnh.",
+    "Một gân nổi của nắp chạy ngang sau chữ \"HỘP SỐ 6 CẤP\", làm chữ hơi rối.",
+    "Ống thông hơi vắt chéo, loang xanh và nâu như dải băng dán; đầu dưới hở vỏ 16 mm, không có kẹp giữ."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -52,22 +52,24 @@
   "ghi_chu": "Thêm hai chân giá đỡ để đặt được trên sàn; mặt bích, trục và cao độ trục giữ như V1",
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 9,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 13.789 tam giác, 0,438×0,695×0,536 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đối chiếu lỗi cũ: dáng mô tơ (đã sửa, nay có chuông ly hợp loe, thân vuông, nắp cạnh); chân lơ lửng 47 mm (đã sửa, chân ở z = 0); mặt bích có hàng lỗ bu lông (đã sửa); thanh nối đơn (thay bằng càng cắt côn); bu lông xả dầu (dời chỗ, nay đè lên mép nắp cạnh ở can-canh).",
-    "Đo trong lòng chuông: 12 mảnh của vỏ hộp số lọt qua vỏ, sâu nhất 23,5 mm, và 12 mảnh của cổ máy lọt vào, sâu nhất 12 mm.",
-    "Thu còn 160 px: nhận ra hộp số, nhưng vẫn thấy các chấm sáng trong lòng chuông.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
+    "Mở .blend: 14.387 tam giác, 0,438×0,695×0,536 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ gân và bu lông đâm vào lòng chuông: đã hết. Bắn 864 tia vào lòng chuông: chỉ gặp lòng chuông và cụm trục vào, không còn mảnh lạ.",
+    "Lỗi cũ lòng chuông đen phẳng: đã hết, nay thấy chuyển sáng tối của gang.",
+    "Lỗi cũ càng cắt côn là thanh thẳng: đã đổi thành hai tay cong ôm bạc đạn.",
+    "Lỗi cũ bu lông xả dầu đè mép nắp cạnh: CÒN, thấy ở can-canh.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "9"
+  "lan_kiem": 3,
+  "lo_v2": "13"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "VL-020",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,37 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 46.21,
-    "kiem-lap.png": 20.17,
-    "can-canh.png": 40.79
+    "preview.png": 58.16,
+    "kiem-lap.png": 30.69,
+    "can-canh.png": 95.35
   },
-  "tong_giay": 107.54,
+  "tong_giay": 184.8,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 825.2,
+  "ram_dinh_mib": 810.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Bản bẩn phủ kín mạng nứt nâu sẫm, ô khoảng 8 đến 10 cm. Cầu bẩn và tấm phẳng bẩn giống gốm rạn men hoặc đất nung, không giống nhựa. Thấy ngay trong preview.",
-    "Ảnh cận: vết nứt uốn lượn như sông trên bản đồ, nhiều đoạn viền kép nhòe. Nhựa già thường nứt mảnh, ngắn, gần thẳng, tỏa từ lỗ vít.",
-    "Màu bản bẩn ngả cam nâu như caramen, quá tay so với nhựa ố vàng.",
-    "Vết ố nâu trên tấm đứng thành vòng ngoằn ngoèo, nhìn xa giống đá cẩm thạch vàng.",
-    "Theo script v020, vết nứt tăng cùng độ ố (Do_gi) và Do_xuoc, nên nhựa ố đậm luôn kèm nứt, không tách riêng được.",
-    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
+    "Bề mặt hơi lì, ít ánh nhựa. Tấm phẳng bẩn nhìn thoáng qua có thể nhầm bìa hoặc gỗ ép.",
+    "Mặt rộng 6 m có mảng xám loang trên nền vàng như vải rằn ri. Tránh dùng cho mảng quá lớn.",
+    "Vết nứt mảnh gần như không thấy ở mức Do_xuoc 0,45."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
     "ky_thuat": 14,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 5 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
-    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 155 nút và mọi dây.",
-    "Dò dây từ đầu vào tới đầu ra: cả Do_ban, Do_xuoc, Do_gi, Ti_le, Hat_giong đều nối. Chỉ dò dây, không dựng ảnh từng mức.",
-    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,19 ngoài bán kính 50 px, nhìn không thấy lặp.",
-    "Tấm phẳng sạch RGB 206, 190, 167; tấm bẩn RGB 182, 148, 104, bão hòa 0,43. Phóng to tấm bu lông trong preview."
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+    "Lỗi cũ: mạng nứt nâu như gốm rạn đã hết; màu bớt cam; nứt nay chỉ theo Do_xuoc, tách khỏi độ ố.",
+    "Dải 5 bi chuyển từ trắng ngà sang vàng ố đều. Mặt rộng 6 m không thấy ô lặp; đỉnh tương quan 0,34 là do mảng loang lớn.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "10"
+  "lan_kiem": 2,
+  "lo_v2": "14"
 }

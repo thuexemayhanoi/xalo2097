@@ -1,32 +1,90 @@
 {
   "ma": "VL-046",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "nguon-co-san/trau-sat-gara/scene.py / FLOOR; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-046_ban",
-    "VL-046_vat_lieu"
+  "trang_thai": "Lỗi",
+  "diem_qa": 78,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-046_vat_lieu",
+    "VL-046_ban"
   ],
-  "cau_hinh": "dau",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 21.161,
-  "tong_s": 21.305,
-  "rss_dinh_mib": 237.2,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 28.72
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.1,
+    "Do_gi": 0.45,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.55,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.75,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 50.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 53.45,
+    "kiem-lap.png": 51.46,
+    "can-canh.png": 76.85
+  },
+  "tong_giay": 182.17,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 811.0,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Không thấy vũng nước: mảng sàn, tấm phẳng và cầu đều phủ kín màu đen bóng, không có mép nước hay nền khô. Trông như đá đen đánh bóng. Thấy ngay trong preview.",
+    "Mặt nước có vết xước trắng, rõ ở can-canh. Nước không thể bị xước. Cần chặn Do_xuoc ở vùng ngập.",
+    "Màng dầu tối, ngả nâu và xanh rêu, thiếu dải cầu vồng.",
+    "Mặt rộng 50 m không đọc ra vũng nào.",
+    "Cách sửa: hạ Do_gi mặc định xuống khoảng 0,2 đến 0,3, tăng sắc dải dầu, dựng lại ảnh có mép vũng.",
+    "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+    "Dựng thử 1 ảnh 480×270, 8 mẫu với Do_gi 0,22: hiện vũng nước có mép, nền ướt và bóng phản chiếu. Vậy vật liệu làm được, nhưng giá trị giao (0,45 và 0,75) phủ kín cả mặt.",
+    "Mặt rộng 50 m: không có ô lặp, tự tương quan phụ 0,10, nhưng chỉ là nền đen lốm đốm đều.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "14"
 }

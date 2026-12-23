@@ -1,8 +1,8 @@
 {
   "ma": "VL-023",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,43 +51,41 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 48.07,
-    "kiem-lap.png": 24.49,
-    "can-canh.png": 55.98
+    "preview.png": 54.71,
+    "kiem-lap.png": 23.56,
+    "can-canh.png": 85.42
   },
-  "tong_giay": 128.91,
+  "tong_giay": 164.14,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 808.1,
+  "ram_dinh_mib": 811.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Bản bẩn (Do_ban 0,8) đục gần hoàn toàn. Khung kính phía sau trông như tấm bảng hoặc tường sơn kem, năm thanh màu đặt sau bị che kín. Thấy ngay trong preview.",
-    "Cầu bẩn và tấm phẳng bẩn giống gốm hoặc nhựa trắng kem, không còn dấu hiệu kính.",
-    "Vệt quệt tay là các vết xám sẫm cụt, cùng một hướng, giống vết cọ bẩn. Rõ nhất ở mặt rộng 6 m.",
-    "Bụi không dày dần xuống mép dưới khung, không có vệt nước chảy đọc được ở bản bẩn.",
-    "Ảnh cận phẳng, mờ, chỉ có vài chấm và vệt nhạt, không thấy hạt bụi.",
-    "status.json chỉ ghi chung \"chưa nướng ra ảnh\", không ghi các lỗi trên."
+    "Mặt rộng 6 m: nửa trên trong, nửa dưới đục, ranh giới là một đường ngang thẳng; cung lau cụt hai đầu như nét cọ. Chỉ dùng cho tấm kính cao dưới khoảng 1 m, hoặc sửa để bụi neo theo mép.",
+    "Bụi trắng xám lạnh, có rìa giọt li ti nên hơi giống kính mờ đọng hơi nước. Ngả nâu hơn sẽ rõ là bụi.",
+    "Cầu và tấm phẳng bản bẩn vẫn gần với kính mờ.",
+    "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
     "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 1.880 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 11 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
-    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 139 nút và mọi dây.",
-    "Dò dây từ đầu vào tới đầu ra: Do_ban, Do_xuoc, Ti_le, Hat_giong đều nối. Do_gi không nối, status.json có ghi rõ.",
-    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,09 ngoài bán kính 50 px, nhìn không thấy lặp.",
-    "Tấm phẳng bẩn RGB 183, 179, 172, bão hòa 0,06, gần như một màu. Phóng to khung kính bẩn trong preview."
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+    "Lỗi cũ: bản bẩn đục kín đã hết, năm thanh màu phía sau nhìn thấy được. Bụi dày dần xuống dưới, có vệt nước và vùng lau.",
+    "Đọc script: dải bụi và cung lau neo theo gốc vật thể, không theo mép kính.",
+    "Do_gi không tác dụng và đã được ghi đúng trong status.json.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "10"
+  "lan_kiem": 2,
+  "lo_v2": "14"
 }

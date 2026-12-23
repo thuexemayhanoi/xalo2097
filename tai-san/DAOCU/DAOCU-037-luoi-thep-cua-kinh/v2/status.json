@@ -2,8 +2,8 @@
   "ma": "DAOCU-037",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 85,
-  "tam_giac": 16888,
+  "diem_qa": 87,
+  "tam_giac": 18134,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.912,
@@ -21,8 +21,8 @@
   "vat_lieu": [
     "DAOCU-037_VL-001",
     "DAOCU-037_VL-002",
+    "DAOCU-037_VL-002.001",
     "DAOCU-037_VL-004",
-    "DAOCU-037_VL-011",
     "DAOCU-037_son_xam"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -30,18 +30,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.03,
-    "goc-2.png": 3.8,
-    "can-canh.png": 27.27
+    "preview.png": 29.44,
+    "goc-2.png": 6.45,
+    "can-canh.png": 28.35
   },
-  "ram_dinh_mib": 754.7,
+  "ram_dinh_mib": 767.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Bốn góc khung có ô đen vuông do hai thanh thép chồng trùng mặt. Thấy ở preview và goc-2 nếu nhìn kỹ. Phải gộp khối hoặc cắt thanh ngang ở mép thanh đứng trước khi quay gần.",
-    "Song lưới lộ cạnh đa giác ở cận cảnh.",
-    "Mối hàn là viên bi bạc sạch bóng, chưa giống mối hàn.",
-    "Miếng cam trên khung sạch và cạnh sắc, không rõ công dụng."
+    "Mối hàn vẫn là viên bi bạc sạch bóng.",
+    "Song lưới lộ cạnh đa giác ở can-canh.",
+    "Miếng cam trên khung sạch, cạnh sắc, không rõ công dụng.",
+    "Bản lề và chốt đứng yên, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -50,22 +50,23 @@
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 19,
+    "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 18,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 10,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 16.888 tam giác, 0,954×0,062×0,621 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đo góc khung: thanh ngang (x tới ±0,428) và thanh đứng (x từ ±0,412) nằm trùng mặt phẳng y -0,003 và 0,005, sinh ô đen ở bốn góc.",
-    "Thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc. Không dựng thêm ảnh.",
+    "Mở .blend: 18.134 tam giác, 0,954×0,062×0,621 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Chấm lại từ đầu theo ảnh mới.",
+    "Lỗi cũ ô đen ở bốn góc khung: đã hết. Thanh ngang nay dừng ở x ±0,412, đúng mép thanh đứng; phóng to bốn góc chỉ còn đường ghép mảnh.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "9"
+  "lan_kiem": 2,
+  "lo_v2": "13"
 }

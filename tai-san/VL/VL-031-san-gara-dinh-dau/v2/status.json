@@ -1,32 +1,92 @@
 {
   "ma": "VL-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "nguon-co-san/trau-sat-gara/scene.py / FLOOR; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-031_ban",
-    "VL-031_vat_lieu"
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-031_vat_lieu",
+    "VL-031_ban"
   ],
-  "cau_hinh": "san",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 26.818,
-  "tong_s": 26.906,
-  "rss_dinh_mib": 222.4,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 28.8
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.12,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.7,
+    "Do_xuoc": 0.5,
+    "Do_gi": 0.5,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 20.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 52.93,
+    "kiem-lap.png": 37.91,
+    "can-canh.png": 72.46
+  },
+  "tong_giay": 163.71,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 817.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Mảng sàn mẫu, nửa bẩn: mặt sàn bóng sáng trắng hơn cả nửa sạch, vết dầu thành các lỗ đen mép rách. Trông như đá cẩm thạch hoặc băng bị thủng. Thấy ngay ở bên phải preview.",
+    "Bản sạch có đường viền ngoằn ngoèo như đường đồng mức bản đồ hoặc vân đá. Thấy trên cầu và tấm phẳng sạch.",
+    "Mặt rộng 20 m giống vải rằn ri: đốm đen rải đều khắp nơi, không dồn về chỗ đỗ xe hay lối bánh.",
+    "Ảnh cận: vết loang nhòe như mây, thiếu hạt bê tông.",
+    "Cách sửa: tăng độ nhám của lớp dầu cũ, bỏ hoặc làm mờ đường viền, gom vết dầu thành cụm thưa.",
+    "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp, .blend chỉ thiếu 1 nút không ảnh hưởng (207 so với 208).",
+    "Mặt rộng 20 m: không có ô lặp, tự tương quan phụ 0,18, nhưng vết dầu cỡ gần bằng nhau rải kín.",
+    "Do_gi không tác dụng và đã được ghi đúng trong status.json.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "14"
 }

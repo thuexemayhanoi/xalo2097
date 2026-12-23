@@ -2,7 +2,7 @@
   "ma": "VL-022",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 80,
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,39 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 53.67,
-    "kiem-lap.png": 13.72,
-    "can-canh.png": 60.38
+    "preview.png": 79.29,
+    "kiem-lap.png": 36.97,
+    "can-canh.png": 82.36
   },
-  "tong_giay": 128.14,
+  "tong_giay": 199.72,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 825.6,
+  "ram_dinh_mib": 823.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Do_xuoc vô hiệu. Yêu cầu trong Excel của mã này là chỉnh được độ bẩn và độ xước. Nhận ra: script v022 không dùng Do_xuoc, đầu vào không có dây.",
-    "Đổi Hat_giong là mất sạch vết nứt, nên mọi tấm kính chỉ có một kiểu nứt. Suy từ script, tấm kính có gốc tọa độ xa tâm cũng sẽ không thấy nứt (chưa dựng thử).",
-    "status.json ghi thong_so_khong_tac_dung rỗng, sai với Do_xuoc.",
-    "Ảnh cận: vết nứt thành cặp dây trắng song song đều nhau, vòng nứt là đoạn thẳng cắt lố qua tia, trông như sợi dây hơn là khe nứt.",
-    "Tâm vỡ là đốm trắng bệt, không có mảnh vụn."
+    "Vết nứt lặp thành lưới đều 1,3 m. Thấy ngay ở kiem-lap, trái tiêu chuẩn V2 \"không lộ vết lặp\". Cửa kính, mặt tiền rộng hơn khoảng 1,5 m sẽ lộ.",
+    "Cách sửa: xê dịch tâm ngẫu nhiên gần hết ô, bỏ trống ngẫu nhiên phần lớn ô, đổi cỡ từng tâm; hoặc chỉ cho một tâm mỗi tấm kính.",
+    "Ảnh cận: vết nứt vẫn như sợi dây trắng đều nét, nhiều đoạn vòng nứt lơ lửng, không nối vào tia. Mảnh vụn ở tâm giống sỏi trắng.",
+    "status.json không ghi lỗi lưới lặp."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 8,
-    "ho_so": 7
+    "ky_thuat": 10,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đo bằng kiem_ky_thuat.py (Blender 4.3.2): mở được, hệ mét, tỉ lệ 1, 8.108 tam giác phần mẫu V1 (công cụ không đếm bảng thử V2), 33 object V1 đủ và không lệch, không nút lỗi, dây lỗi, ảnh thiếu hay thư viện ngoài.",
-    "Dựng lại nhóm nút từ script hiện tại rồi so với file: trùng cả 193 nút và mọi dây.",
-    "Dò dây từ đầu vào tới đầu ra: Do_ban, Do_gi, Ti_le, Hat_giong có nối. Do_xuoc không có dây nào.",
-    "Mở ảnh ghép gồm V1, preview 960×540, can-canh và kiem-lap 800×450.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,1 ngoài bán kính 50 px, nhìn không thấy lặp.",
-    "Dựng thử một ảnh 480×270, 8 mẫu, 1 luồng, đổi Hat_giong từ 0 sang 1 cho hai vật liệu sạch và bẩn: vết nứt biến mất hết trên cầu, tấm phẳng và cả hai khung kính.",
-    "Đọc script v022: hai tâm nứt đặt cứng tại tọa độ (0,05; 0,06) và (-0,21; -0,13) m quanh gốc vật thể, còn Hat_giong dời tọa độ hơn 3 m."
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+    "Lỗi cũ đã hết: Do_xuoc có tác dụng. Đổi Hat_giong sang 7, dựng thử 1 ảnh 480×270, 8 mẫu, tấm 2,6×1,4 m: tâm nứt vẫn còn. Ảnh nhỏ nên không kết luận được về tia nứt.",
+    "Lỗi mới: kiem-lap có 5×3 cặp tâm nứt giống hệt vị trí, thẳng hàng, cách nhau 1,3 m. Ở ảnh thử, ba tâm nứt cũng nằm thẳng hàng dù đã đổi hạt giống.",
+    "Đọc script: tâm nứt nằm trên lưới 1,3 m; Hat_giong chỉ xê dịch tối đa 11 cm, và ở giá trị 0 thì không xê dịch.",
+    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "10"
+  "lan_kiem": 2,
+  "lo_v2": "14"
 }

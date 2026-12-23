@@ -1,0 +1,292 @@
+[
+ {
+  "ma": "VL-014",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Lỗi cũ: mảng bong đa giác có viền sáng đã hết, nay mảng bong lởm chởm, lộ thép nâu. Bản sạch giống đồng thau đã đỡ nhiều, nay xám thép ám nâu.",
+   "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,06. Do_ban, Do_xuoc, Do_gi đều có dây.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Ảnh cận: xước là vệt trắng rộng, nhòe; mép vảy có đốm sáng li ti.",
+   "Mảng bong màu nâu be hơi giống lớp sơn lót, chưa rõ là thép.",
+   "Mặt rộng rất tối, mảng bong rải đều."
+  ],
+  "nhan_xet": "Muội đen, ám nhiệt, gỉ cam và vảy bong đọc ra thép cháy. Dùng được ở trung cảnh, tránh quay sát vết xước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-015",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "So với ảnh lần trước: bản bẩn trắng hơn, bớt xanh mòng két, bớt xước, có hạt sương. Cầu và hộp đã ra băng.",
+   "Hai lỗi cũ vẫn còn: tấm phẳng sạch vỡ vụn như vữa quanh mảng xám trơ; mép, gờ và bu lông không có băng đọng.",
+   "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,20.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tấm đứng bản bẩn xanh xám lốm đốm trắng, trông như sơn cũ hoặc bê tông ẩm, không giống băng. Thấy ngay ở góc phải preview.",
+   "Tấm phẳng bản bẩn là mảng mây trắng xám mờ, giống đá cẩm thạch. Không thấy thép ở dưới lớp băng.",
+   "Tấm phẳng sạch: rìa băng gãy vụn như vữa tróc, giữa có mảng xám phẳng trơ.",
+   "Gờ ngang, mép dưới và bu lông không có băng đọng dày hay nhỏ giọt.",
+   "Do_gi là độ phủ băng, không phải độ gỉ như Excel ghi; status.json chưa giải thích."
+  ],
+  "nhan_xet": "Khá hơn hai lần trước, chỉ còn vướng ở mặt phẳng. Cần để lộ thép tối qua chỗ băng mỏng, làm mềm rìa vỡ và cho băng dày trắng lên ở gờ, mép.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-020",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Lỗi cũ: mạng nứt nâu như gốm rạn đã hết; màu bớt cam; nứt nay chỉ theo Do_xuoc, tách khỏi độ ố.",
+   "Dải 5 bi chuyển từ trắng ngà sang vàng ố đều. Mặt rộng 6 m không thấy ô lặp; đỉnh tương quan 0,34 là do mảng loang lớn.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bề mặt hơi lì, ít ánh nhựa. Tấm phẳng bẩn nhìn thoáng qua có thể nhầm bìa hoặc gỗ ép.",
+   "Mặt rộng 6 m có mảng xám loang trên nền vàng như vải rằn ri. Tránh dùng cho mảng quá lớn.",
+   "Vết nứt mảnh gần như không thấy ở mức Do_xuoc 0,45."
+  ],
+  "nhan_xet": "Tấm có bu lông đọc ra vỏ máy nhựa cũ ngả vàng. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-022",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Lỗi cũ đã hết: Do_xuoc có tác dụng. Đổi Hat_giong sang 7, dựng thử 1 ảnh 480×270, 8 mẫu, tấm 2,6×1,4 m: tâm nứt vẫn còn. Ảnh nhỏ nên không kết luận được về tia nứt.",
+   "Lỗi mới: kiem-lap có 5×3 cặp tâm nứt giống hệt vị trí, thẳng hàng, cách nhau 1,3 m. Ở ảnh thử, ba tâm nứt cũng nằm thẳng hàng dù đã đổi hạt giống.",
+   "Đọc script: tâm nứt nằm trên lưới 1,3 m; Hat_giong chỉ xê dịch tối đa 11 cm, và ở giá trị 0 thì không xê dịch.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vết nứt lặp thành lưới đều 1,3 m. Thấy ngay ở kiem-lap, trái tiêu chuẩn V2 \"không lộ vết lặp\". Cửa kính, mặt tiền rộng hơn khoảng 1,5 m sẽ lộ.",
+   "Cách sửa: xê dịch tâm ngẫu nhiên gần hết ô, bỏ trống ngẫu nhiên phần lớn ô, đổi cỡ từng tâm; hoặc chỉ cho một tâm mỗi tấm kính.",
+   "Ảnh cận: vết nứt vẫn như sợi dây trắng đều nét, nhiều đoạn vòng nứt lơ lửng, không nối vào tia. Mảnh vụn ở tâm giống sỏi trắng.",
+   "status.json không ghi lỗi lưới lặp."
+  ],
+  "nhan_xet": "Trên một tấm kính nhỏ thì đẹp và đọc ngay ra kính bị đập. Chưa đạt vì vết nứt xếp lưới trên mặt rộng; sửa một chỗ này là đủ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-023",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Lỗi cũ: bản bẩn đục kín đã hết, năm thanh màu phía sau nhìn thấy được. Bụi dày dần xuống dưới, có vệt nước và vùng lau.",
+   "Đọc script: dải bụi và cung lau neo theo gốc vật thể, không theo mép kính.",
+   "Do_gi không tác dụng và đã được ghi đúng trong status.json.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mặt rộng 6 m: nửa trên trong, nửa dưới đục, ranh giới là một đường ngang thẳng; cung lau cụt hai đầu như nét cọ. Chỉ dùng cho tấm kính cao dưới khoảng 1 m, hoặc sửa để bụi neo theo mép.",
+   "Bụi trắng xám lạnh, có rìa giọt li ti nên hơi giống kính mờ đọng hơi nước. Ngả nâu hơn sẽ rõ là bụi.",
+   "Cầu và tấm phẳng bản bẩn vẫn gần với kính mờ.",
+   "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "nhan_xet": "Trên khung kính đã đọc ra kính bẩn, vẫn nhìn xuyên được. Vừa đủ dùng cho kính xe và cửa sổ nhỏ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-024",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 11,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Lỗi cũ: Do_ban và Do_xuoc nay đều có dây và có tác dụng. Hoa văn lá cọ đã bỏ.",
+   "Thay vào đó là bông tuyết sáu cánh. Trên khung kính rộng khoảng 0,6 m, bông lớn ngang ước chừng 15 đến 20 cm (ước theo ảnh).",
+   "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,09, nhưng cả mặt rải kín hình bông tuyết.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hoa băng là hình bông tuyết sáu cánh to bằng bàn tay, nét đều, cùng một mẫu. Trông như giấy dán trang trí Giáng sinh. Thấy ngay trên khung kính và cầu sạch trong preview.",
+   "Bản bẩn trắng đục, bông tuyết nổi lên như kính dập hoa văn.",
+   "Băng trên kính thật mọc từ mép vào, dạng lông chim cong, nhánh mảnh, dày mỏng khác nhau. Nên bỏ mẫu sáu cánh, cho nhánh mọc từ mép và giảm cỡ.",
+   "status.json không ghi lỗi trên."
+  ],
+  "nhan_xet": "Thông số đã sửa xong, nhưng hoa văn mới vẫn lộ là hình in. Chưa đạt vì sai dạng và sai cỡ tinh thể băng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-025",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Chấm lại từ đầu theo ảnh hiện tại, đặt cạnh ảnh lần trước: gần như giống hệt, thêm vết xước mảnh.",
+   "Do_xuoc nay có tác dụng. Do_gi không tác dụng và đã được ghi đúng.",
+   "Mặt rộng 20 m: không thấy ô lặp; đỉnh tương quan 0,31 đến từ vệt lu dọc và mảng bụi.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Đá dăm vẫn là chấm trắng nhỏ, tròn, rải thưa như hạt xốp. Thấy ở can-canh.",
+   "Xước là các nét cong mảnh như xước nhựa, không hợp mặt đường khi nhìn gần. Nên để Do_xuoc thấp.",
+   "Mảng đường mẫu có vân như da dập, không thấy đá.",
+   "Mặt rộng 20 m rất tối."
+  ],
+  "nhan_xet": "Ở trung cảnh vẫn đọc ra đường nhựa mới, có mối nối và vệt bụi. Dùng được, tránh quay sát mặt đường.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-031",
+  "diem": {
+   "nhan_ra": 15,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp, .blend chỉ thiếu 1 nút không ảnh hưởng (207 so với 208).",
+   "Mặt rộng 20 m: không có ô lặp, tự tương quan phụ 0,18, nhưng vết dầu cỡ gần bằng nhau rải kín.",
+   "Do_gi không tác dụng và đã được ghi đúng trong status.json.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mảng sàn mẫu, nửa bẩn: mặt sàn bóng sáng trắng hơn cả nửa sạch, vết dầu thành các lỗ đen mép rách. Trông như đá cẩm thạch hoặc băng bị thủng. Thấy ngay ở bên phải preview.",
+   "Bản sạch có đường viền ngoằn ngoèo như đường đồng mức bản đồ hoặc vân đá. Thấy trên cầu và tấm phẳng sạch.",
+   "Mặt rộng 20 m giống vải rằn ri: đốm đen rải đều khắp nơi, không dồn về chỗ đỗ xe hay lối bánh.",
+   "Ảnh cận: vết loang nhòe như mây, thiếu hạt bê tông.",
+   "Cách sửa: tăng độ nhám của lớp dầu cũ, bỏ hoặc làm mờ đường viền, gom vết dầu thành cụm thưa.",
+   "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "nhan_xet": "Tấm phẳng bẩn đã ra bê tông dính dầu. Sàn nhìn chếch, cũng là góc quay hay dùng nhất, lại thành đá bóng có lỗ đen.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-034",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Mặt rộng 20 m: hàng đinh lặp mỗi 0,6 m, chỉ thấy khi tăng mạnh tương phản; ảnh thường không lộ. Ván so le, đổi màu từng tấm.",
+   "Ảnh cận: vân uốn quanh mắt gỗ, đinh gỉ chảy vệt, khe ván có chiều sâu.",
+   "Đủ thông số, có thêm Khe để tắt khe ván.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Nan ngang của thùng gỗ bị khe đen cắt thành từng khúc và vân gỗ chạy ngang thân nan. Thấy ở preview. Khi dùng cho nan, thanh ngang phải đặt Khe = 0 và cấp VL_uv xoay theo chiều dài.",
+   "Chưa thật cũ: không có mép sứt, mục hoặc rêu; bản bẩn chỉ bạc hơn một chút.",
+   "Vân là sọc dọc hồng và xám khá đều, khe đen đều nét như kẻ. Tránh cận cảnh.",
+   "status.json chưa ghi giới hạn hướng vân.",
+   "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "nhan_xet": "Vách và sàn ván đọc ra ngay, không lộ lặp. Vừa đủ dùng ở trung cảnh cho vách, sàn; thanh gỗ ngang phải chỉnh trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-046",
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
+   "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
+   "Dựng thử 1 ảnh 480×270, 8 mẫu với Do_gi 0,22: hiện vũng nước có mép, nền ướt và bóng phản chiếu. Vậy vật liệu làm được, nhưng giá trị giao (0,45 và 0,75) phủ kín cả mặt.",
+   "Mặt rộng 50 m: không có ô lặp, tự tương quan phụ 0,10, nhưng chỉ là nền đen lốm đốm đều.",
+   "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Không thấy vũng nước: mảng sàn, tấm phẳng và cầu đều phủ kín màu đen bóng, không có mép nước hay nền khô. Trông như đá đen đánh bóng. Thấy ngay trong preview.",
+   "Mặt nước có vết xước trắng, rõ ở can-canh. Nước không thể bị xước. Cần chặn Do_xuoc ở vùng ngập.",
+   "Màng dầu tối, ngả nâu và xanh rêu, thiếu dải cầu vồng.",
+   "Mặt rộng 50 m không đọc ra vũng nào.",
+   "Cách sửa: hạ Do_gi mặc định xuống khoảng 0,2 đến 0,3, tăng sắc dải dầu, dựng lại ảnh có mép vũng.",
+   "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+  ],
+  "nhan_xet": "Phản chiếu tốt nhưng ảnh giao không cho thấy vũng nước, lại có xước trên mặt nước. Sửa giá trị mặc định và chặn xước là tiến gần mức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -99,11 +99,11 @@ class Kx(Canh):
         """Đọc lại lưới sau nút ở ba khung: số đỉnh hoặc trọng tâm phải khớp hàm gốc, để không bao giờ xuất hạt đứng yên."""
         F_ = s.sc.frame_end; T = []
         co = [i + 1 for i, n in enumerate(dem) if n] if dem is not None else list(range(1, F_ + 1))  # chỉ soát khung có hạt
-        for f in (co[0], co[len(co) // 3], co[len(co) * 2 // 3]):
+        for f in sorted({co[len(co) * i // 6] for i in range(6)} | {co[-1]}):
             s.sc.frame_set(f); e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data; w = np.zeros(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', w); w = w.reshape(-1, 3); T.append(w.mean(0) if len(w) else np.zeros(3)); l = f'{s.ma} {ten}-{k} khung {f}: {len(w)} đỉnh'
             if dem is not None and len(w) != dem[f - 1] * 12: raise RuntimeError(l + f', cần {dem[f - 1] * 12}')
             if tam is not None and np.abs(T[-1] - tam(f)).max() > .01: raise RuntimeError(l + f', trọng tâm {T[-1]} lệch {tam(f)}')
-        if max(np.abs(T[0] - T[1]).max(), np.abs(T[1] - T[2]).max()) < 1e-6: raise RuntimeError(f'{s.ma} {ten}-{k}: hạt đứng yên')
+        if len(co) > 1 and max(np.abs(a - b).max() for a, b in zip(T, T[1:])) < 1e-6: raise RuntimeError(f'{s.ma} {ten}-{k}: hạt đứng yên')
     def hat(s, k, ten, khung, vl):
         """khung(f) → Vet: vệt hạt, số lượng thay đổi từng khung."""
         o, b, dem = hg.tao_vet(f'{s.ma}_{ten}_{k}', khung, s.sc.frame_end, vl); s.vao(o, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); s.soat(o, k, ten, dem=dem); return o
