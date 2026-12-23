@@ -1,21 +1,71 @@
 {
   "ma": "DAOCU-018",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep": "001",
-    "thep_va": "002"
-  },
-  "tam_giac": 7616,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 16252,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.4403,
+    1.476,
+    0.1103
   ],
-  "giay_render": 23.44,
-  "bo_nho_dinh_mib": 479.4,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.453,
+    1.7864,
+    0.1094
+  ],
+  "object_v1_giu_ten": 17,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 19,
+  "vat_lieu": [
+    "DAOCU-018_VL-002",
+    "DAOCU-018_VL-002.001",
+    "DAOCU-018_VL-002.002"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 10.44,
+    "goc-2.png": 2.82,
+    "can-canh.png": 17.13
+  },
+  "ram_dinh_mib": 751.3,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Mọi mắt xích kề nhau đâm xuyên nhau ở phần chạm sàn. Cần nâng hoặc nghiêng mắt đứng để thanh thép tựa lên nhau.",
+    "Mắt đứng dựng thẳng trên cạnh, không đổ nghiêng như xích thả thật.",
+    "Khoen móc nhỏ và mảnh so với mắt xích.",
+    "Không dùng cận cảnh khi chưa sửa chỗ đâm nhau."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
+  "ghi_chu": "Thêm hai móc đầu xích nên chiều dài phủ bì lớn hơn V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 16.252 tam giác (giới hạn 20.000), phủ bì 0,453×1,786×0,109 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Đo giao nhau bằng BVH: cả 18 cặp mắt xích hoặc móc kề nhau đều đâm vào nhau, 58 đến 140 cặp tam giác mỗi chỗ.",
+    "Phóng to can-canh: thanh dưới của mắt đứng xuyên qua đầu mắt nằm, thấy được khi nhìn kỹ; ở preview 800 px không lộ.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "6"
 }

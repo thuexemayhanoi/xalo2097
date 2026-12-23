@@ -1,20 +1,72 @@
 {
   "ma": "DAOCU-022",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "DAOCU-022_da": "051"
-  },
-  "tam_giac": 1112,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac": 17872,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.361,
+    0.2183,
+    0.035
   ],
-  "giay_render": 30.89,
-  "bo_nho_dinh_mib": 489.9,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.3584,
+    0.223,
+    0.0373
+  ],
+  "object_v1_giu_ten": 14,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 0,
+  "vat_lieu": [
+    "DAOCU-022_VL-050",
+    "DAOCU-022_VL-051",
+    "DAOCU-022_VL-051.001",
+    "DAOCU-022_VL-051.002",
+    "DAOCU-022_VL-051.003"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 14.64,
+    "goc-2.png": 3.42,
+    "can-canh.png": 19.39
+  },
+  "ram_dinh_mib": 769.4,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Miếng vá đầu ngón và dải da trên mu ngón đâm xuyên thân găng, mép lởm chởm, thấy từ ảnh mẫu.",
+    "Mu bàn tay là một mảng chữ nhật phẳng, mép cứng, bóng khác hẳn phần còn lại; rõ nhất ở chiếc bên phải.",
+    "Vân da quá to và sâu, giống bùn khô nứt hơn là da bò.",
+    "Đường chỉ đứt đoạn vì chìm vào da; hai ngón giữa dính nhau gần tới đầu ngón.",
+    "Mép da nối với cổ vải lởm chởm."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 12,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 17.872 tam giác (giới hạn 20.000), phủ bì 0,358×0,223×0,037 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Phóng to can-canh: miếng vá đầu ngón và dải da trên ngón chìm nổi so với thân găng, mép rách lởm chởm; nhiều mũi chỉ mất hút trong da.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "6"
 }

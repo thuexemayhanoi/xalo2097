@@ -1,22 +1,75 @@
 {
   "ma": "DAOCU-019",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "VL-004_son_cam": "004",
-    "crom_cu": "010",
-    "thep_va": "002"
-  },
-  "tam_giac": 4844,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 76,
+  "tam_giac": 15972,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.2189,
+    0.1474,
+    0.6873
   ],
-  "giay_render": 26.91,
-  "bo_nho_dinh_mib": 489.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.2495,
+    0.1393,
+    0.5439
+  ],
+  "object_v1_giu_ten": 64,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 44,
+  "vat_lieu": [
+    "DAOCU-019_VL-002",
+    "DAOCU-019_VL-002.001",
+    "DAOCU-019_VL-004",
+    "DAOCU-019_VL-019"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 9.04,
+    "goc-2.png": 2.79,
+    "can-canh.png": 23.45
+  },
+  "ram_dinh_mib": 751.3,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Móc treo trên lộn ngược: bụng móc nằm trên vỏ, thân chĩa lên trời nên không treo vào đâu được. Cần xoay 180 độ, thân móc cắm vào vỏ.",
+    "Preview và goc-2 mất móc dưới vì sàn che, xích trông như bị cụt. Cần hạ phông và dựng lại hai ảnh.",
+    "Sáu mảnh thép nhọn như mũi tên lơ lửng cạnh bu lông, một mảnh cắt ngang chữ 1 TẤN. Cần bỏ.",
+    "Gân nổi trên nắp đâm qua chữ TẤN làm chữ khó đọc.",
+    "status.json ghi phủ bì cao 0,544 m, đo lại là 0,687 m."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 1.7,
+    "da_khep": 27,
+    "con_ho": []
+  },
+  "ghi_chu": "Xích, móc và vị trí từng mắt giữ đúng bản V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 15.972 tam giác (giới hạn 20.000), phủ bì 0,250×0,139×0,687 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Phông nền ảnh mẫu nằm ở z = 0,073 m, còn móc dưới ở z 0,002 đến 0,086 m: móc bị sàn che trong preview và goc-2.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, hạ phông về z = 0: móc dưới có thật trong file và nối đúng vào xích.",
+    "Đo và xem: móc trên có bụng móc chạm vỏ ở z 0,605, thân móc chĩa lên trời tới z 0,689, tức là lộn ngược.",
+    "Phóng to can-canh: 6 mảnh son_bong hình đầu mũi tên cạnh bu lông, một mảnh đâm qua số 1 của chữ 1 TẤN.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "6"
 }

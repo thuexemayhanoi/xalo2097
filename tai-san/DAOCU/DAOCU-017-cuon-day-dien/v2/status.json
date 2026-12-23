@@ -1,21 +1,74 @@
 {
   "ma": "DAOCU-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "thep": "001"
-  },
-  "tam_giac": 3212,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 91,
+  "tam_giac": 18472,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.6394,
+    0.295,
+    0.4587
   ],
-  "giay_render": 32.83,
-  "bo_nho_dinh_mib": 487.0,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.6333,
+    0.45,
+    0.5145
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-017_VL-001",
+    "DAOCU-017_VL-004",
+    "DAOCU-017_VL-004.001",
+    "DAOCU-017_VL-010",
+    "DAOCU-017_VL-017",
+    "DAOCU-017_VL-019"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 23.98,
+    "goc-2.png": 6.52,
+    "can-canh.png": 47.76
+  },
+  "ram_dinh_mib": 751.3,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Tám lỗ trên mâm là đĩa đen phẳng, không phải lỗ thủng thật; cận cảnh sẽ lộ.",
+    "Phích cắm đọc ra như quả bầu cam, khó hiểu là phích.",
+    "Vòng dây ngoài gãy khúc nhẹ ở viền, thấy ở cận cảnh.",
+    "Tay quay nằm trùng hướng với chân khung trong ảnh mẫu nên khó tách."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "ghi_chu": "Khung ống và tay quay thêm vào nên phủ bì lớn hơn V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 18.472 tam giác (giới hạn 20.000), phủ bì 0,633×0,450×0,515 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Kiểm giao nhau: tay quay chỉ chạm ổ trục, không đâm vào chân khung; mâm gắn khít vào lõi, không thấy lỗi trên ảnh.",
+    "Phủ bì lớn hơn V1 vì thêm khung ống và tay quay, có ghi trong status.json.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "6"
 }
