@@ -1,0 +1,52 @@
+{
+  "ma": "SFX-163",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / bulb_flicker.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Nhiều xung rạn tổng hợp, không mô tả thiết bị thật. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-163-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -24.588,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 4208.77,
+      "chenh_bien_do_phan_vi_db": 19.52,
+      "sha256": "f29faadee30f432dd87df041c82a366b7680c62027db26ab37659090192c389b",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-163-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -24.664,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 4202.0,
+      "chenh_bien_do_phan_vi_db": 29.64,
+      "sha256": "17e2a9641680b88468b5981e8266b15389fded9d943fb9fb8a8b423864efc967",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-163-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -24.96,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 4131.25,
+      "chenh_bien_do_phan_vi_db": 18.65,
+      "sha256": "93085babf9a492d472c3f50a7a25600a6490a80997343d00a1a8dc091d8ab796",
+      "bytes": 360102
+    }
+  ],
+  "seed": 8128
+}

@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -531,6 +531,47 @@ def asset(code,out):
     u=np.maximum(0,t-z)
     x+=.073*(t>=z)*np.exp(-u/(d0*.49))*bp(1140+28*j,2870+51*j)
    if k==149:x+=.19*hs.bulb_flicker(dur,rng,mains=50)*e([(0,0),(.32,.32),(1.41,.71),(1.98,0),(2.5,0)])
+  elif k in (149,151,152,167,168,169):
+   # Audio-only UI motifs and fictional light cues. No real signaling, targeting, or technical reproduction.
+   table={
+    146:([.24,.46,.71,1.04],[213,419,580,718],[.079,.117,.17,.28]),
+    147:([.28,.52,.79,1.08],[714,509,714,509],[.102,.114,.125,.181]),
+    148:([.34,.49,.72],[610,885,1316],[.076,.104,.133]),
+    149:([.32,.50,.67,.86,1.22],[995,851,630,382,151],[.083,.09,.11,.16,.21]),
+    151:([.28,.49,.68],[432,694,1008],[.092,.127,.22]),
+    152:([.23,.49,.67,.89,1.24],[490,618,731,923,1287],[.095,.099,.113,.18,.22]),
+    167:([.27,.40,.56,.73],[714,951,1107,1429],[.082,.092,.112,.151]),
+    168:([.33,.63,.99],[671,531,384],[.18,.22,.29]),
+    169:([.32,.42,.58,.87],[1320,892,1510,731],[.074,.078,.091,.14]),
+    170:([.34,.63,1.03],[581,718,941],[.091,.11,.17]),
+    175:([.31,.52,.78],[622,634,932],[.082,.084,.151]),
+    201:([.39,.48],[1069,497],[.079,.231]),
+    202:([.33,.45],[581,1047],[.086,.207]),
+   }
+   at,hz,dc=table[k];x=np.zeros(n)
+   for j,(a0,f,d0) in enumerate(zip(at,hz,dc)):
+    z=a0+.022*a
+    x+=(.46+.06*(j%3))*tap(z,f+a*(.024*f),d0)+.15*tap(z+.009,f*1.52,d0*.61)
+    u=np.maximum(0,t-z)
+    x+=.073*(t>=z)*np.exp(-u/(d0*.49))*bp(1140+28*j,2870+51*j)
+   if k==149:x+=.19*hs.bulb_flicker(dur,rng,mains=50)*e([(0,0),(.32,.32),(1.41,.71),(1.98,0),(2.5,0)])
+  elif k==150:
+   f=51.4+a*.8+.28*np.sin(math.tau*t/5);p=math.tau*np.cumsum(f)/SR
+   x=.38*np.sin(p)+.16*np.sin(p*2.16)+.12*np.sin(p*4.6)+.31*bp(168,914)*(.75+.18*np.sin(math.tau*t/4)**2)
+   x*=.91+.086*np.cos(math.tau*t/10)+.018*np.sin(math.tau*t/4)
+  elif k==163:
+   x=.26*tap(.63,519,.047)+.21*hs.bulb_flicker(dur,rng,mains=50)
+   for j,at in enumerate((.38,.48,.62,.72,.83,1.12)):
+    u=np.maximum(0,t-at)
+    x+=((.41+.094*(j%3))*(t>=at)*np.exp(-u/(.040+.008*j)))*(bp(1020,7400)+.10*np.sin(u*math.tau*(473+j*162)))
+  elif k==165:
+   f=58+a*.65+.12*np.sin(t*1.75);p=math.tau*np.cumsum(f)/SR
+   x=(.53*np.sin(p)+.14*np.sin(2*p)+.21*bp(280,1250))*e([(0,.41),(.32,.81),(.62,.92),(.65,.16),(.73,0),(2.5,0)])
+   x+=.25*tap(.66,104,.19)+.18*tap(.69,608,.07)
+  elif k==166:
+   f=169+a*9+16*np.sin(math.tau*t/4)+10*np.sin(math.tau*t/10)
+   p=math.tau*np.cumsum(f)/SR
+   x=(.63*np.sin(p)+.15*np.sin(p*2.74)+.07*np.sin(p*4.02))*(.81+.15*np.sin(math.tau*t/2.5)**2)+.12*bp(602,2390)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

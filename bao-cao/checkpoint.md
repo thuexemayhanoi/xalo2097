@@ -192,3 +192,6 @@
 
 - Đợt 3/7 · V1 · lô 58: SFX-131, SFX-132, SFX-133, SFX-134, SFX-143, SFX-144, SFX-145, SFX-146, SFX-147, SFX-148 đã QA 40; 378/698 Đạt, 5 lỗi, 320 chưa Đạt.
 - Kế tiếp: SFX-149, 150, 151, 152, 163, 165, 166, 167, 168, 169. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 59: SFX-149, SFX-150, SFX-151, SFX-152, SFX-163, SFX-165, SFX-166, SFX-167, SFX-168, SFX-169 đã QA 40; 388/698 Đạt, 5 lỗi, 310 chưa Đạt.
+- Kế tiếp: SFX-170, 171, 172, 175, 201, 202, 213. Chưa viết kịch bản khi chưa đủ 698.
