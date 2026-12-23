@@ -1,0 +1,21 @@
+{
+  "ma": "VL-036",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Shader thủ tục nguyên bản của dự án trong cong-cu/khuon/vat_lieu_dot2.py; không dùng texture ngoài.",
+  "giay_phep": "Nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Mở và xem preview 640×360, kiểm quả cầu/tấm phẳng; mở lại Blender, hệ mét, chất liệu sạch/bẩn và nút điều chỉnh. Tuyết nén xanh xám và ít xốp hơn. Đã mở mặt kiểm 50 m, không ảnh lặp.",
+  "loi_con_lai": [
+    "Bản thô V1; chưa chấm vật liệu ở cảnh thật hoặc kiểm tile rộng/cận cảnh theo tiêu chuẩn V2/V3."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 9.65,
+    "ram_dinh_mib": 237.6,
+    "blender": "4.3.2",
+    "bytes_blend": 152961,
+    "bytes_preview": 394137
+  }
+}

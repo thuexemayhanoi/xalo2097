@@ -5,6 +5,11 @@ import bpy
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2]
 GROUP={
+ 8:((.58,.63,.64),(.11,.095,.075),.28,.95),
+ 35:((.87,.925,.98),(.63,.75,.85),.81,.00),
+ 36:((.47,.57,.63),(.19,.32,.39),.53,.00),
+ 37:((.61,.85,.94),(.18,.38,.51),.11,.00),
+ 38:((.42,.67,.78),(.88,.95,.99),.25,.00),
  3:((.266,.273,.264),(.226,.073,.025),.51,.94),
  9:((.479,.232,.101),(.066,.206,.156),.39,.91),
  14:((.233,.244,.257),(.033,.030,.031),.48,.83),
@@ -102,6 +107,51 @@ def shader(code,k,amount,paint):
   p.inputs['Coat Weight'].default_value=.42
   for f,lev in [(1,1),(25,.67),(49,1),(73,.48),(97,1)]:
    glow.outputs[0].default_value=lev*(2.6 if amount<.25 else .90);glow.outputs[0].keyframe_insert('default_value',frame=f)
+ elif k==8:
+  q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(2,105,29)
+  brush=noise(q.outputs[0],6,2)
+  stain=op('MULTIPLY',dirt,remap(noise(uv,9,4),.43,.79))
+  link(mix(stain,a,b),p.inputs['Base Color'])
+  link(remap(op('ADD',op('MULTIPLY',brush,.45),stain),0,1,.19,.61),p.inputs['Roughness'])
+  link(remap(stain,.2,.9,.91,.52),p.inputs['Metallic'])
+  next(x for x in p.inputs if x.name in ('Anisotropic','Anisotropic IOR Level')).default_value=.51
+  bump(brush,.20,.0025)
+ elif k in (35,36,37,38):
+  wide=noise(uv,.31,4); mid=noise(uv,9.3,3); flakes=remap(grain,.23,.72)
+  dis=N.new('ShaderNodeVectorMath');dis.operation='SCALE';link(noise(uv,4,3),dis.inputs[0]);dis.inputs['Scale'].default_value=.125
+  co=N.new('ShaderNodeVectorMath');co.operation='ADD';link(uv,co.inputs[0]);link(dis.outputs[0],co.inputs[1])
+  cracks=remap(vor(co.outputs[0],6.1),.012,.063,1,0)
+  slush=op('MULTIPLY',remap(wide,.24,.68),op('ADD',.25,op('MULTIPLY',dirt,.72)))
+  if k in (35,36):
+   if k==36:
+    q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(.48,7.1,.82)
+    sc=remap(noise(q.outputs[0],7.4,4),.28,.72)
+    crust=op('ADD',slush,op('MULTIPLY',sc,.55))
+    link(mix(crust,a,b),p.inputs['Base Color'])
+    bump(op('ADD',op('MULTIPLY',sc,.64),op('MULTIPLY',flakes,.22)),.59,.018)
+   else:
+    drift=remap(noise(uv,22.4,4.5),.22,.74)
+    link(mix(op('ADD',op('MULTIPLY',slush,.56),op('MULTIPLY',drift,.26)),a,b),p.inputs['Base Color'])
+    bump(op('ADD',op('MULTIPLY',drift,.91),op('MULTIPLY',flakes,.53)),.71,.027)
+   p.inputs['Subsurface Weight'].default_value=(.15 if k==35 else .07)
+   link(remap(slush,0,1,.82,.59) if k==35 else remap(slush,0,1,.65,.32),p.inputs['Roughness'])
+
+  else:
+   if k==37:
+    h=op('MULTIPLY',op('ADD',slush,op('MULTIPLY',mid,.09)),.26)
+    link(mix(h,(.82,.94,.99),(.39,.62,.73)),p.inputs['Base Color'])
+    link(remap(h,0,1,.995,.81),p.inputs['Transmission Weight'])
+    link(remap(h,0,1,.025,.19),p.inputs['Roughness'])
+    p.inputs['IOR'].default_value=1.309
+    bump(grain,.12,.003)
+    return m
+   haze=op('ADD',op('MULTIPLY',slush,.70),op('MULTIPLY',mid,.23))
+   if k==38:haze=op('MAXIMUM',op('MULTIPLY',cracks,.95),haze)
+   link(mix(haze,a,b),p.inputs['Base Color'])
+   link(remap(haze,0,1,.96,.24),p.inputs['Transmission Weight'])
+   link(remap(haze,0,1,.062,.46),p.inputs['Roughness'])
+   p.inputs['IOR'].default_value=1.309
+   bump(op('SUBTRACT',op('MULTIPLY',mid,.30),op('MULTIPLY',cracks,.56 if k==38 else .05)),.46,.017)
  elif k in (5,6):
   # Preserve the garage paint base; reveal real exposed metal in worn cells.
   chips=remap(noise(uv,13.5 if k==5 else 7.5,3.7),.48,.68)
@@ -216,6 +266,18 @@ def make(code,dest):
       u=j*(.048+.012*abs(math.sin(i))); v=theta+.14*math.sin(j*3+i);dx=u*math.cos(v);dy=u*math.sin(v)
       p.co=(x+dx,-.54+dy*math.cos(.26),.183+dy*math.sin(.26),1)
      ob=bpy.data.objects.new(cu.name,cu);s.collection.objects.link(ob);cu.materials.append(ink)
+  elif k in (35,36,37,38):
+   rtex=box('tam_tuyet_bang',(x,-.58,.062),(1.08,.68,.123),m,.015)
+   rtex['qa_material_surface_m']=50.
+   if k in (37,38):
+    dark=mat(code,'lop_da_duoi_bang',(.033,.068,.088),.8)
+    box('nen_bang',(x,-.58,.021),(1.06,.66,.042),dark,.002)
+    for j in range(5):
+     d=mat(code,'tieng_bong_'+str(j),(.59-(j%2)*.48,.43-(j%2)*.35,.20-(j%2)*.15) if k==37 else (.044+j*.008,.063+j*.012,.069+j*.018),.88)
+     o=box('soi_duoi_bang',(x+(j-2)*.17,-.52+(j%2)*.11,.046),(.145,.105,.018),d,.003)
+     o.rotation_euler.z=j*.48
+   if idx==1:
+    proxy=box('sample_50m',(0,75,.06),(50,50,.12),m,.003);proxy.hide_render=True
   elif k==27:
    road=box('nhua_20m_ban_mau',(x,-.54,.028),(1.16,.71,.055),m,.014)
    road['qa_material_surface_m']=20.
@@ -268,7 +330,7 @@ def make(code,dest):
  bg=world.node_tree.nodes['Background'];bg.inputs[0].default_value=(.32,.32,.32,1);bg.inputs[1].default_value=.55
  cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam
  cam.location=(.54,-4.8,3);aim(cam,(0,-.08,.27));cam.data.type='ORTHO';cam.data.ortho_scale=3.45
- s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(96 if k in (22,24,32) else 36);s.cycles.use_denoising=False
+ s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(96 if k in (22,24,32,37,38) else 36);s.cycles.use_denoising=False
  s.render.threads_mode='FIXED';s.render.threads=3
  s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100
  s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'
