@@ -387,3 +387,6 @@
 
 - Đợt 7/7 · V1 · lô 108: NGUOI-004, NGUOI-032 QA 40; 650/698 Đạt, 19 lỗi, 48 chưa Đạt.
 - Kế tiếp nhóm DAOCU đợt 7 theo thứ tự Excel. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 109: DAOCU-126, DAOCU-127, DAOCU-144, DAOCU-145, DAOCU-146, DAOCU-147, DAOCU-148, DAOCU-149, DAOCU-150, DAOCU-153 QA 40; 660/698 Đạt, 19 lỗi, 38 chưa Đạt.
+- Kế tiếp KX-024, KX-031, KX-033, chỉ hiệu ứng hoạt hình. Chưa viết kịch bản khi chưa đủ 698.

@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-127",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Một bàn thợ và hai ghế gỗ, có vết dùng và giấy nháp.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.87,
+    "ram_dinh_mib": 239.7,
+    "blender": "4.3.2",
+    "tam_giac": 896,
+    "code": "DAOCU-127",
+    "kich_thuoc_m": [
+      1.29,
+      1.346,
+      0.842
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

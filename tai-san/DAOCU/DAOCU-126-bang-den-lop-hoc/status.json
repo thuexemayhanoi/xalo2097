@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-126",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Bảng đen cũ với ray phấn, vết lau và chữ xưởng hư cấu.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.94,
+    "ram_dinh_mib": 247.1,
+    "blender": "4.3.2",
+    "tam_giac": 1158,
+    "code": "DAOCU-126",
+    "kich_thuoc_m": [
+      2.153,
+      0.46,
+      2.085
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

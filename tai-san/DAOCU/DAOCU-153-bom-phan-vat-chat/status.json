@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-153",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đạo cụ cảnh trừu tượng, hình tĩnh gồm đế gốm và ánh sáng; không làm mô hình bom, chi tiết hoặc công năng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Vật tượng trưng bằng gốm và vòng ánh sáng, không phải mô hình bom hay vũ khí; ghi rõ phạm vi.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.83,
+    "ram_dinh_mib": 239.0,
+    "blender": "4.3.2",
+    "tam_giac": 1537,
+    "code": "DAOCU-153",
+    "kich_thuoc_m": [
+      1.273,
+      0.9,
+      1.855
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-148",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng một khối ngoài GLB tram_vu_tru của dự án để làm mảnh phim, đổi vị trí, tỷ lệ và vật liệu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Vỏ sân khấu sắp xếp lại từ GLB trạm, kèm mảnh trang trí riêng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.34,
+    "ram_dinh_mib": 260.8,
+    "blender": "4.3.2",
+    "tam_giac": 384,
+    "code": "DAOCU-148",
+    "kich_thuoc_m": [
+      1.6,
+      1.176,
+      0.755
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

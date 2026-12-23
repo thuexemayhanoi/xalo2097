@@ -106,7 +106,7 @@ def build(code,where):
   line('quai_radio',[(-.10,.019,.165),(-.10,.02,.212),(.099,.02,.212),(.099,.019,.165)],.013,dark)
   target=(.02,0,.182);span=.77
  else:
-  sp={135: 0.57, 152: 3.83,102: 0.84, 103: 1.3, 104: 0.79, 105: 0.78, 106: 1.72, 128: 5.93, 129: 2.6, 130: 6.24, 131: 0.221, 133: 1.54,54:.115,58:1.15,67:.58,68:.373,29:1.19,42:1.00,64:3.68,71:.19,74:1.05,115:1.62,132:.68,134:.52,139:1.80,151:4.30,92:1.94,136:2.46,137:1.47,138:1.27,140:4.23,141:.34,143:2.83,32:1.40,40:.55,50:.75,65:.73,66:.31,69:.27,70:.52,72:.56,89:2.63,90:2.88,51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
+  sp={126: 4.29, 127: 2.5, 144: 3.73, 145: 0.73, 146: 1.54, 147: 4.76, 148: 2.57, 149: 5.92, 150: 2.85, 153: 3.83,135: 0.57, 152: 3.83,102: 0.84, 103: 1.3, 104: 0.79, 105: 0.78, 106: 1.72, 128: 5.93, 129: 2.6, 130: 6.24, 131: 0.221, 133: 1.54,54:.115,58:1.15,67:.58,68:.373,29:1.19,42:1.00,64:3.68,71:.19,74:1.05,115:1.62,132:.68,134:.52,139:1.80,151:4.30,92:1.94,136:2.46,137:1.47,138:1.27,140:4.23,141:.34,143:2.83,32:1.40,40:.55,50:.75,65:.73,66:.31,69:.27,70:.52,72:.56,89:2.63,90:2.88,51:.50,53:.64,55:.205,56:.68,57:.69,59:.43,60:.42,61:.39,62:.74,63:.96,73:.32,75:.55,76:.40,77:.83,78:.55,79:1.14,80:1.03,81:.77,82:1.19,83:.85,84:4.1,85:1.00,86:.62,87:1.10,88:.43,91:.41,93:2.86,94:2.83,95:1.01,96:3.84,97:6.76,98:.91,99:.92,100:1.97,101:2.22,107:.85,108:.47,109:.87,110:.64,111:1.20,112:.83,113:.81,114:.36,116:1.79,117:.92,118:.37,119:1.07,120:.63,121:.27,123:.37,124:.48,125:.89,142:.52}[k]
   for worn in ((0,1) if twin else (0,)):
    parent=origin('ban_da_dung' if worn else 'ban_moi',((-.52 if not worn else .52)*sp) if twin else 0)
    cm=md('vo_cu' if worn else 'vo_moi',(.52,.191,.055) if k in (51,59) else (.16,.257,.212),.54,.42,(.122,.094,.073) if worn else None)
@@ -1217,7 +1217,126 @@ def build(code,where):
     badge('chu_chi_canh','NIÊM PHONG',(0,-.488,1.05),.383,cream)
     for j in range(7):
      a=j*pi/7;box('vai_bo_san',(2.01+.51*cos(a),.79+.29*sin(a),.046),(.41,.35,.028),cloth,.009,rotation=(.023,.026,a))
-  highs={135: 0.44, 152: 2.41,102: 0.46, 103: 0.18, 104: 0.16, 105: 0.201, 106: 1.38, 128: 0.44, 129: 0.32, 130: 0.46, 131: 0.12, 133: 1.26,54:.282,58:.36,67:.50,68:.304,29:1.10,42:.52,64:2.14,71:.13,74:.27,115:1.28,132:.24,134:.71,139:1.69,151:4.0,92:.94,136:2.07,137:1.13,138:.92,140:4.07,141:.15,143:1.85,32:.49,40:.21,50:.32,65:.27,66:.61,69:.38,70:.34,72:.10,89:1.19,90:2.18,51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
+   elif k in (126,127,144,145,146,147,148,149,150,153):
+    wood=md('go_su_dung_lau',(.298,.181,.087),.81,0,(.129,.085,.059))
+    slate=md('da_bang_xanh',(.052,.105,.096),.86,0,(.13,.15,.112))
+    linen=md('vai_cu_bui',(.444,.413,.344),.87,0,(.232,.205,.155))
+    oldwhite=md('trang_bui_mat_trang',(.56,.57,.508),.55,.13,(.247,.242,.216))
+    aqua=md('kinh_mu_xam_xanh',(.077,.196,.252),.19,.28,glow=.006,trans=.50)
+    rock=md('vo_vu_tru_am',(.247,.285,.29),.64,.59,(.109,.119,.109))
+    def mesh109(n,p,f,m):
+     d=bpy.data.meshes.new(code+'_'+n);d.from_pydata(p,[],f);d.update()
+     o=bpy.data.objects.new(d.name,d);return bind(o,n,m)
+    if k==126:
+     box('bang_da_lo_phan',(0,.011,1.43),(1.95,.093,1.19),slate,.031)
+     for x in (-.984,.984):
+      box('khung_go_bang',(x,0,1.43),(.086,.119,1.30),wood,.020)
+      box('chan_bang',(x,.04,.561),(.082,.082,1.121),wood,.017)
+      box('ke_chan_go',(x,.032,.035),(.185,.46,.070),wood,.017)
+     for z in (.817,2.044):box('khung_nam_go',(0,0,z),(1.987,.114,.082),wood,.017)
+     box('ray_phan',(0,-.092,.859),(1.69,.117,.037),wood,.017)
+     for j in range(15):
+      x=rnd.uniform(-.82,.55);z=rnd.uniform(1.14,1.97);w=rnd.uniform(.058,.25)
+      line('vet_xoa_bang',[(x,-.040,z),(x+w*.31,-.040,z+rnd.uniform(-.023,.023)),(x+w,-.040,z+.022)],rnd.uniform(.0017,.0029),linen)
+     badge('chu_lp','XƯỞNG 2097',(0,-.053,1.606),.211,cream)
+     cyl('mau_phan_con',(.38,-.100,.894),.011,.078,linen,'x',18)
+    elif k==127:
+     box('mat_ban_tho',(0,.25,.783),(1.29,.63,.084),wood,.031)
+     box('hop_nho_ghi_bai',(0,.442,.641),(1.18,.179,.213),wood,.029)
+     for sx in (-1,1):
+      for sy in (-1,1):
+       box('chan_ban',(sx*.51,.25+sy*.22,.362),(.065,.079,.724),dark,.019)
+     for x in (-.661,.65):
+      box('ghe_go',(x*.68,-.59,.448),(.391,.375,.053),wood,.029)
+      box('lung_ghe',(x*.68,-.751,.697),(.36,.061,.269),wood,.039)
+      for dx in (-.137,.137):
+       for dy in (-.146,.142):box('chan_ghe',(x*.68+dx,-.59+dy,.213),(.047,.059,.426),dark,.011)
+     box('giay_ghi_hoen',(-.258,.176,.834),(.181,.264,.016),paper,.009,rotation=(0,0,.19))
+     for j in range(5):line('vet_go_tho',[(.14,-.01+j*.08,.829),(.40,-.001+j*.08,.829)],.0018,linen)
+    elif k==144:
+     f=Path(__file__).resolve().parents[2]/'nguon-co-san/glb/bo_do_lan_cung.glb'
+     assert f.exists();before=set(s.objects);bpy.ops.import_scene.gltf(filepath=str(f));bpy.context.view_layer.update()
+     added=list(set(s.objects)-before);parts=[o for o in added if o.type=='MESH'];assert parts
+     # Use only the largest textile silhouette; rebuild trim as plainly fictional costume.
+     o=max(parts,key=lambda a:a.dimensions.length);o.parent=None;o.rotation_euler=(0,0,0);o.location=(0,.035,1.31);o.dimensions=(.60,.30,.73);o.data=o.data.copy();o.data.materials.clear();bind(o,'vo_ao_noi_bo',linen)
+     for q in added:
+      if q!=o:bpy.data.objects.remove(q,do_unlink=True)
+     box('dai_vai_noi_lung',(0,.03,.935),(.53,.275,.21),linen,.079)
+     for si in (-1,1):
+      x=si*.148
+      box('ung_muon_mau',(x,-.061,.11),(.23,.43,.22),tire,.052)
+      box('ong_quan_duoi',(x,.047,.375),(.211,.296,.395),linen,.08,rotation=(0,si*.05,0))
+      box('ong_quan_tren',(x*.93,.036,.749),(.253,.313,.438),linen,.092,rotation=(0,-si*.045,0))
+      box('dem_goi',(x,-.106,.518),(.19,.068,.14),oldwhite,.04)
+      box('tay_ao_tren',(si*.364,.047,1.46),(.218,.29,.42),linen,.075,rotation=(0,si*.39,0))
+      box('tay_ao_duoi',(si*.468,.024,1.175),(.191,.258,.346),linen,.063,rotation=(0,si*.19,0))
+      box('gang_tay_trung_bay',(si*.495,-.006,.986),(.163,.219,.151),rock,.064)
+      box('mieng_va_vai',(si*.222,-.111,1.47),(.156,.049,.075),oldwhite,.014,rotation=(.05,.11,.14*si))
+      line('nep_vai_doc',[(si*.108,-.129,.902),(si*.13,-.126,.731),(si*.14,-.107,.625)],.008,oldwhite)
+     collar=cyl('co_vai_khong_cung',(0,.029,1.715),.137,.10,rock,'z',26)
+     box('bieu_tuong_lo_phim',(0,-.130,1.388),(.172,.04,.095),oldwhite,.022)
+     badge('chu_do_bay','09',(0,-.154,1.389),.064,slate)
+    elif k==145:
+     lathe('than_chup_phi_hanh_gia',(0,0,0),[(.113,0),(.119,.02),(.129,.064),(.156,.113),(.171,.188),(.152,.259),(.111,.303),(.047,.339),(.01,.343)],oldwhite,steps=48)
+     o=cyl('vientrai_kinh_mu',(0,-.128,.171),.131,.104,rock,'y',42);o.scale.x=1.143
+     o=cyl('kinh_xam_mu',(0,-.187,.173),.109,.049,aqua,'y',48);o.scale.x=1.143
+     for si in (-1,1):line('net_xuoc_mu',[(si*.097,-.186,.242),(si*.116,-.172,.252),(si*.125,-.168,.241)],.0019,steel)
+     badge('chu_do_mu','09',(0,-.124,.091),.047,olive)
+    elif k==146:
+     box('bang_dao_cu_tam_tinh',(0,0,.416),(.55,.057,.76),rock,.027)
+     box('mat_chu_khong_dieu_khien',(0,-.037,.415),(.49,.021,.674),linen,.010)
+     badge('tieu_de_kich','CẢNH 46',(0,-.051,.686),.068,slate)
+     for j,n in enumerate(('ĐÈN','GÓC MÁY','ÂM THANH','ĐẠO CỤ','TRANG PHỤC')):
+      z=.593-j*.076
+      badge('chu_kiem_phim',n,(0,-.051,z),.038,slate)
+      box('dau_chon',( .168,-.052,z),(.024,.011,.025),olive,.004)
+     box('chan_bang_tinh',(0,.025,.019),(.45,.31,.037),dark,.015)
+    elif k==147:
+     m=md('vai_du_mau_muoi',(.565,.208,.085),.83,0,(.378,.263,.178))
+     q=48;V=[(.04*(-1)**j*cos(j),.05*sin(j),2.48) for j in range(q)];F=[]
+     for j in range(q):
+      a=2*pi*j/q; rr=1.04+.14*sin(a*2)+.07*cos(a*8)
+      V.append((rr*cos(a),rr*sin(a),1.67+.05*cos(a*8)))
+     for j in range(q-1):
+      if j not in (24,25,26):F.append((j,(j+1)%q,q+(j+1)%q,q+j))
+     ob=mesh109('vai_du_phim_rach',V,F,m);tick=ob.modifiers.new('lop_vai_mau','SOLIDIFY');tick.thickness=.017
+     for j in range(8):
+      a=2*pi*j/8;line('soi_vai_phim',[(1.12*cos(a),1.05*sin(a),1.69),(.37*cos(a),.46*sin(a),.83),(0,.09,.336)],.008,linen)
+     box('khoi_gia_du',(0,0,.149),(.47,.45,.298),rock,.048)
+    elif k==148:
+     f=Path(__file__).resolve().parents[2]/'nguon-co-san/glb/tram_vu_tru.glb';assert f.exists();before=set(s.objects)
+     bpy.ops.import_scene.gltf(filepath=str(f));bpy.context.view_layer.update()
+     added=list(set(s.objects)-before);parts=[o for o in added if o.type=='MESH'];assert parts
+     o=sorted(parts,key=lambda a:a.dimensions.length)[-4];o.parent=None;o.rotation_euler=(.21,-.43,-.16);o.location=(.26,.09,.39);o.dimensions=(1.25,.73,.375);o.data=o.data.copy();o.data.materials.clear();bind(o,'manh_tram_tai_bo_cuc',rock)
+     for q in added:
+      if q!=o:bpy.data.objects.remove(q,do_unlink=True)
+     for j in range(7):
+      a=j*.92;x=.57*cos(a);y=.41*sin(a)
+      box('manh_vo_chi_canh',(x,y,.097+.11*j/7),(.31,.196,.095),oldwhite if j%3 else aqua,.021,rotation=(.17*j,.11*j,a))
+     box('de_san_khau',(0,0,.026),(1.4,1.16,.052),dark,.017)
+    elif k==149:
+     cyl('de_cot_mo',(0,0,.10),.26,.20,rock)
+     cyl('cot_den_mo',(0,0,1.50),.077,2.79,rock)
+     line('co_den_mo',[(0,0,2.88),(0,-.23,2.96),(.0,-.49,2.94)],.067,rock)
+     box('chup_den_duong_mo',(0,-.545,2.936),(.392,.364,.156),oldwhite,.088)
+     box('lop_sang_duong_mo',(0,-.549,2.844),(.269,.256,.061),amber,.036)
+    elif k==150:
+     panel_m=md('man_chan_phim',(.073,.225,.256),.31,.26,glow=.11,trans=.42)
+     v=[(-.51,0,.13),(.51,0,.13),(.65,-.03,.37),(.66,-.12,1.22),(.41,-.13,1.44),(-.41,-.13,1.44),(-.66,-.12,1.22),(-.65,-.03,.37)]
+     o=mesh109('mat_chan_trang_tri',v,[tuple(range(8))],panel_m);xx=o.modifiers.new('lop_kinh_phim','SOLIDIFY');xx.thickness=.044
+     line('khung_chan',v,.057,rock,True)
+     for j in range(5):line('soi_quang_trang_tri',[(-.42,-.037, .33+j*.19),(.0,-.068,.44+j*.165),(.42,-.085,.39+j*.178)],.017,amber)
+     box('de_chan_tinh',(0,0,.058),(1.06,.38,.116),dark,.056)
+    else:
+     # Abstract gallery sculpture for the fictional scene. It is not a bomb, housing, weapon or schematic.
+     prop=md('gom_trang_trung_bay',(.71,.69,.63),.67,0,(.555,.526,.467))
+     soft=md('hat_sang_truyen',(.146,.581,.662),.41,glow=2.9)
+     lathe('de_gom_canh_phim',(0,0,0),[(.35,0),(.45,.06),(.43,.17),(.34,.34),(.18,.78),(.07,.99)],prop,steps=44)
+     for si in (-1,1):
+      line('cung_quang_vat_the',[ (si*.61*cos(j*pi/40),-.16*sin(j*pi/40),1.29+.54*sin(j*pi/40)) for j in range(41)],.027,soft)
+     lathe('dom_sang_trung_tam',(0,0,0),[(.01,1.18),(.069,1.26),(.085,1.37),(.048,1.46),(.01,1.51)],soft,steps=24)
+     badge('bang_trung_bay','HIỆN VẬT',(0,-.42,.147),.093,olive)
+  highs={126: 2.05, 127: 0.82, 144: 1.89, 145: 0.345, 146: 0.8, 147: 2.48, 148: 0.56, 149: 2.94, 150: 1.46, 153: 1.83,135: 0.44, 152: 2.41,102: 0.46, 103: 0.18, 104: 0.16, 105: 0.201, 106: 1.38, 128: 0.44, 129: 0.32, 130: 0.46, 131: 0.12, 133: 1.26,54:.282,58:.36,67:.50,68:.304,29:1.10,42:.52,64:2.14,71:.13,74:.27,115:1.28,132:.24,134:.71,139:1.69,151:4.0,92:.94,136:2.07,137:1.13,138:.92,140:4.07,141:.15,143:1.85,32:.49,40:.21,50:.32,65:.27,66:.61,69:.38,70:.34,72:.10,89:1.19,90:2.18,51:.38,53:.49,55:.135,56:.54,57:.28,59:.20,60:.42,61:.13,62:.13,63:.36,73:.083,75:.65,76:3.08,77:2.24,78:2.40,79:.99,80:.68,81:3.23,82:4.44,83:2,84:4.23,85:2.13,86:.94,87:1.10,88:.614,91:.11,93:1.53,94:1.57,95:1.03,96:2.59,97:2.59,98:.16,99:.82,100:2.8,101:1.40,107:.29,108:.64,109:1.26,110:.42,111:.94,112:1.77,113:1.09,114:.145,116:1.81,117:1.69,118:.155,119:.76,120:.39,121:.132,123:.214,124:.26,125:.91,142:.32};target=(0,0,highs[k]*.47)
   span=max(sp*2.20,highs[k]*2.38,3.37 if k==63 else 0,5.80 if k==93 else 0,1.23 if k==91 else 0,13.6 if k==84 else 0, 13.7 if k==97 else 0, 3.76 if k==116 else 0, 2.4 if k==111 else 0)
  def number(o,dg):
   e=o.evaluated_get(dg);m=e.to_mesh();m.calc_loop_triangles();n=len(m.loop_triangles);e.to_mesh_clear();return n
@@ -1255,7 +1374,7 @@ def build(code,where):
  s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'
  bpy.context.preferences.filepaths.save_version=0
  bpy.ops.wm.save_as_mainfile(filepath=str(out/(code+'.blend')),compress=True);bpy.ops.render.render(write_still=True)
- sources={152:"Khối biểu tượng niêm phong trong phim và vải phông rời. Không phải mô hình vũ khí, không có linh kiện hoặc chức năng.",106:"Lấy một khối ngoài từ mo_neo_la_ban.glb, thêm thân và vết gỉ theo dáng riêng.",29:"Mô hình tháo rời, tỷ lệ theo bánh MAY-001 đã Đạt; có khối chuẩn căn chỉnh ẩn.",42:"Vỏ tời và dây trang trí, đúng tỷ lệ gầm xe hư cấu V1, không có cơ chế vận hành.",71:"Tạo mặt hình và dùng lại quai vỏ từ mo_neo_la_ban.glb nội bộ.",139:"Ăng-ten bối cảnh Bạch Giáp, vỏ trắng và đèn lam; không chức năng truyền nhận.",138:'Tái dùng một vỏ hình từ phao_song_am.glb nội bộ và tạo thủ công các đường phổ để dựng cảnh. Không có cơ chế cảm biến thật.',141:'Thẻ lệnh hư cấu, khối đặc chỉ có chữ và màu; không mã thật hay dữ liệu.',40:'Dùng nguyên vỏ còi từ MAY-001 đã Đạt; canh1.blend không đọc được, chiếc còi giống hệt phần dùng trong gara. Phần gá mới chỉ để trình diễn.',32:'Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.',69:'Đèn tín hiệu điện ảnh giả, khối đặc, không chứa nhiên liệu, cơ chế cháy hay vận hành.',70:'Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.',62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
+ sources={144:"Bộ trang phục đại cảnh từ khối vải ngoài GLB bo_do_lan_cung nội bộ, tái sơn và vá.",148:"Tái dùng một khối ngoài GLB tram_vu_tru của dự án để làm mảnh phim, đổi vị trí, tỷ lệ và vật liệu.",153:"Đạo cụ cảnh trừu tượng, hình tĩnh gồm đế gốm và ánh sáng; không làm mô hình bom, chi tiết hoặc công năng.",152:"Khối biểu tượng niêm phong trong phim và vải phông rời. Không phải mô hình vũ khí, không có linh kiện hoặc chức năng.",106:"Lấy một khối ngoài từ mo_neo_la_ban.glb, thêm thân và vết gỉ theo dáng riêng.",29:"Mô hình tháo rời, tỷ lệ theo bánh MAY-001 đã Đạt; có khối chuẩn căn chỉnh ẩn.",42:"Vỏ tời và dây trang trí, đúng tỷ lệ gầm xe hư cấu V1, không có cơ chế vận hành.",71:"Tạo mặt hình và dùng lại quai vỏ từ mo_neo_la_ban.glb nội bộ.",139:"Ăng-ten bối cảnh Bạch Giáp, vỏ trắng và đèn lam; không chức năng truyền nhận.",138:'Tái dùng một vỏ hình từ phao_song_am.glb nội bộ và tạo thủ công các đường phổ để dựng cảnh. Không có cơ chế cảm biến thật.',141:'Thẻ lệnh hư cấu, khối đặc chỉ có chữ và màu; không mã thật hay dữ liệu.',40:'Dùng nguyên vỏ còi từ MAY-001 đã Đạt; canh1.blend không đọc được, chiếc còi giống hệt phần dùng trong gara. Phần gá mới chỉ để trình diễn.',32:'Mặt két tách rời, tỷ lệ tham chiếu mặt trước MAY-001 V1. Chỉ có tạo hình dựng cảnh.',69:'Đèn tín hiệu điện ảnh giả, khối đặc, không chứa nhiên liệu, cơ chế cháy hay vận hành.',70:'Đạo cụ phát tín hiệu điện ảnh hoàn toàn hư cấu, khối đặc không lòng nòng, không cò, không cơ chế phóng hoặc hoạt động.',62:'Tạo hình nguyên bản; vật liệu len từ VL-052 V1 cùng repo.',
           93:'Thân dưới từ dong_xe_con.glb cùng repo; vỏ và chi tiết mới tự dựng.',
           94:'Tách donor GLB mẫu B khác DAOCU-093; tạo hình và vật liệu mới.',
           96:'Dáng container theo cấu trúc CANH-002; hình, vật liệu và lưới mới, thân 6,058 m.',

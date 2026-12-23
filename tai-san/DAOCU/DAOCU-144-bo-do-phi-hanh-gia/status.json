@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-144",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Bộ trang phục đại cảnh từ khối vải ngoài GLB bo_do_lan_cung nội bộ, tái sơn và vá.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Dáng bộ đồ tái sử dụng từ nguồn nội bộ, thêm ủng, mảng vá và ảnh xử lý bụi.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.51,
+    "ram_dinh_mib": 251.0,
+    "blender": "4.3.2",
+    "tam_giac": 1364,
+    "code": "DAOCU-144",
+    "kich_thuoc_m": [
+      1.189,
+      0.471,
+      1.765
+    ],
+    "do_cao_day_m": 0.0
+  }
+}
