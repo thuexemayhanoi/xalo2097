@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-046",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Nhịp thở robot hư cấu rất thấp trên dải đất. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-046-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -13.788,
+      "chenh_moi_noi": 9.31e-05,
+      "trong_tam_pho_hz": 74.38,
+      "chenh_bien_do_phan_vi_db": 8.68,
+      "sha256": "2e684359e28525ad005ce71bed62cfa559c2c9f45854c70c533adead8896ba04",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-046-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -14.55,
+      "chenh_moi_noi": 5.27e-05,
+      "trong_tam_pho_hz": 77.35,
+      "chenh_bien_do_phan_vi_db": 8.47,
+      "sha256": "5c98d8dac3166c97624be208ec6383cf26cca538cdc9f6c2173fad4a3b3ac06d",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 3799
+}

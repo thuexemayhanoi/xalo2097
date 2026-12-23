@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7}.get(k,2.5))
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214,20,46,49,99,100,104,176);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7,47:18.4,142:16}.get(k,2.5))
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k in (205,209) else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -806,6 +806,56 @@ def asset(code,out):
     at=.44+j*.81
     for i in range(4):x+=.24/(1+i*.24)*tap(at+.035*i,88+i*21+a*5,.144+i*.022)
    x*=.98+.24*np.cos(math.tau*t/5)
+  elif k==20:
+   x=.52*truck(20.7+a*1.49+2.86*np.sin(math.tau*t/5))+.27*bp(160,920)
+   x*=.81+.13*np.cos(math.tau*t/4)+.09*np.sin(math.tau*t/10)
+   for j in range(19):x+=.19*tap(.29+j*.99,251+j%4*54,.095)
+  elif k==46:
+   f=39+a*3+6*np.cos(math.tau*t/5)
+   p=math.tau*np.cumsum(f)/SR
+   x=(.28*np.sin(p)+.55*bp(25,214)+.22*bp(213,1104))*(.66+.27*np.sin(math.tau*t/5)+.12*np.cos(math.tau*t/10))
+   for j in range(4):x+=.15*tap(2.1+j*4.8,59+5*j,.48)
+  elif k==47:
+   f=22+a*5+17*np.clip(t/10.3,0,1);p=math.tau*np.cumsum(f)/SR
+   x=(.31*np.sin(p)+.53*bp(27,288)+.22*bp(235,1790))*e([(0,0),(.41,.05),(4.05,.30),(8.48,.57),(12.12,1),(15.15,.65),(17,.23),(18.4,0)])
+   for j in range(19):
+    at=2.85+j*.70+.06*(j%3);u=np.maximum(0,t-at)
+    x+=(t>=at)*np.exp(-u/(.13+.08*rng.random()))*.31*bp(162,1820)
+  elif k==49:
+   x=.38*bp(35,479)+.17*bp(188,1380)
+   for j in range(14):
+    at=.63+j*1.36;u=np.maximum(0,t-at)
+    x+=(t>=at)*np.exp(-u/.29)*(.37*bp(103,1213)+.21*bp(549,3100))
+    x+=.41*tap(at,61+j%4*6,.27)+.10*tap(at+.136,314,.12)
+   x*=.81+.16*np.cos(math.tau*t/5)+.108*np.cos(math.tau*t/10)
+  elif k==93:
+   th=hs.thunder(dur,rng,distance=.23+.052*a)
+   u=np.maximum(0,t-.41-a*.06)
+   x=.32*th+(t>.41+a*.06)*np.exp(-u/.33)*(.65*bp(39,412)+.30*bp(260,2880))
+   x*=e([(0,0),(.40,.10),(.49,1),(1.28,.76),(1.96,.51),(2.5,0)])
+  elif k in (99,100):
+   night=k==100
+   x=(.53*hs.wind(dur,rng,intensity=.35 if night else .42)+.22*bp(112,712))*(.79+.21*np.cos(math.tau*t/5))
+   for j in range(18 if night else 26):
+    at=.40+j*(1.04 if night else .724)+.094*(j%4);u=np.maximum(0,t-at)
+    f=2100+j%5*209 if night else 990+j%7*151
+    y=(t>=at)*np.exp(-u/(.057 if night else .21))*.11*np.sin(math.tau*(f*u-(1420 if night else 314)*u*u))
+    x+=y
+  elif k==104:
+   v=.49+.31*np.sin(math.tau*t/(5.0 if k==104 else 10.0))+.11*np.cos(math.tau*t/4)
+   x=(.53*bp(41,434)+.49*bp(437,2210)+(.20 if k==104 else .08)*bp(2466,6528))*(.26+.74*v*v)
+   for i in range(6):
+    z=.9+i*3.1;u=np.maximum(0,t-z)
+    x+=(t>=z)*np.exp(-u/.53)*.12*bp(631,4740)
+  elif k==142:
+   x=.48*bp(26,280)*e([(0,0),(.82,.05),(2.09,.51),(4.5,.43),(8.1,.15),(12,.01),(16,0)])
+   x+=.53*(.43*bp(81,988)+.51*bp(627,4104))*e([(0,0),(1.1,0),(2.72,.21),(5.2,.55),(9.1,1),(12.2,.76),(15.1,.45),(16,0)])
+   for j in range(14):x+=.18*tap(1.6+j*.21,83+j%6*19,.21)
+  elif k==176:
+   hz={176:42,179:104,182:274}[k]+a*(.9 if k==176 else 6.1);f=hz*(1+.024*np.sin(math.tau*t/10)+.019*np.sin(math.tau*t/4))
+   p=math.tau*np.cumsum(f)/SR
+   x=(.39*np.sin(p)+.13*np.sin(2*p)+.32*bp(78,866)+(.09 if k==179 else .19)*bp(1100,4470))*(.83+.18*np.cos(math.tau*t/5)+.12*np.sin(math.tau*t/4))
+   for j in range(31 if k!=179 else 19):x+=(.08 if k==179 else .14)*tap(.22+j*(.611 if k!=179 else .93),197+j%7*31,.11)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

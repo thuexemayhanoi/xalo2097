@@ -349,3 +349,6 @@
 
 - Đợt 6/7 · V1 · lô 97: KX-021, KX-030 QA 40; 593/698 Đạt, 18 lỗi, 105 chưa Đạt.
 - Kế tiếp Nhóm SFX đợt 6 theo thứ tự workbook. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 98: SFX-020, SFX-046, SFX-047, SFX-049, SFX-093, SFX-099, SFX-100, SFX-104, SFX-142, SFX-176 đã QA 40; 603/698 Đạt, 18 lỗi, 95 chưa Đạt.
+- Kế tiếp: SFX-177, 178, 179, 180, 181, 182, 183, 184, 185, 186 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
