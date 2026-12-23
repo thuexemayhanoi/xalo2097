@@ -355,3 +355,6 @@
 
 - Đợt 6/7 · V1 · lô 99: SFX-177, SFX-178, SFX-179, SFX-180, SFX-181, SFX-182, SFX-183, SFX-184, SFX-185, SFX-186 đã QA 40; 613/698 Đạt, 18 lỗi, 85 chưa Đạt.
 - Kế tiếp: SFX-187, 188, 189, 190, 192, 193, 194, 195, 206, 211 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 100: SFX-187, SFX-188, SFX-189, SFX-190, SFX-192, SFX-193, SFX-194, SFX-195, SFX-206, SFX-211 đã QA 40; 623/698 Đạt, 18 lỗi, 75 chưa Đạt.
+- Kế tiếp: NHAC-012 và NHAC-033, chỉ sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.

@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-193",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/ocean_audio.py / vent_ambience.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Âm chìm và tiếng bọt thấp, không bản ghi người. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-193-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -17.058,
+      "chenh_moi_noi": 0.0001198,
+      "trong_tam_pho_hz": 373.74,
+      "chenh_bien_do_phan_vi_db": 3.42,
+      "sha256": "5a99f17de94c4a67b68d77524cd9507602a750332be304c1173cb84cfcf29adc",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-193-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -17.029,
+      "chenh_moi_noi": 1.35e-05,
+      "trong_tam_pho_hz": 370.59,
+      "chenh_bien_do_phan_vi_db": 3.44,
+      "sha256": "fcab54c2f7a47dd445a5f30b120a14014ef03b5750f4eaa46eeb9a3278be4390",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 9238
+}

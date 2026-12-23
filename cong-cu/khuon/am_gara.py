@@ -9,8 +9,8 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214,20,46,49,99,100,104,176,179,182,186);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7,47:18.4,142:16}.get(k,2.5))
- n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k in (205,209) else (4 if k==204 else 3)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214,20,46,49,99,100,104,176,179,182,186,187,189,190,193,195);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7,206:5.2,211:10.4,47:18.4,142:16}.get(k,2.5))
+ n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k in (205,209,211) else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
   seed=2097+37*k+a;rng=np.random.default_rng(seed);noise=rng.standard_normal(n)
@@ -894,6 +894,53 @@ def asset(code,out):
    x=(.54*bp(45,396)+.51*bp(470,2208)+.10*bp(2110,4460))*(.29+.77*v*v)
    for i in range(6):
     z=1.1+i*3.25;u=np.maximum(0,t-z);x+=(t>=z)*np.exp(-u/.74)*.102*bp(403,3330)
+  elif k in (187,189,190):
+   if k==187:
+    v=.45+.37*np.sin(math.tau*t/4)+.18*np.cos(math.tau*t/10)
+    x=(.67*bp(33,450)+.61*bp(570,2463)+.17*bp(1990,4866))*(.39+.75*v*v)
+    for i in range(7):x+=.19*tap(.61+i*2.69,57+i*5,.49)
+   elif k==189:
+    v=.88+.21*np.cos(math.tau*t/5)+.12*np.sin(math.tau*t/4)
+    x=(.56*bp(103,709)+.55*bp(495,3111)+.23*bp(2086,5811))*v
+   else:
+    v=.62+.25*np.sin(math.tau*t/5)+.19*np.cos(math.tau*t/10)
+    x=(.56*bp(117,3380)+.39*bp(815,5400))*v
+    for j in range(29):
+     at=.41+j*.659;u=np.maximum(0,t-at)
+     x+=(t>=at)*np.exp(-u/.058)*.093*np.sin(math.tau*(615+j%9*81-442*u)*u)
+  elif k in (188,192):
+   at=.38+.049*a;u=np.maximum(0,t-at)
+   if k==188:
+    x=(t>=at)*np.exp(-u/.36)*(.58*bp(115,1830)+.32*bp(671,4940))+.48*tap(at,110,.25)+.24*tap(at+.11,391,.19)
+    x*=e([(0,0),(.25,.22),(.45,.97),(1.14,.58),(1.9,.33),(2.5,0)])
+   else:
+    x=(.51*bp(115,2260)+.47*bp(783,4350))*e([(0,0),(.25,0),(.46,.21),(.80,.61),(1.02,.98),(1.84,.68),(2.43,0),(2.5,0)])
+  elif k==193:
+   z0=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(z0);z0.loader.exec_module(ocean)
+   water=ocean.cue('vent_ambience',dur,SR)
+   x=.43*hs.filt(water,'lowpass',486)+.57*bp(38,557)
+   for j in range(19):
+    at=.43+j*.95+.076*(j%3);u=np.maximum(0,t-at)
+    x+=(t>=at)*np.exp(-u/.123)*.122*np.sin(math.tau*((185+j%6*37)*u+450*u*u))
+   x*=.91+.15*np.cos(math.tau*t/5)
+  elif k==194:
+   g=e([(0,0),(.23,0),(.36,.85),(.85,1),(1.37,.81),(1.83,.29),(2.38,0),(2.5,0)])
+   f=86+a*5+.52*np.sin(math.tau*t/3);p=math.tau*np.cumsum(f)/SR
+   x=(.61*np.sin(p)+.30*np.sin(p*1.493)+.18*np.sin(p*2.18)+.085*bp(98,370))*g
+  elif k==195:
+   f=69+a*7+4.2*np.cos(math.tau*t/10);p=math.tau*np.cumsum(f)/SR
+   x=(.47*np.sin(p)+.17*np.sin(3.1*p)+.27*bp(127,756))*(.87+.16*np.cos(math.tau*t/4)+.12*np.sin(math.tau*t/5)**2)
+   for j in range(6):x+=.093*tap(.36+j*3.21,502+j*12,.11)
+  elif k==206:
+   f=58+a*8+18*np.sin(math.tau*t/5.2)-9*np.clip(t/5.2,0,1);p=math.tau*np.cumsum(f)/SR
+   x=(.48*np.sin(p)+.24*np.sin(2.03*p)+.43*bp(45,885)+.27*bp(297,1670))*e([(0,0),(.54,.13),(1.6,.73),(2.35,1),(3.02,.65),(4.27,.34),(5.2,0)])
+   if a==2:x=hs.filt(x,'lowpass',390)+.16*np.roll(x,int(.072*SR))
+  elif k==211:
+   x=(.50*bp(22,192)+.53*bp(192,941)+.29*bp(765,3490))*e([(0,0),(.75,.04),(2.01,.21),(3.85,.51),(5.49,1),(7.68,.76),(9.57,.11),(10.4,0)])
+   for j in range(18):
+    at=2.37+j*.389;u=np.maximum(t-at,0)
+    x+=(t>=at)*np.exp(-u/.36)*.12*bp(373,2319)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
