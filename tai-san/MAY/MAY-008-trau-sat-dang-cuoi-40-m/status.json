@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-008",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Phái sinh mô hình V1 MAY-003 của chính dự án, lấy đúng tư thế robot ở khung 51, giữ cabin 1998 và đèn ấm; đặt tỷ lệ gần 40 m và bổ sung mảng nhận diện, chỉ là đạo cụ hình ảnh hư cấu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Bản trưng bày 40 m, giữ cabin V1 và các mảng sơn vá.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 46.71,
+    "ram_dinh_mib": 303.2,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      26.57,
+      16.7,
+      39.83
+    ],
+    "code": "MAY-008",
+    "tam_giac": 19426,
+    "day_m": 0.0,
+    "rong_m": 26.568,
+    "dai_m": 16.699,
+    "cao_m": 39.83
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-007",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Cabin/đèn V1 MAY-001 giữ tỷ lệ và vật liệu, ghép với ba tầng hình khối sân khấu có thể tháo rời trong Blender; không có cơ cấu thật.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Ba tầng tách nhóm tạo hình, 40 điểm trang trí và cabin nguyên bản.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 9.44,
+    "ram_dinh_mib": 263.3,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      6.44,
+      6.44,
+      10.57
+    ],
+    "code": "MAY-007",
+    "tam_giac": 14566,
+    "day_m": 0.0,
+    "rong_m": 6.44,
+    "dai_m": 6.44,
+    "cao_m": 10.569
+  }
+}

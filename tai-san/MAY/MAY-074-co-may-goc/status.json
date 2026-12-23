@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-074",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hình học và vật liệu thủ tục tự tạo cho dự án.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Khối nguyên bản không bu lông, đúng một điểm sáng trong 51 chi tiết.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.74,
+    "ram_dinh_mib": 251.6,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      5.29,
+      5.59,
+      6.11
+    ],
+    "code": "MAY-074",
+    "tam_giac": 6484,
+    "day_m": 0.0,
+    "rong_m": 5.293,
+    "dai_m": 5.592,
+    "cao_m": 6.109
+  }
+}

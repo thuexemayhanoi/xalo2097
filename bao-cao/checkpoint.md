@@ -372,3 +372,6 @@
 - Bổ sung đợt 7/7 · V1 · lô 103: VL-048 giữ Lỗi sau lần sửa; tổng 628/698 Đạt, 19 lỗi, 70 chưa Đạt.
   - VL-048: Đã xem hai phiên bản, shader thủ tục mở được và có tấm thử 50 m. Sau lần chỉnh ảnh vẫn giống lớp nền nứt vảy hơn đất xám hạt mịn của Mặt Trăng. Chưa giao bản nháp; sẽ sửa ở vòng xử lý lỗi.
 - Kế tiếp: nhóm MAY đợt 7 theo Excel. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 104: MAY-007, MAY-008, MAY-041, MAY-042, MAY-043, MAY-044, MAY-045, MAY-072, MAY-073, MAY-074 QA 40; 638/698 Đạt, 19 lỗi, 60 chưa Đạt.
+- Kế tiếp MAY-075 và 083 đợt 7, chỉ tạo hình hư cấu. Chưa viết kịch bản khi chưa đủ 698.

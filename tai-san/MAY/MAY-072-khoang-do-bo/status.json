@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-072",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Lấy hình vỏ cơ bản từ glb/tau_lan.glb của dự án, sơn lại, làm cửa tròn và bạt rách cho khoang phim không hoạt động.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Khoang mô hình ám cháy, cửa tròn và vải bạt rách.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.26,
+    "ram_dinh_mib": 267.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.6,
+      4.65,
+      3.11
+    ],
+    "code": "MAY-072",
+    "tam_giac": 2680,
+    "day_m": 0.0,
+    "rong_m": 3.604,
+    "dai_m": 4.652,
+    "cao_m": 3.11
+  }
+}
