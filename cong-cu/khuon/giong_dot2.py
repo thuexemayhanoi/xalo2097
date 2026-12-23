@@ -3,6 +3,23 @@ from pathlib import Path
 import json,sys,subprocess,tempfile,os,math
 import numpy as np
 SETS={
+12:('Trưởng trạm thu phí','Hải Đăng',.97,-.29,[
+'Đến lượt tôi nói rồi.', 'Chẳng ai bảo phải vội.', 'Anh nhìn kỹ thêm đi.', 'Cái biển này nói rõ rồi.',
+'Tôi vẫn đang đợi đấy.', 'Cửa bên này đã đóng.', 'Tôi tưởng anh đã biết.', 'Chưa đến giờ đâu nhé.',
+'Cứ nói tiếp đi nào.', 'Đúng là một ngày dài.']),
+13:('Trưởng làng','Mai Anh',.90,-.45,[
+'Tôi sẽ đi cùng mọi người.', 'Ánh đèn vẫn còn sáng.', 'Hãy giữ tờ giấy này.', 'Chúng ta cần thêm nước.',
+'Anh nhớ đi theo đường cũ.', 'Nếu trời mưa, hãy quay về.', 'Cửa nhà kho chưa mở.', 'Tôi biết chuyện đó rồi.',
+'Không ai ở lại một mình.', 'Chúng ta cùng đi thôi.']),
+17:('Con gái của Robot Số 0','Ngọc Huyền',.95,.06,[
+'Em để tấm ảnh ở đây.', 'Chỗ này yên tĩnh quá.', 'Em vẫn nhớ lời anh.', 'Hôm nay mình đi cùng nhau.',
+'Cho em đứng thêm một lát.', 'Chị có thấy con đường không?', 'Đừng quên cái túi nhỏ.', 'Tôi đang ở phía này.',
+'Em sẽ chờ dưới ánh đèn.', 'Ta sẽ gặp lại nhau.']),
+19:('Robot Số 0','Minh Đức',.94,-.52,[
+'Tôi nhớ ánh đèn đó.', 'Anh đừng lo cho tôi.', 'Cái này vẫn dùng được.', 'Tôi sẽ đứng lại đây.',
+'Để tôi giữ cánh cửa.', 'Chúng ta đi cùng nhau.', 'Tờ giấy vẫn còn nguyên.', 'Tôi đang đợi câu trả lời.',
+'Tôi hiểu điều cô nói.', 'Bây giờ hãy về nhà.']),
+
 7:('Thầy Lâm','Thiền Tâm Đức',.86,-.64,[
 'Tôi vẫn nhớ chiếc xe cũ.', 'Lấy giúp tôi cái hộp nhỏ.', 'Chậm một chút thôi.', 'Hôm nay trời trở lạnh.',
 'Cho tôi xem tấm ảnh.', 'Tôi để kính trên bàn.', 'Đừng để trà nguội.', 'Đây là cái máy cũ.',
@@ -88,6 +105,10 @@ def build(code,where,t=None):
    if k==8:chain+=',equalizer=f=375:t=q:w=1.3:g=1.4,lowpass=f=6500'
    if k==18:chain+=',lowpass=f=6700'
    if k==20:chain+=',highpass=f=95,lowpass=f=6900,aecho=0.96:0.93:15:0.035'
+   if k==12:chain+=',equalizer=f=1300:t=q:w=1:g=1.8'
+   if k==13:chain+=',lowpass=f=6950'
+   if k==17:chain+=',equalizer=f=3300:t=q:w=1.5:g=-1.1'
+   if k==19:chain+=',equalizer=f=1240:t=q:w=1.4:g=2.2,aecho=0.95:0.92:16:0.068,lowpass=f=7240'
    y=np.frombuffer(ff(['-i',raw,'-af',chain,'-ac',1,'-f','f32le','pipe:1'],stdout=subprocess.PIPE).stdout,'<f4').copy()
    z=np.flatnonzero(abs(y)>max(.003,.032*np.max(abs(y))));assert len(z)>900,(code,j)
    y=y[max(0,z[0]-3600):min(len(y),z[-1]+6600)]

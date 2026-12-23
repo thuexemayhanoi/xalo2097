@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-019",
+  "nhan_vat": "Robot Số 0",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Minh Đức",
+  "samples": [
+    {
+      "tep": "GIONG-019-01.wav",
+      "cau": "Tôi nhớ ánh đèn đó.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4017,
+      "giay": 1.48877
+    },
+    {
+      "tep": "GIONG-019-02.wav",
+      "cau": "Anh đừng lo cho tôi.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4018,
+      "giay": 1.48915
+    },
+    {
+      "tep": "GIONG-019-03.wav",
+      "cau": "Cái này vẫn dùng được.",
+      "cam_xuc": "gap",
+      "tempo": 0.98,
+      "pitch_semitone": -0.41000000000000003,
+      "seed": 4019,
+      "giay": 1.464
+    },
+    {
+      "tep": "GIONG-019-04.wav",
+      "cau": "Tôi sẽ đứng lại đây.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4020,
+      "giay": 1.43635
+    },
+    {
+      "tep": "GIONG-019-05.wav",
+      "cau": "Để tôi giữ cánh cửa.",
+      "cam_xuc": "quyet",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4021,
+      "giay": 1.6994
+    },
+    {
+      "tep": "GIONG-019-06.wav",
+      "cau": "Chúng ta đi cùng nhau.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4022,
+      "giay": 1.78669
+    },
+    {
+      "tep": "GIONG-019-07.wav",
+      "cau": "Tờ giấy vẫn còn nguyên.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9149999999999999,
+      "pitch_semitone": -0.64,
+      "seed": 4023,
+      "giay": 1.72896
+    },
+    {
+      "tep": "GIONG-019-08.wav",
+      "cau": "Tôi đang đợi câu trả lời.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4024,
+      "giay": 1.63085
+    },
+    {
+      "tep": "GIONG-019-09.wav",
+      "cau": "Tôi hiểu điều cô nói.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4025,
+      "giay": 1.51781
+    },
+    {
+      "tep": "GIONG-019-10.wav",
+      "cau": "Bây giờ hãy về nhà.",
+      "cam_xuc": "ket",
+      "tempo": 0.94,
+      "pitch_semitone": -0.52,
+      "seed": 4026,
+      "giay": 1.48306
+    }
+  ]
+}

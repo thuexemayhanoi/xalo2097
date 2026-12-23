@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-012",
+  "nhan_vat": "Trưởng trạm thu phí",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Hải Đăng",
+  "samples": [
+    {
+      "tep": "GIONG-012-01.wav",
+      "cau": "Đến lượt tôi nói rồi.",
+      "cam_xuc": "thuong",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3310,
+      "giay": 1.40198
+    },
+    {
+      "tep": "GIONG-012-02.wav",
+      "cau": "Chẳng ai bảo phải vội.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3311,
+      "giay": 1.40171
+    },
+    {
+      "tep": "GIONG-012-03.wav",
+      "cau": "Anh nhìn kỹ thêm đi.",
+      "cam_xuc": "gap",
+      "tempo": 1.01,
+      "pitch_semitone": -0.18,
+      "seed": 3312,
+      "giay": 1.28283
+    },
+    {
+      "tep": "GIONG-012-04.wav",
+      "cau": "Cái biển này nói rõ rồi.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3313,
+      "giay": 1.43321
+    },
+    {
+      "tep": "GIONG-012-05.wav",
+      "cau": "Tôi vẫn đang đợi đấy.",
+      "cam_xuc": "quyet",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3314,
+      "giay": 1.31177
+    },
+    {
+      "tep": "GIONG-012-06.wav",
+      "cau": "Cửa bên này đã đóng.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3315,
+      "giay": 1.24008
+    },
+    {
+      "tep": "GIONG-012-07.wav",
+      "cau": "Tôi tưởng anh đã biết.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.945,
+      "pitch_semitone": -0.41,
+      "seed": 3316,
+      "giay": 1.27175
+    },
+    {
+      "tep": "GIONG-012-08.wav",
+      "cau": "Chưa đến giờ đâu nhé.",
+      "cam_xuc": "thuong",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3317,
+      "giay": 1.25552
+    },
+    {
+      "tep": "GIONG-012-09.wav",
+      "cau": "Cứ nói tiếp đi nào.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3318,
+      "giay": 1.23162
+    },
+    {
+      "tep": "GIONG-012-10.wav",
+      "cau": "Đúng là một ngày dài.",
+      "cam_xuc": "ket",
+      "tempo": 0.97,
+      "pitch_semitone": -0.29,
+      "seed": 3319,
+      "giay": 1.29256
+    }
+  ]
+}

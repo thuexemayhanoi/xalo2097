@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-013",
+  "nhan_vat": "Trưởng làng",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Mai Anh",
+  "samples": [
+    {
+      "tep": "GIONG-013-01.wav",
+      "cau": "Tôi sẽ đi cùng mọi người.",
+      "cam_xuc": "thuong",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3411,
+      "giay": 1.7009
+    },
+    {
+      "tep": "GIONG-013-02.wav",
+      "cau": "Ánh đèn vẫn còn sáng.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3412,
+      "giay": 1.82042
+    },
+    {
+      "tep": "GIONG-013-03.wav",
+      "cau": "Hãy giữ tờ giấy này.",
+      "cam_xuc": "gap",
+      "tempo": 0.9400000000000001,
+      "pitch_semitone": -0.34,
+      "seed": 3413,
+      "giay": 1.57956
+    },
+    {
+      "tep": "GIONG-013-04.wav",
+      "cau": "Chúng ta cần thêm nước.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3414,
+      "giay": 1.59658
+    },
+    {
+      "tep": "GIONG-013-05.wav",
+      "cau": "Anh nhớ đi theo đường cũ.",
+      "cam_xuc": "quyet",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3415,
+      "giay": 1.73008
+    },
+    {
+      "tep": "GIONG-013-06.wav",
+      "cau": "Nếu trời mưa, hãy quay về.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3416,
+      "giay": 2.10654
+    },
+    {
+      "tep": "GIONG-013-07.wav",
+      "cau": "Cửa nhà kho chưa mở.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.875,
+      "pitch_semitone": -0.5700000000000001,
+      "seed": 3417,
+      "giay": 1.48627
+    },
+    {
+      "tep": "GIONG-013-08.wav",
+      "cau": "Tôi biết chuyện đó rồi.",
+      "cam_xuc": "thuong",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3418,
+      "giay": 1.61575
+    },
+    {
+      "tep": "GIONG-013-09.wav",
+      "cau": "Không ai ở lại một mình.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3419,
+      "giay": 1.86123
+    },
+    {
+      "tep": "GIONG-013-10.wav",
+      "cau": "Chúng ta cùng đi thôi.",
+      "cam_xuc": "ket",
+      "tempo": 0.9,
+      "pitch_semitone": -0.45,
+      "seed": 3420,
+      "giay": 1.54781
+    }
+  ]
+}

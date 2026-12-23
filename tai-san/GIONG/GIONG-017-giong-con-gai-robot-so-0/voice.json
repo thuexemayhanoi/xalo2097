@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-017",
+  "nhan_vat": "Con gái của Robot Số 0",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Ngọc Huyền",
+  "samples": [
+    {
+      "tep": "GIONG-017-01.wav",
+      "cau": "Em để tấm ảnh ở đây.",
+      "cam_xuc": "thuong",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3815,
+      "giay": 1.46404
+    },
+    {
+      "tep": "GIONG-017-02.wav",
+      "cau": "Chỗ này yên tĩnh quá.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3816,
+      "giay": 1.44125
+    },
+    {
+      "tep": "GIONG-017-03.wav",
+      "cau": "Em vẫn nhớ lời anh.",
+      "cam_xuc": "gap",
+      "tempo": 0.99,
+      "pitch_semitone": 0.16999999999999998,
+      "seed": 3817,
+      "giay": 1.27917
+    },
+    {
+      "tep": "GIONG-017-04.wav",
+      "cau": "Hôm nay mình đi cùng nhau.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3818,
+      "giay": 1.4415
+    },
+    {
+      "tep": "GIONG-017-05.wav",
+      "cau": "Cho em đứng thêm một lát.",
+      "cam_xuc": "quyet",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3819,
+      "giay": 1.46373
+    },
+    {
+      "tep": "GIONG-017-06.wav",
+      "cau": "Chị có thấy con đường không?",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3820,
+      "giay": 1.62633
+    },
+    {
+      "tep": "GIONG-017-07.wav",
+      "cau": "Đừng quên cái túi nhỏ.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9249999999999999,
+      "pitch_semitone": -0.06,
+      "seed": 3821,
+      "giay": 1.3459
+    },
+    {
+      "tep": "GIONG-017-08.wav",
+      "cau": "Tôi đang ở phía này.",
+      "cam_xuc": "thuong",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3822,
+      "giay": 1.20173
+    },
+    {
+      "tep": "GIONG-017-09.wav",
+      "cau": "Em sẽ chờ dưới ánh đèn.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3823,
+      "giay": 1.50317
+    },
+    {
+      "tep": "GIONG-017-10.wav",
+      "cau": "Ta sẽ gặp lại nhau.",
+      "cam_xuc": "ket",
+      "tempo": 0.95,
+      "pitch_semitone": 0.06,
+      "seed": 3824,
+      "giay": 1.31354
+    }
+  ]
+}
