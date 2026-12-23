@@ -1,0 +1,52 @@
+{
+  "ma": "SFX-092",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / thunder.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Sấm xa nghệ thuật, nền trầm dần tắt. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-092-01.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -17.413,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 51.84,
+      "chenh_bien_do_phan_vi_db": 28.57,
+      "sha256": "b6888493500032856ee872c2ad31030b7bb9be75ba2df439bfec8752a229273b",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-092-02.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -17.324,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 47.37,
+      "chenh_bien_do_phan_vi_db": 22.32,
+      "sha256": "594c35fb64fb9a893f8d8c4833546e0d16639a2cdf0a2476abd8db4e481dbc96",
+      "bytes": 360102
+    },
+    {
+      "tep": "SFX-092-03.wav",
+      "thoi_luong_giay": 2.5,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -15.472,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 41.47,
+      "chenh_bien_do_phan_vi_db": 26.26,
+      "sha256": "5790a55306defccece322609d86531116d06efa4c3d1957241c9898d825df450",
+      "bytes": 360102
+    }
+  ],
+  "seed": 5501
+}

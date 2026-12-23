@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-095",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/ocean_audio.py / vent_ambience (thay audio.py không có trong kho).",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Mô-típ nền thành phố đêm, mô-tơ xa và âm gió thấp. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-095-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -15.774,
+      "chenh_moi_noi": 0.0001827,
+      "trong_tam_pho_hz": 359.51,
+      "chenh_bien_do_phan_vi_db": 2.69,
+      "sha256": "9d54ff59fec110f1e3d61334140c9fbf035e1a8c330c2d33b70c494a153a158c",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-095-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -15.722,
+      "chenh_moi_noi": 0.0001236,
+      "trong_tam_pho_hz": 364.7,
+      "chenh_bien_do_phan_vi_db": 2.56,
+      "sha256": "7fe14a4ff5d3628d539edbb9200c7e4619d9d5d3284ad89845da162239983499",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 5612
+}

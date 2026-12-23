@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -427,6 +427,55 @@ def asset(code,out):
    gate=.63+.25*np.sin(math.tau*t/5)**2+.10*np.sin(math.tau*t/2.5+.9*a)
    ph=math.tau*np.cumsum(44+a*3+.85*np.sin(math.tau*t/10))/SR
    x=gate*(.46*bp(37,228)+.22*np.sin(ph)+.18*np.sin(2.0*ph+.4)+.095*bp(490,1200))
+  elif k==75:
+   x=.23*bp(220,960)*e([(0,0),(.24,0),(.42,.7),(.86,1),(1.26,.42),(1.42,0),(2.5,0)])
+   for j,at in enumerate((.41,.64,.92,1.14,1.41)):
+    u=np.maximum(0,t-at);x+=(t>=at)*np.exp(-u/(.096+.026*j))*((.29+.07*j)*bp(92,464)+.19*bp(522,1480))
+   x+=.23*tap(1.72,87+a*11,.16)
+  elif k==91:
+   x=hs.rain(dur,rng,intensity=.38+a*.09)
+   q=hs.drip(dur,rng,rate=11+a*1.8)
+   x=.58*hs.filt(x,'bandpass',[287,5700])+.34*hs.filt(q,'bandpass',[420,6300])
+  elif k==92:
+   x=hs.thunder(dur,rng,distance=.82+a*.053)
+   x=hs.filt(x,'lowpass',350-a*35)
+   x*=e([(0,.001),(.32,.03),(.62,.62),(1.03,1),(1.75,.49),(2.29,.10),(2.5,0)])
+  elif k==95:
+   # audio.py named in the original matrix is absent; use an existing synth layer rather than recordings.
+   z0=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(z0);z0.loader.exec_module(ocean)
+   x=.43*ocean.cue('vent_ambience',dur,SR)+.24*bp(91,870)
+   f=39+a*6+9*np.sin(math.tau*t/20);x+=.23*truck(f)*(.43+.51*np.sin(math.tau*t/8)**2)
+   for j,at in enumerate([2.2,5.8,12.3,17.7]):x+=.055*tap(at,450+j*151,.16)
+  elif k==96:
+   f=46+a*2.9-.43*np.sin(math.tau*t/5);ph=math.tau*np.cumsum(f)/SR
+   gate=.21+.69*np.clip((7.6-t)/2.6,0,1)
+   x=gate*(.61*np.sin(ph)+.11*np.sin(2.01*ph+.81)+.16*bp(83,481))+.13*hs.wind(dur,rng,intensity=.31)
+   x+=.21*tap(7.36,241+a*41,.38)+.19*tap(7.45,51,.73)
+  elif k==108:
+   x=.54*hs.door_slam(dur,rng)
+   x+=.37*tap(.54+a*.035,111,.31)+.24*tap(.56+a*.035,359,.15)+.17*tap(.67+a*.035,725,.066)
+  elif k==109:
+   x=.77*hs.knock(dur,rng,count=3+a%2,interval=.29+.04*a,wood=False)
+   x=.78*x+.13*np.roll(x,int(.168*SR))+.070*np.roll(x,int(.28*SR))
+  elif k==111:
+   x=.703*hs.footsteps(dur,rng,surface='metal',pace=1.65+a*.12,intensity=.42)
+   for j in range(4):x+=.14*tap((.22+.55*j)+.022*a,392+49*j,.101)
+   x=signal.sosfilt(signal.butter(3,5700,fs=SR,output='sos'),x)
+  elif k==119:
+   x=np.zeros(n)
+   for j,at in enumerate((.34,.61,.89,1.31,1.62)):
+    u=t-at;ln=.19+.029*(j%3);phase=np.sin(np.pi*np.clip(u/ln,0,1))
+    x+=(u>=0)*(u<ln)*phase**.71*(.14+.69*np.sin(u*(43+6*j))**4)*(.69*bp(920,4300)+.27*bp(470,1360))
+   x+=.14*tap(1.87,461+a*23,.045)
+  elif k==124:
+   x=np.zeros(n)
+   for j in range(4):
+    b=hs.breath(dur,rng,rate=.21+j*.058,shaky=.11+j*.033)
+    b=hs.filt(b,'lowpass',1820-j*290)
+    z=np.roll(b,int((.89*j+.27*a)*SR))
+    x+=(.44/(1+j*.43))*z*(.73+.27*np.sin(math.tau*t/(5+j*.8)+j)**2)
+   x+=.043*bp(92,450)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
