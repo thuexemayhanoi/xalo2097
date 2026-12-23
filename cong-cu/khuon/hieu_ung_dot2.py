@@ -718,6 +718,86 @@ def build(code,where):
    pos=(78,-160,99);sc_target=(0,0,46);span=242;prev=57
   else:
    pos=(8.7,-16.9,8.6);sc_target=(0,0,2.88);span=21.5;prev=62
+ elif k in (24,31,33):
+  ember=mat('net_cam_tuong_trung',(.87,.23,.038),.38,emit=2.9)
+  neon=mat('vien_sang_xam_hong',(.77,.37,.351),.31,emit=1.75)
+  pearl=mat('net_xanh_lanh',(.092,.477,.715),.33,emit=2.3)
+  faint=mat('nen_bong_dam',(.077,.091,.106),.78)
+  def stroke(n,pts,r,m):
+   d=bpy.data.curves.new(code+'_'+n,'CURVE'); d.dimensions='3D';d.bevel_resolution=1;d.bevel_depth=r;d.use_fill_caps=True
+   poly=d.splines.new('POLY');poly.points.add(len(pts)-1)
+   for q,(x,y,z) in zip(poly.points,pts):q.co=(x,y,z,1)
+   o=bpy.data.objects.new(d.name,d);return use(o,n,m)
+  if k==24:
+   centre=token('vet_troi_hu_cau')
+   for j in range(27):
+    angle=(j-13)*.36;edge=.25+.12*(j%4);lag=.15*j
+    count=13+j%4;powers=[1-i/19 for i in range(count)]
+    v=[]
+    for i,fade in enumerate(powers):
+     u=i/17
+     v.append((-2.75+4.65*u+edge*fade*cos(angle), 2.48-3.87*u+edge*fade*sin(angle)+lag*.12, 3.54-2.03*u+edge*cos(angle+.71)*fade+.20*sin(pi*u)))
+    p=stroke('net_khi_quyen',v,(.010+.009*(j%5)/4),ember if j%4 else neon);p.parent=centre
+   smog=fog('man_troi_toi',(.214,.109,.073),.30,3.8,stretch=1.36,glow=False)
+   for j in range(6):
+    b=block('mang_sang_loang',(0,-1.1+j*1.25,.92+j*.163),(1.04+j*.16,2.3,1.38),smog);b.parent=centre
+   for j in range(20):
+    a=(j-9.5)*.312;q=ball('manh_sang_roi',(0,0,0),(1,1,1),neon if j%5==0 else ember,steps=8)
+    for f,u,t0 in ((1,0,.0008),(21,.18,.032),(57,.65,.062),(97,.99,.020),(120,1,.0003)):
+     keys(q,f,(.40*cos(a)+u*1.94*sin(a),-1.02+(j%5)*.203+u*(2.52+.292*(j%4)),.94+1.30*sin(pi*u)*(.22+.114*(j%8))), (t0,t0*.52,t0*.72))
+    q.parent=centre
+   for f,y,z in ((1,1.8,1.44),(54,0,.60),(120,-1.4,.032)):keys(centre,f,(0,y,z))
+   prev=54;pos=(5.3,-9.9,5.95);sc_target=(0,.3,2.0);span=8.1
+  elif k==31:
+   # One abstract white flash, simple expanding illustration, no physical blast or real-world data.
+   flash=mat('chop_trang_mot',(.85,.91,1.0),r=.8,emit=0)
+   p=ball('chop_trang_ngan',(0,0,.68),(1,1,1),flash,steps=13)
+   shade_anim(flash,[(1,0),(24,0),(27,5.1),(31,0),(120,0)])
+   for f,j in ((1,.001),(24,.001),(27,1),(31,.001),(120,.001)):keys(p,f,None,(j,j*.71,j*.88))
+   ring0=ring('luon_sang_tuong_trung',(0,0,.077),1.11,.093,neon)
+   for f,v in ((1,.0001),(26,.156),(38,1.02),(63,2.26),(88,.002),(120,.0001)):keys(ring0,f,None,(v,v,.88))
+   flare=ball('cau_anh_tuong_trung',(0,0,.6),(1,1,1),ember,steps=18)
+   for f,u in ((1,.0001),(25,.03),(32,.72),(48,.98),(66,.43),(82,.001),(120,.0001)):keys(flare,f,(0,0,.20+u), (u,u*.72,u*.91))
+   haze=fog('cot_khoi_do_hoa',(.199,.186,.242),.68,3.9,glow=False)
+   for j in range(8):
+    o=block('lop_may_phim',(0,0,.5),(1,1,1),haze)
+    por=(j-3.5)*.85
+    for f,v,g in ((1,.05,.002),(27,.10,.08),(48,1.00,.84),(73,1.24,1.21),(120,1.7,.43)):
+     keys(o,f,(.34*v*sin(j*1.71),.22*v*cos(j*.45),.31+v*(.3+.31*j)),(g*(1.12-.07*j),g*.72,g*.51))
+   prev=42;pos=(4.84,-9.72,5.48);sc_target=(0,0,1.1);span=9.18
+  else:
+   src=next((Path(__file__).resolve().parents[2]/'tai-san/MAY').glob('MAY-008-*'))/'MAY-008.blend'
+   with bpy.data.libraries.load(str(src),link=False) as (a,b):b.collections=['MAY-008_model']
+   C=b.collections[0];s.collection.children.link(C);s.frame_set(1);bpy.context.view_layer.update()
+   pts=[];DG=bpy.context.evaluated_depsgraph_get()
+   for o in C.all_objects:
+    if o.type not in ('MESH','CURVE') or o.hide_render:continue
+    eo=o.evaluated_get(DG);me=eo.to_mesh()
+    pts.extend(eo.matrix_world@me.vertices[i].co for i in range(0,len(me.vertices),max(1,len(me.vertices)//240)))
+    eo.to_mesh_clear()
+   assert len(pts)>500
+   for o in list(C.objects):bpy.data.objects.remove(o,do_unlink=True)
+   bpy.data.collections.remove(C)
+   mi_z=min(p.z for p in pts);scale=3.66/(max(p.z for p in pts)-mi_z)
+   rng.shuffle(pts);pts=[Vector((p.x*scale,p.y*scale,(p.z-mi_z)*scale+.07)) for p in pts[:716]]
+   verts=[];f=[]
+   for j,p in enumerate(pts):
+    r=.021+.029*rng.random();n=6*j
+    verts.extend([p+Vector(v)*r for v in ((1,0,0),(-1,0,0),(0,1,0),(0,-1,0),(0,0,1),(0,0,-1))])
+    f.extend(tuple(n+q for q in a) for a in ((0,2,4),(2,1,4),(1,3,4),(3,0,4),(2,0,5),(1,2,5),(3,1,5),(0,3,5)))
+   m=bpy.data.meshes.new(code+'_vat_vo_trau_sat');m.from_pydata(verts,[],f);m.update()
+   o=bpy.data.objects.new(m.name,m);use(o,'hat_khoi_hinh_trau_sat',ember)
+   o.shape_key_add(name='Dáng Trâu Sắt nội bộ'); key=o.shape_key_add(name='Tản cam hư cấu')
+   offsets=[Vector((rng.uniform(-2.9,3.1),rng.uniform(-1.6,1.3),rng.uniform(-.75,1.48))) for j in pts]
+   for i,p in enumerate(key.data):
+    p.co+=offsets[i//6];p.co.z=max(.055,p.co.z)
+   for f0,amp in ((1,0),(19,0),(54,1),(63,1),(82,.58),(112,0),(120,0)):
+    key.value=amp;key.keyframe_insert('value',frame=f0)
+   seed=ball('hat_goi_quay_ve',(0,-.12,2.49),(.091,.109,.088),pearl)
+   for f,z in ((1,2.49),(58,1.45),(86,1.92),(112,2.49)):keys(seed,f,(0,-.12,z))
+   s['dao_nguoc']='Đổi playback hoặc đổi cặp key 1–54 và 63–112. Không mô phỏng phá hủy vật lý.'
+   s['nguon_noi_bo']='MAY-008.blend, mẫu bề mặt chỉnh kích thước chỉ dùng để tạo hạt.'
+   prev=87;pos=(5.72,-9.65,4.51);sc_target=(0,0,1.8);span=8.26
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28

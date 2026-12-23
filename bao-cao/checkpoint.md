@@ -390,3 +390,6 @@
 
 - Đợt 7/7 · V1 · lô 109: DAOCU-126, DAOCU-127, DAOCU-144, DAOCU-145, DAOCU-146, DAOCU-147, DAOCU-148, DAOCU-149, DAOCU-150, DAOCU-153 QA 40; 660/698 Đạt, 19 lỗi, 38 chưa Đạt.
 - Kế tiếp KX-024, KX-031, KX-033, chỉ hiệu ứng hoạt hình. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 110: KX-024, KX-031, KX-033 QA 40; 663/698 Đạt, 19 lỗi, 35 chưa Đạt.
+- Tạm dừng theo yêu cầu chủ dự án lúc 13:06 (VN), 23/12/2026. Đã tắt lịch sản xuất và lịch báo cáo 21:00; chỉ bàn giao lô 110 đã qua QA. Chưa mở lô 111, chưa viết kịch bản. Nếu được yêu cầu tiếp tục, bắt đầu từ nhóm SFX đợt 7.
