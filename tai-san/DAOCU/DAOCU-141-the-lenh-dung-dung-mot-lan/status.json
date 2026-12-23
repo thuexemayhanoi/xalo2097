@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-141",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Thẻ lệnh hư cấu, khối đặc chỉ có chữ và màu; không mã thật hay dữ liệu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Thẻ chữ DỪNG hư cấu, không mạch, mã số máy hoặc dữ liệu.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.63,
+    "ram_dinh_mib": 238.6,
+    "blender": "4.3.2",
+    "tam_giac": 390,
+    "code": "DAOCU-141",
+    "kich_thuoc_m": [
+      0.189,
+      0.128,
+      0.164
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

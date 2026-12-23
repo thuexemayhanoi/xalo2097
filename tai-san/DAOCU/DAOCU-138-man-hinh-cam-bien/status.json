@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-138",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng một vỏ hình từ phao_song_am.glb nội bộ và tạo thủ công các đường phổ để dựng cảnh. Không có cơ chế cảm biến thật.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Màn hình cam biến dùng một vỏ từ GLB nội bộ, sóng biểu diễn do họa sĩ tạo.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.63,
+    "ram_dinh_mib": 245.5,
+    "blender": "4.3.2",
+    "tam_giac": 1302,
+    "code": "DAOCU-138",
+    "kich_thuoc_m": [
+      0.83,
+      0.653,
+      0.759
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

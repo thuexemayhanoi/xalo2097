@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-140",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Tháp trắng, vòng sáng cố định theo thân và chóp xanh, chỉ tạo hình.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.14,
+    "ram_dinh_mib": 235.1,
+    "blender": "4.3.2",
+    "tam_giac": 732,
+    "code": "DAOCU-140",
+    "kich_thuoc_m": [
+      1.87,
+      1.65,
+      4.07
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

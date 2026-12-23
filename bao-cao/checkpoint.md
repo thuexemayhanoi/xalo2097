@@ -171,3 +171,6 @@
 
 - Đợt 3/7 · V1 · lô 51: DAOCU-032, DAOCU-040, DAOCU-050, DAOCU-065, DAOCU-066, DAOCU-069, DAOCU-070, DAOCU-072, DAOCU-089, DAOCU-090 QA 40; 320/698 Đạt, 4 lỗi, 378 chưa Đạt.
 - Kế tiếp DAOCU-092, 136, 137, 138, 140, 141, 143. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 52: DAOCU-092, DAOCU-136, DAOCU-137, DAOCU-138, DAOCU-140, DAOCU-141, DAOCU-143 QA 40; 327/698 Đạt, 4 lỗi, 371 chưa Đạt.
+- Kế tiếp Đến nhóm KX đợt 3; dựng hiệu ứng điện ảnh hư cấu, không mô phỏng cách gây hại. Chưa viết kịch bản khi chưa đủ 698.

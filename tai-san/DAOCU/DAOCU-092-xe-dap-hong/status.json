@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-092",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Xe đạp cũ có xích trùng, bánh trước méo và nan đứt.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.1,
+    "ram_dinh_mib": 252.9,
+    "blender": "4.3.2",
+    "tam_giac": 2124,
+    "code": "DAOCU-092",
+    "kich_thuoc_m": [
+      1.81,
+      0.379,
+      0.935
+    ],
+    "do_cao_day_m": -0.015
+  }
+}
