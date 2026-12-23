@@ -1,0 +1,111 @@
+"""Bộ dựng xe, robot V2 (≤150.000 tam giác): thay lưới trong object V1, thêm khớp điều khiển, chụp 4 góc, clip xoay.
+blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-010 ... [--kiem dựng thử|--nhanh]"""
+import bpy, sys, json, math, time, resource, importlib, random, subprocess, tempfile, shutil
+from pathlib import Path
+from mathutils import Vector, Matrix
+HERE = Path(__file__).resolve().parent
+for q in (HERE, HERE.parent / 'dc', HERE.parent / 'vl'):
+    if str(q) not in sys.path: sys.path.insert(0, str(q))
+sys.dont_write_bytecode = True
+import nen, bang_mau
+from nen import Luoi, DaoCu, R
+MX = Matrix(((0, 0, 1), (1, 0, 0), (0, 1, 0)))  # đa giác (y, z) đùn theo x
+TRAN = 150000
+
+class May(DaoCu):
+    def __init__(s, ma):
+        super().__init__(ma); bo = [o for o in s.v1 if o.name.endswith(('_san_thu', '_box_nen')) or (o.type == 'MESH' and max(o.dimensions) > 90 and min(o.dimensions) < .2 and s.ma not in ('MAY-076', 'MAY-080'))]
+        s.v1 = [o for o in s.v1 if o not in bo]; s.aux += bo; s.size0 = s.dims([o for o in s.v1 if not o.hide_render and o.type != 'EMPTY']); s.tl = 1.0; s.khop = []
+        for o in s.v1:
+            if o.hide_render: s.done.add(o.name)
+    def o(s, ten): return bpy.data.objects.get(f'{s.ma}_{ten}')
+    def nhom(s, goc):
+        """Các object V1 cùng tên gốc, xếp theo số."""
+        import re
+        return sorted((o for o in s.v1 if re.fullmatch(re.escape(f'{s.ma}_{goc}') + r'(\.\d+|_\d+)*', o.name)), key=lambda o: (len(o.name), o.name))
+    def bb(s, o): lo, hi = s.dims([o]); return (lo + hi) / 2, lo, hi
+    def gan(s, o, cha):
+        W = o.matrix_world.copy(); o.parent = cha; o.matrix_parent_inverse = Matrix.Translation(s._goc(cha)).inverted(); o.matrix_basis = W
+    def _goc(s, e): return Vector(e['goc_khop'])
+    def xoay(s, ten, goc, truc, obs, fn, cha=None):
+        """Khớp: EMPTY đặt tại tâm quay, fn(t) là độ quay theo thời gian 0..1 (fn(0) = 0). Truyền truc dạng ('Y','T') để trượt theo mét."""
+        e = bpy.data.objects.new(f'{s.ma}_khop_{ten}', None); s.col.objects.link(e); e.empty_display_size = .2; e['goc_khop'] = tuple(goc); e.location = Vector(goc)
+        if cha: e.parent = cha; e.matrix_parent_inverse = Matrix.Translation(s._goc(cha)).inverted()
+        for o in obs: s.gan(o, e)
+        s.khop.append((e, truc, fn)); return e
+    def khoa(s, N):
+        """Ghi khóa hoạt hình thử khớp vào file, khung 1 là dáng gốc."""
+        for e, tr, fn in s.khop:
+            tt = isinstance(tr, tuple); i = 'XYZ'.index(tr[0]); g = s._goc(e)
+            for f in range(1, N + 1):
+                t = (f - 1) / (N - 1); q = fn(t)
+                if tt: v = [0, 0, 0]; v[i] = q; e.location = g + Vector(v); e.keyframe_insert('location', index=i, frame=f)
+                else: e.rotation_euler[i] = R(q); e.keyframe_insert('rotation_euler', index=i, frame=f)
+        s.sc.frame_start, s.sc.frame_end = 1, N; s.sc.frame_set(1); bpy.context.view_layer.update()
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=36, lens=55, nguon='', trai=1.0, thu=None):
+        out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
+        bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
+        tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
+        if fast == 'kiem':
+            print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True); return
+        for o in s.aux: o.hide_render = True
+        c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
+        san = bpy.data.objects.new(f'{s.ma}_v2_san_xoay', None); B.col.objects.link(san); san.location = (c.x, c.y, 0); az0 = goc[0][0]
+        for o in s.xem: B.col.objects.link(o)
+        for q in [q for q in B.col.objects if q not in s.xem and q is not san]: q.location.z += lo.z - (.0002 if 'phong_nen' in q.name else 0); q.parent = san
+        pts = []
+        for o in vis:
+            if o.type == 'MESH': st = max(1, len(o.data.vertices) // 40); pts += [o.matrix_world @ o.data.vertices[i].co for i in range(0, len(o.data.vertices), st)] + [o.matrix_world @ Vector(q) for q in o.bound_box]
+        def cams(name, az, el, tgt, r, ln):
+            q = bpy.data.objects.new(f'{s.ma}_v2_{name}', bpy.data.cameras.new(name)); B.col.objects.link(q); q.data.lens = ln; dist = r / math.sin(math.atan(18 / ln * 9 / 16)) * .98; a, e = R(az), R(el); d = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))); q.location = Vector(tgt) + d * dist; q.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); q.data.clip_start = .002 * S; q.data.clip_end = 80 * S; return q
+        def fit(q, P0, margin):
+            hx = 18 / q.data.lens; hy = hx * 9 / 16; M = q.rotation_euler.to_matrix().transposed(); P = [M @ p for p in P0]; cx, cy_ = (min(p.x for p in P) + max(p.x for p in P)) / 2, (min(p.y for p in P) + max(p.y for p in P)) / 2
+            for _ in range(6):
+                dist = max(max(abs(p.x - cx) / hx / margin + p.z, abs(p.y - cy_) / hy / margin + p.z) for p in P); u = [((p.x - cx) / (dist - p.z), (p.y - cy_) / (dist - p.z)) for p in P]; mx = (max(a for a, _ in u) + min(a for a, _ in u)) / 2; my = (max(b for _, b in u) + min(b for _, b in u)) / 2; zc = sum(p.z for p in P) / len(P); cx += mx * (dist - zc); cy_ += my * (dist - zc)
+            q.location = M.transposed() @ Vector((cx, cy_, dist))
+        C = []
+        for i, (az, el) in enumerate(goc[:4]): q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong); C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
+        t = can or (c, .42); q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
+        N = khung if s.khop else 0
+        if N: s.khoa(N)
+        sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .05; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 5; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 5; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'
+        try: sc.view_settings.look = 'AgX - Medium High Contrast'
+        except TypeError: pass
+        sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
+        for q, n, az in C:
+            if fast and n in ('goc-02.png', 'goc-04.png'): continue
+            t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (1120, 630) if n == 'preview.png' else (960, 540); cy.samples = 14 if fast else 26; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
+        clip = None
+        if N and not fast:
+            tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, 12, c, rad, lens); mid = []
+            for f in (1, N // 4, N // 2, 3 * N // 4):
+                sc.frame_set(f); bpy.context.view_layer.update()
+                for o in vis:
+                    if o.type == 'MESH': mid += [o.matrix_world @ Vector(b) for b in o.bound_box]
+            r_ = max((Vector((p.x - c.x, p.y - c.y, 0))).length for p in mid); zt = max(p.z for p in mid); fit(q, [Vector((c.x + r_ * math.cos(a), c.y + r_ * math.sin(a), z)) for a in [math.tau * i / 16 for i in range(16)] for z in (lo.z, zt)], .94); W = q.matrix_world.copy() if False else None; san.rotation_euler.z = 0; q.parent = san; q.matrix_parent_inverse = Matrix.Translation(san.location).inverted()
+            for f in range(1, N + 1): san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai; san.keyframe_insert('rotation_euler', index=2, frame=f)
+            sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 8; t0 = time.monotonic()
+            for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '12', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
+            for i, f in enumerate((1, N // 3, 2 * N // 3, N)): shutil.copy(tmp / f'{f:04d}.png', out / f'khop-{i + 1}.png') if thu else None
+            shutil.rmtree(tmp); sc.frame_set(1)
+        san.rotation_euler.z = 0; sc.camera = C[0][0]; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True)
+        if not fast: bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True)
+        ds = lambda a, b: [round(x, 3) for x in (b - a)]
+        j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=TRAN, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), khop=[e.name for e, _, _ in s.khop], tep=['preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png', 'can-canh.png'] + ([clip] if clip else []) + [f'{s.ma}.blend'], vat_lieu=sorted({m.name for m in s.mats.values()}), nguon=nguon or 'Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise', seed=int(s.ma[-3:]), giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), lenh=f'blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- {s.ma}')
+        if note: j['ghi_chu'] = note
+        if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
+        print('V2_MAY', s.ma, tr, 'v1', j['kich_thuoc_v1_m'], 'v2', j['kich_thuoc_v2_m'], 'khớp', len(s.khop), 'chưa', len(chua), round(sum(tm.values())), 's', flush=True)
+
+BANG = {}
+def dang_ky(mod):
+    for n in dir(mod):
+        if n.startswith('m') and n[1:].isdigit(): BANG[int(n[1:])] = getattr(mod, n)
+if __name__ == '__main__':
+    import nen_may as G
+    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else '--nhanh' in a
+    for f in sorted(HERE.glob('nhom_*.py')): G.dang_ky(importlib.import_module(f.stem))
+    for ma in [x for x in a if x.startswith('MAY-')]:
+        try: random.seed(int(ma[-3:])); D = G.May(ma); kw = G.BANG[int(ma[-3:])](D) or {}; D.xong(fast, **kw)
+        except Exception as e:
+            import traceback; traceback.print_exc(); print('V2_LOI', ma, repr(e)[:200], flush=True)

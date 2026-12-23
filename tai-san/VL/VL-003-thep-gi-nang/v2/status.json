@@ -1,0 +1,89 @@
+{
+  "ma": "VL-003",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-003_mau_sach",
+    "VL-003_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.5,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0.62,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 129.59,
+    "kiem-lap.png": 68.82,
+    "can-canh.png": 146.64
+  },
+  "tong_giay": 345.64,
+  "ram_dinh_mib": 959.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Dải Do_gi bão hòa sớm: ba cầu nhỏ 0,5 đến 1 gần như giống nhau.",
+    "Do_ban gần như không thấy trên gỉ.",
+    "Đốm vàng cam dày và đều trên tấm đứng, nhìn xa hơi giống vân gỗ nu.",
+    "Mặt phẳng đi qua gốc vật thể có nếp gãy thẳng ở đúng tâm, do các lớp nhiễu cùng trùng tại gốc. Nhận ra: phóng to giữa tấm phẳng khi Do_gi = 0. Hat_giong khác 0 thì tránh được.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 9 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 36.736 tam giác cả bảng mẫu.",
+    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,994 với preview đã giao.",
+    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_gi 35,1; Do_ban 2,3; Do_xuoc 1,2. Ti_le co giãn cả hoa văn lẫn độ lồi, Hat_giong đổi mảng.",
+    "Bản bẩn: gỉ nâu cam nhiều lớp, có vảy bong, mép vểnh, rỗ sẫm. Bản sạch: thép xám còn mảng gỉ dày.",
+    "Nhóm nút trong file trùng script hiện tại (264 nút).",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,02 ngoài bán kính 60 px, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "2"
+}

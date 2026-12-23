@@ -1,0 +1,91 @@
+{
+  "ma": "VL-018",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-018_mau_sach",
+    "VL-018_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.15,
+    "Do_xuoc": 0.35,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.6,
+    "Do_xuoc": 0.8,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_xuoc",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.8,
+  "giay_render": {
+    "preview.png": 66.66,
+    "kiem-lap.png": 37.94,
+    "can-canh.png": 71.42
+  },
+  "tong_giay": 176.34,
+  "ram_dinh_mib": 982.1,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vết nứt là ô đa giác lớn, khe rộng, cộng màu nâu xám nên cầu, tấm phẳng và ảnh cận giống bùn khô nứt nẻ. Lốp cũ thật nứt mảnh, dày, chạy theo vòng hoặc theo hướng tâm.",
+    "Trên hông lốp mẫu, vết nứt vẫn là ô bùn nứt, thấy được ở trung cảnh.",
+    "Nền quá sáng và ngả nâu, kể cả bản sạch. Thiếu sắc đen xám của cao su.",
+    "Do_xuoc chỉ chỉnh vết nứt, không có vết xước nào. Chất mòn chưa thể hiện: gai lốp mẫu còn sắc cạnh.",
+    "Do_gi hiện trong bảng thông số và status.json nhưng không có tác dụng. Yêu cầu mã này không cần gỉ, nên bỏ hoặc ghi rõ.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 19 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 71.308 tam giác cả bảng mẫu.",
+    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,996 với preview đã giao.",
+    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_ban 21,0; Do_xuoc 19,3; Do_gi 0,0. Do_gi không nối vào nút nào, 26 nút trong nhóm không tới đầu ra.",
+    "Mạng nứt khoảng 5 cm một ô (Voronoi tỉ lệ 19), khe rộng vài mm. Lốp mẫu to nhất đường kính 0,8 m.",
+    "Đo màu preview: tấm sạch RGB 94, 88, 81, tấm bẩn 91, 83, 74. Cao su VL-017 bản sạch là 62, 59, 57.",
+    "Nhóm nút trong file trùng script hiện tại (98 nút).",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,04 ngoài bán kính 60 px, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "2"
+}

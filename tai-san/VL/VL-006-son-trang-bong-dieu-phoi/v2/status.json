@@ -1,0 +1,90 @@
+{
+  "ma": "VL-006",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-006_mau_sach",
+    "VL-006_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.03,
+    "Do_xuoc": 0.1,
+    "Do_gi": 0.0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.8,
+    "Do_xuoc": 0.5,
+    "Do_gi": 0.55,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 79.56,
+    "kiem-lap.png": 38.32,
+    "can-canh.png": 68.15
+  },
+  "tong_giay": 186.41,
+  "ram_dinh_mib": 968.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Do_xuoc quá yếu: ở mức 1 chỉ thấy khi soi rất gần, trung cảnh coi như không có xước.",
+    "Do_gi chỉ làm bong ra lớp nền xám xanh, không có gỉ. Ở mức 1 mảng bong phẳng như sơn hai màu.",
+    "Bản sạch hơi giống sứ hoặc nhựa bóng, chưa ngả xanh lạnh như mô tả phe Điều Phối.",
+    "Ba cầu Do_ban từ 0 đến 0,5 gần như giống nhau.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 9 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 36.736 tam giác cả bảng mẫu.",
+    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,997 với preview đã giao.",
+    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_gi 30,6; Do_ban 5,0; Do_xuoc 0,1. Render riêng Do_xuoc 0 và 1 ở 640×360: chỉ thấy vài vệt xám rất mờ, chênh lớn nhất 11.",
+    "Bản sạch trắng bóng như men, bản bẩn có vệt nước chảy từ bu lông và gờ, đúng hướng trọng lực.",
+    "Màu cầu sạch đo được RGB 201, 201, 200: trắng trung tính.",
+    "Nhóm nút trong file trùng script hiện tại (156 nút).",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,05 ngoài bán kính 60 px, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "2"
+}

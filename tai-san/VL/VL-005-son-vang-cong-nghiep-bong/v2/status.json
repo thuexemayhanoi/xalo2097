@@ -1,0 +1,90 @@
+{
+  "ma": "VL-005",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-005_mau_sach",
+    "VL-005_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.12,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.55,
+    "Do_xuoc": 0.5,
+    "Do_gi": 0.55,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 137.6,
+    "kiem-lap.png": 71.7,
+    "can-canh.png": 151.3
+  },
+  "tong_giay": 361.16,
+  "ram_dinh_mib": 960.7,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "File .blend dựng trước khi sửa hàm paint() trong cong-cu/v2/vl/kim_loai.py, nên script hiện tại không ra đúng file đã giao. Hình gần như không đổi, cần dựng lại cho khớp.",
+    "Mảng thép trần xám phẳng, lì, trông như một lớp sơn xám khác hơn là kim loại.",
+    "Mép sơn bong phẳng, chưa thấy độ dày hay mép cong.",
+    "Xước chỉ là vệt nâu mờ, trung cảnh không thấy.",
+    "Bản sạch rất mịn, nghiêng về nhựa. Mặt rộng 6 m có mảng bong đều cỡ, hơi giống rằn ri.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 9 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 36.736 tam giác cả bảng mẫu.",
+    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,996 với preview đã giao.",
+    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_gi 62,7; Do_ban 4,0; Do_xuoc 0,6. Ti_le và Hat_giong có tác dụng.",
+    "Thấy đủ sơn vàng, sơn lót đỏ nâu, thép trần, gỉ và vệt ố chảy trên tấm đứng.",
+    "So với script hiện tại: 242 nút trong file, 245 nút khi dựng lại. Render hai bản chênh 0,10 trên thang 255, mắt không phân biệt được.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,04 ngoài bán kính 60 px, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "2"
+}

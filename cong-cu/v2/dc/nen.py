@@ -158,7 +158,7 @@ class DaoCu:
         """Thay lưới trong object V1 (tên đầy đủ hoặc phần sau mã), giữ nguyên biến đổi."""
         n = ten if ten in bpy.data.objects else f'{s.ma}_{ten}'; o = bpy.data.objects[n]; mods = list(o.modifiers); [o.modifiers.remove(q) for q in mods]
         if o.type != 'MESH': 
-            h = o; o2 = bpy.data.objects.new(n + '_luoi_v2', s._mesh(n, L, mats, h.matrix_world.inverted(), goc)); s.col.objects.link(o2); o2.parent = h; o2.matrix_parent_inverse = Matrix.Identity(4); h.data = h.data.copy(); h.data.bevel_depth = 0; h.data.extrude = 0; s.done.add(h.name); s.new.append(o2); return o2
+            h = o; o2 = bpy.data.objects.new(n + '_luoi_v2', s._mesh(n, L, mats, h.matrix_world.inverted(), goc)); s.col.objects.link(o2); o2.parent = h; o2.matrix_parent_inverse = Matrix.Identity(4); h.data = h.data.copy(); h.data.bevel_depth = 0; h.data.extrude = 0; setattr(h.data, 'fill_mode', 'NONE') if h.type == 'FONT' else None; s.done.add(h.name); s.new.append(o2); return o2
         o.data = s._mesh(n, L, mats, o.matrix_world.inverted(), goc); s.done.add(o.name); return o
     def them(s, ten, L, *mats, goc=32, cha=None):
         o = bpy.data.objects.new(f'{s.ma}_{ten}', s._mesh(ten, L, mats, None, goc)); s.col.objects.link(o); s.new.append(o)

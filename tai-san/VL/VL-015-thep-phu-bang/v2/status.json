@@ -1,0 +1,91 @@
+{
+  "ma": "VL-015",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-015_mau_sach",
+    "VL-015_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.05,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.22,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.35,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0.7,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 93.19,
+    "kiem-lap.png": 57.17,
+    "can-canh.png": 111.3
+  },
+  "tong_giay": 262.14,
+  "ram_dinh_mib": 974.9,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Bản bẩn trên cầu và tấm phẳng trắng xanh đục, vân trắng mảnh, trông như đá cẩm thạch. Thấy ngay trong preview.",
+    "Ảnh cận giống bầu trời mây có tia sét: không thấy độ dày, độ trong hay thép ở dưới băng.",
+    "Tấm đứng nhăn nhúm như vữa tróc hoặc giấy bạc vò, sương giá không có hạt tinh thể lấp lánh.",
+    "Do_ban và Do_xuoc gần như không tác dụng, nên không có bản băng bẩn thật.",
+    "Cạnh dưới và bu lông không có băng đọng hay băng nhỏ giọt.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _mau_sach và _mau_ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. 9 object V1 còn đủ, trùng ma trận, số đỉnh và tên vật liệu với file V1. 36.736 tam giác cả bảng mẫu.",
+    "Xem cỡ gốc preview 1120×630, can-canh, kiem-lap 960×540 và ảnh V1. Mở file, tự render lại 320×180: tương quan 0,994 với preview đã giao.",
+    "Render cận 320×180, đổi từng tham số 0 và 1, chênh trung bình trên thang 255: Do_gi 48,1; Do_ban 0,9; Do_xuoc 0,0. Ở Do_gi = 0, Do_xuoc chênh 0,8, chỉ hiện ở chỗ thép còn trần.",
+    "Băng dày ở mặt ngửa, mỏng ở mặt đứng và mặt dưới, đúng lý. Bản sạch trên cầu ra sương giá khá ổn.",
+    "Tấm phẳng bẩn RGB 175, 185, 189, bão hòa 0,08.",
+    "Nhóm nút trong file trùng script hiện tại (204 nút).",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,06 ngoài bán kính 60 px, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "2"
+}
