@@ -268,3 +268,6 @@
   - MAY-031: Đủ ba bánh nhưng sau lần chỉnh mảnh tay nắm phía đuôi vẫn nổi tách thân trong hình 640×360. Không giao bản thử.
   - MAY-032: Thân xe trắng đúng hướng, nhưng mui khí động vẫn thấy khe hở tách khỏi thân sau lần chỉnh. Không giao bản thử.
 - Kế tiếp xử lý MAY-061, 062, 082 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 77: MAY-061, MAY-062, MAY-082 QA 40; 491/698 Đạt, 13 lỗi, 207 chưa Đạt.
+- Kế tiếp SV-006, 007, 008 đợt 5. Chưa viết kịch bản khi chưa đủ 698.

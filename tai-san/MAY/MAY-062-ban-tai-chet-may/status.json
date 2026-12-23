@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-062",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình ngoài nguyên bản, tách bánh, thân và đạo cụ; chỉ dùng để dàn cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Xe bán tải đứng yên, cửa rơi và két tháo được.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.55,
+    "ram_dinh_mib": 246.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.16,
+      6.25,
+      2.01
+    ],
+    "code": "MAY-062",
+    "tam_giac": 4644,
+    "day_m": -0.0,
+    "rong_m": 3.16,
+    "dai_m": 6.249,
+    "cao_m": 2.013
+  }
+}

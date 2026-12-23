@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-082",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Thiết kế ngoài nguyên bản cho robot công nghiệp trong phim. Tay, chân và vật liệu tách lớp; không vũ khí hoặc chức năng thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Robot Hắc Thiết 3 m, thép đen, đèn đỏ và ký hiệu hình thoi tự tạo.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.82,
+    "ram_dinh_mib": 244.6,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.13,
+      0.88,
+      3.0
+    ],
+    "code": "MAY-082",
+    "tam_giac": 4960,
+    "day_m": 0.0,
+    "rong_m": 2.134,
+    "dai_m": 0.879,
+    "cao_m": 2.999
+  }
+}
