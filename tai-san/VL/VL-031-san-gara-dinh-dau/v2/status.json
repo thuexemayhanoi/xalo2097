@@ -2,7 +2,7 @@
   "ma": "VL-031",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "diem_qa": 84,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -34,15 +34,15 @@
     ]
   },
   "gia_tri_sach": {
-    "Do_ban": 0.12,
+    "Do_ban": 0.1,
     "Do_xuoc": 0.2,
     "Do_gi": 0.1,
     "Ti_le": 1.0,
     "Hat_giong": 0.0
   },
   "gia_tri_ban": {
-    "Do_ban": 0.7,
-    "Do_xuoc": 0.5,
+    "Do_ban": 0.72,
+    "Do_xuoc": 0.4,
     "Do_gi": 0.5,
     "Ti_le": 1.0,
     "Hat_giong": 0.0
@@ -51,42 +51,49 @@
   "mat_rong_m": 20.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 52.93,
-    "kiem-lap.png": 37.91,
-    "can-canh.png": 72.46
+    "preview.png": 52.87,
+    "kiem-lap.png": 38.16,
+    "can-canh.png": 90.67
   },
-  "tong_giay": 163.71,
+  "tong_giay": 182.22,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 817.4,
+  "ram_dinh_mib": 809.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Mảng sàn mẫu, nửa bẩn: mặt sàn bóng sáng trắng hơn cả nửa sạch, vết dầu thành các lỗ đen mép rách. Trông như đá cẩm thạch hoặc băng bị thủng. Thấy ngay ở bên phải preview.",
-    "Bản sạch có đường viền ngoằn ngoèo như đường đồng mức bản đồ hoặc vân đá. Thấy trên cầu và tấm phẳng sạch.",
-    "Mặt rộng 20 m giống vải rằn ri: đốm đen rải đều khắp nơi, không dồn về chỗ đỗ xe hay lối bánh.",
-    "Ảnh cận: vết loang nhòe như mây, thiếu hạt bê tông.",
-    "Cách sửa: tăng độ nhám của lớp dầu cũ, bỏ hoặc làm mờ đường viền, gom vết dầu thành cụm thưa.",
-    "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
+    "Mảng sàn mẫu bên phải preview: nửa bẩn gần như nhạt bằng nửa sạch, không thấy vết dầu nào. Đây là góc nhìn chếch hay dùng nhất trong phim, mà tên món là sàn dính dầu.",
+    "Cách sửa: thêm vài vết dầu sẫm có mép rõ, gom ở chỗ đỗ xe; giữ màu tối khi nhìn chếch bằng cách hạ phản xạ của lớp dầu cũ, chỉ để dầu mới bóng nhẹ.",
+    "Mặt rộng 20 m loang nâu đen đều khắp như vải rằn ri.",
+    "Vệt bánh xe trên cầu và tấm phẳng giống nếp rèm.",
+    "status.json tự mâu thuẫn: ghi Do_gi là độ thấm dầu, đồng thời ghi Do_gi không có tác dụng. Nên bỏ câu đầu."
   ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại",
   "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
     "ky_thuat": 14,
-    "ho_so": 9
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
-    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp, .blend chỉ thiếu 1 nút không ảnh hưởng (207 so với 208).",
-    "Mặt rộng 20 m: không có ô lặp, tự tương quan phụ 0,18, nhưng vết dầu cỡ gần bằng nhau rải kín.",
-    "Do_gi không tác dụng và đã được ghi đúng trong status.json.",
-    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:45:44, can-canh.png 11:47:53, kiem-lap.png 11:46:22, VL-031.blend 11:47:53.",
+    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 376 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
+    "Lỗi cũ đã sửa: hết mặt bóng trắng như đá cẩm thạch, hết đường viền kiểu bản đồ, có hạt bê tông, khe và vệt bánh.",
+    "Lỗi cũ sửa một phần: mặt rộng 20 m bớt đốm đen nhưng vẫn loang đều.",
+    "Mặt rộng đúng 20 m như Excel; tự tương quan 0,079, không lộ vết lặp.",
+    "So script với .blend: Do_gi không nối vào đâu (0 dây).",
+    "160 px: ra sàn bê tông, không ra dính dầu. Đen trắng: tách nền tốt.",
+    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "14"
+  "lan_kiem": 2,
+  "lo_v2": "15"
 }

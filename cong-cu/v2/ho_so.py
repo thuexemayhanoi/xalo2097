@@ -9,4 +9,6 @@ for ma in sys.argv[1:]:
     k = ma.split('-')[0]; d = next((R / 'tai-san' / k).glob(ma + '-*')) / 'v2'; f = d / 'status.json'; j = json.loads(f.read_text(encoding='utf8')); p = d / f'{ma}.py'
     if not p.exists(): p.write_text(f'"""Dựng lại {ma} V2: blender -b --factory-startup -P <tệp này>"""\nimport sys, runpy\nfrom pathlib import Path\nR = Path(__file__).resolve().parents[4]; sys.argv = sys.argv[:1] + ["--", "{ma}"]\nrunpy.run_path(str(R / "{KIEU[k]}"), run_name="__main__")\n', encoding='utf8')
     if not j.get('loi_con_lai'): j['loi_con_lai'] = RIENG.get(ma, []) + [CHUNG[k]]; f.write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
+    cu = [n for n in ('kiem-cau-mat-phang.png', 'goc-ben.png') if (d / n).exists()]   # ảnh bản nháp V2 trước, giữ lại để truy vết
+    if cu: j['anh_ban_nhap_cu'] = cu; j['ghi_chu_anh_cu'] = 'Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại'; f.write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n', encoding='utf8')
     print(ma, len(j['loi_con_lai']))

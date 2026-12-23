@@ -1,32 +1,96 @@
 {
   "ma": "VL-051",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-051_ban",
-    "VL-051_vat_lieu"
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-051_vat_lieu",
+    "VL-051_ban"
   ],
-  "cau_hinh": "da_thuoc",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 33.244,
-  "tong_s": 33.313,
-  "rss_dinh_mib": 237.4,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 11.58
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.08,
+    "Do_xuoc": 0.15,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.55,
+    "Do_xuoc": 0.8,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_xuoc",
+  "mat_rong_m": 1.5,
+  "ti_le_bang": 0.12,
+  "giay_render": {
+    "preview.png": 94.64,
+    "kiem-lap.png": 41.22,
+    "can-canh.png": 69.28
+  },
+  "tong_giay": 206.16,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 910.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vết xước là dải phẳng màu vàng nhạt rộng tới 2 mm, mép trơn, giống băng dính hoặc vệt sơn. Rất rõ ở can-canh và tấm phẳng bẩn. Cách sửa: thu còn dưới 0,4 mm, làm đứt quãng, thêm rãnh lõm và chỉ sáng hơn nền một chút.",
+    "Hạt da to và gãy góc hình sao. Excel yêu cầu đúng tỷ lệ khi cận cảnh. Cách sửa: tăng tần số hai lớp ô khoảng 2 đến 2,5 lần, bo tròn gờ.",
+    "Tấm rủ và năm quả cầu nhỏ bóng nâu đều như sô-cô-la. Cần chênh độ nhám giữa chỗ cọ và chỗ khuất."
+  ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:43:45, can-canh.png 11:45:36, kiem-lap.png 11:44:27, VL-051.blend 11:45:36.",
+    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 376 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
+    "Dựng thử 1 ảnh chung cho cả lô (480x270, 8 mẫu, 22 giây): trụ 5,5 cm, 0,6 mm mỗi điểm ảnh, tương đương trung cảnh 1080p rộng 1,2 m. Ở trung cảnh ra da thuộc, nhưng hạt da khoảng 4 đến 5 mm, to như da voi.",
+    "Đo trên can-canh (khoảng 67 mm ngang ảnh): vết xước lớn nhất rộng khoảng 2 mm.",
+    "Tự tương quan kiem-lap 0,051, thấp nhất lô, không lộ vết lặp.",
+    "160 px: ra da nâu, dễ nhầm gỗ hoặc sô-cô-la. Đen trắng: tách nền tốt.",
+    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "15"
 }

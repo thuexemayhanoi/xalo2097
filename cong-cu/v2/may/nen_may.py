@@ -42,7 +42,7 @@ class May(DaoCu):
                 if tt: v = [0, 0, 0]; v[i] = q; e.location = g + Vector(v); e.keyframe_insert('location', index=i, frame=f)
                 else: e.rotation_euler[i] = R(q); e.keyframe_insert('rotation_euler', index=i, frame=f)
         s.sc.frame_start, s.sc.frame_end = 1, N; s.sc.frame_set(1); bpy.context.view_layer.update()
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
@@ -67,20 +67,22 @@ class May(DaoCu):
         for i, (az, el) in enumerate(goc[:4]): q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong); C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
         t = can or (c, .42); q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
         N = khung if s.khop else 0
+        if canh_nen: canh_nen(s, B, san)
+        if truoc is None: truoc = lambda n, q: None
         if N: s.khoa(N)
         sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .09; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 5; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'
         try: sc.view_settings.look = 'AgX - Medium High Contrast'
         except TypeError: pass
         sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
         if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
-            for q, n, az in ((C[0],) if os.environ.get("XEM_1") else (C[0], C[2])): san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
+            for q, n, az in ((C[0],) if os.environ.get("XEM_1") else C if canh_nen else (C[0], C[2])): truoc(n, q); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
             if not os.environ.get("XEM_1") and any(abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
-                s.khoa(3); sc.frame_set(2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
+                truoc('preview.png', C[0][0]); s.khoa(3); sc.frame_set(2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
             if fast and n in ('goc-02.png', 'goc-04.png'): continue
-            t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (960, 540) if n in ('preview.png', 'can-canh.png') else (800, 450); cy.samples = 7 if fast else 11; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
-        clip = None
+            truoc(n, q); t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (960, 540) if n in ('preview.png', 'can-canh.png') else (800, 450); cy.samples = 7 if fast else 11; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
+        clip = None; truoc('preview.png', C[0][0])
         if N and not fast:
             tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, 12, c, rad, lens); mid = []
             for f in (1, N // 4, N // 2, 3 * N // 4):

@@ -1,8 +1,8 @@
 {
   "ma": "VL-015",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,24 +51,23 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 94.23,
-    "kiem-lap.png": 100.4,
-    "can-canh.png": 114.81
+    "preview.png": 95.09,
+    "kiem-lap.png": 96.26,
+    "can-canh.png": 176.27
   },
-  "tong_giay": 310.35,
+  "tong_giay": 368.19,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 820.6,
+  "ram_dinh_mib": 812.9,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Tấm đứng bản bẩn xanh xám lốm đốm trắng, trông như sơn cũ hoặc bê tông ẩm, không giống băng. Thấy ngay ở góc phải preview.",
-    "Tấm phẳng bản bẩn là mảng mây trắng xám mờ, giống đá cẩm thạch. Không thấy thép ở dưới lớp băng.",
-    "Tấm phẳng sạch: rìa băng gãy vụn như vữa tróc, giữa có mảng xám phẳng trơ.",
-    "Gờ ngang, mép dưới và bu lông không có băng đọng dày hay nhỏ giọt.",
-    "Do_gi là độ phủ băng, không phải độ gỉ như Excel ghi; status.json chưa giải thích."
+    "Tấm phẳng bản bẩn vẫn là mảng mây trắng xanh, không thấy thép ở dưới. Thấy ở preview và can-canh.",
+    "Mặt rộng 6 m loang trắng xanh như trời mây hoặc vải nhuộm.",
+    "Bu lông, gờ và mép dưới chưa có băng dày hay băng nhỏ giọt.",
+    "status.json chưa ghi ba lỗi trên."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 16,
+    "nhan_ra": 17,
     "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
@@ -76,15 +75,17 @@
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
-    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
-    "So với ảnh lần trước: bản bẩn trắng hơn, bớt xanh mòng két, bớt xước, có hạt sương. Cầu và hộp đã ra băng.",
-    "Hai lỗi cũ vẫn còn: tấm phẳng sạch vỡ vụn như vữa quanh mảng xám trơ; mép, gờ và bu lông không có băng đọng.",
-    "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,20.",
-    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:50:05, can-canh.png 11:54:38, kiem-lap.png 11:51:42, VL-015.blend 11:54:38.",
+    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 4804 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
+    "Lỗi cũ đã sửa: thép tối lộ ra ở đáy cầu, tấm nổi và khối bên phải; rìa băng tấm sạch mềm hơn, hết giống vữa; status.json đã ghi rõ Do_gi là độ phủ băng.",
+    "Lỗi cũ sửa một phần: tấm đứng có sương trên gờ ngang, bớt giống sơn cũ nhưng vẫn ngả xanh mòng két.",
+    "Lỗi cũ chưa sửa: tấm phẳng bẩn vẫn là mảng mây; bu lông và mép dưới chưa có băng đọng.",
+    "160 px: ra kim loại phủ băng. Đen trắng: tách nền tốt.",
+    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "14"
+  "lan_kiem": 4,
+  "lo_v2": "15"
 }

@@ -1,0 +1,137 @@
+"""Đi, đứng, ngồi bằng khóa bàn chân (IK) và diễn mặt theo thời gian. Bàn chân đặt đâu đứng yên đó nên không trượt."""
+from nen_ng import *
+from bieu_cam import BIEU_CAM, KHAU_HINH, doc
+def muot(t): t = max(0., min(1., t)); return t * t * (3 - 2 * t)
+class ChanIK:
+    def __init__(s, N):
+        s.N = N; s.rig = N.rig; s.E = {}; bpy.context.view_layer.update(); s.goc = {}
+        for sd in 'LR':
+            f = s.rig.pose.bones['foot.' + sd]; W = s.rig.matrix_world @ f.matrix; e = bpy.data.objects.new(f'{N.ma}_ik_chan_{sd}', None); N.sc.collection.objects.link(e); e.empty_display_size = .08; e.rotation_mode = 'QUATERNION'; e.matrix_world = Matrix.LocRotScale(W.translation, W.to_quaternion(), None); s.goc[sd] = e.matrix_world.copy()
+            k = bpy.data.objects.new(f'{N.ma}_goi_{sd}', None); N.sc.collection.objects.link(k); k.empty_display_size = .05; K = s.rig.matrix_world @ s.rig.pose.bones['lowerleg01.' + sd].head; k.location = K + Vector((0, -.6, 0)); s.E[sd] = (e, k)
+            b = s.rig.pose.bones['lowerleg02.' + sd]; c = b.constraints.new('IK'); c.name = 'khoa_chan'; c.target = e; c.pole_target = k; c.chain_count = 4; c.iterations = 60
+            for q in ('upperleg02.' + sd, 'lowerleg02.' + sd): z = s.rig.pose.bones[q]; z.lock_ik_x = z.lock_ik_y = z.lock_ik_z = True
+            r = f.constraints.new('COPY_ROTATION'); r.name = 'khoa_ban_chan'; r.target = e; h0 = s.rig.matrix_world @ s.rig.pose.bones['upperleg01.' + sd].head; tot = None
+            for g in range(-180, 180, 15):
+                c.pole_angle = R(g); e.location = s.goc[sd].translation + Vector((0, 0, .12)); bpy.context.view_layer.update(); q = s.rig.matrix_world @ s.rig.pose.bones['lowerleg01.' + sd].head; v = q.y + abs(q.x - (h0.x + e.location.x) / 2) * 2
+                if tot is None or v < tot[0]: tot = (v, g)
+            c.pole_angle = R(tot[1]); e.location = s.goc[sd].translation; s.cs = getattr(s, 'cs', []) + [c, r]
+        s.bat(0)
+    def bat(s, v, khung=None):
+        for c in s.cs:
+            c.influence = v
+            if khung is not None: c.keyframe_insert('influence', frame=khung)
+    def dat(s, sd, p, doc_=0., khung=None, cheo=0.):
+        """Đặt cổ chân: p là độ dời so với dáng gốc; doc_ > 0 nhón gót quanh mũi bàn chân, < 0 chạm gót."""
+        e, k = s.E[sd]; G = s.goc[sd]; a = G.translation; z = a.z; tam = Vector((a.x, a.y - .125, .018)) if doc_ > 0 else Vector((a.x, a.y + .045, .018)); Q = Quaternion((1, 0, 0), R(doc_)); e.location = tam + Q @ (a - tam) + Vector(p); e.rotation_quaternion = Q @ G.to_quaternion(); k.location = Vector((a.x * 1.12 + p[0], a.y - .75 + p[1], .62))
+        if khung is not None: e.keyframe_insert('location', frame=khung); e.keyframe_insert('rotation_quaternion', frame=khung); k.keyframe_insert('location', frame=khung)
+    def ngon(s, sd, do, khung):
+        for i in range(1, 6): s.N.xoay(f'toe{i}-1.{sd}', (1, 0, 0), -do, khung)
+def hong(N, d, khung):
+    """Dời chậu (mét, hệ thế giới lúc nhân vật quay mặt về -Y)."""
+    b = N.rig.pose.bones['root']; q = b.bone.matrix_local.to_quaternion().inverted() @ (Vector(d) / N.rig.scale.x); b.location = q; b.keyframe_insert('location', frame=khung)
+def nhieu_(t, sd): return math.sin(t * 1.7 + sd) * .5 + math.sin(t * 2.9 + sd * 2.3) * .3 + math.sin(t * .61 + sd * .7) * .4
+def tay_goc(N): return {'upperarm01': 37, 'lowerarm01': 8}
+def voi(N, sd, D, dich, khuyu, c_=range(20, 64, 2), a_=range(-60, 34, 3), b_=range(-105, 34, 4)):
+    """Tìm (dạng, vai, khuỷu) để cổ tay tới điểm dich, khuỷu gần điểm khuyu (cùng hệ bộ xương). D = biến đổi của xương mẹ."""
+    sg = 1 if sd == 'L' else -1; t = tay_truc(N, sd); B = N.rig.data.bones; v0 = B['upperarm01.' + sd].head_local; u = B['lowerarm01.' + sd].head_local - v0; w = B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local; vai = D @ v0; Dr = D.to_quaternion(); bo = None
+    for vong in range(2):
+        for c in c_:
+            Qc = Quaternion((0, 1, 0), R(sg * c))
+            for a in a_:
+                Qa = Dr @ Quaternion((1, 0, 0), R(a)) @ Qc; e = vai + Qa @ u; k = .5 * (e - khuyu).length
+                for b in b_:
+                    q = (e + Qa @ (Quaternion(t, R(b)) @ w) - dich).length + k + .0004 * max(0, b - 14)
+                    if bo is None or q < bo[0]: bo = (q, c, a, b)
+        _, c, a, b = bo; c_, a_, b_ = [c + i * .5 for i in range(-4, 5)], [a + i * .75 for i in range(-4, 5)], [b + i for i in range(-4, 5)]
+    return bo[1:]
+def up_tay(N, sd, goc, huong, D=None):
+    """Góc xoay cẳng tay để lòng bàn tay quay về hướng cho trước."""
+    c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).normalized(); d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); p = ngon_truc(N, 3, sd).cross(d); p = (p - w * p.dot(w)).normalized(); Q = (D.to_quaternion() if D else Quaternion()) @ Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)) @ Quaternion(tay_truc(N, sd), R(b)); h = Q.inverted() @ Vector(huong); h = (h - w * h.dot(w)).normalized(); return max(-85, min(85, math.degrees(math.atan2(p.cross(h).dot(w), p.dot(h)))))
+def xoay_ban(N, sd, goc, khung, gap=0.):
+    w = tuple((N.rig.data.bones['wrist.' + sd].head_local - N.rig.data.bones['lowerarm01.' + sd].head_local).normalized()); N.xoay('lowerarm02.' + sd, w, goc * .62, khung); N.xoay('wrist.' + sd, w, goc * .38, khung); gap and N.xoay('wrist.' + sd, tuple(tay_truc(N, sd)), gap, khung, True)
+def tay_nghi(N):
+    """Góc cho tay buông xuôi: cổ tay hơi trước hông, khuỷu gập nhẹ, lòng bàn tay hướng vào đùi."""
+    if not hasattr(N, 'tay0'):
+        N.tay0, N.ban0 = {}, {}; B = N.rig.data.bones
+        for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * .062, -.050, -.985 * (u + w))), v0 + Vector((sg * .066, .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
+        print('TAY', N.tay0, N.ban0, flush=True)
+    return N.tay0
+def xoay_vai(N, sd, them, khung, mo=0.):
+    c, a, b = tay_nghi(N)[sd]; c += mo; sg = 1 if sd == 'L' else -1; Q = Quaternion((1, 0, 0), R(a + them)) @ Quaternion((0, 1, 0), R(sg * c)); ax, g = Q.to_axis_angle(); N.xoay('upperarm01.' + sd, tuple(ax), math.degrees(g), khung)
+def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
+    """Đi thẳng về -Y. nhip = số khung một chu kỳ hai bước, sai = chiều dài một bước (m)."""
+    rig = N.rig; y0 = rig.location.y; v = 2 * sai / nhip; ST = .61; ha = [-.030 + .020 * math.cos(4 * math.pi * f / nhip + .5) for f in range(n + 1)]
+    def chan(f, khung):   # đặt hai bàn chân ở khung f; trả vị trí cổ chân
+        ph = f / nhip
+        for sd, lech in (('L', 0.), ('R', .5)):
+            q = ph + lech; c = math.floor(q); t = q - c; y1 = -(c - lech) * 2 * sai - sai * .56; vao = -.035 if sd == 'L' else .035
+            if t < ST:
+                d = -16 * max(0, 1 - t / .09) if t < .09 else (34 * muot((t - .36) / (ST - .36)) if t > .36 else 0); ik.dat(sd, (vao, y1, 0), d, khung); khung is not None and ik.ngon(sd, max(0, d) * .9, khung)
+            else:
+                u = (t - ST) / (1 - ST); w = muot(u); d = 34 * (1 - muot(u * 1.7)) - 16 * muot((u - .55) / .45); z = .075 * math.sin(math.pi * min(1, u * 1.08)) ** 1.2 * (1 - .35 * u); ik.dat(sd, (vao, y1 - 2 * sai * w, z), d, khung); khung is not None and ik.ngon(sd, 24 * (1 - muot(u * 2.5)), khung)
+    H, L = {}, {}
+    for sd in 'LR': B = rig.data.bones; H[sd] = rig.matrix_world @ B['upperleg01.' + sd].head_local; g_ = rig.matrix_world @ B['lowerleg01.' + sd].head_local; c_ = rig.matrix_world @ B['foot.' + sd].head_local; L[sd] = ((H[sd] - g_).length + (g_ - c_).length) * .994
+    for f in range(n + 1):   # hạ hông đúng lúc hai chân doãng để gối không bị kéo thẳng quá tầm
+        chan(f, None)
+        for sd in 'LR': e = ik.E[sd][0].location; dx = e.x - H[sd].x; dy = e.y - (H[sd].y - v * f); ha[f] = min(ha[f], e.z + math.sqrt(max(.01, L[sd] ** 2 - dx * dx - dy * dy)) - H[sd].z)
+    m_ = [sum(ha[min(n, max(0, f + j))] * k for j, k in ((-2, .1), (-1, .22), (0, .36), (1, .22), (2, .1))) for f in range(n + 1)]; ha = [min(a, b) for a, b in zip(ha, m_)]; print('HONG', [round(q * 1000) for q in ha[:nhip]], flush=True)
+    for f in range(n + 1):
+        F = f0 + f; ph = f / nhip; Y = -v * f; rig.location.y = y0 + Y; rig.keyframe_insert('location', frame=F)
+        chan(f, F)
+        a = 2 * math.pi * ph; hong(N, (.020 * math.sin(a), 0, ha[f]), F); s1, c1 = math.sin(a), math.cos(a)
+        N.xoay('root', (0, 0, 1), 5.0 * c1, F); N.xoay('spine04', (0, 1, 0), 2.0 * s1, F); N.xoay('spine02', (0, 0, 1), -7.5 * c1, F); N.xoay('spine01', (1, 0, 0), 3.0 + .8 * math.sin(2 * a), F); N.xoay('neck02', (0, 0, 1), 2.5 * c1, F); N.xoay('head', (1, 0, 0), -2.0 - .8 * math.sin(2 * a + .6), F)
+        for sd, sg, cc in (('L', 1, c1), ('R', -1, -c1)):
+            w = 20 * tay * cc + 1.5; xoay_vai(N, sd, w, F); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), tay_nghi(N)[sd][2] - 5 - 20 * max(0, -cc) * tay, F); N.xoay('clavicle.' + sd, (0, 0, 1), -2.2 * cc, F)
+def tay_truc(N, sd):
+    """Trục gập khuỷu quy về dáng gốc chữ A."""
+    return Quaternion((0, 1, 0), R(-43 if sd == 'L' else 43)) @ Vector((1, 0, 0))
+def ngon_truc(N, i, sd):
+    """Trục gập ngón: vuông góc với ngón và pháp tuyến lòng bàn tay, dấu sao cho ngón cụp vào lòng."""
+    B = N.rig.data.bones; d = (B[f'finger{i}-1.{sd}'].tail_local - B[f'finger{i}-1.{sd}'].head_local).normalized(); n = B[f'finger5-1.{sd}'].head_local - B[f'finger2-1.{sd}'].head_local; p = d.cross(n).normalized(); lo = B[f'finger1-3.{sd}'].tail_local - (B[f'finger2-1.{sd}'].head_local + B['wrist.' + sd].head_local) / 2; p = p if p.dot(lo) > 0 else -p; return d.cross(p).normalized()
+def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42):
+    """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng rồi dựng lưng, tay đặt lên đùi."""
+    h = (N.rig.matrix_world @ N.rig.data.bones['upperleg01.L'].head_local).z; xuong = h - cao - .085; tay_nghi(N); N.ngoi0 = {}
+    def khung_(f, cuoi):
+        F = f0 + f; t = f / n; k = muot(t / den); g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1)
+        hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, 0), F); N.xoay('neck03', (0, 0, 1), 10 * muot((t - .62) / .3), F)
+        for sd, sg in (('L', 1), ('R', -1)):
+            ik.dat(sd, (sg * .035, 0, 0), 0, F); T = tuple(tay_truc(N, sd)); c0, a0, b0 = tay_nghi(N)[sd]; (c1, a1, b1), p1 = N.ngoi0.get(sd, ((c0, a0, b0), 0)); nhac = math.sin(math.pi * sau); xoay_vai(N, sd, -26 * g * (1 - sau) + (a1 - a0) * sau - 10 * nhac, F, (c1 - c0) * sau - 6 * nhac); N.xoay('lowerarm01.' + sd, T, b0 * (1 - sau) - 32 * g * (1 - sau) + b1 * sau - 42 * nhac, F); xoay_ban(N, sd, N.ban0[sd] * (1 - sau) + p1 * sau, F, -20 * sau)
+    khung_(n, False); N.sc.frame_set(f0 + n); bpy.context.view_layer.update(); IM = N.rig.matrix_world.inverted()   # đo đùi ở dáng ngồi rồi mới đặt tay lên
+    for sd, sg in (('L', 1), ('R', -1)):
+        m = N.rig.pose.bones['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = N.rig.pose.bones['upperleg01.' + sd].head; g1 = N.rig.pose.bones['lowerleg01.' + sd].head; k = .60 if sd == 'L' else .70; dich = h1.lerp(g1, k) + Vector((0, .015, .108)); vai = D @ N.rig.data.bones['upperarm01.' + sd].head_local; goc = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .10, .07, -.05))); N.ngoi0[sd] = (goc, up_tay(N, sd, goc, (0, -.1, -1), D))
+    print('NGOI', N.ngoi0, flush=True)
+    for f in range(n + 1): khung_(f, True)
+def dang_dung(N, khung=None, lech=1.0):
+    """Đứng nghỉ tự nhiên: dồn chân trái, vai hơi nghiêng, hai tay khác nhau."""
+    for sd, sg in (('L', 1), ('R', -1)):
+        T = tuple(tay_truc(N, sd)); xoay_vai(N, sd, -4 if sd == 'L' else 1, khung, -1.5 if sd == 'L' else 0); N.xoay('lowerarm01.' + sd, T, tay_nghi(N)[sd][2] - (9 if sd == 'L' else 2), khung); xoay_ban(N, sd, N.ban0[sd], khung)
+        for i in range(2, 6): TT = tuple(ngon_truc(N, i, sd)); N.xoay(f'finger{i}-1.{sd}', TT, 9 + 4.0 * i, khung); N.xoay(f'finger{i}-2.{sd}', TT, 24 + 4 * i, khung); N.xoay(f'finger{i}-3.{sd}', TT, 18, khung)
+        N.xoay('finger1-2.' + sd, (0, 0, 1), sg * 8, khung)
+    N.xoay('spine04', (0, 1, 0), 1.6 * lech, khung); N.xoay('spine01', (0, 1, 0), -2.2 * lech, khung); N.xoay('neck02', (0, 1, 0), 1.0 * lech, khung); N.xoay('head', (0, 0, 1), 5 * lech, khung)
+
+def dien_mat(N, f0, giay, muc, thoai=(), fps=24, seed=1, chop=3.1, buoc=2):
+    """muc: [(giây, tên biểu cảm, cường độ, giây chuyển)]. thoai: [(giây, câu)]. Mắt chớp lệch một khung, đầu và ánh nhìn trôi nhẹ."""
+    G = random.Random(seed); n = int(giay * fps); chops = []; t = 1.1
+    while t < giay - .3: chops.append(t); t += G.uniform(.6, 1.5) * chop
+    kh = sorted(q for t0, c in thoai for q in doc(c, t0)); liec = [(0, 0, 0)]; t = .8
+    while t < giay: liec.append((t, G.gauss(0, 3.2), G.gauss(0, 1.8))); t += G.uniform(.7, 2.1)
+    for f in range(0, n + 1, buoc):
+        F = f0 + f; t = f / fps; W = {}; bc0 = {}
+        for i, (ti, ten, k, dl) in enumerate(muc):
+            a = muot((t - ti) / dl)
+            if a <= 0: break
+            q = mo_rong(BIEU_CAM[ten]); bc0 = {u: bc0.get(u, 0) * (1 - a) + q.get(u, 0) * k * a for u in set(bc0) | set(q)}
+        noi = any(t0 - .1 < t < doc(c, t0)[-1][0] for t0, c in thoai); W = {u: v * (.35 if noi and u.startswith('mouth') else 1) for u, v in bc0.items()}
+        if noi:
+            i = max([j for j, q in enumerate(kh) if q[0] <= t] or [0]); a = kh[i]; b = kh[min(i + 1, len(kh) - 1)]; u_ = muot((t - a[0]) / max(.04, b[0] - a[0]))
+            for (nm, k) in ((a[1], 1 - u_), (b[1], u_)):
+                for u, v in mo_rong(KHAU_HINH[nm]).items(): W[u] = W.get(u, 0) + v * k
+        for c in chops:
+            for u, tre in (('eye-left-closure', 0), ('eye-right-closure', 1 / fps)):
+                d = t - c - tre; k = muot(d / .07 + 1) if d < 0 else 1 - muot(d / .14)
+                if abs(d) < .15: W[u] = max(W.get(u, 0), k * 1.0)
+        for i, u in enumerate(DON_VI):
+            v = W.get(u, 0) + (.022 * nhieu_(t * 2.2, i) if 'eyebrows' in u or u == 'mouth-corner-puller' else 0); q = N.K[u]; q.value = max(0, min(1.4, v)); q.keyframe_insert('value', frame=F)
+        l = [q for q in liec if q[0] <= t][-1]
+        for sd in 'LR': N.xoay('eye.' + sd, (0, 0, 1), l[1], F); N.xoay('eye.' + sd, (1, 0, 0), l[2], F, True)
+        dm = sum(abs(W.get(u, 0)) for u in ('eyebrows-left-up', 'eye-left-opened-up')) * 2.5; N.xoay('head', (0, 0, 1), 5 + 3.2 * nhieu_(t * .8, 2) + l[1] * .5, F); N.xoay('head', (1, 0, 0), 1.6 * nhieu_(t * 1.1, 5) - dm + (2.2 * math.sin(t * 9) if noi else 0) * .5, F, True); N.xoay('neck02', (0, 1, 0), 2.0 * nhieu_(t * .6, 3), F); N.xoay('spine02', (1, 0, 0), .9 * math.sin(t * 1.9), F)

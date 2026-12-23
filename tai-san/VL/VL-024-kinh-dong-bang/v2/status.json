@@ -2,7 +2,7 @@
   "ma": "VL-024",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 79,
+  "diem_qa": 80,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,39 +51,42 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 130.52,
-    "kiem-lap.png": 42.68,
-    "can-canh.png": 80.89
+    "preview.png": 93.54,
+    "kiem-lap.png": 25.3,
+    "can-canh.png": 85.53
   },
-  "tong_giay": 254.83,
+  "tong_giay": 205.45,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 825.1,
+  "ram_dinh_mib": 830.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Hoa băng là hình bông tuyết sáu cánh to bằng bàn tay, nét đều, cùng một mẫu. Trông như giấy dán trang trí Giáng sinh. Thấy ngay trên khung kính và cầu sạch trong preview.",
-    "Bản bẩn trắng đục, bông tuyết nổi lên như kính dập hoa văn.",
-    "Băng trên kính thật mọc từ mép vào, dạng lông chim cong, nhánh mảnh, dày mỏng khác nhau. Nên bỏ mẫu sáu cánh, cho nhánh mọc từ mép và giảm cỡ.",
-    "status.json không ghi lỗi trên."
+    "Hoa băng thành lá cọ hoặc xương cá: một cọng thẳng, hai hàng nhánh cách đều, nét đều. Trông như kính khắc hoa văn lá. Thấy ngay ở khung kính, cầu bẩn trong preview và rất rõ ở can-canh.",
+    "Các lá nằm lơ lửng giữa tấm kính, không bám mép khung.",
+    "Mặt rộng 6 m là các vệt chéo dày đều như lông thú hoặc vải dệt.",
+    "Cách sửa trong long_chim: giảm cỡ lá còn khoảng một phần ba, cho khoảng cách và độ dài nhánh ngẫu nhiên mạnh, thêm nhánh cấp hai mảnh, uốn cọng; dồn độ phủ về mép, giữa kính chỉ để sương hạt; hạ độ tương phản lá với nền.",
+    "status.json để loi_con_lai trống, sai với các lỗi trên."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 15,
     "vat_lieu_chi_tiet": 15,
-    "phong_cach": 11,
+    "phong_cach": 12,
     "ky_thuat": 13,
-    "ho_so": 9
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
-    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
-    "Lỗi cũ: Do_ban và Do_xuoc nay đều có dây và có tác dụng. Hoa văn lá cọ đã bỏ.",
-    "Thay vào đó là bông tuyết sáu cánh. Trên khung kính rộng khoảng 0,6 m, bông lớn ngang ước chừng 15 đến 20 cm (ước theo ảnh).",
-    "Mặt rộng 6 m: không thấy ô lặp, tự tương quan phụ 0,09, nhưng cả mặt rải kín hình bông tuyết.",
-    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 12:00:12, can-canh.png 12:02:03, kiem-lap.png 12:00:37, VL-024.blend 12:02:03.",
+    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 7436 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
+    "Lỗi cũ đã sửa: bỏ bông tuyết sáu cánh; bản bẩn đã nhìn xuyên được phần nào.",
+    "Lỗi cũ chưa sửa: băng vẫn chưa mọc từ mép khung vào.",
+    "Tự tương quan kiem-lap 0,105, không có chu kỳ lặp rõ.",
+    "160 px: ra kính mờ có băng. Đen trắng: tách nền nhờ khung.",
+    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "14"
+  "lan_kiem": 3,
+  "lo_v2": "15"
 }

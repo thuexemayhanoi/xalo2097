@@ -140,9 +140,13 @@ class Luoi:
     def bend(s, fn):
         s.v = [Vector(fn(*v)) for v in s.v]; return s
 
+def moi_tinh(ma):
+    """Món chưa có tệp V1: mở cảnh trống với một gốc tên mã để dựng nền."""
+    bpy.ops.wm.read_factory_settings(use_empty=True); c = bpy.data.collections.new(ma); bpy.context.scene.collection.children.link(c); me = bpy.data.meshes.new(ma + '_goc_v1'); me.from_pydata([(0, 0, 0), (1, 0, 0), (0, 0, 1)], [], [(0, 1, 2)]); c.objects.link(bpy.data.objects.new(ma + '_goc_v1', me))
+
 class DaoCu:
     def __init__(s, ma):
-        s.ma = ma; s.d = next((ROOT / 'tai-san' / ma.split('-')[0]).glob(ma + '-*')); bpy.ops.wm.open_mainfile(filepath=str(s.d / (ma + '.blend')), load_ui=False); s.sc = bpy.context.scene; bpy.context.view_layer.update()
+        s.ma = ma; s.d = next((ROOT / 'tai-san' / ma.split('-')[0]).glob(ma + '-*')); s.co_v1 = (s.d / (ma + '.blend')).exists(); (bpy.ops.wm.open_mainfile(filepath=str(s.d / (ma + '.blend')), load_ui=False) if s.co_v1 else moi_tinh(ma)); s.sc = bpy.context.scene; bpy.context.view_layer.update()
         s.old = {o.name: [tuple(r) for r in o.matrix_world] for o in s.sc.objects}; s.v1 = [o for o in s.sc.objects if o.type not in ('CAMERA', 'LIGHT') and 'nen' not in o.name.lower().split('_')[-1] and not o.name.endswith(('_nen', '_san_preview', '_stage'))]; s.aux = [o for o in s.sc.objects if o not in s.v1]
         s.size0 = s.dims([o for o in s.v1 if not o.hide_render]); s.col = s.v1[0].users_collection[0]; s.done = set(); s.groups = {}; s.mats = {}; s.note = []; s.new = []; s.hid = []; s.xem = []; s.tl = max(.28, min(1.0, (s.size0[1] - s.size0[0]).length / 1.1))
     def dims(s, obs):

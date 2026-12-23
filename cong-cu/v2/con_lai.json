@@ -172,5 +172,50 @@
  ],
  "CANH-009": [
   "Kim đồng hồ và màn hình Lõi đứng yên trong cảnh mẫu"
+ ],
+ "VL-015": [
+  "Do_gi là độ phủ băng, không phải gỉ",
+  "Cận dưới 10 cm băng hơi phẳng, chưa có bọt khí bên trong"
+ ],
+ "VL-022": [
+  "Do_gi là mức nứt",
+  "Vết nứt là hoa văn trong vật liệu, mảnh kính chưa rời ra"
+ ],
+ "VL-024": [
+  "Do_gi là độ phủ sương muối",
+  "Lông chim băng lặp theo ba cỡ, mặt rộng trên 15 m nên đổi Hat_giong"
+ ],
+ "VL-031": [
+  "Do_gi là độ thấm dầu",
+  "Vết nứt hiếm, mặt nhỏ dưới 1 m có thể không có vết nào"
+ ],
+ "VL-046": [
+  "Do_gi là diện tích vũng",
+  "Nước phẳng, chưa có gợn khi có người bước qua"
+ ],
+ "VL-049": [
+  "Nếp gấp chỉ là vật liệu, dáng rủ phải do lưới"
+ ],
+ "VL-050": [
+  "Sợi xơ mép vải chưa có, cần thêm ở lưới khi quay cận mép"
+ ],
+ "VL-051": [
+  "Vân da lặp theo ô Voronoi, cận dưới 5 cm thấy đều"
+ ],
+ "VL-053": [
+  "Lỗ chân lông và vân da lặp theo ô Voronoi, cận dưới 5 cm thấy đều"
+ ],
+ "VL-054": [
+  "Vân da nền lặp theo ô Voronoi, cận dưới 5 cm thấy đều",
+  "Vệt dầu là hoa văn trong vật liệu, chưa bám theo nếp tay cụ thể"
+ ],
+ "VL-055": [
+  "Vân sợi là vật liệu cho mảng tóc; cận mặt phải dùng tóc sợi thật như NGUOI-001"
+ ],
+ "VL-057": [
+  "Độ sáng giữ cố định, muốn nhấp nháy phải đặt khóa trong cảnh"
+ ],
+ "VL-060": [
+  "Mức nóng không tự nguội theo thời gian, phải đặt khóa Do_gi"
  ]
 }
