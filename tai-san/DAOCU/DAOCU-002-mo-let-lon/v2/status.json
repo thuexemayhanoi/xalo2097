@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-002",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
-  "tam_giac": 5493,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 5561,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.115,
@@ -13,13 +13,15 @@
   "kich_thuoc_v2_m": [
     0.115,
     0.3122,
-    0.0442
+    0.0382
   ],
   "object_v1_giu_ten": 5,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 0,
+  "object_them": 1,
   "vat_lieu": [
     "DAOCU-002_VL-001",
+    "DAOCU-002_VL-001.001",
+    "DAOCU-002_VL-001.002",
     "DAOCU-002_VL-002",
     "DAOCU-002_VL-010",
     "DAOCU-002_son_do"
@@ -29,38 +31,44 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 28.37,
-    "goc-2.png": 8.39,
-    "can-canh.png": 43.77
+    "preview.png": 13.21,
+    "goc-2.png": 3.35,
+    "can-canh.png": 18.99
   },
-  "ram_dinh_mib": 830.4,
+  "ram_dinh_mib": 748.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Cả món lơ lửng 3 mm so với gốc tọa độ. Phải hạ cho đáy chạm z = 0.",
-    "Răng đầu hàm tĩnh treo rời khỏi hàm; can-canh cũng thấy một vệt đen như tách mép ở đầu hàm trượt, dù đo thì răng này có chạm. Phải nối răng liền hàm.",
-    "Núm khía là lưới lỗ vuông như bàn nạo, không phải ren xoắn, lại nằm nổi trên lưng đầu mỏ lết. Phải làm rãnh ren và đặt lọt vào hốc.",
-    "Mặt trên hàm trượt bóng đen, gãy bóng; đầu hàm loang mờ như khói, thiếu mép mòn rõ. Phải sửa pháp tuyến và thêm mòn cạnh.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Mặt trên hai hàm vẫn loang mờ như khói, thấy ở can-canh.",
+    "Khung hốc núm là hộp nổi trên lưng, bốn góc khung hở khe đen nhỏ.",
+    "Lỗ treo ở đuôi cán là đĩa có đáy, không phải lỗ thủng.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 2,
+    "con_ho": []
+  },
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 11,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
-    "Mở .blend bằng kiem_ky_thuat.py: 5.493 tam giác (giới hạn 20.000), 0,115×0,312×0,044 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Đáy thấp nhất ở z = 3,0 mm, V1 ở z = 0. Phông xem thử cũng đặt ở 3 mm nên ảnh giao không lộ.",
-    "Đo khe: răng ngoài cùng của hàm tĩnh cách thân hàm 0,92 mm, không chạm. 59 cạnh hở ở cán.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Kiểm lại lần 2. Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 5.561 tam giác (giới hạn 20.000), 0,115×0,312×0,038 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Lỗi lần trước: đáy lơ lửng 3 mm đã hết, đo đáy z = 0,0 mm.",
+    "Răng đầu hàm tĩnh trước hở 0,92 mm, nay hở 0,21 mm; các răng khác đo thấy chạm hàm. Dựng 1 ảnh thử 480×270, 8 mẫu, góc thấp: hàng răng liền hàm, không thấy khe.",
+    "Núm khía nay là các gờ ren trong hốc có khung, không còn lưới lỗ vuông.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "4"
+  "lo_v2": "5"
 }

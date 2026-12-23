@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-009",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 14224,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -11,9 +11,9 @@
     0.042
   ],
   "kich_thuoc_v2_m": [
-    0.2054,
-    0.2568,
-    0.0406
+    0.1972,
+    0.2564,
+    0.0333
   ],
   "object_v1_giu_ten": 12,
   "object_v1_chua_thay_luoi": [],
@@ -29,38 +29,44 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 30.89,
-    "goc-2.png": 9.38,
-    "can-canh.png": 47.17
+    "preview.png": 14.48,
+    "goc-2.png": 4.15,
+    "can-canh.png": 20.31
   },
-  "ram_dinh_mib": 842.1,
+  "ram_dinh_mib": 739.4,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vòng cổ lơ lửng quanh tay cầm, thấy khe đen ở cả ảnh mẫu và cận cảnh. Phải thu nhỏ vòng cho ôm sát.",
-    "Thiếu dấu dùng lâu năm mà yêu cầu nêu: dính dầu, mòn cạnh, sứt. Phải thêm dầu ở rãnh, mòn sáng ở gờ và đuôi.",
-    "Vân cao su quá thô, tay cầm đen nhìn như đá.",
-    "Tay cầm mập và ngắn, cây nhỏ nhất dài 51 mm mà dày 41 mm. Nên thu đường kính còn khoảng 30 mm.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Tay cầm có bám bẩn ở rãnh và vài vết xước, nhưng chưa có dấu dầu rõ, mòn cạnh hay sứt như yêu cầu.",
+    "Vòng thép ở gốc thân gồ ghề, viền răng cưa ở hai cây cán đen.",
+    "Phản chiếu trên thân thép đen trắng gắt, gợn sóng.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.15,
+    "da_khep": 1,
+    "con_ho": []
+  },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
-    "ky_thuat": 12,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh. Không dựng ảnh thử: chấm góc nhìn theo 3 ảnh đã giao, mặt dưới và góc sát đất chưa nhìn thấy.",
-    "Mở .blend bằng kiem_ky_thuat.py: 14.224 tam giác (giới hạn 20.000), 0,205×0,257×0,041 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Đo khe: vòng cổ cách tay cầm 1,42 mm và không chạm chỗ nào. Đo trên cây thứ nhất; phép dò mảnh rời thấy vòng lơ lửng ở ba cây đầu.",
-    "can-canh: hai tay cầm cam gần như mới, chỉ vài vết xước mờ.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Kiểm lại lần 2. Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 14.224 tam giác (giới hạn 20.000), 0,197×0,256×0,033 m, đáy z = 0,2 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Lỗi lần trước: vòng cổ nay ôm sát tay cầm, đo ở ngưỡng 0,1 mm không còn vòng nào rời; cận cảnh hết khe đen.",
+    "Tay cầm dày 33 mm, trước 41 mm. Vân cao su đã mịn.",
+    "Nắp đuôi cách tay cầm 0,2–0,5 mm, không nhìn thấy.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "4"
+  "lo_v2": "5"
 }

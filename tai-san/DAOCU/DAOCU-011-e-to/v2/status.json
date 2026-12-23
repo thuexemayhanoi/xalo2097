@@ -1,23 +1,74 @@
 {
   "ma": "DAOCU-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "thep": "001",
-    "VL-004_son_cam": "004",
-    "crom_cu": "010"
-  },
-  "tam_giac": 852,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac": 12488,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.27,
+    0.4363,
+    0.2275
   ],
-  "giay_render": 49.57,
-  "bo_nho_dinh_mib": 491.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.274,
+    0.4345,
+    0.228
+  ],
+  "object_v1_giu_ten": 9,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 0,
+  "vat_lieu": [
+    "DAOCU-011_VL-001",
+    "DAOCU-011_VL-002",
+    "DAOCU-011_VL-004",
+    "DAOCU-011_VL-010"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 18.42,
+    "goc-2.png": 4.87,
+    "can-canh.png": 29.65
+  },
+  "ram_dinh_mib": 748.5,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Dải đen trên đỉnh hai hàm nhìn như khe rỗng hoặc lỗi hình. Nâng tấm kẹp cao hơn thân hàm khoảng 1 mm hoặc khoét hốc cho tấm kẹp.",
+    "Hàm trước không lộ tấm kẹp có khía. Đẩy tấm ra phía sau khoảng 5 mm như hàm sau.",
+    "Chữ \"Ê-TÔ\" ở hông vỡ nét, không đọc được.",
+    "Khía trên tấm kẹp hắt sáng trắng cháy, nhìn như tấm đục lỗ.",
+    "Ít dấu dầu ở vít và mặt kẹp.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 12.488 tam giác (giới hạn 20.000), 0,274×0,435×0,228 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Preview, goc-2, can-canh đều thấy một dải đen tuyền chạy dọc đỉnh cả hai hàm.",
+    "Đo: mặt trên tấm kẹp và mặt trên hàm cùng ở z = 0,228 m và chồng diện tích, tức trùng mặt. V1 cũng có dải đen này, V2 chưa sửa.",
+    "Bắn 559 tia từ giữa hai hàm vào hàm trước: 559 tia gặp thân sơn cam, 0 tia gặp tấm kẹp. Tấm kẹp trước lún 0,2 mm trong thân hàm. Hàm sau thì 559/559 tia gặp tấm kẹp.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "5"
 }

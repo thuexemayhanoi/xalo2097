@@ -65,3 +65,20 @@ def ong(L, P, r, k=0, noi=1.6, m=14):
         for i in range(1, int(l / noi) + 1):
             if i * noi < l - .1: L.lathe([(r, -.02), (r * 1.35, -.02), (r * 1.35, .02), (r, .02)], a + d * i * noi, tuple(d), 16, k)
     return L
+
+class Ghi:
+    """Chạy hàm dựng đạo cụ mà không đụng cảnh: hứng lại từng lưới và vật liệu để ghép vào object của bối cảnh."""
+    def __init__(s, D): s.D, s.m, s.v1, s.done, s.new = D, [], [], set(), []
+    def __getattr__(s, n): return getattr(s.D, n)
+    def thay(s, ten, L, *mats, goc=32): s.m.append((ten, L, mats, goc))
+    def them(s, ten, L, *mats, goc=32, cha=None): s.m.append((ten, L, mats, goc))
+def muon(D, fn, M=None, loc=(0, 0, 0), chon=None):
+    """Mượn lưới của đạo cụ fn, xoay M rồi dời loc; chon(tên) để lọc. Trả (Luoi gộp, danh sách vật liệu)."""
+    g = Ghi(D); fn(g); L, mats, q = Luoi(), [], Vector(loc)
+    for ten, l, ms, _ in g.m:
+        if chon and not chon(ten): continue
+        mp = []; [mats.append(m) for m in ms if m not in mats]; mp = [mats.index(m) for m in ms]; b = len(L.v); L.v += [((M @ v) if M else v) + q for v in l.v]; L.f += [[b + i for i in f] for f in l.f]; L.k += [mp[min(k, len(mp) - 1)] for k in l.k]
+    return L, mats
+def dun_x(L, P, x0, x1, k=0, n=1, f=None):
+    """Đùn đường bao kín P = [(y, z)] theo trục X; f(x, y, z) để nắn."""
+    m = len(P); f = f or (lambda x, y, z: (x, y, z)); X = [x0 + (x1 - x0) * i / n for i in range(n + 1)]; return L.raw([f(x, y, z) for x in X for y, z in P], [(m * i + j, m * i + (j + 1) % m, m * i + m + (j + 1) % m, m * i + m + j) for i in range(n) for j in range(m)] + [tuple(range(m)), tuple(range(m * n, m * n + m))], k)

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-005",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 11340,
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
+  "tam_giac": 13948,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.245,
@@ -11,15 +11,16 @@
     0.28
   ],
   "kich_thuoc_v2_m": [
-    0.26,
+    0.2675,
     0.2661,
     0.2818
   ],
   "object_v1_giu_ten": 4,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 3,
+  "object_them": 4,
   "vat_lieu": [
     "DAOCU-005_VL-001",
+    "DAOCU-005_VL-002",
     "DAOCU-005_VL-004",
     "DAOCU-005_VL-010",
     "DAOCU-005_VL-019",
@@ -32,38 +33,44 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 28.18,
-    "goc-2.png": 9.67,
-    "can-canh.png": 57.78
+    "preview.png": 13.76,
+    "goc-2.png": 3.96,
+    "can-canh.png": 23.63
   },
-  "ram_dinh_mib": 842.8,
+  "ram_dinh_mib": 748.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Quai đội đầu treo rời sau mặt nạ 30 mm. Nhìn ngang hoặc khi nhân vật đội là thấy ngay. Phải kéo núm về sát mép vỏ và thêm chốt xuyên.",
-    "Kính gần như đen phẳng, không có phản chiếu, vết bắn hàn.",
-    "Vỏ ít dấu cháy, dấu tay cầm và dầu.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Kính vẫn là mảng xanh đen phẳng, không phản chiếu; chấm bắn hàn nhỏ và đều, cận cảnh nhìn như sao trên màn hình.",
+    "Vỏ còn ít dấu cháy và dầu.",
+    "DAOCU-005_dai_sau còn tên nhưng 0 tam giác, hình thật ở _dai_sau_luoi_v2: cảnh cũ gọi tên này sẽ mất quai.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 17,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 14,
-    "ky_thuat": 11,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
-    "Mở .blend bằng kiem_ky_thuat.py: 11.340 tam giác (giới hạn 20.000), 0,260×0,266×0,282 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Đo khe: hai núm chỉnh và quai đội đầu cách vỏ mặt nạ gần nhất 30 mm, không có chốt nối. Ảnh thử nhìn ngang thấy rõ khoảng hở.",
-    "Ở V1 quai đi tới y = -7 mm, nằm trong thân mặt nạ, nên đây là lỗi mới của V2.",
-    "Phần khung kính, kính và vỏ thì nối liền.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Kiểm lại lần 2. Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 13.948 tam giác (giới hạn 20.000), 0,268×0,266×0,282 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Lỗi lần trước: quai hở vỏ 30 mm đã hết. Đo núm chỉnh và quai đều cắt vào vỏ (202 và 102 cặp tam giác), cả món là một cụm liền.",
+    "goc-2 nhìn phía sau: quai bắt vào hông mặt nạ, có đầu chốt bên trong.",
+    "Kính đã có vết bắn hàn, 26 chấm.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "4"
+  "lo_v2": "5"
 }

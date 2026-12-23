@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-010",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 13580,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 14004,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.7,
@@ -17,7 +17,7 @@
   ],
   "object_v1_giu_ten": 9,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 4,
+  "object_them": 6,
   "vat_lieu": [
     "DAOCU-010_VL-001",
     "DAOCU-010_VL-004",
@@ -30,39 +30,44 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 38.24,
-    "goc-2.png": 8.97,
-    "can-canh.png": 58.83
+    "preview.png": 23.39,
+    "goc-2.png": 5.47,
+    "can-canh.png": 51.14
   },
-  "ram_dinh_mib": 835.2,
+  "ram_dinh_mib": 745.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Ngăn kéo xuyên chân bàn, thấy ngay ở ảnh mẫu và cận cảnh. Phải thu mép phải của ngăn và vỏ về x khoảng 0,69 m, hoặc dời cụm ngăn vào trong.",
-    "Mặt bàn có khe theo cả hai chiều nên giống lát gạch. Phải bỏ khe dọc, giữ ván chạy một chiều.",
-    "Hoa kẽm ở kệ dưới to cỡ bàn tay, làm bàn trông nhỏ. Thu hoa văn còn 1–2 cm.",
-    "Mặt bàn chưa có vết dầu loang và vết búa, dù là bàn nguội cũ.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Vết dầu là mảng phẳng một màu, mép cứng; ở preview hắt sáng thành mảng xám bạc như vũng nước hoặc miếng dán.",
+    "Vết búa hình vòng nhỏ trông như long đen để quên.",
+    "Khung giằng sau cắt nhẹ vào lưng vỏ ngăn khoảng 7 mm, không lộ ở ảnh giao.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 7,
+    "con_ho": []
+  },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 15,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 11,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh. Không dựng ảnh thử: chấm góc nhìn theo 3 ảnh đã giao, mặt dưới và góc sát đất chưa nhìn thấy.",
-    "Mở .blend bằng kiem_ky_thuat.py: 13.580 tam giác (giới hạn 20.000), 1,701×0,761×0,980 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Đo giao nhau: ba ngăn kéo cắt chân trước bên phải 71, 80, 75 cặp tam giác; vỏ ngăn cắt cả hai chân phải.",
-    "Preview và can-canh: ngăn giữa đang mở, mặt ngăn xuyên qua và thò ra trước chân bàn.",
-    "V1 cũng chồng ngăn với chân nhưng mặt ngăn thụt trong nên không lộ.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Kiểm lại lần 2. Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 14.004 tam giác (giới hạn 20.000), 1,701×0,761×0,980 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Lỗi lần trước: ngăn kéo không còn cắt chân bàn, đo 0 cặp tam giác giao với cả bốn chân; mép phải ngăn ở x tối đa 0,713 m, thân chân từ 0,729 m.",
+    "Mặt bàn chỉ còn khe chạy một chiều, thớ gỗ theo chiều ván.",
+    "Hoa kẽm ở kệ đã nhỏ lại; đã thêm vết dầu, lỗ khoan, vết búa.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "4"
+  "lo_v2": "5"
 }

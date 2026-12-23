@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-006",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac": 16851,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 15123,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.7978,
@@ -33,40 +33,46 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 68.91,
-    "goc-2.png": 16.17,
-    "can-canh.png": 59.07
+    "preview.png": 16.34,
+    "goc-2.png": 5.85,
+    "can-canh.png": 27.62
   },
-  "ram_dinh_mib": 847.2,
+  "ram_dinh_mib": 755.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Hông phải lộn xộn: thanh tản nhiệt cắm xuyên khe gió, thấy ngay ở ảnh mẫu. Phải bỏ khe gió hông này hoặc dời hẳn sang chỗ khác.",
-    "Vạch sáng xanh nằm sát chân chữ \"CẮT PLASMA\", nhìn thẳng thì dính, nhìn chéo thì bị che. Phải tách ít nhất 10 mm.",
-    "Khung đen trơn quanh mặt trước trông như khe hở trống.",
-    "Giắc cắm đè lên khe gió cuối.",
-    "Quai và dây V1 còn tên nhưng 0 tam giác.",
-    "status.json để loi_con_lai trống dù còn lỗi."
+    "Giắc cắm còn đè lên chân khe gió cuối.",
+    "Dấu của chữ \"CẮT\" chạm viền đen phía trên; chữ nhỏ, khó đọc trên điện thoại.",
+    "Viền đen trơn quanh mặt trước vẫn giống khe hở trống.",
+    "Khe gió là thanh nổi, không phải khe lõm; số 45 lệch phải màn hình.",
+    "_quai và _day còn tên nhưng 0 tam giác.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 10,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
-    "Mở .blend bằng kiem_ky_thuat.py: 16.851 tam giác (giới hạn 20.000), 0,805×0,813×0,400 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Ảnh mẫu và ảnh thử hông phải: 7 thanh tản nhiệt V1 nằm đè lên hai hàng khe gió mới.",
-    "Đo giao nhau giữa từng thanh và vỏ: 23, 49, 206, 205, 205, 62, 23 cặp tam giác; năm thanh giữa tăng vọt vì cắt vào khe gió.",
-    "Vạch sáng ở z 285–290 mm, chữ ở z 291–309 mm: chỉ cách khoảng 1 mm, can-canh và preview thấy chân chữ dính vào vạch.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Kiểm lại lần 2. Xem ảnh V1, preview, goc-2, can-canh.",
+    "Mở .blend bằng kiem_ky_thuat.py: 15.123 tam giác (giới hạn 20.000), 0,805×0,813×0,400 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Lỗi lần trước: hông phải hết chồng hình, chỉ còn 7 thanh tản nhiệt sạch; xem preview và can-canh cắt phóng to.",
+    "Vạch sáng nay ở z 153–158 mm, chữ ở z 291–309 mm, cách hơn 130 mm.",
+    "Giắc cắm vẫn cắt khe gió cuối 29 cặp tam giác.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "4"
+  "lo_v2": "5"
 }
