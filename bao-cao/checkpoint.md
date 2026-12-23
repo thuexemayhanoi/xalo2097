@@ -358,3 +358,6 @@
 
 - Đợt 6/7 · V1 · lô 100: SFX-187, SFX-188, SFX-189, SFX-190, SFX-192, SFX-193, SFX-194, SFX-195, SFX-206, SFX-211 đã QA 40; 623/698 Đạt, 18 lỗi, 75 chưa Đạt.
 - Kế tiếp: NHAC-012 và NHAC-033, chỉ sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 101: NHAC-012, NHAC-033 đã QA 40, bản nhạc tự tổng hợp không dùng bản thu; 625/698 Đạt, 18 lỗi, 73 chưa Đạt.
+- Kế tiếp: GIONG-009 và GIONG-010 đợt 6. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.

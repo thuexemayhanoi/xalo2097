@@ -5,6 +5,8 @@ import numpy as np
 root=Path(__file__).resolve().parents[2]
 hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
 params={
+ 12:(28.,'drone','A',59,.17,[45,52,57,55,62,60,57,52]),
+ 33:(24.,'folk_lament','G',64,.10,[55,62,59,64,62,57,59,55]),
  11:(25.,'drone','A',73,.13,[45,45,52,50,55,47,52,45]),
  40:(4.,'granular','F',56,.10,[65,62,60,57]),
  42:(26.0, 'folk_lament', 'D', 71, 0.21, [50, 57, 62, 55, 65, 62, 59, 57]),
@@ -160,6 +162,13 @@ def make(code,out):
   for i,m in enumerate(notes):add(.13+i*.68,m,1.08,.19 if i==0 else .106,'soft')
   tt=np.minimum(d-.0001,np.maximum(0,t+.009*np.sin(math.tau*t*2.3)))
   y=np.interp(tt,t,y)
+ if k in (12,33):
+  for i,nn in enumerate(notes):
+   at=1.12+i*(3.15 if k==12 else 2.49)
+   add(at,nn,3.81 if k==12 else 2.07,.123,'soft')
+   if i%2==1:add(at+.44,nn-12,3.1 if k==12 else 1.6,.092,'soft')
+   if k==12 and i in (3,6):add(at+.68,nn+9,2.41,.083,'soft')
+  if k==12:y*=(.80+.19*np.sin(t*2*math.pi/9.6)**2)
  y-=np.mean(y)
  fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
  y*=.660/max(.0001,np.max(np.abs(y)))

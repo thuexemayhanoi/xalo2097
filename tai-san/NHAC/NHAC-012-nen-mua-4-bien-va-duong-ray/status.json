@@ -1,0 +1,24 @@
+{
+  "ma": "NHAC-012",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Nhạc V1 tổng hợp 100% từ nốt và tín hiệu trong cong-cu/khuon/nhac_dot2.py cùng thuật toán hmusic.py nội bộ. Không lấy bản thu, nhạc YouTube hoặc tệp nhạc có sẵn.",
+  "giay_phep": "Mô-típ và phần tổng hợp mới thuộc dự án Xá Lộ 2097.",
+  "loi_con_lai": [
+    "Chưa hòa âm theo cảnh và chưa duyệt nghe trên video hoàn chỉnh."
+  ],
+  "qa": "Đã mở ảnh phổ và kiểm cấu trúc nhịp, WAV mono PCM24/48 kHz, độ dài, fade và âm đỉnh. Nền rộng biển và đường ray, năng lượng phồng xẹp theo nhịp sóng.. Chưa duyệt nghe trực tiếp.",
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "seed": 2901,
+    "bpm_cau_hinh": 59,
+    "dur": 28.0,
+    "loai": "drone",
+    "key": "A",
+    "nguon_noi_bo": null,
+    "dinh_dbfs": -3.609,
+    "bytes": 4032102,
+    "sha256": "de6e53d245078309694edf2d68329a76804109989f2b56c2edab4d616acbcc20"
+  }
+}
