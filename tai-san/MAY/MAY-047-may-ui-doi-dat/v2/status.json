@@ -1,8 +1,8 @@
 {
   "ma": "MAY-047",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 100669,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -67,5 +67,34 @@
   },
   "ram_dinh_mib": 997.7,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-047",
-  "ghi_chu": "Máy ủi Đội Đất lưỡi rộng 4,1 m. Khớp: tay đẩy nâng hạ lưỡi, móc xới, đèn xoay; xi lanh co duỗi theo."
+  "ghi_chu": "Máy ủi Đội Đất lưỡi rộng 4,1 m. Khớp: tay đẩy nâng hạ lưỡi, móc xới, đèn xoay; xi lanh co duỗi theo.",
+  "loi_con_lai": [
+    "can-canh.png hỏng bố cục: xe nhỏ hơn cả preview, dồn góc trên, hơn nửa ảnh trống. Sửa: ngắm lại vào lưỡi hoặc cabin.",
+    "Bánh và xích chưa có khớp lăn, nên cảnh xe chạy phải làm thêm.",
+    "Khi lưỡi nâng (khung 12 đến 24), tay đẩy tay_luoi_luoi_v2 và .002 cắt vào mép bậc của ban_quay ở (±1,6; -0,30 đến 0,06; 0,59 đến 0,88), sâu vài cm. Clip khó thấy. Sửa: thu mép bậc vào khoảng 7 cm.",
+    "ty_moc cắt vào thung_doi_trong khi móc xới chạy (48 cặp mặt).",
+    "Chữ ĐỘI ĐẤT trên lưỡi màu đen trên thép sẫm, khó đọc. Sửa: đổi sang vàng hoặc trắng mòn.",
+    "Đoạn ống xả trên ở (-0,28; -1,06; 2,05) hở 1,8 cm; hai đèn sau ở (±0,62; 1,2; 2,7) hở 2,4 cm; ghế, tay ghế, bàn đạp hở 1,5 đến 2,2 cm.",
+    "Tên object MAY-047_mui_ủi có dấu, trái quy tắc đặt tên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đúng yêu cầu: lưỡi ủi rộng khoảng 4,1 m có đất bám và mép mòn sáng, xích thép gỉ. Thu còn 160 px vẫn nhận ra xe ủi; ảnh đen trắng tách nền.",
+    "Đã xem 5 ảnh, 16 khung turn.mp4, đo khung 1 đến 36 và chụp một ảnh thử góc thấp lúc lưỡi nâng (khung 18): thân gắn liền gầm, tay đẩy và xi lanh theo kịp lưỡi.",
+    "Lưỡi nâng từ 0 đến 13 độ quanh trục truc_tay_day, móc xới 0 đến 11 độ. Mép lưỡi thấp nhất 0,012 m, đáy xích đứng yên ở 0,009 m. Tâm khớp đèn nóc đúng chỗ.",
+    "100.669 tam giác, cỡ 4,176 x 6,153 x 3,003 m, khớp hồ sơ. Có nguồn và giấy phép.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "43",
+  "cap_nhat": "2026-12-23"
 }

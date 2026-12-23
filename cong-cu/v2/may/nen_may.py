@@ -27,7 +27,8 @@ class May(DaoCu):
         return sorted((o for o in s.v1 if re.fullmatch(re.escape(f'{s.ma}_{goc}') + r'(\.\d+|_\d+)*', o.name)), key=lambda o: (len(o.name), o.name))
     def bb(s, o): lo, hi = s.dims([o]); return (lo + hi) / 2, lo, hi
     def gan(s, o, cha):
-        W = o.matrix_world.copy(); o.parent = cha; o.matrix_parent_inverse = s._M0(cha).inverted(); o.matrix_basis = W
+        the = lambda q: (the(q.parent) @ q.matrix_parent_inverse if q.parent else Matrix.Identity(4)) @ q.matrix_basis   # tính thẳng, không chờ Blender cập nhật
+        W = the(o); o.parent = cha; o.matrix_parent_inverse = s._M0(cha).inverted(); o.matrix_basis = W
     def _goc(s, e): return Vector(e['goc_khop'])
     def _M0(s, e): m = e.get('goc_M'); return Matrix([m[i * 4:i * 4 + 4] for i in range(4)]) if m else Matrix.Translation(s._goc(e))
     def tu_do(s, e, fn, cha=None):
@@ -82,7 +83,7 @@ class May(DaoCu):
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
         if fast == 'kiem':
             print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True); return
-        import van_bam; van_bam.bam(s.v1 + s.new)
+        import van_bam; s.tho_go(); van_bam.bam(s.v1 + s.new)
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
         san = bpy.data.objects.new(f'{s.ma}_v2_san_xoay', None); B.col.objects.link(san); san.location = (c.x, c.y, 0); az0 = goc[0][0]

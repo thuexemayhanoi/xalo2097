@@ -1,9 +1,9 @@
 {
   "ma": "MAY-008",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 117670,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 126268,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     26.568,
@@ -17,7 +17,7 @@
   ],
   "object_v1_giu_ten": 536,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 78,
+  "object_them": 80,
   "khop": [
     "MAY-008_khop_hang_L",
     "MAY-008_khop_goi_gap_L",
@@ -57,6 +57,7 @@
     "MAY-008_giap_cam.001",
     "MAY-008_khung_gam.001",
     "MAY-008_soc_vang.001",
+    "MAY-008_tam_va_vang_mon",
     "MAY-008_va_do",
     "MAY-008_va_kem",
     "MAY-008_va_ngoc"
@@ -66,43 +67,41 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 8,
   "giay_render": {
-    "preview.png": 42.39,
-    "goc-02.png": 34.68,
-    "goc-03.png": 17.2,
-    "goc-04.png": 19.26,
-    "can-canh.png": 30.46,
-    "turn.mp4": 256.0
+    "preview.png": 25.35,
+    "goc-02.png": 16.1,
+    "goc-03.png": 13.21,
+    "goc-04.png": 13.68,
+    "can-canh.png": 31.46,
+    "turn.mp4": 231.5
   },
-  "ram_dinh_mib": 1104.3,
+  "ram_dinh_mib": 1112.2,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-008",
   "ghi_chu": "Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng.",
   "loi_con_lai": [
-    "Mặt hai đèn pha ở cabin ngực bị vỡ (MAY-008_mat_den, chao_den, vien_den và bản .001; tâm khoảng x ±3,5, y -7,3, z 25,4 m), thấy ngay ở can-canh.png. Sửa: chạy cách vá của may001_den_pha.py cho sáu lưới này theo tỉ lệ 4,4354, rồi chụp lại ảnh và clip.",
-    "Bốn ô vàng ở hai góc dưới kính lái trông như giấy dán. Sửa: thu nhỏ, thêm mép sơn mòn hoặc bỏ.",
-    "Ảnh không có người hay xe bên cạnh nên cỡ 40 m khó thấy. Nên chụp thêm một ảnh có người 1,7 m đứng cạnh chân.",
-    "Hồ sơ lệch số đo: ghi 117.670 tam giác và sâu 17,669 m; đo được 108.992 (cộng 424 ẩn) và 18,176 m. Cần ghi lại."
+    "Hồ sơ vẫn lệch số đo: ghi 126.268 tam giác và sâu 17,669 m; đo được 117.590 (cộng 424 ẩn) và 18,176 m.",
+    "Bàn chân bước gai_chan.003 xuống dưới sàn khoảng 16 cm ở khung blend 13, 55, 61 và nhấc 16,5 cm ở khung 31, 37. Nhỏ so với robot 40 m, clip khó thấy; tránh quay sát chân lúc bước.",
+    "Khi giơ tay, tay_tren.001 cắt vào lốp vai lop.004 và ốp box.201, box.202 (28, 24, 29 cặp mặt ở khung 25). Cáp đùi cap_dui.001 cắt giuong_chau (47 cặp mặt ở khung 25). Clip không thấy rõ.",
+    "Ảnh vẫn không có người hay xe bên cạnh, chỉ có thang và lan can, nên cỡ 40 m chưa đọc ra ngay."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 16,
+    "vat_lieu_chi_tiet": 17,
     "phong_cach": 14,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Mở được, đo 108.992 tam giác hiện cộng 424 ẩn, cao 39,83 m, đáy z = -0,02 m. Có nguồn và giấy phép.",
-    "Đã xem 5 ảnh, 4 ảnh khớp và các khung rải đều của clip 9 giây.",
-    "Cabin 1998 ở giữa ngực, biển TRÂU SẮT đọc được, đèn vàng ấm, thang, lan can, cửa, mảng vá số 52 và 33.",
-    "Hai đèn pha là lưới cũ: chao_den 144, vien_den 118, mat_den 240 mặt, đúng số mặt của MAY-001 trước khi vá. Ảnh thử gần thấy mặt đèn mép răng cưa, lộ mảnh cam trong viền.",
-    "Đáy bàn chân đo 9 mốc trong 72 khung: chân trái đứng yên; chân bước từ -0,17 đến +0,17 m, nhỏ so với cỡ 40 m.",
-    "Khớp đều có giới hạn góc. Chưa dò va chạm giữa các tấm giáp ở mọi khung.",
-    "Đã thử thu nhỏ 160 px và đen trắng: vẫn nhận ra, chủ thể tách nền.",
+    "Lỗi chặn ở lô 40 đã hết: can-canh.png cho thấy hai đèn pha cabin tròn, mặt kính liền, vàng ấm.",
+    "Bốn ô vàng dưới kính lái nay là tai sắt nhỏ có bu lông, không còn như giấy dán.",
+    "Đã xem preview, can-canh và 16 khung turn.mp4. Thu còn 160 px vẫn nhận ra robot có cabin ở ngực; ảnh đen trắng tách nền.",
+    "Đo 117.590 tam giác hiện và 424 ẩn, cỡ 26,661 x 18,176 x 39,83 m, dưới mức 150.000. Đủ vật liệu, không thiếu ảnh, có nguồn và giấy phép.",
+    "Chân trụ đứng yên ở z -0,022 m. 21 khớp đều có giới hạn góc.",
     "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "40",
+  "lan_kiem": 2,
+  "lo_v2": "43",
   "cap_nhat": "2026-12-23"
 }
