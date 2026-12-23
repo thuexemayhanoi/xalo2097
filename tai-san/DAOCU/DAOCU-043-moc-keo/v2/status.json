@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-043",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 7880,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 10720,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.3595,
@@ -13,7 +13,7 @@
   "kich_thuoc_v2_m": [
     0.36,
     0.6103,
-    0.054
+    0.064
   ],
   "object_v1_giu_ten": 3,
   "object_v1_chua_thay_luoi": [],
@@ -21,6 +21,7 @@
   "vat_lieu": [
     "DAOCU-043_VL-001",
     "DAOCU-043_VL-002",
+    "DAOCU-043_VL-002.001",
     "DAOCU-043_VL-010",
     "DAOCU-043_son_do",
     "DAOCU-043_son_xam"
@@ -30,17 +31,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.65,
-    "goc-2.png": 5.08,
-    "can-canh.png": 24.31
+    "preview.png": 15.78,
+    "goc-2.png": 5.04,
+    "can-canh.png": 22.43
   },
-  "ram_dinh_mib": 781.8,
+  "ram_dinh_mib": 757.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vòng ma ní đỏ chìm xuyên vào bản mã, không có lỗ xỏ. Ảnh mẫu trông như vòng đặt hờ lên tấm thép, cận cảnh thấy vòng cắm vào mép thép. Đây là khớp chịu lực chính của món. Phải khoét lỗ ở đầu bản mã và dựng ma ní xỏ qua, hoặc cho chốt ma ní xuyên bản mã.",
-    "Hai gân trên bản mã ngắn, đặt rời, không nối vào chỗ chịu lực.",
-    "Lẫy an toàn ở miệng móc gấp khúc, mảnh như sợi dây."
+    "Móc, ma ní, chốt đều lơ lửng trên sàn 5 đến 9,5 mm, bóng đổ tách khỏi móc ở ảnh mẫu. Khi đặt nằm sàn phải hạ cho móc chạm đất.",
+    "Lẫy an toàn ở miệng móc còn mỏng như dải tôn, chưa thấy lò xo.",
+    "Một tư thế nằm, chưa có khớp xoay, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,21 +52,23 @@
   "ghi_chu": "Thêm móc rèn treo ở ma ní nên dài hơn V1; bản mã, ma ní, chốt giữ vị trí",
   "diem_thanh_phan": {
     "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 14,
-    "ky_thuat": 9,
+    "ky_thuat": 12,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 7.880 tam giác, 0,360×0,610×0,054 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đo ma ní và bản mã: bản mã z từ 0,019 đến 0,035; vòng ma ní z từ 0,015 đến 0,039, cùng cao độ, chồng nhau ở y từ -0,152 đến -0,038. Bản mã là tấm đặc, không có lỗ xỏ.",
-    "Thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 10.720 tam giác, 0,360×0,610×0,064 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ ma ní chìm vào bản mã: đã hết. Có tấm tai hàn dựng đứng với lỗ, ma ní xỏ qua lỗ; hai bên lỗ thấy rõ ở can-canh. Chỗ tì chỉ lún khoảng 1 mm.",
+    "Lỗi cũ hai gân rời: đã hết, hai gân nay chụm về tấm tai, có đường hàn. Lỗi cũ lẫy an toàn mảnh: sửa một phần, vẫn là dải mỏng.",
+    "Đo đáy: móc cách sàn 5,0 mm, ma ní 9,5 mm, chốt 8,1 mm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "9"
+  "lan_kiem": 2,
+  "lo_v2": "12"
 }

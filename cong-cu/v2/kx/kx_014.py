@@ -1,0 +1,72 @@
+"""KX-014, 015, 017…019: tuyết rơi, bão tuyết, bão cát, cát phun, mưa."""
+import math, random, bpy
+import numpy as np
+from nen import Luoi, R, Vector, Matrix
+from kx_001 import vl_suong
+from kx_004 import ngoai, lap_loe
+
+def san_tuyet(D, r=34, song=.10, seed=2):
+    """Nền tuyết có ụ gió thổi."""
+    g = random.Random(seed); P = [(g.uniform(-9, 9), g.uniform(-9, 9), g.uniform(1.2, 3.4), g.uniform(-1, 1)) for _ in range(26)]
+    h = lambda x, y: song * sum(a * math.exp(-((x - px) ** 2 + ((y - py) * .6) ** 2) / s ** 2) for px, py, s, a in P); D.xa(D.them('san_tuyet', Luoi().grid(90, 90, lambda u, v: (lambda x, y: Vector((x, y, h(x, y))))(math.copysign(abs(u * 2 - 1) ** 1.8, u - .5) * r, math.copysign(abs(v * 2 - 1) ** 1.8, v - .5) * r)), D.vl('036', .25, .3, 0, 1.0), goc=180)); return h
+
+def hat_roi(D, k, ten, n, hop, v, bk, vl, seed, dai=0.0, lac=.12, sang=(.5, 1), may=None, gan=1.5):
+    """Hạt rơi tuần hoàn trong hộp (lo, hi): v vận tốc chung, lac biên độ lắc lư, bk dải bán kính."""
+    g = np.random.default_rng(seed); lo, hi = np.array(hop[0], float), np.array(hop[1], float); S_ = hi - lo; X = g.random((n, 3)) * S_; ph = g.uniform(0, math.tau, (n, 2)); w = g.uniform(1.0, 2.6, (n, 2)); r = g.uniform(*bk, n); ts = g.uniform(.75, 1.25, n)[:, None]; A = g.uniform(.3, 1, (n, 1)) * lac; s0 = g.uniform(*sang, n); v = np.array(v, float)
+    return D.roi(k, ten, X, lo, S_, v, ts[:, 0], A[:, 0], w, ph, r, s0, dai, may or (0, 0, -99), gan if may is not None else 0, vl)
+
+def vl_tuyet(D, ten='bong_tuyet', col=(.86, .92, 1), em=.10):
+    m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = .7; b.inputs['Emission Color'].default_value = (*col, 1); b.inputs['Emission Strength'].default_value = em; b.inputs['Subsurface Weight'].default_value = 0; return m
+
+def phu_tuyet(D, o_, day=.05, ten='tuyet_dong'):
+    """Mảng tuyết đọng: danh sách (tâm, kích thước, xoay z)."""
+    L = Luoi(); g = random.Random(9)
+    for c, k, rz in o_:
+        nx, ny = max(6, int(k[0] / .09)), max(6, int(k[1] / .09)); M = Matrix.Rotation(R(rz), 3, 'Z'); p = [g.uniform(0, 6) for _ in range(6)]
+        def f(u, v): x, y = u * 2 - 1, v * 2 - 1; e = max(0, (1 - abs(x) ** 7) * (1 - abs(y) ** 7)) ** .4; return Vector(c) + M @ Vector((x * k[0] / 2 * (1 + .03 * math.sin(y * 5 + p[0])), y * k[1] / 2 * (1 + .04 * math.sin(x * 6 + p[1])), (day * (1 + .30 * math.sin(x * 4 + p[2]) * math.sin(y * 5 + p[3]) + .12 * math.sin(x * 13 + p[4])) + .012) * e - .012))
+        L.grid(nx, ny, f)
+    return D.them(ten, L, D.vl('036', .2, .2, 0, 1.0), goc=180)
+
+def k014(D):  # tuyết rơi ba mức: a vừa, b nhẹ, c dày
+    D.phong((.30, .35, .42), (.075, .095, .135), y=33, cao=26); san_tuyet(D); g = random.Random(3); L = Luoi()
+    for i in range(40): a = math.tau * i / 40; q = 33 * g.uniform(.80, .93); h = g.uniform(4, 13); L.box((q * math.cos(a), q * math.sin(a), h / 2), (g.uniform(1.8, 3.6), 2.4, h), 0, 1, (0, 0, math.degrees(a)))
+    D.xa(D.them('nha_xa', L, D.tron('nha_mo', (.20, .235, .285), .95, 0, .32))); D.dat('MAY-001', (1.7, 2.2, .02), 152); D.dat('DAOCU-082', (-2.6, 1.0, 0), 0); D.dat('DAOCU-088', (-1.2, -1.4, .0), 0); q = D.den('nang_mo', 'SUN', (-4, 5, 6), 1.0, (.72, .82, 1), 30, (0, 0, 0)); D.den('den_duong', 'POINT', (-2.1, .7, 4.6), 260, (1, .66, .34), .12); D.den('phu', 'AREA', (5, -6, 5), 170, (.62, .76, 1), 5, (0, 1, 1)); vl = vl_tuyet(D, em=.16)
+    for k, n, v, bk, sd in (('b', 2600, (.12, -.05, -.85), (.0062, .0140), 2), ('a', 8000, (.45, -.15, -1.05), (.0066, .0165), 1), ('c', 21000, (1.0, -.35, -1.35), (.0066, .0180), 3)): hat_roi(D, k, 'bong_tuyet', n, ((-7, -5.2, 0), (7, 7.5, 6.5)), v, bk, vl, sd, lac=.16)
+    for k, d in (('a', .010), ('b', .004), ('c', .034)): q = D.them(f'man_tuyet_{k}', Luoi().box((0, 4.4, 3.5), (26, 17, 7), 0, 1), vl_suong(D, f'mu_tuyet_{k}', d, (.80, .88, 1), .35, (.5, 0, -.3))); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, k)
+    return dict(goc=((-2.0, -6.4, 1.65), (.35, 1.4, 1.55), 30), phoi=.10, anh=(50, 50), spp=8, buoc_tich=5, vsteps=48, note='Ba mức: b nhẹ, a vừa, c dày')
+
+def k015(D):  # bão tuyết: tầm nhìn chừng 5 m, tuyết bay ngang; b gió giật mạnh hơn
+    D.phong((.40, .46, .54), (.24, .29, .36), y=26, cao=20); san_tuyet(D, 26, .16); D.dat('DAOCU-077', (.9, .5, 0), -14); D.dat('DAOCU-082', (3.0, 4.6, 0), 0); D.dat('MAY-001', (-2.6, 5.4, .02), 118); D.dat('DAOCU-079', (-1.5, -.2, 0), 25); D.den('troi', 'SUN', (-3, 4, 8), 1.1, (.76, .85, 1), 40, (0, 0, 0)); D.den('pha', 'SPOT', (-3.4, 2.4, 1.1), 900, (1, .74, .42), .12, (-1.2, -3.5, .9)); vl = vl_tuyet(D, em=.75)
+    for k, n, V, d in (('a', 16000, 9.0, .34), ('b', 26000, 14.0, .50)):
+        hat_roi(D, k, 'tuyet_ngang', n, ((-6, -4.4, 0), (6, 4.5, 4.6)), (V, -1.2, -1.1), (.0032, .0085), vl, 5 + ord(k), dai=.0075, lac=.45, may=(-.3, -4.6, 1.6), gan=1.7)
+        q = D.them(f'man_{k}', Luoi().box((0, 3.4, 2.6), (24, 15.4, 5.6), 0, 1), vl_suong(D, f'mu_{k}', d * .55, (.84, .90, 1), .55, (V * .8, 0, .2), tro=.26)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, k)
+    return dict(goc=((-.3, -4.6, 1.60), (.1, 1.0, 1.25), 28), phoi=.0, anh=(50, 50), spp=8, buoc_tich=4, vsteps=48, note='Màn tuyết che dần: vật ở 5 m còn thấy bóng, xa hơn mất hẳn')
+
+def k017(D):  # bão cát: bức tường cát cuộn tới rồi trùm qua máy quay; b đã ở trong bão, tầm nhìn 2 m
+    ngoai(D, '040', 60, .3, .4, ((.62, .46, .28), (.30, .27, .24)), (3.2, (1, .78, .50), (-7, -5, 4.2)), 0, 0, cao=1.5); D.dat('MAY-001', (3.4, 3.5, 0), 100); D.dat('DAOCU-079', (-2.4, -3.4, 0), 14); D.dat('DAOCU-083', (-3.6, 1.6, 0), 20)
+    vl = D.vl_khoi('tuong_cat', (.72, .52, .31), .95, hap=(.62, .42, .24), di=.25, hat=.42, mon=.34, troi=(0, -2.4, .8), tro=.52); D.khoi('a', vl, nang=((-7, -5, 4.2), 1.3)).scale.x = 1.45; q = D.them('man_cat_b', Luoi().box((0, 0, 3), (24, 15, 6.4), 0, 1), vl_suong(D, 'cat_mu', .55, (.80, .55, .30), .7, (5.0, -2.0, .3), tro=.10)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'b'); e = D.tron('hat_cat', (.70, .50, .28), .8, 0, .30)
+    hat_roi(D, 'a', 'hat_cat', 5000, ((-6, -9.4, 0), (6, -2, 2.4)), (2.4, -6.5, -.3), (.0014, .0034), e, 17, dai=.010, lac=.2, may=(-.6, -9.6, 1.65), gan=1.8); hat_roi(D, 'b', 'hat_cat', 16000, ((-5, -9.4, 0), (5, 0, 3.6)), (7.5, -3.4, -.4), (.0016, .0042), e, 18, dai=.0085, lac=.25, may=(-.6, -9.6, 1.65), gan=1.5)
+    return dict(goc=((-.6, -9.6, 1.65), (.4, 0, 4.4), 20), phoi=-.10, anh=(26, 50), spp=8, buoc_tich=2.5, vsteps=96, note='a tường cát cao chừng 14 m lăn tới, b đứng trong bão')
+
+def k018(D):  # cát phun từ bánh xe: vòi cát theo tốc độ
+    ngoai(D, '040', 34, .3, .4, ((.60, .50, .38), (.20, .25, .31)), (4.0, (1, .80, .54), (-6, 3.2, 3.6)), 0, 22); cam = D.vl('004', .6, .6, .4); den = D.vl('019', .6, .5, 0); thep = D.vl('002', .6, .5, .5); o = D.dat('DAOCU-027', (0, 0, 0)); e = bpy.data.objects.new('KX-018_truc_quay', None); D.cs.objects.link(e); e.location = (.16, 0, .43); o.parent = e; o.rotation_euler = (0, 0, R(90)); o.location = (0, 0, -.478); D.dong(e, 'rotation_euler', lambda f: -f / 24 * 9, 0, 2); [setattr(k, 'interpolation', 'LINEAR') for q in e.animation_data.action.fcurves for k in q.keyframe_points]
+    L = Luoi().lathe([(0, -.16), (.10, -.16), (.13, -.12), (.25, -.10), (.275, -.13), (.275, .13), (.12, .06), (.10, .16), (0, .16)], (.0, 0, .43), 'X', 40); [L.hexb((-.135, .095 * math.cos(R(a)), .43 + .095 * math.sin(R(a))), .016, .014, '-X') for a in range(0, 360, 45)]; D.them('mam', L, cam); L = Luoi().prism([(.64 * math.cos(R(a)), .64 * math.sin(R(a))) for a in range(28, 168, 8)] + [(.62 * math.cos(R(a)), .62 * math.sin(R(a))) for a in range(167, 27, -8)], .46, (0, 0, .47), (90, 0, 90), .002); D.them('chan_bun', L, den); L = Luoi().box((.42, -.9, .90), (.10, 4.2, .18), .008, 2); D.them('khung_xe', L, thep); L = Luoi().box((0, -1.0, 1.13), (1.1, 4.6, .06), .01, 2); [L.box((-.55, -1.0, 1.27 + i * .20), (.05, 4.6, .17), .008, 2) for i in range(4)]; [L.box((x, 1.27, 1.27 + i * .20), (.52, .05, .17), .008, 2) for i in range(4) for x in (-.27, .27)]; D.them('thung_go', L, D.vl('034', .6, .5, .4, 1.0, 2)); L = Luoi(); [L.box((-.59, y, 1.52), (.035, .06, .86), .006, 1) for y in (-2.8, -1.6, -.4, .8)]; D.them('nep_thung', L, thep)
+    L = Luoi().grid(44, 26, lambda u, v: (lambda x, y: Vector((x, y, .11 * math.exp(-((abs(x) - .24) / .10) ** 2) * (1 if y < 2.6 else math.exp(-(y - 2.6) ** 2)) * (1 / (1 + math.exp(-(y + .1) * 12))) - .045 * math.exp(-(x / .16) ** 2) / (1 + math.exp(-(y - .02) * 12)) + .012)))(-1.1 + 2.2 * u, -.7 + 4.4 * v)); D.them('vet_lun', L, D.vl('040', .3, .5, 0, .4, 3), goc=180)
+    hc = D.tron('hat_cat', (.62, .43, .235), .85); G0 = np.random.default_rng(18)
+    for k, n, V, goc0, sd in (('a', 9000, 4.2, 30, 1), ('b', 17000, 7.2, 42, 2)):
+        G = np.random.default_rng(sd); t0 = np.sort(G.uniform(-1.2, 5, n)); a = np.radians(G.normal(goc0, 9, n)); v = V * G.uniform(.45, 1.05, n) * (.8 + .2 * np.sin(t0 * 5)); P0 = np.stack([G.uniform(-.13, .13, n), G.uniform(.12, .30, n), G.uniform(.0, .10, n)], 1); W = np.stack([G.normal(0, .32, n), np.cos(a) * v, np.sin(a) * v], 1); r = G.gamma(4, .00075, n) + .0008; doi = (W[:, 2] + np.sqrt(W[:, 2] ** 2 + 2 * 9.81 * P0[:, 2])) / 9.81
+        def khung(f, t0=t0, P0=P0, W=W, r=r, doi=doi): t = (f - 1) / 24 - t0; I = (t >= 0) & (t < doi); t = t[I, None]; p = P0[I] + W[I] * t; p[:, 2] -= .5 * 9.81 * t[:, 0] ** 2; u = W[I].copy(); u[:, 2] -= 9.81 * t[:, 0]; return D.vet(p, u, r[I], .010, np.ones(len(p)))
+        D.hat(k, 'voi_cat', khung, hc)
+    vl = D.vl_khoi('bui_cat', (.74, .56, .35), 9, hap=(.66, .48, .28), di=.3, hat=3.6, mon=.42, troi=(0, 1.2, .2), tro=.62); [D.khoi(k, vl, nang=((-6, 3.2, 3.6), 7)) for k in 'ab']
+    return dict(goc=((-2.9, 2.2, .85), (.05, .95, .55), 30), phoi=.0, anh=(70, 90), spp=8, note='a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng')
+
+def k019(D):  # mưa: vệt rơi, tóe nước trên mặt đường, giọt chảy trên kính; a mưa vừa, b mưa lớn
+    ngoai(D, '027', 34, .75, .5, ((.17, .205, .255), (.045, .060, .085)), None, 11, 30); D.dat('DAOCU-082', (-2.4, 2.6, 0), 0); D.dat('DAOCU-093', (2.3, 3.2, 0), 60); D.dat('DAOCU-088', (.6, .4, 0), 0); D.den('den_duong', 'SPOT', (-1.9, 2.3, 4.7), 2600, (1, .68, .36), .10, (-1.0, .8, 0)); D.den('nguoc', 'AREA', (3.5, 8, 5), 700, (.50, .68, 1), 3, (0, 0, 1)); D.den('phu', 'AREA', (-5, -5, 4), 90, (.55, .70, 1), 3, (0, 1, .5))
+    m = bpy.data.materials.new('KX-019_nuoc_mua'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); g = N.new('ShaderNodeBsdfGlossy'); g.inputs['Roughness'].default_value = .18; t = N.new('ShaderNodeBsdfTransparent'); e = N.new('ShaderNodeEmission'); e.inputs[0].default_value = (.55, .68, .85, 1); e.inputs[1].default_value = .22; a = N.new('ShaderNodeAddShader'); K.new(g.outputs[0], a.inputs[0]); K.new(e.outputs[0], a.inputs[1]); x = N.new('ShaderNodeMixShader'); x.inputs[0].default_value = .42; K.new(t.outputs[0], x.inputs[1]); K.new(a.outputs[0], x.inputs[2]); K.new(x.outputs[0], o.inputs[0])
+    for k, n, V, dai, sd in (('a', 5200, 7.5, .036, 1), ('b', 12500, 9.0, .044, 2)):
+        gio = -1.0 if k == 'a' else -2.6; hat_roi(D, k, 'vet_mua', n, ((-6, -4.2, 0), (6, 6.5, 5.5)), (gio, -.3, -V), (.0010, .0021), m, sd, dai=dai, lac=0, may=(-.35, -4.6, 1.25), gan=1.3); G = np.random.default_rng(sd + 9); nt_ = 2600 if k == 'a' else 6000; T0 = np.sort(G.uniform(-.4, 5, nt_)); Q = np.stack([G.uniform(-4.5, 4.5, nt_), G.uniform(-3.9, 4.5, nt_)], 1); s_ = G.uniform(.6, 1.3, nt_); m_ = 6; an = G.uniform(0, math.tau, (nt_, m_)); vz = G.uniform(.7, 1.6, (nt_, m_)); vr = G.uniform(.25, .7, (nt_, m_))
+        def khung(f, T0=T0, Q=Q, s_=s_, an=an, vz=vz, vr=vr):  # vương miện nước: mỗi giọt chạm đất bắn 6 tia nhỏ
+            t = (f - 1) / 24 - T0; I = np.nonzero((t >= 0) & (t < .26))[0]; q = t[I, None]; z = vz[I] * q - .5 * 9.81 * q * q; p = np.stack([Q[I, 0, None] + np.cos(an[I]) * vr[I] * q, Q[I, 1, None] + np.sin(an[I]) * vr[I] * q, z + .004], 2).reshape(-1, 3); u = np.stack([np.cos(an[I]) * vr[I], np.sin(an[I]) * vr[I], vz[I] - 9.81 * q], 2).reshape(-1, 3); r = np.repeat(s_[I] * .0021, 6); H = p[:, 2] > 0; return D.vet(p[H], u[H], r[H], .012, np.ones(H.sum()))
+        D.hat(k, 'toe_nuoc', khung, m)
+    from kx_mau import giot_kinh; giot_kinh(D)
+    return dict(goc=((-.35, -4.6, 1.25), (.05, 1.0, 1.15), 28), phoi=.55, anh=(50, 50), spp=8, note='Có tấm kính gần ống kính để thấy giọt đọng và vệt chảy; tắt collection giọt kính khi chỉ cần mưa')

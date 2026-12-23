@@ -1,0 +1,76 @@
+{
+  "ma": "DAOCU-053",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 17222,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    1.0531,
+    0.322,
+    0.488
+  ],
+  "kich_thuoc_v2_m": [
+    1.056,
+    0.3509,
+    0.491
+  ],
+  "object_v1_giu_ten": 17,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 10,
+  "vat_lieu": [
+    "DAOCU-053_VL-002",
+    "DAOCU-053_VL-004",
+    "DAOCU-053_VL-008",
+    "DAOCU-053_VL-019",
+    "DAOCU-053_VL-019.001",
+    "DAOCU-053_nhua_xanh_cu",
+    "DAOCU-053_nhua_xanh_moi",
+    "DAOCU-053_tem_cu",
+    "DAOCU-053_tem_moi"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 19.89,
+    "goc-2.png": 4.83,
+    "can-canh.png": 30.61
+  },
+  "ram_dinh_mib": 780.4,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Chữ \"Ớ\" gãy góc, ba chữ ƯỚC sát nhau, thấy ở can-canh.",
+    "Thùng mới có vệt nâu trong rãnh gần vòi như gỉ sắt, không hợp với nhựa.",
+    "Vết móp và bẩn của thùng cũ nhẹ; khác thùng mới chủ yếu ở màu bạc và quai gỉ.",
+    "Vết xước thùng cũ là các cung mảnh khá đều."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Chấm lần đầu. Mở .blend: 17.222 tam giác, 1,056×0,351×0,491 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "So V1: giữ đúng dáng thùng tròn, nắp đen, tem, hai quai; lỗi chữ Ớ bết của V1 đã hết.",
+    "Đo thể tích thân 27,1 lít, khớp nhãn \"25 LÍT\". Dò che khuất chữ: 0% ở cả hai thùng. Quai và vòi đều cắm vào thân, không rời.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "12"
+}

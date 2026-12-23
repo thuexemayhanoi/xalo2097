@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-031",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 12546,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 13226,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.65,
@@ -31,18 +31,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 20.38,
-    "goc-2.png": 5.23,
-    "can-canh.png": 48.08
+    "preview.png": 36.54,
+    "goc-2.png": 11.07,
+    "can-canh.png": 51.62
   },
-  "ram_dinh_mib": 761.6,
+  "ram_dinh_mib": 748.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Hai gân dập che mất nửa chữ U và nửa chữ E: ảnh mẫu đọc ra \"DẦ J DIE SEL\". Lỗi này đã nêu ở lần trước. Phải dời hoặc cắt ngắn hai gân giữa, hoặc đặt chữ nằm gọn giữa hai gân.",
-    "Đoạn vệt dầu trên nóc phản chiếu thành mảng trắng cạnh thẳng, trông như dải băng dính dán lên. Nên cho mép loang mềm và giảm bóng.",
-    "Mép phải vệt dầu bên trái có hàng chấm đứt quãng, thấy ở can-canh.",
-    "Đai thép còn gấp khúc từng đoạn ở góc khi quay gần."
+    "Vệt dầu bên trái còn các vạch sáng đứt quãng, thấy ở can-canh; lưới vệt dầu nổi khoảng 2 mm khỏi vỏ.",
+    "Nắp crôm có mảng trắng cháy cạnh gắt ở cả ba ảnh.",
+    "Chưa kèm giá treo vào khung xe, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,23 +50,24 @@
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
+    "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 12.546 tam giác, 0,650×0,289×0,472 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đối chiếu 5 lỗi cũ: vệt dầu chảy liền từ cổ rót (đã sửa); đường hàn nóc dừng ở vành (đã sửa); xích có tai móc (đã sửa); đai góc mịn hơn, cận cảnh còn thấy đoạn gãy (sửa một phần); gân cắt qua chữ (CHƯA sửa).",
-    "Đo chữ và gân: gân x từ -0,001 đến 0,011 đè nửa trái chữ U (x 0,002 đến 0,023); gân x từ 0,079 đến 0,091 đè nửa phải chữ E (x 0,074 đến 0,088). Gân nhô ra trước mặt chữ 2 mm.",
-    "Thu còn 160 px: nhận ra bình dầu, tách khỏi nền, nhưng vẫn thấy dòng chữ thiếu nét.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 13.226 tam giác, 0,650×0,289×0,472 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ gân che chữ: đã hết. Dò che khuất từ mặt trước: 0% diện tích chữ bị che; ảnh mẫu đọc rõ \"DẦU DIESEL 60 L\".",
+    "Lỗi cũ mảng dầu trắng trên nóc như băng dính: đã hết. Lỗi cũ đai gấp khúc ở góc: đã mịn, chỉ còn một vệt sáng gãy khi quay gần.",
+    "Lỗi cũ chấm đứt quãng ở vệt dầu bên trái: CHƯA hết, vẫn có các vạch sáng ngắn trong vệt, thấy ở can-canh.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "9"
+  "lan_kiem": 3,
+  "lo_v2": "12"
 }

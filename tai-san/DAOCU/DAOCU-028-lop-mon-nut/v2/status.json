@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-028",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 19174,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 19740,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.0813,
@@ -12,67 +12,62 @@
   ],
   "kich_thuoc_v2_m": [
     0.9485,
-    0.3112,
+    0.3008,
     0.9477
   ],
   "object_v1_giu_ten": 63,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 27,
+  "object_them": 26,
   "vat_lieu": [
     "DAOCU-028_VL-001",
-    "DAOCU-028_VL-001.001",
+    "DAOCU-028_VL-002",
     "DAOCU-028_VL-018",
-    "DAOCU-028_VL-018.001",
-    "DAOCU-028_bo_vai",
-    "DAOCU-028_mep_nut"
+    "DAOCU-028_VL-018.001"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 20.18,
-    "goc-2.png": 4.38,
-    "can-canh.png": 31.83
+    "preview.png": 18.72,
+    "goc-2.png": 6.03,
+    "can-canh.png": 45.31
   },
-  "ram_dinh_mib": 760.2,
+  "ram_dinh_mib": 741.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vết nứt trông như lá khô hoặc que dán lên hông lốp, không phải khe hở: dải phẳng nổi khỏi mặt cong tới 12 đến 16 mm, nhiều dải bắt chéo đè nhau. Phải ép sát mặt lốp rồi cho lòng khe thấp hơn mặt cao su.",
-    "Mép nứt màu cam gỉ như sắt, cao su không gỉ. Chỉ nên để gỉ ở chỗ lộ sợi thép, còn lại mép xám nhạt.",
-    "Mảng rách vai là miếng be phẳng, viền lượn đều, sợi thép kẻ đều như răng lược; giống bìa các-tông dán lên.",
-    "Đinh găm trên gai thành đốm trắng cháy.",
-    "Chữ O trên hông thành hình thoi vì quá ít đoạn; 4 sợi thép ở vai và 2 mẩu chữ hở hơn 1 mm.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+    "Chữ hông \"SAO SỐ 9, TẢI NẶNG 1100-20\" lẫn vào vân nứt chân chim, không đọc được. Nên giảm nứt quanh vùng chữ hoặc bỏ chữ.",
+    "Ở can-canh vân nứt đều và to như bùn khô hoặc đá lát, mặt gai cũng nứt giống hệt hông. Chỉ nên quay từ trung cảnh trở ra.",
+    "19.740 tam giác, sát trần 20.000.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.0,
-    "da_khep": 4,
+    "da_khep": 3,
     "con_ho": []
   },
   "ghi_chu": "Bề rộng và đường kính lấy theo lốp MAY-001 (rộng 0,296 m) đúng yêu cầu khớp tỷ lệ Trâu Sắt; bản V1 rộng 0,435 m",
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 12,
-    "ky_thuat": 11,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
-    "Mở .blend bằng kiem_ky_thuat.py: 19.174, sát giới hạn tam giác (giới hạn 20.000), 0,949×0,311×0,948 (số của công cụ là 0,976×0,369×1,015 vì 23 object V1 còn đỉnh rời không có mặt) m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
-    "Lỗi cũ sai cỡ: đã hết. Thân lốp rộng 0,298 m, đường kính 0,948 m, khớp lốp MAY-001 (0,296 và 0,942 m).",
-    "Lỗi cũ chữ hông ngược: đã hết. Chiếu phẳng lưới chữ, cả hai mặt đọc xuôi SAO SỐ 9, TẢI NẶNG 1100-20.",
-    "Lỗi cũ vết nứt không thấy: nay đã thấy từ ảnh mẫu, nhưng là dải phẳng đặt nổi. Đo khoảng cách tới mặt lốp: giữa 3,8 mm, 10% xa nhất từ 7,6 đến 12,6 mm; các vết nứt lớn xa tới 16 mm.",
-    "Lỗi cũ lớp bố xanh rêu: đã đổi sang be kèm sợi thép.",
-    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 19.740 tam giác, 0,949×0,301×0,948 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Số khối bao của công cụ là 0,976×0,364×1,015 vì object V1 còn đỉnh rời không có mặt.",
+    "Lỗi cũ vết nứt như que dán: đã hết. Đo mép và lòng nứt: từ -0,8 đến +1,1 mm so với mặt lốp (lần trước nổi tới 16 mm).",
+    "Lỗi cũ mép nứt màu cam: đã hết, nay xám đen. Lỗi cũ mảng rách vai như bìa các-tông: đã bỏ mảng này. Lỗi cũ đinh cháy trắng: đã hết.",
+    "Lỗi cũ chữ hông gãy góc: không còn thấy, nhưng vì chữ chìm hẳn trong vân nứt, không đọc được ở cả ba ảnh dù lưới chữ vẫn nhô 2,9 mm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "8"
+  "lan_kiem": 3,
+  "lo_v2": "12"
 }

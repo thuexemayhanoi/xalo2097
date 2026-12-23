@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-046",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 11306,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 12419,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.1975,
@@ -11,19 +11,18 @@
     0.4123
   ],
   "kich_thuoc_v2_m": [
-    0.197,
+    0.1971,
     0.21,
-    0.4
+    0.4017
   ],
   "object_v1_giu_ten": 3,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 2,
+  "object_them": 4,
   "vat_lieu": [
     "DAOCU-046_VL-001",
     "DAOCU-046_VL-009",
     "DAOCU-046_VL-010",
-    "DAOCU-046_VL-018",
-    "DAOCU-046_VL-034",
+    "DAOCU-046_VL-017",
     "DAOCU-046_son_den"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -31,18 +30,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 10.96,
-    "goc-2.png": 7.04,
-    "can-canh.png": 22.21
+    "preview.png": 12.03,
+    "goc-2.png": 5.99,
+    "can-canh.png": 18.02
   },
-  "ram_dinh_mib": 751.7,
+  "ram_dinh_mib": 757.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Núm gỗ, phần người xem nhìn vào, trông như bị đẽo thành mảng phẳng: vân gỗ đổi hướng đột ngột theo cạnh thẳng, kèm một khe đen gấp khúc chạy từ đỉnh xuống cổ. Thấy ở preview và rất rõ ở can-canh. Nên dùng một khối vân liền cho cả núm và bỏ khe.",
-    "Đỉnh núm cắt phẳng, mép sắc; vân trên đỉnh bị kéo thành sọc.",
-    "Sơ đồ số quá nhỏ và mảnh, không đọc được chữ số nào kể cả ở can-canh.",
-    "Chụp cao su ở goc-2 nứt thành ô như gạch lát, không giống cao su. Nên giảm độ sâu nứt, giữ nếp gấp."
+    "Mặt men lóa trắng ở can-canh, các chữ số quanh sơ đồ không đọc được. Nên giảm bóng mặt men và tô số đậm hơn.",
+    "Viền núm bên phải còn gãy góc nhẹ khi quay gần.",
+    "Chưa có khớp gạt từng số, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,23 +49,24 @@
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
+    "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 12,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
     "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
-    "Mở .blend: 11.306 tam giác, 0,197×0,210×0,400 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Phóng to núm và chụp cao su từ ảnh gốc. Dựng 1 ảnh thử 480×270, 8 mẫu từ góc khác: núm vẫn hiện nếp gãy.",
-    "Đo núm: lưới tròn đều, 608 mặt đều làm mượt. Vậy nếp gãy đến từ vật liệu gỗ, không phải từ hình khối.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 12.419 tam giác, 0,197×0,210×0,402 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ núm gỗ như ghép mảng và khe đen: đã hết, vân gỗ liền, bóng đều ở cả preview và can-canh.",
+    "Lỗi cũ đỉnh núm cắt phẳng: đã thay bằng mặt men có viền đồng. Lỗi cũ chụp cao su nứt như gạch: đã hết, nay là các nếp gấp trơn.",
+    "Lỗi cũ sơ đồ số không đọc được: sửa một phần. Lưới sơ đồ nổi 0,4 mm, không bị che; ở goc-2 thấy sơ đồ, ở can-canh mặt men lóa trắng nên chỉ còn khung chữ H.",
     "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "11"
+  "lan_kiem": 2,
+  "lo_v2": "12"
 }

@@ -1,0 +1,76 @@
+{
+  "ma": "DAOCU-055",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 77,
+  "tam_giac": 19256,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.3352,
+    0.122,
+    0.1366
+  ],
+  "kich_thuoc_v2_m": [
+    0.3344,
+    0.1217,
+    0.124
+  ],
+  "object_v1_giu_ten": 15,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 10,
+  "vat_lieu": [
+    "DAOCU-055_VL-002",
+    "DAOCU-055_VL-008",
+    "DAOCU-055_mau_in_cu",
+    "DAOCU-055_mau_in_moi",
+    "DAOCU-055_nhan_cu.002",
+    "DAOCU-055_nhan_moi"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 22.61,
+    "goc-2.png": 5.14,
+    "can-canh.png": 31.41
+  },
+  "ram_dinh_mib": 784.1,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Hình tròn đỏ giữa nhãn bị giấy đâm xuyên hai bên, cộng hai hình bầu dục trắng thành như khuôn mặt hai mắt. Thấy ngay ở ảnh mẫu, cả hai hộp. Phải chia lưới đĩa theo mặt cong và vẽ lại hình món ăn.",
+    "Sọc đỏ trên hộp cũ chạy lơ lửng ra ngoài mép giấy rách, trên mặt tôn trần. Thấy ở goc-2.",
+    "Chữ quá ít đoạn: số 0 trong \"400 g\" thành hình thoi, chữ O thành bát giác; chữ \"9\" và \"BÒ HẦM\" xiên lên khỏi hàng.",
+    "Hộp to gấp khoảng 2,5 lần thể tích hộp 400 g thật. Đổi nhãn sang khoảng 1 kg hoặc thu nhỏ.",
+    "Mép nối nhãn hộp mới hở thành khe đen suốt chiều cao, thấy ở goc-2.",
+    "19.256 tam giác, sát trần 20.000."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 3,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Chấm lần đầu. Mở .blend: 19.256 tam giác, 0,334×0,122×0,133 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Phóng to nhãn ở can-canh: hai mảng giấy vàng lòi qua đĩa đỏ. Đo lưới: 16/36 mảnh ở vùng giữa đĩa nằm chìm dưới nhãn (hộp mới), 17/36 (hộp cũ).",
+    "Phóng to goc-2 hộp cũ: hai sọc đỏ không khớp mép giấy rách. Đo: 13 đỉnh sọc cách giấy hơn 1,5 mm, xa nhất 11,4 mm.",
+    "Đo cỡ: đường kính viền 0,120 m, cao 0,124 m, thân khoảng 1,1 lít ngoài. Hộp 400 g thường khoảng 0,073×0,110 m. Cỡ này có từ V1, nhãn \"400 g\" là V2 thêm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "12"
+}

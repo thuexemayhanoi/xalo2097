@@ -67,6 +67,6 @@ def k026(D):
     L = Luoi(); [L.raw([Vector((x, y, 0)) for x, y in ((a, c), (b, c), (b, d), (a, d))], [(0, 1, 2, 3)]) for a, b, c, d in ((-30, 30, 11, 32), (-30, -6.5, -12, 11), (6.5, 30, -12, 11), (-6.5, 6.5, -12, -5))]; D.xa(D.them('dat_xa', L, D.vl('027', .6, .4, 0, 1.0, 3)))
     L = Luoi(); rnd = random.Random(4)
     for i in range(18): x = -26 + i * 3.1; h = rnd.uniform(5, 13); L.box((x, 24 + rnd.uniform(-2, 2), h / 2), (rnd.uniform(2.2, 3.4), 3, h), 0, 1)
-    D.xa(D.them('nha_xa', L, D.tron('nha_mo', (.23, .215, .20), .95))); vl = D.vl_khoi('bui_dat', (.62, .50, .37), 5.2, hap=(.5, .4, .3), di=.3, hat=2.6, mon=.36, troi=(0, .1, .5)); [D.khoi(k, vl) for k in 'ab']
+    D.xa(D.them('nha_xa', L, D.tron('nha_mo', (.23, .215, .20), .95))); vl = D.vl_khoi('bui_dat', (.62, .50, .37), 5.2, hap=(.5, .4, .3), di=.3, hat=2.6, mon=.36, troi=(0, .1, .5), tro=.5); [D.khoi(k, vl, nang=((-5, 5.0, 2.2), 3)) for k in 'ab']
     D.den('nang', 'SUN', (0, 0, 8), 4.0, (1, .80, .56), 1.2, (-5, 5.0, 2.2)); D.den('phu', 'AREA', (5, -7, 6), 420, (.60, .75, 1), 5, (0, 2, 0))
     return dict(goc=((3.7, -5.6, 3.3), (-.15, 2.6, -.25), 30), phoi=.0, spp=9, spn=4, anh=(92, 100), note='a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động')

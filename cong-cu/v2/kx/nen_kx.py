@@ -7,10 +7,28 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 for q in (HERE, HERE.parent / 'canh', HERE.parent / 'may', HERE.parent / 'dc', HERE.parent / 'vl'):
     if str(q) not in sys.path: sys.path.insert(0, str(q))
+import hat_gn as hg
 sys.dont_write_bytecode = True
 import nen, bang_mau
 from nen import Luoi, DaoCu, R, ROOT
 from nen_canh import Canh
+
+def chieu_nang(D, dx, huong, day):
+    """Nắng tới từng ô khối: cộng dồn độ dày theo tia xiên từ trên xuống, để mặt khuất tối và mép nắng sáng mà không cần nảy khối."""
+    x, y, z = huong; lx, ly = x / z, y / z; m = math.sqrt(1 + lx * lx + ly * ly); nz = D.shape[2]; A = np.zeros_like(D); U = np.zeros_like(D); a = np.zeros(D.shape[:2], np.float32); u = a.copy()
+    def doi(M, s, ax):  # lấy mẫu ở vị trí dời s ô về phía mặt trời
+        i = math.floor(s); w = s - i; R0 = np.zeros_like(M); R1 = np.zeros_like(M)
+        for R_, k in ((R0, i), (R1, i + 1)):
+            c = [slice(None)] * 2; d = [slice(None)] * 2; n = M.shape[ax]
+            if abs(k) >= n: continue
+            c[ax] = slice(max(0, -k), min(n, n - k)); d[ax] = slice(max(0, k), min(n, n + k)); R_[tuple(c)] = M[tuple(d)]
+        return R0 * (1 - w) + R1 * w
+    for k in range(nz - 1, -1, -1):
+        if k < nz - 1: a = doi(doi(a + D[:, :, k + 1] * dx * day * m, lx, 0), ly, 1); u = u + D[:, :, k + 1] * dx * day
+        A[:, :, k] = a; U[:, :, k] = u
+    L = .80 * np.exp(-A) + .20 * np.exp(-.5 * U); K = D > .004
+    for ax in range(3): K = K | np.roll(K, 1, ax) | np.roll(K, -1, ax)
+    return np.where(K, np.maximum(L, .02), 0)
 
 class Kx(Canh):
     def __init__(s, ma, cache=None):
@@ -40,15 +58,17 @@ class Kx(Canh):
         s.ck.mkdir(parents=True, exist_ok=True); f = s.ck / f'mo-phong-{k}.npz'  # bản nén gọn, đổi lại thành VDB được bất cứ lúc nào
         if not f.exists(): subprocess.run([os.environ.get('PY3', 'python3'), str(HERE / 'mo_phong.py'), s.ma, k, str(f)], check=True, env={**{a: b for a, b in os.environ.items() if not a.startswith(('PYTHON', 'BLENDER'))}})
         return np.load(f)
-    def khoi(s, k, vl, ten='khoi', lap=False, xoay=0, tl=1.0, loc=(0, 0, 0), tu=None, toi=None):
+    def khoi(s, k, vl, ten='khoi', lap=False, xoay=0, tl=1.0, loc=(0, 0, 0), tu=None, toi=None, nang=None, sdf=False):
         """Đổi .npz thành dãy VDB (nửa độ chính xác) rồi gắn vào cảnh."""
         import pyopenvdb as vdb
         if toi: loc = Vector(toi) - Matrix.Rotation(R(xoay), 3, 'Z') @ Vector(tu) * tl  # điểm nguồn tu của mô phỏng đặt đúng vào toi của cảnh
         z = s.npz(k); D, H = z['d'], z['h']; dx = float(z['dx']); goc = z['goc']; p = s.ck / k; p.mkdir(parents=True, exist_ok=True); [q.unlink() for q in p.glob('*.vdb')]; T = vdb.createLinearTransform(voxelSize=dx); T.translate(tuple(float(g) + dx / 2 for g in goc))
         for f in range(len(D)):
-            G = []
-            for A, n in ((D, 'density'), (H, 'flame')):
-                if not A.size: continue
+            G = []; H_ = H
+            if nang: H_ = [None] * (f + 1); H_[f] = chieu_nang(D[f].astype(np.float32) / 63, dx * tl, *nang) * 63
+            for A, n in ((D, 'density'), (H_, 'flame')):
+                if not len(A): continue
+                if sdf and n == 'flame': continue
                 g = vdb.FloatGrid(); g.copyFromArray(A[f].astype(np.float32) / 63, tolerance=0.0); g.prune(); g.name = n; g.transform = T; g.saveFloatAsHalf = True; g.gridClass = vdb.GridClass.FOG_VOLUME; G.append(g)
             vdb.write(str(p / f'{f + 1:04d}.vdb'), grids=G)
         v = bpy.data.volumes.new(f'{s.ma}_{ten}_{k}'); v.filepath = str(p / '0001.vdb'); v.is_sequence = True; v.frame_start = 1; v.frame_duration = len(D); v.sequence_mode = 'REPEAT' if lap else 'EXTEND'; v.materials.append(vl); v.render.space = 'OBJECT'; v.render.step_size = 0; o = bpy.data.objects.new(v.name, v); s.vao(o, k); o.scale = (tl,) * 3; o.rotation_euler.z = R(xoay); o.location = loc; s.dem_[k] = s.dem_.get(k, 0) + sum(q.stat().st_size for q in p.glob('*.vdb')); return o
@@ -67,39 +87,46 @@ class Kx(Canh):
         for i in range(3):
             if troi[i]: d = mp.inputs['Location'].driver_add('default_value', i).driver; d.expression = f'{-troi[i] / 24:.5g} * frame'
         no = N.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = hat; no.inputs['Detail'].default_value = 2; no.inputs['Roughness'].default_value = .62; K.new(mp.outputs[0], no.inputs['Vector']); r = N.new('ShaderNodeMapRange'); r.inputs['From Min'].default_value = .30; r.inputs['From Max'].default_value = .70; K.new(no.outputs[0], r.inputs['Value']); d = mt('MAXIMUM', mt('SUBTRACT', mt('MULTIPLY', at.outputs['Fac'], 1 + mon * .6), mt('MULTIPLY', r.outputs[0], mon)), 0.0); q = mt('MULTIPLY', d, day); q.node.name = 'do_dac'; K.new(q, pv.inputs['Density'])
+        if tro and not lua: a2 = N.new('ShaderNodeAttribute'); a2.attribute_name = 'flame'; cr = N.new('ShaderNodeValToRGB'); e = cr.color_ramp.elements; e[0].color = (*[c * w for c, w in zip(col, (.22, .24, .30))], 1); e[1].color = (*[min(1, c * w) for c, w in zip(col, (1.25, 1.12, .95))], 1); K.new(a2.outputs['Fac'], cr.inputs[0]); K.new(cr.outputs[0], pv.inputs['Emission Color']); K.new(mt('MULTIPLY', q, tro), pv.inputs['Emission Strength'])  # sáng trời tán nhiều lần trong bụi dày, thay cho nảy khối tốn giờ
         if lua:
             a2 = N.new('ShaderNodeAttribute'); a2.attribute_name = 'flame'; h = mt('MAXIMUM', mt('SUBTRACT', mt('MULTIPLY', a2.outputs['Fac'], 1 + mon * .8), mt('MULTIPLY', r.outputs[0], mon)), 0.0); cr = N.new('ShaderNodeValToRGB'); e = cr.color_ramp.elements
             for i, (t, c) in enumerate(lua[1]):
                 q = e[i] if i < 2 else e.new(t); q.position = t; q.color = (*c, 1)
             K.new(h, cr.inputs[0]); K.new(cr.outputs[0], pv.inputs['Emission Color']); w = mt('MULTIPLY', mt('POWER', h, 1.35), lua[0]); w.node.name = 'do_sang'; K.new(w, pv.inputs['Emission Strength'])
         K.new(pv.outputs[0], out.inputs['Volume']); return m
-    # ---- hạt: lưới thay đổi từng khung, lưu Alembic
-    def hat(s, k, ten, khung, vl, mau=None):
-        """khung(f) → (đỉnh, mặt, sáng mỗi đỉnh 0..1); ghi một tệp .abc rồi nạp lại."""
-        me = bpy.data.meshes.new('tam_hat'); o = bpy.data.objects.new(f'{s.ma}_{ten}_{k}', me); s.sc.collection.objects.link(o); F_ = s.sc.frame_end; s.ck.mkdir(parents=True, exist_ok=True); p = s.ck / f'{ten}-{k}.abc'
-        def dung(sc, dg=None):
-            v, f, c = khung(sc.frame_current); me.clear_geometry(); v = np.asarray(v, np.float32).reshape(-1, 3); f = np.asarray(f, np.int32); me.vertices.add(len(v)); me.vertices.foreach_set('co', v.ravel()); n = f.shape[1]; me.loops.add(f.size); me.loops.foreach_set('vertex_index', f.ravel()); me.polygons.add(len(f)); me.polygons.foreach_set('loop_start', np.arange(0, f.size, n, dtype=np.int32)); a = me.color_attributes.new('sang', 'BYTE_COLOR', 'CORNER'); q = np.asarray(c, np.float32)[f.ravel()]; a.data.foreach_set('color', np.stack([q, q, q, np.ones_like(q)], 1).ravel()); me.update()
-        H = bpy.app.handlers.frame_change_pre; H.append(dung); s.sc.frame_set(1); [x.select_set(False) for x in bpy.context.view_layer.objects]; o.select_set(True); bpy.context.view_layer.objects.active = o
-        bpy.ops.wm.alembic_export(filepath=str(p), start=1, end=F_, selected=True, flatten=True, uvs=False, normals=False, vcolors=True, face_sets=False, export_hair=False, export_particles=False, as_background_job=False, evaluation_mode='VIEWPORT'); H.remove(dung); bpy.data.objects.remove(o); bpy.data.meshes.remove(me)
-        truoc = set(bpy.data.objects); bpy.ops.wm.alembic_import(filepath=str(p), as_background_job=False, set_frame_range=False); q = next(x for x in bpy.data.objects if x not in truoc and x.type == 'MESH')
-        for c in list(q.users_collection): c.objects.unlink(q)
-        q.name = f'{s.ma}_{ten}_{k}'; q.data.materials.clear(); q.data.materials.append(vl); s.vao(q, k); s.dem_[k] = s.dem_.get(k, 0) + p.stat().st_size; s.hat_.append(q); return q
+    # ---- hạt và mảnh: Geometry Nodes, dữ liệu nằm trong .blend
+    def soat(s, o, k, ten, dem=None, tam=None):
+        """Đọc lại lưới sau nút ở ba khung: số đỉnh hoặc trọng tâm phải khớp hàm gốc, để không bao giờ xuất hạt đứng yên."""
+        F_ = s.sc.frame_end; T = []
+        co = [i + 1 for i, n in enumerate(dem) if n] if dem is not None else list(range(1, F_ + 1))  # chỉ soát khung có hạt
+        for f in (co[0], co[len(co) // 3], co[len(co) * 2 // 3]):
+            s.sc.frame_set(f); e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data; w = np.zeros(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', w); w = w.reshape(-1, 3); T.append(w.mean(0) if len(w) else np.zeros(3)); l = f'{s.ma} {ten}-{k} khung {f}: {len(w)} đỉnh'
+            if dem is not None and len(w) != dem[f - 1] * 12: raise RuntimeError(l + f', cần {dem[f - 1] * 12}')
+            if tam is not None and np.abs(T[-1] - tam(f)).max() > .01: raise RuntimeError(l + f', trọng tâm {T[-1]} lệch {tam(f)}')
+        if max(np.abs(T[0] - T[1]).max(), np.abs(T[1] - T[2]).max()) < 1e-6: raise RuntimeError(f'{s.ma} {ten}-{k}: hạt đứng yên')
+    def hat(s, k, ten, khung, vl):
+        """khung(f) → Vet: vệt hạt, số lượng thay đổi từng khung."""
+        o, b, dem = hg.tao_vet(f'{s.ma}_{ten}_{k}', khung, s.sc.frame_end, vl); s.vao(o, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); s.soat(o, k, ten, dem=dem); return o
+    def roi(s, k, ten, X, lo, kich, v, ts, A, w, ph, r, sang, dai, may, gan, vl):
+        o, b = hg.tao_roi(f'{s.ma}_{ten}_{k}', X, lo, kich, v, ts, A, w, ph, r, sang, dai, may, gan, vl); s.vao(o, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); s.soat(o, k, ten); return o
+    def manh(s, k, ten, V, I, T, fn, vl):
+        """fn(f) → (tâm, quaternion, cỡ) của từng mảnh cứng."""
+        o, d, b = hg.tao_manh(f'{s.ma}_{ten}_{k}', V, I, T, fn, s.sc.frame_end, vl); s.vao(o, k); s.vao(d, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); I = np.asarray(I, int); V = np.asarray(V, float)
+        def tam(f):
+            P, q, c = fn(f); q = np.asarray(q)[I]; u = q[:, 1:]; v = V * np.broadcast_to(c, (len(P),))[I][:, None]; t = 2 * np.cross(u, v); return (v + q[:, :1] * t + np.cross(u, t) + np.asarray(P)[I]).mean(0)
+        s.soat(o, k, ten, tam=tam); return o
     def vl_sang(s, ten, moc, manh):
         """Hạt phát sáng: thuộc tính 'sang' chọn màu trên dải moc và độ chói."""
-        m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); a = N.new('ShaderNodeVertexColor'); a.layer_name = 'sang'; r = N.new('ShaderNodeValToRGB'); e = r.color_ramp.elements
+        m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); a = N.new('ShaderNodeAttribute'); a.attribute_name = 'sang'; r = N.new('ShaderNodeValToRGB'); e = r.color_ramp.elements
         for i, (t, c) in enumerate(moc): q = e[i] if i < 2 else e.new(t); q.position = t; q.color = (*c, 1)
         K.new(a.outputs[0], r.inputs[0]); w = N.new('ShaderNodeMath'); w.operation = 'MULTIPLY'; w.name = 'do_sang'; w.inputs[1].default_value = manh; K.new(a.outputs[0], w.inputs[0]); x = N.new('ShaderNodeEmission'); K.new(r.outputs[0], x.inputs[0]); K.new(w.outputs[0], x.inputs[1]); K.new(x.outputs[0], o.inputs[0]); m.cycles.emission_sampling = 'NONE'; return m
-    @staticmethod
-    def vet(P, V, w, dai, sang, canh=3):
-        """Hạt thành vệt mảnh: P đầu, V vận tốc, dai hệ số kéo đuôi; lăng trụ canh cạnh thuôn về đuôi."""
-        P, V = np.asarray(P, float), np.asarray(V, float); n = len(P)
-        if not n: P = np.array([[0, 0, -9.]]); V = np.array([[0, 0, 1.]]); sang = np.array([0.]); w = np.array([1e-5]); n = 1
-        w = np.broadcast_to(np.asarray(w, float), (n,)); sang = np.asarray(sang, float); L = np.linalg.norm(V, axis=1, keepdims=True) + 1e-9; d = V / L; a = np.cross(d, np.where(np.abs(d[:, 2:3]) < .9, [[0, 0, 1.]], [[1., 0, 0]])); a /= np.linalg.norm(a, axis=1, keepdims=True); b = np.cross(d, a); g = np.maximum(L * dai, w[:, None] * 1.2); vs = []
-        for q, r, z in ((0, .55, .35), (0, 1.0, 0), (-1, .12, -1)):
-            for i in range(canh): t = math.tau * i / canh; vs.append(P + d * (g * (z if z < 0 else z * 0) + w[:, None] * (z if z > 0 else 0)) + (a * math.cos(t) + b * math.sin(t)) * w[:, None] * r)
-        v = np.stack(vs, 1).reshape(-1, 3); m = 3 * canh; f = []
-        for j in range(2): f += [(j * canh + i, j * canh + (i + 1) % canh, (j + 1) * canh + (i + 1) % canh, (j + 1) * canh + i) for i in range(canh)]
-        f = (np.arange(n)[:, None, None] * m + np.array(f)[None]).reshape(-1, 4); c = np.stack([sang] * canh + [sang] * canh + [sang * .25] * canh, 1).reshape(-1); return v, f, np.clip(c, 0, 1)
+    vet = hg.Vet
+    def luoi_dong(s, k, ten, fn, T, vl, buoc=3, co=None, uv=None):
+        """fn(f) → (đỉnh, bọt): lưới hoặc đám điểm biến dạng theo mốc."""
+        o, d, b = hg.tao_luoi(f'{s.ma}_{ten}_{k}', fn, T, s.sc.frame_end, buoc, vl, co, uv); s.vao(o, k); s.vao(d, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); s.soat(o, k, ten); return o
+    def long(s, k, vl, loc=(0, 0, 0), tl=1.0):
+        """Nước: bộ nhớ đệm mức nước (.npz) → VDB → mặt lưới trong nút."""
+        kh = s.khoi(k, vl, ten='muc_nuoc', loc=loc, tl=tl, sdf=True); kh.hide_render = True; kh.driver_remove('hide_render'); me = bpy.data.meshes.new(f'{s.ma}_mat_nuoc_{k}'); o = bpy.data.objects.new(me.name, me); hg.gan(o, hg.nhom_long(), Khối__nước=kh, Vật__liệu=vl); s.vao(o, k); return o
     def phong(s, chan=(.10, .11, .125), dinh=(.02, .024, .032), y=6, cao=9, rong=40, manh=1.0, bang=None):
         """Phông trời tròn bán kính y quanh cảnh, tự phát sáng nhẹ, chuyển màu từ chân lên đỉnh."""
         L = Luoi().grid(40, 10, lambda u, v: Vector((math.cos(u * math.tau) * y, math.sin(u * math.tau) * y, -.4 + cao * v)), closeu=True); rong = y * 2; m = bpy.data.materials.new(f'{s.ma}_phong'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); e = N.new('ShaderNodeEmission'); g = N.new('ShaderNodeNewGeometry'); p = N.new('ShaderNodeSeparateXYZ'); K.new(g.outputs['Position'], p.inputs[0]); r = N.new('ShaderNodeMapRange'); r.inputs['From Max'].default_value = cao; K.new(p.outputs['Z'], r.inputs['Value']); n = N.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = 1.6 / rong * 6; n.inputs['Detail'].default_value = 6; K.new(g.outputs['Position'], n.inputs['Vector']); a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; a.inputs[1].default_value = .35; a.inputs[2].default_value = -.17; K.new(n.outputs[0], a.inputs[0]); b = N.new('ShaderNodeMath'); b.operation = 'ADD'; b.use_clamp = True; K.new(a.outputs[0], b.inputs[0]); K.new(r.outputs[0], b.inputs[1]); c = N.new('ShaderNodeValToRGB'); E_ = c.color_ramp.elements; M_ = bang or [(0, chan), (.75, dinh)]
@@ -151,9 +178,9 @@ class Kx(Canh):
     choi = None; san_khoet = False  # san_khoet: hiệu ứng chui xuống dưới sàn nên sàn phải khoét
     def xong(s, fast=False, goc=None, note=None, nguon='', phoi=0.0, spp=10, spn=4, anh=(48, 90), canh2=None, buoc_a=2, buoc_b=2, vsteps=192, nay=0, co=(480, 270), buoc_tich=2.5):
         """goc = (vị trí, điểm nhìn, tiêu cự); anh = hai khung làm ảnh tĩnh."""
-        out = s.d / 'v2'; out.mkdir(exist_ok=True); sc = s.sc; q = s.may(1, *goc); s.lop(spp, spn); cy = sc.cycles; sc.render.engine = 'CYCLES'; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .08; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 2; cy.transparent_max_bounces = 24; cy.volume_bounces = nay; cy.volume_max_steps = vsteps; cy.volume_step_rate = buoc_tich; cy.sample_clamp_indirect = 3; cy.caustics_reflective = cy.caustics_refractive = False; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = phoi; sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = True; sc.unit_settings.system = 'METRIC'; sc.camera = q; tm = []; tam = Path(tempfile.mkdtemp(prefix=s.ma)); s.fo.base_path = str(tam)
+        out = s.d / 'v2'; out.mkdir(exist_ok=True); sc = s.sc; q = s.may(1, *goc); mq = [q] + [s.may(i + 2, *g) for i, g in enumerate([canh2] if canh2 and len(canh2) == 3 and not isinstance(canh2[0][0], tuple) else canh2 or [])]; s.lop(spp, spn); cy = sc.cycles; sc.render.engine = 'CYCLES'; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .08; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 2; cy.transparent_max_bounces = 24; cy.volume_bounces = nay; cy.volume_max_steps = vsteps; cy.volume_step_rate = buoc_tich; cy.sample_clamp_indirect = 3; cy.caustics_reflective = cy.caustics_refractive = False; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = phoi; sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = True; sc.unit_settings.system = 'METRIC'; sc.camera = q; tm = []; tam = Path(tempfile.mkdtemp(prefix=s.ma)); s.fo.base_path = str(tam)
         def chup(f, ra, bt, w, h, n=None):
-            sc['bien_the'] = bt; sc.update_tag(); sc.frame_set(f); sc.render.resolution_x, sc.render.resolution_y = w, h; sc.view_layers['HieuUng'].samples = n or spp; sc.render.filepath = str(ra); t0 = time.monotonic(); bpy.ops.render.render(write_still=True); tm.append(round(time.monotonic() - t0, 2)); return tam / f'fx-{f:04d}.png'
+            sc['bien_the'] = bt; sc.camera = mq[min(bt, len(mq)) - 1]; sc.update_tag(); sc.frame_set(f); sc.render.resolution_x, sc.render.resolution_y = w, h; sc.view_layers['HieuUng'].samples = n or spp; sc.render.filepath = str(ra); t0 = time.monotonic(); bpy.ops.render.render(write_still=True); tm.append(round(time.monotonic() - t0, 2)); return tam / f'fx-{f:04d}.png'
         if fast == 'kiem': print('V2_KIEM', s.ma, 'lưới', s.tri(), 'cache KB', {k: round(v / 1024) for k, v in s.dem_.items()}, 'đạo cụ', len(s.dat_), 'thiếu', s.thieu, flush=True); shutil.rmtree(tam); return
         if fast == 'xem':
             X = Path(os.environ['XEM'])
@@ -167,7 +194,7 @@ class Kx(Canh):
             if k == 'a':
                 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', fr, '-i', str(al / '%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-crf', '24', '-b:v', '0', '-threads', '2', str(out / 'lop-alpha.webm')], check=True)
         chup(anh[0], out / 'preview.png', 1, 960, 540, spp * 2); shutil.move(tam / f'fx-{anh[0]:04d}.png', out / 'fx-alpha.png'); [chup(anh[1], out / f'bien-the-{k}.png', i + 2, 960, 540, spp * 2) for i, k in enumerate(s.bt[1:])]; s.fo.mute = True; sc.render.use_compositing = True
-        sc['bien_the'] = 1; sc.update_tag(); sc.frame_set(anh[0]); sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.filepath = '//khung-'; s.fo.base_path = '//lop-alpha/'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True); ram = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1); shutil.rmtree(tam)
+        sc['bien_the'] = 1; sc.camera = mq[0]; sc.update_tag(); sc.frame_set(anh[0]); sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.filepath = '//khung-'; s.fo.base_path = '//lop-alpha/'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True); ram = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1); shutil.rmtree(tam)
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac_boi_canh=s.tri(), lop=dict(Nen='bối cảnh nhận ánh sáng và bóng của hiệu ứng', HieuUng='chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA'), bien_the=dict(chon='Scene["bien_the"]: 1 là a, 2 là b'), bo_nho_dem={k: f'{round(v / 1048576, 2)} MB' for k, v in s.dem_.items()}, goc_dat=f'{s.ma}_goc (kéo để đặt hiệu ứng vào cảnh khác)', khung=f'1–{N} ở 24 khung/giây', tep=['preview.png', 'bien-the-b.png', 'fx-alpha.png', 'clip-a.mp4', 'clip-b.mp4', 'lop-alpha.webm', f'{s.ma}.blend'] + (['cache/'] if s.dem_ else []), object_v1='giữ nguyên tên trong file, ẩn khi render', dao_cu_con_o_v1=s.thieu, nguon=nguon or 'Tự mô phỏng và dựng bằng mã trong dự án', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy', seed=int(s.ma[-3:]), giay_moi_khung=round(sum(tm) / len(tm), 2), tong_giay_render=round(sum(tm)), ram_dinh_mib=ram, loi_con_lai=[], cap_nhat=time.strftime('%Y-%m-%d'))
         if note: j['ghi_chu'] = note
         (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n'); print('V2_KX', s.ma, 'giây/khung', j['giay_moi_khung'], 'tổng', j['tong_giay_render'], 'RAM', ram, j['bo_nho_dem'], flush=True)

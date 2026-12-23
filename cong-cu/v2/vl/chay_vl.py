@@ -25,7 +25,7 @@ def run(code, fast=False):
         for q in list(o.users_collection): q.objects.unlink(o)
         keep.objects.link(o)
     keep.hide_render = True; keep.hide_viewport = False
-    mod = importlib.import_module(c['nhom']); sh = nut.Shader(code, params(c)); grp = getattr(mod, 'v' + code[-3:])(sh)
+    mod = importlib.import_module(c['nhom']); sh = nut.Shader(code, params(c)); grp = getattr(mod, 'v' + code[-3:])(sh); sh.bu(); chet = [n for n, *_ in params(c) if not sh.p[n].links]
     nut.attach(clean, grp, c['sach']); nut.attach(dirty, grp, c['ban'])
     for m in (clean, dirty):
         m.use_fake_user = True
@@ -60,7 +60,7 @@ def run(code, fast=False):
     bpy.ops.wm.save_as_mainfile(filepath=str(out / (code + '.blend')), compress=True)
     j = dict(ma=code, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, seed=11, nguon='Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về', giay_phep='Thuộc chủ dự án',
              phien_ban_cong_cu='Blender ' + bpy.app.version_string + ' / Cycles CPU + OIDN', vat_lieu=[clean.name, dirty.name], tham_so={n: [lo, hi] for n, d_, lo, hi in params(c)}, gia_tri_sach=c['sach'], gia_tri_ban=c['ban'], dai_quet=c['quet'],
-             mat_rong_m=W, ti_le_bang=S, giay_render=times, tong_giay=round(time.monotonic() - t0, 2), thong_so_khong_tac_dung=['Do_gi'] if code[-3:] in KHONG_GI else [], ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), giu_nguyen='Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1', cap_nhat='2026-12-23', loi_con_lai=[])
+             mat_rong_m=W, ti_le_bang=S, giay_render=times, tong_giay=round(time.monotonic() - t0, 2), thong_so_khong_tac_dung=chet, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), giu_nguyen='Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1', cap_nhat='2026-12-23', loi_con_lai=[])
     if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
     print('V2_VL', code, times, j['ram_dinh_mib'], flush=True)
 

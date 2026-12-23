@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-038",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 14660,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 15088,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.348,
@@ -11,7 +11,7 @@
     0.348
   ],
   "kich_thuoc_v2_m": [
-    0.4166,
+    0.4256,
     0.3145,
     0.3515
   ],
@@ -31,17 +31,17 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 33.35,
-    "goc-2.png": 8.39,
-    "can-canh.png": 46.53
+    "preview.png": 23.47,
+    "goc-2.png": 4.8,
+    "can-canh.png": 29.39
   },
-  "ram_dinh_mib": 754.7,
+  "ram_dinh_mib": 757.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vỏ đèn mọc 12 mẩu nhọn như gai. Thấy ngay ở bên trái ảnh mẫu, ở goc-2 trông như quả có gai. Phải uốn gân tản nhiệt theo mặt vỏ, nhô đều vài mm, hoặc bỏ hẳn.",
-    "Giắc điện màu cam trơn như khối đồ chơi, chưa có chân cắm.",
-    "Ánh đèn trong chóa còn trắng gắt ở tâm, chưa ra vàng ấm rõ như đèn Trâu Sắt."
+    "Ở mép trái ảnh mẫu, đầu gân nhìn ngang như những mẩu ghim dập rời. Nên kéo gân tới sát vành.",
+    "Giắc có hai chân dẹt trông như phích cắm điện nhà, không giống giắc đèn xe.",
+    "Tâm chóa và mảng bên trái còn cháy gần trắng."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,22 +51,22 @@
   },
   "diem_thanh_phan": {
     "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 16,
-    "phong_cach": 11,
-    "ky_thuat": 11,
+    "phong_cach": 13,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
-    "Mở .blend: 14.660 tam giác, 0,417×0,315×0,351 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đo 12 gân vỏ sau: thanh thẳng y từ 0,012 đến 0,067, bán kính không đổi, trong khi vỏ thu nhỏ dần. Nửa trước chìm trong vỏ, nửa sau chìa ra ngoài.",
-    "So với MAY-001: viền đèn trên xe 0,367 m, món này 0,351 m, khớp tỷ lệ.",
-    "Thu còn 160 px: nhận ra đèn pha, nhưng vẫn thấy gai chìa ra bên trái.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 15.088 tam giác, 0,426×0,315×0,351 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ gân vỏ thành gai: đã hết. Phóng to goc-2: gân chạy dọc, ôm theo mặt vỏ, nhô đều vài mm.",
+    "Lỗi cũ giắc cam trơn: đã hết, nay đen và có hai chân cắm. Lỗi cũ ánh đèn trắng gắt: đỡ nhiều, chóa đã ra vàng ấm, tâm và mảng trái còn gần trắng.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "9"
+  "lan_kiem": 2,
+  "lo_v2": "12"
 }

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-051",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 18542,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 18306,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.752,
@@ -12,7 +12,7 @@
   ],
   "kich_thuoc_v2_m": [
     0.7555,
-    0.1237,
+    0.1177,
     0.3904
   ],
   "object_v1_giu_ten": 17,
@@ -32,43 +32,44 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 27.9,
-    "goc-2.png": 5.79,
-    "can-canh.png": 26.23
+    "preview.png": 18.75,
+    "goc-2.png": 4.05,
+    "can-canh.png": 21.75
   },
-  "ram_dinh_mib": 749.6,
+  "ram_dinh_mib": 757.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Can cũ: nửa dưới số 0 trong \"KHO 09\" bị vỏ che, đọc thành \"KHO ∩9\"; chữ \"DỄ\" mất nét. Thấy ngay ở preview. Phải ép chữ theo mặt móp.",
-    "Mặt sau cả hai can có một sợi thép cong hình chữ J dán vào vỏ, không rõ là gì, thấy ở goc-2. Nên thay bằng gân dập hoặc bỏ.",
-    "Thân can chứa khoảng 8 lít, to hơn nhãn \"5 L\" chừng 1,6 lần; đứng cạnh can 20 lít chỉ thấp hơn 6 cm. Lỗi có từ kích thước V1.",
-    "Can mới đã gỉ ở viền khung nhãn và khe hông, giảm tương phản mới và cũ."
+    "Thân can chiếm 9,6 lít bên ngoài, gần gấp đôi nhãn \"5 L\". Lỗi có từ kích thước V1. Không đặt sát can 20 lít.",
+    "Can mới vẫn tróc sơn và gỉ ở viền khung nhãn, khe hông; hai can chưa khác nhau nhiều khi nhìn từ trước.",
+    "Chữ số còn gãy góc nhẹ ở can-canh.",
+    "18.306 tam giác, gần trần 20.000."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 2,
+    "da_khep": 17,
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
+    "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 12,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
-    "Mở .blend: 18.542 tam giác, 0,755×0,135×0,390 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Phóng to từng can ở preview, goc-2, can-canh. Dò che khuất: chữ nhỏ trên can cũ chìm 5,1% vào vỏ.",
-    "Đo thân can: 0,236×0,118×0,322 m, khối bao 9 lít, ước chứa khoảng 8 lít sau khi trừ góc bo. Cả quai cao 0,39 m, can 20 lít cùng bộ cao 0,45 m.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+    "Mở .blend: 18.306 tam giác, 0,755×0,133×0,390 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ chữ can cũ bị vỏ che: đã hết. Dò che khuất: 0% ở cả bốn cụm chữ; ảnh mẫu đọc đủ \"5 L, KHO 09, DỄ CHÁY\".",
+    "Lỗi cũ sợi thép chữ J mặt sau: đã hết, thay bằng khung và gân chéo dập nổi, thấy ở goc-2.",
+    "Lỗi cũ cỡ to: CHƯA sửa. Thân 0,235×0,118×0,322 m, đo thể tích ngoài 9,6 lít. Lỗi cũ can mới có gỉ: CHƯA sửa.",
     "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "11"
+  "lan_kiem": 2,
+  "lo_v2": "12"
 }

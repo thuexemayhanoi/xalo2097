@@ -158,7 +158,19 @@ class Shader(G):
         u = s.mixf(fx, x, y); vv = s.mixf(fz, z, y)
         mv = s.node('ShaderNodeMix', data_type='VECTOR'); au, av, aw = s.sep(at.outputs['Vector']); s.aw = aw; s.w(mv.inputs[0], s.m('GREATER_THAN', aw, .5)); s.w(mv.inputs[4], s.cmb(u, vv, 0.0)); s.w(mv.inputs[5], s.cmb(au, av, 0.0))
         s.UV = s.va(s.vs(mv.outputs[1], k), s.cmb(s.mul(seed, 3.1), s.mul(seed, 1.7), 0.0))
+        s.UV0 = s.vs(mv.outputs[1], k); s.seed = seed; s.mat_sau = geo.outputs['Backfacing']
         s.b = s.node('ShaderNodeBsdfPrincipled')
+    def cam(s, i):
+        """Đầu vào i của BSDF chính: dây đang nối hoặc giá trị đang đặt."""
+        q = s.b.inputs[i]; v = q.default_value; return q.links[0].from_socket if q.links else (tuple(v)[:3] if hasattr(v, '__len__') else v)
+    def bu(s):
+        """Thông số bẩn, xước mà hàm vật liệu chưa dùng thì thêm lớp chung, để thanh chỉnh nào cũng có tác dụng."""
+        them = []
+        if not s.p['Do_ban'].links:
+            n = s.noise(s.P, 3.1, 8, .70); g = s.clamp(s.mul(s.add(s.mul(s.ao(.06), .7), s.mul(s.rng(n, .42, .68), .8)), s.p['Do_ban'])); s.w(s.b.inputs['Base Color'], s.mixc(s.mul(g, .8), s.cam('Base Color'), (.105, .083, .058))); s.w(s.b.inputs['Roughness'], s.mixf(g, s.cam('Roughness'), .86)); them.append('Do_ban')
+        if not s.p['Do_xuoc'].links:
+            x = s.scratch(s.UV, 1, 1.2, s.p['Do_xuoc']); c = s.cam('Base Color'); s.w(s.b.inputs['Base Color'], s.mixc(s.mul(x, .42), c, s.mixc(.55, c, (.62, .60, .56)))); s.w(s.b.inputs['Roughness'], s.clamp(s.add(s.cam('Roughness'), s.mul(x, .16)))); t = s.b.inputs['Normal']; n = s.bump(s.mul(x, -1), .0006, t.links[0].from_socket if t.links else None); s.w(t, n); them.append('Do_xuoc')
+        return them
 
     def out(s, color=None, rough=None, metal=None, normal=None, surface=None, **kw):
         b = s.b

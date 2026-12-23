@@ -1,0 +1,302 @@
+[
+ {
+  "ma": "DAOCU-028",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 19.740 tam giác, 0,949×0,301×0,948 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Số khối bao của công cụ là 0,976×0,364×1,015 vì object V1 còn đỉnh rời không có mặt.",
+   "Lỗi cũ vết nứt như que dán: đã hết. Đo mép và lòng nứt: từ -0,8 đến +1,1 mm so với mặt lốp (lần trước nổi tới 16 mm).",
+   "Lỗi cũ mép nứt màu cam: đã hết, nay xám đen. Lỗi cũ mảng rách vai như bìa các-tông: đã bỏ mảng này. Lỗi cũ đinh cháy trắng: đã hết.",
+   "Lỗi cũ chữ hông gãy góc: không còn thấy, nhưng vì chữ chìm hẳn trong vân nứt, không đọc được ở cả ba ảnh dù lưới chữ vẫn nhô 2,9 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chữ hông \"SAO SỐ 9, TẢI NẶNG 1100-20\" lẫn vào vân nứt chân chim, không đọc được. Nên giảm nứt quanh vùng chữ hoặc bỏ chữ.",
+   "Ở can-canh vân nứt đều và to như bùn khô hoặc đá lát, mặt gai cũng nứt giống hệt hông. Chỉ nên quay từ trung cảnh trở ra.",
+   "19.740 tam giác, sát trần 20.000.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Nhìn ra ngay lốp cũ mòn lệch, nứt chạy ngang hông thành khe thật. Lỗi chính lần trước đã sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-031",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 13.226 tam giác, 0,650×0,289×0,472 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ gân che chữ: đã hết. Dò che khuất từ mặt trước: 0% diện tích chữ bị che; ảnh mẫu đọc rõ \"DẦU DIESEL 60 L\".",
+   "Lỗi cũ mảng dầu trắng trên nóc như băng dính: đã hết. Lỗi cũ đai gấp khúc ở góc: đã mịn, chỉ còn một vệt sáng gãy khi quay gần.",
+   "Lỗi cũ chấm đứt quãng ở vệt dầu bên trái: CHƯA hết, vẫn có các vạch sáng ngắn trong vệt, thấy ở can-canh.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vệt dầu bên trái còn các vạch sáng đứt quãng, thấy ở can-canh; lưới vệt dầu nổi khoảng 2 mm khỏi vỏ.",
+   "Nắp crôm có mảng trắng cháy cạnh gắt ở cả ba ảnh.",
+   "Chưa kèm giá treo vào khung xe, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Chữ đã đọc trọn, sơn bong gỉ, đai và xích có chất thật. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-038",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 15.088 tam giác, 0,426×0,315×0,351 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ gân vỏ thành gai: đã hết. Phóng to goc-2: gân chạy dọc, ôm theo mặt vỏ, nhô đều vài mm.",
+   "Lỗi cũ giắc cam trơn: đã hết, nay đen và có hai chân cắm. Lỗi cũ ánh đèn trắng gắt: đỡ nhiều, chóa đã ra vàng ấm, tâm và mảng trái còn gần trắng.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Ở mép trái ảnh mẫu, đầu gân nhìn ngang như những mẩu ghim dập rời. Nên kéo gân tới sát vành.",
+   "Giắc có hai chân dẹt trông như phích cắm điện nhà, không giống giắc đèn xe.",
+   "Tâm chóa và mảng bên trái còn cháy gần trắng."
+  ],
+  "nhan_xet": "Mặt trước rất đẹp, vỏ sau nay đã đúng dáng đèn xe tải. Hợp cặp đèn vàng của Trâu Sắt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-043",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 10.720 tam giác, 0,360×0,610×0,064 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ ma ní chìm vào bản mã: đã hết. Có tấm tai hàn dựng đứng với lỗ, ma ní xỏ qua lỗ; hai bên lỗ thấy rõ ở can-canh. Chỗ tì chỉ lún khoảng 1 mm.",
+   "Lỗi cũ hai gân rời: đã hết, hai gân nay chụm về tấm tai, có đường hàn. Lỗi cũ lẫy an toàn mảnh: sửa một phần, vẫn là dải mỏng.",
+   "Đo đáy: móc cách sàn 5,0 mm, ma ní 9,5 mm, chốt 8,1 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Móc, ma ní, chốt đều lơ lửng trên sàn 5 đến 9,5 mm, bóng đổ tách khỏi móc ở ảnh mẫu. Khi đặt nằm sàn phải hạ cho móc chạm đất.",
+   "Lẫy an toàn ở miệng móc còn mỏng như dải tôn, chưa thấy lò xo.",
+   "Một tư thế nằm, chưa có khớp xoay, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Chuỗi bản mã, tai, ma ní, chốt, móc nay nối đúng và chịu lực hợp lý. Thép rèn và sơn đỏ xước ra chất.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-046",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 12.419 tam giác, 0,197×0,210×0,402 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ núm gỗ như ghép mảng và khe đen: đã hết, vân gỗ liền, bóng đều ở cả preview và can-canh.",
+   "Lỗi cũ đỉnh núm cắt phẳng: đã thay bằng mặt men có viền đồng. Lỗi cũ chụp cao su nứt như gạch: đã hết, nay là các nếp gấp trơn.",
+   "Lỗi cũ sơ đồ số không đọc được: sửa một phần. Lưới sơ đồ nổi 0,4 mm, không bị che; ở goc-2 thấy sơ đồ, ở can-canh mặt men lóa trắng nên chỉ còn khung chữ H.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mặt men lóa trắng ở can-canh, các chữ số quanh sơ đồ không đọc được. Nên giảm bóng mặt men và tô số đậm hơn.",
+   "Viền núm bên phải còn gãy góc nhẹ khi quay gần.",
+   "Chưa có khớp gạt từng số, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Núm gỗ, điểm nhìn chính, nay đẹp và liền khối. Dáng cần số nhận ra ngay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-050",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 11.411 tam giác, 0,462×0,276×0,290 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ mất nhãn: đã hết. Dò che khuất: 0% chữ bị che, \"LÕI 09\" hiện ở preview và can-canh.",
+   "Lỗi cũ hai lớp hình chồng nhau: đã hết, chỉ còn một lớp gồm dải sóng, thước, bảy cột.",
+   "Lỗi cũ cột cháy trắng: sửa một phần. Đo điểm ảnh ở can-canh: ô cột (220, 241, 255), đầu cột (254, 230, 207), vẫn gần trắng.",
+   "Nền màn trong vật liệu là xanh đậm; mảng xanh nhạt trong ảnh là bóng phản chiếu đèn thử, có mép gắt ở phải và dưới.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Ô cột còn gần trắng, sắc xanh và cam nhạt.",
+   "Chữ \"LÕI\" gãy góc, chữ I dính sát chữ Õ. Khoảng hở giữa các ô trong một cột không đều.",
+   "Màn phản chiếu mạnh, đèn thử làm nhạt gần hết mặt màn. Khi quay phải tránh đèn chiếu thẳng hoặc tăng độ nhám.",
+   "Lên V3 cần làm lại chữ mịn hơn."
+  ],
+  "nhan_xet": "Nhãn Lõi đã trở lại, màn gọn và đọc được, khung nhôm xước tốt. Vừa đủ cho trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-051",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Mở .blend: 18.306 tam giác, 0,755×0,133×0,390 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ chữ can cũ bị vỏ che: đã hết. Dò che khuất: 0% ở cả bốn cụm chữ; ảnh mẫu đọc đủ \"5 L, KHO 09, DỄ CHÁY\".",
+   "Lỗi cũ sợi thép chữ J mặt sau: đã hết, thay bằng khung và gân chéo dập nổi, thấy ở goc-2.",
+   "Lỗi cũ cỡ to: CHƯA sửa. Thân 0,235×0,118×0,322 m, đo thể tích ngoài 9,6 lít. Lỗi cũ can mới có gỉ: CHƯA sửa.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Thân can chiếm 9,6 lít bên ngoài, gần gấp đôi nhãn \"5 L\". Lỗi có từ kích thước V1. Không đặt sát can 20 lít.",
+   "Can mới vẫn tróc sơn và gỉ ở viền khung nhãn, khe hông; hai can chưa khác nhau nhiều khi nhìn từ trước.",
+   "Chữ số còn gãy góc nhẹ ở can-canh.",
+   "18.306 tam giác, gần trần 20.000."
+  ],
+  "nhan_xet": "Hai lỗi nặng nhìn thấy ngay đã hết, chữ rõ, mặt sau hợp lý. Còn sai cỡ so với nhãn.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-053",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Chấm lần đầu. Mở .blend: 17.222 tam giác, 1,056×0,351×0,491 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "So V1: giữ đúng dáng thùng tròn, nắp đen, tem, hai quai; lỗi chữ Ớ bết của V1 đã hết.",
+   "Đo thể tích thân 27,1 lít, khớp nhãn \"25 LÍT\". Dò che khuất chữ: 0% ở cả hai thùng. Quai và vòi đều cắm vào thân, không rời.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chữ \"Ớ\" gãy góc, ba chữ ƯỚC sát nhau, thấy ở can-canh.",
+   "Thùng mới có vệt nâu trong rãnh gần vòi như gỉ sắt, không hợp với nhựa.",
+   "Vết móp và bẩn của thùng cũ nhẹ; khác thùng mới chủ yếu ở màu bạc và quai gỉ.",
+   "Vết xước thùng cũ là các cung mảnh khá đều."
+  ],
+  "nhan_xet": "Nhận ra ngay thùng nước sinh tồn, nhựa và tem có chất thật, thể tích khớp nhãn. Đạt trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-054",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Chấm lần đầu. Mở .blend: 19.340 tam giác, 0,186×0,070×0,272 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Mở goc-2.png: ảnh đen gần như hoàn toàn, độ sáng trung bình 14,8/255, giá trị cao nhất 19. Các mã khác trong lô ở mức 107 đến 131.",
+   "Tìm nguyên nhân: camera 2 trong .blend nằm ngoài phông nền, phông chắn cách ống kính 7 cm. Hồ sơ không ghi lỗi này.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu từ phía sau, kéo camera vào trong phông: chai vẫn đúng, nhãn chai cũ hở một mảng, nhãn chai mới có khe dán.",
+   "Đo thể tích vỏ 0,64 lít, nước chai mới 0,59 lít, gần đúng cỡ 700 ml. Chữ trên nhãn không bị che.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "goc-2.png đen, không có ảnh mặt sau để duyệt. Phải kéo camera 2 vào trong phông (hoặc nới phông), dựng lại và mở xem trước khi giao.",
+   "Vết mốc trên nhãn chai cũ là mảng xám mép răng cưa cứng, như lá khô dán lên, đè đúng chữ \"LỌC\" và \"700 ml\".",
+   "Khía nắp chai mới có vệt nâu như gỉ.",
+   "Gân thân chai là các vạch đen mảnh thẳng, chưa thành rãnh nhựa.",
+   "Chân chai không có bóng tiếp xúc, chỉ có quầng sáng, nhìn hơi lơ lửng.",
+   "Chữ \"700 ml\" sát mép nhìn ở ảnh mẫu, khó đọc. 19.340 tam giác, sát trần 20.000."
+  ],
+  "nhan_xet": "Dáng chai, nhựa trong và nước khá tốt. Chưa đạt vì giao một ảnh đen, cộng vài lỗi vết mốc và nắp. Sửa nhanh được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-055",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; mở preview và can-canh ở cỡ gốc, phóng to chỗ nghi ngờ.",
+   "Chấm lần đầu. Mở .blend: 19.256 tam giác, 0,334×0,122×0,133 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Phóng to nhãn ở can-canh: hai mảng giấy vàng lòi qua đĩa đỏ. Đo lưới: 16/36 mảnh ở vùng giữa đĩa nằm chìm dưới nhãn (hộp mới), 17/36 (hộp cũ).",
+   "Phóng to goc-2 hộp cũ: hai sọc đỏ không khớp mép giấy rách. Đo: 13 đỉnh sọc cách giấy hơn 1,5 mm, xa nhất 11,4 mm.",
+   "Đo cỡ: đường kính viền 0,120 m, cao 0,124 m, thân khoảng 1,1 lít ngoài. Hộp 400 g thường khoảng 0,073×0,110 m. Cỡ này có từ V1, nhãn \"400 g\" là V2 thêm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hình tròn đỏ giữa nhãn bị giấy đâm xuyên hai bên, cộng hai hình bầu dục trắng thành như khuôn mặt hai mắt. Thấy ngay ở ảnh mẫu, cả hai hộp. Phải chia lưới đĩa theo mặt cong và vẽ lại hình món ăn.",
+   "Sọc đỏ trên hộp cũ chạy lơ lửng ra ngoài mép giấy rách, trên mặt tôn trần. Thấy ở goc-2.",
+   "Chữ quá ít đoạn: số 0 trong \"400 g\" thành hình thoi, chữ O thành bát giác; chữ \"9\" và \"BÒ HẦM\" xiên lên khỏi hàng.",
+   "Hộp to gấp khoảng 2,5 lần thể tích hộp 400 g thật. Đổi nhãn sang khoảng 1 kg hoặc thu nhỏ.",
+   "Mép nối nhãn hộp mới hở thành khe đen suốt chiều cao, thấy ở goc-2.",
+   "19.256 tam giác, sát trần 20.000."
+  ],
+  "nhan_xet": "Thép, gỉ viền và nắp giật rất tốt. Chưa đạt vì nhãn, phần người xem nhìn vào, bị lỗi lưới và chữ thô.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
