@@ -7,6 +7,11 @@ from mathutils.bvhtree import BVHTree
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'nguon-co-san/nguoi-va-giong'))
 import mpfblib as mpfb
 CFG={
+ 12:('Truong tram thu phi',1.,.60,.68,.55,'short01','male_worksuit01','middleage_asian_male',1.763,(.217,.183,.141)),
+ 13:('Truong lang',1.,.76,.53,.49,'short03','male_casualsuit03','old_asian_male',1.680,(.255,.179,.114)),
+ 17:('Con gai Robot So 0',0.,.32,.49,.57,'short04','female_casualsuit01','middleage_asian_female',1.671,(.201,.259,.251)),
+ 26:('Dan sa mac',0.,.55,.53,.57,'short04','male_worksuit01','middleage_asian_female',1.716,(.370,.273,.166)),
+ 28:('Nong dan',1.,.64,.62,.53,'short01','male_casualsuit03','middleage_asian_male',1.734,(.292,.215,.143)),
  5:('Thay Lam',1.,.90,.51,.51,'short03','male_casualsuit03','old_asian_male',1.661,(.28,.21,.143)),
  6:('Nguoi gac deo',1.,.64,.63,.55,'short01','male_worksuit01','middleage_asian_male',1.731,(.25,.30,.36)),
  18:('Thi truong',1.,.69,.67,.56,'short04','male_casualsuit03','middleage_asian_male',1.745,(.25,.22,.145)),
@@ -169,7 +174,7 @@ def one(code,out):
   torso=bone('spine02',True)
   for j in range(5):orb('nut_so_mi',(-.006,-.119,torso.z+.085-j*.064),(.010,.008,.011),seam,'spine02')
   box('tui_so_mi',(.108,-.122,torso.z+.078),(.092,.013,.106),clothmat,.016,'spine02')
- if k in (2,6,15,18,23,24,25,29):
+ if k in (2,6,12,15,18,23,24,25,26,29):
   # Separate fitted fabric sleeves, controlled by each existing arm bone.
   def sleeve(n,A,B,r0,r1,b):
    A=Vector(A);B=Vector(B);axis=(B-A).normalized();d=Vector((0,1,0));d=(d-axis*d.dot(axis)).normalized();e=axis.cross(d);pts=[]
@@ -300,6 +305,59 @@ def one(code,out):
     line('day_mat_na',[[(h.x+si*.066,yy-.011,zz),(h.x+si*.106,h.y-.04,zz+.018),(h.x+si*.099,h.y+.043,zz+.027)]],.009,black,'head')
     syn='L' if si>0 else 'R';w=(bone('wrist.'+syn)+bone('wrist.'+syn,True))*.5
     orb('goc_gang',(w.x,w.y,w.z),(.039,.034,.043),black,'hand.'+syn)
+ if k in (12,13,17,26,28):
+  chest=bone('spine02',True);waist=bone('spine01',True)
+  coat=next(o for o in rig.children_recursive if cloth in o.name.lower());dg=bpy.context.evaluated_depsgraph_get();ev=coat.evaluated_get(dg);me=ev.to_mesh()
+  tr=BVHTree.FromPolygons([ev.matrix_world@v.co for v in me.vertices],[f.vertices[:] for f in me.polygons]);ev.to_mesh_clear()
+  def near(x,z,off=-.010):
+   hit,*_=tr.ray_cast(Vector((x,-.80,z)),Vector((0,1,0)),1.55)
+   return (hit.y if hit is not None else -.129)+off
+  if k==12:
+   sign=mat('son_bien_cu',(.355,.211,.093),.65,.45,True)
+   for side in (-1,1):
+    x=side*.113;z=chest.z-.039
+    box('bien_giap_manh',(x,near(x,z,-.028),z),(.182,.036,.218),sign,.032,'spine02',rot=(.03,-.15*side,.043*side))
+    for j in range(4):
+     line('net_hinh_thoi',[[(x-.046,near(x,z,-.051),z+.047-j*.025),(x-.008,near(x,z,-.059),z+.069-j*.025),(x+.044,near(x,z,-.051),z+.052-j*.025)]],.009,sm,'spine02')
+   box('bang_hong_hu_cau',(0,near(0,waist.z-.156,-.026),waist.z-.156),(.171,.032,.093),metal,.016,'spine01')
+  elif k==13:
+   hat=mat('non_sau_cat',(.423,.301,.159),.82,0,True)
+   orb('chop_non_rong',(h.x,h.y+.015,top.z-.042),(.112,.136,.080),hat,'head')
+   orb('vanh_non_rong',(h.x,h.y-.010,top.z-.070),(.201,.229,.028),hat,'head')
+   for j in range(8):
+    z=chest.z+.04-j*.051;box('duong_khau_ao_kho',(.034,near(.034,z,-.009),z),(.026,.009,.010),sm,.003,'spine02')
+   w=bone('wrist.R',True)
+   line('gay_can_so',[[(w.x-.016,w.y-.016,w.z-.046),(w.x+.031,w.y-.030,w.z-.290),(w.x+.039,w.y-.047,w.z-.509)]],.015,metal,'wrist.R')
+   orb('dau_tay_cam',(w.x-.017,w.y-.015,w.z-.037),(.041,.039,.039),seam,'wrist.R')
+  elif k==17:
+   canvas=mat('vai_balo_cu',(.19,.237,.219),.82,0,True)
+   z=chest.z-.118
+   box('balo_cu',(0,.145,z),(.339,.155,.387),canvas,.063,'spine02')
+   box('nap_balo',(0,.220,z+.089),(.296,.028,.151),seam,.030,'spine02')
+   for si in (-1,1):
+    line('quai_balo',[[(si*.111,.115,z+.170),(si*.141,.016,z+.210),(si*.128,near(si*.128,z+.14),z+.139),(si*.128,near(si*.128,z-.123),z-.126)]],.015,canvas,'spine02')
+   w=bone('wrist.L',True)
+   paper=mat('giay_anh_tu_ve',(.528,.421,.237),.82)
+   box('anh_gia_dinh',(w.x,w.y-.057,w.z-.008),(.076,.012,.094),paper,.007,'wrist.L',rot=(-.16,.16,0))
+   for i in range(3):orb('dang_nguoi_trong_anh',(w.x-.022+i*.019,w.y-.066,w.z-.003+i*.002),(.009,.003,.024 if i<2 else .018),seam,'wrist.L')
+  elif k==26:
+   scarf=mat('khan_cat_day',(.361,.224,.130),.86,0,True)
+   z=chin.z+.056
+   for j in range(5):
+    line('khan_bui',[[(h.x+.099*cos(a*pi/17),h.y-.15*sin(a*pi/17),z+j*.015+.012*cos(a*pi/17)) for a in range(18)]],.014,scarf,'head')
+   for si in (-1,1):
+    x=eye.x+si*brow_span*.58;yy=eye.y-.049
+    box('gong_bui',(x,yy,eye.z+.008),(.073,.027,.048),black,.013,'head')
+    box('kinh_bui',(x,yy-.023,eye.z+.008),(.058,.012,.036),glass,.010,'head')
+   line('khoa_kinh_bui',[[(h.x-.106,h.y-.09,eye.z),(h.x-.104,h.y+.051,eye.z+.004),(h.x+.104,h.y+.051,eye.z+.004),(h.x+.106,h.y-.09,eye.z)]],.012,scarf,'head')
+  else:
+   coarse=mat('vai_hat_tho',(.290,.213,.116),.93,0,True)
+   for z in (chest.z+.018,waist.z-.119):
+    for si in (-1,1):
+     x=si*.082;y=near(x,z,-.017)
+     box('tui_vai_tho',(x,y,z),(.112,.017,.100),coarse,.022,'spine02')
+     line('chi_xuong_tui',[[(x-.046,y-.012,z-.029),(x+.046,y-.012,z-.029)]],.0034,sm,'spine02')
+   line('day_vai_tho',[[(x,near(x,waist.z-.149,-.021),waist.z-.149+.012*sin(j)) for j,x in enumerate([-.15+i*.025 for i in range(13)])]],.010,coarse,'spine01')
  if k in (8,14,15,16,23,24,29):
   chest=bone('spine02',True)
   coat=next(o for o in rig.children_recursive if cloth in o.name.lower())

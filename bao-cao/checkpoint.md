@@ -281,3 +281,6 @@
 - Bổ sung đợt 5/7 · V1 · lô 79: CANH-019 giữ Lỗi sau lần sửa; tổng 500/698 Đạt, 14 lỗi, 198 chưa Đạt.
   - CANH-019: Xa lộ và địa hình đều đọc được, nhưng xác tàu vẫn giống khối hộp, không đọc rõ mũi và xương tàu sau một lần sửa. Chưa giao bản dựng thử.
 - Kế tiếp xử lý NGUOI-012, 013, 017, 026, 028 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 80: NGUOI-012, NGUOI-013, NGUOI-017, NGUOI-026, NGUOI-028 QA 40; 505/698 Đạt, 14 lỗi, 193 chưa Đạt.
+- Kế tiếp nhóm DAOCU đợt 5: 054, 058, 067, 068. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.
