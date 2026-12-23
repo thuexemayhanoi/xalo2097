@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-060",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Thiết kế ngoài nguyên bản cho robot công nghiệp trong phim. Tay, chân và vật liệu tách lớp; không vũ khí hoặc chức năng thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Robot sửa chữa có tay hình xẻng và cửa máy giặt.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.45,
+    "ram_dinh_mib": 262.5,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.52,
+      0.88,
+      2.73
+    ],
+    "code": "MAY-060",
+    "tam_giac": 3136,
+    "day_m": 0.0,
+    "rong_m": 2.523,
+    "dai_m": 0.883,
+    "cao_m": 2.731
+  }
+}

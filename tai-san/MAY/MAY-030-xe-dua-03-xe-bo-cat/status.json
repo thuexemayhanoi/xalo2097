@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-030",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình ngoài nguyên bản, tách bánh, thân và đạo cụ; chỉ dùng để dàn cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Xe bọ cát thân thấp, ống khung và giảm xóc tạo hình.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.86,
+    "ram_dinh_mib": 253.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.59,
+      4.14,
+      2.14
+    ],
+    "code": "MAY-030",
+    "tam_giac": 4804,
+    "day_m": -0.0,
+    "rong_m": 2.594,
+    "dai_m": 4.145,
+    "cao_m": 2.139
+  }
+}

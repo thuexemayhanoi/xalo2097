@@ -260,3 +260,11 @@
 
 - Đợt 5/7 · V1 · lô 75: VL-016, VL-039, VL-040, VL-041, VL-042, QA 40. Tổng 480/698 Đạt; 11 lỗi; còn 218.
 - Kế tiếp: lô MAY-006, 026, 028, 029, 030, 031, 032, 058, 059, 060. Kiểm phụ thuộc MAY-006 dùng MAY-001. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 76: MAY-006, MAY-026, MAY-028, MAY-029, MAY-030, MAY-058, MAY-059, MAY-060 QA 40; 488/698 Đạt, 11 lỗi, 210 chưa Đạt.
+- Kế tiếp MAY-061, 062, 082, rồi sinh vật đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 5/7 · V1 · lô 76: MAY-031, MAY-032 giữ Lỗi sau lần sửa; tổng 488/698 Đạt, 13 lỗi, 210 chưa Đạt.
+  - MAY-031: Đủ ba bánh nhưng sau lần chỉnh mảnh tay nắm phía đuôi vẫn nổi tách thân trong hình 640×360. Không giao bản thử.
+  - MAY-032: Thân xe trắng đúng hướng, nhưng mui khí động vẫn thấy khe hở tách khỏi thân sau lần chỉnh. Không giao bản thử.
+- Kế tiếp xử lý MAY-061, 062, 082 đợt 5. Chưa viết kịch bản khi chưa đủ 698.

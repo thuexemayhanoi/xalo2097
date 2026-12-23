@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-029",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình ngoài nguyên bản, tách bánh, thân và đạo cụ; chỉ dùng để dàn cảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Đầu kéo đua, bánh sau lớn và hai ống xả dáng đứng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.18,
+    "ram_dinh_mib": 247.2,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.18,
+      6.26,
+      2.57
+    ],
+    "code": "MAY-029",
+    "tam_giac": 7672,
+    "day_m": -0.0,
+    "rong_m": 3.183,
+    "dai_m": 6.265,
+    "cao_m": 2.565
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-026",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình bay hư cấu chỉ dựng silhouette; không có điều khiển, động cơ hoạt động hoặc thiết bị. Một bộ dữ liệu lưới nhẹ cho cảnh nhân bầy.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Khối hiệu ứng bay Bạch Giáp, hạt sáng định danh và đúng giới hạn lưới.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.48,
+    "ram_dinh_mib": 238.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      1.88,
+      1.53,
+      0.55
+    ],
+    "code": "MAY-026",
+    "tam_giac": 788,
+    "day_m": 0.0,
+    "rong_m": 1.884,
+    "dai_m": 1.531,
+    "cao_m": 0.554
+  }
+}
