@@ -333,3 +333,6 @@
 
 - Đợt 6/7 · V1 · lô 93: CANH-044 QA 40; 574/698 Đạt, 17 lỗi, 124 chưa Đạt.
 - Kế tiếp NGUOI-009,010,019,020,027,030 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 94: NGUOI-009, NGUOI-010, NGUOI-019, NGUOI-020, NGUOI-027, NGUOI-030 QA 40; 580/698 Đạt, 17 lỗi, 118 chưa Đạt.
+- Kế tiếp nhóm DAOCU đợt 6: 102, 103, 104, 105, 106, 128, 129, 130, 131, 133. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.

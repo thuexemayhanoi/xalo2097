@@ -1,0 +1,23 @@
+{
+  "ma": "NGUOI-019",
+  "nhan_vat": "Tho lan gia",
+  "cap": "V1",
+  "seed": 2097019,
+  "chieu_cao_m": 1.761,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short03",
+    "male_worksuit01",
+    "old_asian_male",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-019_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}
