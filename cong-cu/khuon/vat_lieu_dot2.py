@@ -5,6 +5,9 @@ import bpy
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2]
 GROUP={
+ 44:((.196,.104,.050),(.048,.024,.012),.58,.0),
+ 45:((.023,.142,.193),(.004,.038,.079),.08,.0),
+ 47:((.155,.077,.032),(.062,.224,.041),.86,.0),
  16:((.32,.35,.36),(.49,.36,.22),.50,.76),
  39:((.48,.195,.095),(.182,.060,.030),.88,.0),
  40:((.58,.405,.184),(.375,.251,.107),.91,.0),
@@ -138,6 +141,30 @@ def shader(code,k,amount,paint):
    link(q.outputs[0],p.inputs['Base Color'])
    link(remap(macro,0,1,.68,.59) if k==41 else remap(crack,0,1,.88,.98),p.inputs['Roughness'])
    bump(op('SUBTRACT',fine,op('MULTIPLY',crack,1.36)),.65,.019 if k==41 else .035)
+ elif k in (44,45,47):
+  wet=remap(noise(uv,2.82,5.1),.27,.74)
+  grit=remap(noise(uv,161,4.2),.28,.77)
+  if k==44:
+   water=op('MULTIPLY',op('ADD',.28,dirt),remap(wet,.29,.72))
+   link(mix(op('ADD',op('MULTIPLY',grit,.24),op('MULTIPLY',water,.88)),a,b),p.inputs['Base Color'])
+   link(remap(water,.16,.74,.90,.15),p.inputs['Roughness'])
+   link(remap(water,.19,.72,.035,.82),p.inputs['Coat Weight'])
+   bump(op('ADD',op('MULTIPLY',grit,.53),op('MULTIPLY',wet,.35)),.57,.014)
+  elif k==45:
+   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(.54,2.15,.66)
+   wave=remap(noise(q.outputs[0],3.62,1.6),.22,.79)
+   edge=op('MULTIPLY',remap(wave,.66,.89),remap(wet,.36,.64))
+   link(mix(op('MAXIMUM',op('MULTIPLY',wet,.39),op('MULTIPLY',edge,.85)),a,(.411,.758,.728)),p.inputs['Base Color'])
+   p.inputs['Transmission Weight'].default_value=.93;p.inputs['IOR'].default_value=1.333
+   link(remap(wave,0,1,.04,.126),p.inputs['Roughness'])
+   bump(op('ADD',op('MULTIPLY',wave,.76),op('MULTIPLY',grit,.02)),.42,.014)
+  else:
+   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(4.9,.34,.46)
+   bark=remap(noise(q.outputs[0],7.1,3),.23,.75)
+   ca=remap(wet,.32,.60);co=op('MULTIPLY',op('ADD',.40,op('MULTIPLY',dirt,.56)),ca)
+   link(mix(op('MAXIMUM',op('MULTIPLY',bark,.26),co),a,b),p.inputs['Base Color'])
+   link(remap(co,0,1,.89,.68),p.inputs['Roughness'])
+   bump(op('ADD',op('MULTIPLY',bark,.74),op('MULTIPLY',grit,.30)),.82,.037)
  elif k==8:
   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(2,105,29)
   brush=noise(q.outputs[0],6,2)
@@ -297,6 +324,33 @@ def make(code,dest):
       u=j*(.048+.012*abs(math.sin(i))); v=theta+.14*math.sin(j*3+i);dx=u*math.cos(v);dy=u*math.sin(v)
       p.co=(x+dx,-.54+dy*math.cos(.26),.183+dy*math.sin(.26),1)
      ob=bpy.data.objects.new(cu.name,cu);s.collection.objects.link(ob);cu.materials.append(ink)
+  elif k in (44,45,47):
+   tr=box('mat_bun_bien_reu',(x,-.58,.061),(1.09,.67,.121),m,.016);tr['qa_material_surface_m']=50.
+   if k==45:
+    bpy.data.objects.remove(tr,do_unlink=True)
+    darker=mat(code,'nen_mat_nuoc',(.037,.135,.178),.71)
+    box('nen_day_nuoc',(x,-.58,.010),(1.06,.64,.018),darker,.013)
+    mesh=bpy.data.meshes.new(code+'_song_lon')
+    n=31;v=[];f=[]
+    for j in range(n):
+     yy=(j/(n-1)-.5)*.65
+     for h in range(n):
+      xx=(h/(n-1)-.5)*1.08
+      z=.073+.012*math.sin(yy*36+xx*8+math.sin(xx*19))+.005*math.cos(xx*21+yy*14)
+      v.append((x+xx,-.58+yy,z))
+    for j in range(n-1):
+     for h in range(n-1):
+      q=j*n+h;f.append((q,q+1,q+n+1,q+n))
+    mesh.from_pydata(v,[],f);mesh.materials.append(m);mesh.update()
+    surf=bpy.data.objects.new(mesh.name,mesh);s.collection.objects.link(surf)
+    for q in mesh.polygons:q.use_smooth=True
+    q=surf.modifiers.new('mat nuoc mong','SOLIDIFY');q.thickness=.033
+   if k==47:
+    for j in range(8):
+     o=box('mieng_vo',(x-.44+j*.124,-.59,.131+.013*math.sin(j)),(.076,.547,.032+.015*math.sin(1.+j)),m,.009)
+     o.rotation_euler.z=.11*math.sin(2.2*j)
+   if idx==1:
+    proxy=box('sample_50m',(0,75,.06),(50,50,.12),m,.003);proxy.hide_render=True
   elif k in (39,40,41,42):
    tr=box('mat_cat_muoi',(x,-.58,.060),(1.08,.68,.120),m,.011);tr['qa_material_surface_m']=50.
    if idx==1:
@@ -365,7 +419,7 @@ def make(code,dest):
  bg=world.node_tree.nodes['Background'];bg.inputs[0].default_value=(.32,.32,.32,1);bg.inputs[1].default_value=.55
  cam=bpy.data.objects.new(code+'_cam',bpy.data.cameras.new(code+'_lens'));s.collection.objects.link(cam);s.camera=cam
  cam.location=(.54,-4.8,3);aim(cam,(0,-.08,.27));cam.data.type='ORTHO';cam.data.ortho_scale=3.45
- s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(96 if k in (22,24,32,37,38) else 36);s.cycles.use_denoising=False
+ s.render.engine='CYCLES';s.cycles.device='CPU';s.cycles.samples=(96 if k in (22,24,32,37,38,45) else 36);s.cycles.use_denoising=False
  s.render.threads_mode='FIXED';s.render.threads=3
  s.render.resolution_x=640;s.render.resolution_y=360;s.render.resolution_percentage=100
  s.render.image_settings.file_format='PNG';s.render.filepath='//preview.png'

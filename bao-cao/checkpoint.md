@@ -306,3 +306,6 @@
 - Đợt 5/7 · V1 · lô 87: GIONG-012, GIONG-013, GIONG-017, GIONG-019 đã QA 40; chờ sửa không có, 542/698 Đạt, 14 lỗi, 156 chưa Đạt. Đợt 5: 67/70 Đạt.
 - Giọng: VieNeu-TTS 3.8.7, tokenizers 0.22.2, ONNX CPU offline. ASR chỉ hỗ trợ QA V1, không thay người nghe trước V2.
 - Tiếp tục đợt 6: VL-044, 045, 047. Theo mục 6, các lỗi đã sửa một lần vẫn chưa đạt được ghi riêng, quay lại sau vòng làm đủ mã. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 88: VL-044, VL-045, VL-047, QA 40. Tổng 545/698 Đạt; 14 lỗi; còn 153.
+- Kế tiếp: lô MAY-033, 034, 035, 036, 037, 038, 039, 040, 046, 047 đợt 6. Chưa viết kịch bản khi chưa đủ 698.

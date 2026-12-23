@@ -1,0 +1,21 @@
+{
+  "ma": "VL-045",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Shader thủ tục nguyên bản của dự án trong cong-cu/khuon/vat_lieu_dot2.py; không dùng texture ngoài.",
+  "giay_phep": "Nguyên bản của dự án.",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU",
+  "qa": "Mở và xem preview 640×360, kiểm quả cầu/tấm phẳng; mở lại Blender, hệ mét, chất liệu sạch/bẩn và nút điều chỉnh. Nước biển xanh, mặt sóng nhẹ có phản xạ và độ xuyên, tấm 50 m.",
+  "loi_con_lai": [
+    "Bản thô V1; chưa chấm vật liệu ở cảnh thật hoặc kiểm tile rộng/cận cảnh theo tiêu chuẩn V2/V3."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 31.23,
+    "ram_dinh_mib": 239.7,
+    "blender": "4.3.2",
+    "bytes_blend": 179140,
+    "bytes_preview": 394187
+  }
+}
