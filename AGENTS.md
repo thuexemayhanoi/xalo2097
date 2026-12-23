@@ -238,10 +238,11 @@ Mỗi phim một file `kich-ban/phim-XX.md`, viết theo cốt truyện và kế
 2. **12 đến 20 cảnh.** Mỗi cảnh ghi: nơi quay, giờ và thời tiết, mã món dùng, chuyện xảy ra, câu thoại chính, thời lượng dự kiến.
 3. **Đánh dấu:** cảnh mở màn 60 giây đầu, 3 cảnh hoành tráng, cú lật, cảnh làm ảnh bìa.
 4. **Mã món phải có trong Excel.** Thiếu món thì ghi vào mục "Món còn thiếu" cuối file, không tự thêm mã.
+5. **TTS không đọc tên MC.** Phần chữ đưa vào giọng đọc không có tên MC, tên người kể hoặc tên giọng, kể cả câu chào mở đầu và lời kết. Nhãn người nói như `MC:`, `Người kể:`, `Khải:` chỉ để chỉ dẫn, để ở cột hoặc dòng riêng và bỏ đi trước khi chạy TTS. Nhân vật gọi tên nhau trong lời thoại thì vẫn được.
 
 Trùng với hai phim trước ở vòng V1 thì ghi chú cuối file rồi làm tiếp, không dừng. Tới V2 mới sửa hẳn và hỏi chủ dự án.
 
-Đạt V1 khi đủ 4 mục trên và đúng cốt truyện: ghi 40 điểm, đổi cột **Kịch bản** của phim đó thành `Đạt`. Lời thoại đầy đủ cho 30 đến 60 phút để vòng V2.
+Đạt V1 khi đủ 5 mục trên và đúng cốt truyện: ghi 40 điểm, đổi cột **Kịch bản** của phim đó thành `Đạt`. Lời thoại đầy đủ cho 30 đến 60 phút để vòng V2.
 
 ## 7. Chạy hàng loạt
 

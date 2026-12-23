@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-122",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 68,
-  "tam_giac": 7574,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 954,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.39,
@@ -20,9 +20,8 @@
   "object_them": 4,
   "vat_lieu": [
     "DAOCU-122_VL-009",
-    "DAOCU-122_VL-021",
-    "DAOCU-122_VL-034",
     "DAOCU-122_bo_giay",
+    "DAOCU-122_go_danh_bong",
     "DAOCU-122_lung_nhung"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -30,49 +29,30 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 16.48,
-    "goc-2.png": 4.53,
-    "can-canh.png": 30.15
+    "preview.png": 19.16,
+    "goc-2.png": 5.56,
+    "can-canh.png": 13.85
   },
-  "ram_dinh_mib": 751.2,
+  "ram_dinh_mib": 740.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Cổ áo ba người thành những tam giác khổng lồ như cánh dơi, che hết vai và ngực. Thấy ngay ở preview. Nhân tọa độ cổ áo với s.",
-    "Mặt người như ma-nơ-canh, mắt mở trừng, miệng mím, hai bên tai có khối đen như tai nghe. Không ra ảnh gia đình ấm áp. Nên cho mỉm cười, đứng sát nhau, hoặc làm nhòe ảnh cũ.",
-    "Bo giấy và ảnh ngả xanh xám lạnh. Cột yêu cầu ghi \"cũ, ấm\": đổi sang nâu vàng.",
-    "Vân gỗ hai thanh đứng của khung gãy thành bậc răng cưa, như gạch xếp. Xoay vân theo chiều dọc từng thanh và giảm độ sâu.",
-    "Ảnh, kính và bo giấy lệch phải 5 mm, hở khe đen bên trái. Script đặt ở x = 0, bước tự khép kiem_roi.khep đã đẩy lệch. Thêm vào khong_khep.",
-    "Tay áo và bàn tay là ống trụ rời, khuỷu có khối tròn đen.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 6,
-    "con_ho": []
+    "da_khep": 2,
+    "con_ho": [
+      [
+        "DAOCU-122_kinh",
+        2.6
+      ],
+      [
+        "DAOCU-122_bong_dau",
+        2.6
+      ]
+    ]
   },
-  "ghi_chu": "Ảnh ba người vẽ bằng khối chiếu phẳng, không dùng ảnh hay mặt người thật; V1 để bóng trơn",
-  "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 11,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 10,
-    "ky_thuat": 10,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
-    "Mở .blend: 7.574 tam giác, 0,390×0,123×0,295 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Tra bao-cao/v2/lo-*.json và các bản nháp QA: không có phiếu chấm riêng nào cho DAOCU-122. Chỉ có một dòng ở CANH-001 trong lo-21 (khung ảnh ăn vào cột kính cabin, thò qua kính 5 cm).",
-    "Kiểm lỗi đó: khu_001.py vẫn đặt khung ở (0,855; -0,610) và CANH-001.blend chưa dựng lại, nên lỗi còn. Đây là lỗi xếp cảnh của CANH-001, không trừ điểm món này.",
-    "Đo ảnh, kính và bo giấy: tâm lệch +5 mm theo x, bên trái hở khe đen khoảng 10 mm, bên phải sát khung.",
-    "Đọc script: cổ áo trong nguoi() ghi kích thước mét (0,060; 0,035) mà không nhân tỷ lệ s (0,195 đến 0,235), nên to gấp 4 đến 5 lần.",
-    "Thu còn 160 px: nhận ra khung ảnh, nhưng người trong ảnh như có cánh. Đen trắng vẫn tách nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "23"
+  "ghi_chu": "Ảnh ba người chụp từ nhân vật 3D của dự án (NGUOI-001, 021, 022), không dùng ảnh hay mặt người thật; V1 để bóng trơn"
 }

@@ -428,3 +428,4 @@
 - V2 lô 28 (2026-12-23): Đạt MAY-022, MAY-076; Lỗi MAY-021, MAY-023; Chờ QA không. Đạt ≥85: 117 · Lỗi: 35 · Chờ QA: 0 · Còn lại: 546 · Tổng: 698. Kế tiếp: KX-005..026 dựng lại, DAOCU-061..094 dựng lại.
 - V2 lô 30 (2026-12-23): Đạt KX-026; Lỗi KX-011; Chờ QA không. Đạt ≥85: 118 · Lỗi: 34 · Chờ QA: 0 · Còn lại: 546 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 31 (2026-12-23): Đạt VL-026; Lỗi VL-055; Chờ QA không. Đạt ≥85: 119 · Lỗi: 33 · Chờ QA: 0 · Còn lại: 546 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 29 (2026-12-23): Đạt không; Lỗi NGUOI-001, NGUOI-021; Chờ QA không. Đạt ≥85: 119 · Lỗi: 33 · Chờ QA: 0 · Còn lại: 546 · Tổng: 698. Kế tiếp: ?.

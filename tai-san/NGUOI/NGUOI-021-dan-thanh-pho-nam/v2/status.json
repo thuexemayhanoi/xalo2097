@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
     63548,
@@ -56,11 +56,43 @@
     12759
   ],
   "loi_con_lai": [
-    "Mép cắt áo ghi lê của người thứ hai còn gợn khi nhìn gần",
-    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
+    "LỖI CHÍNH (mới thấy): người 3 (áo len xanh) tay phải bị đứt đôi khi ngồi xuống. Khuỷu chìm hẳn vào thân áo ở khung .blend 352 đến 364, thấy rõ trong di-ngoi.mp4 khoảng giây 3,1 đến 3,6: cánh tay cụt ở nách, cẳng tay mọc ra từ bụng áo. Ngồi yên thì hết. Đưa khuỷu ra ngoài thân.",
+    "Người 2: áo ghi lê đè lên khuỷu phải thành mảng xanh che tay áo từ khoảng giây 3,1 đến hết clip; tay áo trái đứt đôi ở khung 352 đến 364 nhưng khuất góc máy.",
+    "Người 1: cẳng tay trái chìm vào thân áo tới 61 mm ở khung 352 đến 358, ngồi yên vẫn 52 mm. Bàn tay trái lơ lửng trước bụng.",
+    "Áo ghi lê người 2: hai cầu vai vẫn vểnh, lộ mặt trong đen ở preview, can-mat, xoay-8-goc, clip và cả bản nhẹ (lỗi cũ, CÒN). Ép sát vai.",
+    "Áo thun người 1 vai và tay áo vẫn phồng như bơm hơi; áo người 1, 3 và quần gần như trơn, chỉ thêm vài vết ố mờ, nhìn xa vẫn như ma nơ canh (ĐỠ ít).",
+    "Tóc người 1: mép trán ĐỠ loang, nhưng nhìn xa đen đặc như mũ len và còn mảng đen góc cạnh trước tai trái, thấy ở khau-hinh. Tóc người 2 như nắp úp.",
+    "Bản nhẹ: tóc là khối trơn bóng như mũ nhựa; người 2 thành tóc xám nhạt trong khi bản đủ tóc gần đen, nên đổi qua lại sẽ lộ. Chỉnh màu và giảm bóng. Chỉ nên dùng ở hậu cảnh.",
+    "Mũ người 3 vẫn hơi trơn. Đốm sẫm ở đỉnh mũ không còn thấy ở can-mat (HẾT theo mắt nhìn, chưa đo).",
+    "Clip di-ngoi thực chỉ khoảng 12 hình/giây vì lặp hình (CÒN).",
+    "Hồ sơ ghi trang_phuc 3 nhưng spec vẫn chỉ có một bộ chính mỗi người (CÒN); chưa ghi lỗi khuỷu chìm vào áo.",
+    "Chưa kiểm được: khẩu hình người 2 và 3 vì ảnh và clip chỉ có người 1; khớp miệng với tiếng thật vì clip câm; bản nhẹ khi chạy liền; chạy lại script cùng seed; đứng cạnh Trâu Sắt; ánh sáng cảnh phim. Độ chìm khuỷu của người 2 và 3 chỉ xem bằng ảnh, chưa đo ra số."
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở cỡ gốc: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong. Tách 16 khung và 24 cận miệng ở clip biểu cảm; 16 khung toàn cảnh, 9 khung ngồi và 24 cận tay ở clip đi và ngồi.",
+    "Lỗi cũ bản nhẹ bị trọc: HẾT. Cả 3 bản nhẹ có lưới tóc 760 tam giác. Tự đếm trong .blend: 12.760, 12.760 và 12.759 tam giác, khớp hồ sơ. Ảnh ban-nhe-dam-dong đủ bàn chân. Ảnh thử lúc ngồi: tóc, áo, giày vẫn đủ và theo xương.",
+    "Lỗi cũ tay xuyên đùi khi ngồi: HẾT. Đo 18 khung: từ khung 340 đến 391 tay lún quần tối đa 0 mm (người 1), 1 mm (người 2), 6 mm (người 3). Không còn cú bật tay, ba người đã lệch nhịp nhau.",
+    "Khi đi, đo 5 khung: tay lún mép quần tối đa 33 mm (người 1, tay phải, khung 269), 23 mm (người 2), 32 mm (người 3, tay trái, khung 293).",
+    "Đế giày cả 3 người và cả 3 bản nhẹ nằm ở z = 0.",
+    "Kiểm kỹ thuật bằng công cụ của dự án: đạt. Hệ mét, không thiếu ảnh ngoài, không nút lỗi, không lưới hỏng, 26,0 MB.",
+    "Clip di-ngoi: 124 khung nhưng chỉ 71 hình khác nhau. Clip biểu cảm: 177 trên 240 hình khác nhau. Cả hai không có tiếng.",
+    "Phiếu phong cách: ảnh 160 px và đen trắng vẫn tách nền, phân biệt được 3 người. Câu chất liệu chưa đạt vì vải trơn. Câu đứng cạnh Trâu Sắt chưa kiểm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "29",
+  "cap_nhat": "2026-12-23"
 }

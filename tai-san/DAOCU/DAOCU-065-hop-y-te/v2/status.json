@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-065",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 15752,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 15790,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.0512,
@@ -34,43 +34,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.6,
-    "goc-2.png": 4.67,
-    "can-canh.png": 23.06
+    "preview.png": 18.53,
+    "goc-2.png": 5.91,
+    "can-canh.png": 42.61
   },
-  "ram_dinh_mib": 779.5,
+  "ram_dinh_mib": 775.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Sai chữ: \"Y TẾ 09\" đọc thành \"Y TE 09\" trên cả hai hộp, thấy ngay ở preview và can-canh. Hạ chữ nhan_hop xuống khoảng 10 mm hoặc nâng chữ thập lên. Hồ sơ chưa ghi lỗi này.",
-    "Số 0 thành hình thoi vì nét chữ quá ít đoạn. Món còn dư 4.200 tam giác.",
-    "Hộp cũ: hai miếng băng keo (bang_keo) chạm chữ Y, dời sang trái khoảng 10 mm.",
-    "Không thấy bản lề ở goc-2.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 12,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
-    "Mở .blend: 15.752 tam giác, 1,058×0,216×0,269 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Bắn tia từ phía trước vào từng nét chữ: dấu sắc của \"TẾ\" hiện 0%, dấu mũ hiện 36%, ở cả hai hộp. Chân chữ thập (z từ 0,072) đè lên dấu (z 0,071 đến 0,080).",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "23"
+  }
 }

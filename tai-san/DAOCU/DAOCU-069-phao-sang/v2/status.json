@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-069",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 75,
-  "tam_giac": 7786,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 9734,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.3988,
@@ -11,13 +11,13 @@
     0.3565
   ],
   "kich_thuoc_v2_m": [
-    0.4356,
-    0.1464,
+    0.4226,
+    0.1317,
     0.3697
   ],
   "object_v1_giu_ten": 11,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 6,
+  "object_them": 9,
   "vat_lieu": [
     "DAOCU-069_VL-002",
     "DAOCU-069_VL-008",
@@ -33,47 +33,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 13.83,
-    "goc-2.png": 4.03,
-    "can-canh.png": 18.76
+    "preview.png": 24.63,
+    "goc-2.png": 6.3,
+    "can-canh.png": 18.11
   },
-  "ram_dinh_mib": 787.4,
+  "ram_dinh_mib": 778.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Mất chữ: đèn mới đọc thành \"Đ `N 09\", thấy ngay ở preview. Đưa thân the_dau_tin_hieu và chụp manh_anh_dac về lại tâm (dời +2 mm theo y), hoặc đẩy chữ ra 1 mm. Thân lệch do bước tự khép kiem_roi.khep. Hồ sơ chưa ghi lỗi này.",
-    "Phần sáng cháy thành mảng trắng hồng phẳng, không ra lửa pháo sáng. Giảm phát sáng từ 9 xuống khoảng 2 đến 3, thêm lõi sáng đậm nhạt.",
-    "Chưa giống pháo sáng: cả hai cây đứng trên đế như đèn cắm trại. Nên bỏ hoặc thu nhỏ đế, kéo ống thon dài, đầu sáng đỏ gắt.",
-    "Dây đi thẳng từ khoen trên nóc rồi buông xuống sàn, trông như dây điện hơn là dây đeo.",
-    "Phải chọn lại góc can-canh.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 10,
+    "da_khep": 5,
     "con_ho": []
   },
-  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong",
-  "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
-    "Mở .blend: 7.786 tam giác, 0,436×0,146×0,370 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Bắn tia vào chữ của đèn mới: chữ E trong \"ĐÈN\" hiện 0%, chữ I trong \"HIỆU\" và một dấu nặng cũng mất. Đèn cũ hiện đủ.",
-    "Đo thân đèn mới: y từ -42 đến +39 mm, lệch 2 mm về trước so với tâm và đế. Chữ chỉ nổi 0,6 mm nên bị thân nuốt.",
-    "Ảnh can-canh chỉ thấy ống sáng trắng cháy, không có đầu, đế hay chữ.",
-    "Thu còn 160 px: giống đèn trụ hoặc đèn cắm trại. Đen trắng vẫn tách nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "23"
+  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong"
 }

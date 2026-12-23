@@ -43,7 +43,10 @@ def day_lung(s, da_, kl, vai_, z=None):
     def goc_(g): p = pt(g, z, .010); q = Vector((math.cos(g), math.sin(g), 0)); return p, Matrix((Vector((-q.y, q.x, 0)), q, Vector((0, 0, 1)))).transposed()
     p, M = goc_(-math.pi / 2); L.box(tuple(p), (.052, .006, .050), .003, 2, M, 1)
     for g, w, h in ((-2.45, .085, .115), (-.62, .070, .095), (-.18, .060, .13)): p, M = goc_(g); L.box(tuple(p + M @ Vector((0, .016, -h * .42))), (w, .030, h), .008, 3, M, 0); L.box(tuple(p + M @ Vector((0, .020, -.004))), (w * 1.04, .036, .034), .007, 3, M, 2)
-    p, M = goc_(-2.45); L.box(tuple(p + M @ Vector((.012, .016, .040))), (.016, .010, .085), .003, 2, M, 1); L.box(tuple(p + M @ Vector((-.018, .016, .028))), (.012, .012, .075), .004, 2, M, 2); p, M = goc_(-.18); L.box(tuple(p + M @ Vector((0, .018, .030))), (.022, .018, .10), .006, 3, M, 2); L.box(tuple(p + M @ Vector((0, .018, .085))), (.075, .022, .024), .004, 2, M, 1); o = luoi(s, 'day_lung_do_nghe', L, da_, kl, vai_); G.gan_xuong(s, o, 'root'); return o
+    p, M = goc_(-2.45); L.box(tuple(p + M @ Vector((.012, .016, .040))), (.016, .010, .085), .003, 2, M, 1); L.box(tuple(p + M @ Vector((-.018, .016, .028))), (.012, .012, .075), .004, 2, M, 2); p, M = goc_(-.18); L.box(tuple(p + M @ Vector((0, .018, -.012))), (.022, .018, .10), .006, 3, M, 2); L.box(tuple(p + M @ Vector((0, .018, .043))), (.075, .022, .024), .004, 2, M, 1); o = luoi(s, 'day_lung_do_nghe', L, da_, kl, vai_); o.parent = s.rig; gr = {k: o.vertex_groups.new(name=k) for k in ('root', 'upperleg01.L', 'upperleg01.R')}
+    for v in o.data.vertices:   # túi treo: phần dưới lưng quần đi theo đùi khi ngồi, không chìm vào chân
+        w = .72 * max(0., min(1., (z - .026 - v.co.z) / .055)); gr['root'].add([v.index], 1 - w, 'REPLACE'); w and gr['upperleg01.' + ('L' if v.co.x > 0 else 'R')].add([v.index], w, 'REPLACE')
+    q = o.modifiers.new('xuong', 'ARMATURE'); q.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0); return o
 def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3):
     """Khăn quàng dày quấn hai vòng, lộn xộn có nếp; che=True kéo lên tới mũi."""
     c = s.rig.data.bones['neck01']; zc = (c.head_local.z + c.tail_local.z) / 2; G_ = random.Random(seed); L = Luoi(); rows, cols = 26, 84; V = []; yc = c.head_local.y - .012; hi = .115 if che else .062

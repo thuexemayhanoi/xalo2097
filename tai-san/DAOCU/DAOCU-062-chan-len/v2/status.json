@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-062",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac": 19232,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 26672,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.2744,
@@ -11,13 +11,13 @@
     0.0875
   ],
   "kich_thuoc_v2_m": [
-    1.2719,
-    0.4576,
-    0.0924
+    1.2624,
+    0.4643,
+    0.0932
   ],
   "object_v1_giu_ten": 41,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 34,
+  "object_them": 36,
   "vat_lieu": [
     "DAOCU-062_VL-049",
     "DAOCU-062_VL-052_len_do_cu",
@@ -29,43 +29,20 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 10.43,
-    "goc-2.png": 3.1,
-    "can-canh.png": 13.06
+    "preview.png": 12.44,
+    "goc-2.png": 4.03,
+    "can-canh.png": 18.66
   },
-  "ram_dinh_mib": 778.5,
+  "ram_dinh_mib": 773.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Mũi viền màu kem ở hai mép trái, phải (DAOCU-062_nep_len đến .019) là sợi cứng gập góc, hở khỏi chăn 12 đến 23 mm. Nhìn như ghim dập hoặc dây thép, thấy ngay ở preview và can-canh. Phải chiếu điểm lên mặt lớp chăn và bo cong.",
-    "Ba lớp chăn là ba tấm rời mép nhọn, có khe đen ở mặt trước. Không thấy nếp gấp nối lớp nên giống ba tấm lót xếp chồng. Nên bo tròn mép gấp phía trước hoặc bên hông.",
-    "Mặt trên phẳng cứng, ít võng và ít nhàu, chưa ra độ mềm của len.",
-    "Bản cũ khác bản mới chủ yếu ở sọc kem và miếng vá.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
+    "26672 tam giác, vượt 20.000"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 25,
+    "da_khep": 8,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
-    "Mở .blend: 19.232 tam giác, 1,272×0,458×0,092 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đo 20 cụm mũi viền nep_len với mặt chăn gần nhất: chỗ xa nhất 12 đến 23 mm, trung bình 6 đến 10 mm. Chỉ khâu lơ lửng, không bám vải.",
-    "Thu còn 160 px: đọc ra tấm vải gấp, chưa chắc là chăn len. Đen trắng vẫn tách nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "23"
+  }
 }

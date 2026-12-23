@@ -52,7 +52,7 @@ def dung(tam):
     N = Nguoi('NGUOI-001').khai(tam); N.them_do('tongue', 'tongue01', 'Tongue'); N.co_mat(); G.da(N, tan=.10, dau=.72); G.mat_uot(N); G.toc_soi(N, 'short04', n=24000, ban_kinh=.00010, giu=.58, the_an=False); T.ha_rang(N); va_om_vai(N); bo_do(N)
     for sl in N.phu['shoes04'].material_slots: G.vai(sl.material, ban=.45, dau=.2, bac=.5, nhau=.3, nham=.6)
     for b in N.rig.pose.bones: b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = (1, 0, 0, 0)
-    CD.dang_dung(N); return CD.chan_phang(N)
+    N.ao_rong = lambda bat: mac(N, 2 if bat else 1); N.tay_day = .006; CD.dang_dung(N); return CD.chan_phang(N)
 
 def n001(tam):
     N = dung(tam); return N, dict(mac=lambda i: mac(N, i), bo=(('Mùa 1: yếm thợ vá, khăn gạch', 1), ('Mùa băng: áo khoác, khăn len, găng da', 2), ('Sa mạc: sơ mi bụi, kính bảo hộ', 3), ('Rêu biển: áo thun, dây lưng đồ nghề, găng', 4)), cao=1.74, note='Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig.',

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-066",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 11730,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 12332,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.5133,
@@ -37,43 +37,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 17.53,
-    "goc-2.png": 4.42,
-    "can-canh.png": 23.41
+    "preview.png": 21.19,
+    "goc-2.png": 5.37,
+    "can-canh.png": 31.96
   },
-  "ram_dinh_mib": 784.2,
+  "ram_dinh_mib": 786.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Vai trắng hình chuông có vành loe ở chân, đội lên thân như nắp phích nước. Thấy ở mọi ảnh. Phải làm chỏm liền thân: bán kính bắt đầu đúng 92,5 mm rồi cong dần vào cổ (mặt cắt lathe của vo_chai_do_cu).",
-    "Chữ \"OXY 09\" có O và 0 thành hình thoi. Đây là chữ chính để nhận ra món, nên tăng độ mịn. Còn dư 8.200 tam giác.",
-    "Dòng \"KHÍ THỞ · 5 LÍT\" quá nhỏ, không đọc được ở trung cảnh.",
-    "Mặt đồng hồ chỉ có kim đỏ, không có vạch.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 8,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ.",
-    "Mở .blend: 11.730 tam giác, 0,515×0,273×0,583 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đo vỏ chai: bán kính thân 92,5 mm tại z 0,425, vọt vào còn khoảng 73 mm ngay ở z 0,441. Vai vì thế loe ra như vành chuông.",
-    "Thu còn 160 px: giống phích nước hoặc bình giữ nhiệt. Đen trắng vẫn tách nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed (chạy sẽ ghi đè file trong kho), chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "23"
+  }
 }

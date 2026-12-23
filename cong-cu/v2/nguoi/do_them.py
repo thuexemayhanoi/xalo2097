@@ -97,6 +97,9 @@ def trong_so(s, o, ao=True, tay=True, sua=None, k=5):
         g = o.vertex_groups.new(name=b)
         for i, w in L: g.add([i], w, 'REPLACE')
     o.parent = s.rig; a = o.modifiers.new('xuong', 'ARMATURE'); a.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0); return o
+def theo_ao(s, o):
+    """Lớp áo ngoài (ghi lê) nhận đúng trọng số xương của lớp áo ngay dưới nó, nên không vểnh khi hạ tay."""
+    x = {b.name for b in s.rig.data.bones}; [o.vertex_groups.remove(g) for g in list(o.vertex_groups) if g.name in x]; [o.modifiers.remove(m) for m in list(o.modifiers) if m.type == 'ARMATURE']; h = o.hide_render, o.parent; o.hide_render = True; o.parent = None; trong_so(s, o, True, True); o.hide_render = h[0]; return o
 def vat(s, ten, V, F, mt, k=None, min_=0, day=0., tron=True):
     me = bpy.data.meshes.new(f'{s.ma}_{ten}'); me.from_pydata([tuple(v) for v in V], [], F); [me.materials.append(m) for m in (mt if isinstance(mt, (list, tuple)) else [mt])]; [setattr(p, 'use_smooth', tron) for p in me.polygons]
     if k is not None: me.polygons.foreach_set('material_index', k)
