@@ -1,23 +1,74 @@
 {
   "ma": "DAOCU-025",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "khung_den": "019",
-    "DAOCU-025_tin_hieu": "010",
-    "thep": "001"
-  },
-  "tam_giac": 1980,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
+  "tam_giac": 12229,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.68,
+    0.1365,
+    0.4545
   ],
-  "giay_render": 33.04,
-  "bo_nho_dinh_mib": 489.9,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.678,
+    0.1115,
+    0.5282
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 7,
+  "vat_lieu": [
+    "DAOCU-025_VL-001",
+    "DAOCU-025_VL-004",
+    "DAOCU-025_VL-005",
+    "DAOCU-025_VL-007",
+    "DAOCU-025_VL-009",
+    "DAOCU-025_VL-017",
+    "DAOCU-025_VL-022",
+    "DAOCU-025_son_xam"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 17.83,
+    "goc-2.png": 4.85,
+    "can-canh.png": 30.16
+  },
+  "ram_dinh_mib": 760.8,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vết vỡ kính là 5 nét trắng nhọn mọc từ mép dưới màn, trông như bụi cỏ hoặc gai băng. Thấy ngay ở ảnh mẫu, giữa màn hình. Phải làm vết nứt mảnh, rẽ nhánh từ một điểm va, hoặc bỏ.",
+    "Chữ \"XƯỞNG SỐ 9\" có chữ Ở bị đặc ruột thành chấm trắng, thấy ở ảnh mẫu. Phải sửa lưới chữ có móc (Ơ).",
+    "Chữ số cháy sáng thành hồng nhạt, mất màu cam của đèn. Nên giảm độ phát sáng.",
+    "Hai số 0 sau dấu hai chấm gần dính nhau, trong khi hai số đầu cách xa. Nên chia lại khoảng cách.",
+    "Màn có mảng mờ trắng loang, giống mốc hơn là bám dầu."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
+    "Mở .blend: 12.229 tam giác (giới hạn 20.000), 0,678×0,131×0,528 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền. Đọc được 07:00.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "7"
 }

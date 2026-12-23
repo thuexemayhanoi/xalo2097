@@ -1,0 +1,69 @@
+{
+  "ma": "DAOCU-029",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 73,
+  "tam_giac": 12600,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    1.145,
+    0.475,
+    1.1502
+  ],
+  "kich_thuoc_v2_m": [
+    1.1441,
+    0.4749,
+    1.1219
+  ],
+  "object_v1_giu_ten": 93,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 18,
+  "vat_lieu": [
+    "DAOCU-029_VL-002",
+    "DAOCU-029_VL-002.001",
+    "DAOCU-029_VL-002.002",
+    "DAOCU-029_VL-004",
+    "DAOCU-029_VL-017"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 15.11,
+    "goc-2.png": 3.9,
+    "can-canh.png": 35.9
+  },
+  "ram_dinh_mib": 742.5,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Không phải xích: hai vòng bên là thanh thép thẳng nối thành đa giác, có khoen rời kẹp quanh. Phải thay bằng mắt xích thật móc vào nhau.",
+    "Dây ngang là một vòng thuôn dài hết bề rộng lốp, cứng như thang. Phải là chuỗi mắt xích nhỏ, võng và ôm theo gai.",
+    "Vòng xích lơ lửng quanh lốp, thấy rõ khe nền ở mép phải ảnh mẫu.",
+    "Không khớp bánh Trâu Sắt: hở khoảng 7 cm mỗi phía. Phải lấy cỡ theo lốp MAY-001.",
+    "status.json ghi \"xích ôm sát bánh\", không đúng số đo. Cũng cần ghi rõ bánh chỉ để xem thử."
+  ],
+  "ghi_chu": "90 mắt xích giữ nguyên vị trí và hướng V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
+    "Mở .blend: xích có 12.600 tam giác, 1,144×0,475×1,122 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Bánh xe trong ảnh chỉ là vật xem thử (DAOCU-029_xemthu_lop, xemthu_mam), không thuộc món.",
+    "Dựng 1 ảnh nhỏ 480×270, 8 mẫu, ẩn bánh xem thử: món chỉ còn một lồng thép cứng hình trống.",
+    "Đo khe từ mắt xích tới lốp xem thử: 14 đến 23 mm. Lốp MAY-001 có bán kính 0,471 m, rộng 0,296 m; vòng xích bán kính khoảng 0,54 m, hai vòng cách nhau 0,43 m, nên hở khoảng 7 cm mỗi phía.",
+    "Thu còn 160 px: đọc ra bánh xe bọc khung, chưa đọc ra xích.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "7"
+}

@@ -1,21 +1,78 @@
 {
   "ma": "DAOCU-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "cao_su": "017",
-    "khung_den": "019"
-  },
-  "tam_giac": 5048,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 17352,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.953,
+    0.24,
+    0.9557
   ],
-  "giay_render": 17.29,
-  "bo_nho_dinh_mib": 489.9,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.9563,
+    0.253,
+    0.956
+  ],
+  "object_v1_giu_ten": 27,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "vat_lieu": [
+    "DAOCU-027_VL-001",
+    "DAOCU-027_VL-017",
+    "DAOCU-027_VL-017.001",
+    "DAOCU-027_VL-017.002",
+    "DAOCU-027_VL-019"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 12.47,
+    "goc-2.png": 5.08,
+    "can-canh.png": 31.47
+  },
+  "ram_dinh_mib": 764.3,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Chữ nổi trên hông mặt trước bị ngược như soi gương. Ở trung cảnh chìm trong màu đen nên khó thấy, ở cận cảnh thấy rõ. Phải sửa trước khi quay gần hoặc làm ảnh bìa.",
+    "Chữ nổi gãy cạnh: chữ O thành hình thoi.",
+    "Hông lốp có vân sọc mảnh song song như lớp in 3D, thấy ở cận cảnh gần vai lốp.",
+    "Yếm trong bịt lòng lốp nên nhìn như vòng cao su đặc.",
+    "Lỗi chữ ngược chưa ghi trong status.json."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.2,
+    "da_khep": 23,
+    "con_ho": [
+      [
+        "DAOCU-027_ria_cao_su",
+        1.52
+      ]
+    ]
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
+    "Mở .blend: 17.352 tam giác, 0,956×0,253×0,956 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "So với lốp MAY-001 V2 (đường kính 0,942 m, rộng 0,296 m): đường kính khớp, hẹp hơn khoảng 15%.",
+    "Lật gương ảnh cận mới đọc được \"SAO SỐ 9\". Đo lưới: chữ S nằm bên phải khi nhìn từ mặt trước, nên chữ mặt trước bị ngược; mặt sau đúng.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "7"
 }

@@ -1,0 +1,72 @@
+{
+  "ma": "DAOCU-032",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 18076,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    1.164,
+    0.212,
+    0.484
+  ],
+  "kich_thuoc_v2_m": [
+    1.167,
+    0.1976,
+    0.5061
+  ],
+  "object_v1_giu_ten": 33,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-032_VL-001",
+    "DAOCU-032_VL-007",
+    "DAOCU-032_VL-009",
+    "DAOCU-032_VL-010",
+    "DAOCU-032_VL-018",
+    "DAOCU-032_son_den"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 31.39,
+    "goc-2.png": 9.51,
+    "can-canh.png": 64.98
+  },
+  "ram_dinh_mib": 771.2,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Mặt sau là tấm phẳng, gỉ loang mờ như vải rằn, không có lá tản nhiệt. Thấy ở goc-2; tránh quay mặt sau cho tới khi thêm lá.",
+    "Hai ống nước đều ở phía trên, không có ống ra ở bình dưới.",
+    "Có 2 khe đen cắt ngang ở đầu khung trái, giống lỗi lưới ở cận cảnh.",
+    "Dòng \"CHỜ NGUỘI MỚI MỞ\" nhỏ, khó đọc trên điện thoại."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 2,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
+    "Mở .blend: 18.076 tam giác, 1,167×0,198×0,506 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Kích thước giữ theo V1, V1 lấy theo mặt trước MAY-001; cabin MAY-001 rộng 2,2 m nên két lọt được.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "7"
+}

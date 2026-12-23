@@ -1,22 +1,73 @@
 {
   "ma": "DAOCU-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "thep": "001",
-    "crom_cu": "010"
-  },
-  "tam_giac": 436,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac": 10908,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.65,
+    0.254,
+    0.4715
   ],
-  "giay_render": 12.4,
-  "bo_nho_dinh_mib": 489.9,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.65,
+    0.2891,
+    0.473
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-031_VL-001",
+    "DAOCU-031_VL-004",
+    "DAOCU-031_VL-009",
+    "DAOCU-031_VL-010",
+    "DAOCU-031_VL-017",
+    "DAOCU-031_son_xam"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 22.02,
+    "goc-2.png": 5.2,
+    "can-canh.png": 66.22
+  },
+  "ram_dinh_mib": 771.2,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vệt dầu là 6 sợi đen mép sắc, bắt đầu lơ lửng giữa mặt trước, trông như sợi tóc hoặc vết rạch. Thấy ngay ở ảnh mẫu. Phải làm vệt loang trong vật liệu, chảy liền từ cổ rót xuống.",
+    "Vệt dầu và gân dập đi xuyên qua chữ \"DẦU DIESEL 60 LÍT\", chữ L-Í-T dính nhau, khó đọc.",
+    "Đường hàn dọc nóc đè lên vành cổ rót thay vì dừng ở mép vành.",
+    "Xích nắp cắm mất vào nóc bình, không có tai móc.",
+    "Đai thép gấp khúc thô ở góc, cận cảnh thấy từng đoạn."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 33,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
+    "Mở .blend: 10.908 tam giác, 0,650×0,289×0,473 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Đo vệt dầu mặt trước (DAOCU-031_vet_dau): lưới dải rời, có chỗ cách vỏ bình tới 11 mm, đầu trên ở z = 0,36 m, không nối lên cổ rót.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "7"
 }
