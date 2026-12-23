@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -340,6 +340,53 @@ def asset(code,out):
   elif k==191:
    raw=hs.drip(dur,rng,rate=2.72+a*.25)+.070*bp(470,1110)
    x=hs.reverb(np.column_stack([raw,raw]),rt60=1.18,wet=.46,predelay=.046,damp=2850,seed=seed)[:n].mean(axis=1)+.055*bp(179,537)
+  elif k in (10,11):
+   # Fabricated convoy beds: synthesis only, no field audio.
+   x=np.zeros(n)
+   for j in range(5):
+    q=math.tau*(t-j*1.32)/(7.8+j*.24)
+    f=22+j*3.4+(4.1 if k==10 else 9.3)*np.sin(q)
+    level=(.26+.37*np.sin(q+.73)**2) if k==10 else (.14+.69*np.maximum(0,np.sin(q+.21))**3)
+    x+=(.149+.023*j)*level*truck(f+a*.9)
+   x=.57*x+(.052 if k==10 else .17)*bp(670,2310)
+   if k==10:x=hs.filt(x,'lowpass',615)
+  elif k==12:
+   x=np.zeros(n)
+   for j in range(12):
+    u=t-(.12+j*.177+a*.007);v=np.clip(u/.15,0,1);p=math.tau*(263+((j*57)%244)+a*7)*np.maximum(0,u)
+    x+=(u>=0)*(u<.15)*np.sin(np.pi*v)**1.24*(.48*np.sin(p)+.34*np.sin(1.52*p)+.16*np.sin(2.04*p))
+  elif k in (16,17):
+   f=36.3+5.3*np.sin(math.tau*t/4)+2.06*np.sin(math.tau*t/.47)
+   if k==16:
+    f=e([(0,21),(.16,23),(.38,26),(.57,37),(.88,30),(1.65,43),(2.15,39),(2.5,38)])
+    gate=e([(0,0),(.14,0),(.18,.6),(.31,.5),(.44,.9),(.60,.33),(.78,.88),(1.44,1),(2.26,.60),(2.50,0)])
+   else:gate=.74+.22*np.sin(math.tau*t/1.7)**2
+   p=np.cumsum(f+a*.64)*math.tau/SR
+   x=gate*(.41*np.sin(p)+.27*np.sin(2*p+.06)+.13*np.sin(4.04*p)+.36*np.clip(np.cos(p),0,1)**5*bp(241,1880))
+   if k==17:
+    for j in range(23):x+=.10*tap(.32+.78*j+.023*(j%3),160+17*(j%6),.097)
+  elif k==31:
+   z0=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(z0);z0.loader.exec_module(ocean)
+   x=.30*ocean.cue('metal_creak',dur,SR)
+   for j,at in enumerate([.24,.53,.79,1.10,1.51,1.81,2.11]):
+    u=np.maximum(0,t-at);env=(t>=at)*np.exp(-u/(.16+j*.011));f=200+j*67+a*18
+    x+=env*(.215*np.sin(math.tau*f*u)+.10*np.sin(math.tau*f*2.30*u)+.16*bp(117,650))
+  elif k==32:
+   at=.51+a*.035;u=np.maximum(0,t-at)
+   x=.49*tap(at,172+a*12,.073)+.43*tap(at+.024,876,.055)+.57*(t>=at)*np.exp(-u/.068)*bp(588,4505)
+   x+=.37*tap(at+.102,288,.061)
+  elif k==33:
+   at=.43+a*.032;u=np.maximum(0,t-at);env=(t>=at)*np.exp(-u/(.26+.068*a))
+   x=env*(.71*bp(29,133)+.29*bp(143,418))+.32*tap(at+.022,54-4*a,.34)+.09*tap(at+.48,103,.17)
+  elif k==36:
+   gate=e([(0,0),(.18,0),(.53,.76),(.98,1),(1.58,.63),(2.02,.14),(2.5,0)])
+   f=91+44*np.sin(np.pi*t/2.8)+a*5;p=math.tau*np.cumsum(f)/SR
+   x=gate*(.36*np.sin(p)+.18*np.sin(3.97*p)+.38*bp(210,1080))+.33*tap(1.78,118,.21)
+  elif k==37:
+   a0=.31+.05*a;x=.18*np.sin(math.tau*(129*t-24*t*t))*e([(0,0),(.16,.12),(.42,.63),(.83,0),(2.50,0)])
+   for j,at in enumerate([.81+a0,1.03+a0,1.21+a0,1.51+a0]):
+    u=np.maximum(0,t-at);x+=(t>=at)*np.exp(-u/(.19/(1+j*.27)))*((.76-j*.12)*bp(44,270)+.24*bp(660,2360))
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
