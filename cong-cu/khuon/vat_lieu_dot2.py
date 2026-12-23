@@ -5,6 +5,11 @@ import bpy
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2]
 GROUP={
+ 16:((.32,.35,.36),(.49,.36,.22),.50,.76),
+ 39:((.48,.195,.095),(.182,.060,.030),.88,.0),
+ 40:((.58,.405,.184),(.375,.251,.107),.91,.0),
+ 41:((.847,.832,.735),(.51,.47,.38),.72,.0),
+ 42:((.398,.252,.124),(.228,.128,.065),.86,.0),
  8:((.58,.63,.64),(.11,.095,.075),.28,.95),
  35:((.87,.925,.98),(.63,.75,.85),.81,.00),
  36:((.47,.57,.63),(.19,.32,.39),.53,.00),
@@ -107,6 +112,32 @@ def shader(code,k,amount,paint):
   p.inputs['Coat Weight'].default_value=.42
   for f,lev in [(1,1),(25,.67),(49,1),(73,.48),(97,1)]:
    glow.outputs[0].default_value=lev*(2.6 if amount<.25 else .90);glow.outputs[0].keyframe_insert('default_value',frame=f)
+ elif k==16:
+  rock=remap(noise(uv,9.4,4),.47,.75)
+  sand=op('MULTIPLY',dirt,remap(noise(uv,4.3,5.2),.39,.66))
+  worn=op('ADD',op('MULTIPLY',sand,.87),op('MULTIPLY',rock,.19))
+  link(mix(worn,a,b),p.inputs['Base Color']);link(remap(worn,0,1,.39,.91),p.inputs['Roughness'])
+  link(remap(worn,0,1,.83,.05),p.inputs['Metallic'])
+  bump(op('ADD',op('MULTIPLY',worn,.63),op('MULTIPLY',grain,.37)),.62,.019)
+ elif k in (39,40,41,42):
+  fine=remap(noise(uv,159,3.7),.28,.76)
+  macro=op('MULTIPLY',remap(noise(uv,.41,4.8),.27,.71),op('ADD',.35,dirt))
+  if k in (39,40):
+   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=((6.8,1.7,1.4) if k==39 else (1.15,7,2.1))
+   ridges=remap(noise(q.outputs[0],11 if k==39 else 26,3.2),.25,.81)
+   v=op('ADD',op('MULTIPLY',macro,.48),op('MULTIPLY',ridges,.48))
+   link(mix(v,a,b),p.inputs['Base Color'])
+   bump(op('ADD',op('MULTIPLY',ridges,.52),op('MULTIPLY',fine,.65)),.73 if k==39 else .57,.024)
+  else:
+   v=N.new('ShaderNodeVectorMath');v.operation='ADD';link(uv,v.inputs[0])
+   hop=N.new('ShaderNodeVectorMath');hop.operation='SCALE';link(noise(uv,5.9,3.2),hop.inputs[0]);hop.inputs['Scale'].default_value=.09
+   link(hop.outputs[0],v.inputs[1])
+   crack=remap(vor(v.outputs[0],9.2 if k==41 else 4.1),.007,.089 if k==41 else .060,1,0)
+   dst=mix(op('ADD',op('MULTIPLY',fine,.32),op('MULTIPLY',macro,.40)),a,b)
+   q=N.new('ShaderNodeMixRGB');link(crack,q.inputs[0]);link(dst,q.inputs[1]);q.inputs[2].default_value=(.51,.48,.421,1) if k==41 else (.085,.043,.018,1)
+   link(q.outputs[0],p.inputs['Base Color'])
+   link(remap(macro,0,1,.68,.59) if k==41 else remap(crack,0,1,.88,.98),p.inputs['Roughness'])
+   bump(op('SUBTRACT',fine,op('MULTIPLY',crack,1.36)),.65,.019 if k==41 else .035)
  elif k==8:
   q=N.new('ShaderNodeVectorMath');q.operation='MULTIPLY';link(uv,q.inputs[0]);q.inputs[1].default_value=(2,105,29)
   brush=noise(q.outputs[0],6,2)
@@ -266,6 +297,10 @@ def make(code,dest):
       u=j*(.048+.012*abs(math.sin(i))); v=theta+.14*math.sin(j*3+i);dx=u*math.cos(v);dy=u*math.sin(v)
       p.co=(x+dx,-.54+dy*math.cos(.26),.183+dy*math.sin(.26),1)
      ob=bpy.data.objects.new(cu.name,cu);s.collection.objects.link(ob);cu.materials.append(ink)
+  elif k in (39,40,41,42):
+   tr=box('mat_cat_muoi',(x,-.58,.060),(1.08,.68,.120),m,.011);tr['qa_material_surface_m']=50.
+   if idx==1:
+    proxy=box('sample_50m',(0,75,.06),(50,50,.12),m,.003);proxy.hide_render=True
   elif k in (35,36,37,38):
    rtex=box('tam_tuyet_bang',(x,-.58,.062),(1.08,.68,.123),m,.015)
    rtex['qa_material_surface_m']=50.

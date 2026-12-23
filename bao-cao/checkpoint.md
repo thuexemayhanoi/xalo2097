@@ -257,3 +257,6 @@
 - Đợt 4/7 · V1 · lô 74: GIONG-007, GIONG-008, GIONG-018, GIONG-020 đã QA 40; chờ sửa không có, 475/698 Đạt, 11 lỗi, 223 chưa Đạt. Đợt 4: 68/74 Đạt.
 - Giọng: VieNeu-TTS 3.8.7, tokenizers 0.22.2, ONNX CPU offline. ASR chỉ hỗ trợ QA V1, không thay người nghe trước V2.
 - Tiếp tục đợt 5: VL-016, 039, 040, 041, 042. Theo mục 6, các lỗi đã sửa một lần vẫn chưa đạt được ghi riêng, quay lại sau vòng làm đủ mã. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 75: VL-016, VL-039, VL-040, VL-041, VL-042, QA 40. Tổng 480/698 Đạt; 11 lỗi; còn 218.
+- Kế tiếp: lô MAY-006, 026, 028, 029, 030, 031, 032, 058, 059, 060. Kiểm phụ thuộc MAY-006 dùng MAY-001. Chưa viết kịch bản khi chưa đủ 698.
