@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k==209 else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -695,6 +695,41 @@ def asset(code,out):
    x=(.55*bp(28,190)+.52*bp(137,785)+.14*bp(714,2910))*(.74+.32*np.sin(math.tau*t/5)+.14*np.cos(math.tau*t/10))
    for j in range(11):
     z=.66+j*1.70;u=np.maximum(0,t-z);x+=(t>=z)*.18*np.exp(-u/.52)*bp(62,771)
+  elif k==19:
+   f=e([(0,19),(.23,12),(.31,27),(.48,12),(.63,31),(.72,15),(1.02,25),(1.40,23),(2.5,23)])+a
+   x=truck(f)*e([(0,0),(.14,0),(.29,.81),(.52,.34),(.69,.89),(1.01,.62),(1.34,.94),(2.27,.75),(2.5,0)])
+   x+=.23*tap(.31,133,.07)+.21*tap(.67,155,.054)
+  elif k in (22,23):
+   u=(21+3.3*a if k==22 else 49+a*4); f=u+(86 if k==22 else 47)*e([(0,0),(.22,.10),(.73,.52),(1.22,1),(1.56,.81),(1.83,.48),(2.5,.39)])
+   if k==23:f*=e([(0,1.51),(.80,1.39),(1.23,.78),(2.5,.55)])
+   ph=math.tau*np.cumsum(f)/SR
+   if k==22:v=e([(0,0),(.22,.03),(.84,.51),(1.38,1),(1.96,.70),(2.47,0)])
+   else:v=e([(0,0),(.41,.08),(.92,.77),(1.06,1),(1.24,.46),(1.48,.18),(2.5,0)])
+   x=v*(.51*np.sin(ph)+.22*np.sin(ph*3)+.14*np.sin(ph*5)+.29*bp(290,3220))
+  elif k==26:
+   x=(.69*bp(190,2200)+.43*bp(37,209))*(.88+.19*np.cos(math.tau*t/4)+.10*np.sin(math.tau*t/5))
+   x+=.17*truck(27+a*2+1.12*np.sin(math.tau*t/10))
+  elif k in (35,48):
+   x=np.zeros(n)
+   pts=(.32,.94,1.54,2.04) if k==35 else (.35,.46,.65,.83,.96,1.18,1.42,1.57,1.72,1.89)
+   for j,at in enumerate(pts):
+    z=at+.018*a; u=np.maximum(t-z,0)
+    x+=(t>=z)*np.exp(-u/(.056 if k==35 else .115))*(.23*bp(94,560)+.29*bp(430,2300))
+    x+=.46*tap(z,195+j*(24 if k==35 else 9),.067)+.17*tap(z+.017,745+j*23,.033)
+  elif k==44:
+   u=np.maximum(0,t-.36);f=270+32*a+105*np.clip(u/.64,0,1);ph=math.tau*np.cumsum(f)/SR
+   x=e([(0,0),(.33,0),(.38,.79),(.60,1),(.90,.58),(1.19,0),(2.5,0)])*(.38*np.sin(ph)+.19*np.sin(ph*2.1)+.39*bp(503,2860))
+   x+=.31*tap(1.09,658,.077)+.13*tap(.34,271,.052)
+  elif k==50:
+   f=43+a*5+4*np.cos(math.tau*t/10);p=math.tau*np.cumsum(f)/SR
+   x=(.38*np.sin(p)+.21*np.sin(2*p)+.44*bp(69,423))*(.82+.18*np.cos(math.tau*t/5)+.13*np.sin(math.tau*t/4))
+   for j in range(12):x+=.32*tap(.58+j*1.62,181+(j%3)*19,.24)
+  elif k in (81,88):
+   w=hs.wind(dur,rng,intensity=.40 if k==81 else .77)
+   if k==81:x=(.64*hs.filt(w,'bandpass',[114,1630])+.25*bp(100,793))*(.74+.26*np.cos(math.tau*t/10))
+   else:
+    v=.49+.29*np.sin(math.tau*t/10)+.22*np.sin(math.tau*t/5)
+    x=(.58*hs.filt(w,'bandpass',[68,2820])+.51*bp(567,6020))*(.63+.40*abs(v))
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-050",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Cổng cẩu bối cảnh có lớp rền dài và chạm nặng. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-050-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -13.988,
+      "chenh_moi_noi": 0.0002087,
+      "trong_tam_pho_hz": 68.51,
+      "chenh_bien_do_phan_vi_db": 4.68,
+      "sha256": "718925bed906caf1800e4352ae50d7125031bb3a11308fe3953592b8fc670dea",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-050-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -13.793,
+      "chenh_moi_noi": 0.0002631,
+      "trong_tam_pho_hz": 74.12,
+      "chenh_bien_do_phan_vi_db": 4.71,
+      "sha256": "b34e704cad288029b11616beaac92b405387e43e72639f3eb1edfaed229dd8bc",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 3947
+}
