@@ -425,3 +425,4 @@
 - V2 lô 24 (2026-12-23): Đạt KX-004, KX-007; Lỗi KX-005, KX-006, KX-009, KX-010, KX-011, KX-026; Chờ QA không. Đạt ≥85: 108 · Lỗi: 31 · Chờ QA: 0 · Còn lại: 559 · Tổng: 698. Kế tiếp: DAOCU-077..094, VL-026..060.
 - V2 lô 26 (2026-12-23): Đạt DAOCU-078; Lỗi DAOCU-077, DAOCU-089, DAOCU-090, DAOCU-091, DAOCU-092, DAOCU-093, DAOCU-094; Chờ QA không. Đạt ≥85: 109 · Lỗi: 36 · Chờ QA: 0 · Còn lại: 553 · Tổng: 698. Kế tiếp: VL-026..060, MAY-021..024.
 - V2 lô 27 (2026-12-23): Đạt VL-027, VL-028, VL-029, VL-031, VL-049, VL-060; Lỗi VL-026, VL-055; Chờ QA không. Đạt ≥85: 115 · Lỗi: 34 · Chờ QA: 0 · Còn lại: 549 · Tổng: 698. Kế tiếp: MAY-021..024, KX-008, 012, 016.
+- V2 lô 28 (2026-12-23): Đạt MAY-022, MAY-076; Lỗi MAY-021, MAY-023; Chờ QA không. Đạt ≥85: 117 · Lỗi: 35 · Chờ QA: 0 · Còn lại: 546 · Tổng: 698. Kế tiếp: KX-005..026 dựng lại, DAOCU-061..094 dựng lại.

@@ -44,8 +44,26 @@ class May(DaoCu):
                 if tt: v = [0, 0, 0]; v[i] = q; e.location = g + Vector(v); e.keyframe_insert('location', index=i, frame=f)
                 else: e.rotation_euler[i] = R(q); e.keyframe_insert('rotation_euler', index=i, frame=f)
         s.sc.frame_start, s.sc.frame_end = 1, N; s.sc.frame_set(1); bpy.context.view_layer.update()
+    def ve_goc(s):
+        """Mọi vật và khớp còn đứng riêng thì gắn vào gốc của máy, giữ nguyên chỗ: dời gốc là dời cả máy."""
+        g = s.sc.objects.get(f'{s.ma}_asset_root') or next((o for o in s.v1 if o.type == 'EMPTY' and not o.parent and o.children and ('root' in o.name or 'goc' in o.name)), None)
+        if not g or g.parent: return
+        nha = set(); [nha.update((o, *o.children_recursive)) for o in (g,)]; I = g.matrix_world.inverted()
+        for o in list(s.v1) + s.new + [e for e, _, _ in s.khop]:
+            if o not in nha and o.parent is None and o is not g and o not in s.xem: o.parent = g; o.matrix_parent_inverse = I
+        bpy.context.view_layer.update()
+    def gioi_han(s, N=24):
+        """Ghi giới hạn khớp vào file theo khoảng chuyển động đã thử; bánh lăn tròn thì để tự do."""
+        for e, tr, fn in s.khop:
+            if not e.parent: continue
+            tt = isinstance(tr, tuple); x = tr[0].lower(); q = [fn(i / (N * 4)) for i in range(N * 4 + 1)]; a, b = min(q), max(q)
+            if not tt and b - a >= 180: continue
+            c = e.constraints.new('LIMIT_LOCATION' if tt else 'LIMIT_ROTATION'); c.name = 'gioi_han_khop'; c.owner_space = 'LOCAL'; k = s._goc(e)['XYZ'.index(tr[0])] if tt else 0; f = (lambda v: k + v) if tt else R
+            if tt: setattr(c, f'use_min_{x}', True); setattr(c, f'use_max_{x}', True)
+            else: setattr(c, f'use_limit_{x}', True)
+            setattr(c, f'min_{x}', f(a)); setattr(c, f'max_{x}', f(b))
     def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12):
-        out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
+        out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc; s.ve_goc(); s.gioi_han(); bpy.context.view_layer.update()
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
         if fast == 'kiem':

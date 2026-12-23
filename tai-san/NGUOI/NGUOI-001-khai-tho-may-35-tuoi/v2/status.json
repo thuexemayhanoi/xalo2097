@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-001",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "so_ban": 1,
   "tam_giac_luoi_goc": 82542,
   "chieu_cao_m": 1.818,
@@ -12,11 +12,11 @@
   "khau_hinh": 16,
   "trang_phuc": 4,
   "soi_toc": [
-    17863
+    18472
   ],
   "truot_ban_chan_mm": 3.36,
   "sai_khoa_co_chan_mm": 0.03,
-  "blend_mb": 21.3,
+  "blend_mb": 21.4,
   "tep": [
     "NGUOI-001.blend",
     "bieu-cam-10s.mp4",
@@ -34,49 +34,17 @@
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1049,
-  "tong_giay": 1447,
-  "ram_dinh_mib": 2017.2,
+  "giay_render": 1332,
+  "tong_giay": 1715,
+  "ram_dinh_mib": 2047.9,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-001",
   "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig.",
   "loi_con_lai": [
-    "LỖI CHÍNH: đoạn ngồi xuống, khung .blend 340 đến 362 (giây 2,6 đến 3,5 của di-ngoi.mp4). Hai tay buông xuyên qua đùi, đầu ngón tay trái ló ra dưới đùi trái ở khung 354 đến 358. Sau đó hai tay bật lên ngang bụng ở khung 364 đến 368 như đánh đàn rồi mới hạ xuống. Cần cho cổ tay đi vòng phía trước và trên đùi, không thấp hơn mặt đùi, đặt thẳng lên đùi từ khoảng khung 350, bỏ cú vọt.",
-    "Vết dầu trên tay là yêu cầu của Excel nhưng vẫn không thấy, kể cả ảnh thử phóng to mu bàn tay. Lớp Khai_oil_mask có trong vật liệu nhưng quá nhạt. Tăng đậm ở mu tay, kẽ ngón, quanh móng.",
-    "Tóc: đường trán thẳng và dày, nhìn xa như mũ. Có đốm trắng nhấp nháy trên đỉnh đầu ở clip ngồi (khung clip 86 đến 87, 92 đến 93). Làm thưa mép trán, giảm độ bóng hoặc tăng mẫu.",
-    "Clip di-ngoi ghi 24 hình/giây nhưng mỗi hình lặp hai lần, thực chỉ khoảng 12 hình/giây, xem bị giật.",
-    "Vai áo thun phồng tròn, ít nếp (bộ 1 và bộ 4).",
-    "Bộ 4: cán đồ nghề ở hông trái nhân vật chạm sát hoặc cắm vào cẳng tay ở góc chụp trang-phuc. Chưa đo.",
-    "Răng ở khẩu hình O, OO và CHX dài và xám, chỉ thấy khi cận mặt."
+    "Chưa có nếp nhăn động trên trán khi biểu cảm mạnh",
+    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh, trang-phuc. Tách 20 khung và 24 cận miệng ở clip biểu cảm; 16 khung toàn cảnh, 14 khung bàn chân, 12 khung tay ở clip đi và ngồi.",
-    "So người với V1: 4.226 đỉnh vùng đầu lệch trung bình 0,00 mm, lớn nhất 0,09 mm. Đúng là Khải đã khóa, không đổi người, không thành búp bê.",
-    "Mở .blend: hệ mét, 163 xương, 34 khóa cơ mặt, không thiếu ảnh ngoài, không nút lỗi, không vật liệu trống. Đáy cảnh z = 0.",
-    "Lỗi cũ miếng vá ngực: đã hết. Hai miếng vá cách mặt vải 1,3 đến 3,5 mm, không đỉnh nào chìm, nằm trọn trên yếm.",
-    "Lỗi cũ cười chỉ thấy răng dưới: đã hết, thấy đủ hai hàm.",
-    "Lỗi cũ tay lún vào đùi: tư thế cuối đã hết (khung 391 cách vải 5 đến 6 mm, có dựng 1 ảnh thử 480×270, 8 mẫu). Đoạn đang ngồi xuống thì vẫn lún.",
-    "Đo đoạn ngồi, khung .blend 340 đến 362: hai bàn tay lún trong đùi 29 đến 68 mm, sâu nhất ở khung 346. Cổ tay xuống tới 0,39 m ở khung 355 rồi vọt lên 0,82 m ở khung 367.",
-    "Đi: bàn chân trụ nằm đúng z = 0, mũi chân lúc đẩy lún tối đa 12 mm, không trượt, hai chân không cùng rời đất.",
-    "15 biểu cảm đủ và phân biệt được. 16 khẩu hình: A, O, OO, U, MBP rõ; UW, PHV gần như một.",
-    "Clip nói: môi khép ở quanh khung 164 đúng chỗ âm M. Clip không có tiếng.",
-    "Thu 160 px và đen trắng: vẫn nhận ra thợ máy mặc yếm, tách khỏi nền. Phiếu 2.3: câu 1, 2, 3, 5 đạt; câu 4 đạt một phần vì tay thợ máy sạch.",
-    "Chưa kiểm được: khớp miệng với tiếng nói thật (clip câm); đi và ngồi của bộ đồ 2, 3, 4; chạy lại script với cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "22",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

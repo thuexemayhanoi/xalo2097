@@ -75,7 +75,7 @@ def k003(D):  # khói mỏng trong xưởng: sương thể tích trôi chậm, l
     return dict(goc=((-2.3, -3.3, 1.35), (.35, 1.2, 1.25), 27), phoi=.35, spp=12, spn=4, anh=(40, 90), buoc_tich=4, vsteps=64, note='Độ dày chỉnh ở nút do_dac trong vật liệu sương; a mỏng, b dày. Sương tính bằng nhiễu trôi trong vật liệu nên không cần tệp bộ nhớ đệm')
 
 def k005(D):  # bụi lơ lửng trong luồng sáng: hạt nhỏ trôi rất chậm, chỉ sáng khi đi qua vệt nắng
-    P0, h = goc_xuong(D, 900); L = Luoi().box((-.2, -1.1, 1.45), (6.0, 5.8, 2.85), 0, 1); q = D.them('vung_suong', L, vl_suong(D, 'suong_nen', .070)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'ab')
+    P0, h = goc_xuong(D, 900); L = Luoi().box((-.2, -1.1, 1.45), (6.0, 5.8, 2.85), 0, 1); q = D.them('vung_suong', L, vl_suong(D, 'suong_nen', .070)); D.xa(q)   # sương nền thuộc bối cảnh, lớp hiệu ứng chỉ còn hạt
     vl = D.vl_sang('hat_bui', [(0, (1, .62, .30)), (1, (1, .84, .58))], 6)
     for k, n, ds in (('a', 5200, 1.0), ('b', 2100, 2.1)):  # a bụi mịn dày, b hạt to thưa, trôi nhanh hơn
         g = np.random.default_rng(50 + ord(k)); X = np.stack([g.uniform(-1.9, 1.7, n), g.uniform(-2.2, 1.7, n), g.uniform(.1, 2.7, n)], 1); ph = g.uniform(0, math.tau, (n, 3, 3)); w = g.gamma(4, .00042, n) * (1.35 if k == 'b' else 1) + .0006; tan = g.uniform(.25, 1, n); wf = g.uniform(.3, 1.1, (n, 3)); troi = np.array([.030, -.018, -.010]) * ds
@@ -85,4 +85,4 @@ def k005(D):  # bụi lơ lửng trong luồng sáng: hạt nhỏ trôi rất ch
             P = np.array(P0); d = p - P; s_ = (1.9 - P[1]) / d[:, 1]; c = P + d * s_[:, None]; x, z = c[:, 0], c[:, 2]; m = lambda q, G: np.min([np.abs(q - g_) for g_ in G], axis=0); trong_ = np.clip((np.minimum.reduce([.90 - np.abs(x), z - 1.27, 2.52 - z, m(x, (-.45, 0, .45)) - .022, m(z, (1.68, 2.10)) - .022])) / .03, 0, 1); lap = .65 + .35 * np.sin(wf[:, 0] * 5 * t + ph[:, 0, 0]); s = trong_ * tan * lap + .012; I = s > .02
             return D.vet(p[I], v[I], w[I], .01, s[I])
         D.hat(k, 'hat_bui', khung, vl)
-    return dict(goc=((-1.55, -2.5, 1.25), (.30, 1.1, 1.30), 36), phoi=.35, spp=8, spn=4, anh=(40, 90), buoc_tich=4, vsteps=64, co=(640, 360), note='Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa')
+    return dict(goc=((-1.55, -2.5, 1.25), (.30, 1.1, 1.30), 36), phoi=.35, spp=8, spn=5, anh=(40, 90), buoc_tich=6, vsteps=32, co=(640, 360), note='Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa')

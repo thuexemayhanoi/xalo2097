@@ -59,9 +59,9 @@ def chay(manh, tinh, F=120, day_=None, buoc=10):
         for i, o in enumerate(X): m = o.evaluated_get(dg).matrix_world; P[f - 1, i] = m.translation; Q[f - 1, i] = np.array(m.to_3x3())
     bpy.ops.rigidbody.world_remove(); [bpy.data.objects.remove(o) for o in tam]; bpy.context.window.scene = cu; bpy.data.scenes.remove(sc); bpy.data.collections.remove(C); return P, Q
 
-def dat(D, k, ten, manh, P, Q, vl):
+def dat(D, k, ten, manh, P, Q, vl, hien=1):
     """Đưa kết quả va chạm vào cảnh thành một vật duy nhất."""
     import hat_gn as hg
     T = []; b = 0; V = np.concatenate([q['V'] for q in manh]); I = np.concatenate([np.full(len(q['V']), i) for i, q in enumerate(manh)]); QQ = [hg.q_mat(M) for M in Q]
     for q in manh: T += [tuple(b + i for i in f) for f in q['F']]; b += len(q['V'])
-    return D.manh(k, ten, V, I, T, lambda f: (P[f - 1], QQ[f - 1], 1.0), vl)
+    return D.manh(k, ten, V, I, T, lambda f: (P[f - 1], QQ[f - 1], 1.0 if f >= hien else 1e-4), vl)

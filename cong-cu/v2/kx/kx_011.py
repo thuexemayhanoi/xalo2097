@@ -1,6 +1,7 @@
 """KX-011…013: kính vỡ, bê tông sập, thép bẻ cong rồi rách."""
 import math, random, bpy
 import numpy as np
+from kx_001 import vl_nha
 from nen import Luoi, R, Vector, Matrix
 from kx_001 import san, goc_xuong
 from kx_004 import ngoai, lap_loe
@@ -17,7 +18,15 @@ def k011(D):  # kính vỡ: a ô cửa bị thanh sắt đập, mảnh văng v�
         elif r < .80 and G.random() < .55: q['v'] = (0, -.12, 0); q['w'] = (G.uniform(.4, 1.3), 0, G.gauss(0, .3)); q['t'] = int(22 + r * 26 + G.uniform(0, 22))
         else: q['t'] = 400
         A.append(q)
-    TINH = [((0, 0, -.25), (14, 14, .5), (0, 0, 0)), ((0, -.03, z0 - .035), (W + .24, .20, .05), (0, 0, 0)), ((0, .16, z0 / 2 - .06), (6, .22, z0 - .1), (0, 0, 0))]; P, Q = vr.chay(A, TINH); vr.dat(D, 'a', 'manh_kinh', A, P, Q, kinh); x0 = Vector((tam[0], .06, zc + tam[1])); L = Luoi().tube([Vector((0, -.05, 0)), Vector((0, 1.6, .10))], .017, 14, cap=True); o = D.them('thanh_sat', L, D.vl('003', .5, .5, .4)); [c.objects.unlink(o) for c in list(o.users_collection)]; D.vao(o, 'a'); D.dong(o, 'location', lambda f: x0.x, 0, 4); D.dong(o, 'location', lambda f: .06 + (max(0, 10 - f) / 10 * .55 if f < 10 else -.30 * (1 - math.exp(-(f - 10) / 3.5)) + .75 * max(0, f - 26) / 40 * (1 if f < 66 else 66 / f)), 1, 1); D.dong(o, 'location', lambda f: x0.z, 2, 4)
+    TINH = [((0, 0, -.25), (60, 60, .5), (0, 0, 0)), ((0, -.03, z0 - .035), (W + .24, .20, .05), (0, 0, 0)), ((0, .16, z0 / 2 - .06), (6, .22, z0 - .1), (0, 0, 0))]; P, Q = vr.chay(A, TINH); vr.dat(D, 'a', 'manh_kinh', A, P, Q, kinh, hien=10); q = D.them('kinh_nguyen', Luoi().box((0, .06, zc), (W, .006, H), 0, 1), kinh); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'a'); D.dong(q, 'location', lambda f: 0 if f < 10 else -90, 2); x0 = Vector((tam[0], .06, zc + tam[1])); L = Luoi().tube([Vector((0, -.45, 0)), Vector((0, .45, 0))], .017, 14, cap=True); [L.vanh((0, y_, 0), lambda a: .016, lambda a: .024, .03, .002, 18, 'Y') for y_ in (-.42, .42)]; o = D.them('thanh_sat', L, D.vl('003', .5, .5, .4)); [c.objects.unlink(o) for c in list(o.users_collection)]; D.vao(o, 'a'); 
+    zb = x0.z; vz, g_ = .5, 9.81; T_ = (vz + math.sqrt(vz * vz + 2 * g_ * (zb - .025))) / g_   # thanh sắt bay từ ngoài vào, lộn nửa vòng rồi nằm xuống sàn
+    def bay(f):
+        t = (f - 10) / 24; u = max(0, t - T_)
+        if t < 0: return x0.x + .10 * t, .51 - 4.4 * t, zb, 0.0, .0
+        if t < T_: return x0.x + .10 * t, .51 - 3.0 * t, zb + vz * t - .5 * g_ * t * t, math.pi * t / T_, .25 * t / T_
+        return x0.x + .10 * T_ + .10 * (1 - math.exp(-3 * u)), .51 - 3.0 * T_ - .42 * (1 - math.exp(-3.2 * u)), .025 + .07 * abs(math.sin(u * 11)) * math.exp(-6 * u), math.pi, .25 + .5 * (1 - math.exp(-2.6 * u))
+    [D.dong(o, 'location', lambda f, i=i: bay(f)[i], i) for i in range(3)]; D.dong(o, 'rotation_euler', lambda f: bay(f)[3], 0); D.dong(o, 'rotation_euler', lambda f: bay(f)[4], 2)
+    L = Luoi(); gn = random.Random(21); [L.box((-6.2 + i * 1.05 + gn.uniform(-.2, .2), 5.6 + gn.uniform(-.3, .6), .5 * h_), (gn.uniform(.7, 1.15), .8, h_), 0, 1) for i in range(13) for h_ in (gn.uniform(1.3, 3.3),)]; D.xa(D.them('nha_ngoai', L, vl_nha(D, (.16, .175, .20), o=(.30, .40))))
     # b: hàng chai thủy tinh trên kệ, rung rồi rơi, vỡ khi chạm sàn
     q = D.them('kinh_lanh', Luoi().box((0, .06, zc), (W, .005, H), 0, 1), kinh); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'b'); L = Luoi().box((0, -.55, 1.02), (1.9, .30, .035), .004, 2); [L.box((x, -.55, .50), (.045, .28, 1.0), .004, 1) for x in (-.88, .88)]; o = D.them('ke', L, D.vl('034', .5, .5, .3)); [c.objects.unlink(o) for c in list(o.users_collection)]; D.vao(o, 'b'); B = []
     for i, x in enumerate((-.62, -.30, .05, .38, .68)):
@@ -36,7 +45,7 @@ def k011(D):  # kính vỡ: a ô cửa bị thanh sắt đập, mảnh văng v�
     return dict(goc=((-1.45, -3.9, 1.35), (.05, -.3, 1.0), 31), phoi=.45, anh=(16, 60), spp=12, note='Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau')
 
 def kinh_mong(D):
-    m = bpy.data.materials.new(D.ma + '_kinh_vo'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); f = N.new('ShaderNodeFresnel'); f.inputs[0].default_value = 1.5; t = N.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (.80, .93, .90, 1); g = N.new('ShaderNodeBsdfGlossy'); g.inputs[0].default_value = (.95, 1, .98, 1); g.inputs['Roughness'].default_value = .03; a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; a.inputs[1].default_value = 1.5; a.inputs[2].default_value = .05; a.use_clamp = True; K.new(f.outputs[0], a.inputs[0]); x = N.new('ShaderNodeMixShader'); K.new(a.outputs[0], x.inputs[0]); K.new(t.outputs[0], x.inputs[1]); K.new(g.outputs[0], x.inputs[2]); K.new(x.outputs[0], o.inputs[0]); return m
+    m = bpy.data.materials.new(D.ma + '_kinh_vo'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); f = N.new('ShaderNodeFresnel'); f.inputs[0].default_value = 1.5; t = N.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (.915, .975, .96, 1); g = N.new('ShaderNodeBsdfGlossy'); g.inputs[0].default_value = (.95, 1, .98, 1); g.inputs['Roughness'].default_value = .03; a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; a.inputs[1].default_value = .85; a.inputs[2].default_value = .03; a.use_clamp = True; K.new(f.outputs[0], a.inputs[0]); x = N.new('ShaderNodeMixShader'); K.new(a.outputs[0], x.inputs[0]); K.new(t.outputs[0], x.inputs[1]); K.new(g.outputs[0], x.inputs[2]); dt = N.new('ShaderNodeBsdfTranslucent'); dt.inputs[0].default_value = (.70, .92, .88, 1); df = N.new('ShaderNodeBsdfDiffuse'); df.inputs[0].default_value = (.70, .92, .88, 1); y1 = N.new('ShaderNodeMixShader'); K.new(dt.outputs[0], y1.inputs[1]); K.new(df.outputs[0], y1.inputs[2]); y2 = N.new('ShaderNodeMixShader'); y2.inputs[0].default_value = .035; K.new(x.outputs[0], y2.inputs[1]); K.new(y1.outputs[0], y2.inputs[2]); K.new(y2.outputs[0], o.inputs[0]); return m   # một phần nhỏ tán sáng để mảnh bắt đèn, không thành phiến đen
 
 def k012(D):  # bê tông sập nhiều lớp: góc nhà ba sàn, sàn trên rơi đè sàn dưới; khối lớn, mảnh vừa, vụn, cốt thép và bụi
     ngoai(D, '026', 60, .5, .4, ((.34, .36, .40), (.12, .145, .19)), (3.2, (1, .84, .62), (-6, -5, 5)), 11, 30); be = D.vl('029', .6, .5, .4); be2 = D.vl('028', .5, .5, .3); X0, X1, Y0, Y1 = -3.6, 3.6, 0, 5.2; L = Luoi()

@@ -1,9 +1,9 @@
 {
   "ma": "KX-026",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac_boi_canh": 133075,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 199239,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,8 +12,8 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "9.25 MB",
-    "b": "6.85 MB"
+    "a": "8.87 MB",
+    "b": "6.36 MB"
   },
   "goc_dat": "KX-026_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -34,36 +34,13 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 26,
-  "giay_moi_khung": 13.92,
-  "tong_giay_render": 1699,
-  "ram_dinh_mib": 1036.3,
+  "giay_moi_khung": 19.73,
+  "tong_giay_render": 2407,
+  "ram_dinh_mib": 1039.3,
   "loi_con_lai": [
-    "Bản b có lỗ trắng lởm chởm ở cuối khe nứt: bien-the-b.png x 630-667, y 125-167 và một đốm ở khoảng x 297, y 339; trong clip b thấy từ khung 49. Nghi hở lưới, chưa xác minh",
-    "Bụi hiện thành cục rời phía trước vết nứt (a khung 7-24) và che gần hết lúc đường nứt tới khoảng khung 25",
-    "Lớp alpha không có vách và lòng hố, ghép vào cảnh khác sẽ không có hố",
-    "Đất trái bó vỉa loang nâu như nước bùn",
-    "Vệt bóng như kim loại trên mặt đường, clip khoảng x 365, y 115, mọi khung"
+    "Chỉ dùng trong Blender và clip đã dựng"
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-026 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Lỗi cũ phần lớn đã hết: khung 1 vạch sơn và mặt đường liền, chỉ còn nét nứt mảnh; mép gãy có lớp nhựa, đá, đất; nhà có cửa sổ; lớp alpha không còn nhà và đất xa",
-    "Mảng đường bản a sụt lan từ gần ra xa: mảng gần rơi khoảng khung cảnh 19, mảng xa khoảng khung cảnh 109",
-    "Bản a hố rộng, bản b khe hẹp; clip 5,0 giây, 60 khung",
-    "Alpha đo được 0 đến 255; không có chớp",
-    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "24"
+  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động"
 }

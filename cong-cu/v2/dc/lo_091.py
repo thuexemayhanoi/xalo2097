@@ -63,7 +63,7 @@ def d092(D):  # xe đạp hỏng: khung ống có mối hàn, bánh sau lành, b
         while tot + (ln - k) >= .0127: k += .0127 - tot; tot = 0; Pq.append(a.lerp(b, k / ln))
         tot += ln - k
     for i, (a, b) in enumerate(zip(Pq, Pq[1:])): d = (b - a).normalized(); s = d.cross(Vector((0, 1, .01))).normalized(); o_ = s.cross(d).normalized(); [L.box(tuple((a + b) / 2 + o_ * e * (.0036 if i % 2 else .0024)), (.0165, .0085, .0011), 0, 1, Matrix((d, s, o_)).transposed()) for e in (-1, 1)]
-    D.thay('xich_roi', L, gi); L = Luoi(); [L.lathe([(.012, 0), (r_, .0005), (r_ + .003, .0015), (r_, .0025), (.012, .003)], (H1.x, .036 + .005 * i, H1.z), 'Y', 22) for i, r_ in enumerate((.042, .036, .030, .025))]; D.them('lip', L, gi); L = Luoi().tube(smooth([(-.150, -.028, .300), (-.172, -.060, .215), (-.205, -.150, .012)], 3), .0062, 8, 0); L.box((-.206, -.153, .0045), (.052, .026, .009), .003, 1, None, 0); L.box((-.146, -.022, .306), (.036, .026, .030), .004, 1, None, 0); D.them('chan_chong', L, crom); L = Luoi().box((.115, 0, .672), (.215, .004, .082), .003, 1, None, 0); [L.box((.115 + e * .075, 0, .724), (.016, .040, .030), .004, 1, (0, 7, 0), 1) for e in (-1, 1)]; [L.text('XE SỐ 9 · 2071', .0295, (.115, e * -.0026, .672), (90, 0, 0 if e > 0 else 180), 2, .0002, min_=2) for e in (-1, 1)]; D.them('bien_khung', L, D.paint((.56, .52, .40), (.62, .58, .46), ban=.5, xuoc=.4, gi=.06, coat=0, rough=.6, ten='bien_nen'), crom, D.tron('bien_chu', (.02, .025, .03), .7)); return dict(goc=(18, 12), can=((-.02, 0, .40), .36, 26, 10))
+    D.thay('xich_roi', L, gi); L = Luoi(); [L.lathe([(.012, 0), (r_, .0005), (r_ + .003, .0015), (r_, .0025), (.012, .003)], (H1.x, .036 + .005 * i, H1.z), 'Y', 22) for i, r_ in enumerate((.042, .036, .030, .025))]; D.them('lip', L, gi); L = Luoi().tube(smooth([(-.150, -.028, .300), (-.172, -.060, .215), (-.205, -.150, .012)], 3), .0062, 8, 0); L.box((-.206, -.153, .0045), (.052, .026, .009), .003, 1, None, 0); L.box((-.146, -.022, .306), (.036, .026, .030), .004, 1, None, 0); D.them('chan_chong', L, crom); L = Luoi().box((.115, 0, .672), (.215, .004, .082), .003, 1, None, 0); [L.box((.115 + e * .075, 0, .724), (.016, .040, .030), .004, 1, (0, 7, 0), 1) for e in (-1, 1)]; [L.text('SỐ 9 · 2071', .037, (.115, e * -.0026, .672), (90, 0, 0 if e > 0 else 180), 2, .0002, min_=2) for e in (-1, 1)]; D.them('bien_khung', L, D.paint((.56, .52, .40), (.62, .58, .46), ban=.5, xuoc=.4, gi=.06, coat=0, rough=.6, ten='bien_nen'), crom, D.tron('bien_chu', (.02, .025, .03), .7)); return dict(goc=(18, 12), can=((-.02, 0, .40), .36, 26, 10))
 
 def xe(D, c):
     """Ô tô bỏ hoang: thân vỏ một mặt lưới có hốc bánh, nắp ca-pô rời, khoang người, kính vỡ. c: thông số dáng."""
@@ -74,7 +74,7 @@ def xe(D, c):
     def zt(y): P = top; i = max(0, min(len(P) - 2, next((k for k in range(len(P) - 1) if P[k][0] <= y <= P[k + 1][0]), 0 if y < P[0][0] else len(P) - 2))); a, b = P[i], P[i + 1]; t = max(0, min(1, (y - a[0]) / (b[0] - a[0]))); return a[1] + (b[1] - a[1]) * (t * t * (3 - 2 * t))
     def rong(y): e = max(0, (abs(y - (Y0 + Y1) / 2) - (Y1 - Y0) / 2 + .42) / .42); return W * (1 - .13 * e ** 2.4)
     def bx(y, z): t = (z - zs) / (belt - zs); return rong(y) * (1 - .035 * (1 - min(1, t / .35)) ** 2 - .030 * max(0, t - .72) / .28) + .008 * math.exp(-((t - .62) / .05) ** 2)
-    ny = 58; nz = 9; L = Luoi(); Ys = [Y0 + (Y1 - Y0) * (.5 - .5 * math.cos(math.pi * i / ny) * (.35 + .65 * 1) if False else i / ny) for i in range(ny + 1)]; ra = rw + .055; zc = c['zc']
+    ny = c.get('ny', 58); nz = 9; L = Luoi(); Ys = [Y0 + (Y1 - Y0) * (.5 - .5 * math.cos(math.pi * i / ny) * (.35 + .65 * 1) if False else i / ny) for i in range(ny + 1)]; ra = rw + .055; zc = c['zc']
     for s in (-1, 1):
         V = []; keep = []
         for j in range(nz + 1):
@@ -131,7 +131,7 @@ def vat_xe(D, c0, c1, gi): return dict(son=D.paint(c0, c1, ban=.62, xuoc=.60, gi
 
 def d093(D):  # ô tô bỏ hoang mẫu A: sedan ba khoang, ca-pô móp hé, một đèn mất, kính vỡ dần, lốp xẹp, gỉ ăn sàn, lá khô đọng
     V = vat_xe(D, (.235, .265, .215), (.40, .42, .355), .66); den = D.vl('019', .6, .6, 0); lk = nhua_trong(D, 'kinh_den', (.92, .92, .84), .12, .9); crom = D.vl('010', .5, .5, .6); do = nhua_trong(D, 'den_hau', (.75, .04, .02), .2, .7)
-    c = dict(W=.925, wy=(-1.40, 1.39), rw=.300, zc=.315, zs=.255, belt=.905, top=[(-2.20, .700), (-1.95, .765), (-.80, .905), (1.36, .925), (2.05, .895), (2.20, .840)], Y=(-2.16, 2.16), hood=(-2.10, -.86), cab=(-.84, -.33, .72, 1.36), zr=1.455, wr=.635, khe=(-.86, .10, .98), cop=True, mo=4.5, lech=1.2, bet=True, seed=93, vo=(.60, 0, 1, 0, .35, .85), mop=[((-.35, -1.75, .80), .34, .060, (.1, .2, -1)), ((.90, -1.95, .62), .30, .085, (-1, .5, 0)), ((-.93, .55, .66), .28, .045, (1, 0, 0)), ((.2, .25, 1.46), .35, .035, (0, 0, -1))], ten=dict(than='sanh_xe_nguon', capo='nap_capo_mop', mai='mui_day', kinh='khoang_kinh', lop='lop_xe_bo', mam='mam_cu'), **V); K = xe(D, c); Y = -2.215
+    c = dict(W=.925, wy=(-1.40, 1.39), rw=.300, zc=.315, zs=.255, belt=.905, top=[(-2.20, .700), (-1.95, .765), (-.80, .905), (1.36, .925), (2.05, .895), (2.20, .840)], Y=(-2.16, 2.16), hood=(-2.10, -.86), la=44, ny=50, cab=(-.84, -.375, .72, 1.36), zr=1.455, wr=.635, khe=(-.86, .10, .98), cop=True, mo=4.5, lech=1.2, bet=True, seed=93, vo=(.60, 0, 1, 0, .35, .85), mop=[((-.35, -1.75, .80), .34, .060, (.1, .2, -1)), ((.90, -1.95, .62), .30, .085, (-1, .5, 0)), ((-.93, .55, .66), .28, .045, (1, 0, 0)), ((.2, .25, 1.46), .35, .035, (0, 0, -1))], ten=dict(than='sanh_xe_nguon', capo='nap_capo_mop', mai='mui_day', kinh='khoang_kinh', lop='lop_xe_bo', mam='mam_cu'), **V); K = xe(D, c); Y = -2.215
     def vao(L, x, dy=.030, a=6.5): Mq = Matrix.Rotation(R(math.copysign(a, x)), 3, 'Z'); O_ = Vector((x, Y, 0)); L.v = [O_ + Mq @ (Vector(v) - O_) + Vector((0, dy, 0)) for v in L.v]; return L   # xoay hộp đèn theo mặt cong đầu xe, ấn vào hốc
     can_truoc(D, c, 'can_xe_cong', -2.225, -1, .390, .140, crom, cong=.5); can_truoc(D, c, 'can_sau', 2.205, 1, .430, .140, den); L = Luoi().box((0, Y - .004, .612), (.90, .030, .150), .008, 1, None, 0); D.thay('khe_ket_nhiet_cu', L, V['toi'])
     for j, o in enumerate(E3(D, 'ga_gi')): x = -.36 + .72 * j / 6; D.thay(o.name, Luoi().box((x + (.02 if j == 4 else 0), Y - .024, .612 - (.02 if j == 4 else 0)), (.020, .014, .136), .003, 1, (0, (18 if j == 4 else 0), 0)), crom)
@@ -151,7 +151,7 @@ def d093(D):  # ô tô bỏ hoang mẫu A: sedan ba khoang, ca-pô móp hé, m�
 def la_kho(D, K, c, seed):
     """Lá khô và đất đọng ở chân kính, khe ca-pô, dưới gầm: dấu thời gian."""
     rnd = random.Random(seed); la = D.tron('la_kho', (.20, .11, .035), .9); la2 = D.tron('la_vang', (.36, .24, .06), .9); L = Luoi()
-    for i in range(110):
+    for i in range(c.get('la', 110)):
         k = rnd.random(); x = rnd.uniform(-.74, .74)
         if k < .40: p = Vector((x, c['cab'][0] - rnd.uniform(.0, .09), K['zt'](c['cab'][0] - .05) + .030 + rnd.random() * .012))
         elif k < .62 and c['cop']: p = Vector((x, c['cab'][3] + rnd.uniform(.02, .30), K['zt'](c['cab'][3] + .1) + .026))

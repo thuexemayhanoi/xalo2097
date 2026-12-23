@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-021",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 74,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
     63548,
@@ -20,13 +20,13 @@
   "khau_hinh": 16,
   "trang_phuc": 3,
   "soi_toc": [
-    54180,
-    29715,
-    33649
+    56445,
+    30652,
+    34098
   ],
   "truot_ban_chan_mm": 3.24,
   "sai_khoa_co_chan_mm": 0.04,
-  "blend_mb": 25.7,
+  "blend_mb": 26.0,
   "tep": [
     "NGUOI-021.blend",
     "ban-nhe-dam-dong.png",
@@ -46,52 +46,21 @@
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1284,
-  "tong_giay": 1721,
-  "ram_dinh_mib": 2182.9,
+  "giay_render": 1399,
+  "tong_giay": 1843,
+  "ram_dinh_mib": 2198.8,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-021",
   "ban_nhe_tam_giac": [
-    12000,
-    12000,
-    11999
+    12760,
+    12760,
+    12759
   ],
   "loi_con_lai": [
-    "LỖI CHÍNH: bản nhẹ của người 1 và người 2 mất tóc, đầu trọc chỉ còn mảng sẫm trên da. Đây là yêu cầu chính của món. Bản nhẹ không lấy tóc sợi và lưới tóc nền short01, short04 đang bị ẩn. Gộp một lưới tóc thấp (khoảng 500 đến 800 tam giác) vào bản nhẹ trước khi giảm lưới, rồi chụp lại ban-nhe-dam-dong.png cho đủ bàn chân.",
-    "LỖI CHÍNH: đoạn ngồi xuống, khung .blend 340 đến 362. Tay cả 3 người xuyên qua đùi rồi bật lên ngang bụng ở khung 364 đến 368, cả ba làm giống hệt nhau. Sửa cùng chỗ với NGUOI-001 và cho lệch nhịp vài khung.",
-    "Tóc người 1: mép trán loang lổ, lộ da đầu thành vệt nâu; mảng tóc đen vuông trước tai trái. Người 1 và 2 có cụm tóc xù quanh tai trông như đeo tai nghe, thấy rõ ở can-mat và bảng biểu cảm.",
-    "Áo ghi lê người 2: hai cầu vai vểnh khỏi áo, lộ mặt trong đen ở preview và xoay-8-goc; gấu nách sau có góc gãy. Ép sát vai, nối kín với thân sau.",
-    "Áo thun người 1 vai và tay áo phồng như bơm hơi; áo người 1, 3 và quần gần như không nếp, không dấu dùng, trông như ma nơ canh.",
-    "Mũ người 3 trơn như nhựa, có vài đốm sẫm ở đỉnh mũ khi nhìn gần, có thể do tóc xuyên qua. Chưa đo.",
-    "Clip di-ngoi thực chỉ khoảng 12 hình/giây vì lặp hình.",
-    "Hồ sơ ghi trang_phuc 3 nhưng spec chỉ có một bộ mỗi người; không ghi lỗi mất tóc ở bản nhẹ."
+    "Mép cắt áo ghi lê của người thứ hai còn gợn khi nhìn gần",
+    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 13,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 12,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở cỡ gốc: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong. Tách 16 khung clip biểu cảm, 16 khung toàn cảnh và 9 khung ngồi ở clip đi và ngồi; phóng to mặt, tay, bàn chân, vai áo.",
-    "Mở .blend: hệ mét, 3 bộ xương 163 xương, không thiếu ảnh ngoài, không nút lỗi, không vật liệu trống.",
-    "Lỗi cũ lơ lửng 22 mm: đã hết. Đế giày cả 3 người và cả 3 bản nhẹ nằm ở z = 0.",
-    "Lỗi cũ áo ghi lê rách răng cưa: phần lớn đã hết, hai vạt trước liền, có túi, nối lên vai. Còn hở ở đỉnh vai.",
-    "Bản nhẹ: có thật, 12.000 / 12.000 / 11.999 tam giác. Liệt kê vật liệu: bản nhẹ 1 và 2 không có mặt lưới tóc nào; đỉnh cao nhất đúng bằng đỉnh sọ (1,715 m và 1,644 m). Bản nhẹ 3 có tóc và mũ.",
-    "Đo đoạn ngồi, khung 340 đến 362: tay cả 3 người lún trong đùi tới 57 đến 65 mm. Tư thế cuối thì tay đã đặt trên đùi, người 1 và 3 gần như không lún.",
-    "Đi: chân trụ đúng z = 0, mũi chân lún tối đa 12 mm, không trượt.",
-    "15 biểu cảm đủ cho cả 3 người, phân biệt được. Bảng khẩu hình và clip biểu cảm chỉ có người 1.",
-    "Thu 160 px và đen trắng: nhận ra 3 người khác nhau; ở ảnh bản nhẹ vẫn thấy ngay hai người trọc. Phiếu 2.3: câu 1, 2, 3 đạt; câu 4 không đạt vì vải trơn; câu 5 đạt một phần.",
-    "Chưa kiểm được: khớp miệng với tiếng nói thật (clip câm); khẩu hình của người 2 và 3; bản nhẹ khi ngồi; chạy lại script với cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "22",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

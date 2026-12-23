@@ -1,8 +1,8 @@
 {
   "ma": "MAY-022",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 76738,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -57,5 +57,33 @@
     "turn.mp4": 149.1
   },
   "ram_dinh_mib": 899.0,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-022"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-022",
+  "loi_con_lai": [
+    "Đầu vành chắn bùn cắt vào mép dưới vỏ trắng rồi cụt, thấy khi phóng to goc-04 và preview. Nên khoét hốc bánh hoặc cho vành dừng dưới mép vỏ.",
+    "Hai cảm biến vòng trắng trong dải đen trông hơi giống đôi mắt, đọc ra mặt hoạt hình ở goc-02. Nên thu nhỏ vòng sáng hoặc đổi sang ánh xanh lạnh.",
+    "Mặt sau là tấm trắng trơn, không khe cửa hay bản lề (goc-03).",
+    "Khớp lái, bốn khớp bánh sau và MAY-022_treo_banh không gắn vào MAY-022_asset_root. Dời gốc xe thì bánh ở lại.",
+    "Khớp chưa có giới hạn góc trong file. Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1 và 12 khung tách từ turn.mp4.",
+    "Mở .blend: 76.738 tam giác (ngưỡng 150.000), 2,65 × 8,23 × 3,21 m, đáy z = 0,0005, hệ mét. Tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đủ yêu cầu: khối trắng dài, không cabin, không cửa sổ, hai cảm biến tròn thay đèn pha.",
+    "Sáu bánh lăn đúng chiều tiến, bánh trước lái ±14 độ, không thấy lốp xuyên ra ngoài vỏ trong clip.",
+    "Thu 160 px, đen trắng: nhận ra ngay, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt, chưa ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "28",
+  "cap_nhat": "2026-12-23"
 }

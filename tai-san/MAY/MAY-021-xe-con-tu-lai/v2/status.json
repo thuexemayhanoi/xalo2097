@@ -1,8 +1,8 @@
 {
   "ma": "MAY-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 61432,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -55,5 +55,36 @@
     "turn.mp4": 120.6
   },
   "ram_dinh_mib": 894.1,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021",
+  "loi_con_lai": [
+    "Lỗi chính, kính trước MAY-021_canopy_kinh: mặt kính gợn thành hai múi, thấy rõ ở can-canh, preview và đường viền kính ở goc-02. Cần làm một mặt cong đều từ ca-pô lên mui.",
+    "Mép dưới kính trước vểnh khỏi ca-pô, hai góc chìa ra thành vạt đen nhọn (preview, goc-02, goc-04). Cần ép sát ca-pô và cắt gọn hai góc.",
+    "Đầu lốp trước cọ vào vỏ MAY-021_bas_vo khi lái hết 14 độ. Khối gầm MAY-021_Mesh_3 cắt vào phía trong cả bốn lốp.",
+    "Khớp lái, khớp bánh sau và MAY-021_treo_banh không gắn vào MAY-021_asset_root. Dời gốc xe thì bánh ở lại.",
+    "Khớp chưa có giới hạn góc trong file; giới hạn chỉ nằm ở khung hình mẫu.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1 và 12 khung tách từ turn.mp4.",
+    "Mở .blend: 61.432 tam giác (ngưỡng 150.000), 1,94 × 4,49 × 1,57 m, đáy z = 0,0005, hệ mét. Tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo độ dốc kính trước ở giữa xe: 33 độ, tụt còn 12 độ tại y = -0,96, rồi lên lại 33 độ. Kính đúng là lượn sóng, không phải do phản chiếu.",
+    "Đo mép trước kính (y = -1,46): cách nắp ca-pô 1,7 cm ở giữa, 3,6 cm ở x = 0,5.",
+    "Bánh lăn đúng chiều tiến, bánh trước lái ±14 độ. Dựng 1 ảnh thử nhỏ ở khung 7, bánh đang lái: chỗ lốp chạm vỏ gần như không thấy.",
+    "Thu 160 px, đen trắng: nhận ra xe con trắng, tách khỏi nền.",
+    "Kính đục hoàn toàn và file không có nội thất, nên yêu cầu 'không vô lăng' chỉ đúng vì không nhìn được vào trong.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt, chưa ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "28",
+  "cap_nhat": "2026-12-23"
 }

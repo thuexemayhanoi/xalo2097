@@ -1,8 +1,8 @@
 {
   "ma": "MAY-076",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 133066,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -63,5 +63,40 @@
   },
   "ram_dinh_mib": 931.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-076",
-  "ghi_chu": "Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử."
+  "ghi_chu": "Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử.",
+  "loi_con_lai": [
+    "Mảng bụng gần hở khe nhìn xuyên lên trời giữa các tấm MAY-076_gam_panel_* (x = ±4,9 và ±9,8 m). Cần đặt một tấm lót tối kín phía trên trước khi quay cảnh nhìn từ dưới lên.",
+    "Mảng bụng gần vẫn giống trần nhà ga vì phẳng và thiếu vật so cỡ. Nên thêm máy bay nhỏ, cầu công tác hoặc sương xa.",
+    "Đầu dầm đen MAY-076_gam_canh_bao chìa ra ngoài mép mảng ở can-canh; bản xa không có dầm này.",
+    "Vỏ trên và hông còn hơi giống gạch lát ở preview; vài khe ở mũi cụt giữa chừng.",
+    "File còn để hiện mặt đất 120 km, nhà và mây của cảnh chụp thử (MAY-076_nen_dat, nen_nha, nen_may). Khi đưa vào phim chỉ lấy collection MAY-076_tau_3000m hoặc MAY-076_canh_gam_30m.",
+    "Các phần của tàu không có gốc chung, khó cho tàu bay. Nắp hông chưa có giới hạn góc trong file. Vật liệu thủ tục chưa nướng ra ảnh."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Kiểm lại sau lần trả về 83 điểm. Danh sách lỗi cũ nằm ở bao-cao/v2/lo-20.json và Excel; v2/status.json hiện chỉ ghi một lỗi là vật liệu chưa nướng ra ảnh.",
+    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1 và 12 khung tách từ turn.mp4. Dựng 1 ảnh thử nhỏ mảng bụng gần.",
+    "Lỗi cũ 1, bụng xám tối: đã hết. Bụng ở goc-02 sáng khoảng 177/255, lần trước 41. Lớp lót vẫn chiếm 49% diện tích nhìn từ dưới nhưng đã sáng gần bằng tấm trắng.",
+    "Lỗi cũ 2, bản xa và mảng gần lệch màu: phần vỏ đã hết, mảng gần khoảng 170/255. Dầm đen răng trắng ở mảng gần vẫn không có trên bản xa.",
+    "Lỗi cũ 3, ô tấm nhỏ và khe đen to: đỡ nhiều, tấm to hơn, khe mảnh hơn; preview còn hơi giống gạch lát.",
+    "Lỗi cũ 4, tấm cụt lộ lớp lót: đỡ nhiều vì lớp lót đã cùng tông; ở mũi goc-02 vẫn thấy khe cụt giữa chừng.",
+    "Lỗi cũ 5, mảng gần thiếu vật so cỡ và dầm chìa ra ngoài mép: chưa sửa.",
+    "Lỗi cũ 6, clip quay từ trên: đã đổi sang nhìn từ dưới. Nắp hông mở vẫn khó thấy vì tàu nhỏ trong khung 480 × 270.",
+    "Mở .blend: tàu 68.770 và mảng gần 64.296 tam giác, tổng 133.066 (ngưỡng 150.000); tàu 1.448 × 3.001 × 290 m, hệ mét. Tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Dò tia thẳng từ dưới lên mảng gần: có 4 khe hở xuyên lên trời ở x = ±4,9 và ±9,8 m, rộng 16 đến 18 cm. Dải nâu hồng ở can-canh cùng tông với màu trời.",
+    "Thu 160 px, đen trắng: goc-02 và goc-03 rõ; preview tách nền yếu hơn nhưng vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt, chưa ghép vào nền trời của cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "28",
+  "cap_nhat": "2026-12-23"
 }

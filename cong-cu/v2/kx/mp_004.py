@@ -11,16 +11,18 @@ def kx004(bt):  # bụi cuốn sau bánh: bánh ở gốc, xe chạy về -y nê
     return s, *s.chay(120, nguon, noi=-.10, nong=1.1, xoay=2.0, tan=.40 if b else .50, nguoi=1.6, gio=(.10, V, .05), truoc=40)
 
 def kx006(bt):  # hơi nước áp suất: a phụt đứng từ nắp két, b xì ngang từ khớp ống theo hai đợt
+    from scipy import ndimage as nd
+    def loang(s, t): s.d = nd.gaussian_filter(s.d, .42)   # hơi loãng dần ra, không vỡ mảnh
     if bt == 'a':
         s = Khi((50, 50, 84), .030, seed=6, goc=(-.75, -.75, -.06)); m = (0, 0, .0)
         def nguon(s, t, dt): p = min(1, t / .25 + .2) * (.72 + .28 * nhip(t, (17, 0), (29, 1))) * (1 if t < 3.4 else max(.12, 1 - (t - 3.4) * .8)); q = s.cau(m, .062, .6); s.d = np.maximum(s.d, q * p); s.h = np.maximum(s.h, q); k = q > .05; r = s.rng.standard_normal(3) * 1.5; s.u[2][k] = 6.4 * p; s.u[0][k] = r[0]; s.u[1][k] = r[1]
-        return s, *s.chay(120, nguon, nong=1.0, xoay=1.7, tan=.80, nguoi=.8, gio=(.18, .05, 0))
+        return s, *s.chay(120, nguon, nong=1.0, xoay=.95, tan=.95, nguoi=.8, gio=(.18, .05, 0), sau=loang)
     s = Khi((92, 46, 56), .030, seed=61, goc=(-.12, -.69, -.62)); m = (0, 0, 0)
     def nguon(s, t, dt):
         p = max(0, math.sin(min(1, max(0, (t - .15) / 1.5)) * math.pi)) ** .5 + max(0, math.sin(min(1, max(0, (t - 2.3) / 2.0)) * math.pi)) ** .5; p *= .75 + .25 * nhip(t, (19, 0), (31, 2))
         if p < .03: return
         q = s.cau(m, .062, .6); s.d = np.maximum(s.d, q * min(1, p)); s.h = np.maximum(s.h, q); k = q > .05; r = s.rng.standard_normal(3) * .5; s.u[0][k] = 6.0 * p; s.u[1][k] = r[0]; s.u[2][k] = r[1]
-    return s, *s.chay(120, nguon, nong=1.9, xoay=1.1, tan=1.1, nguoi=.8, gio=(.1, .0, 0))
+    return s, *s.chay(120, nguon, nong=1.9, xoay=.7, tan=1.2, nguoi=.8, gio=(.1, .0, 0), sau=loang)
 
 def vong(D, n, g):  # nối đuôi clip vào đầu để lặp liền
     A = D[g:g + n].copy(); w = (np.arange(g, dtype=F) / g)[:, None, None, None]; A[-g:] = A[-g:] * (1 - w) + D[:g] * w; return A
@@ -37,20 +39,20 @@ def kx008(bt):  # đám cháy lớn ở dãy nhà thấp: lửa phụt qua cửa
     return s, *s.chay(120, nguon, nong=7.5, noi=.5, xoay=1.2, tan=.16, nguoi=1.05 if not b else 1.6, gio=(.75, .1, 0), truoc=40)
 
 def kx009(bt):  # nổ nhiên liệu ba cỡ: khối khí phình nhanh rồi cuộn thành nấm khói; b nhỏ, a vừa, c lớn
-    k_ = {'a': 1.0, 'b': .45, 'c': 2.1}[bt]; n = 66; s = Khi((n, n, 72), .118 * k_, seed=9 + ord(bt), goc=(-n * .059 * k_, -n * .059 * k_, -.10)); v = math.sqrt(k_); no = s.nhieu(4, 2); no2 = s.nhieu(9, 4)
+    k_ = {'a': 1.0, 'b': .45, 'c': 2.1}[bt]; n = 66; s = Khi((n, n, 72), .118 * k_, seed=9 + ord(bt), goc=(-n * .059 * k_, -n * .059 * k_, .012)); v = math.sqrt(k_); no = s.nhieu(4, 2); no2 = s.nhieu(9, 4)
     def nguon(s, t, dt):
         u = (t - .30) / (.34 * v); s.phun = None
-        if 0 <= u < 1: R = (.55 + .9 * u) * k_; q = s.cau((0, 0, .55 * k_), R, .7) * np.clip(.75 + .9 * no + .6 * no2, 0, 1.8); s.phun = (q * s.dx * 13 * (1 - u) ** 1.2 / v).astype(F); s.h = np.maximum(s.h, np.clip(q * 1.25, 0, 1.25)); s.d = np.maximum(s.d, np.clip(q * .9, 0, 1))
-        elif 1 <= u < 5: q = s.cau((0, 0, .12 * k_), .8 * k_, .8) * np.clip(.4 + no, 0, 1); s.h = np.maximum(s.h, q * .75 * (1 - (u - 1) / 4)); s.d = np.maximum(s.d, q * .5)
+        if 0 <= u < 1: R = (.55 + .9 * u) * k_; q = np.maximum(s.cau((0, 0, .55 * k_), R, .7), s.cau((0, 0, 0), R * 1.25, .6) * np.clip((.42 * k_ - s.X[2]) / (.30 * k_), 0, 1)) * np.clip(.75 + .9 * no + .6 * no2, 0, 1.8); s.phun = (q * s.dx * 13 * (1 - u) ** 1.2 / v).astype(F); s.h = np.maximum(s.h, np.clip(q * 1.25, 0, 1.25)); s.d = np.maximum(s.d, np.clip(q * .9, 0, 1))
+        elif 1 <= u < 5: q = s.cau((0, 0, 0), 1.25 * k_, .8) * np.clip(.45 + no, 0, 1); s.h = np.maximum(s.h, q * .75 * (1 - (u - 1) / 4)); s.d = np.maximum(s.d, q * .5)
     return s, *s.chay(120, nguon, nong=5.5 * v / k_ ** .15, noi=.25, xoay=1.5, tan=.07, nguoi=1.25 / v, gio=(.25 * v, 0, 0), can=.15)
 
 def kx010(bt):  # sóng xung kích: vành bụi chạy sát đất, trường giải tích theo bán kính nên không cần giải áp suất
-    b = bt == 'b'; n = 108; s = Khi((n, n, 20), .20, seed=10, goc=(-10.8, -10.8, -.1)); x, y, z = s.X; r = np.sqrt(x * x + y * y); g = np.arctan2(y, x); V = 17 if not b else 10; from scipy import ndimage as nd; rg = np.random.default_rng(3); T = rg.random((48, 128, 12)).astype(F); T2 = rg.random((24, 48, 8)).astype(F); D = []
+    b = bt == 'b'; n = 108; s = Khi((n, n, 20), .20, seed=10, goc=(-10.8, -10.8, .012)); x, y, z = s.X; r = np.sqrt(x * x + y * y); g = np.arctan2(y, x); V = 17 if not b else 10; from scipy import ndimage as nd; rg = np.random.default_rng(3); T = rg.random((48, 128, 12)).astype(F); T2 = rg.random((24, 48, 8)).astype(F); D = []
     def lay(T, a, b_, c): return nd.map_coordinates(T, [a % (T.shape[0] - 1), b_ % (T.shape[1] - 1), c % (T.shape[2] - 1)], order=1, mode='wrap', output=F)
     for f in range(120):
         t = f / 24 - .25
         if t <= 0: D.append(np.zeros(s.n, F)); continue
-        Rt = .5 + V * .62 * (1 - math.exp(-t / .62)) + V * .10 * t; day = .55 + .75 * min(1, t * 2); cao = .35 + 1.5 * (1 - math.exp(-t * 1.6)); q = r - Rt; u = q / day; cuon = lay(T, (q * 1.7 + z * .9) + 40, (g / math.tau + .5) * 126, z * 1.6 + t * 2.2) * .6 + lay(T2, (q * .7) + 20, (g / math.tau + .5) * 46, z * .7 + t) * .6; hz = np.clip(1 - z / (cao * (.55 + .9 * cuon)), 0, 1); front = np.exp(-np.clip(u, 0, 9) ** 2 * 6) * np.exp(-np.clip(-u, 0, 99) * .75); D.append((np.clip(front * hz * (.35 + 1.1 * cuon) * 1.5, 0, 1) * math.exp(-t * (.42 if not b else .6)) * min(1, t * 9) * np.clip((10.4 - np.maximum(np.abs(x), np.abs(y))) / 1.4, 0, 1)).astype(F))
+        Rt = .5 + V * .62 * (1 - math.exp(-t / .62)) + V * .10 * t; day = .55 + .75 * min(1, t * 2); cao = .35 + 1.5 * (1 - math.exp(-t * 1.6)); q = r - Rt; u = q / day; cuon = lay(T, (q * 1.7 + z * .9) + 40, (g / math.tau + .5) * 126, z * 1.6 + t * 2.2) * .6 + lay(T2, (q * .7) + 20, (g / math.tau + .5) * 46, z * .7 + t) * .6; hz = np.clip(1 - z / (cao * (.55 + .9 * cuon)), 0, 1); front = np.exp(-np.clip(u, 0, 9) ** 2 * 6) * (.72 * np.exp(-np.clip(-u, 0, 99) * .75) + .28 * np.exp(-np.clip(-u, 0, 99) * .10)); D.append((np.clip(front * hz * (.35 + 1.1 * cuon) * 1.5, 0, 1) * math.exp(-t * (.30 if not b else .42)) * min(1, t * 9) * np.clip((10.4 - np.maximum(np.abs(x), np.abs(y))) / 1.4, 0, 1)).astype(F))
     return s, np.stack(D), np.zeros_like(np.stack(D))
 
 def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở dốc
