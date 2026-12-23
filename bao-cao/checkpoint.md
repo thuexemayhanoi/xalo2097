@@ -296,3 +296,6 @@
 
 - Đợt 5/7 · V1 · lô 84: SFX-089, SFX-097, SFX-098, SFX-103, SFX-112, SFX-140, SFX-141, SFX-161, SFX-162, SFX-173 đã QA 40; 532/698 Đạt, 14 lỗi, 166 chưa Đạt.
 - Kế tiếp: SFX-174, 205, 207, 214 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 85: SFX-174, SFX-205, SFX-207, SFX-214 đã QA 40; 536/698 Đạt, 14 lỗi, 162 chưa Đạt.
+- Kế tiếp: NHAC-011 và NHAC-040, chỉ sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.

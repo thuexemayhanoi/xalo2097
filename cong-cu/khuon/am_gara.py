@@ -9,8 +9,8 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
- n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k==209 else (4 if k==204 else 3)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210,26,50,81,88,89,97,98,103,173,174,207,214);dur=20 if loop else ({2:8,203:4.0,204:1.75,205:5.35,209:10.7}.get(k,2.5))
+ n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k in (205,209) else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
   seed=2097+37*k+a;rng=np.random.default_rng(seed);noise=rng.standard_normal(n)
@@ -783,6 +783,29 @@ def asset(code,out):
     f=75+i*19.7+a*5+2.8*np.sin(math.tau*t/(8+i*.30)+i*.31)
     x+=.081*np.sin(math.tau*np.cumsum(f)/SR+i*.37)
    x*=.81+.25*np.cos(math.tau*t/10)-.092*np.cos(math.tau*t/4)
+  elif k==174:
+   x=.37*bp(152,1380)+.22*bp(281,731)
+   for i in range(14):
+    f=128+i*32+a*7+6.6*np.sin(math.tau*t/(4.1+i*.35)+i*.54)
+    ph=math.tau*np.cumsum(f)/SR
+    x+=.103*np.sin(ph+i*.538)+.036*np.sin(1.98*ph)
+   x*=.76+.27*np.cos(math.tau*t/5)+.14*np.sin(math.tau*t/4)
+  elif k==205:
+   f=52+a*7+14.2*np.sin(math.tau*t/5);ph=math.tau*np.cumsum(f)/SR
+   x=(.42*np.sin(ph)+.53*bp(32,498)+.41*bp(850,3670))*e([(0,0),(.39,.10),(1.20,.31),(2.41,.64),(3.43,1),(4.04,.59),(4.90,.11),(5.35,0)])
+   for j in range(16):x+=.25*tap(.98+j*.213,46+j%4*17,.15)
+  elif k==207:
+   x=.49*bp(258,3043)+.18*bp(1500,6200)
+   for j in range(38):
+    at=.21+j*.51+a*.061;u=np.maximum(0,t-at)
+    x+=(t>=at)*np.exp(-u/.056)*(.32*np.sin(math.tau*(622+j%6*86)*u)+.17*bp(691,4167))
+   x*=.65+.31*np.cos(math.tau*t/4)+.11*np.sin(math.tau*t/10)
+  elif k==214:
+   x=.24*bp(50,455)
+   for j in range(24):
+    at=.44+j*.81
+    for i in range(4):x+=.24/(1+i*.24)*tap(at+.035*i,88+i*21+a*5,.144+i*.022)
+   x*=.98+.24*np.cos(math.tau*t/5)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
