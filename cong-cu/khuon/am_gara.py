@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -476,6 +476,61 @@ def asset(code,out):
     z=np.roll(b,int((.89*j+.27*a)*SR))
     x+=(.44/(1+j*.43))*z*(.73+.27*np.sin(math.tau*t/(5+j*.8)+j)**2)
    x+=.043*bp(92,450)
+  elif k==131:
+   x=np.zeros(n)
+   for j in range(15):
+    at=.41+.025*j+.027*a+rng.uniform(0,.065);u=np.maximum(0,t-at)
+    x+=(.12+.021*j)*(t>=at)*np.exp(-u/.074)*(.66*bp(350,1920)+.25*bp(132,462))
+   x+=.24*tap(.94,128+a*14,.17)
+  elif k==132:
+   x=.34*bp(65,213)*e([(0,0),(.42,0),(.67,.93),(1.09,1),(1.42,.47),(2.3,.08),(2.5,0)])
+   for j in range(11):
+    at=.46+.084*j+rng.uniform(.02,.29);u=np.maximum(0,t-at)
+    x+=(.10+.021*j)*(t>=at)*np.exp(-u/(.112+.016*j))*(.61*bp(190,648)+.22*bp(1160,3290))
+  elif k==133:
+   at=.71+.042*a;u=np.maximum(0,t-at);f=515+310*np.exp(-u*5);p=math.tau*np.cumsum(f)/SR
+   x=.62*(t>=at)*np.exp(-u/.13)*np.sin(p)+.36*tap(at+.007,1632,.027)+.39*(t>=at)*np.exp(-u/.063)*bp(470,3630)
+  elif k==134:
+   x=bp(260,1820)*e([(0,0),(.19,0),(.30,.28),(.40,.76),(.53,.47),(.68,.84),(1.09,1),(1.33,.26),(1.60,0),(2.5,0)])
+   p=math.tau*np.cumsum(152+532*np.clip((t-.22)/1.1,0,1)+24*np.sin(61*t))/SR
+   x+=.36*np.sin(p)*e([(0,0),(.27,0),(.45,.53),(1.01,.83),(1.33,0),(2.5,0)])
+  elif k==143:
+   at=.54+a*.052;u=np.maximum(0,t-at)
+   x=.59*tap(at,76+a*8,.296)+.32*tap(at+.023,285,.167)+.56*(t>=at)*np.exp(-u/.19)*bp(114,718)
+   x+=.34*tap(at+.155,437,.095)+.11*tap(at+.201,723,.067)
+  elif k==144:
+   # Stage-light motif, deliberately unlike physical weapon recordings.
+   u=np.maximum(0,t-.34);p=math.tau*(660*u+330*u*u)
+   x=.66*(t>=.34)*np.exp(-u/.11)*np.sin(p)+.19*tap(.49,1356+a*82,.092)
+   x+=.16*(t>=.38)*np.exp(-np.maximum(0,t-.38)/.19)*bp(1240,3370)
+  elif k==145:
+   gate=.62+.26*np.sin(math.tau*t/4)**2+.10*np.sin(math.tau*t/5+.82*a)
+   x=gate*(.43*bp(960,4260)+.29*bp(209,839))
+   for j in range(20):x+=.051*tap((.71+.91*j+.13*a)%20,1420+(j%6)*221,.040)
+  elif k in (146,147,148):
+   # Audio-only UI motifs and fictional light cues. No real signaling, targeting, or technical reproduction.
+   table={
+    146:([.24,.46,.71,1.04],[213,419,580,718],[.079,.117,.17,.28]),
+    147:([.28,.52,.79,1.08],[714,509,714,509],[.102,.114,.125,.181]),
+    148:([.34,.49,.72],[610,885,1316],[.076,.104,.133]),
+    149:([.32,.50,.67,.86,1.22],[995,851,630,382,151],[.083,.09,.11,.16,.21]),
+    151:([.28,.49,.68],[432,694,1008],[.092,.127,.22]),
+    152:([.23,.49,.67,.89,1.24],[490,618,731,923,1287],[.095,.099,.113,.18,.22]),
+    167:([.27,.40,.56,.73],[714,951,1107,1429],[.082,.092,.112,.151]),
+    168:([.33,.63,.99],[671,531,384],[.18,.22,.29]),
+    169:([.32,.42,.58,.87],[1320,892,1510,731],[.074,.078,.091,.14]),
+    170:([.34,.63,1.03],[581,718,941],[.091,.11,.17]),
+    175:([.31,.52,.78],[622,634,932],[.082,.084,.151]),
+    201:([.39,.48],[1069,497],[.079,.231]),
+    202:([.33,.45],[581,1047],[.086,.207]),
+   }
+   at,hz,dc=table[k];x=np.zeros(n)
+   for j,(a0,f,d0) in enumerate(zip(at,hz,dc)):
+    z=a0+.022*a
+    x+=(.46+.06*(j%3))*tap(z,f+a*(.024*f),d0)+.15*tap(z+.009,f*1.52,d0*.61)
+    u=np.maximum(0,t-z)
+    x+=.073*(t>=z)*np.exp(-u/(d0*.49))*bp(1140+28*j,2870+51*j)
+   if k==149:x+=.19*hs.bulb_flicker(dur,rng,mains=50)*e([(0,0),(.32,.32),(1.41,.71),(1.98,0),(2.5,0)])
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

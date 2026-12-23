@@ -189,3 +189,6 @@
 
 - Đợt 3/7 · V1 · lô 57: SFX-075, SFX-091, SFX-092, SFX-095, SFX-096, SFX-108, SFX-109, SFX-111, SFX-119, SFX-124 đã QA 40; 368/698 Đạt, 5 lỗi, 330 chưa Đạt.
 - Kế tiếp: SFX-131, 132, 133, 134, 143, 144, 145, 146, 147, 148; chỉ tổng hợp âm thanh hư cấu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 58: SFX-131, SFX-132, SFX-133, SFX-134, SFX-143, SFX-144, SFX-145, SFX-146, SFX-147, SFX-148 đã QA 40; 378/698 Đạt, 5 lỗi, 320 chưa Đạt.
+- Kế tiếp: SFX-149, 150, 151, 152, 163, 165, 166, 167, 168, 169. Chưa viết kịch bản khi chưa đủ 698.
