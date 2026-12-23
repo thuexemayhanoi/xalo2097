@@ -1,8 +1,8 @@
 {
   "ma": "VL-012",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,37 +51,39 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.32,
   "giay_render": {
-    "preview.png": 84.78,
-    "kiem-lap.png": 41.45,
-    "can-canh.png": 79.17
+    "preview.png": 154.09,
+    "kiem-lap.png": 91.39,
+    "can-canh.png": 148.98
   },
-  "tong_giay": 205.88,
-  "ram_dinh_mib": 1021.5,
+  "tong_giay": 395.04,
+  "ram_dinh_mib": 1013.8,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Bản bẩn trên quả cầu và tấm phẳng trắng đục, vân xám, trông như đá hoa hoặc thạch cao, mất chất kim loại. Mặt rộng 6 m trông như đá mài.",
-    "Do_xuoc gần như không tác dụng trên kẽm, chỉ hiện vệt trắng mờ trên gỉ.",
-    "Gỉ thành mảng ngẫu nhiên, chưa tập trung ở nút giao sợi.",
-    "File .blend lưu trước khi sửa cong-cu/v2/vl/nut.py: Ti_le chỉ co giãn họa tiết, không co giãn độ lồi (Bump Distance là số cố định). Script hiện tại dựng ra nhóm nút khác file đã lưu. Ở Ti_le = 1 hình không đổi. Cần dựng lại.",
-    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png vẫn nằm trong v2/."
+    "Gỉ trên lưới bản bẩn nhạt. Từ xa khó phân biệt với lưới sạch; bản bẩn nên tăng Do_gi.",
+    "Do_gi từ 0 đến 0,5 gần như không đổi, rồi tăng gắt từ 0,75 (hàng cầu nhỏ trong preview). Khó chỉnh mịn.",
+    "Hoa kẽm to, cạnh sắc, trên tấm phẳng hơi giống vải rằn ri hoặc đá ghép. Trên sợi lưới thì không lộ.",
+    "Mặt rộng 6 m nhìn thẳng giống đá granit. Vật liệu này nên giữ cho sợi lưới và khung.",
+    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 17,
+    "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 18,
-    "vat_lieu_chi_tiet": 14,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 12,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _vat_lieu và _ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Object V1 còn đủ, không xê dịch.",
-    "Xem gốc preview, can-canh, kiem-lap và ảnh V1. Mẫu lưới đan sợi trên sợi dưới, có khung, nhận ra ngay.",
-    "Render thử 320×180, 8 mẫu: Do_xuoc từ 0 lên 1 chỉ đổi 1,4% điểm ảnh trên lớp kẽm, nhưng đổi 9,5% trên gỉ. Ti_le và Hat_giong có tác dụng rõ.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,09, không thấy lặp."
+    "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to hai tấm lưới và cặp cầu, tấm phẳng.",
+    "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 6768 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (274 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+    "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 11,2% điểm ảnh, xước nằm trên kẽm (lần trước 1,4%). Do_gi đổi 99%, Do_ban đổi 7%.",
+    "Lỗi cũ: bản bẩn trắng đục như thạch cao, đã hết, cầu và tấm có ánh kim. Xước không ăn vào kẽm, đã hết. Gỉ chưa dồn vào nút giao, đã sửa, thấy ám nâu ở nút giao của lưới sau. Độ lồi không theo Ti_le, đã sửa.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,05, không thấy lặp.",
+    "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "1"
+  "lo_v2": "3"
 }

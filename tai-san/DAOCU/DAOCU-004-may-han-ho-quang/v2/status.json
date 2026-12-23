@@ -1,25 +1,71 @@
 {
   "ma": "DAOCU-004",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "VL-004_son_cam": "004",
-    "thep_va": "002",
-    "khung_den": "019",
-    "crom_cu": "010",
-    "DAOCU-004_tin_hieu": "019",
-    "thep": "001"
-  },
-  "tam_giac": 1504,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 17263,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.7578,
+    0.7579,
+    0.3977
   ],
-  "giay_render": 34.34,
-  "bo_nho_dinh_mib": 491.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.7633,
+    0.7532,
+    0.4005
+  ],
+  "object_v1_giu_ten": 16,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 11,
+  "vat_lieu": [
+    "DAOCU-004_VL-001",
+    "DAOCU-004_VL-004",
+    "DAOCU-004_VL-009",
+    "DAOCU-004_VL-010",
+    "DAOCU-004_VL-016",
+    "DAOCU-004_VL-017",
+    "DAOCU-004_VL-019",
+    "DAOCU-004_son_xam"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 39.81,
+    "goc-2.png": 15.36,
+    "can-canh.png": 52.06
+  },
+  "ram_dinh_mib": 842.8,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Giắc cắm giữa đè lên khe gió thứ tư; giắc phải đè cả viền và ốc góc.",
+    "Khe gió là thanh cao su nổi, không phải khe lõm.",
+    "Dấu của chữ \"HÀN HỒ QUANG\" lấn lên viền cam phía trên bảng.",
+    "Núm vặn dùng vân cao su quá thô.",
+    "Hai object V1 bị làm rỗng: cảnh cũ gọi theo tên này sẽ mất quai và dây.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
+    "Mở .blend bằng kiem_ky_thuat.py: 17.263 tam giác (giới hạn 20.000), 0,763×0,753×0,400 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Đo khe: 6 vòng chống gập ở kìm hàn không chạm tay cầm trong khoảng 0,8 mm; ở cỡ ảnh giao không nhận ra.",
+    "DAOCU-004_quai và DAOCU-004_day còn tên nhưng 0 tam giác, hình thật nằm ở _quai_luoi_v2 và _day_luoi_v2.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "4"
 }

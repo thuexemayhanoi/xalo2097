@@ -170,7 +170,7 @@ def d079(D):  # rào chắn: chân đế cao su có tay xách, cột thép lỗ 
     return dict(goc=(-26, 16), can=((-.30, -.08, .62), .36, -22, 12), note='Thêm hai đèn cảnh báo trên đầu cột')
 
 def d080(D):  # dải phân cách bê tông: hình thang chân loe, rãnh nâng, móc thép nối, mép sứt lộ cốt thép, vệt lốp, rêu ẩm chân, tấm phản quang
-    bt = D.vl('028', .55, .4, .2, 1, 2); am = D.vl('029', .7, .4, .3); sat = D.vl('003', .5, .4, .8); vang = D.vl('005', .5, .5, .3); pq = D.tron('phan_quang', (1, .50, .06), .25, 0, .5); lop = D.tron('vet_lop', (.018, .018, .018), .9); son = D.paint((.50, .42, .10), ban=.5, xuoc=.6, gi=0, rough=.85, coat=0, ten='son_so'); W = .930
+    bt = D.vl('028', .55, .4, .2, 1, 2); am = D.vl('029', .7, .4, .3); sat = D.vl('003', .5, .4, .8); vang = D.vl('005', .5, .5, .3); pq = D.tron('phan_quang', (1, .50, .06), .25, 0, .5); lop = D.tron('vet_lop', (.115, .110, .105), .95); son = D.paint((.50, .42, .10), ban=.5, xuoc=.6, gi=0, rough=.85, coat=0, ten='son_so'); W = .930
     H = [(0, .298), (.075, .298), (.255, .178), (.620, .118), (.665, .110), (.680, .095)]
     def be(z): i = next(i for i in range(len(H) - 1) if H[i][0] <= z <= H[i + 1][0]); t = (z - H[i][0]) / (H[i + 1][0] - H[i][0]); return H[i][1] + (H[i + 1][1] - H[i][1]) * t
     SU = [(Vector((-.93, -.11, .66)), .095), (Vector((.62, -.11, .675)), .070), (Vector((.93, -.27, .10)), .085), (Vector((-.35, -.298, .02)), .060), (Vector((.10, .11, .675)), .05)]
@@ -188,6 +188,6 @@ def d080(D):  # dải phân cách bê tông: hình thang chân loe, rãnh nâng,
     D.them('cot_thep_va_moc', L, sat); L = Luoi(); [L.tube(smooth([(x - .045, 0, .672), (x - .045, 0, .705), (x - .02, 0, .722), (x + .02, 0, .722), (x + .045, 0, .705), (x + .045, 0, .672)], 3), .0085, 9) for x in (-.45, .45)]; D.them('quai_cau', L, sat)
     for n, x in enumerate((-.60, 0, .60)): y = -be(.52); t = math.degrees(math.atan2(.06, .365)); L = Luoi().box((x, y - .006, .5195), (.165, .012, .098), .004, 2, (-t, 0, 0), 0); L.box((x, y - .0125, .5195), (.145, .004, .078), .001, 1, (-t, 0, 0), 1); [L.tube([(x + a, y - .0155 - .0, .5195 - .036), (x + a, y - .0150 + .012, .5195 + .036)], .0014, 4, 1) for a in [(-.064 + .016 * i) for i in range(9)]]; D.thay(ngoac(D, 'phan_quang', n), L, vang, pq)
     L = Luoi(); rnd = random.Random(80)
-    for a, b, z0, h, dz in ((-.78, -.18, .10, .045, .10), (-.05, .42, .16, .035, .06), (.30, .85, .075, .05, .03)): L.grid(30, 4, lambda u, v: (lambda x, z: Vector((x, -be(z) - .0016, z)))(a + (b - a) * u, z0 + dz * u + h * (v - .5) * (.3 + .7 * math.sin(u * math.pi)) + .006 * noise.noise(Vector((u * 30, v * 3, a)))))
+    for a, b, z0, h, dz in ((-.78, -.18, .10, .045, .10), (-.05, .42, .16, .035, .06), (.30, .85, .075, .05, .03)): L.grid(30, 4, lambda u, v: (lambda x, z: Vector((x, -be(z) - .0016, z)))(a + (b - a) * u, z0 + dz * u + h * .42 * (v - .5) * (.3 + .7 * math.sin(u * math.pi)) + .006 * noise.noise(Vector((u * 30, v * 3, a)))))
     D.them('vet_lop', L, lop, goc=60); q = Luoi().text('SỐ 9 · 14', .105, (0, 0, 0), (0, 0, 0), 0, .0001); L = Luoi().raw([(v.x + .30, -be(.385 + v.y) - .0014, .385 + v.y) for v in q.v], q.f); D.them('chu_phun', L, son)
     return dict(goc=(-28, 16), can=((-.62, -.18, .48), .34, -26, 14))

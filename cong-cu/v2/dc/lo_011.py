@@ -110,7 +110,9 @@ def d019(D):  # pa lăng xích: giữ toàn bộ xích và móc V1, dựng lại
         for sl in o.material_slots:
             if sl.material and sl.material.name in m: sl.material = m[sl.material.name]
         if o.type == 'CURVE' and o.name[10:].startswith('xich_'): D.mat_xich(o, gi if o.name[-1] in '1' else thep, 6, 6, .13)
-        elif o.type == 'CURVE': o.data.bevel_resolution = 2; o.data.resolution_u = min(o.data.resolution_u, 5); D.done.add(o.name)
+        elif o.type == 'CURVE':
+            o.data.bevel_resolution = 2; o.data.resolution_u = min(o.data.resolution_u, 5); D.done.add(o.name)
+            if 'son_bong' in o.name or 'vet_mo' in o.name: o.data = o.data.copy(); o.data.transform(Matrix.Translation(o.matrix_world.to_3x3().inverted() @ Vector((0, .0076, 0))))
     z = .510; hexr = lambda r, n=6, off=0: [(r * math.cos(R(off + i * 360 / n)), r * math.sin(R(off + i * 360 / n))) for i in range(n)]
     P = []; [P.extend(arc(.050 * math.cos(R(c)) * 1.15, .050 * math.sin(R(c)) * 1.15, .049, c - 30, c + 30, 5)) for c in range(0, 360, 60)]; L = Luoi().prism(P, .104, (0, 0, z), (90, 0, 0), .006, seg=3); [L.ring((0, y, z), .099, .0030, 'Y', 48, 6) for y in (-.020, .020)]; L.box((-.040, 0, .604), (.050, .060, .026), .006, 2); L.box((-.035, 0, .413), (.045, .050, .022), .005, 2); L.box((.082, .024, .425), (.066, .030, .040), .006, 2); D.thay('than_cam', L, cam)
     L = Luoi().prism(P, .012, (0, -.060, z), (90, 0, 0), .002); D.thay('mep_vien', L, thep); P2 = [(x * .90, y * .90) for x, y in P]; L = Luoi().prism(P2, .018, (0, -.0705, z), (90, 0, 0), .005, seg=3); L.ring((0, -.0795, z), .040, .0022, 'Y', 40, 6); [L.box((math.cos(R(a)) * .055, -.079, z + math.sin(R(a)) * .055), (.026, .004, .006), .0015, 1, (0, -a, 0)) for a in range(30, 360, 60)]; D.thay('nop_son', L, cam)

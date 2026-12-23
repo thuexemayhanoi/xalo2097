@@ -51,37 +51,39 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 105.73,
-    "kiem-lap.png": 54.15,
-    "can-canh.png": 100.76
+    "preview.png": 98.3,
+    "kiem-lap.png": 52.39,
+    "can-canh.png": 102.93
   },
-  "tong_giay": 261.15,
-  "ram_dinh_mib": 971.3,
+  "tong_giay": 254.13,
+  "ram_dinh_mib": 972.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Mặt đứng cam đậm như sơn mới, chỉ mặt ngửa mới bạc màu. Đậm hơn hẳn V1 và cabin MAY-001 V2, cần khớp tông trước khi gắn lên xe.",
-    "Mảng bong nằm giữa tấm, cạnh và góc hộp gần như còn nguyên sơn, chưa đúng chỗ hay cọ.",
-    "Mặt sơn hộp và ống hơi mịn, nghiêng về nhựa.",
-    "File .blend lưu trước khi sửa cong-cu/v2/vl/nut.py: Ti_le chỉ co giãn họa tiết, không co giãn độ lồi (Bump Distance là số cố định). Script hiện tại dựng ra nhóm nút khác file đã lưu. Ở Ti_le = 1 hình không đổi. Cần dựng lại.",
-    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png vẫn nằm trong v2/."
+    "Xước rất mờ. Do_xuoc kéo hết mức vẫn chỉ ra vài vệt xám mảnh, ở trung cảnh gần như không thấy.",
+    "Mảng bong vẫn chủ yếu nằm giữa tấm. Cạnh và góc hộp, đầu bu lông gần như nguyên sơn, chưa đúng chỗ hay cọ; mới có vài vết nhỏ ở mép tấm và gờ.",
+    "Bản sạch lì và mịn, quả cầu và tấm phẳng hơi giống đất nung hoặc nhựa mờ.",
+    "Viền sơn lót xám quanh mỗi mảng gỉ gần đều nhau, nhìn cận hơi giống bản đồ.",
+    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 17,
     "ty_le_dang_chuyen_dong": 18,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 12,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
     "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _vat_lieu và _ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Object V1 còn đủ, không xê dịch.",
-    "Xem gốc preview, can-canh, kiem-lap, ảnh V1 và MAY-001/v2/preview.png. Thấy đủ sơn, sơn lót, gỉ, xước, ố.",
-    "Đo màu: mặt ngửa bão hòa 0,50; mặt đứng 0,85 đến 0,89. V1 là 0,48. Hông cabin MAY-001 V2 là 0,41.",
-    "Mặt rộng 6 m: tự tương quan cao nhất 0,11, không thấy lặp."
+    "Xem ảnh gốc V1, preview, can-canh, kiem-lap; xem MAY-001/v2/preview.png để so tông.",
+    "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 376 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (237 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+    "Đo màu trên preview: mặt đứng bão hòa 0,62 đến 0,64 (lần trước 0,85 đến 0,89), mặt ngửa 0,37 đến 0,39. Mặt đứng đã bạc, hết cảnh cam đậm như mới.",
+    "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_gi 0 lên 1 đổi 91% điểm ảnh; Do_xuoc 0 lên 1 chỉ đổi 2,6%; Do_ban, Ti_le, Hat_giong đều có tác dụng.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,15, không thấy lặp.",
+    "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "1"
+  "lo_v2": "3"
 }

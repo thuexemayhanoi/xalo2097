@@ -1,22 +1,69 @@
 {
   "ma": "DAOCU-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "khung_den": "019",
-    "thep_va": "002",
-    "kinh": "021"
-  },
-  "tam_giac": 388,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
+  "tam_giac": 11340,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.245,
+    0.2768,
+    0.28
   ],
-  "giay_render": 24.91,
-  "bo_nho_dinh_mib": 491.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.26,
+    0.2661,
+    0.2818
+  ],
+  "object_v1_giu_ten": 4,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "vat_lieu": [
+    "DAOCU-005_VL-001",
+    "DAOCU-005_VL-004",
+    "DAOCU-005_VL-010",
+    "DAOCU-005_VL-019",
+    "DAOCU-005_VL-019.001",
+    "DAOCU-005_VL-021",
+    "DAOCU-005_VL-051"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 28.18,
+    "goc-2.png": 9.67,
+    "can-canh.png": 57.78
+  },
+  "ram_dinh_mib": 842.8,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Quai đội đầu treo rời sau mặt nạ 30 mm. Nhìn ngang hoặc khi nhân vật đội là thấy ngay. Phải kéo núm về sát mép vỏ và thêm chốt xuyên.",
+    "Kính gần như đen phẳng, không có phản chiếu, vết bắn hàn.",
+    "Vỏ ít dấu cháy, dấu tay cầm và dầu.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
+    "Mở .blend bằng kiem_ky_thuat.py: 11.340 tam giác (giới hạn 20.000), 0,260×0,266×0,282 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Đo khe: hai núm chỉnh và quai đội đầu cách vỏ mặt nạ gần nhất 30 mm, không có chốt nối. Ảnh thử nhìn ngang thấy rõ khoảng hở.",
+    "Ở V1 quai đi tới y = -7 mm, nằm trong thân mặt nạ, nên đây là lỗi mới của V2.",
+    "Phần khung kính, kính và vỏ thì nối liền.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "4"
 }

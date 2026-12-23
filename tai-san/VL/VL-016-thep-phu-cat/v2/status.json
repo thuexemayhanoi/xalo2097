@@ -1,0 +1,91 @@
+{
+  "ma": "VL-016",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-016_mau_sach",
+    "VL-016_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.15,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.7,
+    "Do_xuoc": 0.5,
+    "Do_gi": 0.5,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.5,
+  "giay_render": {
+    "preview.png": 129.53,
+    "kiem-lap.png": 60.01,
+    "can-canh.png": 116.75
+  },
+  "tong_giay": 306.67,
+  "ram_dinh_mib": 955.2,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Không có xước. Do_xuoc hiện trong bảng thông số và status.json (bản bẩn đặt 0,5) nhưng không nối vào đâu. Chuẩn V2 yêu cầu có xước. Nhận ra: đổi Do_xuoc từ 0 sang 1, ảnh y nguyên.",
+    "Bản bẩn trên tấm phẳng phủ cát 100%, không còn chút thép nào. Preview trông như ván ép hoặc bìa, can-canh như bảng bần ghim đinh, kiem-lap như vải nỉ nâu có sợi ngang.",
+    "Vì cát che kín nên Do_gi vô hiệu trên mặt ngửa bản bẩn, chưa đạt ý \"chỉnh được độ gỉ\". Không ảnh giao nào cho thấy rõ gỉ.",
+    "Phần thép hở là vệt dọc nhòe, giống ảnh bị rung, thiếu vết cát mài và xước.",
+    "Vùng chuyển từ cát sang thép trên tấm đứng nhăn như sơn rộp.",
+    "status.json để loi_con_lai trống, không ghi Do_xuoc vô hiệu. Thư mục v2/ chưa có VL-016.py để dựng lại."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to tấm bu lông và cặp cầu, tấm phẳng.",
+    "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 4804 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (158 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+    "Đọc nhóm nút trong .blend: đầu vào Do_xuoc có 0 dây nối. Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 0,0% điểm ảnh.",
+    "Do_gi có nối, nhưng 0 lên 1 trên tấm phẳng bản bẩn đổi 0,0% điểm ảnh vì cát che kín. Do_ban, Ti_le, Hat_giong có tác dụng rõ.",
+    "Có thêm một ảnh thử hộp bản sạch: cát dày, mép vón, viền cát trên cạnh hộp trông thật.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,07, không thấy lặp.",
+    "Chưa kiểm được: Do_gi trên phần thép hở (đã dừng dựng để nhường máy). Chưa kiểm được: gắn lên xe hay cảnh thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "3"
+}

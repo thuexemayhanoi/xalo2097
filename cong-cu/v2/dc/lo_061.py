@@ -29,7 +29,7 @@ def d061(D):  # đèn pin nhôm: đầu có khía tản nhiệt, chóa bạc, k�
     cap(D, .203, f); return dict(goc=(-142, 20), can=((-.32, .02, .05), .22, -150, 14))
 
 def d062(D):  # chăn len gấp ba lớp: mép cuộn tròn, sọc dệt, mũi viền, tua len; bản cũ vá và xù
-    len_ = [nhuom(D, '052', (.30, .095, .055), 'len_do_moi', 3.0, .08, .1), nhuom(D, '052', (.25, .10, .07), 'len_do_cu', 2.6, .6, .7, seed=3)]; kem = [nhuom(D, '052', (.56, .48, .34), 'len_kem_moi', 3.0, .08, .1), nhuom(D, '052', (.46, .38, .26), 'len_kem_cu', 2.6, .6, .7, seed=5)]; chi = [D.tron('chi', (.60, .53, .38), .9), D.tron('chi_cu', (.44, .37, .26), .95)]; va = D.vl('049', .5, .5, 0, .6)
+    len_ = [nhuom(D, '052', (.30, .095, .055), 'len_do_moi', 1.15, .08, .1), nhuom(D, '052', (.25, .10, .07), 'len_do_cu', 1.05, .6, .7, seed=3)]; kem = [nhuom(D, '052', (.56, .48, .34), 'len_kem_moi', 1.15, .08, .1), nhuom(D, '052', (.46, .38, .26), 'len_kem_cu', 1.05, .6, .7, seed=5)]; chi = [D.tron('chi', (.60, .53, .38), .9), D.tron('chi_cu', (.44, .37, .26), .95)]; va = D.vl('049', .5, .5, 0, .6)
     def f(x0, cu, n):
         rnd = random.Random(62 + n)
         for j, nm in enumerate(nhom(D, 'lop_chan_gap', n)):

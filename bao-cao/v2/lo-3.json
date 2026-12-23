@@ -1,0 +1,123 @@
+[
+ {
+  "ma": "VL-004",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh gốc V1, preview, can-canh, kiem-lap; xem MAY-001/v2/preview.png để so tông.",
+   "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 376 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (237 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+   "Đo màu trên preview: mặt đứng bão hòa 0,62 đến 0,64 (lần trước 0,85 đến 0,89), mặt ngửa 0,37 đến 0,39. Mặt đứng đã bạc, hết cảnh cam đậm như mới.",
+   "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_gi 0 lên 1 đổi 91% điểm ảnh; Do_xuoc 0 lên 1 chỉ đổi 2,6%; Do_ban, Ti_le, Hat_giong đều có tác dụng.",
+   "Mặt rộng 6 m: tự tương quan cao nhất 0,15, không thấy lặp.",
+   "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
+  ],
+  "loi_con_lai": [
+   "Xước rất mờ. Do_xuoc kéo hết mức vẫn chỉ ra vài vệt xám mảnh, ở trung cảnh gần như không thấy.",
+   "Mảng bong vẫn chủ yếu nằm giữa tấm. Cạnh và góc hộp, đầu bu lông gần như nguyên sơn, chưa đúng chỗ hay cọ; mới có vài vết nhỏ ở mép tấm và gờ.",
+   "Bản sạch lì và mịn, quả cầu và tấm phẳng hơi giống đất nung hoặc nhựa mờ.",
+   "Viền sơn lót xám quanh mỗi mảng gỉ gần đều nhau, nhìn cận hơi giống bản đồ.",
+   "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
+  ],
+  "nhan_xet": "Tông cam bạc giờ đồng đều và gần với cabin Trâu Sắt, tấm có bu lông trông thuyết phục ở trung cảnh. Nên cho xước rõ hơn và mòn ở cạnh khi lên V3.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-010",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to tấm bu lông và cặp cầu, tấm phẳng.",
+   "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 376 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (286 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+   "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 13,0% điểm ảnh, xước nằm trên crom (lần trước 0,6%). Do_gi đổi 76%, Do_ban đổi 29%.",
+   "Lỗi cũ: xước không ăn vào crom, đã hết. Viền trắng quanh gỉ, đã hết, thay bằng quầng nâu. Rỗ tròn đều như giọt nước, phần lớn đã hết, rỗ nay sẫm và không đều. Độ lồi không theo Ti_le, đã sửa.",
+   "Mặt rộng 6 m: tự tương quan cao nhất 0,11, không thấy lặp.",
+   "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
+  ],
+  "loi_con_lai": [
+   "Chỗ rỗ bắt đèn vẫn lóe trắng thành đám, nhìn cận giống vụn kính hoặc sơn trắng bắn. Thấy ở nửa phải can-canh.png và giữa tấm bu lông.",
+   "Mảng gỉ cam tươi, vân mềm, nhìn cận hơi giống lửa; nên sẫm và nhiều hạt hơn.",
+   "Mặt phẳng lớn nhìn thẳng (kiem-lap) ra đá xám đốm cam, mất cảm giác crom. Chỉ nên dùng cho chi tiết nhỏ và cong.",
+   "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
+  ],
+  "nhan_xet": "Đọc ra crom cũ ngay, xước và rỗ đã đúng chỗ. Dùng được ở trung cảnh, tránh quay sát chỗ rỗ bắt đèn.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-012",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to hai tấm lưới và cặp cầu, tấm phẳng.",
+   "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 6768 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (274 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+   "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 11,2% điểm ảnh, xước nằm trên kẽm (lần trước 1,4%). Do_gi đổi 99%, Do_ban đổi 7%.",
+   "Lỗi cũ: bản bẩn trắng đục như thạch cao, đã hết, cầu và tấm có ánh kim. Xước không ăn vào kẽm, đã hết. Gỉ chưa dồn vào nút giao, đã sửa, thấy ám nâu ở nút giao của lưới sau. Độ lồi không theo Ti_le, đã sửa.",
+   "Mặt rộng 6 m: tự tương quan cao nhất 0,05, không thấy lặp.",
+   "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
+  ],
+  "loi_con_lai": [
+   "Gỉ trên lưới bản bẩn nhạt. Từ xa khó phân biệt với lưới sạch; bản bẩn nên tăng Do_gi.",
+   "Do_gi từ 0 đến 0,5 gần như không đổi, rồi tăng gắt từ 0,75 (hàng cầu nhỏ trong preview). Khó chỉnh mịn.",
+   "Hoa kẽm to, cạnh sắc, trên tấm phẳng hơi giống vải rằn ri hoặc đá ghép. Trên sợi lưới thì không lộ.",
+   "Mặt rộng 6 m nhìn thẳng giống đá granit. Vật liệu này nên giữ cho sợi lưới và khung.",
+   "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
+  ],
+  "nhan_xet": "Đã ra chất thép mạ kẽm, lưới nhận ra ngay. Dùng được ở trung cảnh, cần đẩy Do_gi lên nếu muốn thấy lưới cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-016",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to tấm bu lông và cặp cầu, tấm phẳng.",
+   "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 4804 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (158 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+   "Đọc nhóm nút trong .blend: đầu vào Do_xuoc có 0 dây nối. Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 0,0% điểm ảnh.",
+   "Do_gi có nối, nhưng 0 lên 1 trên tấm phẳng bản bẩn đổi 0,0% điểm ảnh vì cát che kín. Do_ban, Ti_le, Hat_giong có tác dụng rõ.",
+   "Có thêm một ảnh thử hộp bản sạch: cát dày, mép vón, viền cát trên cạnh hộp trông thật.",
+   "Mặt rộng 6 m: tự tương quan cao nhất 0,07, không thấy lặp.",
+   "Chưa kiểm được: Do_gi trên phần thép hở (đã dừng dựng để nhường máy). Chưa kiểm được: gắn lên xe hay cảnh thật."
+  ],
+  "loi_con_lai": [
+   "Không có xước. Do_xuoc hiện trong bảng thông số và status.json (bản bẩn đặt 0,5) nhưng không nối vào đâu. Chuẩn V2 yêu cầu có xước. Nhận ra: đổi Do_xuoc từ 0 sang 1, ảnh y nguyên.",
+   "Bản bẩn trên tấm phẳng phủ cát 100%, không còn chút thép nào. Preview trông như ván ép hoặc bìa, can-canh như bảng bần ghim đinh, kiem-lap như vải nỉ nâu có sợi ngang.",
+   "Vì cát che kín nên Do_gi vô hiệu trên mặt ngửa bản bẩn, chưa đạt ý \"chỉnh được độ gỉ\". Không ảnh giao nào cho thấy rõ gỉ.",
+   "Phần thép hở là vệt dọc nhòe, giống ảnh bị rung, thiếu vết cát mài và xước.",
+   "Vùng chuyển từ cát sang thép trên tấm đứng nhăn như sơn rộp.",
+   "status.json để loi_con_lai trống, không ghi Do_xuoc vô hiệu. Thư mục v2/ chưa có VL-016.py để dựng lại."
+  ],
+  "nhan_xet": "Tấm đứng và hộp đọc được là thép bám cát, nhưng mặt ngửa bản bẩn chỉ còn cát. Cần nối Do_xuoc, giảm độ phủ để hở thép và gỉ, làm lại vân thép hở.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

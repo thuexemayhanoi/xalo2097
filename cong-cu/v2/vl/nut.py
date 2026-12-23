@@ -156,7 +156,7 @@ class Shader(G):
         x, y, z = s.sep(s.raw)
         fz = s.mul(s.m('GREATER_THAN', nz, nx), s.m('GREATER_THAN', nz, ny)); fx = s.mul(s.m('GREATER_THAN', nx, ny), s.inv(fz))
         u = s.mixf(fx, x, y); vv = s.mixf(fz, z, y)
-        mv = s.node('ShaderNodeMix', data_type='VECTOR'); au, av, aw = s.sep(at.outputs['Vector']); s.w(mv.inputs[0], s.m('GREATER_THAN', aw, .5)); s.w(mv.inputs[4], s.cmb(u, vv, 0.0)); s.w(mv.inputs[5], s.cmb(au, av, 0.0))
+        mv = s.node('ShaderNodeMix', data_type='VECTOR'); au, av, aw = s.sep(at.outputs['Vector']); s.aw = aw; s.w(mv.inputs[0], s.m('GREATER_THAN', aw, .5)); s.w(mv.inputs[4], s.cmb(u, vv, 0.0)); s.w(mv.inputs[5], s.cmb(au, av, 0.0))
         s.UV = s.va(s.vs(mv.outputs[1], k), s.cmb(s.mul(seed, 3.1), s.mul(seed, 1.7), 0.0))
         s.b = s.node('ShaderNodeBsdfPrincipled')
 
@@ -182,7 +182,11 @@ def attach(mat, group, values, nhe=None):
     for a, v in values.items():
         if a in q.inputs: q.inputs[a].default_value = v
     nt.links.new(q.outputs[0], o.inputs['Surface'])
-    if nhe:  # tia khuếch tán phụ chỉ đọc màu trung bình: ảnh gần như không đổi, đỡ khoảng 40% thời gian tính
+    trong = {'VL-021': (.82, .88, .86), 'VL-022': (.78, .84, .83), 'VL-023': (.60, .60, .56), 'VL-024': (.66, .74, .78), 'VL-037': (.66, .84, .88), 'VL-038': (.62, .78, .84)}.get(group.name[:6])
+    if trong:  # ánh sáng lọt qua kính, băng để vật phía sau không bị tối đen
+        lp = nt.nodes.new('ShaderNodeLightPath'); d = nt.nodes.new('ShaderNodeBsdfTransparent'); d.inputs[0].default_value = (*trong, 1); x = nt.nodes.new('ShaderNodeMixShader'); k = nt.nodes.new('ShaderNodeMath'); k.operation = 'MAXIMUM'; lp.location, d.location, x.location, k.location = (-300, 300), (-60, 220), (120, 60), (-120, 340)
+        nt.links.new(lp.outputs['Is Shadow Ray'], k.inputs[0]); nt.links.new(lp.outputs['Is Diffuse Ray'], k.inputs[1]); nt.links.new(k.outputs[0], x.inputs[0]); nt.links.new(q.outputs[0], x.inputs[1]); nt.links.new(d.outputs[0], x.inputs[2]); nt.links.new(x.outputs[0], o.inputs['Surface'])
+    elif nhe:  # tia khuếch tán phụ chỉ đọc màu trung bình: ảnh gần như không đổi, đỡ khoảng 40% thời gian tính
         lp = nt.nodes.new('ShaderNodeLightPath'); d = nt.nodes.new('ShaderNodeBsdfDiffuse'); d.inputs[0].default_value = (*nhe, 1); x = nt.nodes.new('ShaderNodeMixShader'); lp.location, d.location, x.location = (-300, 300), (-60, 220), (120, 60)
         nt.links.new(lp.outputs['Is Diffuse Ray'], x.inputs[0]); nt.links.new(q.outputs[0], x.inputs[1]); nt.links.new(d.outputs[0], x.inputs[2]); nt.links.new(x.outputs[0], o.inputs['Surface'])
     return q

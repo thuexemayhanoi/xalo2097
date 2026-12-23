@@ -28,3 +28,5 @@ Loại ngay: thiếu giấy phép, giống tác phẩm có sẵn, logo thật, �
 Ghi một file JSON tại đường dẫn được giao: danh sách
 `{"ma","diem":{6 tiêu chí},"loai_ngay":false,"bang_chung":["đã mở gì, đo được gì"],"loi_con_lai":["..."],"nhan_xet":"1-2 câu","cho_qa":false,"nguoi_kiem":"Người kiểm độc lập, không tham gia dựng"}`.
 Tiếng Việt, câu ngắn. Mã dưới 85 phải nêu lỗi cụ thể và cách nhận ra. Nếu được giao kiểm lại nền V1 của một mã, thêm `"v1":{"dat":true,"qa":"..."}` theo 4 điều kiện ở mục 4.1.
+
+- **Không tự dựng ảnh thử hàng loạt.** Chấm theo ảnh trong `v2/` và số đo. Chỉ dựng tối đa 1 ảnh nhỏ (≤480×270, ≤8 mẫu) cho mã mà ảnh đã giao không đủ để kết luận; điều chưa kiểm được thì ghi rõ trong bằng chứng.

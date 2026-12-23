@@ -48,13 +48,13 @@ def run(code, fast=False):
     c2 = mk('camera_can', (-.47 * S, -1.62 * S, .92 * S), (-.47 * S, -.40 * S, .18 * S), c.get('can', 85))
     if c.get('chinh'):
         sh_after = c['chinh']; [setattr(sc.view_settings, a, b) for a, b in sh_after.items()]
-    sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .04; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 8; cy.transparent_max_bounces = 12; cy.sample_clamp_indirect = 6; cy.seed = 11; cy.caustics_refractive = False; cy.caustics_reflective = False
+    sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .05; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 6; cy.transparent_max_bounces = 12; cy.sample_clamp_indirect = 6; cy.seed = 11; cy.caustics_refractive = False; cy.caustics_reflective = False
     sc.render.use_persistent_data = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGB'; sc.render.resolution_percentage = 50 if fast else 100; sc.render.film_transparent = False
     bpy.context.preferences.filepaths.save_version = 0; times = {}
     if fast == 'kiem': print('V2_KIEM', code, 'nút', len(grp.nodes), 'cảnh báo', [n.name for n in grp.nodes if n.bl_idname == 'NodeUndefined'], flush=True); return
     def shot(cam, name, w, h, spp, sunny):
         t = time.monotonic(); so.hide_render = not sunny; sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = spp if not fast else max(8, spp // 3); sc.render.filepath = str(out / name); bpy.ops.render.render(write_still=True); times[name] = round(time.monotonic() - t, 2)
-    shot(cam, 'preview.png', 1120, 630, c.get('spp', 24), False); shot(c1, 'kiem-lap.png', 960, 540, 10, True); shot(c2, 'can-canh.png', 960, 540, 18, False)
+    shot(cam, 'preview.png', 960, 540, min(20, c.get('spp', 20)), False); shot(c1, 'kiem-lap.png', 800, 450, 9, True); shot(c2, 'can-canh.png', 800, 450, 15, False)
     sc.camera = cam; so.hide_render = True; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; sc.render.filepath = '//preview.png'
     assert all([tuple(r) for r in sc.objects[n].matrix_basis] == v for n, v in before.items()), 'V1 bị xê dịch'
     bpy.ops.wm.save_as_mainfile(filepath=str(out / (code + '.blend')), compress=True)

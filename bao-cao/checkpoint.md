@@ -400,3 +400,5 @@
 - V2 lô 0 (2026-12-23): Đạt MAY-001; Lỗi không; Chờ QA không. Đạt ≥85: 1 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 697 · Tổng: 698. Kế tiếp: VL-001.
 - V2 lô 1 (2026-12-23): Đạt VL-001, VL-002, VL-004, VL-011, VL-013, VL-017, VL-019, VL-021; Lỗi VL-010, VL-012; Chờ QA không. Đạt ≥85: 9 · Lỗi: 2 · Chờ QA: 0 · Còn lại: 687 · Tổng: 698. Kế tiếp: VL-010, VL-012 sửa lần 1; rồi VL-003.
 - V2 lô 2 (2026-12-23): Đạt VL-003, VL-005, VL-006, VL-007, VL-008, VL-009; Lỗi VL-014, VL-015, VL-018; Chờ QA không. Đạt ≥85: 15 · Lỗi: 5 · Chờ QA: 0 · Còn lại: 678 · Tổng: 698. Kế tiếp: Lô 3: kiểm lại VL-004, 010, 012 và kiểm VL-016; sửa VL-014, 015, 018.
+- V2 lô 3 (2026-12-23): Đạt VL-004, VL-010, VL-012; Lỗi VL-016; Chờ QA không. Đạt ≥85: 17 · Lỗi: 4 · Chờ QA: 0 · Còn lại: 677 · Tổng: 698. Kế tiếp: DAOCU-001.
+- V2 lô 4 (2026-12-23): Đạt DAOCU-001, DAOCU-003, DAOCU-004, DAOCU-007; Lỗi DAOCU-002, DAOCU-005, DAOCU-006, DAOCU-008, DAOCU-009, DAOCU-010; Chờ QA không. Đạt ≥85: 21 · Lỗi: 10 · Chờ QA: 0 · Còn lại: 667 · Tổng: 698. Kế tiếp: DAOCU-011.

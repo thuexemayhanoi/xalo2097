@@ -73,7 +73,9 @@ class May(DaoCu):
         except TypeError: pass
         sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
         if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
-            for q, n, az in (C[0], C[2]): san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
+            for q, n, az in ((C[0],) if os.environ.get("XEM_1") else (C[0], C[2])): san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
+            if not os.environ.get("XEM_1") and any(abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
+                s.khoa(3); sc.frame_set(2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
             if fast and n in ('goc-02.png', 'goc-04.png'): continue

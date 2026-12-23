@@ -143,7 +143,7 @@ def d057(D):  # thùng pin: hộp thép có vách đen, sáu cell vàng quấn n
     cap(D, .359, f); return dict(goc=(-24, 28), can=((-.359, -.06, .19), .36, -18, 30), note='Nắp mở đứng để thấy cell nên cao hơn V1')
 
 def d058(D):  # pin mặt trời gập: khung nhôm, cell xanh có đường dẫn bạc, bản lề, chân chống, dây; bản cũ nứt cell, bám bụi
-    kh = [D.vl('007', .15, .2, .02), D.vl('007', .6, .6, .5)]; gang = [D.vl('019', .1, .1, 0), D.vl('019', .6, .6, 0, 1, 2)]; kinh = [D.vl('021', .06, .08, 0), D.vl('023', .55, .45, 0)]; bac = D.tron('duong_bac', (.62, .64, .66), .35, .9); day = D.vl('017', .3, .3, 0); nut = D.tron('vet_nut', (.70, .74, .78), .4); cam = D.vl('004', .3, .3, .1); D.done |= {o.name for o in D.v1 if o.type == 'EMPTY'}
+    kh = [D.vl('007', .15, .2, .02), D.vl('007', .6, .6, .5)]; gang = [D.vl('019', .1, .1, 0), D.vl('019', .6, .6, 0, 1, 2)]; kinh = [D.vl('021', .06, .08, 0), D.vl('021', .75, .55, 0, 1, 4)]; bac = D.tron('duong_bac', (.62, .64, .66), .35, .9); day = D.vl('017', .3, .3, 0); nut = D.tron('vet_nut', (.70, .74, .78), .4); cam = D.vl('004', .3, .3, .1); D.done |= {o.name for o in D.v1 if o.type == 'EMPTY'}
     def cell(col, ten, cu): m = D.paint(col, tuple(min(1, x * 1.5) for x in col), ban=.5 if cu else .04, xuoc=.3 if cu else .02, gi=0, rough=.28 if not cu else .45, coat=.3 if not cu else .05, ten=ten); return m
     C = [cell((.012, .030, .085), 'cell_moi', 0), cell((.016, .030, .070), 'cell_cu', 1)]; K = sorted(o.name for o in D.v1 if 'khung_pin_gap' in o.name); O = sorted(o.name for o in D.v1 if 'o_pin_mat_troi' in o.name); T = .1285
     for i, nm in enumerate(K):
@@ -163,7 +163,7 @@ def d058(D):  # pin mặt trời gập: khung nhôm, cell xanh có đường d�
     D.them('vet_nut', L, nut); B = sorted(o.name for o in D.v1 if 'mong_ban_le' in o.name)
     for i, nm in enumerate(B): n = i // 4; lo, hi = D.dims([bpy.data.objects[nm]]); c = (lo + hi) / 2; L = Luoi(); [L.box((c.x + e * .022, c.y, .1345), (.036, .060, .004), .001, 1) for e in (-1, 1)]; L.cyl((c.x, c.y, .1360), .0055, .066, 'Y', 14, .001); [L.screw((c.x + e * .026, c.y + g * .018, .1365), .0045, .002, 'Z') for e in (-1, 1) for g in (-1, 1)]; D.thay(nm, L, kh[n])
     for n, x0 in enumerate((-.598, .598)): L = Luoi().box((x0 + .30, .300, .090), (.075, .050, .026), .004, 2); L.tube(smooth([(x0 + .30, .325, .088), (x0 + .30, .36, .07), (x0 + .26, .40, .0062), (x0 + .10, .42, .0062), (x0 - .06, .39, .0062)], 3), .0050, 8); L.box((x0 - .068, .388, .008), (.034, .016, .014), .003, 2, (0, 0, 12), 1); D.them(f'hop_noi_{n}', L, day, cam)
-    return dict(goc=(-22, 34), can=((.78, -.10, .13), .22, -16, 40), note='Thêm chân đỡ và hộp nối dây; vị trí khung, cell, bản lề giữ như V1')
+    return dict(goc=(34, 40), can=((.78, -.10, .13), .22, -16, 40), note='Thêm chân đỡ và hộp nối dây; vị trí khung, cell, bản lề giữ như V1')
 
 def d059(D):  # bếp dầu: bình đồng thau sơn, họng bấc, chụp lửa đục lỗ, kiềng gang, núm vặn, vết khói
     son = [D.vl('004', .10, .12, .02), D.vl('004', .62, .62, .58, 1, 4)]; gang = [D.vl('002', .15, .15, .05, 1, 2), D.vl('002', .6, .4, .55, 1, 3)]; th = [D.vl('008', .1, .15, .02), D.vl('002', .5, .5, .5)]; nh = [D.vl('019', .1, .1, 0), D.vl('019', .6, .6, 0, 1, 2)]; ch = [D.tron('chu', (.62, .59, .50), .6), D.paint((.56, .53, .45), ban=.5, xuoc=.7, gi=.4, rough=.75, coat=0, ten='chu_mon')]; lo = D.tron('lo', (.008, .008, .008), .9); kinh = [D.vl('021', .1, .1, 0), D.vl('023', .5, .4, 0)]; muoi = D.tron('muoi', (.012, .011, .010), .95); dong = [D.vl('009', .1, .15, .02), D.vl('009', .5, .4, .45)]

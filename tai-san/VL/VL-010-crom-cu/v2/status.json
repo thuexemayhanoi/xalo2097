@@ -1,8 +1,8 @@
 {
   "ma": "VL-010",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,37 +51,38 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 110.44,
-    "kiem-lap.png": 54.24,
-    "can-canh.png": 99.77
+    "preview.png": 205.4,
+    "kiem-lap.png": 124.11,
+    "can-canh.png": 166.32
   },
-  "tong_giay": 264.95,
-  "ram_dinh_mib": 970.4,
+  "tong_giay": 496.43,
+  "ram_dinh_mib": 962.4,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Crom gần như không có xước dù bản bẩn đặt Do_xuoc 0,5. Xước chỉ hiện trên gỉ, ngược thực tế. Nhận ra: so ảnh cận ở Do_xuoc 0 và 1.",
-    "Rỗ gỉ là các chấm tròn đều, viền sáng, trông như giọt nước hoặc sơn trắng bắn. Thấy ngay trên tấm đứng và tấm phẳng bẩn trong preview.",
-    "Mảng gỉ có viền trắng gắt, như miếng dán lên mặt crom.",
-    "File .blend lưu trước khi sửa cong-cu/v2/vl/nut.py: Ti_le chỉ co giãn họa tiết, không co giãn độ lồi (Bump Distance là số cố định). Script hiện tại dựng ra nhóm nút khác file đã lưu. Ở Ti_le = 1 hình không đổi. Cần dựng lại.",
-    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png vẫn nằm trong v2/."
+    "Chỗ rỗ bắt đèn vẫn lóe trắng thành đám, nhìn cận giống vụn kính hoặc sơn trắng bắn. Thấy ở nửa phải can-canh.png và giữa tấm bu lông.",
+    "Mảng gỉ cam tươi, vân mềm, nhìn cận hơi giống lửa; nên sẫm và nhiều hạt hơn.",
+    "Mặt phẳng lớn nhìn thẳng (kiem-lap) ra đá xám đốm cam, mất cảm giác crom. Chỉ nên dùng cho chi tiết nhỏ và cong.",
+    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png (06:12, trước lần dựng lại) vẫn nằm trong v2/, không khớp bản hiện tại."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 17,
+    "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 12,
+    "ky_thuat": 14,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _vat_lieu và _ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Object V1 còn đủ, không xê dịch.",
-    "Xem gốc preview, can-canh, kiem-lap và ảnh V1. Quả cầu sạch soi gương đúng chất crom.",
-    "Render thử 320×180, 8 mẫu: Do_xuoc từ 0 lên 1 chỉ làm đổi 0,6% điểm ảnh trên crom, nhưng đổi 10,7% trên mảng gỉ (ngưỡng 8/255).",
-    "Do_ban và Do_gi có tác dụng rõ. Mặt rộng 6 m: tự tương quan cao nhất 0,09, không thấy lặp."
+    "Xem ảnh gốc V1, preview, can-canh, kiem-lap, phóng to tấm bu lông và cặp cầu, tấm phẳng.",
+    "Đo bằng kiem_ky_thuat.py: mở được file, hệ mét, tỉ lệ 1, 376 tam giác mẫu V1, object V1 đủ và không lệch, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Nhóm nút trong .blend (286 nút) có cùng loại nút, thông số và số dây nối với nhóm nút script hiện tại tạo ra (chưa so từng dây).",
+    "Ảnh thử 480x270, 12 mẫu, góc cận cảnh, dựng trước khi có lệnh ngừng dựng. Do_xuoc 0 lên 1 đổi 13,0% điểm ảnh, xước nằm trên crom (lần trước 0,6%). Do_gi đổi 76%, Do_ban đổi 29%.",
+    "Lỗi cũ: xước không ăn vào crom, đã hết. Viền trắng quanh gỉ, đã hết, thay bằng quầng nâu. Rỗ tròn đều như giọt nước, phần lớn đã hết, rỗ nay sẫm và không đều. Độ lồi không theo Ti_le, đã sửa.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,11, không thấy lặp.",
+    "Chưa kiểm được: góc nhìn khác của mẫu ứng dụng (đã dừng dựng để nhường máy); chưa gắn lên xe hay cảnh thật."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,
-  "lo_v2": "1"
+  "lo_v2": "3"
 }

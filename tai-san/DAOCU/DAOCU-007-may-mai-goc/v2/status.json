@@ -1,22 +1,71 @@
 {
   "ma": "DAOCU-007",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "thep": "001",
-    "khung_den": "019"
-  },
-  "tam_giac": 580,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 13072,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.2319,
+    0.361,
+    0.084
   ],
-  "giay_render": 20.95,
-  "bo_nho_dinh_mib": 491.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.243,
+    0.4294,
+    0.0875
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "vat_lieu": [
+    "DAOCU-007_VL-001",
+    "DAOCU-007_VL-004",
+    "DAOCU-007_VL-004.001",
+    "DAOCU-007_VL-007",
+    "DAOCU-007_VL-017",
+    "DAOCU-007_VL-019",
+    "DAOCU-007_VL-031",
+    "DAOCU-007_tem_da"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 28.92,
+    "goc-2.png": 9.39,
+    "can-canh.png": 37.92
+  },
+  "ram_dinh_mib": 842.1,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Chữ \"MÀI 125\" nổi khỏi thân, ở ảnh mẫu nhìn méo và khó đọc. Nên ép chữ theo mặt cong.",
+    "Trục đĩa lệch hẳn ra trước đầu bánh răng, phải nối bằng một khối tròn nhỏ; máy thật có đầu bánh răng nằm ngay trên đĩa.",
+    "Lỗ gió là khối cao su nổi, không phải lỗ.",
+    "Đá mài còn sạch và trơn, thiếu mòn mép.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "ghi_chu": "Thêm dây điện nên chiều dài phủ bì lớn hơn V1; thân máy giữ kích thước V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh. Không dựng ảnh thử: chấm góc nhìn theo 3 ảnh đã giao, mặt dưới và góc sát đất chưa nhìn thấy.",
+    "Mở .blend bằng kiem_ky_thuat.py: 13.072 tam giác (giới hạn 20.000), 0,243×0,429×0,087 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Đo khe: chữ \"MÀI 125\" chỉ chạm vỏ ở một đầu, đầu kia nổi tới 4,9 mm vì chữ phẳng còn thân cong.",
+    "Đầu truyền động cách thân máy 1,0 mm, goc-2 thấy một vành đen.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "4"
 }

@@ -1,23 +1,68 @@
 {
   "ma": "DAOCU-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep_va": "002",
-    "VL-004_son_cam": "004",
-    "crom_cu": "010",
-    "thep": "001"
-  },
-  "tam_giac": 380,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
+  "tam_giac": 11864,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.2909,
+    0.437,
+    0.29
   ],
-  "giay_render": 29.24,
-  "bo_nho_dinh_mib": 488.6,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    0.2982,
+    0.4406,
+    0.2896
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "vat_lieu": [
+    "DAOCU-003_VL-002",
+    "DAOCU-003_VL-002.001",
+    "DAOCU-003_VL-004",
+    "DAOCU-003_VL-009",
+    "DAOCU-003_VL-010",
+    "DAOCU-003_VL-019",
+    "DAOCU-003_tem"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 63.15,
+    "goc-2.png": 22.49,
+    "can-canh.png": 53.8
+  },
+  "ram_dinh_mib": 839.9,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Tem và chữ sạch tinh trong khi thân đã tróc sơn.",
+    "Chữ trên tem dày nổi có bóng đổ, dòng nhỏ bị dính nét.",
+    "Đế thép loang mờ, ít dấu dầu chảy từ trục.",
+    "status.json để loi_con_lai trống dù còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-2, can-canh. Thêm 2 ảnh thử 480×270, 12 mẫu, dựng xong trước khi có lệnh ngừng dựng.",
+    "Mở .blend bằng kiem_ky_thuat.py: 11.864 tam giác (giới hạn 20.000), 0,298×0,441×0,290 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
+    "Các phần rời đều chạm nhau, không có mảnh lơ lửng. Đáy z = 0.",
+    "Tem ghi \"5 TẤN, KHÔNG CHUI GẦM\", đúng dấu, không nhãn hiệu.",
+    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "4"
 }

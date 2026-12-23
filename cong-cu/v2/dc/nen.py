@@ -7,11 +7,12 @@ HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 for q in (HERE, HERE.parent / 'vl'):
     if str(q) not in sys.path: sys.path.insert(0, str(q))
 sys.dont_write_bytecode = True
-import nut, bang_mau
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import nut, bang_mau, kiem_roi
 MOD = {}
 for a, b, m in ((1, 16, 'kim_loai'), (60, 60, 'kim_loai'), (17, 24, 'nhua_kinh'), (32, 32, 'nhua_kinh'), (25, 31, 'xay_dung'), (33, 34, 'xay_dung'), (46, 46, 'xay_dung'), (35, 45, 'tu_nhien'), (47, 48, 'tu_nhien'), (49, 56, 'vai_da'), (57, 59, 'phat_sang')):
     for i in range(a, b + 1): MOD[f'{i:03d}'] = m
-THEM = {'045': [('Thoi_gian', 0, 0, 1000)], '057': [('Cuong_do', 1, 0, 20)], '058': [('Cuong_do', 1, 0, 20)], '059': [('Cuong_do', 1, 0, 20), ('Thoi_gian', 0, 0, 1000)], '060': [('Do_nong', .55, 0, 1), ('Cuong_do', 1, 0, 10)]}
+THEM = {'034': [('Khe', 0, 0, 1)], '045': [('Thoi_gian', 0, 0, 1000)], '057': [('Cuong_do', 1, 0, 20)], '058': [('Cuong_do', 1, 0, 20)], '059': [('Cuong_do', 1, 0, 20), ('Thoi_gian', 0, 0, 1000)], '060': [('Do_nong', .55, 0, 1), ('Cuong_do', 1, 0, 10)]}
 NHE = {'001': (.20, .21, .23), '002': (.22, .16, .13), '003': (.20, .09, .045), '004': (.42, .20, .10), '005': (.48, .29, .04), '006': (.62, .62, .60), '007': (.45, .46, .47), '008': (.42, .42, .42), '009': (.30, .21, .12), '010': (.50, .50, .51), '014': (.12, .10, .09), '015': (.38, .47, .53), '016': (.42, .30, .18), '017': (.03, .03, .03), '018': (.03, .03, .03), '019': (.03, .03, .03), '034': (.24, .15, .08), '042': (.10, .07, .045), '048': (.30, .30, .29), '051': (.22, .12, .06), '056': (.45, .44, .41)}  # màu trung bình cho tia phụ
 R = math.radians
 AX = {'X': Matrix.Rotation(R(90), 3, 'Y'), 'Y': Matrix.Rotation(R(90), 3, 'X'), 'Z': Matrix.Identity(3), '-Y': Matrix.Rotation(R(90), 3, 'X'), '-X': Matrix.Rotation(R(-90), 3, 'Y')}
@@ -138,7 +139,7 @@ class DaoCu:
         key = (code, ban, xuoc, gi, tl, seed, tuple(sorted(kw.items())))
         if key in s.mats: return s.mats[key]
         if code not in s.groups: P = [('Do_ban', .1, 0, 1), ('Do_xuoc', .25, 0, 1), ('Do_gi', .1, 0, 1), ('Ti_le', 1, .1, 10), ('Hat_giong', 0, 0, 100)] + THEM.get(code, []); s.groups[code] = getattr(importlib.import_module(MOD[code]), 'v' + code)(nut.Shader('VL-' + code, P))
-        m = bpy.data.materials.new(f'{s.ma}_VL-{code}' + (f'_{ten}' if ten else '')); nut.attach(m, s.groups[code], dict(Do_ban=ban, Do_xuoc=xuoc, Do_gi=gi, Ti_le=tl, Hat_giong=seed, **kw), None if code in ('021', '022', '023', '024', '057', '058', '059', '060') else NHE.get(code, (.22, .20, .17))); s.mats[key] = m; return m
+        m = bpy.data.materials.new(f'{s.ma}_VL-{code}' + (f'_{ten}' if ten else '')); nut.attach(m, s.groups[code], dict(Do_ban=ban, Do_xuoc=xuoc, Do_gi=gi, Ti_le=tl, Hat_giong=seed, **kw), None if code in ('021', '022', '023', '024', '037', '038', '057', '058', '059', '060') else NHE.get(code, (.22, .20, .17))); s.mats[key] = m; return m
     def paint(s, c0, c1=None, lot=(.33, .30, .27), rough=.42, ban=.3, xuoc=.3, gi=.15, tl=1.0, seed=0.0, ten='son', fade=.6, coat=.06, chip=0.0):
         """Sơn màu khác dựng từ cùng công thức sơn V2."""
         import kim_loai
@@ -172,6 +173,29 @@ class DaoCu:
         """Dựng lại một mắt xích hình ôvan đúng hộp bao, vị trí và hướng của mắt V1."""
         bb = [Vector(b) for b in o.bound_box]; lo = Vector([min(v[i] for v in bb) for i in range(3)]); hi = Vector([max(v[i] for v in bb) for i in range(3)]); d = hi - lo; ax = sorted(range(3), key=lambda i: -d[i]); e = [Vector((0, 0, 0)) for _ in range(3)]; [e[i].__setitem__(ax[i], 1) for i in range(3)]; r = min(d[ax[2]] / 2, d[ax[1]] * day); a, b = d[ax[0]] / 2 - r, d[ax[1]] / 2 - r; st = max(0, a - b); c = (lo + hi) / 2
         P = [c + e[0] * (st + b * math.cos(R(90 - 180 * i / m))) + e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)] + [c - e[0] * (st + b * math.cos(R(90 - 180 * i / m))) - e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)]; return s.thay(o.name, Luoi().tube([o.matrix_world @ p for p in P], r * o.matrix_world.median_scale, canh, closed=True), mat, goc=60)
+    def tho_go(s):
+        """Vân gỗ chạy dọc từng thanh: ghi VL_uv theo trục dài của mỗi mảnh dùng VL-034."""
+        import numpy as np
+        for o in s.v1 + s.new:
+            if o.type != 'MESH' or 'VL_uv' in o.data.attributes: continue
+            me = o.data; go = {i for i, m in enumerate(me.materials) if m and 'VL-034' in m.name}
+            if not go or not me.polygons: continue
+            C = np.array([v.co for v in me.vertices]); cha = list(range(len(C)))
+            def tim(i):
+                while cha[i] != i: cha[i] = cha[cha[i]]; i = cha[i]
+                return i
+            for q in me.polygons:
+                a = tim(q.vertices[0])
+                for j in list(q.vertices)[1:]: b = tim(j); cha[b] = a if b != a else cha[b]
+            nh = {}
+            for q in me.polygons:
+                if q.material_index in go: nh.setdefault(tim(q.vertices[0]), []).append(q)
+            at = me.attributes.new('VL_uv', 'FLOAT_VECTOR', 'CORNER'); rnd = random.Random(int(s.ma[-3:]) * 7 + len(C))
+            for r, Q in nh.items():
+                ix = sorted({i for q in Q for i in q.vertices}); X = C[ix] - C[ix].mean(0); w, V = np.linalg.eigh(X.T @ X + np.eye(3) * 1e-12); e1, e2, e3 = V[:, 2], V[:, 1], V[:, 0]; du, dv, da = rnd.uniform(0, 9), rnd.uniform(0, 9), 1 + rnd.uniform(.05, .95)
+                for q in Q:
+                    n = np.array(q.normal); a1, a2, a3 = abs(n @ e1), abs(n @ e2), abs(n @ e3); u, v = (e2, e1) if a3 >= max(a1, a2) else (e3, e1) if a2 >= a1 else (e2, e3)
+                    for li in q.loop_indices: p = C[me.loops[li].vertex_index]; at.data[li].vector = (float(p @ u) + du, float(p @ v) + dv, da)
     def tri(s):
         dg = bpy.context.evaluated_depsgraph_get(); t = 0
         for o in s.v1 + s.new:
@@ -191,9 +215,12 @@ class DaoCu:
                     p = W @ v.co
                     if p.z < 0: p.z = 0; v.co = I @ p
             bpy.context.view_layer.update()
+        s.tho_go(); th = []; s.da_khep = kiem_roi.khep(s.v1 + s.new, bo=getattr(s, 'khong_khep', ()), thanh=th, ha=getattr(s, 'ha_day', None)) if s.ma[-3:] not in ('001', '003', '004', '007') else []  # bốn mã đã đạt QA trước khi có bước khép: giữ đúng lưới đã chấm
+        for i, (p, q, r, o) in enumerate(th): u = (q - p).normalized() * r; s.them(f'chan_noi_{i + 1}', Luoi().tube([p - u, q + u], r, 7), o.data.materials[0] if o.data.materials else s.tron('chan_noi', (.05, .05, .05)))
+        bpy.context.view_layer.update(); s.roi = kiem_roi.ho([o for o in s.v1 + s.new if not o.hide_render])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'
         if fast == 'kiem':  # chỉ dựng lưới, đếm, không render
-            print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
+            print('ROI', s.ma, 'cụm', s.roi[0], 'đáy', s.roi[2], 'đã khép', len(s.da_khep), max([q[1] for q in s.da_khep] or [0]), 'còn', [(q[0][0][10:], q[1], q[2]) for q in s.roi[1] if q[1] > .8][:6], flush=True); print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S)
         [B.col.objects.link(o) for o in s.xem]
@@ -216,18 +243,21 @@ class DaoCu:
             q.location = M.transposed() @ Vector((cx, cy_, dist))
         c1 = cams('camera_1', goc[0], goc[1], c, rad); fit(c1, .86 * phong); c2 = cams('camera_2', goc[0] + 155, goc[1] + 6, c, rad); fit(c2, .84); bpy.data.objects.remove(cam); t = can or (c, .42); c3 = cams('camera_can', t[2] if len(t) > 2 else goc[0] + 18, t[3] if len(t) > 3 else 30, t[0], rad * t[1], 85)
         sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .09; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 6; cy.seed = 11; cy.caustics_refractive = cy.caustics_reflective = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = 0; sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGB'; sc.render.film_transparent = False; sc.render.resolution_percentage = 50 if fast else 100; bpy.context.preferences.filepaths.save_version = 0; tm = {}
-        for q, n, w, h, spp in ((c1, 'preview.png', 960, 540, 11), (c2, 'goc-2.png', 640, 360, 8), (c3, 'can-canh.png', 960, 540, 11)):
+        if fast == 'xem':  # ảnh nháp nhỏ vào thư mục XEM, không đụng v2/
+            import os; sc.camera = c1; sc.render.resolution_x, sc.render.resolution_y = 400, 225; cy.samples = 4; sc.render.filepath = os.environ['XEM'] + f'/{s.ma}.png'; bpy.ops.render.render(write_still=True); print('V2_XEM', s.ma, tr, flush=True); return
+        for q, n, w, h, spp in ((c1, 'preview.png', 800, 450, 10), (c2, 'goc-2.png', 480, 270, 8), (c3, 'can-canh.png', 800, 450, 10)):
             t0 = time.monotonic(); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = 8 if fast else spp; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
         ten_vl = sorted({m.name for m in s.mats.values()}); sc.camera = c1; sc.render.resolution_percentage = 100; sc.render.resolution_x, sc.render.resolution_y = 960, 540; cy.samples = 16; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / (s.ma + '.blend')), compress=True)
         chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']; ds = lambda a, b: [round(x, 4) for x in (b - a)]
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=20000, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), vat_lieu=ten_vl, nguon='Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1' + (': ' + nguon if nguon else '') + '; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về', giay_phep='Thuộc chủ dự án', phien_ban_cong_cu='Blender ' + bpy.app.version_string + ' / Cycles CPU + OIDN', seed=11, giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), giu_nguyen='Tên object V1, vị trí, gốc tọa độ, tỉ lệ', cap_nhat='2026-12-23', loi_con_lai=[] if tr <= 20000 else [f'{tr} tam giác, vượt 20.000'])
+        j['kiem_bo_phan_roi'] = dict(cong_cu='cong-cu/v2/kiem_roi.py', day_mm=s.roi[2], da_khep=len(s.da_khep), con_ho=[[q[0][0], q[1]] for q in s.roi[1] if q[1] > .8][:12])
         if note: j['ghi_chu'] = note
         if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
         print('V2_DC', s.ma, tr, 'v1', j['kich_thuoc_v1_m'], 'v2', j['kich_thuoc_v2_m'], 'chưa thay', chua, sum(tm.values()), flush=True)
 
 if __name__ == '__main__':
     import nen
-    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else '--nhanh' in a
+    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else 'xem' if '--xem' in a else '--nhanh' in a
     for ma in [x for x in a if x.startswith('DAOCU-')]:
         n = int(ma[-3:]); mod = importlib.import_module(f'lo_{(n - 1) // 10 * 10 + 1:03d}')
         try:
