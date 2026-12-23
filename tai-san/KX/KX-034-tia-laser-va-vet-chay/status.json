@@ -1,0 +1,20 @@
+{
+  "ma": "KX-034",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "nguon": "Lớp sáng điện ảnh hư cấu, không cơ chế hoặc vận hành thật.",
+  "giay_phep": "Nguyên bản thuộc dự án.",
+  "qa": "Hai vệt sáng hoạt động và đã kiểm nhịp chớp; dấu cháy chưa hiện rõ trong ảnh V1 vì bị tấm minh họa che sau một lượt sửa.",
+  "metrics": {
+    "code": "KX-034",
+    "objects": 16,
+    "actions": 16,
+    "frames": 120,
+    "pics_sang_moi_giay": 1
+  },
+  "loi_con_lai": [
+    "Kiểm điểm hiển thị của lớp dấu cháy khi quay lại vòng sửa lỗi."
+  ],
+  "cap_nhat": "2026-12-23"
+}

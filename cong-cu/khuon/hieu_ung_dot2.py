@@ -398,6 +398,43 @@ def build(code,where):
     o=ball('hat_vang_sang',(0,0,0),(.020,.020,.028),warm if j%8==0 else cyan,steps=8)
     for f in (1,36,69,102,120):keys(o,f,(x+.54*f/120,y+.14*sin(j+f*.031),(z+f*.004)%3.46))
    sc_target=(0,.05,1.70);pos=(2.75,-8.3,4.95);span=8.7;prev=58
+ elif k==32:
+  # Fictional video layers only; no real data/control or weapon hardware.
+  blue=mat('xanh_niem_tin',(.049,.39,.73),.37,.14,2.80)
+  orange=mat('cam_nghe_thuat',(.89,.211,.029),.34,.12,3.0)
+  snow=mat('trang_tin_hieu',(.61,.73,.79),.44,.03,1.25)
+  d0=mat('dep_den',(.047,.062,.078),.55,.28)
+  def group(n,y=False):
+   c=coll(n);s.collection.children.unlink(c);effects.children.link(c);c.hide_render=y;c.hide_viewport=y;return c
+  def tube_fx(n,pts,r,m,g):
+   cu=bpy.data.curves.new(code+'_'+n,'CURVE');cu.dimensions='3D';cu.bevel_depth=r;cu.bevel_resolution=1;cu.use_fill_caps=True
+   p=cu.splines.new('POLY');p.points.add(len(pts)-1)
+   for a,b in zip(p.points,pts):a.co=(*b,1)
+   cu.materials.append(m);o=bpy.data.objects.new(cu.name,cu);g.objects.link(o);return o
+  if k==32:
+   board=block('bang_tin_roi',(0,.035,1.26),(1.42,.117,1.02),d0,stage)
+   group0=group('lop_bong_trang');proto=block('pixel_goc',(0,0,0),(.027,.008,.027),snow,group0)
+   count=0
+   for x in range(-18,19):
+    for z in range(-22,23):
+     X=x/18;Z=z/22
+     incl=(X/.29)**2+((Z-.55)/.31)**2<1 or .82<X*X/.88+((Z+.39)/.35)**2<.89 or (X/.69)**2+((Z+.32)/.39)**2<1
+     if not incl or (rng.random()<.12):continue
+     # Shared geometry and mild, nonflashing visual dissolve. Display-independent scene layer.
+     count+=1
+     if count%2 and abs(X)>.41 and rng.random()<.49:continue
+     p=proto.copy();group0.objects.link(p);p.name=code+'_hat_nhieu_'+str(count)
+     x1=x*.044;z1=1.31+z*.035
+     ro=(rng.uniform(-.99,.99),-.112,rng.uniform(.51,2.11))
+     for f,q,w0 in [(1,.87,.12),(22,.49,.43),(42,.06,.94),(73,.0,1.0),(101,.54,.54),(120,.96,.046)]:
+      keys(p,f,(x1*(1-q)+ro[0]*q,-.104,z1*(1-q)+ro[2]*q),(.030*w0,.013,.026*w0))
+   bpy.data.objects.remove(proto,do_unlink=True)
+   for j in range(13):
+    x=rng.uniform(-1.03,1.05);z=rng.uniform(.50,2.05)
+    o=block('duong_qua_man',(x,-.132,z),(.21,.009,.013),snow,group0)
+    for f in range(1,121,6):
+     keys(o,f,(x+.31*sin(f*.064+j),-.135,z+.07*sin(j+f*.029)),(.36+.13*sin(j+f*.11),.008,.009))
+   sc_target=(0,0,1.20);pos=(1.8,-7.4,3.22);span=4.15;prev=63
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28

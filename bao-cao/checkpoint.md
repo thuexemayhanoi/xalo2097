@@ -177,3 +177,6 @@
 
 - Đợt 3/7 · V1 · lô 53: KX-008, KX-009, KX-010, KX-012, KX-013, KX-014, KX-019, KX-022, KX-023, KX-025 QA 40; 337/698 Đạt, 4 lỗi, 361 chưa Đạt.
 - Kế tiếp KX-032, KX-034. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 54: KX-032 QA 40; KX-034 chưa đạt do dấu cháy bị tấm minh họa che; 338/698 Đạt, 5 lỗi, 360 chưa Đạt.
+- Kế tiếp Nhóm SFX đợt 3 theo Excel; hiệu ứng âm thanh chỉ là tổng hợp nghệ thuật. Chưa viết kịch bản khi chưa đủ 698.
