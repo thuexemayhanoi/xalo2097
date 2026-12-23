@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-021",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô-đun container riêng ghép trên lưới mũi tên, một mẫu dựng nguyên bản.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Container tách mô-đun xếp hình mũi tên từ góc cao.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 41.33,
+    "ram_dinh_mib": 314.5,
+    "blender": "4.3.2",
+    "code": "CANH-021",
+    "tam_giac": 25956,
+    "rong_m": 94.0,
+    "dai_m": 87.0,
+    "cao_m": 7.65
+  }
+}

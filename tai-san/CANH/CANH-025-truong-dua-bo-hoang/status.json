@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-025",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Đường đua và khán đài nguyên bản; các bậc thiếu chỉ minh họa trạng thái bỏ hoang.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đường đua bỏ hoang, bậc khán đài khuyết và cát phủ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.64,
+    "ram_dinh_mib": 314.5,
+    "blender": "4.3.2",
+    "code": "CANH-025",
+    "tam_giac": 8664,
+    "rong_m": 108.0,
+    "dai_m": 79.0,
+    "cao_m": 6.545
+  }
+}

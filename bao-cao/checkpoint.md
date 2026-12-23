@@ -274,3 +274,10 @@
 
 - Đợt 5/7 · V1 · lô 78: SV-006, SV-007, SV-008 QA 40; 494/698 Đạt, 13 lỗi, 204 chưa Đạt.
 - Kế tiếp CANH-019, 020, 021, 022, 023, 024, 025 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 5/7 · V1 · lô 79: CANH-020, CANH-021, CANH-022, CANH-023, CANH-024, CANH-025 QA 40; 500/698 Đạt, 13 lỗi, 198 chưa Đạt.
+- Kế tiếp NGUOI-012, 013, 017, 026, 028 đợt 5. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 5/7 · V1 · lô 79: CANH-019 giữ Lỗi sau lần sửa; tổng 500/698 Đạt, 14 lỗi, 198 chưa Đạt.
+  - CANH-019: Xa lộ và địa hình đều đọc được, nhưng xác tàu vẫn giống khối hộp, không đọc rõ mũi và xương tàu sau một lần sửa. Chưa giao bản dựng thử.
+- Kế tiếp xử lý NGUOI-012, 013, 017, 026, 028 đợt 5. Chưa viết kịch bản khi chưa đủ 698.

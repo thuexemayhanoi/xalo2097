@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-024",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Địa hình nội bộ được bổ sung các đồi thủ tục, vùng thấp và bề mặt muối trắng mới.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đồi cát thủ tục và lòng chảo muối.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.47,
+    "ram_dinh_mib": 314.5,
+    "blender": "4.3.2",
+    "code": "CANH-024",
+    "tam_giac": 36992,
+    "rong_m": 93.0,
+    "dai_m": 71.0,
+    "cao_m": 6.427
+  }
+}

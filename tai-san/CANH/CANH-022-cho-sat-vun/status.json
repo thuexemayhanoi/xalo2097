@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-022",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mười hai sạp riêng với phụ tùng trưng bày, mái bạt và bảng ghép chữ Việt; không dùng thương hiệu thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Mái bạt và sạp phụ tùng có bảng tên hư cấu.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 9.15,
+    "ram_dinh_mib": 314.5,
+    "blender": "4.3.2",
+    "code": "CANH-022",
+    "tam_giac": 36472,
+    "rong_m": 45.0,
+    "dai_m": 40.0,
+    "cao_m": 3.214
+  }
+}
