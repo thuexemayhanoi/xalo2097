@@ -1,0 +1,13 @@
+{
+  "ma": "MAY-057",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Đã đưa đầu khoan về đường kính 4 m nhưng sau khi mở lại, đáy vẫn xuyên sàn khoảng 0,577 m; không giao bản dựng thử.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "loi_con_lai": [
+    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+  ],
+  "cap_nhat": "2026-12-23"
+}

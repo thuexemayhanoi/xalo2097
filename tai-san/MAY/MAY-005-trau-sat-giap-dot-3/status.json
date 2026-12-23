@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-005",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mở bản MAY-001 đã Đạt, giữ cabin và đèn, bổ sung các cụm giáp hư cấu không chức năng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Giữ cabin và đèn gốc, giáp sáu tấm có bản lề tạo dáng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 14.25,
+    "ram_dinh_mib": 280.4,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.97,
+      6.84,
+      3.04
+    ],
+    "code": "MAY-005",
+    "tam_giac": 14967,
+    "rong_m": 2.962,
+    "dai_m": 6.836,
+    "cao_m": 3.048,
+    "khung_chuyen_dong_kiem": 4
+  }
+}

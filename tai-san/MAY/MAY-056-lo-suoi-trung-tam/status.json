@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-056",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Lò sưởi bối cảnh nguyên bản, vỏ và công tắc trang trí; không mô tả công năng nồi hơi.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Vỏ lò ba tầng, hai công tắc lớn chỉ làm đạo cụ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.54,
+    "ram_dinh_mib": 252.1,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.66,
+      2.51,
+      3.72
+    ],
+    "code": "MAY-056",
+    "tam_giac": 5480,
+    "rong_m": 5.26,
+    "dai_m": 2.675,
+    "cao_m": 4.62,
+    "khung_chuyen_dong_kiem": 0
+  }
+}

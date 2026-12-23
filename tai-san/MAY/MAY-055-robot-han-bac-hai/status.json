@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-055",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Kế thừa nguyên hình tuyến tay hàn trong script trau-sat-gara/scene.py. Tạo ray và đầu trầy trong bản V1, chỉ chuyển động minh họa.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 20.000 tam giác. Đầu hàn hoạt cảnh trên ray, tuyến tay theo nguồn gara.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 5.74,
+    "ram_dinh_mib": 251.1,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.09,
+      3.42,
+      2.18
+    ],
+    "code": "MAY-055",
+    "tam_giac": 3704,
+    "rong_m": 3.925,
+    "dai_m": 3.42,
+    "cao_m": 3.16,
+    "khung_chuyen_dong_kiem": 4
+  }
+}

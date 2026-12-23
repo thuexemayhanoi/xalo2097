@@ -9,7 +9,7 @@ def build(code,where):
  t=time.monotonic();k=int(code[-3:]);dest=Path(where);dest.mkdir(parents=True,exist_ok=True)
  rng=random.Random(2097000+k)
  base=ROOT/'tai-san/MAY/MAY-001-trau-sat-dang-goc-xe-tai-doi-1998/MAY-001.blend'
- if k in (3,4):
+ if k in (3,4,5):
   bpy.ops.wm.open_mainfile(filepath=str(base))
   sc=bpy.context.scene
   for o in list(sc.objects):
@@ -28,7 +28,7 @@ def build(code,where):
  def root(n):
   o=bpy.data.objects.new(code+'_'+n,None);model.objects.link(o);o.empty_display_size=.22;return o
  anchor=root('asset_root')
- if k in (3,4):
+ if k in (3,4,5):
   for o in list(sc.objects):
    if o is anchor or o in model.objects[:]:continue
    if o.parent is None:o.parent=anchor
@@ -112,8 +112,8 @@ def build(code,where):
   ids={i[0] for i in keep}
   for o in allobs:
    if o not in ids:bpy.data.objects.remove(o,do_unlink=True)
- targets={80:(0,0,194),81:(0,0,14.4),19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
- spans={80:767,81:60.6,19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
+ targets={5:(0,.39,1.42),52:(0,0,1.31),53:(0,0,1.53),55:(0,.14,1.12),56:(0,0,1.69),57:(0,-1.5,2.30),80:(0,0,194),81:(0,0,14.4),19:(0,.09,1.43),20:(0,.05,1.47),23:(0,.10,1.57),25:(0,-.13,.43),27:(0,0,.46),49:(0,0,.86),50:(0,0,.71),51:(0,-.06,1.12),77:(0,0,1.36),79:(0,-.03,.57),**{v:(0,.08,1.40) for v in range(9,18)},3:(0,0,4.52),4:(0,.05,1.1),18:(0,.2,2.03),21:(0,0,.67),22:(0,0,1.32),24:(0,-.25,.53),48:(0,-.5,1.12),54:(0,0,1.75),78:(0,0,1.14)}
+ spans={5:9.85,52:4.75,53:14.8,55:4.68,56:6.23,57:39.5,80:767,81:60.6,19:11.9,20:11.6,23:12.5,25:2.85,27:6.3,49:3.75,50:4.38,51:4.9,77:15.9,79:2.28,**{9:11.9,10:11.5,11:11.8,12:13.2,13:10.9,14:8.6,15:11.6,16:12.7,17:11.7},3:17.8,4:8.3,18:11.15,21:5.6,22:9.8,24:4.9,48:7.7,54:73,78:4.24}
  source='Hình học và vật liệu thủ tục tự tạo cho dự án.'
  if k==4:
   source='Mở bản V1 MAY-001 đã Đạt, giữ nguyên cabin và hai đèn vàng; bổ sung tạo hình mùa đông trong bản mới.'
@@ -867,11 +867,59 @@ def build(code,where):
                          ('thigh.R',(walk,0,0)),('shin.L',(.24*max(0,walk),0,0)),('shin.R',(.24*max(0,-walk),0,0))]:
     p=rig.pose.bones[name];p.rotation_mode='XYZ';p.rotation_euler=angles;p.keyframe_insert('rotation_euler',frame=f)
   sc.frame_set(1);source='Robot 3D nguyên bản, rig cứng 15 xương; chỉ dùng để biểu diễn đi/nhìn/giơ tay, không có vũ khí hay chức năng điều khiển.'
+ elif k==5:
+  source='Mở bản MAY-001 đã Đạt, giữ cabin và đèn, bổ sung các cụm giáp hư cấu không chức năng.'
+  for si in (-1,1):
+   for j in range(3):
+    z=1.42+.20*j; y=.24+.83*j; x=si*(1.18+.045*j)
+    hold=root('ban_le_giap');hold.location=(x,y-.38,z);bind(hold,anchor)
+    box('tam_giap_phu',(x+si*.065,y,z-.14),(.13,.79,.45),orange if j%2 else alloy,.036,rot=(.06,si*.14,0),link=hold)
+    box('tam_trong',(x-si*.045,y,z-.15),(.089,.70,.38),dark,.027,link=hold)
+    for yy in (y-.33,y+.33):cyl('ban_le_hinh',(x+si*.11,yy,z+.08),.060,.11,alloy,'y',12,hold)
+    hold.rotation_euler.y=0;hold.keyframe_insert('rotation_euler',frame=1);hold.rotation_euler.y=si*.19;hold.keyframe_insert('rotation_euler',frame=21);hold.rotation_euler.y=0;hold.keyframe_insert('rotation_euler',frame=41)
+   for y in (.05,1.05,2.07,3.03):box('gia_do',(si*1.31,y,1.13),(.15,.12,.56),alloy,.022)
+   box('nep_bao_suon',(si*1.34,1.54,.98),(.15,3.25,.15),orange,.042)
+   box('hop_dich_vu',(si*1.11,2.65,1.73),(.32,.60,.82),dark,.031)
+   cyl('den_hop',(si*1.29,2.65,1.83),.056,.051,amber,'x',14)
+  box('lum_thep_sau',(0,3.2,.91),(2.32,.36,.30),alloy,.051)
+  box('mai_chan_nuoc',(0,-1.54,2.71),(1.85,.33,.12),orange,.042)
+  sc.frame_end=41;sc.frame_set(1)
+ elif k==55:
+  source='Kế thừa nguyên hình tuyến tay hàn trong script trau-sat-gara/scene.py. Tạo ray và đầu trầy trong bản V1, chỉ chuyển động minh họa.'
+  for x in (-.46,.46):box('ray',(x,0,.072),(.14,3.42,.144),alloy,.03)
+  for j in range(7):box('chan_ray',(0,-1.45+.48*j,.045),(1.46,.21,.09),dark,.018)
+  car=root('ban_truot');bind(car,anchor)
+  for f,y in ((1,.37),(21,-.68),(41,.37)):
+   car.location.y=y;car.keyframe_insert('location',frame=f)
+  sc.frame_end=41;sc.frame_set(1)
+  box('de_chay',(0,.12,.23),(1.40,.86,.25),alloy,.06,link=car)
+  # Exact sampled route of the same-repo garage arm in the new local position.
+  a0=Vector((-3,-2.45,0));sh=Vector((-.28,.04,.32))
+  js=[Vector(a)-a0+sh for a in [(-3,-2.45,.07),(-3,-2.45,.62),(-3.42,-2.12,1.62),(-2.36,-2.44,1.70),(-1.82,-2.56,1.28),(-1.495,-2.59,.91)]]
+  for i,(aa,bb) in enumerate(zip(js,js[1:])):
+   ob=cyl('than_tay',(aa+bb)/2,(.26,.135,.116,.080,.044)[i],(bb-aa).length,ochre if i<3 else alloy,'z',20,car)
+   ob.rotation_euler=(bb-aa).to_track_quat('Z','Y').to_euler()
+  for i,pt in enumerate(js[:-1]):cyl('khop_son_cu',pt,(.21,.15,.12,.095,.064)[i],.21,dark,'x',20,car)
+  tube('day_trang_tri',[(v.x,v.y+.2,v.z+.14) for v in js[1:]],.025,rubber,car)
+  cyl('mat_dau_han',js[-1],.05,.075,amber,'z',16,car)
+ elif k==56:
+  source='Lò sưởi bối cảnh nguyên bản, vỏ và công tắc trang trí; không mô tả công năng nồi hơi.'
+  box('san_lo',(0,.10,.15),(3.66,2.51,.30),dark,.07);box('vo_lo',(0,.12,1.62),(2.73,1.69,2.66),ochre,.16)
+  for j in range(3):
+   z=.69+.83*j
+   box('cua_tang',(0,-.80,z),(2.36,.115,.63),alloy,.09)
+   box('mat_luoi_tang',(0,-.88,z),(1.42,.085,.31),dark,.06)
+   for k0 in range(10):box('net_chan',( -.62+.139*k0,-.939,z),(.024,.025,.25),orange if j==0 else alloy,.008)
+  for si in (-1,1):
+   cyl('dong_ho_do',(si*.77,-.83,2.84),.22,.11,dark,'y',24)
+   cyl('mat_dong_ho',(si*.77,-.90,2.84),.17,.039,amber if si<0 else blue,'y',20)
+   box('cong_tac_lon',(si*1.02,-.966,1.52),(.20,.16,.29),white,.05)
+   tube('ong_ngoai_hu_cau',[(si*1.25,.52,2.44),(si*1.63,.52,2.64),(si*1.63,.52,3.42),(si*1.26,.52,3.62)],.11,alloy)
  bpy.context.view_layer.update()
  geo=[o for o in model.objects if o.type in {'MESH','CURVE','FONT'} and not o.hide_render]
  vv=[o.matrix_world@Vector(a) for o in geo for a in o.bound_box];B0=Vector(tuple(min(p[i] for p in vv) for i in range(3))); B1=Vector(tuple(max(p[i] for p in vv) for i in range(3)))
- if k==4:anchor.location.z-=B0.z
- if k==4:
+ if k in (4,5):anchor.location.z-=B0.z
+ if k in (4,5):
   # Bake only the derived winter copy. Keep the accepted MAY-001 file untouched.
   DG=bpy.context.evaluated_depsgraph_get()
   for o in geo:
@@ -890,10 +938,26 @@ def build(code,where):
    ev=new.evaluated_get(DG);me=ev.to_mesh();me.calc_loop_triangles();nt=len(me.loop_triangles);ev.to_mesh_clear()
    if nt>34 and new.name!=code+'_cabin' and not any(z.material and 'kinh' in z.material.name for z in new.material_slots):
     dec=new.modifiers.new('gioi han luoi V1','DECIMATE');dec.ratio=.40 if nt>120 else .60
+ if k in (55,56):
+  al=root('can_day')
+  # Keep a zero origin. Adjust only content inside the derivative's hierarchy.
+  for ob in list(anchor.children):
+   if ob is not al:bind(ob,al)
+  bind(al,anchor)
+  bpy.context.view_layer.update();DG=bpy.context.evaluated_depsgraph_get()
+  pts=[]
+  for ob in geo:
+   ev=ob.evaluated_get(DG);me=ev.to_mesh()
+   pts.extend(ev.matrix_world@v.co for v in me.vertices)
+   ev.to_mesh_clear()
+  al.location.z=-min(v.z for v in pts)
+  bpy.context.view_layer.update()
+  pts=[v+Vector((0,0,al.location.z)) for v in pts]
+  B0=Vector(tuple(min(v[j] for v in pts) for j in range(3)));B1=Vector(tuple(max(v[j] for v in pts) for j in range(3)))
  p_floor=box('san_thu',(0,0,-.055),((4500 if k==80 else 1200 if k==81 else 220),(4500 if k==80 else 1200 if k==81 else 220),.11),foot,0,link=False);relink(p_floor,stage)
  target=targets[k]
  def look(o,p):o.rotation_euler=(Vector(p)-o.location).to_track_quat('-Z','Y').to_euler()
- adjust=(65 if k==80 else 5.5) if k in (80,81) else 8 if k==54 else (1.65 if k in (3,77) else 1)
+ adjust=(65 if k==80 else 5.5) if k in (80,81) else 6 if k==57 else 2.3 if k==53 else 8 if k==54 else (1.65 if k in (3,77) else 1)
  for i,(co,en,col,size) in enumerate([((4,-5,7),2410,(1,.84,.69),5),((-4,-1,4.8),1550,(.64,.78,1),4.0),((2,5,6),2670,(.73,.86,1),4.2)]):
   ld=bpy.data.lights.new(code+'_studio_'+str(i),'AREA');ld.energy=en*adjust**2;ld.size=size*adjust;ld.color=col
   l=bpy.data.objects.new(ld.name,ld);stage.objects.link(l);l.location=Vector(co)*adjust;look(l,target)
@@ -901,8 +965,13 @@ def build(code,where):
  p=world.node_tree.nodes['Background'];p.inputs[0].default_value=(.27,.30,.33,1);p.inputs[1].default_value=.39
  cam=bpy.data.objects.new(code+'_camera',bpy.data.cameras.new(code+'_lens'));stage.objects.link(cam);sc.camera=cam
  cam.data.type='ORTHO';cam.data.ortho_scale=spans[k];cam.data.clip_end=5200 if k==80 else 450
- poses={80:(310,-724,250),81:(38,-76,33),25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
+ poses={5:(5.3,-9.52,5.0),52:(3.25,-7.28,3.62),53:(9.88,-14,9),55:(3.37,-7.92,4.45),56:(4.0,-6.8,3.8),57:(23,-33,22),80:(310,-724,250),81:(38,-76,33),25:(3.2,-5.2,2.1),27:(5.6,-8.4,5.8),49:(3.2,-6.2,3.21),50:(4.6,-6.2,3.5),51:(3.5,-6.7,4),77:(8.8,-15.2,9.3),79:(2.1,-4.2,2.1),3:(9.2,-18.1,10.9),54:(53,-64,62),78:(3.3,-6.2,2.85),24:(4.0,-5.2,2.9)}
  cam.location=poses.get(k,(6.6,-9.6,4.85));look(cam,target)
+ if k in (55,56):
+  bpy.context.view_layer.update();P=cam.matrix_world.inverted()
+  projected=[P@v for v in pts];L=min(v.x for v in projected);R=max(v.x for v in projected);B=min(v.y for v in projected);T=max(v.y for v in projected)
+  cam.location+=cam.matrix_world.to_3x3()@Vector(((L+R)*.5,(B+T)*.5,0))
+  cam.data.ortho_scale=max((R-L)/.84,(T-B)/(.81*360/640))
  sc.render.engine='CYCLES';sc.cycles.device='CPU';sc.cycles.samples=28;sc.cycles.use_denoising=False
  sc.render.threads_mode='FIXED';sc.render.threads=3
  sc.render.resolution_x=640;sc.render.resolution_y=360;sc.render.resolution_percentage=100

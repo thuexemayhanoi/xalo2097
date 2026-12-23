@@ -208,3 +208,12 @@
 
 - Đợt 4/7 · V1 · lô 63: VL-008, VL-035, VL-036, VL-037, VL-038, QA 40. Tổng 412/698 Đạt; 5 lỗi; còn 286.
 - Kế tiếp: lô MAY-005, 052, 053, 055, 056, 057; kiểm phụ thuộc MAY-005 dùng MAY-001. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 64: MAY-005, MAY-055, MAY-056 QA 40; 415/698 Đạt, 5 lỗi, 283 chưa Đạt.
+- Kế tiếp SV-001, 003, 004, 005: động vật hư cấu và bối cảnh thường, sau đó CANH đợt 4. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 4/7 · V1 · lô 64: MAY-052, MAY-053, MAY-057 giữ Lỗi sau lần sửa; tổng 415/698 Đạt, 8 lỗi, 283 chưa Đạt.
+  - MAY-052: Sau lần căn lại khung, lưới mẫu vẫn cắt mặt sàn khoảng 0,115 m; không giao bản dựng thử.
+  - MAY-053: Sau lần căn lại đáy, lưới xe ủi vẫn xuống dưới mặt sàn khoảng 0,470 m; không giao bản dựng thử.
+  - MAY-057: Đã đưa đầu khoan về đường kính 4 m nhưng sau khi mở lại, đáy vẫn xuyên sàn khoảng 0,577 m; không giao bản dựng thử.
+- Kế tiếp xử lý SV-001, 003, 004, 005 đợt 4 theo Excel. Chưa viết kịch bản khi chưa đủ 698.
