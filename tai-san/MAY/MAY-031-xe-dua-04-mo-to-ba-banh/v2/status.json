@@ -1,0 +1,65 @@
+{
+  "ma": "MAY-031",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 92656,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.081,
+    3.606,
+    1.288
+  ],
+  "kich_thuoc_v2_m": [
+    2.04,
+    3.628,
+    1.5
+  ],
+  "object_v1_giu_ten": 26,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 16,
+  "khop": [
+    "MAY-031_khop_co_lai",
+    "MAY-031_khop_banh_truoc",
+    "MAY-031_khop_banh_sau_T",
+    "MAY-031_khop_banh_sau_P"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-031.blend"
+  ],
+  "vat_lieu": [
+    "MAY-031_VL-001",
+    "MAY-031_VL-002",
+    "MAY-031_VL-007.001",
+    "MAY-031_VL-010",
+    "MAY-031_VL-017",
+    "MAY-031_VL-019",
+    "MAY-031_da_cu",
+    "MAY-031_gam_xe",
+    "MAY-031_nen_so",
+    "MAY-031_ong_xa_chay",
+    "MAY-031_so_son_tay",
+    "MAY-031_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 31,
+  "giay_render": {
+    "preview.png": 49.07,
+    "goc-02.png": 28.12,
+    "goc-03.png": 25.98,
+    "goc-04.png": 30.71,
+    "can-canh.png": 56.27,
+    "turn.mp4": 154.1
+  },
+  "ram_dinh_mib": 967.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-031",
+  "ghi_chu": "Xe đua 04 vô chủ: ba bánh đuôi dài, yên trống võng dấu người ngồi, mũ bảo hiểm bỏ lại treo ở quai đuôi. Khớp: ba bánh lăn, cụm lái quay quanh cổ nghiêng. Máy chỉ là vỏ hình phim. Bản V1 đã dựng lại trước khi nâng V2."
+}

@@ -1,0 +1,61 @@
+{
+  "ma": "MAY-032",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 77091,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.689,
+    4.792,
+    1.23
+  ],
+  "kich_thuoc_v2_m": [
+    2.595,
+    4.821,
+    1.278
+  ],
+  "object_v1_giu_ten": 25,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 6,
+  "khop": [
+    "MAY-032_khop_canh_sau",
+    "MAY-032_khop_lai_T",
+    "MAY-032_khop_banh_1",
+    "MAY-032_khop_lai_P",
+    "MAY-032_khop_banh_2",
+    "MAY-032_khop_banh_3",
+    "MAY-032_khop_banh_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-032.blend"
+  ],
+  "vat_lieu": [
+    "MAY-032_VL-006",
+    "MAY-032_VL-017",
+    "MAY-032_VL-019",
+    "MAY-032_lot_xam",
+    "MAY-032_so_xam_lanh"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 32,
+  "giay_render": {
+    "preview.png": 35.37,
+    "goc-02.png": 20.18,
+    "goc-03.png": 20.81,
+    "goc-04.png": 18.17,
+    "can-canh.png": 41.24,
+    "turn.mp4": 111.9
+  },
+  "ram_dinh_mib": 901.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-032",
+  "ghi_chu": "Xe đua 05, đối thủ chính: điện, kín gió, không ghế lái, không cửa. Khớp: bốn bánh lăn, hai bánh trước lái, bản cánh sau dựng lên hãm gió. Bản V1 đã dựng lại trước khi nâng V2."
+}

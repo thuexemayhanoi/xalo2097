@@ -1,0 +1,73 @@
+{
+  "ma": "MAY-050",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 87936,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.403,
+    2.685,
+    1.463
+  ],
+  "kich_thuoc_v2_m": [
+    1.399,
+    2.739,
+    1.482
+  ],
+  "object_v1_giu_ten": 19,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 14,
+  "khop": [
+    "MAY-050_khop_lai",
+    "MAY-050_khop_banh_truoc",
+    "MAY-050_khop_den_dau",
+    "MAY-050_khop_banh_sau_1",
+    "MAY-050_khop_banh_sau_2",
+    "MAY-050_khop_cua_sau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-050.blend"
+  ],
+  "vat_lieu": [
+    "MAY-050_VL-001",
+    "MAY-050_VL-007",
+    "MAY-050_VL-009",
+    "MAY-050_VL-010",
+    "MAY-050_VL-017",
+    "MAY-050_VL-019",
+    "MAY-050_VL-034",
+    "MAY-050_VL-034.001",
+    "MAY-050_bao_dut",
+    "MAY-050_da_cu",
+    "MAY-050_day_dai",
+    "MAY-050_gam_xe",
+    "MAY-050_nen_so",
+    "MAY-050_ong_xa_chay",
+    "MAY-050_rau_xanh",
+    "MAY-050_sat_gi",
+    "MAY-050_so_son_tay",
+    "MAY-050_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 50,
+  "giay_render": {
+    "preview.png": 28.11,
+    "goc-02.png": 26.87,
+    "goc-03.png": 21.98,
+    "goc-04.png": 36.63,
+    "can-canh.png": 31.82,
+    "turn.mp4": 190.5
+  },
+  "ram_dinh_mib": 1000.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-050",
+  "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau."
+}
