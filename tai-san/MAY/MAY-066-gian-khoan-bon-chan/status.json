@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-066",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Trạm khoan sân khấu bốn chân, không mô phỏng khoan. Dùng khối thân từ tau_cau.glb, chân chỉ chuyển dáng bằng Blender.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Giàn bốn chân có khớp tạo dáng và đèn; không mô phỏng khoan.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.01,
+    "ram_dinh_mib": 261.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      9.75,
+      11.47,
+      10.38
+    ],
+    "code": "MAY-066",
+    "tam_giac": 5708,
+    "day_m": -0.0,
+    "rong_m": 9.75,
+    "dai_m": 11.47,
+    "cao_m": 10.377
+  }
+}

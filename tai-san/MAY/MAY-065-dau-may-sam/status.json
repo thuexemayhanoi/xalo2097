@@ -1,0 +1,13 @@
+{
+  "ma": "MAY-065",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Đã mở bản chỉnh tỷ lệ và làm lại lớp màu; bánh cuối vẫn nằm ngoài phần thân, còn khe nối nhìn rõ ở ảnh 640×360. Không đưa bản nháp vào kho, sẽ sửa sau vòng đầu.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "loi_con_lai": [
+    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+  ],
+  "cap_nhat": "2026-12-23"
+}

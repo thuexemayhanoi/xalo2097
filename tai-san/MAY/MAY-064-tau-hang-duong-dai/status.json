@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-064",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dùng khối đầu tàu nội bộ tau_hoa_cu.glb và dựng riêng từng toa.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Đầu máy hàng, 15 toa; toa cuối khác màu.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 30.1,
+    "ram_dinh_mib": 333.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.27,
+      174.93,
+      4.34
+    ],
+    "code": "MAY-064",
+    "tam_giac": 77216,
+    "day_m": -0.0,
+    "rong_m": 3.272,
+    "dai_m": 174.927,
+    "cao_m": 4.335
+  }
+}

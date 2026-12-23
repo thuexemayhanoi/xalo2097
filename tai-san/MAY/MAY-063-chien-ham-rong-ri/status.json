@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-063",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Thân tàu hư cấu không vũ khí. Giữ hai khối hình học từ tau_hang.glb và chien_ham.glb nội bộ, bổ sung 30 thùng hàn tạo hình.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Thân tàu hư cấu 30 thùng, không hệ thống vũ khí.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.24,
+    "ram_dinh_mib": 287.8,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      7.39,
+      33.91,
+      14.44
+    ],
+    "code": "MAY-063",
+    "tam_giac": 23388,
+    "day_m": 0.0,
+    "rong_m": 7.388,
+    "dai_m": 33.915,
+    "cao_m": 14.435
+  }
+}

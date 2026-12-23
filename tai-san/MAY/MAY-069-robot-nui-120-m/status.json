@@ -1,0 +1,13 @@
+{
+  "ma": "MAY-069",
+  "cap": "V1",
+  "trang_thai": "Lỗi",
+  "diem_qa": null,
+  "qa": "Kích thước 120 m và khớp đã qua kiểm kỹ thuật. Sau lần sửa, xem cả mặt trước và sau: các mảng lưng vẫn đọc như ba lô ghép khối, chưa nhận ra rõ đất và cây phủ kiểu Robot Núi. Không giao bản nháp.",
+  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "loi_con_lai": [
+    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+  ],
+  "cap_nhat": "2026-12-23"
+}

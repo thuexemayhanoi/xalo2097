@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-068",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Khối toa từ tau_cao_toc.glb nội bộ, khuôn toa chia lưới theo dáng cũ.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Tàu bạc tám toa, dùng khuôn dữ liệu nội bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 14.95,
+    "ram_dinh_mib": 296.0,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      3.31,
+      95.78,
+      3.92
+    ],
+    "code": "MAY-068",
+    "tam_giac": 47644,
+    "day_m": -0.0,
+    "rong_m": 3.311,
+    "dai_m": 95.778,
+    "cao_m": 3.925
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-067",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình hư cấu nguyên bản của dự án; chỉ dàn cảnh, không có cơ chế thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Robot Kiểm Lâm có mảng rêu, tay gieo hình tượng và đèn xanh lá.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 6.24,
+    "ram_dinh_mib": 251.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      1.81,
+      0.9,
+      2.72
+    ],
+    "code": "MAY-067",
+    "tam_giac": 6332,
+    "day_m": 0.0,
+    "rong_m": 1.808,
+    "dai_m": 0.898,
+    "cao_m": 2.72
+  }
+}

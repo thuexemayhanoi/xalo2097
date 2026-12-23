@@ -1,0 +1,29 @@
+{
+  "ma": "MAY-071",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình hư cấu nguyên bản của dự án; chỉ dàn cảnh, không có cơ chế thực.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn lưới theo loại. Robot xanh cao gầy, hai mắt nhỏ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.21,
+    "ram_dinh_mib": 240.9,
+    "blender": "4.3.2",
+    "kich_thuoc_m": [
+      2.1,
+      1.26,
+      4.75
+    ],
+    "code": "MAY-071",
+    "tam_giac": 1796,
+    "day_m": 0.0,
+    "rong_m": 2.101,
+    "dai_m": 1.261,
+    "cao_m": 4.75
+  }
+}
