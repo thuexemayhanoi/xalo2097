@@ -398,7 +398,7 @@ def build(code,where):
     o=ball('hat_vang_sang',(0,0,0),(.020,.020,.028),warm if j%8==0 else cyan,steps=8)
     for f in (1,36,69,102,120):keys(o,f,(x+.54*f/120,y+.14*sin(j+f*.031),(z+f*.004)%3.46))
    sc_target=(0,.05,1.70);pos=(2.75,-8.3,4.95);span=8.7;prev=58
- elif k==32:
+ elif k in (32,34):
   # Fictional video layers only; no real data/control or weapon hardware.
   blue=mat('xanh_niem_tin',(.049,.39,.73),.37,.14,2.80)
   orange=mat('cam_nghe_thuat',(.89,.211,.029),.34,.12,3.0)
@@ -435,6 +435,121 @@ def build(code,where):
     for f in range(1,121,6):
      keys(o,f,(x+.31*sin(f*.064+j),-.135,z+.07*sin(j+f*.029)),(.36+.13*sin(j+f*.11),.008,.009))
    sc_target=(0,0,1.20);pos=(1.8,-7.4,3.22);span=4.15;prev=63
+  else:
+   # Broad strokes for compositing, not a targeting, weapon or laser model.
+   for index,mat0 in enumerate((blue,orange)):
+    extra=group('vet_lanh' if not index else 'vet_am')
+    z=.58+index*.96
+    o=tube_fx('vet_anh_ao',[(-1.7,-.37,z),(-.85,-.26,z+.09),(0,-.19,z+.16),(.81,-.11,z+.25),(1.67,-.05,z+.27)],.036,mat0,extra)
+    for f,p,q in ((1,-1.2,.013),(19,-.20,.17),(33,.33,1),(47,.70,.88),(68,1.53,.08),(92,1.71,.003),(120,1.8,.002)):
+     keys(o,f,(p*.52,0,.012*cos(f*.04)),(q,1,1))
+    stage0=block('tam_hung_trang_tri',(1.97,.18,z+.096),(.192,.62,.37),steel,stage)
+    char=mat('vet_do_am',(.55,.123,.045),.62,.16,1.05)
+    for j in range(7):
+     tau=j*.90;x=1.96+.082*cos(tau);z0=z+.097+.092*sin(tau);y=-.151
+     q=ball('net_chay_hu_cau',(0,0,0),(1,1,1),char,extra,16)
+     for f,L in ((1,.003),(31,.01),(44,.94),(71,.74),(105,.35),(120,.19)):
+      keys(q,f,(x,y,z0),(.049*L,.022,.047*L))
+   sc_target=(.10,0,1.20);pos=(2.8,-9.8,4.06);span=6.35;prev=44
+ elif k in (28,29):
+  white=mat('tuyet_vet',(.70,.83,.92),.89)
+  gray=mat('tuyet_am',(.38,.50,.59),.85)
+  rock=mat('day_nui',(.060,.078,.085),.91)
+  frost=mat('vo_tuyet',(.55,.68,.76),.85)
+  ind=mat('tram_gac_mo_hinh',(.24,.212,.179),.82)
+  amber=mat('den_tram',(.75,.35,.082),.44,.1,1.3)
+  lava=mat('the_re_cam',(.81,.105,.013),.51,.06,1.95)
+  blacklava=mat('da_dong',(.061,.031,.027),.86)
+  def texture(m,A,B,sc,strength,dist):
+   N=m.node_tree.nodes;L=m.node_tree.links;t=N.new('ShaderNodeTexCoord');n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=sc;n.inputs['Detail'].default_value=4
+   L.new(t.outputs['Generated'],n.inputs['Vector'])
+   ramp=N.new('ShaderNodeValToRGB');ramp.color_ramp.elements[0].position=.27;ramp.color_ramp.elements[0].color=(*A,1);ramp.color_ramp.elements[1].position=.77;ramp.color_ramp.elements[1].color=(*B,1)
+   L.new(n.outputs['Fac'],ramp.inputs[0]);BS=N['Principled BSDF'];L.new(ramp.outputs[0],BS.inputs['Base Color'])
+   bm=N.new('ShaderNodeBump');bm.inputs['Distance'].default_value=dist;bm.inputs['Strength'].default_value=strength;L.new(n.outputs['Fac'],bm.inputs['Height']);L.new(bm.outputs[0],BS.inputs['Normal'])
+  texture(rock,(.034,.042,.049),(.161,.177,.184),6.5,.57,.16)
+  texture(frost,(.36,.49,.57),(.74,.83,.89),8.9,.39,.10)
+  texture(white,(.52,.67,.77),(.89,.94,.96),7.9,.38,.09)
+  texture(blacklava,(.024,.015,.014),(.156,.072,.036),11.0,.68,.098)
+  def mesh(n,v,f,m):
+   data=bpy.data.meshes.new(code+'_'+n);data.from_pydata(v,[],f);data.update()
+   for poly in data.polygons:poly.use_smooth=True
+   return use(bpy.data.objects.new(data.name,data),n,m)
+  def land(n,rows,mat0):
+   w=len(rows[0]);vs=[a for row in rows for a in row]
+   faces=[(j*w+i,j*w+i+1,(j+1)*w+i+1,(j+1)*w+i) for j in range(len(rows)-1) for i in range(w-1)]
+   o=mesh(n,vs,faces,mat0);o.modifiers.new('day_dia_hinh','SOLIDIFY').thickness=.08;return o
+  def tube(n,coords,r,m):
+   d=bpy.data.curves.new(code+'_'+n,'CURVE');d.dimensions='3D';d.bevel_depth=r;d.bevel_resolution=1
+   a=d.splines.new('POLY');a.points.add(len(coords)-1)
+   for p,v in zip(a.points,coords):p.co=(*v,1)
+   o=bpy.data.objects.new(d.name,d);effects.objects.link(o);o.data.materials.append(m);return o
+  o=block('nen_tuyet',(0,0,.005),(5.7,4.8,.008),gray,stage)
+  if k==28:
+   yz=[(-2.7,.04),(-1.5,.12),(-.46,.27),(.55,.78),(1.55,1.5),(2.4,2.37),(3.3,2.98),(3.75,3.09)]
+   rows=[[(x*(1+.14*sin(y*.79)),y+.17*sin(x*1.6+j*.35),z*(.86+.13*sin(x*.66+j*.41))+.086*cos(j*.72+x)) for x in (-4.4,-3.1,-1.74,-.64,.5,1.61,2.8,4.2)] for j,(y,z) in enumerate(yz)]
+   land('suon_trang',rows,frost)
+   for x in (-3.4,3.35):
+    for j in range(5):
+     y=.1+j*.67;q=ball('mui_da',(x+rng.uniform(-.32,.27),y,.27+j*.35),(.37+rng.random()*.35,.50+rng.random()*.29,.46+.08*j),rock,steps=14)
+     q.rotation_euler.z=rng.uniform(-.29,.29)
+   b=block('tram_gac',(1.29,-1.53,.31),(.47,.35,.28),ind,stage)
+   o=block('mai_nho',(1.29,-1.53,.63),(.53,.38,.07),black,stage);o.rotation_euler.y=.11
+   block('cua_den',(1.29,-1.89,.37),(.15,.013,.11),amber,stage)
+   snowcloud=fog('hoi_tuyet_trang',(.80,.90,.98),4.1,6.3)
+   for j in range(22):
+    t0=28+(j%6)*3;x=-2.63+j*.24;start=Vector((x,2.4+(j%3)*.18,2.84+.08*cos(j)))
+    dest=Vector((x*1.34,-2.65+(j%4)*.22,.41))
+    o=block('cuon_bui_tuyet',(0,0,0),(1,1,1),snowcloud)
+    for f,g in ((1,0),(t0,.10),(t0+22,.54),(t0+52,1),(120,1)):
+     p=start.lerp(dest,g);p.z+=.43*sin(pi*g);q=(.13+.95*sin(pi*g)) if f!=120 else .14
+     keys(o,f,p,(q*.92,q*1.24,q*.80))
+   for j in range(36):
+    x=rng.uniform(-2.75,2.75);u=rng.uniform(0,.83)
+    o=ball('mang_tuyet_truot',(0,0,0),(1,1,1),white if j%3 else gray,steps=12)
+    a=Vector((x,2.71+u,2.89+.4*u));b=Vector((x*1.17,-1.08-u,.14))
+    q=(.14+rng.random()*.36,.21+rng.random()*.32,.072+rng.random()*.13)
+    for f,v in ((1,0),(24+(j%6),0),(53+(j%5)*2,.50),(86+(j%5),1),(120,1)):
+     keys(o,f,a.lerp(b,v)+Vector((0,0,.18*sin(pi*v))),q,(.12*v,.18*v,.14*sin(j)))
+   prev=78;sc_target=(0,0,1.1);pos=(6.16,-11.9,7.3);span=12.45
+  else:
+   rr0=[(0,2.7),(1.0,2.80),(2.1,2.24),(3.1,1.12),(4.5,.03)]
+   verts=[];faces=[]
+   for j,(rad,z) in enumerate(rr0):
+    for i in range(35):
+     a=i*2*pi/35;w=.87+.13*sin(a*4)+.12*cos(a*3+j*.56)
+     r=max(.55,rad)*w;verts.append((r*cos(a)-.54,r*sin(a)+1.46,z+.21*sin(i*.55+j)*min(1,z)))
+   for j in range(4):
+    for i in range(35):
+     a=j*35+i;b=j*35+(i+1)%35;faces.append((a,b,b+35,a+35))
+   mesh('nui_lua_tuyet',verts,faces,rock)
+   for i in range(12):
+    a=i*2*pi/12;q=ball('tuyet_day_nui',(-.53+4.3*cos(a),1.41+3.7*sin(a),.15),(.73,.92,.22),frost,steps=13)
+   flows=[]
+   for j in range(4):
+    pts=[(-.53+.17*j,1.1,2.85),(-.66+.24*j,.66,2.61),(-.82+.52*j,.17,2.30),(-.96+.67*j,-.41,1.78),(-1.22+.76*j,-1.05,1.29),(-1.43+.93*j,-1.65,.79),(-1.65+1.06*j,-2.46,.25),(-1.10+1.12*j,-3.25,.06),(-.78+1.20*j,-3.69,.036)]
+    pts=[(x+.095*sin(i*1.12+j*.84),y+.047*cos(i*1.39),z) for i,(x,y,z) in enumerate(pts)]
+    o=tube('dai_dung_nham',pts,.058+.019*j,lava)
+    o.data.bevel_factor_end=.02;o.data.keyframe_insert('bevel_factor_end',frame=1)
+    o.data.bevel_factor_end=.36;o.data.keyframe_insert('bevel_factor_end',frame=26+j*2)
+    o.data.bevel_factor_end=1.;o.data.keyframe_insert('bevel_factor_end',frame=73+j*4)
+    for i,(x,y,z) in enumerate(pts[1:]):
+     q=ball('vo_den_ran',(x+.093*sin(i+j),y,z+.044),(.14,.14,.052),blacklava,steps=12)
+     for f,v in ((1,.001),(26+i*12,.001),(42+i*12,1),(120,1)):keys(q,f,None,(.13*v,.17*v,.08*v))
+   smoke=fog('cot_tro',(.22,.197,.181),2.86,5.8)
+   hot=fog('loi_hoi_cam',(.79,.28,.08),.58,4.9,glow=True)
+   for j in range(12):
+    x=-.57+.16*cos(j);y=1.33+.23*sin(j);z=2.82
+    o=block('tang_tro_day',(0,0,0),(1,1,1),hot if j<3 else smoke)
+    for f,q,v in ((1,.14,0),(29+j,.31,.32),(62+j,.66,.76),(96+j,.58,.96),(120,.48,1)):
+     keys(o,f,(x+.78*v+.19*j/12,y+.44*v+.13*cos(j),z+v*(.75+j*.245)),(q*.85,q*.83,q*1.29))
+   for j in range(26):
+    a=rng.uniform(-pi*.8,pi*.8);r=rng.uniform(.36,2.41);z=rng.uniform(.45,1.14)
+    o=ball('than_hong_tu_nhien',(0,0,0),(1,1,1),lava,steps=12)
+    t0=36+j%23
+    for f,v,q in ((1,0,.003),(t0,0,.050),(t0+13,.54,.067),(t0+29,1,.038),(120,1,.009)):
+     keys(o,f,(-.50+r*sin(a)*v,1.48-r*cos(a)*v,2.84+z*sin(pi*v)-1.93*v),(q,q*.87,q*.91))
+   lamp('phan_quang_am',(1.15,-1.61,1.75),194,(1,.27,.056),1.88,typ='POINT')
+   prev=72;sc_target=(0,.38,2.37);pos=(5.74,-12.3,7.7);span=14.85
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28

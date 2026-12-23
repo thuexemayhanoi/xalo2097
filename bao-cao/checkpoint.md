@@ -238,3 +238,6 @@
 
 - Đợt 4/7 · V1 · lô 68: DAOCU-029, DAOCU-042, DAOCU-064, DAOCU-071, DAOCU-074, DAOCU-115, DAOCU-132, DAOCU-134, DAOCU-139, DAOCU-151 QA 40; 439/698 Đạt, 11 lỗi, 259 chưa Đạt.
 - Kế tiếp KX-028 và KX-029, diễn họa thiên nhiên hư cấu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 69: KX-028, KX-029 QA 40; 441/698 Đạt, 11 lỗi, 257 chưa Đạt.
+- Kế tiếp SFX-021, 025, 027, 040, 041, 054, 076, 083, 084, 085 đợt 4. Chưa viết kịch bản khi chưa đủ 698.

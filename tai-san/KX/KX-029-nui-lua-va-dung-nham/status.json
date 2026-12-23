@@ -1,0 +1,31 @@
+{
+  "ma": "KX-029",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hiệu ứng ánh sáng, hạt và keyframe hư cấu tạo mới cho Xá Lộ 2097, không dùng bản ghi ngoài.",
+  "giay_phep": "Hiệu ứng hình ảnh tự dựng thuộc dự án, không dùng bản ghi ngoài.",
+  "qa": "Đã mở ảnh và mở lại Blender để kiểm 640×360, 24 FPS, 120 khung và thay đổi tại 4 mốc timeline. Dòng dung nham đỏ trên tuyết, vỏ đen tách lớp và cột tro tăng dần.",
+  "loi_con_lai": [
+    "Kỹ xảo vẽ bằng keyframe V1, chưa ghép cảnh thật hoặc chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 15.48,
+    "ram_dinh_mib": 250.1,
+    "blender": "4.3.2",
+    "fps": 24,
+    "khung_dau": 1,
+    "khung_cuoi": 120,
+    "khung_anh": 72,
+    "ma": "KX-029",
+    "doi_tuong_hieu_ung": 87,
+    "doi_tuong_keyframe": 74,
+    "khung": [
+      1,
+      38,
+      72,
+      110
+    ]
+  }
+}
