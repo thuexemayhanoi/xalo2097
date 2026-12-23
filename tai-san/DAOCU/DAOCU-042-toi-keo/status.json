@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-042",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Vỏ tời và dây trang trí, đúng tỷ lệ gầm xe hư cấu V1, không có cơ chế vận hành.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Vỏ tời tĩnh và đế gá, chỉ dựng hình.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.58,
+    "ram_dinh_mib": 256.2,
+    "blender": "4.3.2",
+    "tam_giac": 2546,
+    "code": "DAOCU-042",
+    "kich_thuoc_m": [
+      0.88,
+      0.513,
+      0.496
+    ],
+    "do_cao_day_m": 0.0
+  }
+}

@@ -235,3 +235,6 @@
 
 - Đợt 4/7 · V1 · lô 67: NGUOI-005, NGUOI-006, NGUOI-018, NGUOI-031 QA 40; 429/698 Đạt, 11 lỗi, 269 chưa Đạt.
 - Kế tiếp nhóm DAOCU đợt 4: 029, 042, 064, 071, 074, 115, 132, 134, 139, 151. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 68: DAOCU-029, DAOCU-042, DAOCU-064, DAOCU-071, DAOCU-074, DAOCU-115, DAOCU-132, DAOCU-134, DAOCU-139, DAOCU-151 QA 40; 439/698 Đạt, 11 lỗi, 259 chưa Đạt.
+- Kế tiếp KX-028 và KX-029, diễn họa thiên nhiên hư cấu. Chưa viết kịch bản khi chưa đủ 698.

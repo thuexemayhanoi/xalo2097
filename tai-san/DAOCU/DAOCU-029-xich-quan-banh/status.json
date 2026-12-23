@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-029",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Mô hình tháo rời, tỷ lệ theo bánh MAY-001 đã Đạt; có khối chuẩn căn chỉnh ẩn.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Bộ xích tháo rời có vòng và xích ngang, giữ kích thước theo bánh gốc.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.57,
+    "ram_dinh_mib": 249.1,
+    "blender": "4.3.2",
+    "tam_giac": 2988,
+    "code": "DAOCU-029",
+    "kich_thuoc_m": [
+      1.145,
+      0.475,
+      1.15
+    ],
+    "do_cao_day_m": -0.025
+  }
+}
