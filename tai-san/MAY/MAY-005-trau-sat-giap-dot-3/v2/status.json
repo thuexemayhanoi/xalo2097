@@ -1,8 +1,8 @@
 {
   "ma": "MAY-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 79,
   "tam_giac": 126562,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -80,5 +80,35 @@
     "turn.mp4": 83.7
   },
   "ram_dinh_mib": 1020.7,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-005"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-005",
+  "loi_con_lai": [
+    "Mũi xe chưa có giáp: cản trước, lưới tản nhiệt, hai đèn pha và kính lái gần như xe gốc. MAY-002 (đợt 1) có ben cày, lưới kính, lồng đèn nên đợt 2 trông nhẹ hơn ở phía trước. Sửa: thêm giáp mũi, lồng đèn và cản nặng hơn đợt 1.",
+    "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ.",
+    "can-canh.png vẫn cắt mất mũi cabin ở mép phải khung; lùi máy hoặc xoay sang trái.",
+    "Hai tủ ĐIỆN, DẦU cắt vào ván thùng ở y khoảng 2,4 đến 2,9 m; khoét ván hoặc đẩy tủ ra ngoài.",
+    "Hồ sơ ghi 126.562 tam giác, đo 117.884. Hồ sơ không liệt kê 10 hạng mục nên không đối chiếu đủ 10 được. Khớp bánh chưa giới hạn về một trục. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 117.884 tam giác, 2,96 x 6,84 x 3,04 m, chạm sàn. Có nguồn và giấy phép.",
+    "Đã hết: vành vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
+    "Đã hết: chữ bị che; TRÂU SẮT, SỐ 9, 03, 41, ĐIỆN, DẦU đều đọc được.",
+    "Đỡ hơn: có thêm giáp cửa cabin, che nắng 3 tấm, lớp giáp dưới sườn, thanh ray sọc; hai tủ đã có giá đỡ thép.",
+    "Sáu tấm lật có giới hạn góc (0 đến 77 hoặc 82 độ), chạy so le trong clip, không thấy xuyên nổi bật.",
+    "Hai tủ vẫn cắt ván: 40 và 42 cặp mặt với các ván box.081 đến 083, 088 và box.091 đến 093, 098.",
+    "Lỗi vân trôi: cùng bộ vật liệu với MAY-004, xem phép thử ở món đó.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "37",
+  "cap_nhat": "2026-12-23"
 }

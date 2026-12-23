@@ -1,8 +1,8 @@
 {
   "ma": "MAY-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
   "tam_giac": 100878,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -93,5 +93,36 @@
   },
   "ram_dinh_mib": 1022.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-003",
-  "ghi_chu": "Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001."
+  "ghi_chu": "Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.",
+  "loi_con_lai": [
+    "Dạng xe treo cao hơn sàn 18 cm: khung blend 30 đến 40, clip khoảng khung 66 đến 135, thấy rõ ở khop-2.png vì bóng tách khỏi bánh. Sửa: hạ cả cụm xe 0,18 m theo z ở dạng xe.",
+    "Cabin (khop_nguc và đầu) bay rời thân khi biến hình: khung blend 15 đến 22, clip khoảng 44 đến 66 và lượt về khoảng 148 đến 164. Sửa: thêm tay đòn hoặc cột trượt nối cabin với soi_lung, hoặc giữ cabin sát thân trên đường đi.",
+    "Màu gỉ, bẩn, xước của 8 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Ở món này đã thấy trong clip: cabin cam sạch khi là robot, gỉ nửa dưới khi thành xe.",
+    "Khung sau box.063 cắt qua đùi, chậu, vai ở khung 14 đến 20 (đến 180 cặp mặt). Clip khó thấy, nên tránh quay gần đoạn này.",
+    "Mốc thời gian sai trong tệp: DANG_XE = 1, DANG_ROBOT = 47, GAP_VE_XE = 105, trong khi khung 1 là robot, dạng xe ở 30 đến 40, dải chỉ tới 84.",
+    "Hồ sơ ghi 100.878 tam giác, đo 92.200; ghi mọi khối về đúng vị trí MAY-001 nhưng lệch 18 cm theo z. Còn tệp thừa MAY-003.blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 92.200 tam giác, cao 8,98 m ở dạng robot, đáy z = 0. Có nguồn và giấy phép.",
+    "Đã xem đủ 5 ảnh, 4 ảnh khớp và clip 10,5 giây ở nhiều khung, đủ lượt robot, xe, robot.",
+    "Dáng robot rõ: cabin thành ngực, thùng ván thành lưng, bánh trước ở gối, bánh sau ở vai. Chữ TRÂU SẮT đọc được. Tay chân có giới hạn góc.",
+    "Dạng xe (khung blend 30 đến 40): 502 lưới về đúng vị trí tương đối và kích thước của MAY-001 V2, nhưng đáy lốp ở z = 0,18 m.",
+    "Hai xà gầm box.061, box.062 co giãn được: 4,1 m ở robot, khoảng 6,2 m ở xe, dạng xe khớp MAY-001. Không thấy lỗi của hai xà này trong clip.",
+    "Khe giữa cụm cabin và phần thân gần nhất: 21,8 cm ở khung 16; 6,3 cm ở khung 18; 3,7 cm ở khung 20.",
+    "Kho không có bản chấm V2 cũ của MAY-003 trong bao-cao/v2, nên không đối chiếu được lỗi lô trước.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "37",
+  "cap_nhat": "2026-12-23"
 }

@@ -1,0 +1,93 @@
+{
+  "ma": "MAY-007",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 134015,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    6.44,
+    6.44,
+    10.58
+  ],
+  "kich_thuoc_v2_m": [
+    6.44,
+    6.44,
+    10.99
+  ],
+  "object_v1_giu_ten": 116,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 205,
+  "khop": [
+    "MAY-007_tang_san_khau_01",
+    "MAY-007_tang_san_khau_02",
+    "MAY-007_tang_san_khau_03",
+    "MAY-007_can_day"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-007.blend"
+  ],
+  "vat_lieu": [
+    "MAY-007_VL-001",
+    "MAY-007_VL-010",
+    "MAY-007_bat_cach_nhiet",
+    "MAY-007_chu_kem",
+    "MAY-007_giap_cam",
+    "MAY-007_giap_xam",
+    "MAY-007_khung_gam",
+    "MAY-007_loa_chay",
+    "MAY-007_soc_vang",
+    "MAY-007_vo_ngoc",
+    "MAY-007_vo_xam"
+  ],
+  "nguon": "Cabin: lưới MAY-001 V2 của dự án; ba tầng vòng, 40 cụm đẩy, bồn, khung giữ dựng mới bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 7,
+  "giay_render": {
+    "preview.png": 24.57,
+    "goc-02.png": 19.74,
+    "goc-03.png": 20.55,
+    "goc-04.png": 31.73,
+    "can-canh.png": 32.98,
+    "turn.mp4": 136.6
+  },
+  "ram_dinh_mib": 1014.4,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-007",
+  "ghi_chu": "Đạo cụ phim hư cấu: chỉ có vỏ ngoài và ánh đèn, không mô tả động cơ thật. Ba tầng và cabin tách rời bằng bốn khớp trượt.",
+  "loi_con_lai": [
+    "Màu gỉ, bẩn, xước của 8 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Ở món này chỉ ảnh hưởng cabin, sơn cabin gần như đều màu nên ít lộ. Sửa trước khi làm cảnh bay.",
+    "Cabin sạch hơn hẳn MAY-001 vì lớp gỉ tính theo độ cao so với mặt đất; đặt cạnh nhau sẽ thấy lệch. Sửa cùng lỗi trên.",
+    "Tầng 2 đứng cao hơn đầu cột tầng 1 khoảng 3 cm (3,54 và 3,57 m), chưa thấy điểm tựa.",
+    "Trong turn.mp4 vật quá nhỏ, chỉ rộng khoảng một phần sáu khung; khó xem chi tiết lúc tách.",
+    "Bốn khớp trượt chưa có giới hạn hành trình. Hồ sơ ghi 134.015 tam giác, đo 127.761. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chấm lần đầu. Mở được, 127.761 tam giác, 6,44 x 6,44 x 10,99 m, chạm sàn. Có nguồn và giấy phép.",
+    "Đếm đủ 40 cụm vỏ (khoi_son_khep) và 40 bộ đèn, chia 16, 14, 10 theo ba tầng.",
+    "Ba tầng và cabin tách rời đúng trong clip 6 giây: tầng 1 đứng yên, tầng 2 lên 2,4 m, tầng 3 lên 4,8 m, cabin lên 7,2 m, rồi ráp lại đúng chỗ.",
+    "Kiểm 10 khung: ba tầng không cắt nhau. Cabin chỉ chạm tầng 3 ở cột dẫn và khung giữ, rời hẳn từ khung blend 12.",
+    "Cabin giữ dáng Trâu Sắt, cặp đèn, biển tên TRÂU SẮT, có chữ SỐ 9 phía sau. Mỗi tầng một màu nên dễ nhận ở 160 px.",
+    "Chỉ có vỏ ngoài theo đúng yêu cầu đạo cụ phim; không trừ điểm vì thiếu bên trong.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "37",
+  "cap_nhat": "2026-12-23"
+}

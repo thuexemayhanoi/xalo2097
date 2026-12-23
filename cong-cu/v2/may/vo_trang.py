@@ -36,7 +36,7 @@ class Vo:
     def luoi(s, L, ny, nv, hoc=(), k=0, k_trong=1, sau=.30, them_y=(), vv=None, dau=(True, True)):
         """Lưới vỏ; hoc = [(y, z, r)] là hốc bánh cắt tròn hai bên, có lòng tối và gờ mềm."""
         Y = sorted({round(s.y0 + (s.y1 - s.y0) * i / ny, 5) for i in range(ny + 1)} | {round(y, 5) for y in them_y}); VV = vv or [-1 + 2 * j / nv for j in range(nv + 1)]; m = len(VV); V = [s.p0(y, v) for y in Y for v in VV]; F = []; dich = {}
-        def hut(p): return next(((yc, zc, r) for yc, zc, r in hoc if (p.y - yc) ** 2 + (p.z - zc) ** 2 < r * r and p.z < zc + r and abs(p.x) > .3), None)
+        def hut(p): return next(((yc, zc, r) for yc, zc, r in hoc if (p.y - yc) ** 2 + (p.z - zc) ** 2 < r * r and p.z < zc + r and abs(p.x) > (s.xm(p.y) if hasattr(s, 'xm') else .3)), None)
         T = [hut(p) for p in V]
         for i in range(len(Y) - 1):
             for j in range(m - 1):

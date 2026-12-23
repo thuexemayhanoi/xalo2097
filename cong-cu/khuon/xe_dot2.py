@@ -947,7 +947,7 @@ def build(code,where):
    o=box('vet_nhan_dang',(si*.40,.23,.41),(.16,.37,.021),white,0,rot=(0,.12*si,.2*si))
   box('oc_hinh_giua',(0,.14,.515),(.27,.33,.075),alloy,0)
   body['phien_ban_xa']='Chung một lưới; chỉ silhouette và đèn đồ họa.'
- elif k in (28,29,30,58):
+ elif k in (28,29,30,31,32,58):
   W,L,R,base={
    28:(1.10,4.55,.32,alloy),29:(1.36,6.60,.58,burg),30:(1.14,4.30,.51,ochre),
    31:(.87,4.0,.43,busgreen),32:(1.19,4.89,.34,white),58:(1.37,8.35,.57,orange),
@@ -963,7 +963,7 @@ def build(code,where):
     if k==62 and j==1 and si>0:wheel((si*W*.95,y,.8*R),.8*R,.31)
     else:wheel((si*W*.95,y,r),r,.31 if k in (28,30,31,32) else .46,accent=alloy)
   if k in (28,30,31,32):
-   panel('than_dua',[(-L*.50,.050),(-L*.36,.19),(-L*.15,.25),(L*.10,.34),(L*.40,.225),(L*.48,.08)],W*(.86 if k==31 else 1.09 if k==30 else 1.64),z+.121,base,.057)
+   panel('than_dua',[(-L*.16,.06),(-L*.15,.25),(L*.10,.34),(L*.40,.225),(L*.48,.08)] if k==31 else [(-L*.50,.050),(-L*.36,.19),(-L*.15,.25),(L*.10,.34),(L*.40,.225),(L*.48,.08)],W*(.86 if k==31 else 1.09 if k==30 else 1.64),z+.121,base,.057)
    if k in (28,30):
     box('ghe_thap',(0,.15,z+.53 if k==30 else z+.46),(.53,.64,.42 if k==30 else .31),dark,.068)
     for si in (-1,1):
@@ -980,11 +980,13 @@ def build(code,where):
     for si in (-1,1):tube('can_cam_tinh',[(0,-.92,z+.66),(si*.31,-1.04,z+.82),(si*.42,-1.07,z+.82)],.038,alloy)
     box('goi_xang_hinh',(0,-.43,z+.58),(.47,.63,.41),busgreen,.14)
     for si in (-1,1):tube('khung_moto',[(si*.27,1.31,z+.33),(si*.31,.18,z+.52),(si*.25,-.68,z+.58),(si*.19,-1.31,z+.34)],.062,alloy)
-    tube('day_duoi_tach',[(-.26,1.56,z+.56),(0,1.79,z+.64),(.26,1.56,z+.56)],.046,dark)
+    tube('day_duoi_tach',[(-.27,1.31,z+.33),(-.26,1.56,z+.56),(0,1.79,z+.64),(.26,1.56,z+.56),(.27,1.31,z+.33)],.046,dark)
+    for si in (-1,1):tube('cang_truoc',[(si*.20,-L*.314,z),(si*.16,-1.02,z+.44),(si*.10,-.93,z+.64)],.040,alloy)
+    tube('chac_ba',[(-.12,-.93,z+.65),(.12,-.93,z+.65)],.045,dark)
    else:
     box('sieu_thep_kin',(0,.17,z+.47),(W*1.49,2.6,.36),white,.09)
     box('mat_den_gio',(0,-1.28,z+.40),(.59,.15,.17),blackglass,.04)
-    panel('mai_lien_than',[(-1.37,.12),(-.80,.34),(.49,.36),(1.11,.19),(1.44,.107)],W*1.17,z+.65,blackglass,.073)
+    panel('mai_lien_than',[(-1.37,.12),(-.80,.34),(.49,.36),(1.11,.19),(1.44,.107)],W*1.17,z+.53,blackglass,.073)
     for si in (-1,1):
      box('luc_den_trang',(si*.65,-1.53,z+.423),(.37,.10,.061),blue,.022)
      tube('nep_gio_suon',[(si*.87,-.84,z+.47),(si*.97,.41,z+.45),(si*.91,1.05,z+.41)],.039,alloy)
@@ -1016,9 +1018,10 @@ def build(code,where):
     box('ket_tach_roi',(-.27,-L*.501,.31),(.81,.18,.48),alloy,.021,rot=(.20,.13,0))
    for s1 in (-1,1):box('bumper',(s1*.42,-L*.466,z+.13),(.83,.20,.18),dark,.029)
   if k in (28,29,30,31,32):
-   nose=cyl('den_so',(0,-L*.46,z+.23),.135,.061,amber,'y',20)
+   nose=cyl('den_so',(0,-1.17,z+.56) if k==31 else (0,-L*.46,z+.23),.135,.061,amber,'y',20)
+   if k==31:box('gia_den',(0,-1.03,z+.56),(.10,.26,.08),dark,.012)
    n=bpy.data.curves.new(code+'_so_son','FONT');n.body=str(k-27);n.align_x='CENTER';n.size=.34;n.extrude=.002;n.materials.append(dark)
-   obj1=bpy.data.objects.new(n.name,n);model.objects.link(obj1);obj1.parent=anchor;obj1.location=(0,-L*.24,z+.444);obj1.rotation_euler=(.07,0,0)
+   obj1=bpy.data.objects.new(n.name,n);model.objects.link(obj1);obj1.parent=anchor;obj1.location=(0,-.43,z+.80) if k==31 else (0,-L*.24,z+.444);obj1.rotation_euler=(.07,0,0)
   source='Mô hình ngoài nguyên bản, tách bánh, thân và đạo cụ; chỉ dùng để dàn cảnh.'
  elif k==59:
   source='Tạo hình cẩu cổng 60 m, chân hình có bánh. Dùng khối hình học từ can_truc_thap.glb nội bộ; chuyển động minh họa, không dùng mô phỏng nâng tải.'

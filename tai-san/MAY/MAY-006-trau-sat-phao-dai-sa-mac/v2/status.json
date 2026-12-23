@@ -1,8 +1,8 @@
 {
   "ma": "MAY-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "tam_giac": 87574,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -82,5 +82,36 @@
     "turn.mp4": 93.0
   },
   "ram_dinh_mib": 1028.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006",
+  "loi_con_lai": [
+    "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Đây là lỗi chính chặn mức 85.",
+    "can-canh.png vẫn hỏng bố cục: xe dồn góc dưới phải, cắt cabin, hơn nửa ảnh trống. Quay lại vào tháp và bạt.",
+    "Boong mở hết (khung blend 12, 13) không có gì đỡ: chan_boong vẫn gập dưới tấm ở z 1,42 đến 1,50 m. Cho chân hạ xuống sàn hoặc thêm thanh chống xiên về sườn xe.",
+    "Vách ván hai bên vẫn đứng yên, boong chỉ như kệ gắn ngoài. Nên mở luôn đoạn vách sau tấm boong.",
+    "Thang tháp quanh (0; 2,98; 1,14 đến 3,07) hở sàn ván 3,1 cm và không chạm tháp.",
+    "Khớp boong_nac_hai chưa có giới hạn góc, khớp bánh chưa giới hạn về một trục. Hồ sơ ghi 87.574 tam giác, đo 78.896. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 78.896 tam giác, 2,96 x 6,84 x 3,70 m, chạm sàn. Có nguồn và giấy phép.",
+    "Đã hết: vành vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
+    "Đã hết: mái tháp bay; bốn trụ nay cắm vào mái, khe đo từ 0 đến 0,1 cm.",
+    "Đã hết: bao cát nhỏ và lơ lửng; nay 40 x 21 x 14 cm, năm bao xếp chạm nhau.",
+    "Đỡ hơn: boong có hai nấc, mỗi bên rộng khoảng 1,03 m, dài 1,72 m. Clip không thấy boong chạm bánh.",
+    "Tháp, bạt võng có viền, lưới lọc, thang, đèn rọi đọc rõ cả ở ảnh 160 px.",
+    "Lỗi vân trôi: cùng bộ vật liệu với MAY-004, xem phép thử ở món đó.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "37",
+  "cap_nhat": "2026-12-23"
 }

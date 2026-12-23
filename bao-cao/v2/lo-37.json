@@ -1,0 +1,192 @@
+[
+ {
+  "ma": "MAY-003",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 92.200 tam giác, cao 8,98 m ở dạng robot, đáy z = 0. Có nguồn và giấy phép.",
+   "Đã xem đủ 5 ảnh, 4 ảnh khớp và clip 10,5 giây ở nhiều khung, đủ lượt robot, xe, robot.",
+   "Dáng robot rõ: cabin thành ngực, thùng ván thành lưng, bánh trước ở gối, bánh sau ở vai. Chữ TRÂU SẮT đọc được. Tay chân có giới hạn góc.",
+   "Dạng xe (khung blend 30 đến 40): 502 lưới về đúng vị trí tương đối và kích thước của MAY-001 V2, nhưng đáy lốp ở z = 0,18 m.",
+   "Hai xà gầm box.061, box.062 co giãn được: 4,1 m ở robot, khoảng 6,2 m ở xe, dạng xe khớp MAY-001. Không thấy lỗi của hai xà này trong clip.",
+   "Khe giữa cụm cabin và phần thân gần nhất: 21,8 cm ở khung 16; 6,3 cm ở khung 18; 3,7 cm ở khung 20.",
+   "Kho không có bản chấm V2 cũ của MAY-003 trong bao-cao/v2, nên không đối chiếu được lỗi lô trước.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Dạng xe treo cao hơn sàn 18 cm: khung blend 30 đến 40, clip khoảng khung 66 đến 135, thấy rõ ở khop-2.png vì bóng tách khỏi bánh. Sửa: hạ cả cụm xe 0,18 m theo z ở dạng xe.",
+   "Cabin (khop_nguc và đầu) bay rời thân khi biến hình: khung blend 15 đến 22, clip khoảng 44 đến 66 và lượt về khoảng 148 đến 164. Sửa: thêm tay đòn hoặc cột trượt nối cabin với soi_lung, hoặc giữ cabin sát thân trên đường đi.",
+   "Màu gỉ, bẩn, xước của 8 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Ở món này đã thấy trong clip: cabin cam sạch khi là robot, gỉ nửa dưới khi thành xe.",
+   "Khung sau box.063 cắt qua đùi, chậu, vai ở khung 14 đến 20 (đến 180 cặp mặt). Clip khó thấy, nên tránh quay gần đoạn này.",
+   "Mốc thời gian sai trong tệp: DANG_XE = 1, DANG_ROBOT = 47, GAP_VE_XE = 105, trong khi khung 1 là robot, dạng xe ở 30 đến 40, dải chỉ tới 84.",
+   "Hồ sơ ghi 100.878 tam giác, đo 92.200; ghi mọi khối về đúng vị trí MAY-001 nhưng lệch 18 cm theo z. Còn tệp thừa MAY-003.blend1."
+  ],
+  "nhan_xet": "Robot đẹp, dáng rõ, tiến bộ lớn so với V1. Xe treo khỏi sàn và cabin bay rời thân là hai lỗi người xem thấy ngay, nên chưa đạt 85.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-004",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 133.642 tam giác, 2,96 x 6,84 x 3,06 m, đáy z = 0,012. Có nguồn và giấy phép.",
+   "Đã hết: vành bên -X vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
+   "Đã hết: xích rời lốp; nay là mắt xích thật ôm lốp và quay theo bánh.",
+   "Đã hết: ống nhiệt chỉ hai bên; nay vòng qua đuôi và nối hai lò ở đầu thùng.",
+   "Cơ bản hết: tuyết thành đụn, băng bám cản, mép cửa, bậc lên xuống. Còn nhiều cụm trên ván gỗ.",
+   "Thử trên MAY-004: dời tọa độ vân 1 m, giữ nguyên máy quay. Vân sơn cabin chỉ còn giống 0,08 đến 0,52; vùng đối chứng (lò sưởi, biển tên) vẫn giống 0,94 đến 0,96. Ánh sáng ảnh thử hơi khác ảnh giao nên chỉ so vân, không so màu.",
+   "Điểm trừ chính là lỗi vân trôi. Mức nổi bật khi xe chạy là suy từ phép thử trên; chưa dựng clip xe chạy.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Đây là lỗi duy nhất chặn mức 85 của món này.",
+   "Nhũ băng trên cửa kính hai bên xếp đều như răng lược; nên đổi cỡ và khoảng cách, bỏ bớt cụm trên ván gỗ.",
+   "can-canh.png để trống nhiều, xe lệch góc; quay lại vào bánh xích và lò sưởi.",
+   "Hồ sơ ghi 142.320 tam giác, đo 133.642. Đáy hở sàn 1,2 cm. Khớp bánh chưa giới hạn về một trục. Còn tệp thừa .blend1."
+  ],
+  "nhan_xet": "Các lỗi nhìn thấy của lô trước đã sửa xong, ảnh tĩnh đủ tốt. Vết gỉ không bám theo xe nên chưa dùng được cho cảnh xe chạy; sửa xong lỗi này là đủ sức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-005",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 117.884 tam giác, 2,96 x 6,84 x 3,04 m, chạm sàn. Có nguồn và giấy phép.",
+   "Đã hết: vành vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
+   "Đã hết: chữ bị che; TRÂU SẮT, SỐ 9, 03, 41, ĐIỆN, DẦU đều đọc được.",
+   "Đỡ hơn: có thêm giáp cửa cabin, che nắng 3 tấm, lớp giáp dưới sườn, thanh ray sọc; hai tủ đã có giá đỡ thép.",
+   "Sáu tấm lật có giới hạn góc (0 đến 77 hoặc 82 độ), chạy so le trong clip, không thấy xuyên nổi bật.",
+   "Hai tủ vẫn cắt ván: 40 và 42 cặp mặt với các ván box.081 đến 083, 088 và box.091 đến 093, 098.",
+   "Lỗi vân trôi: cùng bộ vật liệu với MAY-004, xem phép thử ở món đó.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mũi xe chưa có giáp: cản trước, lưới tản nhiệt, hai đèn pha và kính lái gần như xe gốc. MAY-002 (đợt 1) có ben cày, lưới kính, lồng đèn nên đợt 2 trông nhẹ hơn ở phía trước. Sửa: thêm giáp mũi, lồng đèn và cản nặng hơn đợt 1.",
+   "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ.",
+   "can-canh.png vẫn cắt mất mũi cabin ở mép phải khung; lùi máy hoặc xoay sang trái.",
+   "Hai tủ ĐIỆN, DẦU cắt vào ván thùng ở y khoảng 2,4 đến 2,9 m; khoét ván hoặc đẩy tủ ra ngoài.",
+   "Hồ sơ ghi 126.562 tam giác, đo 117.884. Hồ sơ không liệt kê 10 hạng mục nên không đối chiếu đủ 10 được. Khớp bánh chưa giới hạn về một trục. Còn tệp thừa .blend1."
+  ],
+  "nhan_xet": "Sườn xe đã ra dáng giáp nhiều lớp, tấm lật chạy tốt, chữ rõ. Phía trước vẫn như xe thường và gỉ không bám theo xe, nên chưa đạt 85.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-006",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 78.896 tam giác, 2,96 x 6,84 x 3,70 m, chạm sàn. Có nguồn và giấy phép.",
+   "Đã hết: vành vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
+   "Đã hết: mái tháp bay; bốn trụ nay cắm vào mái, khe đo từ 0 đến 0,1 cm.",
+   "Đã hết: bao cát nhỏ và lơ lửng; nay 40 x 21 x 14 cm, năm bao xếp chạm nhau.",
+   "Đỡ hơn: boong có hai nấc, mỗi bên rộng khoảng 1,03 m, dài 1,72 m. Clip không thấy boong chạm bánh.",
+   "Tháp, bạt võng có viền, lưới lọc, thang, đèn rọi đọc rõ cả ở ảnh 160 px.",
+   "Lỗi vân trôi: cùng bộ vật liệu với MAY-004, xem phép thử ở món đó.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Đây là lỗi chính chặn mức 85.",
+   "can-canh.png vẫn hỏng bố cục: xe dồn góc dưới phải, cắt cabin, hơn nửa ảnh trống. Quay lại vào tháp và bạt.",
+   "Boong mở hết (khung blend 12, 13) không có gì đỡ: chan_boong vẫn gập dưới tấm ở z 1,42 đến 1,50 m. Cho chân hạ xuống sàn hoặc thêm thanh chống xiên về sườn xe.",
+   "Vách ván hai bên vẫn đứng yên, boong chỉ như kệ gắn ngoài. Nên mở luôn đoạn vách sau tấm boong.",
+   "Thang tháp quanh (0; 2,98; 1,14 đến 3,07) hở sàn ván 3,1 cm và không chạm tháp.",
+   "Khớp boong_nac_hai chưa có giới hạn góc, khớp bánh chưa giới hạn về một trục. Hồ sơ ghi 87.574 tam giác, đo 78.896. Còn tệp thừa .blend1."
+  ],
+  "nhan_xet": "Dáng pháo đài sa mạc rất rõ, tháp và bao cát đã sửa đúng. Còn vết gỉ không bám theo xe, boong thiếu chân đỡ và ảnh cận hỏng, nên chưa đạt 85.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-007",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm lần đầu. Mở được, 127.761 tam giác, 6,44 x 6,44 x 10,99 m, chạm sàn. Có nguồn và giấy phép.",
+   "Đếm đủ 40 cụm vỏ (khoi_son_khep) và 40 bộ đèn, chia 16, 14, 10 theo ba tầng.",
+   "Ba tầng và cabin tách rời đúng trong clip 6 giây: tầng 1 đứng yên, tầng 2 lên 2,4 m, tầng 3 lên 4,8 m, cabin lên 7,2 m, rồi ráp lại đúng chỗ.",
+   "Kiểm 10 khung: ba tầng không cắt nhau. Cabin chỉ chạm tầng 3 ở cột dẫn và khung giữ, rời hẳn từ khung blend 12.",
+   "Cabin giữ dáng Trâu Sắt, cặp đèn, biển tên TRÂU SẮT, có chữ SỐ 9 phía sau. Mỗi tầng một màu nên dễ nhận ở 160 px.",
+   "Chỉ có vỏ ngoài theo đúng yêu cầu đạo cụ phim; không trừ điểm vì thiếu bên trong.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Màu gỉ, bẩn, xước của 8 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Ở món này chỉ ảnh hưởng cabin, sơn cabin gần như đều màu nên ít lộ. Sửa trước khi làm cảnh bay.",
+   "Cabin sạch hơn hẳn MAY-001 vì lớp gỉ tính theo độ cao so với mặt đất; đặt cạnh nhau sẽ thấy lệch. Sửa cùng lỗi trên.",
+   "Tầng 2 đứng cao hơn đầu cột tầng 1 khoảng 3 cm (3,54 và 3,57 m), chưa thấy điểm tựa.",
+   "Trong turn.mp4 vật quá nhỏ, chỉ rộng khoảng một phần sáu khung; khó xem chi tiết lúc tách.",
+   "Bốn khớp trượt chưa có giới hạn hành trình. Hồ sơ ghi 134.015 tam giác, đo 127.761. Còn tệp thừa .blend1."
+  ],
+  "nhan_xet": "Tháp ba tầng rõ, chắc, đúng chất công nghiệp; tách và ráp chạy đúng. Đủ dùng ở trung cảnh, nên sửa vân cabin trước cảnh bay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-021",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 62.300 tam giác, khớp hồ sơ; 1,94 x 4,49 x 1,57 m, chạm sàn. Có nguồn và giấy phép.",
+   "Đã hết: hai gương bay; đầu tay gương nay cắm vào mép kính, có đế nối.",
+   "Đã hết: góc dưới cản trước bên +X lộ mặt trong; ảnh thử gần góc này thấy vỏ kín.",
+   "Đã hết: hai gân ca-pô nhô thành đầu nhọn; nay dừng trước mép kính.",
+   "Vẫn tốt: kính trơn, không gợn sóng. Vỏ trắng nhẵn, dải sáng xanh trước, sau và quanh mâm.",
+   "Bánh lăn đủ, hai bánh trước đánh lái có giới hạn 10 độ. Vật liệu bám theo xe, không bị lỗi vân trôi như nhóm Trâu Sắt.",
+   "Vô lăng: kính đục nên không thấy trong xe, không kiểm được bằng mắt; danh sách vật không có vô lăng.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Còn vệt sẫm mảnh dọc mép dưới cản trước hai bên, quanh (0,8; -2,0; 0,35) và đối xứng. Chỉ thấy khi quay gần.",
+   "Kính đục hẳn, không có khoang trong; tránh cảnh quay xuyên kính.",
+   "Còn tệp thừa MAY-021.blend1."
+  ],
+  "nhan_xet": "Ba lỗi lô trước đã hết, xe gọn, sạch, đúng chất máy của Điều Phối. Đủ dùng ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

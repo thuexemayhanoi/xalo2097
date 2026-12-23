@@ -1,8 +1,8 @@
 {
   "ma": "MAY-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 62300,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -55,5 +55,33 @@
     "turn.mp4": 126.5
   },
   "ram_dinh_mib": 894.8,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021",
+  "loi_con_lai": [
+    "Còn vệt sẫm mảnh dọc mép dưới cản trước hai bên, quanh (0,8; -2,0; 0,35) và đối xứng. Chỉ thấy khi quay gần.",
+    "Kính đục hẳn, không có khoang trong; tránh cảnh quay xuyên kính.",
+    "Còn tệp thừa MAY-021.blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 62.300 tam giác, khớp hồ sơ; 1,94 x 4,49 x 1,57 m, chạm sàn. Có nguồn và giấy phép.",
+    "Đã hết: hai gương bay; đầu tay gương nay cắm vào mép kính, có đế nối.",
+    "Đã hết: góc dưới cản trước bên +X lộ mặt trong; ảnh thử gần góc này thấy vỏ kín.",
+    "Đã hết: hai gân ca-pô nhô thành đầu nhọn; nay dừng trước mép kính.",
+    "Vẫn tốt: kính trơn, không gợn sóng. Vỏ trắng nhẵn, dải sáng xanh trước, sau và quanh mâm.",
+    "Bánh lăn đủ, hai bánh trước đánh lái có giới hạn 10 độ. Vật liệu bám theo xe, không bị lỗi vân trôi như nhóm Trâu Sắt.",
+    "Vô lăng: kính đục nên không thấy trong xe, không kiểm được bằng mắt; danh sách vật không có vô lăng.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "37",
+  "cap_nhat": "2026-12-23"
 }

@@ -294,10 +294,11 @@ def m008(D):  # dạng cuối 40 m: lấy nguyên lưới robot 9 m V2, thêm ch
     for q in N:
         if q.type not in ('MESH', 'CURVE', 'FONT'): continue
         n = q.name[8:]; W = T8 @ q.matrix_world; o = TR.get(n); j = khop_cua(q)
+        if o and q.hide_render: o.hide_render = True; D.done.add(o.name); continue   # khối cắt ẩn: không cần lưới mới, ma trận trong file nguồn không được tính
         if not o and max(q.dimensions) > 12: print('MAY-008 bỏ phông', n, flush=True); continue
         d = bpy.data.meshes.new_from_object(q.evaluated_get(dg), depsgraph=dg) if q.type == 'MESH' and q.modifiers else q.data
         if o and o.type == q.type:
-            lech = max(lech, max(abs(o.matrix_world[a][b] - W[a][b]) for a in range(3) for b in range(4))); [o.modifiers.remove(m) for m in list(o.modifiers)]
+            le_ = max(abs(o.matrix_world[a][b] - W[a][b]) for a in range(3) for b in range(4)); lech = max(lech, le_); le_ > .05 and print('MAY-008 lệch', n, round(le_, 3), flush=True); [o.modifiers.remove(m) for m in list(o.modifiers)]
             o.data = d; o.hide_render = q.hide_render; D.done.add(o.name)
         else:
             if q.hide_render: continue
@@ -337,9 +338,9 @@ def m008(D):  # dạng cuối 40 m: lấy nguyên lưới robot 9 m V2, thêm ch
     for h, si in (('L', 1), ('R', -1)):
         a = lambda *q: (si * q[0], q[1], q[2])
         # cẳng chân: thang mặt ngoài lên đầu gối, cửa kiểm tra, mảng vá
-        jc = 'goi_gap_' + h; xs = [cham(jc, a(15, .75, z), (-si, 0, 0))[0] for z in np.linspace(3.6, 10.2, 9)]; xm = max(abs(p.x) for p in xs) + .42; thang(jc, a(xm, .75, 3.1), a(xm, .75, 10.6), (si, 0, 0)); cua(jc, a(15, -.95, 5.2), (-si, 0, 0)); tam_va(jc, a(4.75, -15, 7.6), (0, 1, 0), 1.25, 1.1, mau[0 if si > 0 else 3], '41' if si > 0 else '17'); tam_va(jc, a(2.75, -15, 6.2), (0, 1, 0), 1.0, 1.5, mau[1 if si > 0 else 2]); [den_(jc, a(15, y, 10.0), (-si, 0, 0)) for y in (-.6, 1.9)]
+        jc = 'goi_gap_' + h; xs = [cham(jc, a(15, .75, z), (-si, 0, 0))[0] for z in np.linspace(3.6, 10.2, 9)]; xm = max(abs(p.x) for p in xs) + .42; thang(jc, a(xm, .75, 3.1), a(xm, .75, 10.6), (si, 0, 0)); cua(jc, a(15, -.95, 5.2), (-si, 0, 0)); tam_va(jc, a(4.75, -15, 7.6), (0, 1, 0), 1.25, 1.1, mau[0 if si > 0 else 3], '41' if si > 0 else '17'); [den_(jc, a(15, y, 10.0), (-si, 0, 0)) for y in (-.6, 1.9)]
         jd = 'hang_' + h; tam_va(jd, a(5.3, -15, 17.9), (0, 1, 0), 1.6, 1.2, mau[2 if si > 0 else 0], '26' if si > 0 else '08'); tam_va(jd, a(15, .3, 16.6), (-si, 0, 0), 2.0, 2.2, mau[3 if si > 0 else 1], '9'); den_(jd, a(15, 1.4, 18.6), (-si, 0, 0))
-        jk = 'khuyu_' + h; tam_va(jk, a(11.4, -15, 22.0), (0, 1, 0), 1.7, 1.1, mau[1 if si > 0 else 0], '33' if si > 0 else '52'); tam_va(jk, a(18, -.6, 20.0), (-si, 0, 0), 1.4, 1.9, mau[4 if si > 0 else 2]); den_(jk, a(18, .4, 23.0), (-si, 0, 0)); jt = 'vai_vung_' + h; tam_va(jt, a(18, .1, 25.3), (-si, 0, 0), 1.5, 1.1, mau[0 if si > 0 else 3], '09')
+        jk = 'khuyu_' + h; tam_va(jk, a(11.4, -15, 22.0), (0, 1, 0), 1.7, 1.1, mau[1 if si > 0 else 0], '33' if si > 0 else '52'); den_(jk, a(18, .4, 23.0), (-si, 0, 0)); jt = 'vai_vung_' + h; tam_va(jt, a(18, .1, 25.3), (-si, 0, 0), 1.5, 1.1, mau[0 if si > 0 else 3], '09')
         jb = 'co_chan_' + h; [den_(jb, a(x, 15, 1.2), (0, -1, 0), .13) for x in (3.0, 5.2)]
         # vai: sàn đi bộ và lan can bám theo lưng giáp vai
         L = Lk(None); Q = [cham(None, a(x, y, 45), (0, 0, -1))[0] for y in (-1.6, .9) for x in np.linspace(6.7, 10.2, 8)]; A_, B_ = Q[:8], Q[8:]
