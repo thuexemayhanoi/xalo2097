@@ -77,7 +77,7 @@ def m057(D):  # máy khoan Chuột Chũi: mũi khoan 4 m hai cánh xoắn có r�
     for j, (o, s, i, y) in enumerate(KEP): D.xoay(f'kep_{j + 1}', (s * 1.8, y, ZC - .62), ('X', 'T'), [o], lambda t, s=s: s * .24 * nhe(t, .30, .44) * (1 - nhe(t, .62, .76)), KH[i - 1] if i else None)
     for o, G, s in TAY: D.xoay(f'tay_{1 if s > 0 else 2}', G, 'Z', [o], lambda t, s=s: s * (22 * math.sin(math.tau * 2 * t + (0 if s > 0 else math.pi))))
     _dem_mat(D)
-    return dict(goc=((-38, 12), (36, 14), (150, 14), (-90, 5)), can=((0, -6.4, 2.3), 3.4, -36, 10), khung=48, note='Máy khoan băng Chuột Chũi. Khớp: mũi khoan quay, ba khớp thân uốn, sáu má kẹp vách, hai bàn tay đào.')
+    return dict(goc=((-38, 12), (36, 14), (150, 14), (-90, 5)), can=((0, -6.6, 2.4), .33, -40, 10), khung=48, note='Máy khoan băng Chuột Chũi. Khớp: mũi khoan quay, ba khớp thân uốn, sáu má kẹp vách, hai bàn tay đào.')
 
 def m065(D):  # đầu máy Sấm: mũi nhọn khí động, tia sét vàng dọc thân, cụm phanh trước vỡ: đĩa mẻ, má phanh rơi treo dây, ống hơi đứt, tấm che bung
     B = bo_xuong(D, ((.045, .105, .175), (.12, .20, .28)), 65.0, gi=.30, ban=.5); rnd = random.Random(65); X, Y, Z = Vector((1, 0, 0)), Vector((0, 1, 0)), Vector((0, 0, 1)); s0 = lambda *a, **k: D.paint(*a, **{**dict(rough=.40, coat=.05), **k})
@@ -151,4 +151,4 @@ def m065(D):  # đầu máy Sấm: mũi nhọn khí động, tia sét vàng dọ
         if i == 0: D.xoay('ma_phanh_treo', (-1.17, HY + .46, .82), 'X', [HONG], lambda t: 13 * math.sin(math.tau * 6 * t), e); D.gan(DP[0], e)
     [D.xoay(f'quat_{i + 1}', (0, y, 3.955), 'Z', [o], lambda t: 1080 * t) for i, (o, y) in enumerate(QG)]; D.xoay('ong_hoi', (-1.14, -3.72, 1.02), 'Y', [OH], lambda t: 5 * math.sin(math.tau * 5 * t) - 2 * math.sin(math.tau * 2 * t)); D.xoay('tam_bung', (-1.42, -4.95, 1.06), 'Y', [bung], lambda t: 6 * math.sin(math.tau * 4 * t))
     _dem_mat(D)
-    return dict(goc=((-38, 9), (36, 12), (150, 14), (-90, 5)), can=((-1.2, -4.9, .75), 1.35, -62, 8), khung=48, note='Đầu máy cao tốc Sấm, phanh trước bên trái vỡ: đĩa mẻ và nứt, má phanh treo dây, ống hơi đứt, tấm che bung. Khớp: hai giá chuyển hướng, bốn trục bánh, ba quạt nóc.')
+    return dict(goc=((-38, 9), (36, 12), (150, 14), (-90, 5)), can=((-1.2, -4.9, .85), .155, -62, 8), khung=48, note='Đầu máy cao tốc Sấm, phanh trước bên trái vỡ: đĩa mẻ và nứt, má phanh treo dây, ống hơi đứt, tấm che bung. Khớp: hai giá chuyển hướng, bốn trục bánh, ba quạt nóc.')

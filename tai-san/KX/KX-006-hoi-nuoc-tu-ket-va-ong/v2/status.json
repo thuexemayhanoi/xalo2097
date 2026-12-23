@@ -1,9 +1,9 @@
 {
   "ma": "KX-006",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 78,
-  "tam_giac_boi_canh": 4708,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac_boi_canh": 5168,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,8 +12,8 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "6.69 MB",
-    "b": "5.06 MB"
+    "a": "8.34 MB",
+    "b": "6.03 MB"
   },
   "goc_dat": "KX-006_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -29,37 +29,48 @@
     "cache/mo-phong-b.npz"
   ],
   "object_v1": "giữ nguyên tên trong file, ẩn khi render",
-  "dao_cu_con_o_v1": [],
+  "dao_cu_con_o_v1": [
+    "DAOCU-099"
+  ],
   "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 6,
-  "giay_moi_khung": 5.61,
-  "tong_giay_render": 685,
-  "ram_dinh_mib": 1039.8,
+  "giay_moi_khung": 7.62,
+  "tong_giay_render": 930,
+  "ram_dinh_mib": 1104.6,
   "loi_con_lai": [
-    "Hơi không tan mờ mà vỡ thành mảnh trắng cứng như bông xé: a khung 25-60, b khung 25, 31, 49, 60",
-    "Lõi hơi thành xám khi ghép lớp alpha lên nền sáng",
-    "Cảnh mẫu trống: thấy mép tròn của đĩa sàn, ống đứng trơ, nền tối không có gì"
+    "Hơi đi chậm so với yêu cầu phụt mạnh: đầu luồng khoảng 1,1 đến 1,2 m/giây; a khung 3-6 cuộn lại như khói nhẹ. Nên tăng đà lúc đầu lên khoảng 3 m/giây trở lên rồi mới chậm dần.",
+    "Hơi a không ra từ nắp két mà ra từ mặt bình trơn, lệch trái nắp khoảng 13 cm: preview.png hơi ở x 445-480, nắp quanh (490,325). Dời nguồn về nắp hoặc thêm vết nứt.",
+    "Hơi trùng tông với mảng vữa bong phía sau nên mất viền: a khung 21, b khung 17-25 và 49-57. Bớt vữa sau luồng hơi hoặc hạ sáng vữa.",
+    "Mép trái preview.png x 0-70 còn hở mảng xám xanh trơn, tường dừng đột ngột.",
+    "DAOCU-099 trong cảnh mẫu còn bản V1. Thư mục còn tệp thừa KX-006.blend1."
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-006 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a phụt đều 3,4 giây rồi yếu dần, b xì theo hai đợt",
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 11,
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
     "ky_thuat": 13,
-    "ho_so": 8
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Clip a và b 5,0 giây, 60 khung; hai biến thể khác rõ: a bốc từ nắp két, b phụt ngang từ cổ ống",
-    "Alpha đo được 0 đến 254 (ảnh), 0 đến 255 (clip); không có chớp",
+    "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, đủ 60 khung clip-a.mp4 và clip-b.mp4, lop-alpha.webm, KX-006.blend, bộ đệm VDB.",
+    "Kỹ thuật: .blend 1,47 MB, 5.168 tam giác, hệ mét, không vật liệu trống, không nút lỗi. Clip 480x270, 12 khung/giây, 60 khung, 5,0 giây, giải mã sạch. Alpha 0 đến 255.",
+    "Lỗi cũ 1, hơi vỡ thành mảnh trắng cứng: HẾT. Hơi tan mờ dần ở a khung 53-60 và b khung 21-27, 53-57. Còn vài sợi tơ nhẹ ở ngọn, a khung 21 và 29.",
+    "Lỗi cũ 2, lõi hơi xám trên nền sáng: ĐỠ. fx-alpha.png lõi khoảng RGB (181,174,166), ngả be, không còn xám tối.",
+    "Lỗi cũ 3, cảnh mẫu trống: HẾT. Nay là xưởng gạch có ống trần, tủ, thùng, cuộn cáp.",
+    "Hai biến thể khác rõ: a bốc đứng từ két, b phụt ngang từ cổ ống theo hai đợt. Không chớp, độ sáng trung bình 65 đến 67,6.",
+    "Đo bộ đệm: đầu luồng hơi đi khoảng 1,1 m/giây ở a và 1,2 m/giây ở b, dù mã đặt vận tốc nguồn 6,0 đến 6,4 m/giây.",
+    "Đo vị trí: nguồn hơi a ở x = -0,415; nắp áp suất DAOCU-032_nap_ap_suat ở x -0,281 đến -0,203. Lệch khoảng 13 cm.",
+    "Thu 160 px đen trắng: b vẫn đọc ra tia hơi; a đọc ra cột hơi nhưng dính vào mảng vữa phía sau.",
     "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "24"
+  "lan_kiem": 2,
+  "lo_v2": "44"
 }

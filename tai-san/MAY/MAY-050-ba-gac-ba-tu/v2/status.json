@@ -1,9 +1,9 @@
 {
   "ma": "MAY-050",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 87936,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 96316,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1.403,
@@ -13,7 +13,7 @@
   "kich_thuoc_v2_m": [
     1.399,
     2.739,
-    1.482
+    1.468
   ],
   "object_v1_giu_ten": 19,
   "object_v1_chua_thay_luoi": [],
@@ -60,41 +60,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 50,
   "giay_render": {
-    "preview.png": 28.11,
-    "goc-02.png": 26.87,
-    "goc-03.png": 21.98,
-    "goc-04.png": 36.63,
-    "can-canh.png": 31.82,
-    "turn.mp4": 190.5
+    "preview.png": 28.57,
+    "goc-02.png": 21.95,
+    "goc-03.png": 22.56,
+    "goc-04.png": 44.06,
+    "can-canh.png": 40.73,
+    "turn.mp4": 200.3
   },
-  "ram_dinh_mib": 1000.0,
+  "ram_dinh_mib": 1001.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-050",
-  "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau.",
-  "loi_con_lai": [
-    "Chuông xe bay trên ghi đông 2,2 cm, ở (0,12; -0,835; 1,449 đến 1,482), thuộc tay_ngang_luoi_v2. Thấy ngay ở preview.png, can-canh.png vì nằm trên nền trống, sát đèn dầu. Sửa: hạ xuống 2,2 cm hoặc thêm đế kẹp.",
-    "Hai bao gạo lộ mặt đa giác, trơn như trứng. Sửa: làm mịn, thêm nếp vải và miệng buộc.",
-    "Thùng gỗ cách khung sắt 1,8 cm. Sửa: thêm bát kê.",
-    "Vân gỗ sọc đứng đều trên mọi tấm ván, trong khi ván nằm ngang. Sửa: xoay vân theo chiều dài ván."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 87.936 tam giác khớp hồ sơ, 1,40 × 2,74 × 1,48 m, đáy z = 0. Có nguồn và giấy phép.",
-    "Đã xem 5 ảnh, clip ở 18 khung, đo file blend ở 15 khung.",
-    "Đúng yêu cầu: khung sắt hàn tay, thùng gỗ, đèn dầu cháy, không thấy chip hay dây điện. Chữ BÀ TƯ đọc được.",
-    "Ba bánh lăn chạm đất, ghi đông lái khoảng 25 độ, cửa sau mở 96 độ, đèn dầu đung đưa nhẹ.",
-    "Thử 160 px và đen trắng: ra ngay ba gác chở hàng có đèn dầu.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "42",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau."
 }

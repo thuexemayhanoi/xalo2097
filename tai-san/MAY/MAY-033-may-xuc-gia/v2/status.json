@@ -1,9 +1,9 @@
 {
   "ma": "MAY-033",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 63949,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 66301,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.618,
@@ -53,7 +53,7 @@
     "MAY-033_reu_vang",
     "MAY-033_rom",
     "MAY-033_son_dam",
-    "MAY-033_son_vo",
+    "MAY-033_son_vo_cu",
     "MAY-033_thep_gi"
   ],
   "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
@@ -61,42 +61,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 33,
   "giay_render": {
-    "preview.png": 45.6,
-    "goc-02.png": 29.55,
-    "goc-03.png": 29.73,
-    "goc-04.png": 28.3,
-    "can-canh.png": 60.56,
-    "turn.mp4": 128.9
+    "preview.png": 33.39,
+    "goc-02.png": 21.38,
+    "goc-03.png": 18.09,
+    "goc-04.png": 28.7,
+    "can-canh.png": 63.53,
+    "turn.mp4": 126.2
   },
-  "ram_dinh_mib": 997.9,
+  "ram_dinh_mib": 1002.7,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-033",
-  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo.",
-  "loi_con_lai": [
-    "Hai đầu ống bay rời khỏi cần, thấy ngay ở preview.png, goc-02, can-canh và clip: ong_ngoai_tao_hinh ở (0,835; -0,12; 2,44 đến 2,55) hở 8,9 cm, ong_ngoai_tao_hinh.002 ở (0,805; -3,74; 2,52 đến 2,63) hở 5,2 cm. Trên lưng cần gần khuỷu cũng có một khối kim loại đứng rời (can-canh.png). Sửa: ép sát mặt cần hoặc xóa.",
-    "Gầu chìm qua sàn khi đào: khung 7 đến 24, sâu nhất 0,85 m ở khung 12 và 19. Trong clip gầu bị sàn cắt mất. Sửa: thêm góc nâng cho khop_can_may (đang đứng yên 0 độ) để mũi gầu dừng ở z khoảng 0.",
-    "Lỗ đen hình tam giác ở nách khuỷu cần, ngay dưới tổ chim (can-canh.png). Sửa: bịt tấm má hai bên.",
-    "Cần gạt trong cabin (vo_xuoc_cabin, .001, .002 ở x -0,07; y -0,33 đến 0; z 1,15 đến 1,35) lơ lửng 2,6 đến 8,7 cm, goc-04 thấy chấm đen. Tựa ghế hở 2,9 cm.",
-    "Chốt ty_gau ở (0,66; -4,03; 1,50) hở 3,3 cm; mảnh gau_chinh ở (0,30 đến 0,52; -3,77; 0,56 đến 0,76) hở 4,6 cm."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 63.949 tam giác khớp hồ sơ, 2,54 × 7,00 × 3,85 m, đáy xích z 0,009. Có nguồn và giấy phép.",
-    "Đã xem 5 ảnh, clip ở 18 khung, đo file blend đủ 30 khung.",
-    "Đúng yêu cầu: gầu mòn có răng gãy, tổ chim có chim trên khuỷu cần, rêu và cỏ trên sàn.",
-    "Mâm quay 26 độ, tay gầu 30 độ, gầu 34 độ; xi lanh co duỗi theo, không thấy tuột.",
-    "Thử 160 px và đen trắng: ra ngay máy xúc; ở ảnh lớn thấy một chấm rời cạnh tay gầu.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "42",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo."
 }

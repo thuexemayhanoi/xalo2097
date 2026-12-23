@@ -1,0 +1,108 @@
+[
+ {
+  "ma": "KX-006",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, đủ 60 khung clip-a.mp4 và clip-b.mp4, lop-alpha.webm, KX-006.blend, bộ đệm VDB.",
+   "Kỹ thuật: .blend 1,47 MB, 5.168 tam giác, hệ mét, không vật liệu trống, không nút lỗi. Clip 480x270, 12 khung/giây, 60 khung, 5,0 giây, giải mã sạch. Alpha 0 đến 255.",
+   "Lỗi cũ 1, hơi vỡ thành mảnh trắng cứng: HẾT. Hơi tan mờ dần ở a khung 53-60 và b khung 21-27, 53-57. Còn vài sợi tơ nhẹ ở ngọn, a khung 21 và 29.",
+   "Lỗi cũ 2, lõi hơi xám trên nền sáng: ĐỠ. fx-alpha.png lõi khoảng RGB (181,174,166), ngả be, không còn xám tối.",
+   "Lỗi cũ 3, cảnh mẫu trống: HẾT. Nay là xưởng gạch có ống trần, tủ, thùng, cuộn cáp.",
+   "Hai biến thể khác rõ: a bốc đứng từ két, b phụt ngang từ cổ ống theo hai đợt. Không chớp, độ sáng trung bình 65 đến 67,6.",
+   "Đo bộ đệm: đầu luồng hơi đi khoảng 1,1 m/giây ở a và 1,2 m/giây ở b, dù mã đặt vận tốc nguồn 6,0 đến 6,4 m/giây.",
+   "Đo vị trí: nguồn hơi a ở x = -0,415; nắp áp suất DAOCU-032_nap_ap_suat ở x -0,281 đến -0,203. Lệch khoảng 13 cm.",
+   "Thu 160 px đen trắng: b vẫn đọc ra tia hơi; a đọc ra cột hơi nhưng dính vào mảng vữa phía sau.",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Hơi đi chậm so với yêu cầu phụt mạnh: đầu luồng khoảng 1,1 đến 1,2 m/giây; a khung 3-6 cuộn lại như khói nhẹ. Nên tăng đà lúc đầu lên khoảng 3 m/giây trở lên rồi mới chậm dần.",
+   "Hơi a không ra từ nắp két mà ra từ mặt bình trơn, lệch trái nắp khoảng 13 cm: preview.png hơi ở x 445-480, nắp quanh (490,325). Dời nguồn về nắp hoặc thêm vết nứt.",
+   "Hơi trùng tông với mảng vữa bong phía sau nên mất viền: a khung 21, b khung 17-25 và 49-57. Bớt vữa sau luồng hơi hoặc hạ sáng vữa.",
+   "Mép trái preview.png x 0-70 còn hở mảng xám xanh trơn, tường dừng đột ngột.",
+   "DAOCU-099 trong cảnh mẫu còn bản V1. Thư mục còn tệp thừa KX-006.blend1."
+  ],
+  "nhan_xet": "Ba lỗi lớn lần trước đã xử lý, hơi tan mềm và cảnh có chiều sâu. Dùng được ở trung cảnh; nên tăng lực phụt lúc đầu.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-009",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở: preview.png, bien-the-b.png, bien-the-c.png, fx-alpha.png, đủ 60 khung của cả ba clip, lop-alpha.webm, KX-009.blend.",
+   "Kỹ thuật: .blend 2,57 MB, 6.282 tam giác đang hiện, không vật liệu trống, không nút lỗi. Ba clip 480x270, 12 khung/giây, 60 khung, 5,0 giây. Alpha 0 đến 255.",
+   "Đủ 3 cỡ, nhìn là phân biệt được: b khoảng 2 m, a 5 m, c 10 m. Chỉ một lần loé rồi tắt dần.",
+   "Lỗi cũ 1, mảng sáng chữ nhật mép thẳng: a và b HẾT; c CÒN, mờ hơn trước. bien-the-c.png mép trước thẳng từ (232,481) tới (819,459), độ sáng tụt 107 xuống 70 khi qua mép ở x = 300; clip c khung 9-23.",
+   "Đã xác minh nguyên nhân: bốn góc mảng sáng trùng hình chiếu của hộp khối KX-009_khoi_c, không phải tấm cháy sém.",
+   "Lỗi cũ 2, khối lửa lơ lửng: HẾT ở a và c; b còn hở nhẹ giữa khói và vết cháy, khung 17-25.",
+   "Lỗi cũ 3, mảnh văng là khối đen: HẾT, nay là mảnh tôn mỏng, cong, bắt sáng.",
+   "Lỗi cũ 4, nền đều và không có phản ứng: ĐỠ. Có vết cháy, xe rung, thùng rác đổ; nhà cao thấp khác nhau nhưng cửa sổ còn đều tăm tắp.",
+   "Lỗi cũ 5, status.json thiếu biến thể c: CÒN. Mục bien_the chỉ ghi 1 là a, 2 là b.",
+   "Đo trong .blend: thùng rác DAOCU-086 sau khi đổ có đáy ở z 0,091 đến 0,097 m, từ khung blend 22 tới 120.",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Biến thể c còn mảng sáng chữ nhật trên đất, mép trước thẳng: bien-the-c.png x 232-819, y 459-481; clip c khung 9-23. Do hộp khối KX-009_khoi_c. Cho mật độ và phát sáng về 0 trước khi chạm biên hộp, hoặc nới hộp rộng hơn.",
+   "Thùng rác đổ rồi nằm lơ lửng cách đất 9 cm, bóng rời khỏi thùng: preview.png x 180-255, y 415-465; clip a và c từ khoảng khung 11 tới hết. Hạ xuống z = 0.",
+   "Biến thể b: đất vẫn sáng cam rộng khi lửa đã tắt, clip b khung 13-25. Đèn KX-009_anh_no để 5.200 W cho cả ba cỡ; cần giảm theo cỡ và tắt cùng lửa.",
+   "status.json chưa ghi biến thể c, clip-c.mp4 và bien-the-c.png.",
+   "Vạch tối ở chân trời giữa các nhà: preview.png quanh (485-547,349), (717-740,350), (935-960,352).",
+   "Thư mục còn tệp thừa KX-009.blend1."
+  ],
+  "nhan_xet": "Ba cỡ nổ rõ, lửa và mảnh văng tốt hơn nhiều. Mảng sáng vuông ở c và thùng rác lơ lửng là lỗi người xem thấy ngay, nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-011",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, đủ 60 khung clip-a.mp4 và clip-b.mp4, lop-alpha.webm, KX-011.blend; đo từng mảnh theo khung.",
+   "Kỹ thuật: .blend 1,21 MB, 7.296 tam giác, không vật liệu trống, không nút lỗi. Clip 480x270, 12 khung/giây, 60 khung, 5,0 giây. Alpha 0 đến 255.",
+   "Lỗi cũ 1, mảnh trên sàn đen như đá phiến: HẾT. Mảnh trong, viền xanh nhạt, clip a khung 15-60.",
+   "Lỗi cũ 2, chai rơi thẳng đứng: HẾT. Chai nghiêng khi rơi, clip b khung 16, 22, 35.",
+   "Lỗi cũ 3, mảnh chai như que: CHƯA THẤY ĐƯỢC trong clip. Mã đã tạo mảnh cong, có cổ và đáy, nhưng chai vỡ dưới mép khung hình.",
+   "Lỗi cũ 4, bốn góc khung cửa là ô vuông đen: HẾT, góc nay gỉ cam. Còn bậc vuông nhỏ ở góc trong, không gây chú ý.",
+   "Lỗi cũ 5, 35 mảnh ngoài mép sàn: HẾT. Đo khung 120: 0 mảnh ngoài sàn ở cả a và b, không mảnh nào lọt dưới sàn.",
+   "Lỗi cũ 6, mảnh văng khỏi đáy khung: a ĐỠ, 73 trong 165 mảnh nằm sàn còn trong khung hình; b nặng, chỉ 4 trong 116 mảnh.",
+   "Lỗi mới đo được: một mảnh kính tâm (0,47; 0,06; 1,29) m, mép phải x = 0,65 trong khi khung cửa bắt đầu ở x 0,77. Mảnh kế rơi mất trước khung blend 58, mảnh này vẫn đứng yên giữa ô trống.",
+   "Clip a lúc va chạm (khung 6-13) tốt: thanh sắt xuyên kính, mảnh to nhỏ khác nhau, rơi và nảy trên sàn.",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Clip a khung 35-60: một mảnh kính lơ lửng giữa ô cửa, không chạm khung hay mảnh nào, clip x 250-280, y 95-117. Cho mảnh rơi cùng mảnh kế, hoặc chỉ giữ mảnh có cạnh chạm khung.",
+   "Clip b: cả năm chai vỡ ngoài khung hình, dưới mép dưới. Khung 9-35 chỉ thấy chai rơi ra khỏi hình, khung 37-60 chỉ còn cái kệ trống. Hạ máy hoặc lùi máy để thấy sàn nơi chai vỡ (hiện ở y 517-966 của khung 540).",
+   "Chai còn nguyên đã lộ lưới vết cắt như khung dây: bien-the-b.png x 685-722, y 192-298; clip b khung 1. Ẩn mặt cắt trong, dùng chai liền tới lúc chạm sàn.",
+   "Kính cửa còn nguyên trông như màng nhựa mờ xanh, không trong: clip a khung 1-5; vỡ xong nền sau mới tối và rõ. Giảm độ đục, thêm phản chiếu.",
+   "Chai tự trượt khỏi kệ, không thấy lý do. Thêm rung kệ hoặc vật va vào.",
+   "Thư mục còn tệp thừa KX-011.blend1."
+  ],
+  "nhan_xet": "Cú vỡ kính cửa ở a đã đẹp và đúng chất kính. Nhưng a có mảnh kính treo lơ lửng gần 2 giây, còn b vỡ ngoài khung hình, nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

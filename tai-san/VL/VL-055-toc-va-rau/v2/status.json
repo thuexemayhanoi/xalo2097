@@ -1,8 +1,8 @@
 {
   "ma": "VL-055",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,11 +61,38 @@
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vân sợi là vật liệu cho mảng tóc; cận mặt phải dùng tóc sợi thật như NGUOI-001",
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
+    "Mảng sáng mép cứng ở kiem-lap.png: chéo từ (0,440) tới (370,245) và cắt đứng ở x = 400. Thêm lớp UV thật cho tấm và cầu mẫu, chỉ rõ tên UV ở nút Tangent; lưới không có UV thì lấy hướng bóng từ trục cố định.",
+    "Cầu và tấm phẳng ở preview.png còn giống gỗ chạm: x 67-467, y 120-378. Rãnh quá đều và quá sâu, thiếu vệt bóng ngang của tóc. Giảm độ nổi, thêm sợi lẻ, và trưng trên khối hình đầu thay cho tấm phẳng.",
+    "Vân đổi hướng theo đường ngang trên cầu: preview.png x 140-250 và 330-440, y quanh 164. Gán VL_uv theo kinh tuyến cho cầu, dồn mép nối ra sau.",
+    "Chỉ dùng bản mặt lưới cho tóc ở trung cảnh và xa; người gần máy phải dùng tóc sợi thật."
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở: preview.png, can-canh.png, kiem-lap.png, so với bản chấm lô 31 (commit 4efdfc8); đọc shader v055; đo lưới và UV trong VL-055.blend; một ảnh thử 480x270, 8 mẫu, hai khối hình đầu có mũ tóc. kiem-cau-mat-phang.png là nháp cũ, không chấm.",
+    "Kỹ thuật: .blend 1,74 MB, 9.504 tam giác, hệ mét, object V1 19/19 không lệch, không vật liệu trống, không nút lỗi.",
+    "Lỗi cũ 1, trên mặt lưới trông như gỗ: ĐỠ. Dải màu rộng kiểu gỗ óc chó đã hết, có rãnh lọn nổi. Trên khối hình đầu ở trung cảnh đọc ra tóc chải. Nhưng cầu và tấm phẳng ở preview.png vẫn đọc ra gỗ chạm.",
+    "Lỗi cũ 2, mép nối ngang trên cầu: ĐỠ. Không còn lệch sáng, nhưng vân vẫn đổi hướng theo một đường ngang ở cả hai cầu, y quanh 164.",
+    "Lỗi cũ 3, hai vệt sáng ở kiem-lap.png: CÒN, đổi dạng. Nay là mảng sáng lớn có mép cứng từ (0,440) lên (370,245), độ sáng tụt 34,6 xuống 23,2 ở x = 250; bên phải bị cắt thẳng ở x = 400, y 360-450 (22,9 và 34,3).",
+    "Đã tìm nguyên nhân lỗi 3: mép sáng trùng đường chéo và đường giữa của tấm lưới 2x2 mat_rong. Tấm này, hai cầu và hai tấm phẳng đều không có lớp UV, trong khi shader lấy hướng bóng từ UV. Mũ tóc thử có UV thì không thấy mép cứng.",
+    "Nguyên nhân lỗi 2 theo mã: lưới không có thuộc tính VL_uv thì shader chiếu hộp theo pháp tuyến, nên đổi hướng vân ở chỗ mặt nghiêng.",
+    "Lỗi cũ 4, người ở gần máy phải dùng tóc sợi thật: vẫn là giới hạn, status.json đã ghi rõ.",
+    "Điểm tốt: hai mẫu tóc sợi thật ở preview.png đọc ra tóc ngay, có lọn và ngọn thưa; can-canh.png sợi mảnh, đúng cỡ.",
+    "Thu 160 px đen trắng: hai mẫu sợi thật đọc ra tóc; cầu và tấm phẳng không đọc ra tóc.",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hay cảnh phim thật, đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "45"
 }

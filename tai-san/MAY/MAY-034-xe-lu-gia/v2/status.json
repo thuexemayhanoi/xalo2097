@@ -1,9 +1,9 @@
 {
   "ma": "MAY-034",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 49155,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 89445,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.415,
@@ -13,7 +13,7 @@
   "kich_thuoc_v2_m": [
     2.424,
     3.916,
-    2.354
+    2.344
   ],
   "object_v1_giu_ten": 29,
   "object_v1_chua_thay_luoi": [],
@@ -39,9 +39,10 @@
     "MAY-034_co_dai",
     "MAY-034_ong_xa_chay",
     "MAY-034_reu.001",
+    "MAY-034_reu_kho",
     "MAY-034_reu_vang",
     "MAY-034_son_dam",
-    "MAY-034_son_vo",
+    "MAY-034_son_vo_cu",
     "MAY-034_thep_gi"
   ],
   "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
@@ -49,41 +50,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 34,
   "giay_render": {
-    "preview.png": 55.75,
-    "goc-02.png": 29.44,
-    "goc-03.png": 20.72,
-    "goc-04.png": 27.82,
-    "can-canh.png": 65.23,
-    "turn.mp4": 129.8
+    "preview.png": 34.05,
+    "goc-02.png": 28.59,
+    "goc-03.png": 28.87,
+    "goc-04.png": 57.36,
+    "can-canh.png": 80.88,
+    "turn.mp4": 196.7
   },
-  "ram_dinh_mib": 966.9,
+  "ram_dinh_mib": 984.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-034",
-  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái.",
-  "loi_con_lai": [
-    "Yêu cầu trống lăn phủ rêu chưa đạt: preview.png và goc-02 chỉ thấy vài mảnh nhỏ sát thanh gạt trên trống trước. Sửa: phủ rêu thành dải theo vệt nước, khoảng một phần ba mặt trống, thấy được ở tư thế nghỉ.",
-    "Mảng rêu là tấm phẳng một màu, viền như lá súng dán lên (clip khoảng khung 21, trống sau). Sửa: đổi màu và độ dày theo mảng, viền tan dần vào gỉ, thêm sợi ngắn.",
-    "Mảng rêu đi xuyên thân xe và thanh gạt khi trống lăn (lop_nuoc_reu.012 với than_xe_lu ở khung 13).",
-    "Trống cách sàn 2,2 cm ở mọi khung đã đo; chỉ mảng rêu chạm hoặc lún sàn tới 1,3 cm ở khung 1. Sửa: hạ trống về z = 0, để rêu mỏng dưới 5 mm ở mặt lăn.",
-    "Nắp máy kê trên hai đế gỉ, còn khe trống lớn bên dưới, nhìn như chưa lắp (goc-04). Cụm ghế hở sàn 3,5 cm, ba cần lái hở 1,9 cm."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 49.155 tam giác khớp hồ sơ, 2,42 × 3,92 × 2,35 m. Có nguồn và giấy phép.",
-    "Đã xem 5 ảnh, clip ở 16 khung, đo file blend ở 8 khung.",
-    "Hai trống lăn và khung trước lái chạy đúng trục, không va nhau.",
-    "Thử 160 px và đen trắng: ra ngay xe lu, nhưng không nhận ra trống có rêu.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "42",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái."
 }

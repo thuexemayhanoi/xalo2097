@@ -1,8 +1,8 @@
 {
   "ma": "MAY-046",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "tam_giac": 114275,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -66,42 +66,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 46,
   "giay_render": {
-    "preview.png": 33.93,
-    "goc-02.png": 20.67,
-    "goc-03.png": 18.5,
-    "goc-04.png": 21.29,
-    "can-canh.png": 15.93,
-    "turn.mp4": 149.6
+    "preview.png": 36.9,
+    "goc-02.png": 30.11,
+    "goc-03.png": 23.42,
+    "goc-04.png": 25.75,
+    "can-canh.png": 43.92,
+    "turn.mp4": 148.4
   },
-  "ram_dinh_mib": 1017.7,
+  "ram_dinh_mib": 1015.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-046",
-  "ghi_chu": "Máy xúc Đội Đất cần đôi hai khúc, gầu 5 khối. Khớp: mâm quay, cần, khúc hai, tay gầu, gầu, đèn xoay; xi lanh co duỗi theo.",
-  "loi_con_lai": [
-    "Thân trên lơ lửng trên mâm quay: khe 5 cm từ z 0,80 đến 0,85 quanh tâm (0; 0,12). Góc máy hơi cao trong ảnh giao che mất, nhưng quay góc thấp là thấy nền sáng lọt qua. Sửa: nâng mam_rang hoặc thêm vòng bi cao 5 cm.",
-    "Lõi đèn nóc den_xoay_noc_ruot rơi xuống gầm, nằm ở (0; 0; 0,04 đến 0,12) thay vì trong chụp đèn trên nóc; góc thấp thấy một chấm cam sát đất. Nguyên nhân: khop_den_xoay_noc đặt ở (0; 0; 0). Sửa: đưa khớp về tâm chụp đèn, khoảng (-0,3; 0,5; 2,85).",
-    "can-canh.png hỏng bố cục: máy nhỏ hơn cả preview, dồn góc trên, hơn nửa ảnh trống. Sửa: ngắm lại vào cabin hoặc gầu.",
-    "Bánh và xích chưa có khớp lăn, nên cảnh máy chạy phải làm thêm. khop_can_may chưa có giới hạn góc.",
-    "Chốt đầu ty_khuc ở (0,66; -2,32; 3,84) hở 3,3 cm; đinh tán cần can_nang_ngoai hở 1,8 đến 2,6 cm; ghế, tay ghế hở 1,5 đến 1,7 cm; cần gạt trong cabin hở 2,6 cm."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 7
-  },
-  "bang_chung_qa": [
-    "Đúng yêu cầu: sơn vàng, cabin mở, gầu lớn ghi 5 KHỐI có đất bên trong. Thu còn 160 px vẫn nhận ra máy xúc; ảnh đen trắng tách nền.",
-    "Đã xem 5 ảnh, 16 khung turn.mp4, đo khung 1 đến 36 và chụp một ảnh thử góc thấp ngang mâm quay.",
-    "Bắn tia ở 7 điểm quanh mâm quay: mặt trên mam_rang ở z 0,80, đáy ban_quay ở z 0,85, hở đều 5 cm. Ảnh thử góc thấp nhìn xuyên qua khe này.",
-    "Gầu không chạm sàn (thấp nhất 0,048 m), đáy xích đứng yên ở 0,009 m, xi lanh và ty thẳng hàng, tâm khớp cần, tay, gầu đúng.",
-    "114.275 tam giác, cỡ 3,443 x 7,545 x 4,61 m, khớp hồ sơ. Có nguồn và giấy phép.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "43",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Máy xúc Đội Đất cần đôi hai khúc, gầu 5 khối. Khớp: mâm quay, cần, khúc hai, tay gầu, gầu, đèn xoay; xi lanh co duỗi theo."
 }

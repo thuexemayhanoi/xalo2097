@@ -2,8 +2,8 @@
   "ma": "KX-009",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 76,
-  "tam_giac_boi_canh": 3200,
+  "diem_qa": 82,
+  "tam_giac_boi_canh": 7434,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,9 +12,9 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "5.41 MB",
-    "b": "5.17 MB",
-    "c": "6.17 MB"
+    "a": "5.77 MB",
+    "b": "5.34 MB",
+    "c": "6.64 MB"
   },
   "goc_dat": "KX-009_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -36,35 +36,43 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 9,
-  "giay_moi_khung": 5.46,
-  "tong_giay_render": 1000,
-  "ram_dinh_mib": 1150.0,
+  "giay_moi_khung": 6.84,
+  "tong_giay_render": 1251,
+  "ram_dinh_mib": 1165.7,
   "loi_con_lai": [
-    "Mảng sáng hình chữ nhật mép thẳng trên đất dưới khối lửa: c khung 13-31, bien-the-c.png x 290-710, y 415-465; cũng thấy ở preview.png và a khung 19. Nghi là mép hộp khối lửa, chưa xác minh",
-    "Khối lửa a và b lơ lửng trên mặt đất",
-    "Mảnh văng là khối vuông đen trơn",
-    "Nền là hàng tháp đều nhau trên đất trống; đất không cháy sém, xe và thùng rác không phản ứng",
-    "status.json thiếu clip-c.mp4, bien-the-c.png và không nhắc biến thể c"
+    "Biến thể c còn mảng sáng chữ nhật trên đất, mép trước thẳng: bien-the-c.png x 232-819, y 459-481; clip c khung 9-23. Do hộp khối KX-009_khoi_c. Cho mật độ và phát sáng về 0 trước khi chạm biên hộp, hoặc nới hộp rộng hơn.",
+    "Thùng rác đổ rồi nằm lơ lửng cách đất 9 cm, bóng rời khỏi thùng: preview.png x 180-255, y 415-465; clip a và c từ khoảng khung 11 tới hết. Hạ xuống z = 0.",
+    "Biến thể b: đất vẫn sáng cam rộng khi lửa đã tắt, clip b khung 13-25. Đèn KX-009_anh_no để 5.200 W cho cả ba cỡ; cần giảm theo cỡ và tắt cùng lửa.",
+    "status.json chưa ghi biến thể c, clip-c.mp4 và bien-the-c.png.",
+    "Vạch tối ở chân trời giữa các nhà: preview.png quanh (485-547,349), (717-740,350), (935-960,352).",
+    "Thư mục còn tệp thừa KX-009.blend1."
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-009 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m",
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 11,
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
     "ky_thuat": 12,
     "ho_so": 7
   },
   "bang_chung_qa": [
-    "Đủ 3 cỡ: b nhỏ, a vừa, c lớn; mỗi clip 5,0 giây, 60 khung",
-    "Chỉ một lần loé rồi tắt, không quá 3 lần mỗi giây",
-    "Alpha đo được 0 đến 255",
+    "Đã mở: preview.png, bien-the-b.png, bien-the-c.png, fx-alpha.png, đủ 60 khung của cả ba clip, lop-alpha.webm, KX-009.blend.",
+    "Kỹ thuật: .blend 2,57 MB, 6.282 tam giác đang hiện, không vật liệu trống, không nút lỗi. Ba clip 480x270, 12 khung/giây, 60 khung, 5,0 giây. Alpha 0 đến 255.",
+    "Đủ 3 cỡ, nhìn là phân biệt được: b khoảng 2 m, a 5 m, c 10 m. Chỉ một lần loé rồi tắt dần.",
+    "Lỗi cũ 1, mảng sáng chữ nhật mép thẳng: a và b HẾT; c CÒN, mờ hơn trước. bien-the-c.png mép trước thẳng từ (232,481) tới (819,459), độ sáng tụt 107 xuống 70 khi qua mép ở x = 300; clip c khung 9-23.",
+    "Đã xác minh nguyên nhân: bốn góc mảng sáng trùng hình chiếu của hộp khối KX-009_khoi_c, không phải tấm cháy sém.",
+    "Lỗi cũ 2, khối lửa lơ lửng: HẾT ở a và c; b còn hở nhẹ giữa khói và vết cháy, khung 17-25.",
+    "Lỗi cũ 3, mảnh văng là khối đen: HẾT, nay là mảnh tôn mỏng, cong, bắt sáng.",
+    "Lỗi cũ 4, nền đều và không có phản ứng: ĐỠ. Có vết cháy, xe rung, thùng rác đổ; nhà cao thấp khác nhau nhưng cửa sổ còn đều tăm tắp.",
+    "Lỗi cũ 5, status.json thiếu biến thể c: CÒN. Mục bien_the chỉ ghi 1 là a, 2 là b.",
+    "Đo trong .blend: thùng rác DAOCU-086 sau khi đổ có đáy ở z 0,091 đến 0,097 m, từ khung blend 22 tới 120.",
     "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "24"
+  "lan_kiem": 2,
+  "lo_v2": "44"
 }
