@@ -217,3 +217,11 @@
   - MAY-053: Sau lần căn lại đáy, lưới xe ủi vẫn xuống dưới mặt sàn khoảng 0,470 m; không giao bản dựng thử.
   - MAY-057: Đã đưa đầu khoan về đường kính 4 m nhưng sau khi mở lại, đáy vẫn xuyên sàn khoảng 0,577 m; không giao bản dựng thử.
 - Kế tiếp xử lý SV-001, 003, 004, 005 đợt 4 theo Excel. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 65: SV-004, SV-005 QA 40; 417/698 Đạt, 8 lỗi, 281 chưa Đạt.
+- Kế tiếp CANH-010, 011, 012, 014, 015, 016, 017, 018, 043 đợt 4; tận dụng khối bối cảnh nội bộ. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 4/7 · V1 · lô 65: SV-001, SV-003 giữ Lỗi sau lần sửa; tổng 417/698 Đạt, 10 lỗi, 281 chưa Đạt.
+  - SV-001: Đủ hình bầy và kích thước, nhưng sau lần chỉnh phần đầu và thân vẫn mềm tròn như thú bông, chưa hợp phong cách mục 2.2.
+  - SV-003: Đúng chiều dài và có khớp, nhưng đầu và thân vẫn giống búp bê ghép khối tròn sau lần sửa; chưa đạt ngôn ngữ sinh vật bán chân thực.
+- Kế tiếp xử lý CANH-010, 011, 012, 014, 015, 016, 017, 018, 043 đợt 4. Chưa viết kịch bản khi chưa đủ 698.
