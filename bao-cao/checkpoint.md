@@ -232,3 +232,6 @@
 - Bổ sung đợt 4/7 · V1 · lô 66: CANH-011 giữ Lỗi sau lần sửa; tổng 425/698 Đạt, 11 lỗi, 273 chưa Đạt.
   - CANH-011: Mặt đường đèo ghép từng tấm bị giao lớp và hiện sọc đen như bậc thang sau lần sửa bố cục. Chưa đạt hình đọc được liên tục ở 640×360.
 - Kế tiếp xử lý NGUOI-005, 006, 018, 031 đợt 4. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 67: NGUOI-005, NGUOI-006, NGUOI-018, NGUOI-031 QA 40; 429/698 Đạt, 11 lỗi, 269 chưa Đạt.
+- Kế tiếp nhóm DAOCU đợt 4: 029, 042, 064, 071, 074, 115, 132, 134, 139, 151. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.

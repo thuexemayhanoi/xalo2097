@@ -7,6 +7,10 @@ from mathutils.bvhtree import BVHTree
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'nguon-co-san/nguoi-va-giong'))
 import mpfblib as mpfb
 CFG={
+ 5:('Thay Lam',1.,.90,.51,.51,'short03','male_casualsuit03','old_asian_male',1.661,(.28,.21,.143)),
+ 6:('Nguoi gac deo',1.,.64,.63,.55,'short01','male_worksuit01','middleage_asian_male',1.731,(.25,.30,.36)),
+ 18:('Thi truong',1.,.69,.67,.56,'short04','male_casualsuit03','middleage_asian_male',1.745,(.25,.22,.145)),
+ 31:('Drovik',1.,.76,.51,.63,'short02','male_elegantsuit01','old_asian_male',1.798,(.050,.055,.061)),
  2:('An',.0,.47,.48,.60,'short04','female_casualsuit01','middleage_asian_female',1.68,(.193,.236,.218)),
  3:('Ong Bay',1.,.84,.56,.38,'short03','male_casualsuit03','old_asian_male',1.66,(.134,.077,.047)),
  7:('Hang xom',1.,.50,.48,.57,'short01','male_casualsuit03','middleage_asian_male',1.74,(.342,.358,.315)),
@@ -118,9 +122,9 @@ def one(code,out):
  brow_span=abs(bone('eye.L').x-bone('eye.R').x)
  brow_z=eye.z+(.062 if k==2 else .005)
  chin=bone('jaw',True)
- if k in (2,25):
+ if k in (2,5,25):
   # Glasses follow the head bone; use two small lenses and padded nose bridge.
-  wy=eye.y-.045 if k==25 else eye.y-.026
+  wy=eye.y-(.062 if k==5 else .045 if k==25 else .026)
   lens_w=.074 if k==2 else .086;he=.041 if k==2 else .050
   for si in (-1,1):
    x=eye.x+si*brow_span*.56
@@ -165,7 +169,7 @@ def one(code,out):
   torso=bone('spine02',True)
   for j in range(5):orb('nut_so_mi',(-.006,-.119,torso.z+.085-j*.064),(.010,.008,.011),seam,'spine02')
   box('tui_so_mi',(.108,-.122,torso.z+.078),(.092,.013,.106),clothmat,.016,'spine02')
- if k in (2,15,23,24,25,29):
+ if k in (2,6,15,18,23,24,25,29):
   # Separate fitted fabric sleeves, controlled by each existing arm bone.
   def sleeve(n,A,B,r0,r1,b):
    A=Vector(A);B=Vector(B);axis=(B-A).normalized();d=Vector((0,1,0));d=(d-axis*d.dot(axis)).normalized();e=axis.cross(d);pts=[]
@@ -176,7 +180,7 @@ def one(code,out):
      pts.append(tuple(p+d*m*cos(a)+e*m*sin(a)))
    faces=[(i*20+j,i*20+(j+1)%20,(i+1)*20+(j+1)%20,(i+1)*20+j) for i in range(4) for j in range(20)]
    o=skinmesh(n,pts,faces,clothmat,b,.004)
-   line(n+'_cuff',[[tuple(B+d*r1*cos(j*pi/10)+e*r1*sin(j*pi/10)) for j in range(21)]],.006,fur if k==25 else seam,b)
+   line(n+'_cuff',[[tuple(B+d*r1*cos(j*pi/10)+e*r1*sin(j*pi/10)) for j in range(21)]],.006,fur if k in (6,25) else seam,b)
   for side in ('L','R'):
    U=bone('upperarm01.'+side);E=bone('lowerarm01.'+side);W=bone('wrist.'+side);n='upperarm01.'+side
    sleeve('tay_ao_tren',U.lerp(E,.05),E.lerp(U,.025),.063 if k in (2,15,24) else .073,.052 if k in (2,15,24) else .062,n)
@@ -215,6 +219,87 @@ def one(code,out):
    box('va_li_kim_loai',(wr.x,wr.y,wr.z-.237),(.35,.17,.29),metal,.052,'hand.R',rot=(.07,-.08,.03))
    for si in (-1,1):box('gau_va_li',(wr.x+si*.135,wr.y-.093,wr.z-.253),(.034,.025,.249),black,.014,'hand.R')
    line('quai_xach', [[(wr.x-.09,wr.y,wr.z-.07),(wr.x-.085,wr.y,wr.z-.018),(wr.x+.081,wr.y,wr.z-.018),(wr.x+.093,wr.y,wr.z-.075)]],.013,black,'hand.R')
+ if k in (5,6,18,31):
+  torso=bone('spine02',True)
+  mid=bone('spine01',True)
+  dg=bpy.context.evaluated_depsgraph_get()
+  coat=next(o for o in rig.children_recursive if cloth in o.name.lower());ev=coat.evaluated_get(dg);mesh=ev.to_mesh()
+  tr=BVHTree.FromPolygons([ev.matrix_world@v.co for v in mesh.vertices],[f.vertices[:] for f in mesh.polygons]);ev.to_mesh_clear()
+  def snug(x,z,off):
+   hit,*_=tr.ray_cast(Vector((x,-.74,z)),Vector((0,1,0)),1.25)
+   return (hit.y if hit is not None else -.142)+off
+  if k==5:
+   leather=mat('da_tap_de',(.22,.108,.055),.67,0,True)
+   pts=[]
+   for j in range(9):
+    a=j/8;z=torso.z+.08-a*.60;span=.12+.10*min(1,a*2.3)
+    for i in range(13):
+     x=(i/6-1)*span;pts.append((x,snug(x,z,-.017)+.006*cos(i*.8+j*.6),z))
+   faces=[(i,i+1,i+14,i+13) for i in range(104) if i%13<12]
+   skinmesh('tap_de_da',pts,faces,leather,'spine02',.007)
+   for si in (-1,1):line('day_tap_de',[[(si*.100,snug(si*.10,z,-.024),z) for z in (torso.z+.08,torso.z+.125,torso.z+.18)]],.010,leather,'spine02')
+   box('tui_tap_de',(.094,snug(.094,mid.z-.025,-.028),mid.z-.02),(.123,.027,.119),seam,.021,'spine01')
+   for si in (-1,1):line('mai_toc_bac',[[(si*(.075+.003*sin(j)),h.y-.031+j*.004,h.z+.136+.007*cos(j)) for j in range(9)]],.007,gray,'head')
+   for si,side in ((-1,'R'),(1,'L')):
+    w=rig.pose.bones.get('wrist.'+side)
+    if not w:continue
+    base=w.rotation_quaternion.copy(); ax=w.bone.matrix_local.to_quaternion().inverted()@Vector((1,0,0))
+    for fr,a in ((1,0),(4,.9),(8,-.9),(12,.7),(16,-.6),(21,0),(32,0)):
+     w.rotation_mode='QUATERNION';w.rotation_quaternion=base@Quaternion(ax,math.radians(a*si));w.keyframe_insert('rotation_quaternion',frame=fr)
+  elif k==6:
+   py=(h.y+eye.y)*.5
+   zc=chin.z+.036
+   for j in range(4):
+    z=zc+j*.020
+    line('khan_che',[[(h.x+.103*cos(w*pi/20),py-.095*sin(w*pi/20),z+.012*sin(w*pi/20)) for w in range(21)]],.012,fabric,'head')
+   rows=[(torso.z+.17,.109,.10),(torso.z+.09,.144,.125),(torso.z+.018,.166,.135)]
+   pts=[(rx*cos(j*2*pi/30),mid.y+ry*sin(j*2*pi/30),z) for z,rx,ry in rows for j in range(30)]
+   ff=[(i*30+j,i*30+(j+1)%30,(i+1)*30+(j+1)%30,(i+1)*30+j) for i in range(2) for j in range(30)]
+   skinmesh('vien_long_ao',pts,ff,fur,'spine02',.018)
+   for x,z in ((-.12,torso.z-.02),(.13,torso.z-.145),(-.10,mid.z-.019)):
+    box('mieng_va_long',(x,snug(x,z,-.012),z),(.073,.022,.098),fur,.015,'spine02',rot=(0,.14 if x>0 else -.18,0))
+   # Coat body joins the sleeve over the stock work-shirt's short cuff.
+   v=[]
+   for j in range(8):
+    a=j/7;z=torso.z+.16-a*.48
+    for q in range(25):
+     ang=q*2*pi/25;rx=.207+.031*sin(pi*a);ry=.146+.050*sin(pi*a)
+     v.append((rx*cos(ang),mid.y+ry*sin(ang),z+.009*sin(q*2.1+j*1.7)))
+   faces=[(j*25+q,j*25+(q+1)%25,(j+1)*25+(q+1)%25,(j+1)*25+q) for j in range(7) for q in range(25)]
+   shell=mat('ao_long_xam',(.27,.299,.296),.94,0,True)
+   skinmesh('vo_ao_long',v,faces,shell,'spine02',.007)
+   for x,z in ((-.114,torso.z-.009),(.114,torso.z-.152),(-.102,mid.z-.011)):
+    box('va_ao_tren_vo',(x,mid.y-.189,z),(.071,.012,.091),fur,.013,'spine02',rot=(0,.18 if x>0 else -.16,0))
+  elif k==18:
+   for x in (-.107,.10):
+    line('nep_len_ao',[[(x+.009*sin(j),snug(x,torso.z+.12-j*.038,-.007),torso.z+.12-j*.038) for j in range(12)]],.007,sm,'spine02')
+   sweater=mat('len_gan_soi',(.335,.28,.180),.93,0,True)
+   for q in range(13):
+    x=-.142+q*.0234
+    line('gan_det_len',[[(x,snug(x,z,-.013),z) for z in (torso.z+.037-j*.028 for j in range(11))]],.0031,sweater,'spine02')
+   line('co_ao_len',[[(.105*cos(j*pi/15),mid.y-.007+.096*sin(j*pi/15),torso.z+.148) for j in range(31)]],.021,sweater,'spine02')
+   px=.127; qz=mid.z-.196;y=snug(px,qz,-.038)
+   line('vong_chia_khoa',[[(px+.037*cos(j*2*pi/20),y,qz+.038*sin(j*2*pi/20)) for j in range(21)]],.005,metal,'spine01')
+   for j in range(5):
+    x=px+(.02-.01*j);z=qz-.041-j*.016
+    box('chia_khoa',(x,y-.008-.007*j,z),(.015,.013,.071+.006*j),metal,.004,'spine01',rot=(.06,0,.20+j*.13))
+  else:
+   dev=mat('vai_choang_den',(.043,.050,.055),.74,0,True)
+   pts=[]
+   for row in range(10):
+    q=row/9;z=torso.z+.105-q*.902
+    for i in range(26):
+     a=.82+(2*pi-1.64)*i/25;rx=.250+.048*q;ry=.174+.042*q
+     pts.append((sin(a)*rx,mid.y-cos(a)*ry+.024*q*cos(i*.7),z+.04*q*sin(a)))
+   ff=[(r*26+i,r*26+i+1,(r+1)*26+i+1,(r+1)*26+i) for r in range(9) for i in range(25)]
+   skinmesh('ao_choang_toi',pts,ff,dev,'spine02',.010)
+   zz=chin.z+.063; yy=h.y-.104
+   orb('mat_na_ho_hap',(h.x,yy,zz),(.085,.060,.069),black,'head')
+   for si in (-1,1):
+    orb('canh_mat_na',(h.x+si*.063,yy-.014,zz-.017),(.031,.028,.038),seam,'head')
+    line('day_mat_na',[[(h.x+si*.066,yy-.011,zz),(h.x+si*.106,h.y-.04,zz+.018),(h.x+si*.099,h.y+.043,zz+.027)]],.009,black,'head')
+    syn='L' if si>0 else 'R';w=(bone('wrist.'+syn)+bone('wrist.'+syn,True))*.5
+    orb('goc_gang',(w.x,w.y,w.z),(.039,.034,.043),black,'hand.'+syn)
  if k in (8,14,15,16,23,24,29):
   chest=bone('spine02',True)
   coat=next(o for o in rig.children_recursive if cloth in o.name.lower())

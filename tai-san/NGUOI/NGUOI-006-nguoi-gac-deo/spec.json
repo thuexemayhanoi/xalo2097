@@ -1,0 +1,23 @@
+{
+  "ma": "NGUOI-006",
+  "nhan_vat": "Nguoi gac deo",
+  "cap": "V1",
+  "seed": 2097006,
+  "chieu_cao_m": 1.731,
+  "nguon_co_the": "MPFB2 MakeHuman CC0",
+  "tai_san_nen": [
+    "short01",
+    "male_worksuit01",
+    "middleage_asian_male",
+    "shoes04"
+  ],
+  "truc_truoc": "-Y",
+  "rig": "NGUOI-006_rig",
+  "so_xuong": 163,
+  "khung_kiem_rig": [
+    1,
+    14,
+    32
+  ],
+  "ghi_chu": "Dáng thử V1, chưa khóa diễn xuất hay cận cảnh phim."
+}
