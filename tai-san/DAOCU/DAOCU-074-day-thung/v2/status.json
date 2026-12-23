@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-074",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 16548,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 19468,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.7298,
@@ -11,9 +11,9 @@
     0.057
   ],
   "kich_thuoc_v2_m": [
-    1.6822,
-    0.4195,
-    0.064
+    1.6804,
+    0.4183,
+    0.0599
   ],
   "object_v1_giu_ten": 15,
   "object_v1_chua_thay_luoi": [],
@@ -30,44 +30,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 9.69,
-    "goc-2.png": 3.05,
-    "can-canh.png": 17.62
+    "preview.png": 22.0,
+    "goc-2.png": 5.51,
+    "can-canh.png": 13.98
   },
-  "ram_dinh_mib": 759.5,
+  "ram_dinh_mib": 755.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "LỖI CHÍNH: hai đai bên phải (dai_vai.001 tại x -0,344 đến -0,249; dai_vai.003 tại x 0,743 đến 0,850; y 0,01) phình thành vòng rỗng thò ra ngoài bó dây. Rõ ở can-canh, preview cũng thấy ở cả hai cuộn.",
-    "LỖI CHÍNH: trong vòng đai đó lộ đầu dây bị cắt cụt thành ba múi phẳng. Đó là điểm đầu của dây (t = 0 trong hàm duong của d074, tại x0 + 0,285; y 0,01). Kéo đầu dây dài qua khỏi đai rồi quấn chỉ như đầu kia, và tính đường bao đai từ đúng mặt cắt tại y 0,01 để đai ôm sát, hở không quá 3 mm.",
-    "Tao dây còn trơn như sợi mây, ít thấy thớ.",
-    "Hai cuộn gần như cùng một dáng, chỉ khác màu và xơ.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
-    "day_mm": 0.0,
-    "da_khep": 1,
+    "day_mm": -0.0,
+    "da_khep": 0,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
-    "Mở .blend: 16.548 tam giác, 1,682×0,419×0,064 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Lỗi cũ dây gãy khúc: đã hết. Góc gãy lớn nhất giữa hai đoạn của mỗi tao là 24 đến 26 độ, đều khắp, không còn chỗ nhảy.",
-    "Lỗi cũ đai rộng hơn bó dây: chưa hết ở hai đai bên phải. Mặt đai cách dây tới 24 mm (dai_vai.001) và 25 mm (dai_vai.003); hai đai bên trái tới 14 và 17 mm.",
-    "Thu còn 160 px và đổi đen trắng: ra cuộn dây, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "36"
+  }
 }

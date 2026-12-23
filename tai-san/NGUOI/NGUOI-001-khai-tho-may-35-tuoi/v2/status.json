@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-001",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "so_ban": 1,
   "tam_giac_luoi_goc": 82542,
   "chieu_cao_m": 1.818,
@@ -40,11 +40,43 @@
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-001",
   "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig.",
   "loi_con_lai": [
-    "Chưa có nếp nhăn động trên trán khi biểu cảm mạnh",
-    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
+    "Bộ 4: túi đồ nghề vẫn chìm vào đùi khi ngồi, từ khung .blend 349 đến 391, bên phải sâu tới 99 mm (lỗi cũ, CÒN). Ảnh thử ở trung cảnh chỉ thấy mất túi, chưa chướng mắt. Khi quay bộ 4 ngồi nên ẩn túi hoặc cho túi xoay theo hông.",
+    "Bộ 4: đồ nghề ở hông vẫn cắt vào cẳng tay lúc đi, 4 trên 9 khung đo (269, 281, 293, 305), trước là 6 trên 9 (ĐỠ).",
+    "Chớp mắt lệch hai bên (MỚI THẤY, chung cả 3 mã): mắt trái nhắm hẳn khi mắt phải còn mở, rồi đổi bên, nhìn như nháy từng mắt. Rõ nhất ở khung clip 80 đến 83 của bieu-cam-10s; khung .blend 27 và 81 mắt trái khép 0,86 đến 1,0 còn mắt phải 0,07 đến 0,33. Nguyên nhân: chuyen_dong.py hàm dien_mat cho mắt phải trễ 1/24 giây nhưng chỉ đặt khóa mỗi 2 khung. Cho hai mắt cùng thời điểm hoặc đặt khóa từng khung.",
+    "Clip di-ngoi vẫn lặp mỗi hình hai lần, thực khoảng 12 hình/giây, xem bị giật (lỗi cũ, CÒN). Đây là lỗi của clip xem thử; .blend chạy đủ 24.",
+    "Bàn tay sượt vào mép quần khi vung lúc đi, 22 đến 28 mm ở khung 293 và 305; khó thấy ở trung cảnh.",
+    "Tóc: đường trán thẳng và dày, nhìn xa như mũ (CÒN). Đốm trắng ở đỉnh đầu còn thấy ở khung clip khoảng 96 (ĐỠ).",
+    "Vai áo thun bộ 1 và bộ 4 phồng tròn, ít nếp (CÒN).",
+    "Ngồi yên bàn tay trái còn lơ lửng 13 đến 24 mm trên đùi, ngón co cứng.",
+    "Răng ở khẩu hình O, OO, CHX dài và xám (CÒN), chỉ thấy khi cận miệng.",
+    "Hồ sơ chưa ghi lỗi túi chìm vào đùi; không có clip cho bộ 2 đến 4 khi đi, ngồi. Bộ 2 đến 4 tôi chỉ xem bằng ảnh khối và một ảnh thử.",
+    "Chưa kiểm được: khớp miệng với tiếng thật vì clip câm; chạy lại script cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim. Con số trượt chân trong hồ sơ chưa đo lại được, chỉ xem clip và không thấy trượt."
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, trang-phuc, bieu-cam-15, khau-hinh; xem khung rời của di-ngoi.mp4 (15 khung đi, 16 khung ngồi, có phóng tay và chân) và 15 khung của bieu-cam-10s.mp4.",
+    "Khuỷu chìm vào thân áo khi ngồi, lỗi chính lô 29: ĐÃ HẾT ở cả 4 bộ. Bộ 1 đo 0 mm ở 18 khung và clip thấy khuỷu nằm ngoài áo. Bộ 2, 3, 4 xem ảnh khối ở các khung 346 đến 391: tay áo liền, không đứt.",
+    "Bàn tay chìm vào đùi khi ngồi: ĐÃ HẾT, tối đa 12 mm trong lúc cúi, ngồi yên 0 mm.",
+    "Đi bộ: gối luôn gập đúng chiều (6 đến 49 độ), không khung nào cả hai chân cùng rời sàn, tay không xuyên thân. Ngồi: mông chạm mặt hộp, đế giày cách sàn 0 đến 2 mm.",
+    "Nền ngoại hình giữ nguyên: đầu, thân và 4 bộ áo lệch 0 mm so với bản lô 28.",
+    "Vết dầu trên tay và miếng vá áp phẳng: vẫn đạt.",
+    "kiem_ky_thuat.py ĐẠT, 21,4 MB, không thiếu ảnh, có nguồn và CC0.",
+    "Phiếu 2.3: 160 px vẫn nhận ra thợ máy khăn cam; đen trắng tách nền; màu hợp phe; nhìn ra vải và vết dầu có lý do; chất hợp Trâu Sắt nhưng chưa đặt cạnh nhau."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "38",
+  "cap_nhat": "2026-12-23"
 }

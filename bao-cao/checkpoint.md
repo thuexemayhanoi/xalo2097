@@ -435,3 +435,4 @@
 - V2 lô 35 (2026-12-23): Đạt MAY-023; Lỗi MAY-004, MAY-005, MAY-006, MAY-021; Chờ QA không. Đạt ≥85: 138 · Lỗi: 23 · Chờ QA: 0 · Còn lại: 537 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 36 (2026-12-23): Đạt DAOCU-062, DAOCU-070, DAOCU-075, DAOCU-086, DAOCU-093; Lỗi DAOCU-063, DAOCU-069, DAOCU-074; Chờ QA không. Đạt ≥85: 143 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 537 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 37 (2026-12-23): Đạt MAY-007, MAY-021; Lỗi MAY-003, MAY-004, MAY-005, MAY-006; Chờ QA không. Đạt ≥85: 145 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 535 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 38 (2026-12-23): Đạt NGUOI-001; Lỗi NGUOI-021, NGUOI-022; Chờ QA không. Đạt ≥85: 146 · Lỗi: 17 · Chờ QA: 0 · Còn lại: 535 · Tổng: 698. Kế tiếp: ?.

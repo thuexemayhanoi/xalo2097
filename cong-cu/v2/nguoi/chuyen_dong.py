@@ -236,7 +236,7 @@ def dien_mat(N, f0, giay, muc, thoai=(), fps=24, seed=1, chop=3.1, buoc=2):
             for (nm, k) in ((a[1], 1 - u_), (b[1], u_)):
                 for u, v in mo_rong(KHAU_HINH[nm]).items(): W[u] = W.get(u, 0) + v * k
         for c in chops:
-            for u, tre in (('eye-left-closure', 0), ('eye-right-closure', 1 / fps)):
+            for u, tre in (('eye-left-closure', 0), ('eye-right-closure', 0)):
                 d = t - c - tre; k = muot(d / .07 + 1) if d < 0 else 1 - muot(d / .14)
                 if abs(d) < .15: W[u] = max(W.get(u, 0), k * 1.0)
         for i, u in enumerate(DON_VI):

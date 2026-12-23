@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
     63548,
@@ -56,11 +56,43 @@
     12759
   ],
   "loi_con_lai": [
-    "Mép cắt áo ghi lê của người thứ hai còn gợn khi nhìn gần",
-    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
+    "LỖI CHÍNH: áo ghi lê người 2, hai cầu vai vẫn vểnh lên khỏi vai và lộ mặt trong đen, nặng nhất vai phải. Thấy ngay ở preview, can-mat, xoay-8-goc, suốt di-ngoi và cả bản nhẹ (lỗi cũ, CÒN). Ép sát vai sơ mi hoặc cho mặt trong cùng màu vải.",
+    "LỖI CHÍNH: tóc người 1 trong di-ngoi là khối đen đặc viền gọn, nhìn như đội mũ len (CÒN); ở can-mat thì đỡ. Làm sáng và chia lọn, phá đường viền trán và thái dương. Mảng đen góc cạnh trước tai trái vẫn thấy ở khau-hinh.",
+    "Áo thun người 1 vai và tay áo phồng như bơm hơi; áo người 1, người 3 và cả ba quần gần như trơn, thiếu nếp ở khuỷu, nách, gối (CÒN).",
+    "Tóc người 2 nhìn từ trước như nắp úp (CÒN nhẹ).",
+    "Chớp mắt lệch hai bên (MỚI THẤY, chung cả 3 mã): mắt trái nhắm hẳn khi mắt phải còn mở, rồi đổi bên, nhìn như nháy từng mắt. Rõ nhất ở khung clip 80 đến 83 của bieu-cam-10s; khung .blend 27 và 81 mắt trái khép 0,86 đến 1,0 còn mắt phải 0,07 đến 0,33. Nguyên nhân: chuyen_dong.py hàm dien_mat cho mắt phải trễ 1/24 giây nhưng chỉ đặt khóa mỗi 2 khung. Cho hai mắt cùng thời điểm hoặc đặt khóa từng khung.",
+    "Clip di-ngoi vẫn lặp mỗi hình hai lần, thực khoảng 12 hình/giây, xem bị giật (lỗi cũ, CÒN). Đây là lỗi của clip xem thử; .blend chạy đủ 24.",
+    "Bàn tay sượt vào mép quần khi đi: người 1 tay phải 33 mm (khung 268, 294), người 3 tay trái 32 mm (khung 294), người 2 khoảng 23 mm (CÒN).",
+    "Bản nhẹ: tóc là khối trơn bóng như nhựa, tóc người 2 xám nhạt trong khi bản đủ gần đen (CÒN). Chỉ dùng ở hậu cảnh.",
+    "Khi cúi ngồi, khuỷu của người đứng cạnh nhau chạm nhau quanh khung clip 74; do ba người đặt cách 0,76 m, khi dựng cảnh nhớ giãn ra.",
+    "Hồ sơ ghi trang_phuc 3 nhưng mỗi người chỉ có một bộ; lỗi ghi lê chỉ ghi là mép cắt gợn khi nhìn gần, thực ra trung cảnh đã thấy.",
+    "Khẩu hình và clip biểu cảm chỉ có người 1; người 2 và 3 chưa kiểm được khẩu hình.",
+    "Chưa kiểm được: khớp miệng với tiếng thật vì clip câm; chạy lại script cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim. Con số trượt chân trong hồ sơ chưa đo lại được, chỉ xem clip và không thấy trượt."
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng biểu cảm, khau-hinh, ban-nhe-dam-dong; xem 9 khung đi, 12 khung ngồi và phóng 8 khung; 15 khung clip biểu cảm.",
+    "Người 3 đứt tay phải khi ngồi, lỗi chính lô 29: ĐÃ HẾT, clip và ảnh khối khung 346 đến 391 thấy tay liền từ vai tới bàn tay.",
+    "Người 2 ghi lê đè khuỷu phải, tay áo trái đứt: ĐÃ HẾT. Người 1 cẳng tay trái chìm vào áo: ĐÃ HẾT, đo 0 mm; tay trái đã đặt lên đùi.",
+    "Đi bộ: gối gập đúng chiều (6 đến 52 độ), không thấy trượt. Ngồi: mông chạm hộp, đế giày cách sàn 0 đến 4 mm, tay cách đùi 7 đến 11 mm.",
+    "Ba người khác nhau rõ: áo thun xanh vá túi, sơ mi gạch với ghi lê, áo len xanh lá đội mũ; khác cả chiều cao và kiểu tóc.",
+    "Bản nhẹ 12.760, 12.760, 12.759 tam giác, đủ tóc, đáy chạm sàn 0 mm.",
+    "kiem_ky_thuat.py ĐẠT, 26,0 MB, có nguồn và CC0. Phiếu 2.3: 160 px và đen trắng đều đọc được; chất vải còn yếu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "38",
+  "cap_nhat": "2026-12-23"
 }

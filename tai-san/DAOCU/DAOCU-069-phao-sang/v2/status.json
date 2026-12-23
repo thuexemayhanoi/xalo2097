@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-069",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 14572,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 16926,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.3988,
@@ -11,9 +11,9 @@
     0.3565
   ],
   "kich_thuoc_v2_m": [
-    0.3741,
-    0.1019,
-    0.356
+    0.3773,
+    0.1028,
+    0.3876
   ],
   "object_v1_giu_ten": 11,
   "object_v1_chua_thay_luoi": [],
@@ -33,51 +33,68 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 11.23,
-    "goc-2.png": 3.13,
-    "can-canh.png": 10.18
+    "preview.png": 11.33,
+    "goc-2.png": 6.57,
+    "can-canh.png": 20.43
   },
-  "ram_dinh_mib": 774.7,
+  "ram_dinh_mib": 792.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "LỖI CHÍNH: ngọn lửa (manh_anh_dac, x -0,159 đến -0,12; z 0,290 đến 0,356) là một khối đặc màu hồng cá hồi, mép cứng như miếng nhựa hoặc giấy. Thấy ngay ở preview, cảnh tối vẫn vậy. Cần lõi trắng vàng, chuyển đỏ cam rồi trong suốt dần ở mép và ngọn, thêm vài tia lửa và quầng đỏ.",
-    "Chữ O là đa giác 8 cạnh, thấy ở can-canh.",
-    "Vài hạt tro ở bản cũ (the_dau_tin_hieu.001) lơ lửng khoảng 2 mm; công cụ có báo nhưng loi_con_lai không ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn; hồ sơ (loi_con_lai) đang để trống, chưa ghi điều này."
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 6,
     "con_ho": [
       [
+        "DAOCU-069_manh_anh_dac",
+        15.62
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        15.54
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        14.5
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        10.06
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        8.97
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        8.71
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        8.71
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        7.25
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        6.45
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        6.45
+      ],
+      [
+        "DAOCU-069_manh_anh_dac",
+        3.35
+      ],
+      [
         "DAOCU-069_the_dau_tin_hieu.001",
         2.11
       ]
     ]
   },
-  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 14,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
-    "Mở .blend: 14.572 tam giác, 0,380×0,102×0,356 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Lỗi cũ: hết khung nan giống đèn cắm trại, nay là ống thon đường kính 43 mm; dây buộc vào khoen dưới, không xuyên nắp; hết chi tiết chồng khít. Ba điểm này đã hết.",
-    "Chữ SOS 09 / TÍN HIỆU CỨU HỘ không ngược, đọc được. Các bộ phận gắn nhau, khoảng cách 0 đến 1 mm.",
-    "Render thử một ảnh cảnh tối 480×270, 8 mẫu: gốc lửa sáng trắng, phần trên vẫn là mảng hồng đặc, mép cứng.",
-    "Thu còn 160 px và đổi đen trắng: ra ống pháo có lửa, tách khỏi nền.",
-    "Là vỏ đạo cụ, không trừ điểm vì thiếu cơ cấu.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "36"
+  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong"
 }

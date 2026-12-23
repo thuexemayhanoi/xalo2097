@@ -1,9 +1,9 @@
 {
   "ma": "MAY-004",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 142320,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 138404,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.966,
@@ -65,42 +65,16 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 4,
   "giay_render": {
-    "preview.png": 20.47,
-    "goc-02.png": 15.17,
-    "goc-03.png": 13.79,
-    "goc-04.png": 14.89,
-    "can-canh.png": 17.18,
-    "turn.mp4": 72.4
+    "preview.png": 21.02,
+    "goc-02.png": 26.22,
+    "goc-03.png": 16.05,
+    "goc-04.png": 12.78,
+    "can-canh.png": 22.31,
+    "turn.mp4": 79.8
   },
-  "ram_dinh_mib": 1033.7,
+  "ram_dinh_mib": 1041.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-004",
   "loi_con_lai": [
-    "Màu gỉ, bẩn, xước của 10 vật liệu lấy theo vị trí trong thế giới (nút Geometry, cổng Position): sơn cam, cao su, crom, gỗ, khung đen, thép, thép vá, sơn kem. Xe chạy thì vết gỉ đứng yên còn xe trôi qua. Sửa: lấy theo tọa độ của vật (hoặc một Empty gốc gắn vào asset_root), rồi thử dời xe 1 m, vết gỉ phải giữ nguyên chỗ. Đây là lỗi duy nhất chặn mức 85 của món này.",
-    "Nhũ băng trên cửa kính hai bên xếp đều như răng lược; nên đổi cỡ và khoảng cách, bỏ bớt cụm trên ván gỗ.",
-    "can-canh.png để trống nhiều, xe lệch góc; quay lại vào bánh xích và lò sưởi.",
-    "Hồ sơ ghi 142.320 tam giác, đo 133.642. Đáy hở sàn 1,2 cm. Khớp bánh chưa giới hạn về một trục. Còn tệp thừa .blend1."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 133.642 tam giác, 2,96 x 6,84 x 3,06 m, đáy z = 0,012. Có nguồn và giấy phép.",
-    "Đã hết: vành bên -X vỡ và chóa đèn méo; lưới nay trùng MAY-001 V2.",
-    "Đã hết: xích rời lốp; nay là mắt xích thật ôm lốp và quay theo bánh.",
-    "Đã hết: ống nhiệt chỉ hai bên; nay vòng qua đuôi và nối hai lò ở đầu thùng.",
-    "Cơ bản hết: tuyết thành đụn, băng bám cản, mép cửa, bậc lên xuống. Còn nhiều cụm trên ván gỗ.",
-    "Thử trên MAY-004: dời tọa độ vân 1 m, giữ nguyên máy quay. Vân sơn cabin chỉ còn giống 0,08 đến 0,52; vùng đối chứng (lò sưởi, biển tên) vẫn giống 0,94 đến 0,96. Ánh sáng ảnh thử hơi khác ảnh giao nên chỉ so vân, không so màu.",
-    "Điểm trừ chính là lỗi vân trôi. Mức nổi bật khi xe chạy là suy từ phép thử trên; chưa dựng clip xe chạy.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "37",
-  "cap_nhat": "2026-12-23"
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
