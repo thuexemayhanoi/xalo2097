@@ -612,6 +612,112 @@ def build(code,where):
     a=.37*j
     line82('vet_tia_nuoc',[(.08*cos(a),.19+.07*sin(a),.09),(.29*cos(a),.19+.31*sin(a),.56),(.54*cos(a),.21+.63*sin(a),.46),(.99*cos(a),.26+1.12*sin(a),.086)],.017,blu)
    prev=59;pos=(4.2,-7.41,4.45);sc_target=(0,.41,.36);span=6.88
+ elif k in (21,30):
+  from mathutils import Matrix
+  ocean=mat('nuoc_den',(.030,.152,.211),.19,.11,trans=.32)
+  darko=mat('nuoc_day',(.013,.073,.101),.28,.13)
+  icefoam=mat('bot_dai',(.60,.789,.802),.44,0,.11)
+  ripple=mat('song_phu',(.079,.368,.424),.22,.28,.01,.48)
+  mist=fog('hoi_nuoc',(.62,.760,.80),.95,5.3)
+  def wavegrid(n,nx,ny,w,l,h,offset=(0,0,0),mt=ocean,stage0=None):
+   ps=[];fs=[]
+   dx,dy,dz=offset
+   for j in range(ny):
+    yy=l*j/(ny-1)-l*.5
+    for i in range(nx):
+     xx=w*i/(nx-1)-w*.5
+     a=math.exp(-((yy-l*.07)/(l*.156))**2)
+     curl=a*(.58+.32*sin(xx/max(1,w*.12)+.44)+.099*cos(xx/max(.5,w*.027)))
+     y=yy-l*.16*curl*cos(xx/(w*.14))
+     z=h*max(.004, curl+.028*cos(xx*.21+yy*.33))
+     ps.append((xx+dx,y+dy,z+dz))
+   for j in range(ny-1):
+    for i in range(nx-1):
+     q=j*nx+i;fs.append((q,q+1,q+nx+1,q+nx))
+   m=bpy.data.meshes.new(code+'_'+n);m.from_pydata(ps,[],fs);m.update()
+   for q in m.polygons:q.use_smooth=True
+   o=use(bpy.data.objects.new(m.name,m),n,mt,stage0)
+   base=o.shape_key_add(name='Mat uon V1')
+   drift=o.shape_key_add(name='Ngon nuoc cuon')
+   for q in drift.data:
+    x,y,z=q.co;g=min(1,max(0,(z-dz)/h))
+    q.co.y-=l*.12*g*(.36+.63*sin(1.95*g))
+    q.co.z+=h*.19*g*cos(x/max(.2,w*.047))
+   for f,v in ((1,.07),(20,.21),(43,.76),(73,1),(103,.61),(120,.32)):
+    drift.value=v;drift.keyframe_insert('value',frame=f)
+   o.modifiers.new('goi_song','SUBSURF').levels=1
+   return o
+  def lmo(n,pt,r,mat0):
+   m=bpy.data.curves.new(code+'_'+n,'CURVE');m.bevel_depth=r;m.bevel_resolution=1;m.dimensions='3D'
+   q=m.splines.new('POLY');q.points.add(len(pt)-1)
+   for x,a in zip(q.points,pt):x.co=(*a,1)
+   o=bpy.data.objects.new(m.name,m);effects.objects.link(o);o.data.materials.append(mat0);return o
+  H=7.8 if k==21 else 100.0
+  W=18.4 if k==21 else 186.0;L=14.1 if k==21 else 150.0
+  if k==21:
+   root=Path(__file__).resolve().parents[2];pth=root/'nguon-co-san/glb/bien_bao.glb'
+   assert pth.exists()
+   before=set(s.objects);bpy.ops.import_scene.gltf(filepath=str(pth));bpy.context.view_layer.update()
+   added=list(set(s.objects)-before);meshes=[o for o in added if o.type=='MESH']
+   if meshes:
+    a=max(meshes,key=lambda x:x.dimensions.x*x.dimensions.y)
+    a.parent=None;a.rotation_euler=(0,0,0);a.location=(0,5.31,.64);a.dimensions=(19.7,10.1,1.02)
+    a.data=a.data.copy();a.data.materials.clear();use(a,'dai_bien_nguon_noi_bo',darko,stage)
+    for obj in added:
+     if obj!=a:bpy.data.objects.remove(obj,do_unlink=True)
+  else:
+   far=bpy.data.collections.new(code+'_ban_xa_duoi_duong_chan_troi');s.collection.children.link(far)
+   # Full near region by default; extra view collection is independently editable.
+   q=wavegrid('song_xa',24,22,102,81,34,(102,65,.27),darko,far);far.hide_render=True
+   q['goc_chon']='Dùng trên phối cảnh xa, không mô phỏng tai họa thật.'
+  g=wavegrid('mat_song_thu',48 if k==30 else 42,37,W,L,H)
+  block('nen_nuoc', (0,0,.011),(W*.65,L*.72,.016),darko,stage)
+  def crest(i,u,w):
+   nx=48 if k==30 else 42;ny=37;j=min(ny-1,max(0,int((.57+u)*36)))
+   ix=max(0,min(nx-1,int(i)))
+   n=j*nx+ix
+   P=g.data.shape_keys.key_blocks[0].data[n].co
+   Q=g.data.shape_keys.key_blocks[1].data[n].co
+   cv=P.lerp(Q,w);cv.z+=H*.008
+   return cv
+  for j in range(17):
+   x=(-.46+j*.054)*W
+   h=H*(.57+.27*sin(x/(W*.12)+.44))
+   y=.07*L-.10*L*(h/H)
+   nx=48 if k==30 else 42; ix=int((.038+j*.054)*(nx-1))
+   q=lmo('duong_bot_minh_hoa',[crest(ix+u,0,.07) for u in range(4)],H*.0051,icefoam)
+   for frame,w in ((1,.07),(20,.21),(43,.76),(73,1),(103,.61),(120,.32)):
+    for m,point in enumerate(q.data.splines[0].points):
+     p0=crest(ix+m,.021*sin(j*.77+m*.58),w)
+     point.co=(*p0,1);point.keyframe_insert(data_path='co',frame=frame)
+   if j%2==1:
+    r=block('mui_suong_tren_song',(0,0,0),(1,1,1),mist)
+    for f,v in ((1,.08),(26,.29),(55,.58),(83,.98),(120,.54)):
+     keys(r,f,(x,y-v*L*.108,h*(.85+.12*v)),(W*.046*v,L*.055*v,H*.109*v))
+  for j in range(28):
+   x=rng.uniform(-.44,.44)*W;h=H*(.58+.26*sin(x/(W*.12)+.44));yz=.10*L+rng.uniform(-.02,.05)*L
+   o=ball('hat_bot_tach',(0,0,0),(1,1,1),icefoam,steps=10)
+   for fr,t,q in ((1,0,.002),(31,.29,.006),(58,.64,.010),(88,1,.006),(120,1,.003)):
+    keys(o,fr,(x+W*.044*t,yz-L*.30*t,h*(.78+.18*sin(t*pi))), (H*q,H*q*.91,H*q*.92))
+  if k==21:
+   rain=mat('mua_dem_tuong_trung',(.16,.39,.49),.53,0,.17)
+   for j in range(21):
+    x=rng.uniform(-.36,.36)*W;y=rng.uniform(-.27,.29)*L;z=H*(.76+.35*rng.random())
+    q=lmo('mua_do_hoa',[(x,y,z),(x-.055*H,y+.031*H,z+.18*H)],H*.00195,rain)
+    for f,w in ((1,0),(58,.7),(120,1)):keys(q,f,(.12*H*w,-.08*H*w,-.28*H*w))
+  if k==30:
+   lamp('anh_toan_song',(95,-135,174),285000,(.60,.82,1),108,(0,0,41))
+   lamp('vien_anh_song',(-96,66,130),196000,(.52,.87,1),93,(0,0,32))
+   for j in range(10):
+    x=-.37*W+j*.078*W;y=-.18*L+.045*L*sin(j);z=3.6+.60*(j%4)
+    d=block('manh_go_minh_hoa',(0,0,0),(1.08+(j%4)*.55,.42,.33),darko)
+    for f,w in ((1,0),(40,.32),(69,.64),(120,1)):keys(d,f,(x+W*.020*w,y-L*.155*w,z+.58*sin(j+2*pi*w)),None,(.09*w,0,j*.25+.43*w))
+   camB=bpy.data.objects.new(code+'_camera_canh_xa',bpy.data.cameras.new(code+'_lens_xa'));stage.objects.link(camB)
+   camB.location=(213,-282,226);camB.data.type='ORTHO';camB.data.ortho_scale=295;camB.data.clip_end=1100;aim(camB,(0,0,44))
+   s['quy_mo_tham_chieu_m']=100.
+   pos=(78,-160,99);sc_target=(0,0,46);span=242;prev=57
+  else:
+   pos=(8.7,-16.9,8.6);sc_target=(0,0,2.88);span=21.5;prev=62
  if k!=7: s.frame_end=120
  for i,(p,e,col,z) in enumerate([((4,-5,7),810,(1,.77,.56),4),((-3,-2,4.5),540,(.60,.80,1),3),((2,3,4.9),740,(.72,.84,1),3.2)]):lamp('studio_'+str(i),p,e,col,z,sc_target)
  w=bpy.data.worlds.new(code+'_world');w.use_nodes=True;s.world=w;w.node_tree.nodes['Background'].inputs[0].default_value=(.17,.22,.26,1);w.node_tree.nodes['Background'].inputs[1].default_value=.28

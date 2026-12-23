@@ -346,3 +346,6 @@
 
 - Đợt 6/7 · V1 · lô 96: DAOCU-135, DAOCU-152 QA 40; 591/698 Đạt, 18 lỗi, 107 chưa Đạt.
 - Kế tiếp KX-021 và KX-030, hiệu ứng nước hư cấu. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 97: KX-021, KX-030 QA 40; 593/698 Đạt, 18 lỗi, 105 chưa Đạt.
+- Kế tiếp Nhóm SFX đợt 6 theo thứ tự workbook. Chưa viết kịch bản khi chưa đủ 698.

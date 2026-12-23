@@ -1,0 +1,31 @@
+{
+  "ma": "KX-030",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Hiệu ứng ánh sáng, hạt và keyframe hư cấu tạo mới cho Xá Lộ 2097, không dùng bản ghi ngoài.",
+  "giay_phep": "Hiệu ứng hình ảnh tự dựng thuộc dự án, không dùng bản ghi ngoài.",
+  "qa": "Đã mở ảnh và mở lại Blender để kiểm 640×360, 24 FPS, 120 khung và thay đổi tại 4 mốc timeline. Tường nước giả, bọt và sương chuyển động, có lớp xa và camera xa tách riêng.",
+  "loi_con_lai": [
+    "Kỹ xảo vẽ bằng keyframe V1, chưa ghép cảnh thật hoặc chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 36793.07,
+    "ram_dinh_mib": 248.3,
+    "blender": "4.3.2",
+    "fps": 24,
+    "khung_dau": 1,
+    "khung_cuoi": 120,
+    "khung_anh": 57,
+    "ma": "KX-030",
+    "keyframe_bot": 28,
+    "khung": [
+      1,
+      31,
+      73,
+      120
+    ],
+    "cao_song_m": 94.86
+  }
+}
