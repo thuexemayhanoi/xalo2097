@@ -378,3 +378,6 @@
 
 - Đợt 7/7 · V1 · lô 105: MAY-075, MAY-083 QA 40; 640/698 Đạt, 19 lỗi, 58 chưa Đạt.
 - Kế tiếp SV-011 đợt 7. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 7/7 · V1 · lô 106: SV-011 40 điểm; 641/698 Đạt, 19 lỗi, 57 chưa Đạt.
+- Kế tiếp bối cảnh CANH-036–042. Chưa viết kịch bản khi chưa đủ 698.

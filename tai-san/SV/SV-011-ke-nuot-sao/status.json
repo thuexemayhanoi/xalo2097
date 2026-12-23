@@ -1,0 +1,26 @@
+{
+  "ma": "SV-011",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "cap_nhat": "2026-12-23",
+  "nguon": "Hình sinh vật nguyên bản hoàn toàn tự dựng, không ảnh, dữ liệu cơ thể hoặc tư liệu bên ngoài.",
+  "giay_phep": "Nguyên bản thuộc dự án.",
+  "qa": "Đã mở góc xem một phần thân và vành sáng, mở lại .blend, kiểm tổng chiều dài lớn hơn đường kính Mặt Trăng và hai khóa xoay chậm.",
+  "loi_con_lai": [
+    "Tạo hình tưởng tượng; chưa thêm shot bố cục dài hoặc nâng V2."
+  ],
+  "metrics": {
+    "giay": 5.26,
+    "ram_dinh_mib": 248.3,
+    "blender": "4.3.2",
+    "ma": "SV-011",
+    "dai_m": 4076800.0,
+    "chan_m": 0.0,
+    "tam_giac": 8188,
+    "khung": [
+      1,
+      192
+    ]
+  }
+}
