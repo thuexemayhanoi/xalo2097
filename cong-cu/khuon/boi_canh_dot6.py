@@ -340,26 +340,34 @@ def build(c,d):
   pad(123,98,.24,cloud)
   rng2=random.Random(2033097)
   trees=col('cay_anh_canh')
+  alien=material('tan_luc_am',(.057,.303,.227),.62,glow=.62,weather=(.089,.429,.306))
+  spore=material('hat_sang_ruong',(.17,.59,.369),.49,glow=2.8)
   for i in range(28):
    x=-48+(i%7)*15.13+rng2.uniform(-2.84,2.84);y=-36+(i//7)*23.33+rng2.uniform(-5,5);h=(40.0 if i==14 else 24+rng2.random()*11)
    for j in range(6):
     a=j*pi/3
-    line('than_cay_phat_sang',[(x+1.24*cos(a),y+1.24*sin(a),.25),(x+.6*cos(a),y+.61*sin(a),h*.45),(x+.98*cos(a),y+.98*sin(a),h*.77),(x+.23*cos(a),y+.22*sin(a),h)],.19,pale)
+    line('than_cay_phat_sang',[(x+1.24*cos(a),y+1.24*sin(a),.25),(x+.81*cos(a)+.63*sin(i*.82),y+.82*sin(a),h*.45),(x+1.12*cos(a)-.67*cos(i*.54),y+.98*sin(a),h*.77),(x+.23*cos(a),y+.22*sin(a),h)],.19,pale)
    for j in range(5):
     a=j*pi*.4
     pts=[(x,y,h*.63),(x+3.1*cos(a),y+3.14*sin(a),h*.73),(x+7.4*cos(a),y+7.4*sin(a),h*.83)]
     line('canh_cay_ngoai',pts,.33,pale)
-    q=sphere('tan_phat_sang',pts[-1],(3.43,2.64,1.32),leaf)
+    q=sphere('tan_phat_sang',pts[-1],(2.59+.69*sin(i+j),2.06+.49*cos(i-j),1.70+.37*cos(i*.77+j)),alien);q.rotation_euler.z=.45*sin(j+i*.47)
+    off=(pts[-1][0]+.72*cos(a),pts[-1][1]+.88*sin(a),pts[-1][2]-1.22)
+    q=sphere('lung_tan_am_sang',off,(2.44,1.59,.56),leaf);q.rotation_euler.z=.45*sin(j+i*.47)
    if i%4==0:
     for j in range(9):
      x1=x+rng2.uniform(-6,6);y1=y+rng2.uniform(-6,6);z=rng2.uniform(4,h)
-     o=sphere('bao_tu',(x1,y1,z),(.18,.18,.19),leaf)
+     o=sphere('bao_tu',(x1,y1,z),(.23,.23,.24),spore)
      for f,q in ((1,0),(22,.57),(51,1.23)):
       o.location.z=z+q;o.keyframe_insert('location',frame=f)
   for j in range(6):car(-17+j*5,-25+j*.71)
+  for j in range(5):
+   x=-56.9+j*2.41; y=39.1-j*4.47; h=7.4+j*1.13
+   pmod('mep_rung_thep_noi_029',(x,y,h*.51),(.98,.86,h),worn)
+   rib((x-2.12,y,.52),(x,y,h*.86),.134,rust)
   s.frame_end=51;s.frame_set(15)
-  target=(0,4,13.9);camera=(42,-111,53);span=126;power=5.6
-  source='Cây trắng cao đến 40 m, tán xanh phát sáng và hạt bào tử minh họa trong bối cảnh hư cấu; không sinh vật thiết kế thật.'
+  target=(0,4,13.9);camera=(34,-124,61);span=150;power=5.6
+  source='Cây trắng cao đến 40 m, tán xanh phát sáng và hạt bào tử minh họa trong bối cảnh hư cấu; cụm mép thép cùng tỷ lệ và vật liệu với CANH-029, chỉ nối cảnh trên timeline.'
  plane=box('san_xam_trung_bay',(0,0,-.105),((5600,5600,.20) if k==33 else (1600,1600,.20)),floor,coll=stage)
  for n,p,e,C,sz in [('chu',(10,-13,20),4500,(1,.77,.58),12),('phu',(-14,-4,12),2400,(.64,.78,1),10),('vien',(3,18,13),3900,(.64,.79,.98),15)]:
   light(n,tuple(a*power for a in p),e*power**2,C,sz*power,target)

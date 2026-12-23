@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-044",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Cây trắng cao đến 40 m, tán xanh phát sáng và hạt bào tử minh họa trong bối cảnh hư cấu; cụm mép thép cùng tỷ lệ và vật liệu với CANH-029, chỉ nối cảnh trên timeline.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Cây trắng xám và tán xanh phát sáng, hạt bào tử chuyển động chỉ là hiệu ứng.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 21.89,
+    "ram_dinh_mib": 299.2,
+    "blender": "4.3.2",
+    "code": "CANH-044",
+    "tam_giac": 35716,
+    "rong_m": 123.0,
+    "dai_m": 99.116,
+    "cao_m": 40.022
+  }
+}
