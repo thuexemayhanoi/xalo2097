@@ -9,8 +9,8 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84);dur=20 if loop else (8 if k==2 else 2.5)
- n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84,102,210);dur=20 if loop else ({2:8,203:4.0,204:1.75,209:10.7}.get(k,2.5))
+ n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop or k==209 else (4 if k==204 else 3)
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
   seed=2097+37*k+a;rng=np.random.default_rng(seed);noise=rng.standard_normal(n)
@@ -646,6 +646,55 @@ def asset(code,out):
     z=v+a*.017;u=np.maximum(0,t-z);cr=(t>=z)*np.exp(-u/(.091+.017*(j%3)))
     x+=cr*(wet*(.60+.18*np.sin(u*310)**4)+.52*low)+.45*tap(z,93+j*13,.062)
    x+=.38*hs.filt(hs.footsteps(dur,rng,surface='snow',pace=1.96+a*.13,intensity=.37),'lowpass',605)
+  elif k in (86,87):
+   x=np.zeros(n);distance=k==86
+   for j,z in enumerate((.49,.59,.74,.95,1.29) if distance else (.39,.424,.51,.62,.71,1.16)):
+    z+=a*.024;u=np.maximum(0,t-z)
+    x+=(.69-.047*j)*(t>=z)*np.exp(-u/(.048+j*.022))*bp(374 if distance else 490,2290 if distance else 7350)
+    x+=.20*tap(z,101+j*(11 if distance else 53),.14 if distance else .11)
+   for j in range(4):x+=.11*tap(.98+j*.22,359+j*61,.091)
+   if distance:x=hs.filt(x,'lowpass',1490)+.21*np.roll(x,int(.23*SR))
+  elif k==102:
+   x=.39*hs.filt(hs.wind(dur,rng,intensity=.42),'lowpass',700)+.15*bp(90,540)
+   x*=.89+.17*np.cos(math.tau*t/4)
+   y=np.zeros(n)
+   for j in range(8):
+    at=.66+j*2.48
+    for h in range(1,6):y+=(.28/h**1.3)*tap(at+.132*h+(j%2)*.12,583+j*49+24*h,.29/h**.47)
+   x+=y
+  elif k==153:
+   x=np.zeros(n)
+   for j,at in enumerate((.27,.42,.92,1.07,1.45)):
+    hz=(479,414,479,414,302)[j]+a*25
+    u=np.maximum(t-at,0)
+    x+=(t>=at)*np.exp(-u/.10)*(.61*np.sin(math.tau*hz*u)+.21*np.sin(math.tau*(hz*2.35)*u))
+  elif k==159:
+   z0=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(z0);z0.loader.exec_module(ocean)
+   z=.46+a*.047;u=np.maximum(0,t-z)
+   f=220+(1080+a*35)*(1-np.clip(u/.60,0,1))
+   ph=math.tau*np.cumsum(f)/SR
+   x=(t>=z)*np.exp(-u/.34)*(.58*np.sin(ph)+.075*bp(510,2900))
+   x+=.11*ocean.cue('vent_ambience',dur,SR)*e([(0,0),(.17,.31),(.64,.89),(1.33,.37),(1.96,0),(2.5,0)])
+  elif k==203:
+   f=73+a*7+24*np.sin(math.tau*t/dur)-17*np.clip(t/dur,0,1);p=math.tau*np.cumsum(f)/SR
+   growl=.54*np.sin(p)+.25*np.sin(1.98*p+.4)+.12*np.sin(3.03*p)+.36*bp(87,589)+.20*bp(532,1540)
+   x=growl*e([(0,0),(.24,.23),(.79,.67),(1.26,1),(2.04,.71),(2.83,.44),(3.45,0),(4.,0)])
+  elif k==204:
+   x=np.zeros(n)
+   for j,at in enumerate((.17,.48,.86,1.18)):
+    u=np.maximum(0,t-at-.026*a);env=(t>=at+.026*a)*np.sin(pi*np.clip(u/.25,0,1))**.7
+    ph=math.tau*(u*(604+52*(j%3)+23*a)-550*u*u)
+    x+=env*(.57*np.sin(ph)+.28*np.sin(2.01*ph)+.12*bp(1350,3920))
+  elif k==209:
+   f=28+a*6+26*np.clip(t/6.3,0,1);p=math.tau*np.cumsum(f)/SR
+   x=(.28*np.sin(p)+.59*bp(36,469)+.42*bp(459,1979))*e([(0,0),(.77,.1),(2.09,.37),(4.61,.69),(6.23,1),(8.33,.55),(9.79,.15),(10.7,0)])
+   for j in range(24):
+    z=1.55+j*.30+a*.05;u=np.maximum(0,t-z);x+=(t>=z)*.35*np.exp(-u/(.13+.09*rng.random()))*bp(224,2370)
+  elif k==210:
+   x=(.55*bp(28,190)+.52*bp(137,785)+.14*bp(714,2910))*(.74+.32*np.sin(math.tau*t/5)+.14*np.cos(math.tau*t/10))
+   for j in range(11):
+    z=.66+j*1.70;u=np.maximum(0,t-z);x+=(t>=z)*.18*np.exp(-u/.52)*bp(62,771)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

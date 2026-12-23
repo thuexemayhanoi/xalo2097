@@ -1,0 +1,64 @@
+{
+  "ma": "SFX-204",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Bốn kiểu bầy nhỏ kêu cao hơn, các tiếng ngắn lệch nhau. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-204-01.wav",
+      "thoi_luong_giay": 1.75,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -14.411,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 623.75,
+      "chenh_bien_do_phan_vi_db": 88.35,
+      "sha256": "4d682fd1604638cc7f0d058e3b67761a13d1cc19cbf27e0c9dbea2d119ab4a3d",
+      "bytes": 252102
+    },
+    {
+      "tep": "SFX-204-02.wav",
+      "thoi_luong_giay": 1.75,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -14.574,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 650.45,
+      "chenh_bien_do_phan_vi_db": 105.45,
+      "sha256": "9e4e5bcd068dc597567761d3b3c35d1b5ff263c4d92642c7e6b6fe9923cedfa0",
+      "bytes": 252102
+    },
+    {
+      "tep": "SFX-204-03.wav",
+      "thoi_luong_giay": 1.75,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -14.362,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 678.38,
+      "chenh_bien_do_phan_vi_db": 95.93,
+      "sha256": "8aecf3dfd82c26b464e7e7a43f106016f9aa46bb4d57ab480a31a141fb0c83ec",
+      "bytes": 252102
+    },
+    {
+      "tep": "SFX-204-04.wav",
+      "thoi_luong_giay": 1.75,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -14.523,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 707.04,
+      "chenh_bien_do_phan_vi_db": 100.12,
+      "sha256": "2ac03e2908ed553af7d90893d41083241ba497aa8f03d5d1284c4d968dff4548",
+      "bytes": 252102
+    }
+  ],
+  "seed": 9645
+}

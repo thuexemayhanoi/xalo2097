@@ -244,3 +244,6 @@
 
 - Đợt 4/7 · V1 · lô 70: SFX-021, SFX-025, SFX-027, SFX-040, SFX-041, SFX-054, SFX-076, SFX-083, SFX-084, SFX-085 đã QA 40; 451/698 Đạt, 11 lỗi, 247 chưa Đạt.
 - Kế tiếp: SFX-086, 087, 102, 153, 159, 203, 204, 209, 210 đợt 4. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 71: SFX-086, SFX-087, SFX-102, SFX-153, SFX-159, SFX-203, SFX-204, SFX-209, SFX-210 đã QA 40; 460/698 Đạt, 11 lỗi, 238 chưa Đạt.
+- Kế tiếp: NHAC-018, 019, 021, 022, 023, 024, 025, 030, 031, 041 đợt 4, sáng tác gốc. Chưa viết kịch bản khi chưa đủ 698.

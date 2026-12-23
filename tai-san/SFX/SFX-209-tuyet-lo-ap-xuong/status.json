@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-209",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Tiếng tuyết lở hư cấu dâng dần, đỉnh rồi lắng trong 10,7 giây. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-209-01.wav",
+      "thoi_luong_giay": 10.699979,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -18.508,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 816.69,
+      "chenh_bien_do_phan_vi_db": 21.88,
+      "sha256": "83b895c8dedd9c5ba227b06ce9337953261a1d395cbc9a9d981512f1c62b8304",
+      "bytes": 1540900
+    },
+    {
+      "tep": "SFX-209-02.wav",
+      "thoi_luong_giay": 10.699979,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.79,
+      "chenh_moi_noi": null,
+      "trong_tam_pho_hz": 788.96,
+      "chenh_bien_do_phan_vi_db": 21.93,
+      "sha256": "b7814b914f8d827743f65ec5c740ae13bf6453f4c4f7d36c562a63239bc896fb",
+      "bytes": 1540900
+    }
+  ],
+  "seed": 9830
+}
