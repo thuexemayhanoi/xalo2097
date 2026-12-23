@@ -163,7 +163,8 @@ def m003(D):
     FN = {}
     def noi(n, K, them=None):
         """K = mốc giữa đường; hai đầu lấy đúng dáng robot và đúng dạng xe."""
-        W = W51[n]; e = [math.degrees(q) for q in W.to_euler()]; cuoi = [(1, pg(n), (0, 0, 0), 1)] if n in P1 else []; f = duong([(0, tuple(W.translation), tuple(e), 1)] + K + cuoi); I = W.inverted(); c_ = E[n]; assert not c_.parent or all(abs(a - b) < 1e-4 for x, y in zip(c_.parent.matrix_world @ c_.matrix_parent_inverse, Matrix()) for a, b in zip(x, y)); g_ = (lambda t: them(t) @ f(s_(t)) @ I) if them else (lambda t: f(s_(t)) @ I); D.tu_do(E[n], g_); FN[n] = g_
+        ha = lambda u, p: (p[0], p[1], p[2] - dz * min(1, max(0, (u - .32) / .40)))   # dạng xe hạ đúng độ cao MAY-001, lốp chạm sàn
+        K = [(u, ha(u, p), r, *c) for u, p, r, *c in K]; W = W51[n]; e = [math.degrees(q) for q in W.to_euler()]; cuoi = [(1, ha(1, pg(n)), (0, 0, 0), 1)] if n in P1 else []; f = duong([(0, tuple(W.translation), tuple(e), 1)] + K + cuoi); I = W.inverted(); c_ = E[n]; assert not c_.parent or all(abs(a - b) < 1e-4 for x, y in zip(c_.parent.matrix_world @ c_.matrix_parent_inverse, Matrix()) for a, b in zip(x, y)); g_ = (lambda t: them(t) @ f(s_(t)) @ I) if them else (lambda t: f(s_(t)) @ I); D.tu_do(E[n], g_); FN[n] = g_
     noi('khop_nguc', [(.14, (0, -.72, 6.45), (-2, 0, 0), 1), (.32, (0, -1.15, 5.95), (5, 0, 0), 1), (.52, (0, -1.72, 4.25), (3, 0, 0), 1), (.72, (0, -1.85, 2.72), (0, 0, 0), 1), (.88, (0, -1.85, 2.14), (0, 0, 0), 1)])
     noi('khop_lung', [(.14, (0, 1.20, 6.22), (90, 0, 0), 1), (.32, (0, 1.85, 6.00), (78, 0, 0), 1), (.52, (0, 2.05, 4.50), (42, 0, 0), 1), (.72, (0, 1.56, 2.72), (6, 0, 0), 1), (.88, (0, 1.45, 2.11), (0, 0, 0), 1)])
     noi('khop_khung_sau', [(.14, (0, 1.02, 4.52), (84, 0, 0), 1), (.32, (0, 1.18, 4.10), (72, 0, 0), 1), (.52, (0, .80, 2.95), (36, 0, 0), 1), (.72, (0, .16, 1.67), (4, 0, 0), 1), (.88, (0, .11, 1.09), (0, 0, 0), 1)])
@@ -191,6 +192,7 @@ def m003(D):
         def g(t): p, q = FN[n1](t) @ a, FN[n2](t) @ b; d = q - p; return Matrix.LocRotScale(p, d.to_track_quat('Z', 'Y'), Vector((1, 1, max(.05, d.length / l0)))) @ W0I
         D.tu_do(e, g); D.gan(o, e)
     for h, si in (('L', 1), ('R', -1)): don('goi_' + h, 'mo_rong_chan_' + h, (si * 1.02, .06, 2.98), 'khop_goi_' + h, (si * .91, -.20, 2.64)); don('vai_' + h, 'khop_khung_sau', (si * .62, 1.02, 5.95), 'khop_vai_' + h, (si * 2.30, .34, 6.58))
+    for h, si in (('L', 1), ('R', -1)): don('cabin_' + h, 'khop_lung', TJ['khop_lung'] @ Vector((si * .46, .30, 1.13 + dz)), 'khop_nguc', TJ['khop_nguc'] @ Vector((si * .46, -1.10, 1.12 + dz)), .062)   # tay đòn giữ cabin với lưng suốt lúc biến hình
     n_ = lambda *a: [q for q in (D.o(x) for x in a) if q]; ten_ = lambda g, h: [o for o in D.nhom(g) if (D.bb(o)[0].x > 0) == (h == 'L')]
     for h, si in (('L', 1), ('R', -1)):   # chuỗi khớp tay chân để diễn
         k = h == 'L'; Ch, Ta = E['mo_rong_chan_' + h], E['mo_rong_tay_' + h]
@@ -199,7 +201,7 @@ def m003(D):
         va_ = D.xoay('vai_vung_' + h, (si * 2.05, 0, 6.62), 'X', ten_('tay_tren', h) + ten_('cui_cho_tach', h), (lambda t: 18 * the(t)) if k else (lambda t: -38 * the(t)), Ta); ck = D.xoay('khuyu_' + h, (si * 2.40, 0, 5.29), 'X', ten_('tay_duoi', h), (lambda t: -24 * the(t)) if k else (lambda t: -78 * the(t)), va_); ct = D.xoay('co_tay_' + h, (si * 2.62, -.17, 3.98), 'Z', ten_('ban_tay', h), (lambda t: 0) if k else (lambda t: 55 * the(t)), ck)
         nam = lambda t, m: m * the(t, .82, .92, .96); kg = D.xoay('ngon_' + h, (si * 2.65, -.17, 3.665), 'X', ten_('ngon_tach_tao_hinh', h), lambda t: -nam(t, 62), ct); D.xoay('dot_ngon_' + h, (si * 2.65, -.17, 3.385), 'X', [TH['dot_ngon_' + h]], lambda t: -nam(t, 84), kg); D.xoay('ngon_cai_' + h, (si * 2.36, -.26, 3.84), 'X', [TH['ngon_cai_' + h]], lambda t: -nam(t, 34), ct)
     D.xoay('co_quay', (0, -.08, 8.0), 'Z', n_('mu_dau', 'mat_ngan', 'kinh_hien_thi') + D.nhom('op_mang') + [TH['vien_mat']], lambda t: -28 * the(t, .81, .88, .93), E['mo_rong_dau'])
-    return dict(goc=((-33, 6), (35, 6), (150, 10), (-90, 4)), can=((0, -.6, 6.9), .40, -20, 2), khung=84, thu=True, nguon='Cabin, thùng, gầm, bánh: lưới MAY-001 V2 của dự án; thân, đầu, tay, chân dựng mới bằng mã', note='Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.')
+    return dict(goc=((-33, 6), (35, 6), (150, 10), (-90, 4)), can=((0, -.6, 6.9), .40, -20, 2), khung=84, thu=True, moc=(('DANG_ROBOT', 0), ('DANG_XE', .355), ('VE_ROBOT', .47)), nguon='Cabin, thùng, gầm, bánh: lưới MAY-001 V2 của dự án; thân, đầu, tay, chân dựng mới bằng mã', note='Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.')
 
 def cabin_goc(D, dich, ten='cab', vai=lambda c: c.y < -.68 and c.z > 1.01):
     """Nướng cụm cabin 1998 của MAY-001 V2 (cửa kính đã cắt, đèn, lưới, giá nóc) và đặt vào khung bao dich = (lo, hi) của cabin V1."""

@@ -1,5 +1,5 @@
 """MAY-002 và các dạng Trâu Sắt dựng trên thân gốc đã duyệt: chép nguyên lưới, vật liệu V2 của MAY-001 sang đúng object cùng tên."""
-import math, random, bpy
+import math, random, bpy, van_bam
 from pathlib import Path
 from mathutils.bvhtree import BVHTree
 from nen import Luoi, R, Vector, Matrix, ROOT
@@ -21,6 +21,7 @@ def goc_trau_sat(D, bo_qua=(), khop=True, dz=0.0, dat=None, moi=None):
         if not v: con.append(o.name[8:]); continue
         nuong = q.type == 'MESH' and len(q.modifiers) > 0   # lấy hình đã tính xong của MAY-001: giảm lưới chạy lại trên xe khác sẽ méo mâm, chóa đèn
         d = bpy.data.meshes.new_from_object(q.evaluated_get(dg_g), depsgraph=dg_g) if nuong else q.data; M = o.matrix_world.inverted() @ TD(o) @ Matrix.Translation((0, 0, dz)) @ q.matrix_world
+        if q.type == 'MESH': [d.materials.__setitem__(i, van_bam.tra_ve(x)) for i, x in enumerate(d.materials)]; van_bam.ghi(d, q.matrix_world)   # vân gỉ theo chỗ của mảnh trên xe gốc, mọi dạng Trâu Sắt giống nhau
         if any(abs(M[i][j] - (i == j)) > 1e-5 for i in range(4) for j in range(4)): d = d.copy(); d.transform(M)
         o.data = d; d.name = o.name; [o.modifiers.remove(m) for m in list(o.modifiers)]; o.hide_render = q.hide_render
         for m in (() if nuong else q.modifiers):

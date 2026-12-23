@@ -1,18 +1,18 @@
 {
   "ma": "NGUOI-022",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 66,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
-    62278,
-    62368,
-    64876
+    76484,
+    75076,
+    77236
   ],
   "chieu_cao_m": [
-    1.626,
-    1.661,
-    1.569
+    1.601,
+    1.645,
+    1.554
   ],
   "xuong": 163,
   "co_mat": 34,
@@ -20,13 +20,13 @@
   "khau_hinh": 16,
   "trang_phuc": 3,
   "soi_toc": [
-    14907,
+    12961,
     14150,
     14145
   ],
-  "truot_ban_chan_mm": 0.0,
-  "sai_khoa_co_chan_mm": 0.05,
-  "blend_mb": 20.4,
+  "truot_ban_chan_mm": 2.61,
+  "sai_khoa_co_chan_mm": 0.04,
+  "blend_mb": 21.9,
   "tep": [
     "NGUOI-022.blend",
     "ban-nhe-dam-dong.png",
@@ -46,51 +46,20 @@
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1199,
-  "tong_giay": 1608,
-  "ram_dinh_mib": 2143.1,
+  "giay_render": 1189,
+  "tong_giay": 1712,
+  "ram_dinh_mib": 2285.3,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-022",
   "ban_nhe_tam_giac": [
-    12000,
-    12000,
-    11999
+    12760,
+    12760,
+    12757
   ],
   "loi_con_lai": [
-    "LỖI CHÍNH: đùi xuyên hẳn qua tạp dề người 2 khi đi (clip khoảng khung 12 đến 50, ảnh ban-nhe-dam-dong) và khi ngồi cả hai đùi lòi ra. Hồ sơ chỉ ghi chưa mô phỏng vải, chưa nêu lỗi này. Gán trọng số tạp dề theo hai đùi hoặc thêm khóa hình đi và ngồi.",
-    "LỖI CHÍNH: cả 3 người lơ lửng khoảng 28 mm và nhón gót thêm 20 mm. Hạ rig về sàn và chỉnh cổ chân cho đế giày nằm phẳng.",
-    "LỖI CHÍNH: quát và hoảng hốt của người 1 và người 2 có vệt đỏ sẫm toác ở hai khóe miệng, trông như máu, trái luật không máu me. Giảm mouth-depression-retraction và mouth-retraction khi mouth-open lớn, hoặc sửa lưới khóe miệng.",
-    "Khăn len người 3 trùm và cắt qua cằm; khi quát, ngạc nhiên, hoảng hốt thì khăn nằm ngang miệng. Hạ khăn 3 đến 4 cm và nới vòng.",
-    "Dây tạp dề người 2 đứt khúc, rách răng cưa ở vai phải và vai trái (can-mat). Đẩy dây ra ngoài mặt áo.",
-    "Tóc bob người 1 như mũ bảo hiểm, mép tóc bên trái mặt răng cưa trên da. Tóc người 2 và 3 bó sát như mũ trùm.",
-    "Bản nhẹ người 2: tay áo thun rách răng cưa ở cả hai bên.",
-    "Áo khoác, áo len, quần trơn, ít nếp. Cười lớn và quát chỉ thấy răng dưới."
+    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
   ],
   "anh_ban_nhap_cu": [
     "goc-ben.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 11,
-    "vat_lieu_chi_tiet": 11,
-    "phong_cach": 10,
-    "ky_thuat": 9,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở cỡ gốc: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong. Tách 16 khung clip biểu cảm, 20 khung clip đi và ngồi.",
-    "Mở .blend: hệ mét, 3 bộ xương 163 xương, cao theo hồ sơ 1,626 / 1,661 / 1,569 m; bản nhẹ có thật, khoảng 12.000 tam giác mỗi người. Không thiếu ảnh ngoài, không nút lỗi.",
-    "Đo đế giày so với sàn z = 0: mũi giày cao khoảng 28 mm, gót cao khoảng 48 mm. Cả 3 người vừa lơ lửng vừa nhón gót khi đứng, đi và ngồi.",
-    "Nguồn phần lơ lửng: cong-cu/v2/nguoi/nen_ng.py dòng 43 cộng thêm 0,025 m vào rig.location.z.",
-    "Đo tạp dề xuyên quần (người 2): khi đi 521 đến 691 đỉnh, sâu 29 đến 39 mm; khi ngồi 1.608 đỉnh, sâu 79 mm.",
-    "Đo dây tạp dề: 56/244 và 60/244 đỉnh chìm dưới áo. Khăn len người 3: 1.504/20.324 đỉnh nằm trong cổ và cằm.",
-    "15 biểu cảm đủ, phân biệt được, trừ miệng người 3 bị khăn che. Khẩu hình chỉ có ảnh của người 1. Đi không thấy trượt chân.",
-    "Thu 160 px và đen trắng: vẫn thấy 3 người khác tóc, khác áo. Phiếu 2.3: câu 1, 2, 3 đạt; câu 4 không đạt; câu 5 đạt một phần.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa dựng cạnh Trâu Sắt trong cùng khung (chỉ đặt hai ảnh 160 px cạnh nhau); chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "17",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

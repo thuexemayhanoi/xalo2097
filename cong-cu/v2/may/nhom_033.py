@@ -4,15 +4,16 @@ from mathutils import noise
 from lo_101 import deu
 
 def bo_gia(D, mau, seed, gi=.52):
-    B = bo_dua(D, mau, seed=seed, ban=.72, gi=gi, xuoc=.62); B['reu'] = D.paint((.050, .080, .020), (.115, .150, .045), rough=.97, ban=.35, xuoc=0, gi=0, tl=2.2, seed=seed + 5, ten='reu', coat=0); B['reu2'] = D.paint((.095, .115, .030), (.17, .18, .07), rough=.97, ban=.3, xuoc=0, gi=0, tl=2.6, seed=seed + 6, ten='reu_vang', coat=0); B['co'] = D.paint((.10, .155, .035), (.24, .25, .085), rough=.85, ban=.2, xuoc=0, gi=0, tl=3, seed=seed + 7, ten='co_dai', coat=0); B['gi'] = D.paint((.155, .060, .026), (.27, .125, .055), rough=.92, ban=.5, xuoc=.15, gi=.8, seed=seed + 8, ten='thep_gi', coat=0); return B
+    B = bo_dua(D, mau, seed=seed, ban=.72, gi=gi, xuoc=.62); B['reu'] = D.paint((.050, .080, .020), (.115, .150, .045), rough=.97, ban=.35, xuoc=0, gi=0, tl=2.2, seed=seed + 5, ten='reu', coat=0); B['reu2'] = D.paint((.095, .115, .030), (.17, .18, .07), rough=.97, ban=.3, xuoc=0, gi=0, tl=2.6, seed=seed + 6, ten='reu_vang', coat=0); B['co'] = D.paint((.10, .155, .035), (.24, .25, .085), rough=.85, ban=.2, xuoc=0, gi=0, tl=3, seed=seed + 7, ten='co_dai', coat=0); B['gi'] = D.paint((.155, .060, .026), (.27, .125, .055), lot=(.115, .050, .024), rough=.92, ban=.5, xuoc=.10, gi=.34, seed=seed + 8, ten='thep_gi', coat=0, tl=1.6); return B
 def dam(L, f, nx, ny, day=.012, k=0, seed=0., mep=.9):
     """Mảng rêu bám mặt cong: f(u, v) → (điểm, pháp tuyến); mép lởm chởm, mặt sần từng cụm."""
     V = []
     for j in range(ny + 1):
         for i in range(nx + 1):
             u, v = i / nx, j / ny; p0, _ = f(u, v); w = noise.noise(p0 * 4.3 + Vector((seed, 0, 5))) * .22 * mep; uu, vv = .5 + (u - .5) * (1 - abs(w) * 1.6 + w), .5 + (v - .5) * (1 - abs(w) * 1.6 - w * .6); p, n = f(uu, vv); g = (max(0, 1 - abs(2 * u - 1) ** 4) * max(0, 1 - abs(2 * v - 1) ** 4)) ** .4; q = .62 + .9 * noise.noise(p * 17 + Vector((seed, 2, 1))) + .5 * noise.noise(p * 41); V.append(p + n * (-.004 + day * g * max(.15, q)))
-    n = nx + 1; return L.raw(V, [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i) for j in range(ny) for i in range(nx)], k)
-def reu_ngang(L, c, w, d, k=0, day=.018, seed=0., nx=None): c = Vector(c); return dam(L, lambda u, v: (c + Vector(((u - .5) * w, (v - .5) * d, 0)), Vector((0, 0, 1))), nx or max(5, int(w / .035)), max(5, int(d / .035)), day, k, seed)
+    n = nx + 1; mo = lambda i, j: (lambda u, v, p: 1.15 - max(abs(2 * u - 1), abs(2 * v - 1)) ** 2.2 + .95 * noise.noise(p * 6.5 + Vector((seed, 7, 3))) + .45 * noise.noise(p * 19 + Vector((1, seed, 4))))((i + .5) / nx, (j + .5) / ny, V[j * n + i])   # mép xơ, có lỗ hở, không thành miếng cắt vuông
+    F = [(j * n + i, j * n + i + 1, (j + 1) * n + i + 1, (j + 1) * n + i) for j in range(ny) for i in range(nx) if mo(i, j) > .36]; d = sorted({i for f in F for i in f}); m = {i: c for c, i in enumerate(d)}; return L.raw([V[i] for i in d], [tuple(m[i] for i in f) for f in F], k)
+def reu_ngang(L, c, w, d, k=0, day=.018, seed=0., nx=None): c = Vector(c); return dam(L, lambda u, v: (c + Vector(((u - .5) * w, (v - .5) * d, 0)), Vector((0, 0, 1))), nx or max(6, int(w / .026)), max(6, int(d / .026)), day, k, seed)
 def co_dai(L, P, n=16, h=.14, k=0, seed=0, loe=.5):
     """Bụi cỏ: lá cong nhọn mọc từ các điểm P."""
     rnd = random.Random(seed)

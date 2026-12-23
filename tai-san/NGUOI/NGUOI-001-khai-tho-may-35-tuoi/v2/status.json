@@ -38,5 +38,13 @@
   "tong_giay": 1354,
   "ram_dinh_mib": 2077.1,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-001",
-  "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig."
+  "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig.",
+  "loi_con_lai": [
+    "Chưa có nếp nhăn động trên trán khi biểu cảm mạnh",
+    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
+  ],
+  "anh_ban_nhap_cu": [
+    "goc-ben.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

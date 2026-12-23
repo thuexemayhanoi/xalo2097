@@ -69,17 +69,20 @@ class May(DaoCu):
         for e, tr, fn in s.khop:
             if not e.parent or tr == 'M': continue
             tt = isinstance(tr, tuple); x = tr[0].lower(); q = [fn(i / (N * 4)) for i in range(N * 4 + 1)]; a, b = min(q), max(q)
-            if not tt and b - a >= 180: continue
+            if not tt:
+                e.lock_rotation = tuple(j != 'XYZ'.index(tr[0]) for j in range(3))   # bánh và khớp chỉ quay quanh trục của nó
+                if b - a >= 180 or (x == 'y' and max(abs(a), abs(b)) > 89): e['gioi_han_do'] = (round(a, 1), round(b, 1)); continue
             c = e.constraints.new('LIMIT_LOCATION' if tt else 'LIMIT_ROTATION'); c.name = 'gioi_han_khop'; c.owner_space = 'LOCAL'; k = s._goc(e)['XYZ'.index(tr[0])] if tt else 0; f = (lambda v: k + v) if tt else R
             if tt: setattr(c, f'use_min_{x}', True); setattr(c, f'use_max_{x}', True)
             else: setattr(c, f'use_limit_{x}', True)
             setattr(c, f'min_{x}', f(a)); setattr(c, f'max_{x}', f(b))
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12, moc=None):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc; s.ve_goc(); s.gioi_han(); bpy.context.view_layer.update()
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
         if fast == 'kiem':
             print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True); return
+        import van_bam; van_bam.bam(s.v1 + s.new)
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
         san = bpy.data.objects.new(f'{s.ma}_v2_san_xoay', None); B.col.objects.link(san); san.location = (c.x, c.y, 0); az0 = goc[0][0]
@@ -102,14 +105,15 @@ class May(DaoCu):
         if canh_nen: canh_nen(s, B, san)
         if truoc is None: truoc = lambda n, q: None
         if N: s.khoa(N)
+        sc.timeline_markers.clear(); [sc.timeline_markers.new(n, frame=max(1, round(1 + f * (N - 1)))) for n, f in (moc or ())]
         sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .09; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.glossy_bounces = 3; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 5; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'
         try: sc.view_settings.look = 'AgX - Medium High Contrast'
         except TypeError: pass
         sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; tm = {}
         if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
-            for q, n, az in ((C[0],) if os.environ.get("XEM_1") else C if canh_nen else (C[0], C[2])): truoc(n, q); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
-            if not os.environ.get("XEM_1") and any(x == 'M' or abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
-                truoc('preview.png', C[0][0]); s.khoa(3); sc.frame_set(2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
+            for q, n, az in ((C[-1],) if os.environ.get('XEM_CAN') else (C[0],) if os.environ.get("XEM_1") else C if canh_nen else (C[0], C[2])): truoc(n, q); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
+            if not os.environ.get("XEM_1") and not os.environ.get('XEM_CAN') and any(x == 'M' or abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
+                truoc('preview.png', C[0][0]); t_ = float(os.environ.get('XEM_T', '.5')); s.khoa(41 if t_ != .5 else 3); sc.frame_set(round(1 + 40 * t_) if t_ != .5 else 2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
             if fast and n in ('goc-02.png', 'goc-04.png'): continue
@@ -129,6 +133,7 @@ class May(DaoCu):
             for i, f in enumerate((1, N // 3, 2 * N // 3, N)): shutil.copy(tmp / f'{f:04d}.png', out / f'khop-{i + 1}.png') if thu else None
             shutil.rmtree(tmp); sc.frame_set(1)
         san.rotation_euler.z = 0; sc.camera = C[0][0]; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; ten_vl = sorted({m.name for m in s.mats.values() if m.users}); bpy.ops.outliner.orphans_purge(do_recursive=True)
+        bpy.context.preferences.filepaths.save_version = 0
         if not fast: bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True)
         ds = lambda a, b: [round(x, 3) for x in (b - a)]
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=TRAN, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), khop=[e.name for e, _, _ in s.khop], tep=['preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png', 'can-canh.png'] + ([clip] if clip else []) + [f'{s.ma}.blend'], vat_lieu=ten_vl, nguon=nguon or 'Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise', seed=int(s.ma[-3:]), giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), lenh=f'blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- {s.ma}')
