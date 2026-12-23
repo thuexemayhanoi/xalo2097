@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-093",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 19998,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -43,12 +43,36 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Lỗ kính cửa trước ở goc-2 vẫn có hình như con cá. Cần sửa đường vỡ thành nhiều mảnh nhọn tỏa ra từ một điểm.",
+    "Đèn vo_den_vo_trai chìm nửa ngoài vào thân (từ x khoảng 0,68), nên nhìn ngắn hơn đèn kia.",
+    "Cản trước (can_xe_cong) cách thân gần nhất 9,6 mm, không có tai bắt. Ba ảnh mẫu không lộ.",
+    "Chỉ còn 2 tam giác trước giới hạn 20.000: muốn thêm chi tiết phải bớt chỗ khác.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.8,
     "da_khep": 32,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 19.998 tam giác, 2,219×4,660×1,461 m; hệ mét, đáy z = -0,8 mm, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đèn trước nhô như hộp dán: đã hết. vo_den_vo_trai nay nhô nhiều nhất 32 mm ở mép trong (trước là 79 đến 92 mm), vo_den_thieu 17 mm (trước là 20 đến 58 mm), không còn thò qua góc thân xe.",
+    "Lỗi cũ khe dưới nắp máy đen kịt: đã thấy khối máy xám ở preview và can-canh.",
+    "Thu còn 160 px và đổi đen trắng: ra ô tô hỏng ngay, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "36"
 }

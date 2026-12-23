@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-062",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
-  "tam_giac": 26672,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 19840,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.2744,
@@ -12,8 +12,8 @@
   ],
   "kich_thuoc_v2_m": [
     1.2624,
-    0.4643,
-    0.0932
+    0.4754,
+    0.0936
   ],
   "object_v1_giu_ten": 41,
   "object_v1_chua_thay_luoi": [],
@@ -29,44 +29,43 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 12.44,
-    "goc-2.png": 4.03,
-    "can-canh.png": 18.66
+    "preview.png": 10.96,
+    "goc-2.png": 3.05,
+    "can-canh.png": 12.66
   },
-  "ram_dinh_mib": 773.0,
+  "ram_dinh_mib": 745.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Phải sửa: mieng_va (x 0,44–0,525; y -0,05–0,03; z 0,087–0,090) bị lớp chăn trên cùng lop_chan_gap.005 đâm xuyên, trông như mảng trắng bị gặm. Thấy ở preview và goc-2. Cách sửa: chiếu từng đỉnh miếng vá xuống mặt chăn rồi nâng 1–1,5 mm.",
-    "Phải sửa: góc và mép các lớp chăn nhọn, mỏng, hở khe đen giữa các lớp, giống da hoặc bìa hơn là chăn. Cần bo tròn mép, tăng độ dày và cho các lớp võng đè lên nhau.",
-    "Tua chăn mọc ra từ mép gấp phía trước. Tua phải nằm ở mép cắt của chăn.",
-    "26.672 tam giác, vượt mức 20.000. Giảm ở tua (12 cụm × 500) và nep_gap_0/1 (1.920 mỗi cái)."
+    "Khe đen mảnh dọc mép sau lớp trên của cả hai chăn (nep_gap_0 và nep_gap_1 nhô khỏi lớp chăn). Thấy ở can-canh.",
+    "Góc trước bên phải có 2 đến 3 mỏm nhọn hở của nep_gap: x -0,149 (chăn mới) và 0,621 (chăn cũ), y -0,2.",
+    "Góc sau bên trái có hốc tối.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn; hồ sơ (loi_con_lai) đang để trống, chưa ghi điều này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 8,
+    "da_khep": 1,
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh.",
-    "Mở .blend: 26.672 tam giác (vượt mức 20.000, hồ sơ có ghi), 1,269×0,464×0,093 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Lỗi cũ (lô 23, 79 điểm) đã hết: mũi chỉ nay cách mặt chăn tối đa 3,7 mm, trung bình 1,2 mm; trước là 12–23 mm. Có thêm nếp gấp ở mép trước.",
-    "Lỗi mới: đo miếng vá mieng_va, 29/81 đỉnh nằm dưới mặt lớp chăn lop_chan_gap.005, chăn nhô lên tới 3,1 mm; bắn tia chỉ thấy 65% miếng vá.",
-    "Kết xuất thử 1 khung 480×270, 8 mẫu, góc riêng của người kiểm.",
-    "Thu còn 160 px: đọc ra xấp vải gấp hoặc sổ bìa vải, chưa ra ngay chăn.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 19.840 tam giác, 1,269×0,475×0,094 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ miếng vá chìm trong chăn: đã hết. 288/288 mặt nhìn thấy từ trên, 0/338 đỉnh nằm dưới mặt chăn, miếng vá cao hơn mặt chăn 0,1 đến 3,0 mm.",
+    "Lỗi cũ vượt giới hạn lưới: đã hết. Mép chăn đã bo, có nếp gấp, tua buộc vào mép lớp trên.",
+    "Thu còn 160 px và đổi đen trắng: đọc ra chăn gấp có tua, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "33"
+  "lan_kiem": 3,
+  "lo_v2": "36"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-070",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 12100,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,7 +42,11 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Dòng NÒNG BỊT KÍN nhỏ, khó đọc ở preview.",
+    "Vân cao su tay cầm thô so với cỡ súng.",
+    "Nắp bịt đầu nòng to, nhìn hơi giống đầu máy khoan.",
+    "Biển nhãn đè lên các gân thông gió bên thân.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -50,5 +54,25 @@
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Đạo cụ nòng bịt kín, không có cơ cấu bắn"
+  "ghi_chu": "Đạo cụ nòng bịt kín, không có cơ cấu bắn",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 12.100 tam giác, 0,806×0,151×0,279 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ vành che cò cụt: đã hết. Đầu vành cắm vào thân khoảng 10 mm ở cả hai khẩu (38 cặp mặt giao tại x -0,208 đến -0,198 và 0,332 đến 0,342; z 0,176 đến 0,186), ảnh phóng to thấy liền.",
+    "Thu còn 160 px và đổi đen trắng: ra súng pháo hiệu, tách khỏi nền.",
+    "Là vỏ đạo cụ, nòng bịt kín, không trừ điểm vì thiếu cơ cấu.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "36"
 }

@@ -1,9 +1,9 @@
 {
   "ma": "MAY-004",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac": 145912,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 142320,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.966,
@@ -12,14 +12,11 @@
   ],
   "kich_thuoc_v2_m": [
     2.966,
-    6.839,
-    3.074
+    6.836,
+    3.058
   ],
   "object_v1_giu_ten": 591,
   "object_v1_chua_thay_luoi": [
-    "MAY-004_vanh",
-    "MAY-004_vanh.001",
-    "MAY-004_vanh.002",
     "MAY-004_tube",
     "MAY-004_tube.001",
     "MAY-004_tube.002",
@@ -38,7 +35,7 @@
     "MAY-004_tube.014",
     "MAY-004_tube.015"
   ],
-  "object_them": 52,
+  "object_them": 53,
   "khop": [
     "MAY-004_khop_banh_P1",
     "MAY-004_khop_banh_P2",
@@ -68,44 +65,13 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 4,
   "giay_render": {
-    "preview.png": 43.83,
-    "goc-02.png": 41.01,
-    "goc-03.png": 13.52,
-    "goc-04.png": 13.29,
-    "can-canh.png": 21.65,
-    "turn.mp4": 82.1
+    "preview.png": 20.47,
+    "goc-02.png": 15.17,
+    "goc-03.png": 13.79,
+    "goc-04.png": 14.89,
+    "can-canh.png": 17.18,
+    "turn.mp4": 72.4
   },
-  "ram_dinh_mib": 1043.6,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-004",
-  "loi_con_lai": [
-    "Lỗi chính, mâm bánh bên -X (trước và sau): MAY-004_vanh, MAY-004_vanh.001, MAY-004_vanh.002 bị giảm lưới hai lần (hai DECIMATE 0,36 và 0,60), còn 64 mặt, đường kính 0,47-0,51 m; bản MAY-001 V2 là 97 mặt, 0,621 m. Mâm thành miếng lục giác răng cưa lơ lửng giữa lốp, bu lông treo giữa không khí, nhìn xuyên qua bánh. Thấy ngay ở preview, goc-04, can-canh. Sửa: lấy lưới vành của MAY-001 V2 hoặc bỏ DECIMATE thứ hai.",
-    "Cặp đèn không còn nguyên: chóa MAY-004_chao_den và .001 bị giảm lưới méo, cao 0,267-0,269 m thay vì 0,236 m. Từ góc 33 độ bên -X, chóa che 12-16% mặt đèn, bản gốc chỉ 4%, nên đèn trông sứt thành tam giác ở preview và can-canh. Sửa: dùng lại lưới chóa của MAY-001 V2.",
-    "Xích không ôm bánh: MAY-004_vong_xich và .001 đến .007 đứng rời hông lốp 6-9 cm, vòng to bằng mép lốp nên trông như lồng chụp ngoài (preview, goc-02, goc-03). Cần thu bán kính vòng còn khoảng 0,38 m và ép sát hông lốp.",
-    "Băng bám chủ yếu ở ván gỗ, yêu cầu là cạnh thép. Tuyết trong thùng là một tấm trắng trơn, mép cắt thẳng (goc-03).",
-    "Ống nhiệt chỉ chạy hai bên, chưa vòng qua đầu và đuôi thùng.",
-    "status.json ghi thừa 8.678 tam giác so với file .blend giao (cả ba mã 004, 005, 006 lệch đúng bằng nhau). Cần đo lại sau khi sửa vành.",
-    "Khớp bánh chưa có ràng buộc trục. Vật liệu thủ tục chưa nướng ra ảnh, đúng như hồ sơ đã ghi."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem preview, goc-02, goc-03, goc-04, can-canh và 8 khung tách từ turn.mp4.",
-    "Mở .blend: 137.234 tam giác (ngưỡng 150.000), 2,96 × 6,84 × 3,07 m, đáy z = -0,004, hệ mét. Object V1 còn đủ tên, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Mọi khớp gắn vào MAY-004_asset_root.",
-    "So lưới với MAY-001 V2: cabin và màu đèn giữ đúng; vành bên -X và chóa đèn bị hỏng (xem lỗi).",
-    "Đủ yêu cầu: xích có mắt thật, ống nhiệt bọc vải hai bên thùng, hai lò sưởi có lưới đỏ và ống khói, tuyết trên nóc và cản, nhũ băng.",
-    "Đo xích: vòng ngoài cách lốp trung bình 9,4 cm (6,9-11,9), vòng trong 6,2 cm (3,4-8,8).",
-    "Thu 160 px, đen trắng: nhận ra ngay, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung một khung với Trâu Sắt gốc, chưa ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "35",
-  "cap_nhat": "2026-12-23"
+  "ram_dinh_mib": 1033.7,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-004"
 }

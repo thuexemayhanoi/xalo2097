@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-001",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "so_ban": 1,
   "tam_giac_luoi_goc": 82542,
   "chieu_cao_m": 1.818,
@@ -34,52 +34,9 @@
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1332,
-  "tong_giay": 1715,
-  "ram_dinh_mib": 2047.9,
+  "giay_render": 983,
+  "tong_giay": 1354,
+  "ram_dinh_mib": 2077.1,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-001",
-  "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig.",
-  "loi_con_lai": [
-    "LỖI CHÍNH (mới thấy): khuỷu và cẳng tay chìm vào thân áo khi ngồi xuống, có ở cả 4 bộ, khung .blend 349 đến 364 (giây 3,0 đến 3,6 của di-ngoi.mp4). Bộ 1: cẳng tay phải chìm tới 83 mm ở khung 355, trái 75 mm ở 358, trong clip thấy mảng áo trắng che khuỷu phải; ngồi yên vẫn còn chìm khoảng 50 mm. Cần đưa khuỷu ra ngoài và ra sau thân khoảng 8 đến 12 cm lúc cúi, giữ bàn tay như hiện nay.",
-    "LỖI CHÍNH bộ 2 (áo khoác): tay áo phải đứt đôi ở khung 352 đến 361, tay áo trái đứt từ khung 361 và vẫn đứt khi đã ngồi yên (391). Áo khoác dày hơn nên khuỷu phải mở rộng hơn bộ 1.",
-    "Bộ 3: khuỷu phải chìm hẳn vào áo ở khung 352 đến 358, ngồi yên thì hết trên ảnh.",
-    "Bộ 4: túi đồ nghề hông phải chìm vào đùi từ khung 349 đến hết, chỉ ló cán dụng cụ; túi bên trái chìm một phần. Cần cho túi xoay theo đùi hoặc dời ra ngoài hông khi ngồi.",
-    "Bộ 4: đầu búa ở hông trái vẫn đè lên cẳng tay trái trong ảnh trang-phuc (lỗi cũ, CÒN). Đo lúc đi: dây đồ nghề cắt vào cẳng tay ở 6 trên 9 khung.",
-    "Clip di-ngoi vẫn lặp mỗi hình hai lần, thực chỉ khoảng 12 hình/giây, xem bị giật (lỗi cũ, CÒN).",
-    "Tóc: đường trán vẫn thẳng và dày, nhìn xa như mũ (CÒN). Đốm trắng nhấp nháy ở đỉnh đầu đã ĐỠ, chỉ còn mảng sáng mờ ở khung clip 94 đến 95.",
-    "Vai áo thun bộ 1 và bộ 4 vẫn phồng tròn, ít nếp (CÒN). Áo đã có thêm vết bẩn.",
-    "Bàn tay ở tư thế ngồi yên hơi lơ lửng, cách quần 10 đến 13 mm, ngón tay trái co.",
-    "Răng ở khẩu hình O, OO và CHX còn dài và xám (CÒN), chỉ thấy khi cận miệng.",
-    "Hồ sơ chưa ghi lỗi khuỷu chìm vào áo và túi chìm vào đùi; không có clip hay ảnh nào cho bộ 2 đến 4 khi đi, ngồi.",
-    "Chưa kiểm được: khớp miệng với tiếng thật vì clip câm; chạy lại script cùng seed; đứng cạnh Trâu Sắt; ánh sáng cảnh phim. Bộ 2 đến 4 khi đi và ngồi chỉ xem bằng ảnh khối và một ảnh thử, chưa xem clip liền."
-  ],
-  "anh_ban_nhap_cu": [
-    "goc-ben.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở cỡ gốc: preview, can-mat, trang-phuc, xoay-8-goc, bieu-cam-15, khau-hinh. Tách 16 khung và 24 cận miệng ở clip biểu cảm; 18 khung toàn cảnh, 17 khung ngồi ở clip đi và ngồi.",
-    "Lỗi cũ tay xuyên đùi: HẾT ở cả 4 bộ. Đo 14 khung lúc ngồi xuống và ngồi yên (331 đến 391): từ khung 337 trở đi tay lún quần tối đa 6 mm (bộ 1), 16 mm (bộ 2), 12 mm (bộ 3), 15 mm (bộ 4), đều ở khung 361. Lúc còn đứng, khung 334, tối đa 17 mm. Trước đây 29 đến 68 mm. Không còn cú bật tay lên bụng.",
-    "Lỗi cũ vết dầu trên tay: HẾT. Thấy rõ ở mu tay trong trang-phuc (bộ 1, bộ 3) và xoay-8-goc. Ở preview tay bị cắt khỏi khung nên không thấy.",
-    "Bộ 2 đến 4 khi ĐI, đo 9 khung (263 đến 311) và xem ảnh khối 3 khung: áo, khăn, kính, dây lưng theo xương, không rách. Tay hoặc găng chạm lún mép quần tối đa bộ 2 là 27 mm, bộ 3 là 24 mm, bộ 4 là 26 mm; bộ 1 là 21 mm.",
-    "Bộ 2 đến 4 khi NGỒI, xem ảnh khối 5 khung từ 3 phía và 1 ảnh thử có vật liệu: khuỷu tay chìm vào thân áo, tay áo trông như đứt đôi. Phần quanh khuỷu nằm trong thân áo: bộ 2 từ 25 đến 41% lúc đứng tăng lên 93% (phải, khung 355) và 87% (trái, khung 361); bộ 3 lên 92%; bộ 4 lên 65%.",
-    "Bộ 4 khi ngồi: túi đồ nghề hông phải chìm vào đùi, 170 trên 200 điểm đo ở khung 355 và 115 trên 164 điểm khi đã ngồi yên (391), sâu nhất 98 mm.",
-    "So người với V1: 4.226 đỉnh vùng đầu lệch trung bình 0,00 mm, lớn nhất 0,09 mm. Vẫn đúng Khải đã khóa. Hai miếng vá nằm trên mặt vải, không chìm.",
-    "Kiểm kỹ thuật bằng công cụ của dự án: đạt. Hệ mét, đáy z = 0, không thiếu ảnh ngoài, không nút lỗi, không lưới hỏng, 21,4 MB.",
-    "Clip di-ngoi: 124 khung nhưng chỉ 62 hình khác nhau. Clip biểu cảm: 209 trên 240 hình khác nhau. Cả hai không có tiếng.",
-    "Phiếu phong cách: ảnh 160 px vẫn nhận ra thợ máy, đen trắng vẫn tách nền, màu yếm xanh và khăn gạch đúng. Câu chất liệu đạt một phần vì vai áo còn phồng. Câu đứng cạnh Trâu Sắt chưa kiểm."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "29",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Gương mặt, tỉ lệ thân và bộ yếm giữ nguyên từ khai-v2/build.py. Đổi trang phục bằng thuộc tính trang_phuc (1..4) trên Khai_MPFBRig."
 }

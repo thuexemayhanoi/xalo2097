@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-063",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 22378,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac": 19394,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.5304,
@@ -11,9 +11,9 @@
     0.354
   ],
   "kich_thuoc_v2_m": [
-    1.5235,
-    1.4,
-    0.2196
+    1.5279,
+    1.4213,
+    0.1757
   ],
   "object_v1_giu_ten": 21,
   "object_v1_chua_thay_luoi": [],
@@ -34,20 +34,46 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 13.6,
-    "goc-2.png": 4.3,
-    "can-canh.png": 17.41
+    "preview.png": 14.43,
+    "goc-2.png": 4.92,
+    "can-canh.png": 14.35
   },
-  "ram_dinh_mib": 772.8,
+  "ram_dinh_mib": 769.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "22378 tam giác, vượt 20.000"
+    "LỖI CHÍNH: mũi chân cả hai túi có khe hở đen, kèm viền cam rách, tại x khoảng -0,50 và 0,50; y -0,647; z 0 đến 0,06. Thấy ngay ở preview. Khâu kín hai mép lưới ở mũi, hoặc cho đáy và mặt trên dùng chung vòng đỉnh cuối.",
+    "LỖI CHÍNH: mép trái dọc thân, lớp lót cam và vải ngoài cắt nhau, lộ dải cam rách đứt đoạn. Túi mới x -0,748 đến -0,518; túi cũ x 0,250 đến 0,486; y -0,647 đến 0,335; z 0,02 đến 0,06. Thu lớp lót vào trong khoảng 5 mm, hoặc làm hẳn một dải viền liền.",
+    "Sọc tối trên lớp lót cam nhìn như ván sàn gỗ, rõ nhất ở goc-2. Đổi thành rãnh chần cùng màu, có phồng giữa hai rãnh.",
+    "Gối quá nhỏ (0,127×0,08 m, chỉ nhô 27 mm), sọc chần chạy xuyên qua gối.",
+    "Vải ngoài trơn bóng như cao su. Viền mũ bị cắt cụt ở đầu.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn; hồ sơ (loi_con_lai) đang để trống, chưa ghi điều này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 3,
+    "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 19.394 tam giác, 1,528×1,421 m, dày thật 0,176 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ: dáng nay là túi ngủ có mũ trùm; vải xanh không còn đâm qua cổ mũ; đường chần nhìn thấy 72 đến 94%; khóa kéo nằm ở mép. Bốn điểm này đã hết.",
+    "Bắn tia từ máy quay theo điểm ảnh: mép trái lớp lót cam lộ thành dải đứt đoạn; mũi chân có khe nhìn vào mặt trong của đáy.",
+    "Thu còn 160 px và đổi đen trắng: ra túi ngủ kiểu xác ướp, còn hơi giống đế dép; tách khỏi nền.",
+    "Kích thước giữ theo V1, không trừ điểm.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "36"
 }

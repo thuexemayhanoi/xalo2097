@@ -18,15 +18,17 @@ def m021(D):  # xe con: thân liền khối, vòm kính đen, khe nắp, dải s
         for y in (-.98, .06, .98): T.khe(L, [(y, v1), (y + .02, v2)], k=1)
         T.khe(L, [(-.98, v1), (.98, v1)], k=1); T.khe(L, [(-1.98, sd * .30), (-1.0, sd * .34), (-.95, sd * .10)], k=1); T.khe(L, [(1.72, sd * .32), (1.66, 0)], k=1); T.khe(L, [(1.72, sd * .32), (2.18, sd * .34)], k=1)
         [T.dai(L, [(y - .075, sd * T.v_z(y, .845)), (y + .075, sd * T.v_z(y, .845))], .022, .003, 3, n=6) for y in (-.12, .86)]
+    for ya, yb in ((-2.225, -1.80), (-.92, .95), (1.83, 2.195)):   # tấm bụng bịt đáy cản và sàn
+        for lat in (0, 1): L.grid(10, 6, lambda u, v: (lambda y: Vector(((1 - 2 * u if lat else 2 * u - 1) * noi_(y, rong) * .93, y, noi_(y, day) + (.012 if lat else .020))))(ya + (yb - ya) * v), 1)
     D.thay('bas_vo', L, B['trang'], B['den'], B['xanh'], B['lot'], goc=34); L = Luoi()   # nắp trước: gân nổi mềm chạy lên chân kính, khe thoát gió
-    for sd in (-1, 1): T.dai(L, [(-2.05, sd * .20), (-1.5, sd * .17), (-1.0, sd * .13)], .030, .007, 0, n=26, vat=.9); [T.dai(L, [(-1.16 + .045 * i, sd * .05), (-1.16 + .045 * i, sd * .20)], .016, .001, 1, 'y', 10, vat=.1) for i in range(3)]
+    for sd in (-1, 1): T.dai(L, [(-2.05, sd * .20), (-1.78, sd * .186), (-1.53, sd * .172)], .030, .007, 0, n=22, vat=.9); [T.dai(L, [(-1.16 + .045 * i, sd * .05), (-1.16 + .045 * i, sd * .20)], .016, .001, 1, 'y', 10, vat=.1) for i in range(3)]
     D.thay('capot_voute', L, B['trang'], B['den'], goc=40)
     vn = tron_doc([(-1.52, .930), (-1.0, 1.190), (-.45, 1.462), (.1, 1.550), (.7, 1.500), (1.15, 1.310), (1.50, 1.000)]); vr = tron_doc([(-1.52, .44), (-1.30, .655), (-.9, .775), (-.2, .828), (.6, .82), (1.2, .74), (1.50, .50)])
     def cv(y): z = vn(y); w = vr(y); b = noi_(y, noc) - .040; h = max(.012, z - b); return [(w, b), (w * .985, b + h * .28), (w * (.72 + .10 * min(1, h / .5)), b + .012 + h * .82), (w * .46, z), (0, z + .010)]   # chân kính lún vào ca-pô, dốc đều một mặt
     K = Vo(-1.52, 1.50, cv, .10); D.thay('canopy_kinh', K.luoi(Luoi(), 60, 40, dau=(True, True)), B['kinh'], goc=60); L = Luoi(); K.manh(L, -.52, .86, -.54, .54, .010, 0, 34, 26, .012); K.khe(L, [(-.18, -.52), (-.18, .52)], .003, 1); K.manh(L, -.30, -.20, -.12, .12, .030, 1, 6, 8, .02); K.dai(L, [(-.312, -.09), (-.312, .09)], .012, .022, 2, 'y', 10); D.thay('mai_peinte', L, B['trang'], B['den'], B['xanh'], goc=40)
     for q, sd in zip(D.nhom('nhip_khung_kinh'), (-1, 1)): L = Luoi(); K.dai(L, [(.05, sd * .985), (.07, sd * .52)], .085, .006, 0, 'y', 14); D.thay(q.name, L, B['den'], goc=40)
     for q, sd in zip(D.nhom('guong_cam_bien'), (-1, 1)):
-        L = Luoi().tube([(sd * .79, -.74, 1.13), (sd * .85, -.75, 1.165), (sd * .885, -.755, 1.175)], .016, 10, 0); L.cap_((sd * .890, -.83, 1.180), (sd * .895, -.68, 1.180), .034, .026, 0, 16); L.cyl((sd * .890, -.862, 1.180), .022, .012, 'Y', 20, .002, 1); D.thay(q.name, L, B['trang'], B['kinh'], goc=50)
+        L = Luoi().tube([(sd * .68, -.72, 1.085), (sd * .76, -.735, 1.118), (sd * .85, -.75, 1.160), (sd * .885, -.755, 1.175)], .017, 10, 0); L.cap_((sd * .890, -.83, 1.180), (sd * .895, -.68, 1.180), .034, .026, 0, 16); L.cyl((sd * .890, -.862, 1.180), .022, .012, 'Y', 20, .002, 1); D.thay(q.name, L, B['trang'], B['kinh'], goc=50)
     for q, sd in zip(D.nhom('sig_hong'), (-1, 1)): L = Luoi(); T.dai(L, [(-2.13, sd * T.v_z(-2.1, .775)), (-1.86, sd * T.v_z(-1.86, .80))], .026, .004, 0, n=12); D.thay(q.name, L, B['xanh'], goc=40)
     def mui(y, dz, h, k, L, rg=.97, o=.006):   # dải ngang ôm mũi hoặc đuôi
         n = 40; w = noi_(y, rong); P = [Vector((w * rg * (2 * i / n - 1), y, dz)) for i in range(n + 1)]; hg = -1 if y < 0 else 1; V = []
