@@ -1,8 +1,8 @@
 {
   "ma": "MAY-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 106164,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -97,6 +97,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-003",
   "ghi_chu": "Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Cả robot nhấc khỏi sàn khi biến hình: khung 10 đến 22 và 46 đến 58, cao nhất 12,7 cm ở khung 21, trong khi bánh chưa chạm đất. Clip khó thấy. Sửa: hạ gốc theo đáy de_chan ở từng khung.",
+    "Bước chân sau biến hình: mũi chân gai_chan.003 xuống dưới sàn tới 4,3 cm ở khung 69 đến 72 và 82 đến 83.",
+    "gan_lung vẫn hở lưng 6 đến 11 cm, đinh tán riv.126 đến riv.146 hở khoảng 2,6 cm (khung 1). Nằm sau lưng, tránh quay cận.",
+    "Ốp vai vai_op cắt vào góc sau cabin ở khung 12 và 54 đến 56; đầu mu_dau đi xuyên nóc cabin ở khung 8 và 60, không có cửa nắp.",
+    "Hồ sơ ghi 106.164 tam giác và dài 3,721 m, đo 97.486 và 3,835 m."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, đo 97.486 tam giác, cao 8,98 m ở dạng robot, đáy z = 0. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, 4 ảnh khớp, clip 10,5 giây ở 42 khung, và đo đáy của 565 lưới ở đủ 84 khung.",
+    "Lỗi bàn chân lún sàn khi biến hình (trước đây tới 23 cm): đã hết. Khung 1 đến 67 không có lưới nào dưới sàn quá 1 cm.",
+    "Lỗi khung sau cắt thân: đã hết ở phần đã đo. box.063 không chạm đùi, chậu, ốp vai, tay trên ở các khung 8, 12, 16, 20, 50, 54, 56, 60.",
+    "Dạng xe chạm sàn: khung 30 đến 38 đáy lốp ở z = 0 đến 0,001 m. Mặt đèn pha trong ảnh cận tròn, không còn nhô qua kính.",
+    "Màu gỉ lấy theo tọa độ vật, không còn theo vị trí thế giới. Mốc DANG_ROBOT 1, DANG_XE 30, VE_ROBOT 40 đúng với hình.",
+    "Thử 160 px và đen trắng: vẫn ra robot có cabin ở ngực và hai đèn vàng, tách khỏi nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 124812,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -68,6 +68,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-028",
   "ghi_chu": "Xe đua 01 vô chủ: thân nhôm trần tán đinh, ghế trống, hộp tự lái giữ vô lăng, một mắt cảm biến ở mũi, bốn bánh hở. Khớp: bốn bánh lăn, hai bánh trước lái cùng vô lăng. Máy chữ V chỉ là vỏ hình phim.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Vài đinh tán hông hở vỏ tới 2,9 cm ở (±0,895; 0,60; 0,40 và 0,61). Chỉ thấy khi quay cận đuôi hòm hông.",
+    "Ghế cách sàn khoang 1,8 cm, tấm sàn dưới máy (z 0,52; y 0,87 đến 1,67) cách phần khác 8 cm. Khuất trong ảnh.",
+    "Mâm bánh trước trong lòng cắt càng treo nhiều hơn khi đánh lái (cặp mặt chạm tăng từ 132 lên 230). Khuất sau lốp."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 124.812 tam giác khớp hồ sơ, 2,44 × 4,54 × 1,37 m. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip ở 12 khung, và đo file blend ở 9 khung.",
+    "Khoang lái bị bịt: đã hết. Bắn tia từ trên xuống chạm ghế ở z 0,45 đến 0,56 m; ảnh cận thấy lòng tối, ghế, dây đai, vô lăng.",
+    "Miệng khoang máy bị bịt: đã hết. Tia chạm thẳng máy chữ V ở z 0,89 đến 1,01 m.",
+    "Giảm xóc trước lơ lửng: đã hết, nay có hộp bắt tán vào vỏ. Kính đèn mũi nay cong tròn, không còn gãy chữ V.",
+    "Bánh lăn và lái: đáy lốp từ -2 mm đến +4 mm so với sàn, coi như chạm đất.",
+    "Thử 160 px và đen trắng: ra ngay xe đua bánh hở, thân bạc tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }

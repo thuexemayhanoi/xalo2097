@@ -1,8 +1,8 @@
 {
   "ma": "MAY-048",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac": 85744,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -78,6 +78,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-048",
   "ghi_chu": "Xe nâng Cua Vàng. Khớp: bàn nâng, hai càng khép mở kèm xi lanh, hai mắt đèn, đèn nóc, bốn bánh, lái cầu sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Chóa đèn nóc bay vòng quanh xe trong clip: từ khung blend 2 trở đi choa_den_noc rời nóc, chạy vòng tròn bán kính hơn 4 m, ra tới (4,8; -4,2) ở khung 31. Clip thấy chấm sáng lơ lửng bên ngoài xe. Nguyên nhân: tâm khop_den_noc nằm ở (0,433; -3,639; 0,29), gần mũi càng phải. Sửa: đặt tâm về đèn den_vang_noc (0; 0,74; 2,78), chụp lại clip.",
+    "can-canh.png hỏng bố cục: xe dồn góc trên trái, mất nóc và đèn, hơn nửa ảnh trống. Sửa: ngắm lại vào càng hoặc đèn nóc.",
+    "Ba cần gạt ở (0,25 đến 0,42; -0,65; 1,28 đến 1,55) lơ lửng 5 cm trên nắp trước, thấy ở goc-03 và can-canh. Bảng điều khiển ở (-0,30; -0,84; 1,28 đến 1,41) hở 7,6 cm.",
+    "Xích tru_trong hở 4,4 cm, ghế hở 2 cm."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 85.744 tam giác khớp hồ sơ, 2,02 × 5,55 × 2,87 m, đáy z 0,001. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip ở 16 khung, đo file blend ở 15 khung.",
+    "Đúng yêu cầu: hai càng dài cong có răng, sơn vàng, đèn nóc cam. Chữ CUA VÀNG đọc được.",
+    "Bánh lăn, cầu sau lái, càng khép mở và bàn nâng chạy được; đáy lốp lệch sàn dưới 4 mm.",
+    "Thử 160 px và đen trắng: ra ngay xe nâng có càng cua.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }

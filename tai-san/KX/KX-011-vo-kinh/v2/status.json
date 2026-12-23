@@ -1,9 +1,9 @@
 {
   "ma": "KX-011",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 77,
-  "tam_giac_boi_canh": 6192,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 7936,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -13,7 +13,7 @@
   },
   "bo_nho_dem": {
     "a": "0.65 MB",
-    "b": "1.32 MB"
+    "b": "0.42 MB"
   },
   "goc_dat": "KX-011_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -32,42 +32,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 11,
-  "giay_moi_khung": 6.26,
-  "tong_giay_render": 763,
-  "ram_dinh_mib": 876.5,
-  "loi_con_lai": [
-    "Mảnh kính trên sàn đen đục như đá phiến: clip a khung 16-60, đáy khung. Giảm hấp thụ và bóng đổ của mảnh (cho tia bóng đi qua), thêm mép xanh sáng, thêm vài điểm lóe.",
-    "Biến thể b, chai rơi thẳng đứng, không nghiêng, không lộn: clip b khung 8-22. Cho chai nghiêng và xoay trước khi chạm sàn.",
-    "Biến thể b, mảnh chai là que và chữ nhật nhỏ đều nhau, trông như vụn lá: bien-the-b.png x 330-720, y 440-535. Cần mảnh cong, vài mảnh to có cổ và đáy chai, màu kính trong.",
-    "Bốn góc khung cửa là ô vuông đen đặc, thấy ở mọi khung: preview.png quanh (291,28), (581,47), (293,280), (580,270).",
-    "Bản a có 35 mảnh nằm ngoài mép sàn y = -4 m, đổi góc máy sẽ thấy mảnh lơ lửng. Kéo sàn tới y = -9 m hoặc giảm lực văng.",
-    "Phần lớn mảnh văng khỏi đáy khung, chỉ còn khoảng 10 mảnh thấy trên sàn. Giữ thêm mảnh trong khung."
-  ],
+  "giay_moi_khung": 6.63,
+  "tong_giay_render": 809,
+  "ram_dinh_mib": 861.4,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-23",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 12,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Đã mở: ảnh ghép, preview.png, bien-the-b.png, fx-alpha.png, clip a và b tách đủ 60 khung, lop-alpha.webm; mở .blend; một ảnh thử 480x270, 8 mẫu, cận mảnh trên sàn ở khung 110 (đã tắt lớp HieuUng).",
-    "Kỹ thuật: .blend 1,51 MB, 5.552 tam giác, hệ mét, object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Hai biến thể đổi được bằng Scene['bien_the'].",
-    "Lỗi cũ 1, mảnh kính đen đục như đá phiến trên sàn: CÒN. Mảnh đang bay đỡ hơn, có sắc xanh. Ảnh thử cận sàn vẫn ra tấm đen đặc, bóng đen đậm.",
-    "Lỗi cũ 2, thanh sắt bay ngang không xoay: HẾT phần lớn. Thanh bay từ ngoài vào, sau va chạm lộn nửa vòng, nằm sàn quanh khung 28-32.",
-    "Lỗi cũ 3, kính nứt sẵn ở khung 1: HẾT. Khung 1-5 kính liền.",
-    "Lỗi cũ 4, mảnh rơi qua mép sàn: HẾT phần rơi, không mảnh nào rơi xuống dưới. Nhưng 35/178 mảnh của bản a nằm ngoài mép sàn (sàn dừng ở y = -4 m, mảnh xa nhất y = -7,99 m).",
-    "Lỗi cũ 5, ngoài cửa sổ trống: ĐỠ. Đã có khối nhà có cửa sổ, còn phẳng.",
-    "Va chạm có thật: mảnh nảy, nằm lại, mảnh rìa bám khung rồi rụng ở khung 34-46.",
-    "Thu 160 px: bản a đọc ra cửa kính vỡ, hơi rối; bản b không đọc ra. Đen trắng: mảnh kính lẫn vào tường gạch.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép chung khung với Trâu Sắt hay cảnh phim thật, chưa đo lại thời gian render. Clip chấm qua khung tách ra, không xem phát liền."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "30"
+  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau"
 }

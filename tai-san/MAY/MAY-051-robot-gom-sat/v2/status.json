@@ -1,8 +1,8 @@
 {
   "ma": "MAY-051",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 137868,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -76,6 +76,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-051",
   "ghi_chu": "Robot Gom Sắt thân lò nung. Khớp: thân xoay trên mâm, vai, khuỷu, nam châm giữ thẳng đứng, hai mi mắt, nắp ống khói.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Mắt to có mi và miệng cười rộng hơi gần hoạt hình, vật liệu thì đúng chất công nghiệp. Chưa tới mức loại vì đề bài cần dáng hiền. Nên thu nhỏ mắt và bớt cong khóe miệng, hỏi chủ dự án khi duyệt.",
+    "Vai phải: vỏ xi lanh vo_xi_lanh_vai_P đâm vào can_don_vat_lieu_tinh.001 ở (0,78 đến 0,90; -0,27 đến 0,20; 1,35 đến 1,50), khung 10 đến 25. Vai trái không bị. Sửa: soi gương vị trí từ bên trái.",
+    "Biển tên hở thân 1 đến 3 cm, vài mảnh sắt vụn trong giỏ hở 2,7 cm.",
+    "Xích không có khớp lăn, nên cảnh robot di chuyển phải làm thêm."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 137.868 tam giác khớp hồ sơ, 3,36 × 2,06 × 2,43 m, đáy z 0,012. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip ở 20 khung, đo file blend ở 16 khung.",
+    "Đúng yêu cầu: hai tay cẩu nam châm, thân lò nung có than hồng, dáng hiền. Chữ GOM SẮT đủ dấu ở ảnh cận.",
+    "Thân xoay 13 độ, tay nâng hạ, nam châm treo gần thẳng, mi mắt nhắm mở. Nam châm không chạm thân ở các khung đã đo.",
+    "Thử 160 px và đen trắng: ra robot lò có mặt cười, hai tay nam châm.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }

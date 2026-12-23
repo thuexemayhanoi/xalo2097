@@ -1,8 +1,8 @@
 {
   "ma": "MAY-049",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 97324,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -67,6 +67,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-049",
   "ghi_chu": "Máy lọc khí ghép từ 12 két nước cũ. Khớp: quạt két trước, quạt hút sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Chữ Ạ trên biển có vệt đen ở nét ngang (can-canh.png). Sửa: gộp hoặc tách lớp mặt chữ bị trùng.",
+    "Chân biển dừng trước cánh tản nhiệt, hở 2,4 cm, chưa bắt vào đâu (can-canh.png). Sửa: thêm bát sắt và ốc.",
+    "Cánh quạt trước chạm giá đỡ quai_quat_ket gần trục, ở (±0,07; -0,32; 1,20 đến 1,34), mọi khung đã đo. Khuất sau moay ơ.",
+    "Khe đen rộng giữa các hàng két, vài két hở 0,7 đến 1,8 cm nên nhìn như chưa kê.",
+    "can-canh.png cắt mất nửa trên của biển."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 97.324 tam giác khớp hồ sơ, 2,33 × 1,35 × 2,48 m, đáy z = 0. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip ở 12 khung, đo file blend ở 11 khung.",
+    "Đúng yêu cầu: đếm đủ 12 két nước, hai ống cao su, quạt két đỏ phía trước và quạt hút phía sau. Hai quạt quay đúng trục.",
+    "Thử 160 px và đen trắng: ra khối két nước ghép có loa và quạt; tên máy phải nhờ biển KHÍ SẠCH.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }

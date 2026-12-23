@@ -1,8 +1,8 @@
 {
   "ma": "MAY-035",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 94340,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -63,6 +63,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-035",
   "ghi_chu": "Cần trục cảng già cao 30 m: cáp chùng, móc nặng vẫn đung đưa. Khớp: đỉnh quay, cáp và móc đung đưa.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Dáng nghiêng về cẩu tháp xây dựng hơn cẩu bến cảng. Khi dựng cảnh nên có bến nước, thùng hàng cạnh bên.",
+    "Cột tháp có vân ngang như tre, vách buồng lái như ván gỗ ở can-canh.png. Sửa: đổi vân ngang thành vệt gỉ chảy dọc.",
+    "Sàn trong tháp ở z 9,73 và 18,43 hở cột 8,2 cm; thang tháp Mesh_1 hở 6,6 cm; tời hở 3,4 cm. Chỉ thấy khi quay sát tháp.",
+    "Đầu dưới cáp dừng ở z 9,40, cụm móc dau_cap bắt đầu ở z 9,38: hở khoảng 2 cm.",
+    "Hồ sơ ghi dài 31,184 m, đo 32,06 m."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 94.340 tam giác khớp hồ sơ, cao 30,9 m, đáy z = 0. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip ở 16 khung, đo file blend ở 9 khung.",
+    "Đúng yêu cầu: cao 30 m, hai dây cáp chùng dưới cần, cáp móc cong nhẹ. Có đối trọng, chim biển, mái tôn cong, biển BẾN 9.",
+    "Đỉnh quay 20 độ, cáp đung đưa 2 độ. Cáp và móc theo cần, không có vật mới chạm nhau ở khung 8, 15, 22.",
+    "Thử 160 px và đen trắng: ra cần trục tháp, cần và móc còn thấy, tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "42",
+  "cap_nhat": "2026-12-23"
 }
