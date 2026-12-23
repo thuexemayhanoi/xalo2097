@@ -320,3 +320,6 @@
   - MAY-065: Đã mở bản chỉnh tỷ lệ và làm lại lớp màu; bánh cuối vẫn nằm ngoài phần thân, còn khe nối nhìn rõ ở ảnh 640×360. Không đưa bản nháp vào kho, sẽ sửa sau vòng đầu.
   - MAY-069: Kích thước 120 m và khớp đã qua kiểm kỹ thuật. Sau lần sửa, xem cả mặt trước và sau: các mảng lưng vẫn đọc như ba lô ghép khối, chưa nhận ra rõ đất và cây phủ kiểu Robot Núi. Không giao bản nháp.
 - Kế tiếp: SV-009 và SV-010 đợt 6. Sau lượt đầu mới quay lại các lỗi. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 91: SV-009, SV-010 QA 40; 564/698 Đạt, 16 lỗi, 134 chưa Đạt.
+- Kế tiếp CANH-026, 027, 028, 029, 030, 031, 032, 033, 034, 035 đợt 6. Chưa viết kịch bản khi chưa đủ 698.

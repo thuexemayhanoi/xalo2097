@@ -1,0 +1,25 @@
+{
+  "ma": "SV-009",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình mới từ hàm lưới và vật liệu của SV-002, thuộc dự án; không chèn mô hình hoặc ảnh ngoài.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và kích thước, xương khớp hoạt cảnh. Hai cỡ sinh vật biển, dáng đứng lớn, vây con nhỏ, lưng vỏ hàu và rong, ánh mắt yếu.",
+  "loi_con_lai": [
+    "Chuyển động khảo sát V1; chưa chấm diễn hoạt, giao tiếp mặt đất hoặc kỹ xảo môi trường ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "elapsed": 8.9,
+    "peak_mib": 265.58,
+    "version": "4.3.2",
+    "code": "SV-009",
+    "tam_giac_ban_goc": 15456,
+    "rong_m": 118.451,
+    "dai_m": 233.189,
+    "cao_m": 116.382,
+    "so_khop_da_kiem": 5,
+    "dai_con_non_m": 29.611
+  }
+}
