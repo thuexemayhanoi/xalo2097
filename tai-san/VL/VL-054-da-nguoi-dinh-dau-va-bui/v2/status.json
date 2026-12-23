@@ -1,8 +1,8 @@
 {
   "ma": "VL-054",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,48 +51,24 @@
   "mat_rong_m": 1.5,
   "ti_le_bang": 0.12,
   "giay_render": {
-    "preview.png": 90.53,
-    "kiem-lap.png": 58.43,
-    "can-canh.png": 95.78
+    "preview.png": 89.57,
+    "kiem-lap.png": 58.99,
+    "can-canh.png": 108.14
   },
-  "tong_giay": 245.43,
+  "tong_giay": 257.43,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 840.0,
+  "ram_dinh_mib": 844.1,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vệt mồ hôi rửa trôi là dải thẳng đứng, mép sắc, bóng, giống dán băng dính trong. Thấy ngay ở cầu bẩn và tấm phẳng bẩn trong preview, cũng ở can-canh bên phải.",
-    "Cách sửa ở biến sw của v054: nới ngưỡng .60-.66 cho mép mềm, thêm uốn lượn, cho vệt thu nhỏ rồi tắt dần, giảm bóng trong vệt.",
-    "Tấm phẳng bẩn gần như không có dầu hay bụi, khó thấy khác bản sạch.",
-    "Mặt rộng 1,5 m loang nâu đen như da bò.",
-    "Ảnh cận có cùng lưới đa giác như VL-053; mã này cần lên V3 nên phải sửa trước V3."
+    "Vân da nền lặp theo ô Voronoi, cận dưới 5 cm thấy đều",
+    "Vệt dầu là hoa văn trong vật liệu, chưa bám theo nếp tay cụ thể",
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:13:08, can-canh.png 11:15:42, kiem-lap.png 11:14:07, VL-054.blend 11:15:42.",
-    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
-    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 2660 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
-    "Dựng thử 1 ảnh chung cho cả lô (480x270, 8 mẫu, 22 giây): trụ 5,5 cm, 0,6 mm mỗi điểm ảnh, tương đương trung cảnh 1080p rộng 1,2 m. Ở trung cảnh vệt dầu quệt rất thuyết phục.",
-    "Đo trên can-canh: dải mồ hôi rộng khoảng 6 mm, hai mép thẳng đứng và sắc.",
-    "Tự tương quan kiem-lap 0,068, không lộ vết lặp.",
-    "160 px: ra da dính bẩn. Đen trắng: vệt dầu rõ.",
-    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "15"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

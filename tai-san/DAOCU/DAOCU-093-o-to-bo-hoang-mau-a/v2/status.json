@@ -1,0 +1,51 @@
+{
+  "ma": "DAOCU-093",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 19766,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    2.019,
+    4.5968,
+    1.584
+  ],
+  "kich_thuoc_v2_m": [
+    2.2193,
+    4.66,
+    1.4651
+  ],
+  "object_v1_giu_ten": 33,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 13,
+  "vat_lieu": [
+    "DAOCU-093_VL-002",
+    "DAOCU-093_VL-002.001",
+    "DAOCU-093_VL-010",
+    "DAOCU-093_VL-018",
+    "DAOCU-093_VL-019",
+    "DAOCU-093_VL-023",
+    "DAOCU-093_VL-051",
+    "DAOCU-093_son_xe_cu",
+    "DAOCU-093_son_xe_cu.001"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 22.51,
+    "goc-2.png": 6.37,
+    "can-canh.png": 25.22
+  },
+  "ram_dinh_mib": 773.7,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": -0.8,
+    "da_khep": 55,
+    "con_ho": []
+  }
+}

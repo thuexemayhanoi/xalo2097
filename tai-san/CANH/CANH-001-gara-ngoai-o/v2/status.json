@@ -2,33 +2,87 @@
   "ma": "CANH-001",
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
-  "nguon": "Shader và mô-típ gara lấy từ nguon-co-san/trau-sat-gara/scene.py; bố cục 12 × 18 m dựng lại.; thuộc chủ dự án.",
-  "giay_phep": "Hình học và shader bổ sung tự dựng, giữ giấy phép tài sản gốc.",
-  "phien_ban": "4.3.2",
-  "anh": [
-    640,
-    360
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 107970,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 611700,
+  "kich_thuoc_v2_m": [
+    12.99,
+    18.05,
+    6.03
   ],
-  "tam_giac": 18852,
-  "render_tung_goc_giay": [
-    69.497,
-    77.061,
-    49.192
+  "object_v1_giu_ten": 64,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 41,
+  "dao_cu_kho": {
+    "DAOCU-052": 1,
+    "DAOCU-030": 1,
+    "DAOCU-017": 1,
+    "DAOCU-032": 1,
+    "DAOCU-011": 1,
+    "DAOCU-001": 1,
+    "DAOCU-009": 1,
+    "DAOCU-005": 1,
+    "DAOCU-007": 1,
+    "DAOCU-022": 1,
+    "DAOCU-023": 1,
+    "DAOCU-122": 1,
+    "DAOCU-025": 1,
+    "DAOCU-012": 1,
+    "DAOCU-013": 1,
+    "DAOCU-014": 1,
+    "DAOCU-004": 1,
+    "DAOCU-020": 3,
+    "DAOCU-016": 1,
+    "DAOCU-033": 1,
+    "DAOCU-034": 1,
+    "DAOCU-024": 1,
+    "DAOCU-035": 1,
+    "DAOCU-003": 1,
+    "DAOCU-021": 1,
+    "DAOCU-066": 1,
+    "DAOCU-031": 1,
+    "DAOCU-027": 1,
+    "DAOCU-028": 1,
+    "DAOCU-026": 2,
+    "DAOCU-019": 1
+  },
+  "dao_cu_con_o_v1": [
+    "DAOCU-066"
   ],
-  "rss_dinh_mib": 310.2,
-  "tong_giay": 196.031,
-  "dieu_khien": [],
-  "vat_lieu": [
-    "CANH-001_v2_thep_xam",
-    "gach_x",
-    "go",
-    "san_dinh_dau",
-    "thep",
-    "ton"
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.95,
+    0.85,
+    0.95
   ],
-  "ghi_chu": [
-    "Gara giữ mặt bằng V1 12×18 m. Thêm khe tôn, nguồn sáng cửa, vị trí bậc hầm, lan can và dấu dầu tại bàn.",
-    "Có ba mức sáng và ba góc xem thử tĩnh; không dựng cảnh phim."
+  "duong_may": "CANH-001_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-001.blend"
   ],
-  "oidn": false
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 1,
+  "giay_render": {
+    "preview.png": 163.3,
+    "goc-02.png": 61.0,
+    "goc-03.png": 75.1,
+    "sang-1-ngay.png": 58.8,
+    "sang-2-hoang-hon.png": 35.7,
+    "sang-3-dem.png": 65.0
+  },
+  "ram_dinh_mib": 1550.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-001",
+  "ghi_chu": "Tường trước là object riêng, tắt sẵn; bật hide_render khi quay ngược ra cửa",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

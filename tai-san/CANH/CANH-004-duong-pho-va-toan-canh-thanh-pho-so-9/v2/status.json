@@ -2,31 +2,79 @@
   "ma": "CANH-004",
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tái sử dụng glb/pho_cao_tang.glb của chủ dự án, đổi màu và thêm mô-đun theo quận.; thuộc chủ dự án.",
-  "giay_phep": "Hình học và shader bổ sung tự dựng, giữ giấy phép tài sản gốc.",
-  "phien_ban": "4.3.2",
-  "anh": [
-    640,
-    360
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 206100,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 228211,
+  "kich_thuoc_v2_m": [
+    3200.0,
+    2400.0,
+    404.82
   ],
-  "tam_giac": 28094,
-  "render_tung_goc_giay": [
-    35.955,
-    99.461,
-    76.339
+  "object_v1_giu_ten": 630,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 40,
+  "dao_cu_kho": {
+    "DAOCU-082": 5,
+    "DAOCU-076": 1,
+    "DAOCU-085": 1,
+    "DAOCU-086": 2,
+    "DAOCU-087": 1,
+    "DAOCU-083": 1,
+    "DAOCU-093": 1,
+    "DAOCU-094": 1,
+    "DAOCU-091": 1,
+    "DAOCU-088": 2,
+    "DAOCU-092": 1,
+    "DAOCU-081": 1,
+    "DAOCU-079": 1
+  },
+  "dao_cu_con_o_v1": [
+    "DAOCU-082",
+    "DAOCU-085",
+    "DAOCU-086",
+    "DAOCU-087",
+    "DAOCU-083",
+    "DAOCU-093",
+    "DAOCU-094",
+    "DAOCU-091",
+    "DAOCU-088",
+    "DAOCU-092",
+    "DAOCU-081",
+    "DAOCU-079"
   ],
-  "rss_dinh_mib": 310.2,
-  "tong_giay": 212.632,
-  "dieu_khien": [],
-  "vat_lieu": [
-    "CANH-004_v2_thep_xam",
-    "gach_x",
-    "san_dinh_dau",
-    "thep"
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.95,
+    0.45,
+    0.6
   ],
-  "ghi_chu": [
-    "Giữ mô-đun V1, thêm skyline nhiều lớp; đèn phân nhóm Tây/Đông/Trung tâm và có ô bật tắt từng quận.",
-    "Có ba mức sáng cho toàn cảnh; không dựng phim."
+  "duong_may": "CANH-004_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-004.blend"
   ],
-  "oidn": false
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 4,
+  "giay_render": {
+    "preview.png": 107.0,
+    "goc-02.png": 41.0,
+    "goc-03.png": 60.8,
+    "goc-04.png": 65.6,
+    "sang-1-ngay.png": 32.1,
+    "sang-2-hoang-hon.png": 34.4,
+    "sang-3-dem.png": 44.4
+  },
+  "ram_dinh_mib": 1230.6,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-004",
+  "ghi_chu": "Bật tắt đèn từng quận: Scene[\"quan_1\"]..[\"quan_4\"] = 1 hoặc 0. Khối V1 Mesh_* giữ tên và gốc, lưới mới đặt đúng cỡ thật cách phố 100 đến 600 m"
 }

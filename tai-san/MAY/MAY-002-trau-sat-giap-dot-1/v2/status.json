@@ -1,0 +1,65 @@
+{
+  "ma": "MAY-002",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 88904,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.968,
+    6.971,
+    3.041
+  ],
+  "kich_thuoc_v2_m": [
+    2.95,
+    7.293,
+    3.041
+  ],
+  "object_v1_giu_ten": 501,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 54,
+  "khop": [
+    "MAY-002_khop_banh_P1",
+    "MAY-002_khop_banh_P2",
+    "MAY-002_khop_banh_T1",
+    "MAY-002_khop_banh_T2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-002.blend"
+  ],
+  "vat_lieu": [
+    "MAY-002_VL-001",
+    "MAY-002_VL-002",
+    "MAY-002_VL-013",
+    "MAY-002_gam_den",
+    "MAY-002_luoi_cay",
+    "MAY-002_tam_do",
+    "MAY-002_tam_kem",
+    "MAY-002_tam_vang",
+    "MAY-002_tam_xanh"
+  ],
+  "nguon": "Thân gốc MAY-001 V2 của dự án, giáp dựng mới bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 2,
+  "giay_render": {
+    "preview.png": 25.27,
+    "goc-02.png": 24.52,
+    "goc-03.png": 19.84,
+    "goc-04.png": 16.03,
+    "can-canh.png": 34.34,
+    "turn.mp4": 101.6
+  },
+  "ram_dinh_mib": 1010.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-002",
+  "loi_con_lai": [
+    "Khớp cửa, bánh lái và ben chưa có điều khiển kiểu rig, chỉ có gốc xoay",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

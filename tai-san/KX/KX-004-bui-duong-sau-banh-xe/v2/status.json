@@ -1,9 +1,9 @@
 {
   "ma": "KX-004",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac_boi_canh": 4896,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 4536,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -25,7 +25,8 @@
     "clip-b.mp4",
     "lop-alpha.webm",
     "KX-004.blend",
-    "cache/"
+    "cache/mo-phong-a.npz",
+    "cache/mo-phong-b.npz"
   ],
   "object_v1": "giữ nguyên tên trong file, ẩn khi render",
   "dao_cu_con_o_v1": [],
@@ -33,39 +34,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 4,
-  "giay_moi_khung": 9.19,
-  "tong_giay_render": 1121,
-  "ram_dinh_mib": 1013.5,
-  "loi_con_lai": [
-    "Bánh quay ngược chiều xe chạy. Ghi chú 'Bánh quay và khói cùng chiều chạy' trong status.json là sai. Đổi dấu góc quay.",
-    "Vành cam đứng yên khi lốp quay. Gắn KX-004_mam vào cùng trục với lốp.",
-    "Tốc độ bánh ở a và b như nhau (khoảng 8 km/giờ) dù b ghi 19 km/giờ. Tính góc quay theo tốc độ riêng từng biến thể, bán kính 0,478 m.",
-    "Mặt đất đứng yên nên trông như xe đỗ mà bánh quay. Cho mặt đất trôi về +Y cùng tốc độ.",
-    "Nhà nền là khối trơn; tấm chắn bùn là mảng đen phẳng; bụi biến thể a hơi trắng như bông.",
-    "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói."
-  ],
+  "giay_moi_khung": 8.47,
+  "tong_giay_render": 1033,
+  "ram_dinh_mib": 1010.4,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-23",
-  "ghi_chu": "Bánh quay và khói cùng chiều chạy; mật độ và gió theo tốc độ: a khoảng 8 km/h, b khoảng 19 km/h",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 12,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip; phóng to bánh xe.",
-    "Đo trong .blend: điểm trên đỉnh bánh đi từ y 0,08 sang 0,156 rồi 0,226 ở khung 1–3, tức về phía sau xe. Xe chạy về -Y thì đỉnh bánh phải đi về -Y.",
-    "Object KX-004_mam không có khóa chuyển động và không gắn vào trục: vành cam đứng yên khi lốp quay.",
-    "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Không chớp.",
-    "Lớp alpha trong suốt thật (0–255), ghép thử lên nền xám sạch viền.",
-    "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Hai biến thể khác nhau thật.",
-    "Mở .blend: 4.896 tam giác, không thiếu ảnh, không nút lỗi. Thu 160 px và đổi đen trắng: vẫn đọc ra bánh xe và bụi.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "16"
+  "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-004 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
+  "ghi_chu": "Xe chạy về -Y: đỉnh bánh đi tới trước, mặt đất và nhà xa trôi về +Y đúng tốc độ; a 2,3 m/s (8 km/h), b 5,3 m/s (19 km/h), góc quay bánh = quãng đường / 0,478 m"
 }

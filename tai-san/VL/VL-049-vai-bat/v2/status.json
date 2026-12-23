@@ -1,8 +1,8 @@
 {
   "ma": "VL-049",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,23 @@
   "mat_rong_m": 1.5,
   "ti_le_bang": 0.12,
   "giay_render": {
-    "preview.png": 81.32,
-    "kiem-lap.png": 41.85,
-    "can-canh.png": 42.47
+    "preview.png": 48.31,
+    "kiem-lap.png": 24.42,
+    "can-canh.png": 44.08
   },
-  "tong_giay": 166.69,
+  "tong_giay": 117.86,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 907.8,
+  "ram_dinh_mib": 924.1,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Ảnh cận: sợi 1,6 mm vuông đều như gạch lát hoặc chiếu cói, không ra vải bạt. Excel yêu cầu đúng tỷ lệ sợi khi cận cảnh. Cách sửa: hạ bước sợi còn khoảng 0,7 đến 0,9 mm, bo tròn sợi, thêm xơ và độ lệch.",
-    "Nếp gấp là lưới ô vuông 30 cm bằng nét đứt trắng, đều tăm tắp. Thấy ngay ở kiem-lap, sẽ lộ trên bạt xe tải. Cách sửa: đổi khoảng cách từng nếp, cho đậm nhạt và đứt quãng dài, bỏ bớt nếp.",
-    "Vệt ố nước là đường viền mảnh như bản đồ. Cần loang dày một phía, mờ dần phía kia."
+    "Nếp gấp chỉ là vật liệu, dáng rủ phải do lưới",
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
   ],
   "anh_ban_nhap_cu": [
     "kiem-cau-mat-phang.png"
   ],
-  "ghi_chu_anh_cu": "Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 10:52:53, can-canh.png 10:54:17, kiem-lap.png 10:53:35, VL-049.blend 10:54:17.",
-    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
-    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 376 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
-    "Dựng thử 1 ảnh chung cho cả lô (480x270, 8 mẫu, 22 giây): trụ 5,5 cm, 0,6 mm mỗi điểm ảnh, tương đương trung cảnh 1080p rộng 1,2 m. Ở trung cảnh vải ra bạt dệt, sợi hơi to.",
-    "Bước sợi trong script là 1,6 mm; ở can-canh mỗi sợi rộng khoảng 19 điểm ảnh, khớp số này.",
-    "Tự tương quan kiem-lap 0,288 ở bước 162 điểm ảnh, tức 30 cm: cao nhất lô.",
-    "160 px: ra vải xanh. Đen trắng: tách nền tốt.",
-    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "15"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

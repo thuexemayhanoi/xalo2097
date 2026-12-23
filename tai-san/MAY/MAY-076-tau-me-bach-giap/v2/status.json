@@ -1,0 +1,70 @@
+{
+  "ma": "MAY-076",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 131194,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1420.0,
+    3000.0,
+    274.0
+  ],
+  "kich_thuoc_v2_m": [
+    1448.696,
+    3001.1,
+    289.755
+  ],
+  "object_v1_giu_ten": 77,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 15,
+  "khop": [
+    "MAY-076_khop_nap_T1",
+    "MAY-076_khop_nap_T2",
+    "MAY-076_khop_nap_T3",
+    "MAY-076_khop_nap_T4",
+    "MAY-076_khop_nap_T5",
+    "MAY-076_khop_nap_T6",
+    "MAY-076_khop_nap_T7",
+    "MAY-076_khop_nap_P1",
+    "MAY-076_khop_nap_P2",
+    "MAY-076_khop_nap_P3",
+    "MAY-076_khop_nap_P4",
+    "MAY-076_khop_nap_P5",
+    "MAY-076_khop_nap_P6",
+    "MAY-076_khop_nap_P7"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-076.blend"
+  ],
+  "vat_lieu": [
+    "MAY-076_VL-002",
+    "MAY-076_VL-006",
+    "MAY-076_VL-006.001",
+    "MAY-076_VL-019"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 76,
+  "giay_render": {
+    "preview.png": 11.32,
+    "goc-02.png": 12.6,
+    "goc-03.png": 12.43,
+    "goc-04.png": 18.09,
+    "can-canh.png": 74.27,
+    "turn.mp4": 57.9
+  },
+  "ram_dinh_mib": 917.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-076",
+  "ghi_chu": "Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

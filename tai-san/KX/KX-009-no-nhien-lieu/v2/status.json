@@ -1,0 +1,46 @@
+{
+  "ma": "KX-009",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 3200,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "5.41 MB",
+    "b": "5.17 MB",
+    "c": "6.17 MB"
+  },
+  "goc_dat": "KX-009_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-009.blend",
+    "cache/mo-phong-a.npz",
+    "cache/mo-phong-b.npz",
+    "cache/mo-phong-c.npz"
+  ],
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 9,
+  "giay_moi_khung": 5.46,
+  "tong_giay_render": 1000,
+  "ram_dinh_mib": 1150.0,
+  "loi_con_lai": [],
+  "cap_nhat": "2026-12-23",
+  "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-009 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
+  "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m"
+}

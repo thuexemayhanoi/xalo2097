@@ -1,9 +1,9 @@
 {
   "ma": "KX-026",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 70,
-  "tam_giac_boi_canh": 14130,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 133075,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -25,7 +25,8 @@
     "clip-b.mp4",
     "lop-alpha.webm",
     "KX-026.blend",
-    "cache/"
+    "cache/mo-phong-a.npz",
+    "cache/mo-phong-b.npz"
   ],
   "object_v1": "giữ nguyên tên trong file, ẩn khi render",
   "dao_cu_con_o_v1": [],
@@ -33,38 +34,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 26,
-  "giay_moi_khung": 10.63,
-  "tong_giay_render": 1296,
-  "ram_dinh_mib": 985.9,
-  "loi_con_lai": [
-    "Vùng sắp sụt lộ ngay từ khung 1. Cho các mảng đường dùng vật liệu mặt đường đủ vân và vạch sơn ở lớp HieuUng, hoặc ẩn mảng tới khi vết nứt chạy tới.",
-    "Lớp alpha lẫn nhà và đất xa, chưa ghép được. Trong hàm lop() của nen_kx.py, khi san_khoet bật thì khoét (holdout) luôn nhóm nen_xa ở lớp HieuUng.",
-    "Mép mảng vỡ và vách hố là bê tông nhạt, phẳng, sạch. Cần lớp nhựa đen trên, đá dăm và đất dưới, mép vỡ lởm chởm.",
-    "Nhà nền là khối trơn không cửa sổ, chưa ra Thành Phố Số 9.",
-    "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói."
-  ],
+  "giay_moi_khung": 13.92,
+  "tong_giay_render": 1699,
+  "ram_dinh_mib": 1036.3,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-23",
-  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 11,
-    "ky_thuat": 9,
-    "ho_so": 7
-  },
-  "bang_chung_qa": [
-    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip: nứt chạy từ gần ra xa, mảng đường nghiêng rồi rơi, bụi phụt, hố mở dần.",
-    "Khung 1 của clip a: vùng sắp sụt đã hiện thành mảng xám phẳng (67/58/50, gần như không có vân) giữa mặt đường tối có vân (49/43/36), cắt đứt vạch sơn giữa đường. Clip b cũng vậy.",
-    "Mở .blend: lớp HieuUng dùng vật liệu rút gọn (day_du = 0, màu phẳng), còn lớp Nen dùng vật liệu đủ. Nhóm nen_xa ở lớp HieuUng không bị bỏ cũng không bị khoét.",
-    "fx-alpha.png và lop-alpha.webm chứa cả nhà và đất phía xa dạng đục (alpha 255 ở mép khung).",
-    "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Độ sáng đổi từ từ, không chớp.",
-    "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Biến thể a rộng, b hẹp, khác nhau thật.",
-    "12.570 tam giác, không thiếu ảnh, không nút lỗi. Thu 160 px: a còn đọc ra đường nứt, b lộ mảng xám phẳng.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "16"
+  "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-026 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
+  "ghi_chu": "a hố sụt lan rộng, b chỉ nứt hẹp. Đường nứt theo hàm nut_x trong script; mảng vỡ là object có khóa chuyển động"
 }

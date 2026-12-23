@@ -1,8 +1,8 @@
 {
   "ma": "VL-022",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,18 @@
   "mat_rong_m": 6.0,
   "ti_le_bang": 0.5,
   "giay_render": {
-    "preview.png": 79.29,
-    "kiem-lap.png": 30.29,
-    "can-canh.png": 129.36
+    "preview.png": 149.17,
+    "kiem-lap.png": 62.79,
+    "can-canh.png": 172.92
   },
-  "tong_giay": 239.76,
+  "tong_giay": 385.68,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 826.6,
+  "ram_dinh_mib": 816.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vết lặp: mỗi điểm nứt lớn luôn kèm một điểm nhỏ ở cùng vị trí phía dưới bên trái. Nhìn kiem-lap hoặc một dãy cửa kính là thấy.",
-    "Cách sửa: cho vị trí, cỡ của điểm thứ hai ngẫu nhiên theo ô và bỏ hẳn điểm này ở hơn nửa số ô.",
-    "Ảnh cận: nhiều đoạn vòng nứt lơ lửng hoặc thò quá tia, nét như sợi chỉ trắng. Cần cho đoạn vòng bắt đầu và kết thúc đúng trên tia.",
-    "Cầu sạch có hai đốm vân xoáy nhỏ cạnh tâm nứt.",
-    "status.json để loi_con_lai trống, sai với các lỗi trên."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:55:58, can-canh.png 11:58:37, kiem-lap.png 11:56:28, VL-022.blend 11:58:38.",
-    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
-    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 8108 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
-    "Lỗi cũ đã sửa: lưới đều 1,3 m không còn, tia nứt thuôn dần, ô trống nhiều.",
-    "Lỗi mới thấy: đo kiem-lap có 9 cặp điểm nứt, cả 9 cặp đều một lớn một nhỏ và lệch nhau đúng khoảng 26 x 20 cm. Nguyên nhân ở v022 trong nhua_kinh.py: điểm thứ hai viết cứng (-.21, -.13, .62).",
-    "160 px: vẫn nhận ra kính nứt. Đen trắng: khung và tâm nứt rõ.",
-    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "15"
+    "Do_gi là mức nứt",
+    "Vết nứt là hoa văn trong vật liệu, mảnh kính chưa rời ra",
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
+  ]
 }
