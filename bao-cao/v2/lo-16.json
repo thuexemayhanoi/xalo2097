@@ -1,0 +1,189 @@
+[
+ {
+  "ma": "KX-001",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip.",
+   "ffprobe: clip-a, clip-b, lop-alpha đều 480×270, 5,0 giây, 60 khung, 12 khung/giây.",
+   "Đo chớp: độ sáng trung bình mỗi khung nhảy nhiều nhất 2,3/255; tối đa 5 lần đảo chiều trên 5% trong 5 giây, dưới mức 3 lần mỗi giây.",
+   "Mở .blend: 20.874 tam giác, không thiếu ảnh, không nút lỗi. Khung 40: a có 835 hạt, b có 280 hạt; hạt thấp nhất nằm ở mặt sàn (-0,009 m), không rơi xuyên sàn.",
+   "Ghép thử lớp alpha lên nền tối: PNG và webm đều có trong suốt thật, nhưng tia ra trắng và mảnh, mất màu cam.",
+   "Thu 160 px và đổi đen trắng: vẫn nhận ra ngay.",
+   "Độ nảy chỉ đọc trong script và nhìn clip, chưa đo quỹ đạo từng hạt.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Lớp alpha mất màu cam và quầng sáng: tia hàn ghép lên cảnh khác thành kim trắng. Xuất thêm EXR 32 bit hoặc lớp phát sáng riêng để cộng sáng. Trước khi sửa, chỉ dùng .blend hoặc clip, không ghép bằng lớp alpha.",
+   "v2/cache/ rỗng nhưng status.json vẫn liệt kê cache/; dữ liệu hạt nằm trong .blend, cần ghi lại cho đúng.",
+   "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
+  ],
+  "nhan_xet": "Tia lửa cam, hồ quang và ánh sáng hắt lên tấm thép rất thuyết phục, hai biến thể khác nhau rõ. Lớp alpha chưa dùng ghép được đúng màu.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-002",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip: khói cuộn lên liên tục, không giật.",
+   "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Độ sáng gần như không đổi, không chớp.",
+   "Lớp alpha trong suốt thật (0–252), ghép thử lên nền xám sạch viền, đúng màu.",
+   "Mở .blend: 6.296 tam giác, không thiếu ảnh, không nút lỗi.",
+   "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Lưới a và b khác nhau thật (a thẳng đứng, b ngả theo gió).",
+   "Thu 160 px và đổi đen trắng: khói và ống xả vẫn tách nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Biến thể a: khói ra khỏi mép trên khung khi còn đậm (alpha 214/255), nên chưa thấy đoạn loãng dần. Lùi máy hoặc cho tan sớm hơn.",
+   "Khói bắt đầu hơi cách miệng ống, rõ hơn ở biến thể b. Hạ và dời nguồn khói vào trong miệng ống.",
+   "Khói hơi mềm nét, mặt đất phía xa bị nhòe.",
+   "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói.",
+   "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
+  ],
+  "nhan_xet": "Khói đen từ ống xả đọc ra ngay, biến thể b ngả theo gió và loãng dần đúng yêu cầu. Vừa đủ ngưỡng, dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-003",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 18,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip.",
+   "ffprobe: clip-a 120 khung ở 24 khung/giây, clip-b 60 khung ở 12 khung/giây, đều 480×270, 5,0 giây. Không chớp.",
+   "Luồng sáng qua song cửa khớp với ô nắng trên sàn; a mỏng, b dày hơn rõ.",
+   "Lớp alpha trong suốt thật (54–124), phủ cả khung vì là sương.",
+   "Mở .blend: 1.712 tam giác, không thiếu ảnh, không nút lỗi. Khói là nhiễu thủ tục trong .blend, không có file bộ nhớ đệm.",
+   "Thu 160 px và đổi đen trắng: cửa sổ và luồng sáng vẫn rõ.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Xưởng chưa có trần: góc trên bên phải lộ mảng trời trắng (khoảng 0,8% khung) ở cả hai biến thể. Thêm trần hoặc chỉnh máy quay.",
+   "Lớp alpha in bóng tủ và bàn của cảnh mẫu, chỉ hợp cảnh này. Vào cảnh khác thì dựng lại từ .blend.",
+   "Khói trôi rất chậm, gần như đứng yên ở clip 5 giây.",
+   "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
+  ],
+  "nhan_xet": "Luồng sáng qua song cửa đẹp, có chiều sâu và không che đồ trong xưởng. Cần che góc hở trần trước khi quay góc này.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-004",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip; phóng to bánh xe.",
+   "Đo trong .blend: điểm trên đỉnh bánh đi từ y 0,08 sang 0,156 rồi 0,226 ở khung 1–3, tức về phía sau xe. Xe chạy về -Y thì đỉnh bánh phải đi về -Y.",
+   "Object KX-004_mam không có khóa chuyển động và không gắn vào trục: vành cam đứng yên khi lốp quay.",
+   "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Không chớp.",
+   "Lớp alpha trong suốt thật (0–255), ghép thử lên nền xám sạch viền.",
+   "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Hai biến thể khác nhau thật.",
+   "Mở .blend: 4.896 tam giác, không thiếu ảnh, không nút lỗi. Thu 160 px và đổi đen trắng: vẫn đọc ra bánh xe và bụi.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Bánh quay ngược chiều xe chạy. Ghi chú 'Bánh quay và khói cùng chiều chạy' trong status.json là sai. Đổi dấu góc quay.",
+   "Vành cam đứng yên khi lốp quay. Gắn KX-004_mam vào cùng trục với lốp.",
+   "Tốc độ bánh ở a và b như nhau (khoảng 8 km/giờ) dù b ghi 19 km/giờ. Tính góc quay theo tốc độ riêng từng biến thể, bán kính 0,478 m.",
+   "Mặt đất đứng yên nên trông như xe đỗ mà bánh quay. Cho mặt đất trôi về +Y cùng tốc độ.",
+   "Nhà nền là khối trơn; tấm chắn bùn là mảng đen phẳng; bụi biến thể a hơi trắng như bông.",
+   "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói."
+  ],
+  "nhan_xet": "Phần bụi cuộn, loãng và bắt nắng tốt. Bánh quay ngược, vành đứng yên là lỗi người xem thấy được, phải sửa rồi dựng lại clip.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-005",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip; phóng to vùng hạt.",
+   "Khung liền nhau: hạt trôi chậm (khoảng 0,8 px mỗi khung ở a, 1,1 px ở b). Khoảng 26% đốm sáng ở a và 23% ở b không tìm được ở khung sau.",
+   "Đếm hạt ở clip a: trung bình 105 hạt mỗi khung trong clip, gần 0 hạt trong kênh alpha của lop-alpha.webm. fx-alpha.png vẫn còn hạt (134).",
+   "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Không chớp.",
+   "Mở .blend: 20.162 tam giác, không thiếu ảnh, không nút lỗi. Khung 40: a có 1.025 hạt, b có 391 hạt.",
+   "Thu 160 px: thấy cửa sổ và luồng sáng, hạt bụi gần như mất.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "lop-alpha.webm mất hạt bụi trong kênh alpha, chỉ còn sương, nên ghép vào cảnh khác không ra bụi. Tách hạt và sương thành hai lớp, xuất hạt bằng PNG hoặc EXR, hoặc nén alpha nhẹ hơn, rồi đếm lại hạt sau khi giải mã.",
+   "Trong clip, hạt nhỏ nhòe thành vệt cong như con giun và đổi hình mỗi khung. Nhiều khả năng do ít mẫu cộng khử nhiễu ở 480×270. Tăng mẫu cho lớp hạt hoặc tắt khử nhiễu riêng lớp này, dựng ở 960×540.",
+   "Luồng sáng yếu hơn KX-003, hạt cỡ đều và trắng gắt ngoài vùng nắng. Tăng luồng sáng, giảm sáng hạt ở vùng tối.",
+   "v2/cache/ rỗng nhưng status.json vẫn liệt kê cache/; dữ liệu hạt nằm trong .blend, cần ghi lại cho đúng.",
+   "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
+  ],
+  "nhan_xet": "Ảnh tĩnh giống bụi thật trong nắng cửa sổ. Clip làm hạt méo hình và lớp ghép mất hạt nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-026",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip: nứt chạy từ gần ra xa, mảng đường nghiêng rồi rơi, bụi phụt, hố mở dần.",
+   "Khung 1 của clip a: vùng sắp sụt đã hiện thành mảng xám phẳng (67/58/50, gần như không có vân) giữa mặt đường tối có vân (49/43/36), cắt đứt vạch sơn giữa đường. Clip b cũng vậy.",
+   "Mở .blend: lớp HieuUng dùng vật liệu rút gọn (day_du = 0, màu phẳng), còn lớp Nen dùng vật liệu đủ. Nhóm nen_xa ở lớp HieuUng không bị bỏ cũng không bị khoét.",
+   "fx-alpha.png và lop-alpha.webm chứa cả nhà và đất phía xa dạng đục (alpha 255 ở mép khung).",
+   "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Độ sáng đổi từ từ, không chớp.",
+   "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Biến thể a rộng, b hẹp, khác nhau thật.",
+   "12.570 tam giác, không thiếu ảnh, không nút lỗi. Thu 160 px: a còn đọc ra đường nứt, b lộ mảng xám phẳng.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Vùng sắp sụt lộ ngay từ khung 1. Cho các mảng đường dùng vật liệu mặt đường đủ vân và vạch sơn ở lớp HieuUng, hoặc ẩn mảng tới khi vết nứt chạy tới.",
+   "Lớp alpha lẫn nhà và đất xa, chưa ghép được. Trong hàm lop() của nen_kx.py, khi san_khoet bật thì khoét (holdout) luôn nhóm nen_xa ở lớp HieuUng.",
+   "Mép mảng vỡ và vách hố là bê tông nhạt, phẳng, sạch. Cần lớp nhựa đen trên, đá dăm và đất dưới, mép vỡ lởm chởm.",
+   "Nhà nền là khối trơn không cửa sổ, chưa ra Thành Phố Số 9.",
+   "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói."
+  ],
+  "nhan_xet": "Diễn biến sụt đường đúng ý, nhưng mảng xám lộ trước khi nứt và lớp alpha dính cảnh nền. Phải sửa và dựng lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

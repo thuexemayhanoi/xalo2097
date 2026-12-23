@@ -30,7 +30,7 @@ class Nguoi:
         bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False); MH.enable(); kw.setdefault('rig', 'default'); h = MH.make_person(s.ma, **kw); s.body, s.rig = h['mesh'], h['rig']; s.rig.name = s.ma + '_rig'; s.doc_phu(); return s
     def tao(s, gioi, tuoi, nang, cao, co, chau_a=.92, mat=None, da='middleage_asian_male', cao_m=None, ten_rig=None, lech=.5):
         """Dựng người mới: thông số thân, gương mặt riêng (mat = {target: trọng số}, target hai bên viết không có l-/r-), da, xương, mắt, răng, lưỡi."""
-        MH.enable(); HS, TS = MH.svc('HumanService'), MH.svc('TargetService'); m = TS.get_default_macro_info_dict(); m.update(gender=gioi, age=tuoi, weight=nang, height=cao, muscle=co); m['race'] = dict(african=0., asian=chau_a, caucasian=round(1 - chau_a, 3)); b = HS.create_human(macro_detail_dict=m); b.name = s.ma + '_than'; G = random.Random(int(s.ma[6:9]) * 97 + len(s.ma)); goc = Path(sys.modules[HS.__module__].__file__).parents[1] / 'data/targets'; tat = {f.name[:-10]: f for f in goc.rglob('*.target.gz')}; D = {}
+        MH.enable(); HS, TS = MH.svc('HumanService'), MH.svc('TargetService'); m = TS.get_default_macro_info_dict(); m.update(gender=gioi, age=tuoi, weight=nang, height=cao, muscle=co); m['race'] = dict(african=0., asian=chau_a, caucasian=round(1 - chau_a, 3)); b = HS.create_human(macro_detail_dict=m); b.name = s.ma + '_than'; G = random.Random(int(s.ma[6:9]) * 97 + sum(map(ord, s.ma))); goc = Path(sys.modules[HS.__module__].__file__).parents[1] / 'data/targets'; tat = {f.name[:-10]: f for f in goc.rglob('*.target.gz')}; D = {}
         for k, w in (mat or {}).items():
             if k in tat: D[k] = w
             else: assert 'l-' + k in tat, k; D['l-' + k] = w * (1 + G.uniform(-.12, .12)); D['r-' + k] = w * (1 + G.uniform(-.12, .12))
@@ -161,7 +161,7 @@ def moc_mat(s):
     e = hinh_goc(s, s.phu.get('high-poly') or s.phu.get('low-poly')); L, Rr = e[e[:, 0] > 0].mean(0), e[e[:, 0] < 0].mean(0); return Vector(L), Vector(Rr)
 def thuoc_tinh(s, ten, v):
     a = s.body.data.attributes.get(ten) or s.body.data.attributes.new(ten, 'FLOAT', 'POINT'); a.data.foreach_set('value', np.asarray(v, np.float32))
-def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None):
+def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None):
     """Da: tán xạ dưới da nhẹ, lỗ chân lông mịn, vùng trán–mũi hơi bóng, má mũi tai hơi hồng. Không đổi khối mặt."""
     P = hinh_goc(s); L, Rr = moc_mat(s); d = (L - Rr).length; c = (L + Rr) / 2; f = lambda x, y, z, r: np.exp(-(((P - np.array([x, y, z])) / np.array(r)) ** 2).sum(1)); y = c.y - .02
     bong = np.clip(f(0, y - .02, c.z + .75 * d, (.8 * d, .06, .5 * d)) + f(0, y - .035, c.z - .55 * d, (.26 * d, .05, .6 * d)) + .5 * f(0, y - .01, c.z - 2.0 * d, (.4 * d, .05, .25 * d)), 0, 1); hong = np.clip(sum(f(e * .72 * d, y, c.z - .75 * d, (.42 * d, .06, .36 * d)) for e in (-1, 1)) + 1.1 * f(0, y - .035, c.z - .72 * d, (.24 * d, .05, .25 * d)), 0, 1)
@@ -175,6 +175,7 @@ def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None):
         T = _toado(N); at = lambda t: (lambda n: (setattr(n, 'attribute_name', t), n.outputs['Fac'])[1])(N.new('ShaderNodeAttribute')); col = _mau(K, b)
         for n in [n for n in N if n.type == 'ATTRIBUTE' and n.attribute_name == 'Khai_stubble']:   # râu lún phún: chấm li ti thay cho mảng xám phẳng
             for l in list(n.outputs['Fac'].links): K.new(_mt(N, K, 'MULTIPLY', at('da_rau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 1700, 1), .47, .60), .42), .10), True), l.to_socket)
+        if nhan: col = _tron(N, K, .8, col, nhan, 'MULTIPLY')
         if not m.name.endswith(('.lips', 'nails')):
             col = _tron(N, K, _mt(N, K, 'MULTIPLY', at('da_hong'), do_ * 2.2), col, (.62, .20, .13), 'SOFT_LIGHT'); g = _map(N, K, _nhieu(N, K, T, 38, 5, .62), .32, .68, .90, 1.08); col = _tron(N, K, 1.0, col, (lambda c_: (K.new(g, c_.inputs[0]), K.new(g, c_.inputs[1]), K.new(g, c_.inputs[2]), c_.outputs[0])[3])(N.new('ShaderNodeCombineXYZ')), 'MULTIPLY')
             if tan: h = _map(N, K, _nhieu(N, K, T, 260, 2), .66, .74, 0, tan); col = _tron(N, K, h, col, (.20, .09, .045))

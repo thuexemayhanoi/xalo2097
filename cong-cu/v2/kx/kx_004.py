@@ -3,7 +3,7 @@ import math, random, bpy
 import numpy as np
 import hat_gn as hg
 from nen import Luoi, R, Vector, Matrix
-from kx_001 import san
+from kx_001 import san, vl_nha
 LUA = [(.0, (.10, .008, .001)), (.22, (.75, .09, .010)), (.50, (1, .30, .04)), (.80, (1, .56, .16)), (1.0, (1, .80, .42))]
 
 def ngoai(D, vl='027', r=34, trat=.5, tl=.45, troi=((.40, .36, .31), (.14, .17, .22)), nang=(3.2, (1, .80, .56), (-6, 4, 3.2)), nha=9, ph=14, seed=3, manh=1.0, cao=.8):
@@ -12,7 +12,7 @@ def ngoai(D, vl='027', r=34, trat=.5, tl=.45, troi=((.40, .36, .31), (.14, .17, 
     if nha:
         g = random.Random(seed); L = Luoi()
         for i in range(46): a = math.tau * (i + g.uniform(-.3, .3)) / 46; q = r * g.uniform(.80, .93); h = g.uniform(.35, 1) * nha; L.box((q * math.cos(a), q * math.sin(a), h / 2), (g.uniform(1.6, 3.6), g.uniform(1.6, 3), h), 0, 1, (0, 0, math.degrees(a) + g.uniform(-8, 8)))
-        c = [x * .62 + y * .25 for x, y in zip(troi[0], (.12, .12, .13))]; D.xa(D.them('nha_xa', L, D.tron('nha_mo', c, .95, 0, .28)))
+        c = [x * .62 + y * .25 for x, y in zip(troi[0], (.12, .12, .13))]; D.xa(D.them('nha_xa', L, vl_nha(D, c)))
     if nang: D.den('nang', 'SUN', nang[2], nang[0], nang[1], 1.2, (0, 0, 0))
     if ph: D.den('phu', 'AREA', (4, -5, 5), ph * 10, (.58, .74, 1), 4, (0, 0, .5))
 
@@ -21,14 +21,18 @@ def lap_loe(D, ten, loc, col, gia, size=.3, k='a', seed=1, tan=(2.1, 3.3, 1.2)):
     q = bpy.data.lights.new(f'{D.ma}_{ten}', 'POINT'); q.color = col; q.shadow_soft_size = size; o = bpy.data.objects.new(q.name, q); D.cl.objects.link(o); o.location = loc; g = random.Random(seed); P = [g.uniform(0, 6) for _ in tan]; D.dong(q, 'energy', lambda f: gia * (.86 + .14 * sum(math.sin(f / 24 * t * 2 + p) for t, p in zip(tan, P)) / len(tan)), buoc=2); D.dong(o, 'location', lambda f: loc[2] + size * .35 * math.sin(f / 24 * 2.6 + P[0]), 2, 2); return q
 
 def k004(D):  # bụi đường cuốn sau bánh: bánh quay tại chỗ, mặt đường trôi về sau; a chậm, b nhanh
-    ngoai(D, '043', 32, .3, .5, ((.50, .43, .34), (.17, .20, .25)), (4.2, (1, .82, .58), (-6, 3.2, 3.6)), 6, 26); cam = D.vl('004', .6, .6, .4); thep = D.vl('002', .6, .5, .5); den = D.vl('019', .6, .5, 0); go = D.vl('034', .6, .5, .4, 1.0, 2)
+    ngoai(D, '043', 32, .3, .5, ((.50, .43, .34), (.17, .20, .25)), (4.2, (1, .82, .58), (-6, 3.2, 3.6)), 0, 26); V_ = (2.3, 5.3); g = random.Random(8); L = Luoi(); y = -52
+    while y < 24: r_ = g.uniform(2.6, 5.4); h = g.uniform(2.4, 7.5); L.box((g.uniform(24, 27), y + r_ / 2, h / 2), (4, r_, h), 0, 1); y += r_ + g.choice((.25, .3, 2.4))
+    nha = D.xa(D.them('nha_xa', L, vl_nha(D, (.335, .295, .240)))); mat = D.sc.objects['KX-004_mat_dat']; mat.data.transform(Matrix.Diagonal((2.1, 2.1, 1, 1)))
+    def chay(idb, path, i, he):  # quãng đường theo tốc độ từng biến thể
+        d = idb.driver_add(path, i).driver; v = d.variables.new(); v.name = 'b'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = D.sc; v.targets[0].data_path = '["bien_the"]'; d.expression = f'(frame-1)/24*({V_[0]} if b < 1.5 else {V_[1]})*{he:.6g}'
+    [chay(q, 'location', 1, 1.0) for q in (mat, nha)]; cam = D.vl('004', .6, .6, .4); thep = D.vl('002', .6, .5, .5); den = D.vl('019', .6, .5, 0); go = D.vl('034', .6, .5, .4, 1.0, 2)
     for i, x in enumerate((-.34, .02)):  # bánh kép: lốp kho quay quanh trục x
-        o = D.dat('DAOCU-027', (0, 0, 0)); o.name = f'KX-004_lop_quay_{i}'; e = bpy.data.objects.new(f'KX-004_truc_quay_{i}', None); D.cs.objects.link(e); e.location = (x + .16, 0, .478); o.parent = e; o.rotation_euler = (0, 0, R(90)); o.location = (0, 0, -.478); D.dong(e, 'rotation_euler', lambda f: -f / 24 * 2.3 / .478, 0, 2)
-        for q in e.animation_data.action.fcurves: [setattr(k, 'interpolation', 'LINEAR') for k in q.keyframe_points]
-    L = Luoi().lathe([(0, -.16), (.10, -.16), (.13, -.12), (.25, -.10), (.265, -.13), (.275, -.13), (.275, .13), (.25, .10), (.12, .06), (.10, .16), (0, .16)], (.18, 0, .478), 'X', 40); [L.hexb((.045, .095 * math.cos(R(a)), .478 + .095 * math.sin(R(a))), .016, .014, '-X') for a in range(0, 360, 45)]; D.them('mam', L, cam); L = Luoi().box((.62, -.4, .92), (.10, 5.2, .20), .008, 2); L.box((-.02, -.3, 1.16), (1.9, 5.0, .06), .01, 2); D.them('khung', L, thep); L = Luoi(); [L.box((-1.0, -.3, 1.30 + i * .20), (.05, 5.0, .17), .008, 2) for i in range(4)]; D.them('thanh_thung', L, go)
+        o = D.dat('DAOCU-027', (0, 0, 0)); o.name = f'KX-004_lop_quay_{i}'; e = bpy.data.objects.new(f'KX-004_truc_quay_{i}', None); D.cs.objects.link(e); e.location = (x + .16, 0, .478); o.parent = e; o.rotation_euler = (0, 0, R(90)); o.location = (0, 0, -.478); chay(e, 'rotation_euler', 0, 1 / .478)
+    L = Luoi().lathe([(0, -.16), (.10, -.16), (.13, -.12), (.25, -.10), (.265, -.13), (.275, -.13), (.275, .13), (.25, .10), (.12, .06), (.10, .16), (0, .16)], (.18, 0, .478), 'X', 40); [L.hexb((.045, .095 * math.cos(R(a)), .478 + .095 * math.sin(R(a))), .016, .014, '-X') for a in range(0, 360, 45)]; mam = D.them('mam', L, cam); mam.parent = e; mam.matrix_parent_inverse = Matrix.Translation(-e.location); L = Luoi().box((.62, -.4, .92), (.10, 5.2, .20), .008, 2); L.box((-.02, -.3, 1.16), (1.9, 5.0, .06), .01, 2); D.them('khung', L, thep); L = Luoi(); [L.box((-1.0, -.3, 1.30 + i * .20), (.05, 5.0, .17), .008, 2) for i in range(4)]; D.them('thanh_thung', L, go)
     L = Luoi().prism([(.62 * math.cos(R(a)), .62 * math.sin(R(a))) for a in range(20, 165, 8)] + [(.60 * math.cos(R(a)), .60 * math.sin(R(a))) for a in range(164, 19, -8)], .72, (0, 0, .52), (90, 0, 90), .002); D.them('chan_bun', L, den); L = Luoi().box((0, .66, .44), (.66, .012, .50), .004, 1); D.them('tam_chan_bun', L, den)
     vl = D.vl_khoi('bui_duong', (.74, .62, .46), 15, hap=(.72, .60, .46), di=.30, hat=3.8, mon=.40, troi=(0, 1.2, .2), tro=.62); [D.khoi(k, vl, tl=1.0, nang=((-6, 3.2, 3.6), 9)) for k in 'ab']
-    return dict(goc=((-3.6, 2.9, 1.05), (.1, 1.25, .62), 30), phoi=.0, anh=(70, 90), spp=9, note='Bánh quay và khói cùng chiều chạy; mật độ và gió theo tốc độ: a khoảng 8 km/h, b khoảng 19 km/h')
+    return dict(goc=((-3.6, 2.9, 1.05), (.1, 1.25, .62), 30), phoi=.0, anh=(70, 90), spp=9, note='Xe chạy về -Y: đỉnh bánh đi tới trước, mặt đất và nhà xa trôi về +Y đúng tốc độ; a 2,3 m/s (8 km/h), b 5,3 m/s (19 km/h), góc quay bánh = quãng đường / 0,478 m')
 
 def k006(D):  # hơi nước phụt mạnh rồi tan: a từ miệng két nước nóng, b xì ngang từ khớp ống
     san(D, '031', 12, .6, .5, y0=-6, y1=6); D.phong((.055, .066, .080), (.012, .015, .020), y=5.6, cao=7); thep = D.vl('002', .6, .5, .5); cam = D.vl('004', .6, .55, .45); L = Luoi().box((0, .46, .34), (1.5, .7, .06), .008, 2); [L.box((x, y, .155), (.06, .06, .31), .006, 1) for x in (-.68, .68) for y in (.16, .76)]; D.them('be_ke', L, thep); D.dat('DAOCU-032', (0, .42, .37), 0)

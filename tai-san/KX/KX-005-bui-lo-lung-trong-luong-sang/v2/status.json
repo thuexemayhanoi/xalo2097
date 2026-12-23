@@ -1,22 +1,69 @@
 {
   "ma": "KX-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Sương và ánh cửa sổ theo fog.c; hạt bụi tái hiện bằng hình học và chuyển động chậm.; thuộc chủ dự án.",
-  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
-  "ten": "Bụi xưởng",
-  "render_giay": [
-    31.02,
-    35.42,
-    15.56
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac_boi_canh": 20174,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "4.22 MB",
+    "b": "1.62 MB"
+  },
+  "goc_dat": "KX-005_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-005.blend",
+    "cache/"
   ],
-  "tong_giay": 82.16,
-  "ram_dinh_mib": 498.0,
-  "preset": [
-    0.65,
-    1.1
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 5,
+  "giay_moi_khung": 9.0,
+  "tong_giay_render": 1098,
+  "ram_dinh_mib": 953.1,
+  "loi_con_lai": [
+    "lop-alpha.webm mất hạt bụi trong kênh alpha, chỉ còn sương, nên ghép vào cảnh khác không ra bụi. Tách hạt và sương thành hai lớp, xuất hạt bằng PNG hoặc EXR, hoặc nén alpha nhẹ hơn, rồi đếm lại hạt sau khi giải mã.",
+    "Trong clip, hạt nhỏ nhòe thành vệt cong như con giun và đổi hình mỗi khung. Nhiều khả năng do ít mẫu cộng khử nhiễu ở 480×270. Tăng mẫu cho lớp hạt hoặc tắt khử nhiễu riêng lớp này, dựng ở 960×540.",
+    "Luồng sáng yếu hơn KX-003, hạt cỡ đều và trắng gắt ngoài vùng nắng. Tăng luồng sáng, giảm sáng hạt ở vùng tối.",
+    "v2/cache/ rỗng nhưng status.json vẫn liệt kê cache/; dữ liệu hạt nằm trong .blend, cần ghi lại cho đúng.",
+    "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
   ],
-  "layer": "Beauty + FX_RGBA",
-  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
-  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+  "cap_nhat": "2026-12-23",
+  "ghi_chu": "Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip; phóng to vùng hạt.",
+    "Khung liền nhau: hạt trôi chậm (khoảng 0,8 px mỗi khung ở a, 1,1 px ở b). Khoảng 26% đốm sáng ở a và 23% ở b không tìm được ở khung sau.",
+    "Đếm hạt ở clip a: trung bình 105 hạt mỗi khung trong clip, gần 0 hạt trong kênh alpha của lop-alpha.webm. fx-alpha.png vẫn còn hạt (134).",
+    "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Không chớp.",
+    "Mở .blend: 20.162 tam giác, không thiếu ảnh, không nút lỗi. Khung 40: a có 1.025 hạt, b có 391 hạt.",
+    "Thu 160 px: thấy cửa sổ và luồng sáng, hạt bụi gần như mất.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "16"
 }

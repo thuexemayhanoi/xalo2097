@@ -1,22 +1,64 @@
 {
   "ma": "KX-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Thể tích xưởng lấy hướng sáng cửa sổ trong fog.c; pha mật độ nhẹ để không che nền.; thuộc chủ dự án.",
-  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
-  "ten": "Khói nhẹ",
-  "render_giay": [
-    68.28,
-    60.7,
-    29.29
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac_boi_canh": 1724,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {},
+  "goc_dat": "KX-003_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-003.blend"
   ],
-  "tong_giay": 158.39,
-  "ram_dinh_mib": 498.0,
-  "preset": [
-    0.6,
-    1.13
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 3,
+  "giay_moi_khung": 17.18,
+  "tong_giay_render": 3126,
+  "ram_dinh_mib": 905.0,
+  "loi_con_lai": [
+    "Xưởng chưa có trần: góc trên bên phải lộ mảng trời trắng (khoảng 0,8% khung) ở cả hai biến thể. Thêm trần hoặc chỉnh máy quay.",
+    "Lớp alpha in bóng tủ và bàn của cảnh mẫu, chỉ hợp cảnh này. Vào cảnh khác thì dựng lại từ .blend.",
+    "Khói trôi rất chậm, gần như đứng yên ở clip 5 giây.",
+    "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
   ],
-  "layer": "Beauty + FX_RGBA",
-  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
-  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+  "cap_nhat": "2026-12-23",
+  "ghi_chu": "Độ dày chỉnh ở nút do_dac trong vật liệu sương; a mỏng, b dày. Sương tính bằng nhiễu trôi trong vật liệu nên không cần tệp bộ nhớ đệm",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip.",
+    "ffprobe: clip-a 120 khung ở 24 khung/giây, clip-b 60 khung ở 12 khung/giây, đều 480×270, 5,0 giây. Không chớp.",
+    "Luồng sáng qua song cửa khớp với ô nắng trên sàn; a mỏng, b dày hơn rõ.",
+    "Lớp alpha trong suốt thật (54–124), phủ cả khung vì là sương.",
+    "Mở .blend: 1.712 tam giác, không thiếu ảnh, không nút lỗi. Khói là nhiễu thủ tục trong .blend, không có file bộ nhớ đệm.",
+    "Thu 160 px và đổi đen trắng: cửa sổ và luồng sáng vẫn rõ.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "16"
 }

@@ -413,3 +413,4 @@
 - V2 lô 13 (2026-12-23): Đạt DAOCU-026, DAOCU-034, DAOCU-037, DAOCU-044, DAOCU-054, DAOCU-057, DAOCU-058, DAOCU-059; Lỗi DAOCU-019, DAOCU-056; Chờ QA không. Đạt ≥85: 77 · Lỗi: 9 · Chờ QA: 0 · Còn lại: 612 · Tổng: 698. Kế tiếp: VL lô 14.
 - V2 lô 14 (2026-12-23): Đạt VL-014, VL-020, VL-023, VL-025, VL-034; Lỗi VL-015, VL-022, VL-024, VL-031, VL-046; Chờ QA không. Đạt ≥85: 81 · Lỗi: 8 · Chờ QA: 0 · Còn lại: 609 · Tổng: 698. Kế tiếp: DAOCU-055, 060, 061; MAY-002; CANH-009; KX-001.
 - V2 lô 15 (2026-12-23): Đạt VL-015, VL-046, VL-053; Lỗi VL-022, VL-024, VL-031, VL-049, VL-050, VL-051, VL-054; Chờ QA không. Đạt ≥85: 84 · Lỗi: 10 · Chờ QA: 0 · Còn lại: 604 · Tổng: 698. Kế tiếp: VL-055 (lô 16).
+- V2 lô 16 (2026-12-23): Đạt KX-001, KX-002, KX-003; Lỗi KX-004, KX-005, KX-026; Chờ QA không. Đạt ≥85: 87 · Lỗi: 13 · Chờ QA: 0 · Còn lại: 598 · Tổng: 698. Kế tiếp: Vật liệu VL-022, 024, 031, 049, 050, 051, 054, 055, 057, 060; nhân vật NGUOI-001, 021, 022.

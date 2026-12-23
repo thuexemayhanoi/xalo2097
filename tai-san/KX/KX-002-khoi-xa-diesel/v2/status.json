@@ -1,22 +1,69 @@
 {
   "ma": "KX-002",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Vệt khói loãng theo độ cao, dựa cách bố trí nguồn trong trau-sat-gara/fog.c; thay tốc độ trong tham số khi dựng lại.; thuộc chủ dự án.",
-  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
-  "ten": "Khói xả",
-  "render_giay": [
-    48.7,
-    90.2,
-    45.13
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac_boi_canh": 6296,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "6.03 MB",
+    "b": "8.38 MB"
+  },
+  "goc_dat": "KX-002_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-002.blend",
+    "cache/"
   ],
-  "tong_giay": 184.21,
-  "ram_dinh_mib": 498.0,
-  "preset": [
-    0.67,
-    1.16
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 2,
+  "giay_moi_khung": 5.7,
+  "tong_giay_render": 695,
+  "ram_dinh_mib": 1018.7,
+  "loi_con_lai": [
+    "Biến thể a: khói ra khỏi mép trên khung khi còn đậm (alpha 214/255), nên chưa thấy đoạn loãng dần. Lùi máy hoặc cho tan sớm hơn.",
+    "Khói bắt đầu hơi cách miệng ống, rõ hơn ở biến thể b. Hạ và dời nguồn khói vào trong miệng ống.",
+    "Khói hơi mềm nét, mặt đất phía xa bị nhòe.",
+    "Chuỗi VDB chưa vào git nhưng cũng chưa có .gitignore chặn; git add cả thư mục là lọt vào. status.json chưa ghi cách dựng lại VDB từ npz, nên người tải kho về mở .blend sẽ không thấy khói.",
+    "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
   ],
-  "layer": "Beauty + FX_RGBA",
-  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
-  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+  "cap_nhat": "2026-12-23",
+  "ghi_chu": "Mật độ và hướng khói theo tốc độ xe: a xe nổ tại chỗ, b xe tăng tốc có gió lùa",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip: khói cuộn lên liên tục, không giật.",
+    "ffprobe: ba file đều 480×270, 5,0 giây, 60 khung. Độ sáng gần như không đổi, không chớp.",
+    "Lớp alpha trong suốt thật (0–252), ghép thử lên nền xám sạch viền, đúng màu.",
+    "Mở .blend: 6.296 tam giác, không thiếu ảnh, không nút lỗi.",
+    "Bộ nhớ đệm: npz có đủ 120 khung mỗi biến thể; so khung 1, 60, 120 với VDB lệch không quá 0,0002. Lưới a và b khác nhau thật (a thẳng đứng, b ngả theo gió).",
+    "Thu 160 px và đổi đen trắng: khói và ống xả vẫn tách nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "16"
 }

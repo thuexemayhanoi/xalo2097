@@ -183,11 +183,11 @@
  ],
  "VL-024": [
   "Do_gi là độ phủ sương muối",
-  "Lông chim băng lặp theo ba cỡ, mặt rộng trên 15 m nên đổi Hat_giong"
+  "Hoa băng dồn về mép theo hộp bao của vật, vật cong không có khung thì phân bố theo nhiễu"
  ],
  "VL-031": [
-  "Do_gi là độ thấm dầu",
-  "Vết nứt hiếm, mặt nhỏ dưới 1 m có thể không có vết nào"
+  "Vết nứt hiếm, mặt nhỏ dưới 1 m có thể không có vết nào",
+  "Do_gi không dùng ở vật liệu này; độ thấm dầu chỉnh bằng Do_ban"
  ],
  "VL-046": [
   "Do_gi là diện tích vũng",

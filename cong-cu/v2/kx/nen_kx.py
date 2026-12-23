@@ -119,8 +119,8 @@ class Kx(Canh):
         """Hạt phát sáng: thuộc tính 'sang' chọn màu trên dải moc và độ chói."""
         m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); o = N.new('ShaderNodeOutputMaterial'); a = N.new('ShaderNodeAttribute'); a.attribute_name = 'sang'; r = N.new('ShaderNodeValToRGB'); e = r.color_ramp.elements
         for i, (t, c) in enumerate(moc): q = e[i] if i < 2 else e.new(t); q.position = t; q.color = (*c, 1)
-        K.new(a.outputs[0], r.inputs[0]); w = N.new('ShaderNodeMath'); w.operation = 'MULTIPLY'; w.name = 'do_sang'; w.inputs[1].default_value = manh; K.new(a.outputs[0], w.inputs[0]); x = N.new('ShaderNodeEmission'); K.new(r.outputs[0], x.inputs[0]); K.new(w.outputs[0], x.inputs[1]); K.new(x.outputs[0], o.inputs[0]); m.cycles.emission_sampling = 'NONE'; return m
-    vet = hg.Vet
+        K.new(a.outputs[0], r.inputs[0]); w = N.new('ShaderNodeMath'); w.operation = 'MULTIPLY'; w.name = 'do_sang'; w.inputs[1].default_value = manh; K.new(a.outputs[0], w.inputs[0]); x = N.new('ShaderNodeEmission'); K.new(r.outputs[0], x.inputs[0]); K.new(w.outputs[0], x.inputs[1]); K.new(x.outputs[0], o.inputs[0]); m.cycles.emission_sampling = 'NONE'; s.co_hat = True; v = N.new('ShaderNodeVectorMath'); v.operation = 'SCALE'; K.new(r.outputs[0], v.inputs[0]); K.new(w.outputs[0], v.inputs['Scale']); q = N.new('ShaderNodeOutputAOV'); q.aov_name = 'hat'; K.new(v.outputs[0], q.inputs['Color']); q = N.new('ShaderNodeOutputAOV'); q.aov_name = 'hat_che'; q.inputs['Value'].default_value = 1; return m   # hạt ghi riêng ra kênh 'hat' để không bị khử nhiễu làm nhòe
+    co_hat = False; vet = hg.Vet
     def luoi_dong(s, k, ten, fn, T, vl, buoc=3, co=None, uv=None):
         """fn(f) → (đỉnh, bọt): lưới hoặc đám điểm biến dạng theo mốc."""
         o, d, b = hg.tao_luoi(f'{s.ma}_{ten}_{k}', fn, T, s.sc.frame_end, buoc, vl, co, uv); s.vao(o, k); s.vao(d, k); s.dem_[k] = s.dem_.get(k, 0) + b; s.hat_.append(o); s.soat(o, k, ten); return o
@@ -148,6 +148,7 @@ class Kx(Canh):
             o = O.pop(); c = getattr(o, 'instance_collection', None)
             if c and c.name not in kho: kho.add(c.name); O += list(c.all_objects)
             if o.type in ('MESH', 'CURVE'): s.vl_nen_ |= {x.material for x in o.material_slots if x.material}
+        s.vl_nen_ -= {x.material for c in s.cf.values() for o in c.objects if o.type == 'MESH' for x in o.material_slots if x.material}   # vật liệu có mặt trên mảnh hiệu ứng thì giữ đủ vân
         M = []
         for m in sorted(s.vl_nen_, key=lambda m: m.name):
             if m.library or not m.use_nodes or 'nhe_toa_do' in m.node_tree.nodes: continue
@@ -169,10 +170,20 @@ class Kx(Canh):
                 n = lc.name
                 if n in [c.name for c in s.cf.values()]: lc.indirect_only = vl is a
                 elif n == s.cs.name: lc.holdout = vl is b
-                elif n == s.cx.name: lc.exclude = vl is b and not s.san_khoet
+                elif n == s.cx.name: lc.exclude = vl is b and not s.san_khoet; lc.holdout = vl is b and s.san_khoet
             vl['day_du'] = 1.0 if vl is a else 0.0; vl.use_pass_combined = True; vl.cycles.denoising_store_passes = False
         sc.use_nodes = True; nt = sc.node_tree; N, K = nt.nodes, nt.links; N.clear(); r1 = N.new('CompositorNodeRLayers'); r1.layer = 'Nen'; r1.name = 'lop_nen'; r2 = N.new('CompositorNodeRLayers'); r2.layer = 'HieuUng'; r2.name = 'lop_hieu_ung'; ov = N.new('CompositorNodeAlphaOver'); K.new(r1.outputs[0], ov.inputs[1]); ra = ov.outputs[0]
-        dn = N.new('CompositorNodeDenoise'); dn.name = 'khu_nhieu_alpha'; dn.prefilter = 'NONE'; dn.use_hdr = False; K.new(r2.outputs['Alpha'], dn.inputs['Image']); bw = N.new('CompositorNodeRGBToBW'); K.new(dn.outputs[0], bw.inputs[0]); sa = N.new('CompositorNodeSetAlpha'); sa.mode = 'REPLACE_ALPHA'; K.new(r2.outputs[0], sa.inputs[0]); K.new(bw.outputs[0], sa.inputs[1]); K.new(sa.outputs[0], ov.inputs[2])  # kênh alpha của khói cũng khử nhiễu
+        anh = r2.outputs[0]
+        if s.co_hat:   # tách hạt khỏi ảnh gộp → khử nhiễu phần còn lại → cộng hạt trở lại, hạt giữ nguyên nét
+            [(q := b.aovs.add(), setattr(q, 'name', t), setattr(q, 'type', k)) for t, k in (('hat', 'COLOR'), ('hat_che', 'VALUE'))]; b.cycles.use_denoising = False; b.cycles.denoising_store_passes = True
+            def tron(kieu, x, y): q = N.new('CompositorNodeMixRGB'); q.blend_type = kieu; q.inputs[0].default_value = 1; [K.new(v, q.inputs[i]) if not isinstance(v, tuple) else setattr(q.inputs[i], 'default_value', v) for i, v in ((1, x), (2, y))]; return q.outputs[0]
+            d2 = N.new('CompositorNodeDenoise'); d2.name = 'khu_nhieu_khong_hat'; K.new(tron('LIGHTEN', tron('SUBTRACT', r2.outputs[0], r2.outputs['hat']), (0, 0, 0, 1)), d2.inputs['Image']); [K.new(r2.outputs[t], d2.inputs[t.split()[-1]]) for t in ('Denoising Albedo', 'Denoising Normal')]; anh = tron('ADD', d2.outputs[0], r2.outputs['hat'])
+        dn = N.new('CompositorNodeDenoise'); dn.name = 'khu_nhieu_alpha'; dn.prefilter = 'NONE'; dn.use_hdr = False; K.new(r2.outputs['Alpha'], dn.inputs['Image']); bw = N.new('CompositorNodeRGBToBW'); K.new(dn.outputs[0], bw.inputs[0]); sa = N.new('CompositorNodeSetAlpha'); sa.mode = 'REPLACE_ALPHA'; K.new(anh, sa.inputs[0]); al = bw.outputs[0]
+        if s.co_hat:   # độ đục của hạt: phần che hoặc độ chói, lấy số lớn hơn, để ghép lên cảnh khác vẫn giữ màu
+            sp = N.new('CompositorNodeSeparateColor'); K.new(r2.outputs['hat'], sp.inputs[0])
+            def lon(x, y, kep=False): q = N.new('CompositorNodeMath'); q.operation = 'MAXIMUM'; q.use_clamp = kep; K.new(x, q.inputs[0]); K.new(y, q.inputs[1]); return q.outputs[0]
+            al = lon(lon(al, r2.outputs['hat_che']), lon(lon(sp.outputs[0], sp.outputs[1]), sp.outputs[2]), True)
+        K.new(al, sa.inputs[1]); K.new(sa.outputs[0], ov.inputs[2])  # kênh alpha của khói cũng khử nhiễu
         if s.choi: g = N.new('CompositorNodeGlare'); g.glare_type = 'FOG_GLOW'; g.quality = 'MEDIUM'; g.threshold = s.choi[0]; g.size = s.choi[1]; g.mix = s.choi[2]; g.name = 'quang_sang'; K.new(ra, g.inputs[0]); ra = g.outputs[0]
         c = N.new('CompositorNodeComposite'); K.new(ra, c.inputs[0]); fo = N.new('CompositorNodeOutputFile'); fo.name = 'xuat_alpha'; fo.format.file_format = 'PNG'; fo.format.color_mode = 'RGBA'; fo.format.color_depth = '8'; fo.file_slots[0].path = 'fx-'; K.new(sa.outputs[0], fo.inputs[0]); s.fo = fo; [setattr(n, 'location', (i * 260, 0)) for i, n in enumerate(N)]
     choi = None; san_khoet = False  # san_khoet: hiệu ứng chui xuống dưới sàn nên sàn phải khoét
@@ -195,7 +206,9 @@ class Kx(Canh):
                 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', fr, '-i', str(al / '%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-crf', '24', '-b:v', '0', '-threads', '2', str(out / 'lop-alpha.webm')], check=True)
         chup(anh[0], out / 'preview.png', 1, 960, 540, spp * 2); shutil.move(tam / f'fx-{anh[0]:04d}.png', out / 'fx-alpha.png'); [chup(anh[1], out / f'bien-the-{k}.png', i + 2, 960, 540, spp * 2) for i, k in enumerate(s.bt[1:])]; s.fo.mute = True; sc.render.use_compositing = True
         sc['bien_the'] = 1; sc.camera = mq[0]; sc.update_tag(); sc.frame_set(anh[0]); sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.filepath = '//khung-'; s.fo.base_path = '//lop-alpha/'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True); ram = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1); shutil.rmtree(tam)
-        j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac_boi_canh=s.tri(), lop=dict(Nen='bối cảnh nhận ánh sáng và bóng của hiệu ứng', HieuUng='chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA'), bien_the=dict(chon='Scene["bien_the"]: 1 là a, 2 là b'), bo_nho_dem={k: f'{round(v / 1048576, 2)} MB' for k, v in s.dem_.items()}, goc_dat=f'{s.ma}_goc (kéo để đặt hiệu ứng vào cảnh khác)', khung=f'1–{N} ở 24 khung/giây', tep=['preview.png', 'bien-the-b.png', 'fx-alpha.png', 'clip-a.mp4', 'clip-b.mp4', 'lop-alpha.webm', f'{s.ma}.blend'] + (['cache/'] if s.dem_ else []), object_v1='giữ nguyên tên trong file, ẩn khi render', dao_cu_con_o_v1=s.thieu, nguon=nguon or 'Tự mô phỏng và dựng bằng mã trong dự án', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy', seed=int(s.ma[-3:]), giay_moi_khung=round(sum(tm) / len(tm), 2), tong_giay_render=round(sum(tm)), ram_dinh_mib=ram, loi_con_lai=[], cap_nhat=time.strftime('%Y-%m-%d'))
+        j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac_boi_canh=s.tri(), lop=dict(Nen='bối cảnh nhận ánh sáng và bóng của hiệu ứng', HieuUng='chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA'), bien_the=dict(chon='Scene["bien_the"]: 1 là a, 2 là b'), bo_nho_dem={k: f'{round(v / 1048576, 2)} MB' for k, v in s.dem_.items()}, goc_dat=f'{s.ma}_goc (kéo để đặt hiệu ứng vào cảnh khác)', khung=f'1–{N} ở 24 khung/giây', tep=['preview.png', 'bien-the-b.png', 'fx-alpha.png', 'clip-a.mp4', 'clip-b.mp4', 'lop-alpha.webm', f'{s.ma}.blend'] + ([f'cache/mo-phong-{k}.npz' for k in s.bt if (s.ck / f'mo-phong-{k}.npz').exists()]), object_v1='giữ nguyên tên trong file, ẩn khi render', dao_cu_con_o_v1=s.thieu, nguon=nguon or 'Tự mô phỏng và dựng bằng mã trong dự án', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy', seed=int(s.ma[-3:]), giay_moi_khung=round(sum(tm) / len(tm), 2), tong_giay_render=round(sum(tm)), ram_dinh_mib=ram, loi_con_lai=[], cap_nhat=time.strftime('%Y-%m-%d'))
+        if any((s.ck / f'mo-phong-{k}.npz').exists() for k in s.bt): j['dung_lai_bo_nho_dem'] = f'Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem {s.ma} để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.'
+        else: j['bo_nho_dem_nam_o'] = 'Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài'
         if note: j['ghi_chu'] = note
         (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n'); print('V2_KX', s.ma, 'giây/khung', j['giay_moi_khung'], 'tổng', j['tong_giay_render'], 'RAM', ram, j['bo_nho_dem'], flush=True)
 

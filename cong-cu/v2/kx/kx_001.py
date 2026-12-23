@@ -7,6 +7,20 @@ from lo_001 import arc, smooth
 def san(D, code='026', kho=16, ban=.5, xuoc=.4, gi=0, tl=1.0, y0=-18, y1=18):
     L = Luoi().grid(24, 24, lambda u, v: Vector(((u - .5) * kho, y0 + (y1 - y0) * v, 0))); return D.xa(D.them('mat_san', L, D.vl(code, ban, xuoc, gi, tl), goc=180))
 
+def vl_nha(D, c, sang=.0, ten='nha_mo', tat=(.55, .60, .68), o=(1.25, 1.55)):
+    """Nhà phía xa: tường mờ sương, lưới cửa sổ theo hướng từng mặt tường, vài ô vỡ hoặc còn đèn."""
+    m = D.tron(ten, c, .95, 0, 0); nt = m.node_tree; N, K = nt.nodes, nt.links; b = next(n for n in N if n.type == 'BSDF_PRINCIPLED'); g = N.new('ShaderNodeNewGeometry')
+    def mt(op, x, y=None, z=None):
+        n = N.new('ShaderNodeMath'); n.operation = op
+        for i, w in enumerate((x, y, z)):
+            if w is not None: K.new(w, n.inputs[i]) if not isinstance(w, (int, float)) else setattr(n.inputs[i], 'default_value', w)
+        return n.outputs[0]
+    P, Q = N.new('ShaderNodeSeparateXYZ'), N.new('ShaderNodeSeparateXYZ'); tc = N.new('ShaderNodeTexCoord'); K.new(tc.outputs['Object'], P.inputs[0]); K.new(g.outputs['True Normal'], Q.inputs[0]); u = mt('DIVIDE', mt('SUBTRACT', mt('MULTIPLY', P.outputs[1], Q.outputs[0]), mt('MULTIPLY', P.outputs[0], Q.outputs[1])), o[0]); v = mt('DIVIDE', P.outputs[2], o[1]); trong = lambda x, a, b_: mt('MULTIPLY', mt('GREATER_THAN', x, a), mt('LESS_THAN', x, b_)); fu, fv = mt('FRACT', u), mt('FRACT', v); cs = mt('MULTIPLY', mt('MULTIPLY', trong(fu, .24, .76), trong(fv, .28, .80)), mt('LESS_THAN', mt('ABSOLUTE', Q.outputs[2]), .5)); W = N.new('ShaderNodeTexWhiteNoise'); W.noise_dimensions = '3D'; cb = N.new('ShaderNodeCombineXYZ'); K.new(mt('FLOOR', u), cb.inputs[0]); K.new(mt('FLOOR', v), cb.inputs[1]); K.new(Q.outputs[0], cb.inputs[2]); K.new(cb.outputs[0], W.inputs[0])
+    no = N.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = .55; no.inputs['Detail'].default_value = 5; K.new(tc.outputs['Object'], no.inputs['Vector']); x0 = N.new('ShaderNodeMix'); x0.data_type = 'RGBA'; K.new(no.outputs[0], x0.inputs[0]); x0.inputs[6].default_value = (*[q * .80 for q in c], 1); x0.inputs[7].default_value = (*[min(1, q * 1.22) for q in c], 1); x = N.new('ShaderNodeMix'); x.data_type = 'RGBA'; K.new(mt('MULTIPLY', cs, mt('ADD', .55, mt('MULTIPLY', W.outputs[0], .45))), x.inputs[0]); K.new(x0.outputs[2], x.inputs[6]); x.inputs[7].default_value = (*[q * t for q, t in zip(c, tat)], 1); K.new(x.outputs[2], b.inputs['Base Color'])
+    if sang: b.inputs['Emission Color'].default_value = (1, .66, .30, 1); K.new(mt('MULTIPLY', mt('MULTIPLY', cs, mt('GREATER_THAN', W.outputs[0], .90)), sang), b.inputs['Emission Strength'])
+    else: K.new(x.outputs[2], b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value = .28
+    return m
+
 def k001(D):  # tia lửa hàn: hạt nóng nảy sàn, tắt dần từ trắng vàng sang đỏ; ánh hàn chập chờn dưới 3 lần mỗi giây
     thep = D.vl('001', .55, .55, .30); den_ = D.vl('014', .6, .5, .3); san(D, '026', 16, .6, .5, y0=-8, y1=8); D.phong((.030, .036, .050), (.006, .008, .012), y=7.5)
     L = Luoi().box((0, .10, .305), (1.10, .030, .60), .004, 2); L.box((0, -.17, .021), (1.10, .56, .022), .004, 2); [L.box((e * .42, .28, .16), (.020, .34, .30), .003, 1) for e in (-1, 1)]; D.them('tam_han', L, thep); L = Luoi(); rnd = random.Random(1)
@@ -61,8 +75,8 @@ def k003(D):  # khói mỏng trong xưởng: sương thể tích trôi chậm, l
     return dict(goc=((-2.3, -3.3, 1.35), (.35, 1.2, 1.25), 27), phoi=.35, spp=12, spn=4, anh=(40, 90), buoc_tich=4, vsteps=64, note='Độ dày chỉnh ở nút do_dac trong vật liệu sương; a mỏng, b dày. Sương tính bằng nhiễu trôi trong vật liệu nên không cần tệp bộ nhớ đệm')
 
 def k005(D):  # bụi lơ lửng trong luồng sáng: hạt nhỏ trôi rất chậm, chỉ sáng khi đi qua vệt nắng
-    P0, h = goc_xuong(D, 900); L = Luoi().box((-.2, -1.1, 1.45), (6.0, 5.8, 2.85), 0, 1); q = D.them('vung_suong', L, vl_suong(D, 'suong_nen', .045)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'ab')
-    vl = D.vl_sang('hat_bui', [(0, (1, .70, .38)), (1, (1, .88, .66))], 9)
+    P0, h = goc_xuong(D, 900); L = Luoi().box((-.2, -1.1, 1.45), (6.0, 5.8, 2.85), 0, 1); q = D.them('vung_suong', L, vl_suong(D, 'suong_nen', .070)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, 'ab')
+    vl = D.vl_sang('hat_bui', [(0, (1, .62, .30)), (1, (1, .84, .58))], 6)
     for k, n, ds in (('a', 5200, 1.0), ('b', 2100, 2.1)):  # a bụi mịn dày, b hạt to thưa, trôi nhanh hơn
         g = np.random.default_rng(50 + ord(k)); X = np.stack([g.uniform(-1.9, 1.7, n), g.uniform(-2.2, 1.7, n), g.uniform(.1, 2.7, n)], 1); ph = g.uniform(0, math.tau, (n, 3, 3)); w = g.gamma(4, .00042, n) * (1.35 if k == 'b' else 1) + .0006; tan = g.uniform(.25, 1, n); wf = g.uniform(.3, 1.1, (n, 3)); troi = np.array([.030, -.018, -.010]) * ds
         def khung(f, X=X, ph=ph, w=w, tan=tan, wf=wf, ds=ds):
@@ -71,4 +85,4 @@ def k005(D):  # bụi lơ lửng trong luồng sáng: hạt nhỏ trôi rất ch
             P = np.array(P0); d = p - P; s_ = (1.9 - P[1]) / d[:, 1]; c = P + d * s_[:, None]; x, z = c[:, 0], c[:, 2]; m = lambda q, G: np.min([np.abs(q - g_) for g_ in G], axis=0); trong_ = np.clip((np.minimum.reduce([.90 - np.abs(x), z - 1.27, 2.52 - z, m(x, (-.45, 0, .45)) - .022, m(z, (1.68, 2.10)) - .022])) / .03, 0, 1); lap = .65 + .35 * np.sin(wf[:, 0] * 5 * t + ph[:, 0, 0]); s = trong_ * tan * lap + .012; I = s > .02
             return D.vet(p[I], v[I], w[I], .01, s[I])
         D.hat(k, 'hat_bui', khung, vl)
-    return dict(goc=((-1.55, -2.5, 1.25), (.30, 1.1, 1.30), 36), phoi=.35, spp=8, spn=4, anh=(40, 90), buoc_tich=4, vsteps=64, note='Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa')
+    return dict(goc=((-1.55, -2.5, 1.25), (.30, 1.1, 1.30), 36), phoi=.35, spp=8, spn=4, anh=(40, 90), buoc_tich=4, vsteps=64, co=(640, 360), note='Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa')

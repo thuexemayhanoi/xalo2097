@@ -1,22 +1,68 @@
 {
   "ma": "KX-001",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Đường đi cong và nảy sàn theo mô-típ hạt của trau-sat-gara/post.py; đèn giảm/tăng mềm.; thuộc chủ dự án.",
-  "giay_phep": "Kỹ xảo tổng hợp từ nguyên mẫu của dự án.",
-  "ten": "Tia hàn",
-  "render_giay": [
-    23.22,
-    24.04,
-    6.77
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac_boi_canh": 20874,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "3.27 MB",
+    "b": "1.15 MB"
+  },
+  "goc_dat": "KX-001_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-001.blend",
+    "cache/"
   ],
-  "tong_giay": 54.37,
-  "ram_dinh_mib": 498.0,
-  "preset": [
-    0.68,
-    1.0
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 1,
+  "giay_moi_khung": 11.05,
+  "tong_giay_render": 1349,
+  "ram_dinh_mib": 920.9,
+  "loi_con_lai": [
+    "Lớp alpha mất màu cam và quầng sáng: tia hàn ghép lên cảnh khác thành kim trắng. Xuất thêm EXR 32 bit hoặc lớp phát sáng riêng để cộng sáng. Trước khi sửa, chỉ dùng .blend hoặc clip, không ghép bằng lớp alpha.",
+    "v2/cache/ rỗng nhưng status.json vẫn liệt kê cache/; dữ liệu hạt nằm trong .blend, cần ghi lại cho đúng.",
+    "cache-v2.json và preset-ro.png là đồ của bản cũ (ghi object V1 đã ẩn), nên bỏ hoặc làm lại."
   ],
-  "layer": "Beauty + FX_RGBA",
-  "cache": "cache-v2.json; nửa nhịp lấy mẫu mỗi 4 khung, rig Blender chứa toàn bộ đường cong.",
-  "ghi_chu": "Chỉ dựng asset và ảnh tĩnh. Chưa render clip 5 giây, chưa ghép cảnh phim."
+  "cap_nhat": "2026-12-23",
+  "ghi_chu": "Biến thể a bắn mạnh, b hàn nhẹ. Ánh hàn dao động chậm dưới 3 lần mỗi giây",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b, fx-alpha và khung đầu, giữa, cuối cùng nhiều khung liền nhau của hai clip.",
+    "ffprobe: clip-a, clip-b, lop-alpha đều 480×270, 5,0 giây, 60 khung, 12 khung/giây.",
+    "Đo chớp: độ sáng trung bình mỗi khung nhảy nhiều nhất 2,3/255; tối đa 5 lần đảo chiều trên 5% trong 5 giây, dưới mức 3 lần mỗi giây.",
+    "Mở .blend: 20.874 tam giác, không thiếu ảnh, không nút lỗi. Khung 40: a có 835 hạt, b có 280 hạt; hạt thấp nhất nằm ở mặt sàn (-0,009 m), không rơi xuyên sàn.",
+    "Ghép thử lớp alpha lên nền tối: PNG và webm đều có trong suốt thật, nhưng tia ra trắng và mảnh, mất màu cam.",
+    "Thu 160 px và đổi đen trắng: vẫn nhận ra ngay.",
+    "Độ nảy chỉ đọc trong script và nhìn clip, chưa đo quỹ đạo từng hạt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng thử khung nào, chưa ghép cùng khung với Trâu Sắt hay cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "16"
 }

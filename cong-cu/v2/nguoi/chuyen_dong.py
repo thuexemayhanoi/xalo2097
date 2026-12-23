@@ -105,7 +105,7 @@ def dang_dung(N, khung=None, lech=1.0):
     """Đứng nghỉ tự nhiên: dồn chân trái, vai hơi nghiêng, hai tay khác nhau."""
     for sd, sg in (('L', 1), ('R', -1)):
         T = tuple(tay_truc(N, sd)); xoay_vai(N, sd, -4 if sd == 'L' else 1, khung, -1.5 if sd == 'L' else 0); N.xoay('lowerarm01.' + sd, T, tay_nghi(N)[sd][2] - (9 if sd == 'L' else 2), khung); xoay_ban(N, sd, N.ban0[sd], khung)
-        for i in range(2, 6): TT = tuple(ngon_truc(N, i, sd)); N.xoay(f'finger{i}-1.{sd}', TT, 9 + 4.0 * i, khung); N.xoay(f'finger{i}-2.{sd}', TT, 24 + 4 * i, khung); N.xoay(f'finger{i}-3.{sd}', TT, 18, khung)
+        for i in range(2, 6): TT = tuple(ngon_truc(N, i, sd)); nm = getattr(N, 'nam', {}).get(sd, 0); N.xoay(f'finger{i}-1.{sd}', TT, 9 + 4.0 * i + 40 * nm, khung); N.xoay(f'finger{i}-2.{sd}', TT, 24 + 4 * i + 42 * nm, khung); N.xoay(f'finger{i}-3.{sd}', TT, 18 + 24 * nm, khung)
         N.xoay('finger1-2.' + sd, (0, 0, 1), sg * 8, khung)
     N.xoay('spine04', (0, 1, 0), 1.6 * lech, khung); N.xoay('spine01', (0, 1, 0), -2.2 * lech, khung); N.xoay('neck02', (0, 1, 0), 1.0 * lech, khung); N.xoay('head', (0, 0, 1), 5 * lech, khung)
 
