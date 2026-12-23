@@ -195,3 +195,6 @@
 
 - Đợt 3/7 · V1 · lô 59: SFX-149, SFX-150, SFX-151, SFX-152, SFX-163, SFX-165, SFX-166, SFX-167, SFX-168, SFX-169 đã QA 40; 388/698 Đạt, 5 lỗi, 310 chưa Đạt.
 - Kế tiếp: SFX-170, 171, 172, 175, 201, 202, 213. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 3/7 · V1 · lô 60: SFX-170, SFX-171, SFX-172, SFX-175, SFX-201, SFX-202, SFX-213 đã QA 40; 395/698 Đạt, 5 lỗi, 303 chưa Đạt.
+- Kế tiếp: Nhóm NHAC đợt 3 theo Excel, chỉ tự tổng hợp và không dùng bản thu ngoài. Chưa viết kịch bản khi chưa đủ 698.
