@@ -5,6 +5,8 @@ import numpy as np
 root=Path(__file__).resolve().parents[2]
 hm=runpy.run_path(str(root/'nguon-co-san/am-thanh/hmusic.py')); SR=48000
 params={
+ 42:(26.0, 'folk_lament', 'D', 71, 0.21, [50, 57, 62, 55, 65, 62, 59, 57]),
+
  18:(24.0, 'pulse', 'F', 138, 0.25, [41, 48, 53, 46, 48, 55, 49, 46]),
  19:(24.0, 'tension_bed', 'E', 58, 0.2, [40, 52, 43, 38]),
  21:(26.0, 'granular', 'C', 71, 0.14, [60, 62, 67, 69, 72, 76]),
@@ -135,11 +137,27 @@ def make(code,out):
     at=1.8+i*4.08
     add(at,n0,4.81,.13,'soft')
     if i: add(at+.56,n0-12,4.0,.10,'soft')
+ if k==42:
+  for i,n0 in enumerate(notes):
+   at=1.20+i*2.78
+   add(at,n0,2.45,.16 if i%2==0 else .10,'soft')
+   add(at+.27,n0-12,2.90,.12,'drive')
+   if i in (1,3,6):add(at+.79,n0+7,1.69,.10,'soft')
  y-=np.mean(y)
  fader=np.clip(np.minimum(t/.65,(d-t)/.80),0,1); y*=fader
  y*=.660/max(.0001,np.max(np.abs(y)))
  f=out/f'{code}-v1.wav'
  subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','pipe:0','-c:a','pcm_s24le',str(f)],input=y.astype('<f4').tobytes(),check=True)
  run('-i',f,'-lavfi','showspectrumpic=s=640x360:legend=disabled:fscale=log',out/'preview.png')
+ if k==42:
+  # A new young-creature variant: same original motive in soft mallet form, no bed or recording.
+  y=np.zeros(n)
+  for i,n0 in enumerate(notes):
+   add(1.25+i*2.57,n0+12,.94,.16 if i%2 else .12,'tick')
+   add(1.74+i*2.57,n0,1.22,.083,'soft')
+  y-=np.mean(y);y*=fader
+  y*=.615/max(.0001,np.max(np.abs(y)))
+  g=out/f'{code}-con-non-v1.wav'
+  subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','pipe:0','-c:a','pcm_s24le',str(g)],input=y.astype('<f4').tobytes(),check=True)
  (out/'metrics.json').write_text(json.dumps(dict(seed=seed,bpm_cau_hinh=bpm,dur=d,loai=typ,key=key,nguon_noi_bo=None),ensure_ascii=False)+'\n')
 if __name__=='__main__':make(*sys.argv[1:])

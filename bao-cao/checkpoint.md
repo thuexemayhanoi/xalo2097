@@ -250,3 +250,6 @@
 
 - Đợt 4/7 · V1 · lô 72: NHAC-018, NHAC-019, NHAC-021, NHAC-022, NHAC-023, NHAC-024, NHAC-025, NHAC-030, NHAC-031, NHAC-041 đã QA 40, bản nhạc tự tổng hợp không dùng bản thu; 470/698 Đạt, 11 lỗi, 228 chưa Đạt.
 - Kế tiếp: NHAC-042: bản lớn và bản dịu cho con non. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 73: NHAC-042 đã QA 40, bản nhạc tự tổng hợp không dùng bản thu; 471/698 Đạt, 11 lỗi, 227 chưa Đạt.
+- Kế tiếp: GIONG-007, 008, 018, 020; giọng tổng hợp, không mẫu người thật. Dùng preset Việt và không nhái giọng thật. Chưa viết kịch bản khi chưa đủ 698.
