@@ -1,0 +1,70 @@
+{
+  "ma": "MAY-028",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 124610,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.518,
+    4.459,
+    1.389
+  ],
+  "kich_thuoc_v2_m": [
+    2.44,
+    4.536,
+    1.367
+  ],
+  "object_v1_giu_ten": 23,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 14,
+  "khop": [
+    "MAY-028_khop_vo_lang",
+    "MAY-028_khop_lai_T",
+    "MAY-028_khop_banh_1",
+    "MAY-028_khop_lai_P",
+    "MAY-028_khop_banh_2",
+    "MAY-028_khop_banh_3",
+    "MAY-028_khop_banh_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-028.blend"
+  ],
+  "vat_lieu": [
+    "MAY-028_VL-001",
+    "MAY-028_VL-002",
+    "MAY-028_VL-007",
+    "MAY-028_VL-007.001",
+    "MAY-028_VL-007.002",
+    "MAY-028_VL-010",
+    "MAY-028_VL-017",
+    "MAY-028_da_cu",
+    "MAY-028_day_dai",
+    "MAY-028_gam_xe",
+    "MAY-028_mam_do_gach",
+    "MAY-028_nen_so",
+    "MAY-028_ong_xa_chay",
+    "MAY-028_so_son_tay"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 28,
+  "giay_render": {
+    "preview.png": 41.29,
+    "goc-02.png": 25.89,
+    "goc-03.png": 28.79,
+    "goc-04.png": 20.1,
+    "can-canh.png": 55.99,
+    "turn.mp4": 152.2
+  },
+  "ram_dinh_mib": 990.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-028",
+  "ghi_chu": "Xe đua 01 vô chủ: thân nhôm trần tán đinh, ghế trống, hộp tự lái giữ vô lăng, một mắt cảm biến ở mũi, bốn bánh hở. Khớp: bốn bánh lăn, hai bánh trước lái cùng vô lăng. Máy chữ V chỉ là vỏ hình phim."
+}

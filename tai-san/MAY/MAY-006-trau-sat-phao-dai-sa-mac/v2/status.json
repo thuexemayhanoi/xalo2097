@@ -1,8 +1,8 @@
 {
   "ma": "MAY-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 89078,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -86,6 +86,34 @@
   "ram_dinh_mib": 1033.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-006",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Hai chân mỗi bên quay trong cùng mặt phẳng (x khoảng ±2,18) nên cắt chéo nhau khi hạ và khi gập (đo thấy ở khung 18, 19, 24); chân cũng khá mảnh. Sửa: lệch nhau 8 cm theo x và tăng độ dày.",
+    "Boong gập cắt ván đáy box.081, box.091 từ 1 đến 6 cm ở khung 10 và 30. Khó thấy.",
+    "khop_boong và khop_boong_nac_hai chỉ ghi giới hạn góc ở thuộc tính, chưa có ràng buộc thật.",
+    "Mặt hai đèn pha (chao_den) lệch lên 2,8 cm so với tâm kính và nhô qua kính, nhìn xiên thấy mảnh nhọn như đèn vỡ. Lưới lấy từ MAY-001 nên cả nhóm cùng bị; các lần chấm trước bỏ sót.",
+    "Hồ sơ ghi 89.078 tam giác, đo 80.400. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 80.400 tam giác, 2,96 x 6,84 x 3,70 m, chạm sàn. Có nguồn và giấy phép. Có một gốc cha chung.",
+    "Đã hết: vân trôi. Dời xe 1 m lệch 0,005 đến 0,029% điểm ảnh.",
+    "Đã hết: boong không có gì đỡ. Đo đủ 36 khung: boong mở 90 độ, nấc hai 180 độ, bốn chân hạ 90 độ và chạm sàn z = 0,00 ở khung 21, 22, rồi gập lại đúng chỗ.",
+    "Đã hết: vách đứng yên. Ván sau boong đã khoét từ y 1,06 đến 2,81, mở boong là thông vào thùng.",
+    "Đã hết: thang hở sàn 3,1 cm; nay còn 0,2 cm.",
+    "Đã hết: can-canh.png hỏng bố cục; nay thấy cả cabin, tháp và bạt.",
+    "Khung 1, 7, 10, 13, 16, 22, 30: boong không chạm bánh, không vật nào rời hay biến mất. Clip 4,5 giây đúng chuyển động đó.",
+    "Ảnh 160 px và đen trắng: tháp và bạt rõ dáng. Đạt cả 5 câu mục 2.3.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "39",
+  "cap_nhat": "2026-12-23"
 }

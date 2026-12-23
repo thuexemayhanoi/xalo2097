@@ -1,0 +1,79 @@
+{
+  "ma": "MAY-008",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 117670,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    26.568,
+    16.719,
+    39.83
+  ],
+  "kich_thuoc_v2_m": [
+    26.661,
+    17.669,
+    39.83
+  ],
+  "object_v1_giu_ten": 536,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 78,
+  "khop": [
+    "MAY-008_khop_hang_L",
+    "MAY-008_khop_goi_gap_L",
+    "MAY-008_khop_co_chan_L",
+    "MAY-008_khop_mui_chan_L",
+    "MAY-008_khop_vai_vung_L",
+    "MAY-008_khop_khuyu_L",
+    "MAY-008_khop_co_tay_L",
+    "MAY-008_khop_ngon_L",
+    "MAY-008_khop_dot_ngon_L",
+    "MAY-008_khop_ngon_cai_L",
+    "MAY-008_khop_hang_R",
+    "MAY-008_khop_goi_gap_R",
+    "MAY-008_khop_co_chan_R",
+    "MAY-008_khop_mui_chan_R",
+    "MAY-008_khop_vai_vung_R",
+    "MAY-008_khop_khuyu_R",
+    "MAY-008_khop_co_tay_R",
+    "MAY-008_khop_ngon_R",
+    "MAY-008_khop_dot_ngon_R",
+    "MAY-008_khop_ngon_cai_R",
+    "MAY-008_khop_co_quay"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-008.blend"
+  ],
+  "vat_lieu": [
+    "MAY-008_VL-001.001",
+    "MAY-008_VL-010.001",
+    "MAY-008_chu_kem.001",
+    "MAY-008_giap_cam.001",
+    "MAY-008_khung_gam.001",
+    "MAY-008_soc_vang.001",
+    "MAY-008_va_do",
+    "MAY-008_va_kem",
+    "MAY-008_va_ngoc"
+  ],
+  "nguon": "Lưới MAY-003 V2 của dự án phóng đúng tỉ lệ V1 (4,4354 lần), thêm chi tiết cỡ người và mảng vá dựng bằng mã",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 8,
+  "giay_render": {
+    "preview.png": 42.39,
+    "goc-02.png": 34.68,
+    "goc-03.png": 17.2,
+    "goc-04.png": 19.26,
+    "can-canh.png": 30.46,
+    "turn.mp4": 256.0
+  },
+  "ram_dinh_mib": 1104.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-008",
+  "ghi_chu": "Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng."
+}

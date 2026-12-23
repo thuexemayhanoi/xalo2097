@@ -1,8 +1,8 @@
 {
   "ma": "MAY-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 135674,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -83,6 +83,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-005",
   "ghi_chu": "Mười hạng mục đợt 3: sáu tấm giáp sườn lật; lớp thép đục lỗ bên trong; giáp cửa cabin; váy hông che gầm; nắp trên bánh sau và vạt đuôi; giáp mũi gồm dầm húc, thanh cản, lá che lưới tản nhiệt; lồng hai đèn pha; khung bảo vệ kính lái; mái giáp che nắng; hai tủ ĐIỆN, DẦU và cản sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lỗi mới, nhỏ: đẩy tủ ra mà quên đèn. den_hop và den_hop.001 ở (±1,30; 2,65; 1,83) nằm lọt trong lòng tủ nên không thấy. Sửa: dời theo tủ thêm 0,28 m ra ngoài.",
+    "Tấm lật cắt mép trên lớp thép trong (tam_trong) khoảng 9 cm khi mở hết, khung 13; tấm 1 bên -X cắt giap_lop_hai khi đóng. Chỉ lộ khi quay gần.",
+    "Mặt hai đèn pha (chao_den) lệch lên 2,8 cm so với tâm kính và nhô qua kính, nhìn xiên thấy mảnh nhọn như đèn vỡ. Lưới lấy từ MAY-001 nên cả nhóm cùng bị; các lần chấm trước bỏ sót. Ở món này lồng đèn che bớt.",
+    "Hồ sơ ghi 135.674 tam giác, đo 126.996. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 126.996 tam giác, 3,22 x 7,13 x 3,04 m, chạm sàn. Có nguồn và giấy phép. Có một gốc cha chung.",
+    "Đã hết: mũi xe thiếu giáp. Nay có dầm húc sọc, thanh cản, lồng đèn, khung lưới kính, tấm che nắng; nhìn nặng hơn đợt 1.",
+    "Đã hết: vân trôi. Dời xe 1 m lệch 0,003 đến 0,004% điểm ảnh.",
+    "Đã hết: hai tủ cắt ván. Tủ đã đẩy ra 28 cm, đo 0 cặp mặt chạm ván.",
+    "Đã hết: hồ sơ không kê 10 hạng mục. Đối chiếu ảnh thấy đủ các nhóm đã kê.",
+    "Sáu tấm lật có giới hạn (0 đến 71,8 hoặc 82 độ), khớp bánh đã khóa trục. Khung 1, 7, 13, 19 không vật nào rời hay biến mất; clip 3 giây đúng chuyển động đó.",
+    "Đỡ hơn: can-canh.png thấy trọn mũi xe, nhưng vẫn là toàn xe chứ chưa phải ảnh cận.",
+    "Ảnh 160 px và đen trắng: nhận ra xe bọc giáp. Đạt cả 5 câu mục 2.3.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "39",
+  "cap_nhat": "2026-12-23"
 }

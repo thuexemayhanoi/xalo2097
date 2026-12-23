@@ -1,8 +1,8 @@
 {
   "ma": "MAY-004",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 138404,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -75,6 +75,31 @@
   "ram_dinh_mib": 1041.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-004",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Nhũ băng trên cửa hông vẫn là tám cụm đều nhau, thẳng hàng, đế tròn như giác hút, không bám mép nào; cụm cuối thò ra sau mép cabin. Sửa: gắn vào gờ mái, đổi cỡ và khoảng cách.",
+    "Mặt hai đèn pha (chao_den) lệch lên 2,8 cm so với tâm kính và nhô qua kính, nhìn xiên thấy mảnh nhọn như đèn vỡ. Lưới lấy từ MAY-001 nên cả nhóm cùng bị; các lần chấm trước bỏ sót.",
+    "Hồ sơ ghi 138.404 tam giác, đo 129.726. Còn tệp thừa .blend1."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 129.726 tam giác, 2,96 x 6,84 x 3,06 m, chạm sàn (z = -0,0002). Có nguồn và giấy phép. Có một gốc cha chung.",
+    "Đã hết: vân trôi. Dời xe 1 m lệch 0,002 đến 0,006% điểm ảnh; bản cũ lệch 7,48%.",
+    "Đã hết: hở sàn 1,2 cm. Đã hết: khớp bánh chưa khóa trục; nay khóa hai trục còn lại.",
+    "Đỡ hơn: can-canh.png đã thấy rõ xích, lò sưởi và cabin; nóc giá bị cắt nhẹ.",
+    "Khung 1 và 13: xích và bánh quay cùng nhau, không vật nào rời hay biến mất. Chỉ có đinh tán chạm lốp khoảng 2 cm. Clip 3 giây đúng chuyển động đó.",
+    "Ống nhiệt vòng qua đuôi, hai lò sưởi sáng, tuyết thành đụn, băng bám cản.",
+    "Ảnh 160 px và đen trắng: nhận ra xe mùa đông nhờ tuyết và lò. Đạt cả 5 câu mục 2.3.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "39",
+  "cap_nhat": "2026-12-23"
 }
