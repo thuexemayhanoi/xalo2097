@@ -32,5 +32,23 @@
     "tep": "turn.mp4",
     "kiem_video": "kiem-turn.json"
   },
-  "script_kiem_video": "cong-cu/v2/may001_kiem_chuyen_dong.py"
+  "script_kiem_video": "cong-cu/v2/may001_kiem_chuyen_dong.py",
+  "diem_qa": 90,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 12,
+    "ky_thuat": 14,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "bao-cao/v2-phim-01/QA-MAY-001.md: bốn ảnh, tệp Blender, 15.858 tam giác, turn.mp4 48/48 khung giải mã"
+  ],
+  "loi_con_lai": [],
+  "nguoi_kiem": "QA độc lập trước lam-v2, xem bao-cao/v2-phim-01/QA-MAY-001.md",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "0",
+  "cap_nhat": "2026-12-23"
 }

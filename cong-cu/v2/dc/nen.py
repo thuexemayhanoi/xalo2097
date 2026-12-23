@@ -21,6 +21,7 @@ def axis_mat(ax):
 
 class Luoi:
     """Gom nhiều khối vào một lưới. Mọi tọa độ là mét trong thế giới; k = chỉ số vật liệu."""
+    ct = 1.0  # mức chi tiết; món nhiều bộ phận hạ xuống để giữ trần 20.000 tam giác
     def __init__(s): s.v, s.f, s.k = [], [], []; s.k0 = 0
     def raw(s, vs, fs, k=None, M=None, loc=(0, 0, 0)):
         b = len(s.v); L = Vector(loc)
@@ -31,6 +32,7 @@ class Luoi:
         bm.verts.index_update(); s.raw([v.co for v in bm.verts], [[v.index for v in f.verts] for f in bm.faces], k, M, loc); bm.free(); return s
     def rot(s, r): return Euler([R(a) for a in r]).to_matrix() if r is not None and not isinstance(r, Matrix) else r
     def box(s, c, d, bev=.002, seg=2, rot=None, k=None, taper=None, prof=.6):
+        if s.ct < .8: seg = min(seg, 2 if min(d) > .05 else 1)
         bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1); bmesh.ops.scale(bm, vec=Vector(d), verts=bm.verts)
         if taper:
             for v in bm.verts:
@@ -39,7 +41,7 @@ class Luoi:
         return s.bm(bm, k, s.rot(rot), c)
     def lathe(s, prof, loc=(0, 0, 0), ax='Z', n=28, k=None, arc=360, start=0):
         """Tiện tròn: prof = [(bán kính, cao)]. Bán kính 0 là tâm. arc < 360 thì để hở."""
-        M = axis_mat(ax); vs, fs, rows = [], [], []; full = arc >= 360; m = n if full else n + 1
+        n = max(6, int(n * s.ct)) if n > 12 else n; M = axis_mat(ax); vs, fs, rows = [], [], []; full = arc >= 360; m = n if full else n + 1
         for r, z in prof:
             if r < 1e-6: rows.append([len(vs)]); vs.append((0, 0, z)); continue
             rows.append(list(range(len(vs), len(vs) + m)))
@@ -57,6 +59,7 @@ class Luoi:
         return s.lathe(P + [(0, h / 2)], loc, ax, n, k)
     def ring(s, loc, R0, r, ax='Z', n=36, m=10, k=None, sq=None, arc=360, start=0):
         """Vành tròn; sq=(rộng, cao, bo) thì tiết diện chữ nhật bo góc."""
+        m = max(5, int(m * s.ct)) if m > 6 else m
         if sq: w, h, b = sq; P = [(R0 - w / 2 + b, -h / 2), (R0 + w / 2 - b, -h / 2), (R0 + w / 2, -h / 2 + b), (R0 + w / 2, h / 2 - b), (R0 + w / 2 - b, h / 2), (R0 - w / 2 + b, h / 2), (R0 - w / 2, h / 2 - b), (R0 - w / 2, -h / 2 + b)]; P.append(P[0])
         else: P = [(R0 + r * math.cos(math.tau * i / m), r * math.sin(math.tau * i / m)) for i in range(m + 1)]
         return s.lathe(P, loc, ax, n, k, arc, start)
@@ -70,7 +73,7 @@ class Luoi:
             for j in range(m): A, B = i * m, (i + 1) % n * m; fs.append((A + j, B + j, B + (j + 1) % m, A + (j + 1) % m))
         return s.raw(vs, fs, k, M, loc)
     def tube(s, pts, r, m=8, k=None, cap=True, closed=False, rf=None):
-        P = [Vector(p) for p in pts]; n = len(P); vs, fs = [], []; up = None
+        m = max(5, int(m * s.ct)) if m > 6 else m; P = [Vector(p) for p in pts]; n = len(P); vs, fs = [], []; up = None
         for i, p in enumerate(P):
             t = (P[(i + 1) % n] - P[i - 1]) if closed else (P[min(i + 1, n - 1)] - P[max(i - 1, 0)]); t.normalize()
             if up is None: up = t.orthogonal().normalized()
@@ -87,6 +90,9 @@ class Luoi:
         return s.bm(bm, k, s.rot(rot), loc)
     def hexb(s, loc, r=.006, h=.004, ax='Z', k=None, washer=True):
         M = axis_mat(ax); L = Vector(loc); u = M @ Vector((0, 0, 1))
+        if s.ct < .8:
+            if washer: s.lathe([(r * 1.45, 0), (r * 1.45, h * .25), (r * .9, h * .25)], loc, ax, 10, k)
+            return s.lathe([(r, 0), (r, h * 1.12), (r * .84, h * 1.24), (0, h * 1.24)], loc, ax, 6, k)
         if washer: s.cyl(L + u * h * .12, r * 1.45, h * .25, ax, 16, h * .05, k, seg=1)
         bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=6, radius1=r, radius2=r, depth=h); bmesh.ops.bevel(bm, geom=bm.edges[:], offset=r * .10, segments=1, affect='EDGES'); return s.bm(bm, k, M, L + u * h * .72)
     def screw(s, loc, r=.004, h=.0025, ax='Z', k=None, rot=0):
@@ -99,18 +105,32 @@ class Luoi:
         A, B = Vector(a), Vector(b); M = axis_mat(tuple(B - A)); L = (B - A).length; return s.tube([A + M @ Vector((R0 * math.cos(math.tau * i / spt), R0 * math.sin(math.tau * i / spt), L * i / (turns * spt))) for i in range(turns * spt + 1)], r, m, k)
     def grid(s, nx, ny, fn, k=None, closeu=False):
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
-    def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None):
-        c = bpy.data.curves.new('chu', 'FONT'); c.body = t; c.size = size; c.extrude = depth; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = 2; o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); return s.raw(vs, fs, k, s.rot(rot), loc)
+    def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=2):
+        c = bpy.data.curves.new('chu', 'FONT'); c.body = t; c.size = size; c.extrude = depth; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); return s.raw(vs, fs, k, s.rot(rot), loc)
+    def thit(s, voxel=.003, tron=6, ti_le=1.0, day=None, k=0):
+        """Hòa các khối thành một da liền (remesh thể tích + làm mượt), dùng cho da, vải, đệm, tay cầm."""
+        me = bpy.data.meshes.new('tam'); me.from_pydata(s.v, [], s.f); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new('tam', me); bpy.context.scene.collection.objects.link(o)
+        a = o.modifiers.new('r', 'REMESH'); a.mode = 'VOXEL'; a.voxel_size = voxel; b = o.modifiers.new('s', 'SMOOTH'); b.factor = .5; b.iterations = tron
+        if ti_le < 1: c = o.modifiers.new('d', 'DECIMATE'); c.ratio = ti_le
+        e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()); q = e.to_mesh(); r = Luoi(); r.k0 = k; r.raw([v.co.copy() for v in q.vertices], [tuple(p.vertices) for p in q.polygons]); e.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.meshes.remove(me); return r
+    def nhap(s, L, k=None, M=None, loc=(0, 0, 0)):
+        """Gộp một Luoi khác, giữ chỉ số vật liệu nếu k None."""
+        b = len(s.v); q = Vector(loc); s.v += [((M @ v) if M else v) + q for v in L.v]; s.f += [[b + i for i in f] for f in L.f]; s.k += [(c if k is None else k) for c in L.k]; return s
+    def ell(s, c, d, rot=None, k=None, u=16, v=10):
+        bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=u, v_segments=v, radius=.5); bmesh.ops.scale(bm, vec=Vector(d), verts=bm.verts); return s.bm(bm, k, s.rot(rot), c)
+    def cap_(s, a, b, r0, r1=None, k=None, m=14):
+        """Con nhộng nối hai điểm, bán kính r0 → r1."""
+        A, B = Vector(a), Vector(b); r1 = r0 if r1 is None else r1; L = (B - A).length; P = [(r0 * math.sin(R(i * 18)), -r0 * math.cos(R(i * 18))) for i in range(6)] + [(r1 * math.cos(R(i * 18)), L + r1 * math.sin(R(i * 18))) for i in range(6)]; P[-1] = (0, L + r1); P[0] = (0, -r0); return s.lathe(P, A, tuple(B - A), m, k)
     def bend(s, fn):
         s.v = [Vector(fn(*v)) for v in s.v]; return s
 
 class DaoCu:
     def __init__(s, ma):
         s.ma = ma; s.d = next((ROOT / 'tai-san' / ma.split('-')[0]).glob(ma + '-*')); bpy.ops.wm.open_mainfile(filepath=str(s.d / (ma + '.blend')), load_ui=False); s.sc = bpy.context.scene; bpy.context.view_layer.update()
-        s.old = {o.name: [tuple(r) for r in o.matrix_world] for o in s.sc.objects}; s.v1 = [o for o in s.sc.objects if o.type not in ('CAMERA', 'LIGHT') and 'nen' not in o.name.lower().split('_')[-1] and not o.name.endswith('_nen')]; s.aux = [o for o in s.sc.objects if o not in s.v1]
-        s.size0 = s.dims(s.v1); s.col = s.v1[0].users_collection[0]; s.done = set(); s.groups = {}; s.mats = {}; s.note = []; s.new = []; s.hid = []; s.tl = max(.28, min(1.0, (s.size0[1] - s.size0[0]).length / 1.1))
+        s.old = {o.name: [tuple(r) for r in o.matrix_world] for o in s.sc.objects}; s.v1 = [o for o in s.sc.objects if o.type not in ('CAMERA', 'LIGHT') and 'nen' not in o.name.lower().split('_')[-1] and not o.name.endswith(('_nen', '_san_preview', '_stage'))]; s.aux = [o for o in s.sc.objects if o not in s.v1]
+        s.size0 = s.dims(s.v1); s.col = s.v1[0].users_collection[0]; s.done = set(); s.groups = {}; s.mats = {}; s.note = []; s.new = []; s.hid = []; s.xem = []; s.tl = max(.28, min(1.0, (s.size0[1] - s.size0[0]).length / 1.1))
     def dims(s, obs):
-        P = [o.matrix_world @ Vector(c) for o in obs for c in o.bound_box]; lo = Vector([min(p[i] for p in P) for i in range(3)]); hi = Vector([max(p[i] for p in P) for i in range(3)]); return lo, hi
+        P = [o.matrix_world @ c for o in obs for c in ([v.co for v in o.data.vertices] if o.type == 'MESH' and len(o.data.vertices) else [Vector(q) for q in o.bound_box])]; lo = Vector([min(p[i] for p in P) for i in range(3)]); hi = Vector([max(p[i] for p in P) for i in range(3)]); return lo, hi
     def vl(s, code, ban=.3, xuoc=.3, gi=.15, tl=1.0, seed=0.0, ten=None, **kw):
         """Vật liệu dùng nhóm nút VL V2 cùng thông số riêng của đạo cụ."""
         if int(code) <= 16: tl = tl * s.tl  # vết sứt, xước, gỉ co theo cỡ món đồ
@@ -129,10 +149,10 @@ class DaoCu:
     def tron(s, ten, col, rough=.6, metal=0, emit=0):
         return bang_mau.simple(f'{s.ma}_{ten}', col, rough, metal, emit)
     def _mesh(s, name, L, mats, inv=None, goc=32):
-        me = bpy.data.meshes.new(name); me.from_pydata([(inv @ v) if inv else v for v in L.v], [], L.f); me.validate(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+        me = bpy.data.meshes.new(name); me.from_pydata([(inv @ v) if inv else v for v in L.v], [], L.f)
         for m in mats: me.materials.append(m)
-        if len(mats) > 1 and len(me.polygons) == len(L.k): me.polygons.foreach_set('material_index', L.k)
-        elif len(mats) > 1: raise RuntimeError(f'{name}: mất mặt khi hợp lệ hóa, tách vật liệu ra object riêng')
+        if len(mats) > 1: me.polygons.foreach_set('material_index', L.k)
+        me.validate(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
         me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.set_sharp_from_angle(angle=R(goc)); me.update(); return me
     def thay(s, ten, L, *mats, goc=32):
         """Thay lưới trong object V1 (tên đầy đủ hoặc phần sau mã), giữ nguyên biến đổi."""
@@ -144,22 +164,40 @@ class DaoCu:
         o = bpy.data.objects.new(f'{s.ma}_{ten}', s._mesh(ten, L, mats, None, goc)); s.col.objects.link(o); s.new.append(o)
         if cha: h = bpy.data.objects[f'{s.ma}_{cha}']; o.parent = h; o.matrix_parent_inverse = h.matrix_world.inverted()
         return o
+    def xemthu(s, ten, L, *mats, goc=40):
+        """Vật chỉ để soi tỷ lệ trong ảnh thử, nằm trong tập hợp sân chụp, không thuộc món."""
+        o = bpy.data.objects.new(f'{s.ma}_xemthu_{ten}', s._mesh(ten, L, mats, None, goc)); s.xem.append(o); return o
+    def mat_xich(s, o, mat, m=6, canh=5, day=.20):
+        """Dựng lại một mắt xích hình ôvan đúng hộp bao, vị trí và hướng của mắt V1."""
+        bb = [Vector(b) for b in o.bound_box]; lo = Vector([min(v[i] for v in bb) for i in range(3)]); hi = Vector([max(v[i] for v in bb) for i in range(3)]); d = hi - lo; ax = sorted(range(3), key=lambda i: -d[i]); e = [Vector((0, 0, 0)) for _ in range(3)]; [e[i].__setitem__(ax[i], 1) for i in range(3)]; r = min(d[ax[2]] / 2, d[ax[1]] * day); a, b = d[ax[0]] / 2 - r, d[ax[1]] / 2 - r; st = max(0, a - b); c = (lo + hi) / 2
+        P = [c + e[0] * (st + b * math.cos(R(90 - 180 * i / m))) + e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)] + [c - e[0] * (st + b * math.cos(R(90 - 180 * i / m))) - e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)]; return s.thay(o.name, Luoi().tube([o.matrix_world @ p for p in P], r * o.matrix_world.median_scale, canh, closed=True), mat, goc=60)
     def tri(s):
         dg = bpy.context.evaluated_depsgraph_get(); t = 0
         for o in s.v1 + s.new:
             if o.type in ('MESH', 'CURVE', 'FONT'):
                 e = o.evaluated_get(dg); m = e.to_mesh()
-                if m: m.calc_loop_triangles(); t += len(m.loop_triangles); e.to_mesh_clear()
+                if m and not o.hide_render: m.calc_loop_triangles(); t += len(m.loop_triangles); e.to_mesh_clear()
         return t
     def xong(s, fast=False, goc=(-32, 26), can=None, nguon='', note=None, phong=1.0):
         """Kiểm, dựng sân chụp, render ba ảnh, lưu v2/."""
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-5 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad)
+        if s.size0[0].z > -.03:  # đáy chạm đất, không chìm
+            for o in s.v1 + s.new:
+                if o.type != 'MESH': continue
+                W = o.matrix_world; I = W.inverted()
+                for v in o.data.vertices:
+                    p = W @ v.co
+                    if p.z < 0: p.z = 0; v.co = I @ p
+            bpy.context.view_layer.update()
         tr = s.tri(); vis = s.v1 + s.new; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'
+        if fast == 'kiem':  # chỉ dựng lưới, đếm, không render
+            print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S)
-        for o in B.col.objects: o.location.z += lo.z if not o.name.endswith('camera') else 0
-        for o in B.col.objects:
+        [B.col.objects.link(o) for o in s.xem]
+        for o in [q for q in B.col.objects if q not in s.xem]: o.location.z += lo.z if not o.name.endswith('camera') else 0
+        for o in [q for q in B.col.objects if q not in s.xem]:
             if o.type == 'LIGHT': o.location += Vector((c.x, c.y, 0))
             elif 'phong_nen' in o.name: o.location += Vector((c.x, c.y, -.0002))
         def cams(name, az, el, tgt, r, lens=70):
@@ -175,9 +213,9 @@ class DaoCu:
             q.location = M.transposed() @ Vector((cx, cy_, dist))
         c1 = cams('camera_1', goc[0], goc[1], c, rad); fit(c1, .86 * phong); c2 = cams('camera_2', goc[0] + 155, goc[1] + 6, c, rad); fit(c2, .84); bpy.data.objects.remove(cam); t = can or (c, .42); c3 = cams('camera_can', t[2] if len(t) > 2 else goc[0] + 18, t[3] if len(t) > 3 else 30, t[0], rad * t[1], 85)
         sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .04; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 6; cy.transparent_max_bounces = 10; cy.sample_clamp_indirect = 6; cy.seed = 11; cy.caustics_refractive = cy.caustics_reflective = False; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = 0; sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGB'; sc.render.film_transparent = False; sc.render.resolution_percentage = 50 if fast else 100; bpy.context.preferences.filepaths.save_version = 0; tm = {}
-        for q, n, w, h, spp in ((c1, 'preview.png', 1120, 630, 48), (c2, 'goc-2.png', 800, 450, 32), (c3, 'can-canh.png', 960, 540, 40)):
+        for q, n, w, h, spp in ((c1, 'preview.png', 1120, 630, 26), (c2, 'goc-2.png', 800, 450, 18), (c3, 'can-canh.png', 960, 540, 22)):
             t0 = time.monotonic(); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = 14 if fast else spp; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
-        ten_vl = sorted({m.name for m in s.mats.values()}); sc.camera = c1; sc.render.resolution_percentage = 100; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 48; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / (s.ma + '.blend')), compress=True)
+        ten_vl = sorted({m.name for m in s.mats.values()}); sc.camera = c1; sc.render.resolution_percentage = 100; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / (s.ma + '.blend')), compress=True)
         chua = [o.name for o in s.v1 if o.name not in s.done]; ds = lambda a, b: [round(x, 4) for x in (b - a)]
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=20000, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), vat_lieu=ten_vl, nguon='Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1' + (': ' + nguon if nguon else '') + '; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về', giay_phep='Thuộc chủ dự án', phien_ban_cong_cu='Blender ' + bpy.app.version_string + ' / Cycles CPU + OIDN', seed=11, giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), giu_nguyen='Tên object V1, vị trí, gốc tọa độ, tỉ lệ', cap_nhat='2026-12-23', loi_con_lai=[] if tr <= 20000 else [f'{tr} tam giác, vượt 20.000'])
         if note: j['ghi_chu'] = note
@@ -186,9 +224,13 @@ class DaoCu:
 
 if __name__ == '__main__':
     import nen
-    a = sys.argv[sys.argv.index('--') + 1:]; fast = '--nhanh' in a
+    a = sys.argv[sys.argv.index('--') + 1:]; fast = 'kiem' if '--kiem' in a else '--nhanh' in a
     for ma in [x for x in a if x.startswith('DAOCU-')]:
         n = int(ma[-3:]); mod = importlib.import_module(f'lo_{(n - 1) // 10 * 10 + 1:03d}')
-        try: D = nen.DaoCu(ma); kw = getattr(mod, f'd{n:03d}')(D) or {}; D.xong(fast, **kw)
+        try:
+            for ct in (1.0, .8, .66, .54, .44):  # tự hạ chi tiết tới khi lọt trần tam giác
+                nen.Luoi.ct = ct; D = nen.DaoCu(ma); kw = getattr(mod, f'd{n:03d}')(D) or {}; bpy.context.view_layer.update()
+                if D.tri() <= 19900: break
+            D.ct = nen.Luoi.ct; D.xong(fast, **kw)
         except Exception as e:
             import traceback; traceback.print_exc(); print('V2_LOI', ma, repr(e)[:200], flush=True)

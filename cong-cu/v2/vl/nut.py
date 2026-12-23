@@ -112,6 +112,7 @@ class G:
 
     # --- bề mặt ---
     def bump(s, h, dist, prev=None, strength=1.0):
+        if getattr(s, 'p', None) and 'Ti_le' in s.p: dist = s.mul(s.p['Ti_le'], dist)  # họa tiết co bao nhiêu thì độ lồi co bấy nhiêu
         x = s.node('ShaderNodeBump'); s.w(x.inputs['Height'], h); s.w(x.inputs['Distance'], dist); s.w(x.inputs['Strength'], strength)
         if prev is not None: s.w(x.inputs['Normal'], prev)
         return x.outputs[0]

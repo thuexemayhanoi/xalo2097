@@ -393,3 +393,9 @@
 
 - Đợt 7/7 · V1 · lô 110: KX-024, KX-031, KX-033 QA 40; 663/698 Đạt, 19 lỗi, 35 chưa Đạt.
 - Tạm dừng theo yêu cầu chủ dự án lúc 13:06 (VN), 23/12/2026. Đã tắt lịch sản xuất và lịch báo cáo 21:00; chỉ bàn giao lô 110 đã qua QA. Chưa mở lô 111, chưa viết kịch bản. Nếu được yêu cầu tiếp tục, bắt đầu từ nhóm SFX đợt 7.
+
+## V2 toàn kho · nhánh lam-v2
+- Quy trình: dựng trong `v2/` của từng tài sản, người kiểm độc lập chấm 6 tiêu chí, `cong-cu/v2/ghi_lo.py` là đầu mối duy nhất ghi Excel. Không gộp main, không bật lịch.
+
+- V2 lô 0 (2026-12-23): Đạt MAY-001; Lỗi không; Chờ QA không. Đạt ≥85: 1 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 697 · Tổng: 698. Kế tiếp: VL-001.
+- V2 lô 1 (2026-12-23): Đạt VL-001, VL-002, VL-004, VL-011, VL-013, VL-017, VL-019, VL-021; Lỗi VL-010, VL-012; Chờ QA không. Đạt ≥85: 9 · Lỗi: 2 · Chờ QA: 0 · Còn lại: 687 · Tổng: 698. Kế tiếp: VL-010, VL-012 sửa lần 1; rồi VL-003.

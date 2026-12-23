@@ -1,32 +1,87 @@
 {
   "ma": "VL-012",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng bằng khuôn V1; hàm shader dùng lại từ gara; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-012_ban",
-    "VL-012_vat_lieu"
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-012_vat_lieu",
+    "VL-012_ban"
   ],
-  "cau_hinh": "gi",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 41.014,
-  "tong_s": 41.111,
-  "rss_dinh_mib": 242.5,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 11.97
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.05,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.4,
+    "Do_xuoc": 0.4,
+    "Do_gi": 0.65,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.32,
+  "giay_render": {
+    "preview.png": 84.78,
+    "kiem-lap.png": 41.45,
+    "can-canh.png": 79.17
+  },
+  "tong_giay": 205.88,
+  "ram_dinh_mib": 1021.5,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Bản bẩn trên quả cầu và tấm phẳng trắng đục, vân xám, trông như đá hoa hoặc thạch cao, mất chất kim loại. Mặt rộng 6 m trông như đá mài.",
+    "Do_xuoc gần như không tác dụng trên kẽm, chỉ hiện vệt trắng mờ trên gỉ.",
+    "Gỉ thành mảng ngẫu nhiên, chưa tập trung ở nút giao sợi.",
+    "File .blend lưu trước khi sửa cong-cu/v2/vl/nut.py: Ti_le chỉ co giãn họa tiết, không co giãn độ lồi (Bump Distance là số cố định). Script hiện tại dựng ra nhóm nút khác file đã lưu. Ở Ti_le = 1 hình không đổi. Cần dựng lại.",
+    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png vẫn nằm trong v2/."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _vat_lieu và _ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Object V1 còn đủ, không xê dịch.",
+    "Xem gốc preview, can-canh, kiem-lap và ảnh V1. Mẫu lưới đan sợi trên sợi dưới, có khung, nhận ra ngay.",
+    "Render thử 320×180, 8 mẫu: Do_xuoc từ 0 lên 1 chỉ đổi 1,4% điểm ảnh trên lớp kẽm, nhưng đổi 9,5% trên gỉ. Ti_le và Hat_giong có tác dụng rõ.",
+    "Mặt rộng 6 m: tự tương quan cao nhất 0,09, không thấy lặp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "1"
 }

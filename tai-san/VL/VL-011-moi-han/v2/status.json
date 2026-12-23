@@ -1,32 +1,87 @@
 {
   "ma": "VL-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "nguon-co-san/trau-sat-gara/scene.py / BEAD; Tài sản tự dựng thuộc chủ dự án; tái sử dụng code shader gara của chủ dự án",
-  "giay_phep": "Shader bổ sung tự viết; kế thừa nguồn V1.",
-  "phien_ban": "4.3.2",
-  "material": [
-    "VL-011_ban",
-    "VL-011_vat_lieu"
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-011_vat_lieu",
+    "VL-011_ban"
   ],
-  "cau_hinh": "han",
-  "anh": [
-    640,
-    360
-  ],
-  "render_s": 32.721,
-  "tong_s": 32.843,
-  "rss_dinh_mib": 238.8,
-  "oidn": false,
-  "bao_toan": "Không đổi tên object, vị trí, tỷ lệ, gốc hoặc file V1.",
-  "kiem_cau_mat_phang": {
-    "file": "kiem-cau-mat-phang.png",
-    "oidn": true,
-    "giay_render": 12.79
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
   },
-  "bo_tham_so_do_rieng": [
-    "V2_Do_ban",
-    "V2_Do_xuoc",
-    "normal chi tiết theo tỷ lệ vật thể"
-  ]
+  "gia_tri_sach": {
+    "Do_ban": 0.05,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.4,
+    "Do_xuoc": 0.4,
+    "Do_gi": 0.6,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.22,
+  "giay_render": {
+    "preview.png": 74.53,
+    "kiem-lap.png": 44.95,
+    "can-canh.png": 75.25
+  },
+  "tong_giay": 195.85,
+  "ram_dinh_mib": 1106.6,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Lưới không có thuộc tính VL_uv thì đường hàn tự nằm ở trục giữa vật thể. Trên quả cầu hiện thêm đường hàn thứ hai bị cắt ngang ở rìa phải. status.json không ghi điều này.",
+    "Cạnh trước tấm mẫu nằm có một mảng màu nhiệt lạc chỗ.",
+    "Lưới mẫu quá dày, không nên chép thẳng vào cảnh.",
+    "File .blend lưu trước khi sửa cong-cu/v2/vl/nut.py: Ti_le chỉ co giãn họa tiết, không co giãn độ lồi (Bump Distance là số cố định). Script hiện tại dựng ra nhóm nút khác file đã lưu. Ở Ti_le = 1 hình không đổi. Cần dựng lại.",
+    "status.json để loi_con_lai trống dù còn lỗi. Ảnh nháp cũ kiem-cau-mat-phang.png vẫn nằm trong v2/."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, đủ vật liệu _vat_lieu và _ban, không nút lỗi, không dây lỗi, không ảnh ngoài hay thư viện ngoài. Object V1 còn đủ, không xê dịch.",
+    "Xem gốc preview, can-canh, kiem-lap và ảnh V1. Vảy hàn chồng, dải màu nhiệt xanh, tím, vàng đúng thứ tự, có giọt bắn.",
+    "Đếm lưới: mỗi mẫu ứng dụng 218.400 tam giác, cả bảng thử 466.968. File 5,95 MB.",
+    "Mặt rộng 6 m: nền không thấy lặp. Đỉnh tự tương quan 0,15 nằm dọc theo chính đường hàn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "1"
 }
