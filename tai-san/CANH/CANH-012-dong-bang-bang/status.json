@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-012",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng bề mặt của bien_bang.glb, thêm nhà kính, đảo tuyết và xe làm mốc kích cỡ.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đồng bằng rộng có nhà kính xa và tuyết thấp.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.36,
+    "ram_dinh_mib": 328.1,
+    "blender": "4.3.2",
+    "code": "CANH-012",
+    "tam_giac": 16662,
+    "rong_m": 124.0,
+    "dai_m": 95.666,
+    "cao_m": 8.101
+  }
+}

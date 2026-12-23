@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-018",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dùng một khối cao tầng từ pho_cao_tang.glb, dãy phố và vòm băng tự bố trí. Trần đủ cao 200 m nằm ngoài khung, ảnh V1 lấy cắt cảnh qua vách.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Dãy phố khung xanh vàng trong vách băng, trần 200 m bị khuất khỏi ảnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 51.58,
+    "ram_dinh_mib": 410.1,
+    "blender": "4.3.2",
+    "code": "CANH-018",
+    "tam_giac": 72032,
+    "rong_m": 131.842,
+    "dai_m": 96.987,
+    "cao_m": 51.988
+  }
+}

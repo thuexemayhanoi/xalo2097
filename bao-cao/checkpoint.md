@@ -225,3 +225,10 @@
   - SV-001: Đủ hình bầy và kích thước, nhưng sau lần chỉnh phần đầu và thân vẫn mềm tròn như thú bông, chưa hợp phong cách mục 2.2.
   - SV-003: Đúng chiều dài và có khớp, nhưng đầu và thân vẫn giống búp bê ghép khối tròn sau lần sửa; chưa đạt ngôn ngữ sinh vật bán chân thực.
 - Kế tiếp xử lý CANH-010, 011, 012, 014, 015, 016, 017, 018, 043 đợt 4. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 4/7 · V1 · lô 66: CANH-010, CANH-012, CANH-014, CANH-015, CANH-016, CANH-017, CANH-018, CANH-043 QA 40; 425/698 Đạt, 10 lỗi, 273 chưa Đạt.
+- Kế tiếp NGUOI-005, 006, 018, 031 đợt 4. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 4/7 · V1 · lô 66: CANH-011 giữ Lỗi sau lần sửa; tổng 425/698 Đạt, 11 lỗi, 273 chưa Đạt.
+  - CANH-011: Mặt đường đèo ghép từng tấm bị giao lớp và hiện sọc đen như bậc thang sau lần sửa bố cục. Chưa đạt hình đọc được liên tục ở 640×360.
+- Kế tiếp xử lý NGUOI-005, 006, 018, 031 đợt 4. Chưa viết kịch bản khi chưa đủ 698.

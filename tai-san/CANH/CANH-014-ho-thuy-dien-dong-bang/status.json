@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-014",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng khối đập nội bộ dap_thuy_dien.glb; hồ băng và đường rạn là bề mặt hư cấu.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đập sau hồ băng, nhiều cụm băng rạn độc lập.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 10.02,
+    "ram_dinh_mib": 328.1,
+    "blender": "4.3.2",
+    "code": "CANH-014",
+    "tam_giac": 71292,
+    "rong_m": 85.0,
+    "dai_m": 66.0,
+    "cao_m": 11.8
+  }
+}

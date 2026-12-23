@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-010",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng mặt xa lộ từ xa_lo_tren_cao.glb; xe mẫu, cột đèn và tuyết tạo riêng.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đường băng, cột đèn nghiêng và xe cũ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.88,
+    "ram_dinh_mib": 300.2,
+    "blender": "4.3.2",
+    "code": "CANH-010",
+    "tam_giac": 8696,
+    "rong_m": 84.0,
+    "dai_m": 64.282,
+    "cao_m": 7.286
+  }
+}

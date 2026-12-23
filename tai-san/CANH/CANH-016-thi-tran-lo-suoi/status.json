@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-016",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Lấy một khối nhà từ pho_nha_thap.glb và đặt 60 nhà tự dựng quanh lò bối cảnh cùng đường ống minh họa.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Đủ 60 nhà quanh lò tĩnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 11.26,
+    "ram_dinh_mib": 328.1,
+    "blender": "4.3.2",
+    "code": "CANH-016",
+    "tam_giac": 27660,
+    "rong_m": 101.0,
+    "dai_m": 81.0,
+    "cao_m": 7.78
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-017",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tái dùng giàn giáo từ gian_giao.glb; bố trí lại bàn nguội, đèn và mô-típ gara theo scene.py nội bộ.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. Lều bạt có giàn cẩu, bàn nguội và đèn tạm.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 8.55,
+    "ram_dinh_mib": 328.1,
+    "blender": "4.3.2",
+    "code": "CANH-017",
+    "tam_giac": 7700,
+    "rong_m": 55.0,
+    "dai_m": 45.0,
+    "cao_m": 11.57
+  }
+}

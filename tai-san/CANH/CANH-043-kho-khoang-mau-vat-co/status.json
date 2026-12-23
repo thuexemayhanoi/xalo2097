@@ -1,0 +1,23 @@
+{
+  "ma": "CANH-043",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Khoang mẫu vật nguyên bản: 999 khoang dùng chung lưới, cắt khung từ cửa vào. Trần cách nền 200 m không nằm trong ảnh thử.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, đáy, mặt trước và giới hạn 100.000 tam giác. 999 khoang với lưới chung, vật liệu riêng và trục đi bộ.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 19.11,
+    "ram_dinh_mib": 410.1,
+    "blender": "4.3.2",
+    "code": "CANH-043",
+    "tam_giac": 7508,
+    "rong_m": 120.169,
+    "dai_m": 98.807,
+    "cao_m": 33.801
+  }
+}
