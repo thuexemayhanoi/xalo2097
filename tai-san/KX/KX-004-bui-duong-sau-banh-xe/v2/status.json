@@ -1,8 +1,8 @@
 {
   "ma": "KX-004",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_boi_canh": 4536,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,31 @@
   "tong_giay_render": 1033,
   "ram_dinh_mib": 1010.4,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Bụi trắng như bông so với đất nâu, rõ nhất ở cụm đầu sau tấm chắn bùn của bản a (preview.png, x 480-610, y 260-385)",
+    "Tấm chắn bùn là mảng đen phẳng",
+    "Khe sáng chữ V ở đỉnh vòm chắn bùn (preview.png, khoảng x 693, y 187)",
+    "Nhà nền còn đơn giản"
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-004 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Xe chạy về -Y: đỉnh bánh đi tới trước, mặt đất và nhà xa trôi về +Y đúng tốc độ; a 2,3 m/s (8 km/h), b 5,3 m/s (19 km/h), góc quay bánh = quãng đường / 0,478 m"
+  "ghi_chu": "Xe chạy về -Y: đỉnh bánh đi tới trước, mặt đất và nhà xa trôi về +Y đúng tốc độ; a 2,3 m/s (8 km/h), b 5,3 m/s (19 km/h), góc quay bánh = quãng đường / 0,478 m",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "File mở được, clip a và b 5,0 giây, 60 khung, 480x270",
+    "Lỗi cũ đã hết: đỉnh lốp và mặt đất chạy ngược chiều, khớp tốc độ (a 0,095 và 0,096 m mỗi khung; b 0,213 và 0,221)",
+    "Mâm gắn trục quay, quay thật; nhà nền đã có cửa sổ",
+    "Alpha đo được 0 đến 255, ghép sạch; không có chớp",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "24"
 }

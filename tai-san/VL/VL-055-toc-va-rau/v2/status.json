@@ -1,8 +1,8 @@
 {
   "ma": "VL-055",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -60,5 +60,37 @@
   "ram_dinh_mib": 862.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "kiem-lap: hai vệt sáng nhọn đầu cắt chéo mặt phẳng, dài khoảng một phần tư đến một nửa khung. Thấy ngay. Nên giảm Anisotropy 0,85 xuống khoảng 0,55, tăng nhám 0,34 lên khoảng 0,45, và cho hướng bóng lệch theo từng lọn.",
+    "Hai cầu lớn ở preview: vẫn giống gỗ đánh bóng. Phía trên cầu còn mép nối do đổi hướng chiếu vân. Nên tăng tương phản giữa các lọn, cho lọn đè lên nhau.",
+    "Bản bẩn: bụi là đám tròn loang lổ không theo chiều sợi (nhiễu s.P cỡ 30). Nên kéo nhiễu bụi dọc theo sợi bằng s.UV, giảm độ đậm 0,55 xuống khoảng 0,3.",
+    "Trên mặt lưới chỉ hợp mảng tóc ở xa. Người gần máy quay phải dùng tóc sợi thật."
+  ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Kiểm lỗi cũ lô 19: vân chong chóng quanh tâm tấm phẳng đã hết. can-canh nay thấy rõ sợi. Tóc bạc nay là sợi bạc, không còn đốm.",
+    "Kiểm lỗi cũ lô 19: vệt sáng ở kiem-lap vẫn còn, chỉ đổi hình; cầu lớn giống gỗ đánh bóng vẫn còn.",
+    "Ảnh thử riêng 480×270, 8 mẫu: hai khối cỡ đầu người. Bản sạch đọc ra tóc chải mượt, có vành bóng. Bản bẩn loang lổ như gỗ mốc hoặc đồng cũ.",
+    "Thử thêm trên lưới không có UV: kết quả gần như không đổi, không hỏng.",
+    "Mẫu sợi thật (tóc dài và râu) ở preview vẫn tốt, có lọn và bóng dọc sợi.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "27"
 }

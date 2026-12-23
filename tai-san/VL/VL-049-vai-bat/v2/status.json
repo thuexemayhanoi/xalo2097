@@ -1,8 +1,8 @@
 {
   "ma": "VL-049",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -62,5 +62,37 @@
   "ram_dinh_mib": 921.1,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "Nếp gấp ở tấm 3 m và kiem-lap: 6 đường dọc, 3 đường ngang, trắng mảnh, chạy gần suốt tấm, hơi giống kẻ phấn. Nên cho đứt đoạn, đậm nhạt và thêm độ nổi ở nếp.",
+    "can-canh: sợi vẫn là ô vuông nhỏ đều như gạch khảm, chưa thấy sợi đan trên dưới. Chưa nên quay cận.",
+    "Bản bẩn nay quá sạch: Do_ban gần như không thấy. Nên thêm vệt nước chảy xuống và bùn ở mép dưới.",
+    "Mẫu phủ ở preview: đỉnh vẫn sáng bạc, viền gắt.",
+    "Tấm phẳng bẩn và cầu bẩn ở preview: vết nâu là một mảng tròn mờ, chưa có hình dạng tự nhiên."
+  ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Kiểm lỗi cũ lô 19: viền ố nước khép kín như bản đồ đã hết hẳn. Ảnh thử cùng cảnh với lô 19 (bạt 3 m có nếp võng) không còn viền nào.",
+    "Kiểm lỗi cũ lô 19: sợi giống gạch khảm, vết nâu dạng vòm trơn, đỉnh mẫu phủ sáng bạc: vẫn còn, ở mức nhẹ.",
+    "Mặt 1,5 m: không thấy ô lặp; chỉ có đường nếp gấp cách nhau không đều.",
+    "Đo dãy 5 cầu nhỏ: Do_ban từ 0 tới 1 chỉ làm độ sáng giảm từ 75 xuống 73.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "27"
 }

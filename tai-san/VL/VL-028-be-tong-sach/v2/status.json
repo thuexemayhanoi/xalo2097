@@ -1,8 +1,8 @@
 {
   "ma": "VL-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 90,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -60,5 +60,30 @@
   "ram_dinh_mib": 808.9,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "Do_ban quá yếu: hai tấm phẳng sạch và bẩn chỉ khác nhau ở vết nứt. Nên thêm vệt nước chảy hoặc bụi chân tường khi Do_ban cao.",
+    "Lỗ ty hiện cả trên mặt sàn nằm ngang, ít hợp lý. Dùng cho sàn thì nên có nút tắt lỗ.",
+    "Hai cầu lớn, phía trên: có một mép ngang mờ do chỗ đổi hướng chiếu vân. Khó thấy."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Lần đầu chấm V2. Mặt 20 m: ô cốp pha 1,8 × 0,9 m lặp có chủ đích, mỗi ô khác tông, vết nứt và vết loang không lặp (tương quan cao nhất 0,30, do lưới ô).",
+    "Ảnh thử riêng 480×270, 8 mẫu: tường 12 m và sàn: ra đúng tường bê tông đúc, có mạch ghép, lỗ ty, vết nứt chân chim.",
+    "Đo dãy 5 cầu nhỏ: Do_ban từ 0 tới 1 chỉ làm độ sáng giảm từ 152 xuống 143.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "27"
 }

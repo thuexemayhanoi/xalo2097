@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-083",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 12548,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -43,12 +43,36 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Số 0 trên màn hình thành hình thoi vì nét quá ít đoạn. Tăng độ mịn, món còn dư khoảng 7.400 tam giác.",
+    "Súng sạc treo trên que mảnh dài 25 cm, ngay trên đầu cọc chắn. Từ trước nhìn như súng cắm vào cọc. Kéo giá sát thân hoặc dời cọc ra ngoài khoảng 10 cm.",
+    "Dải đèn trên cháy trắng phẳng ở preview. Giảm phát sáng.",
+    "Dòng \"SẠC XE · SỐ 9\" dưới số 09 nhỏ, vỡ nét ở preview.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 12.548 tam giác, 1,158×0,840×1,976 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp: súng sạc nối vào giá treo, giá bắt vào thân, cáp nối vào thân và cách súng 2 mm. Cọc chắn phải cách súng khoảng 3 cm, không xuyên nhau.",
+    "Phóng to màn hình: đọc được \"TRẠM 09\", \"SẴN SÀNG · 64%\", đủ dấu.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "25"
 }

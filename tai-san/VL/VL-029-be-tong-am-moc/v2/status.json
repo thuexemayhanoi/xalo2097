@@ -1,8 +1,8 @@
 {
   "ma": "VL-029",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -60,5 +60,32 @@
   "ram_dinh_mib": 822.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "Mặt sàn nằm ngang: rêu vẫn kéo thành sọc dài một chiều, trông như vệt chảy trên sàn. Hiện chỉ nên dùng cho tường.",
+    "Từ xa, muối trắng là đốm vụn rải đều khắp, hơi giống nhiễu. Nên gom quanh mép vệt nước.",
+    "can-canh: mảng rêu lớn phẳng một màu xanh, mép sắc, hơi giống sơn.",
+    "Hat_giong = 0: mảng bẩn bị cắt thẳng ở đúng trục giữa vật (thấy ở tấm phẳng của preview). Nhiều khả năng do nhiễu lấy gốc ngay tâm vật. Sửa chung trong nut.py: cộng sẵn một khoảng lệch lớn vào s.P và s.UV. Trong lúc chờ, đặt Hat_giong khác 0."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Lần đầu chấm V2. Đo tương quan trên mặt 20 m: cao nhất 0,14, không thấy lặp.",
+    "Ảnh thử riêng 480×270, 8 mẫu: tường 12 m bản bẩn: rêu bám theo vệt nước chảy xuống, đọc ngay ra tường ẩm mốc.",
+    "Render thẳng từ trên xuống với Hat_giong 0 và 7: ở 0 mảng rêu bắt đầu đúng tại hai trục giữa vật, ở 7 thì phân bố tự nhiên.",
+    "Dãy 5 cầu nhỏ: Do_gi đổi từ khô tới phủ rêu, có tác dụng rõ.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "27"
 }

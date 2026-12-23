@@ -54,9 +54,9 @@ def ho(objs, tol=None, dat=0.0, dg=None):
     C = {}
     for i in range(n): C.setdefault(tim(i), []).append(i)
     day = float(lo[:, 2].min()); K = sorted(C.values(), key=lambda c: -max(float(np.prod(hi[i] - lo[i] + 1e-4)) for i in c)); R = []
-    for c in K[1:]:
+    for c in K if len(K) > 1 else []:
         zc = min(lo[i][2] for i in c)
-        if zc <= dat + tol: continue  # tự đứng trên đất
+        if zc <= dat + tol: continue  # tự đứng trên đất; cụm lớn nhất mà không chạm đất cũng phải báo
         best = 9e9; oth = [j for k in K if k is not c for j in k]
         for i in c[:6]:
             for j in oth:

@@ -1,8 +1,8 @@
 {
   "ma": "KX-007",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_boi_canh": 7004,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -40,9 +40,29 @@
   "tong_giay_render": 1421,
   "ram_dinh_mib": 1200.6,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Lớp alpha ghép lên nền tối: lõi lửa thành trắng xám, mất quầng sáng; cần lớp phát sáng cộng hoặc EXR",
+    "Biến thể b gần cùng dáng và độ nghiêng với a, chỉ thấp hơn",
+    "Clip b chỉ 8 khung mỗi giây (a 12)"
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-007 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Bộ nhớ đệm 240 khung lặp liền 10 giây; b là lửa sắp tàn"
+  "ghi_chu": "Bộ nhớ đệm 240 khung lặp liền 10 giây; b là lửa sắp tàn",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 10,0 giây liền: chênh khung cuối sang khung đầu a 3,08 (lớn nhất trong clip 3,00), b 2,46 (lớn nhất 2,93)",
+    "Ánh sáng chập chờn trên tường và thùng gỗ, bước nhảy lớn nhất 2,0 (a) và 2,8 (b) trên 255, không có chớp",
+    "Alpha đo được 0 đến 149 (ảnh), 0 đến 180 (clip)",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "24"
 }

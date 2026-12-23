@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-077",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 6972,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,12 +38,36 @@
   "ram_dinh_mib": 771.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Bu lông đè dấu hỏi: ở can-canh chữ \"CỬA TÂY\" đọc ra \"CỨA TÂY\". Hạ hai dòng chữ hoặc dời hàng bu lông trên lên khoảng 25 mm, tính cho cả hai biển.",
+    "Chữ O chỉ có 16 cạnh mỗi vòng, thấy gãy ở can-canh. Còn dư 13.000 tam giác, tăng độ mịn chữ.",
+    "Dấu hiệu 2097 chỉ có tấm số nhỏ dưới biển."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Địa danh trên biển là hư cấu theo thế giới phim"
+  "ghi_chu": "Địa danh trên biển là hư cấu theo thế giới phim",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Mở .blend: 6.972 tam giác, 1,400×0,328×2,180 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "So lỗi cũ lô 18 (75 điểm). Thanh đỡ đâm ra mặt trước: đã hết, quét 12.000 tia mỗi biển từ phía trước, không tia nào trúng thanh đỡ. Vết sỏi như đinh tán: đã hết. Vết sơn đỏ: đỡ hơn, đã có mép xơ. Dấu của \"CỬA\", \"SỐ\": chưa hết. Chữ O gãy cạnh: chưa hết.",
+    "Đo: bu lông trên bên trái của biển dưới che 55% dấu hỏi chữ \"Ử\" (dấu ở x -0,070 đến -0,051, z 1,631 đến 1,650). Bu lông trên bên phải của biển trên che 28% dấu mũ chữ \"Ố\".",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "26"
 }

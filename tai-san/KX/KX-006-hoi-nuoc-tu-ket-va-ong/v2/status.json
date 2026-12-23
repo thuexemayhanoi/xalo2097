@@ -1,8 +1,8 @@
 {
   "ma": "KX-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 78,
   "tam_giac_boi_canh": 4708,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,28 @@
   "tong_giay_render": 685,
   "ram_dinh_mib": 1039.8,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Hơi không tan mờ mà vỡ thành mảnh trắng cứng như bông xé: a khung 25-60, b khung 25, 31, 49, 60",
+    "Lõi hơi thành xám khi ghép lớp alpha lên nền sáng",
+    "Cảnh mẫu trống: thấy mép tròn của đĩa sàn, ống đứng trơ, nền tối không có gì"
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-006 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a phụt đều 3,4 giây rồi yếu dần, b xì theo hai đợt"
+  "ghi_chu": "a phụt đều 3,4 giây rồi yếu dần, b xì theo hai đợt",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 11,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Clip a và b 5,0 giây, 60 khung; hai biến thể khác rõ: a bốc từ nắp két, b phụt ngang từ cổ ống",
+    "Alpha đo được 0 đến 254 (ảnh), 0 đến 255 (clip); không có chớp",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "24"
 }

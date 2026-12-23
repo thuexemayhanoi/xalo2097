@@ -55,6 +55,14 @@ def _ghi_le(N, mt, cach=.012):
     bv = T.cay(N, True, True); o = T.mac(N, AK, [0], [mt]); P = G.hinh_goc(N, o); tn = {g.index: g.name for g in o.vertex_groups}; bo = {v.index for v in o.data.vertices if sum(g.weight for g in v.groups if tn.get(g.group, '').startswith(('upperarm', 'lowerarm', 'wrist'))) > .30}; bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm, geom=[bm.verts[i] for i in bo], context='VERTS')
     for _ in range(6): bmesh.ops.smooth_vert(bm, verts=[v for v in bm.verts if v.is_boundary], factor=.4, use_axis_x=True, use_axis_y=True, use_axis_z=True)
     bm.to_mesh(o.data); bm.free(); P = G.hinh_goc(N, o); D = np.zeros(len(P))
+    z0, z1 = T.z_(N, .66), T.z_(N, .84); K_ = np.zeros((len(P), 3))   # cầu vai: kéo sát lớp áo trong cho khỏi vểnh
+    for i in range(len(P)):
+        p = Vector(P[i]); w = max(0., min(1., (p.z - z0) / (z1 - z0))); h, nn, _, d = bv.find_nearest(p)
+        if w and h and (p - h).dot(nn) > cach and d < .09: K_[i] = (h + nn * cach - p) * w
+    E0 = np.array([tuple(e.vertices) for e in o.data.edges])
+    for _ in range(3): A = np.zeros((len(P), 3)); C = np.zeros(len(P)); np.add.at(A, E0[:, 0], K_[E0[:, 1]]); np.add.at(A, E0[:, 1], K_[E0[:, 0]]); np.add.at(C, E0.ravel(), 1); K_ = .5 * K_ + .5 * A / np.maximum(C, 1)[:, None]
+    for i, v in enumerate(o.data.vertices): v.co += Vector(K_[i])
+    o.data.update(); P = G.hinh_goc(N, o)
     for i, v in enumerate(o.data.vertices): p = Vector(P[i]); h, nn, _, d = bv.find_nearest(p); D[i] = max(0, cach - (p - h).dot(nn)) if h and d < .06 else 0
     E_ = np.array([tuple(e.vertices) for e in o.data.edges])
     for _ in range(8): A = np.zeros(len(P)); C = np.zeros(len(P)); np.add.at(A, E_[:, 0], D[E_[:, 1]]); np.add.at(A, E_[:, 1], D[E_[:, 0]]); np.add.at(C, E_.ravel(), 1); D = np.maximum(D, A / np.maximum(C, 1))

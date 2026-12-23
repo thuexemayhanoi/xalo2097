@@ -1,8 +1,8 @@
 {
   "ma": "KX-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 72,
   "tam_giac_boi_canh": 4860,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -36,9 +36,31 @@
   "tong_giay_render": 1035,
   "ram_dinh_mib": 862.5,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Mảnh kính đen đục, nằm sàn trông như đá phiến: a khung 9-60, đáy khung",
+    "Thanh KX-011_thanh_sat bay ngang giữa không, không ai cầm, không xoay, độ cao 1,62 m suốt clip; thấy trong ô cửa cả clip a",
+    "Kính đã có vết nứt và mảng tối ở khung 1, trước va chạm",
+    "2 mảnh trượt khỏi mép sàn, rơi tới z -28,6 và -47,7 ở khung 120",
+    "Ngoài cửa sổ chỉ là mảng xanh xám phẳng"
   ],
   "cap_nhat": "2026-12-23",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau"
+  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau",
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 12,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Clip a và b 5,0 giây, 60 khung; mảnh vỡ rơi, nảy, nằm lại thật (a 178 mảnh, b 360 mảnh)",
+    "Biến thể b, 5 chai trượt khỏi kệ vỡ lần lượt, khác hẳn a",
+    "Alpha đo được 0 đến 255; không có chớp",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "24"
 }

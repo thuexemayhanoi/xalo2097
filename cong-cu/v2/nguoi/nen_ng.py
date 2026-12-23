@@ -161,12 +161,32 @@ def moc_mat(s):
     e = hinh_goc(s, s.phu.get('high-poly') or s.phu.get('low-poly')); L, Rr = e[e[:, 0] > 0].mean(0), e[e[:, 0] < 0].mean(0); return Vector(L), Vector(Rr)
 def thuoc_tinh(s, ten, v):
     a = s.body.data.attributes.get(ten) or s.body.data.attributes.new(ten, 'FLOAT', 'POINT'); a.data.foreach_set('value', np.asarray(v, np.float32))
-def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao=1.):
+def dinh_tai():
+    """Số hiệu các đỉnh thuộc vành tai (lấy từ target tai CC0 của MakeHuman): tóc không mọc ở đây."""
+    import gzip
+    if not hasattr(dinh_tai, 'kq'):
+        MH.enable(); goc = Path(sys.modules[MH.svc('HumanService').__module__].__file__).parents[1] / 'data/targets/ears'; dinh_tai.kq = set()
+        for f in goc.glob('?-ear-trans-up.target.gz'): D = {int(q[0]): sum(float(x) ** 2 for x in q[1:]) ** .5 for q in (l.split() for l in gzip.open(f, 'rt')) if len(q) == 4 and q[0].isdigit()}; m = max(D.values()); dinh_tai.kq |= {i for i, v in D.items() if v > .96 * m}
+        print('TAI', len(dinh_tai.kq), flush=True)
+    return dinh_tai.kq
+def mat_na_tay(s):
+    """Mặt nạ mu bàn tay, khớp ngón, quanh móng (0..1) để vết dầu bám đúng chỗ."""
+    P = hinh_goc(s); W = np.zeros(len(P)); B = s.rig.data.bones; ten = {g.index: g.name for g in s.body.vertex_groups}
+    for v in s.body.data.vertices:
+        for g in v.groups:
+            t = ten.get(g.group, '')
+            if t.startswith(('wrist.', 'metacarpal', 'finger')): W[v.index] += g.weight * (.75 if t.startswith('wrist') else 1)
+    nn = np.empty(len(P) * 3, np.float32); s.body.data.vertices.foreach_get('normal', nn); nn = nn.reshape(-1, 3)
+    for sd, sg in (('L', 1), ('R', -1)):
+        d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); n = B['finger5-1.' + sd].head_local - B['finger2-1.' + sd].head_local; p = d.cross(n).normalized(); lo = B['finger1-3.' + sd].tail_local - (B['finger2-1.' + sd].head_local + B['wrist.' + sd].head_local) / 2; p = -p if p.dot(lo) > 0 else p; ben = np.sign(P[:, 0]) == sg; W[ben] *= np.clip(.42 + .72 * (nn[ben] @ np.array(p)), .12, 1) * (1 if sg > 0 else .8)
+    return np.clip(W, 0, 1)
+def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao=1., dau=0.):
     """Da: tán xạ dưới da nhẹ, lỗ chân lông mịn, vùng trán–mũi hơi bóng, má mũi tai hơi hồng. Không đổi khối mặt."""
     P = hinh_goc(s); L, Rr = moc_mat(s); d = (L - Rr).length; c = (L + Rr) / 2; f = lambda x, y, z, r: np.exp(-(((P - np.array([x, y, z])) / np.array(r)) ** 2).sum(1)); y = c.y - .02
     bong = np.clip(f(0, y - .02, c.z + .75 * d, (.8 * d, .06, .5 * d)) + f(0, y - .035, c.z - .55 * d, (.26 * d, .05, .6 * d)) + .5 * f(0, y - .01, c.z - 2.0 * d, (.4 * d, .05, .25 * d)), 0, 1); hong = np.clip(sum(f(e * .72 * d, y, c.z - .75 * d, (.42 * d, .06, .36 * d)) for e in (-1, 1)) + 1.1 * f(0, y - .035, c.z - .72 * d, (.24 * d, .05, .25 * d)), 0, 1)
     ria = f(0, y - .03, c.z - .98 * d, (.40 * d, .05, .10 * d)) + f(0, y - .02, c.z - 1.62 * d, (.50 * d, .06, .26 * d)) + .8 * sum(f(e * .82 * d, y + .03, c.z - 1.38 * d, (.30 * d, .06, .26 * d)) + .7 * f(e * 1.02 * d, y + .065, c.z - .75 * d, (.12 * d, .025, .5 * d)) for e in (-1, 1))
     thuoc_tinh(s, 'da_bong', bong); thuoc_tinh(s, 'da_hong', hong); thuoc_tinh(s, 'da_rau', np.clip(ria * 1.25 - .12, 0, 1))
+    dau and thuoc_tinh(s, 'da_dau', mat_na_tay(s))
     for sl in s.body.material_slots:
         m = sl.material
         if not m or not m.use_nodes: continue
@@ -182,6 +202,7 @@ def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao
             if tan: h = _map(N, K, _nhieu(N, K, T, 260, 2), .66, .74, 0, tan); col = _tron(N, K, h, col, (.20, .09, .045))
         if rau and not m.name.endswith(('.lips', 'nails')): col = _tron(N, K, _mt(N, K, 'MULTIPLY', at('da_rau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 1700, 1), .47, .60), rau), rau * .28), True), col, (.045, .030, .021))
         if ban: h = _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 9, 6, .65), .50, .68), ban); col = _tron(N, K, h, col, (.07, .055, .042))
+        if dau and not m.name.endswith('.lips'): h = _mt(N, K, 'MULTIPLY', at('da_dau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 34, 7, .66), .44, .60), dau), _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 150, 4, .6), .46, .66), dau * .45)), True); col = _tron(N, K, h, col, (.030, .022, .017))
         if not isinstance(col, tuple): K.new(col, b.inputs['Base Color'])
         r = _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _nhieu(N, K, T, 420, 3), .22), nham - .11); r = _mt(N, K, 'SUBTRACT', r, _mt(N, K, 'MULTIPLY', at('da_bong'), .09)); K.new(r, b.inputs['Roughness']); b.inputs['Subsurface Weight'].default_value = sss; b.inputs['Subsurface Radius'].default_value = (1., .32, .16); b.inputs['Subsurface Scale'].default_value = .010; b.inputs['Specular IOR Level'].default_value = .42
         v = N.new('ShaderNodeTexVoronoi'); v.feature = 'F1'; K.new(T, v.inputs['Vector']); v.inputs['Scale'].default_value = 1050; _gop(N, K, b, _map(N, K, v.outputs['Distance'], .0, .55), .00016, .55)
@@ -218,7 +239,7 @@ def lam_mem(Q, X, v, r):
 def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True):
     """Tóc ngắn từng sợi: mọc trên da đầu nơi kiểu tóc CC0 phủ, chải theo hướng, chụm lọn ở ngọn. kieu: vuot (vuốt sau), re (rẽ ngôi), dung (húi cua)."""
     G = np.random.default_rng(seed); o = s.phu[key]; P = hinh_goc(s); H = hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .085, L.z + .02)); gi = s.body.vertex_groups['body'].index if 'body' in s.body.vertex_groups else None
-    me = s.body.data; F = [q for q in me.polygons if P[q.vertices[0]][2] > L.z - .10 and q.vertices[0] < 13380]; T = []
+    me = s.body.data; tai = dinh_tai(); F = [q for q in me.polygons if P[q.vertices[0]][2] > L.z - .10 and q.vertices[0] < 13380 and not all(v in tai for v in q.vertices)]; T = []
     for q in F:
         v = list(q.vertices); T += [(v[0], v[i], v[i + 1]) for i in range(1, len(v) - 1)]
     T = np.array(T); A, B_, C = P[T[:, 0]], P[T[:, 1]], P[T[:, 2]]; nr = np.cross(B_ - A, C - A); ar = np.linalg.norm(nr, axis=1); nr /= ar[:, None] + 1e-12; g = (A + B_ + C) / 3; sau = lambda p: p[1] > c.y + .005 and p[2] > L.z - .015; ok = np.array([(lambda h: h[0] is not None and h[3] < (xa * 2.2 if sau(p) else xa))(th.find_nearest(Vector(p))) for p in g]) & ((g - np.array(c)) * nr).sum(1).__gt__(0)

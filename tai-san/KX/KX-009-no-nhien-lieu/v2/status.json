@@ -1,8 +1,8 @@
 {
   "ma": "KX-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 76,
   "tam_giac_boi_canh": 3200,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -40,9 +40,31 @@
   "tong_giay_render": 1000,
   "ram_dinh_mib": 1150.0,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Mảng sáng hình chữ nhật mép thẳng trên đất dưới khối lửa: c khung 13-31, bien-the-c.png x 290-710, y 415-465; cũng thấy ở preview.png và a khung 19. Nghi là mép hộp khối lửa, chưa xác minh",
+    "Khối lửa a và b lơ lửng trên mặt đất",
+    "Mảnh văng là khối vuông đen trơn",
+    "Nền là hàng tháp đều nhau trên đất trống; đất không cháy sém, xe và thùng rác không phản ứng",
+    "status.json thiếu clip-c.mp4, bien-the-c.png và không nhắc biến thể c"
   ],
   "cap_nhat": "2026-12-23",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-009 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m"
+  "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 11,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đủ 3 cỡ: b nhỏ, a vừa, c lớn; mỗi clip 5,0 giây, 60 khung",
+    "Chỉ một lần loé rồi tắt, không quá 3 lần mỗi giây",
+    "Alpha đo được 0 đến 255",
+    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "24"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-092",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 19164,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,11 +39,40 @@
   "ram_dinh_mib": 773.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Xích đứt mà đầu xích tự dựng lên không, thiếu trọng lượng. Cho đầu xích vắt qua răng đĩa hoặc rơi nằm trên đất.",
+    "Mũi yên bị cắt phẳng, hở lòng đen như ống rỗng, thấy ngay ở preview. Bo kín và thu nhọn mũi yên.",
+    "Bánh trước không chạm đất, bóng đổ tách khỏi lốp ở preview. Hạ bánh trước 10 mm.",
+    "Lốp trước xuyên cổ càng. Nâng cổ càng khoảng 30 mm.",
+    "Xe hỏng mà đứng thẳng một mình, không chân chống. Cảnh phim phải dựa tường hoặc cho nằm.",
+    "Không có dấu hiệu 2097 hoặc chữ Việt."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 2,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Mở .blend: 19.164 tam giác, 1,832×0,556×0,902 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo: đầu xích phía đùi đĩa dựng đứng lên tới z 0,213 m, cách đĩa xích 10,9 mm, không móc vào đâu.",
+    "Đo: lốp trước thấp nhất ở z 0,0098 m, tức hở đất khoảng 10 mm; lốp sau chạm đất.",
+    "Đo: cổ càng trước cắt vào lốp trước, 53 cặp mặt giao nhau, ở x 0,412 đến 0,452, z 0,541 đến 0,607.",
+    "Phóng to preview: mũi yên là mặt cắt phẳng màu đen.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "26"
 }

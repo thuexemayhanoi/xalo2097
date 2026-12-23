@@ -1,8 +1,8 @@
 {
   "ma": "VL-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -60,5 +60,33 @@
   "ram_dinh_mib": 817.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "can-canh, nửa dưới: vết xước cong hiện ngay trên mặt nước vũng. Nguyên nhân: v027 không dùng Do_xuoc nên hàm bu() trong nut.py phủ lớp xước chung lên cả vũng. Cách sửa: dùng Do_xuoc ngay trong v027 và nhân với s.inv(pud).",
+    "can-canh: đá dăm trông như hạt bạc hoặc trứng cá, vì mọi hạt đều lóe. Nên giảm bóng lớp ẩm và để một phần hạt mờ.",
+    "Bản bẩn: nước phủ gần hết, từ xa mất vân đá dăm, hơi giống sàn đá bóng. Cảnh thường nên dùng Do_gi 0,3 đến 0,55.",
+    "Hai cầu lớn: cầu bẩn giống bi thủy tinh đen.",
+    "Nên render lại kiem-lap với đèn sáng hơn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Lần đầu chấm V2. Đo tương quan trên mặt 20 m sau khi kéo sáng: cao nhất 0,17, không thấy ô lặp.",
+    "Ảnh kiem-lap gần như đen (độ sáng trung bình 17/255), không tự đánh giá được bằng mắt.",
+    "Ảnh thử riêng 480×270, 8 mẫu: mặt đường 20 m bản bẩn, máy cao 1,6 m: có vũng phản chiếu khối màu cam, chỗ ẩm chỗ ngập, đọc ra mặt đường ướt.",
+    "Dãy 5 cầu nhỏ: Do_gi đổi mực nước từ ẩm tới ngập, có tác dụng rõ.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "27"
 }

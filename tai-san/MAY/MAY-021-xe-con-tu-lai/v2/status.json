@@ -1,0 +1,59 @@
+{
+  "ma": "MAY-021",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 61432,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.124,
+    4.54,
+    1.569
+  ],
+  "kich_thuoc_v2_m": [
+    1.942,
+    4.494,
+    1.566
+  ],
+  "object_v1_giu_ten": 26,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 1,
+  "khop": [
+    "MAY-021_khop_lai_T",
+    "MAY-021_khop_banh_1",
+    "MAY-021_khop_banh_2",
+    "MAY-021_khop_lai_P",
+    "MAY-021_khop_banh_3",
+    "MAY-021_khop_banh_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-021.blend"
+  ],
+  "vat_lieu": [
+    "MAY-021_VL-006",
+    "MAY-021_VL-007",
+    "MAY-021_VL-017",
+    "MAY-021_VL-019",
+    "MAY-021_lot_xam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 21,
+  "giay_render": {
+    "preview.png": 46.75,
+    "goc-02.png": 27.08,
+    "goc-03.png": 18.69,
+    "goc-04.png": 18.45,
+    "can-canh.png": 35.3,
+    "turn.mp4": 120.6
+  },
+  "ram_dinh_mib": 894.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-021"
+}

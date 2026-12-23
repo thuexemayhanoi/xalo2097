@@ -282,6 +282,12 @@ def mu(s, ten, mt, truoc=.052, sau=-.02, off=.010, cao=.0, vanh=None, mt_vanh=No
                 for i in range(n): a = i / n * math.tau; q = Vector((math.sin(a), -math.cos(a), 0)); p = V[n + i] - q * .006 + (V[i] + Vector((0, 0, .003)) - V[n + i]) * min(1, t * 2.2); W.append(p + q * vanh[1] * t * (1 + .06 * math.sin(3 * a + 1)) + Vector((0, 0, -vanh[2] * t ** 1.3 + .006 * t * math.sin(2 * a + .7))))
             FF = [(k * n + i, k * n + (i + 1) % n, (k + 1) * n + (i + 1) % n, (k + 1) * n + i) for k in range(m) for i in range(n)]
         o3 = vat(s, ten + '_vanh', W, FF, mt_vanh or mt, min_=1, day=.0035); bo_xuong(s, o3, 'head'); ra.append(o3)
+    if getattr(s, 'toc', None):   # sợi tóc nằm dưới mũ: ép vào trong, không lòi qua vải
+        bm_ = BVHTree.FromPolygons(V, F); cd = s.toc.data; X = np.empty(len(cd.points) * 3, np.float32); cd.position_data.foreach_get('vector', X); X = X.reshape(-1, 3); k = 0
+        for i, x in enumerate(X):
+            d = Vector(x) - c; r = d.length; h = bm_.ray_cast(c, d.normalized())
+            if h[0] and r > h[3] - .0045: X[i] = c + d.normalized() * (h[3] - .0045); k += 1
+        cd.position_data.foreach_set('vector', X.ravel()); print('TOC_DUOI_MU', k, flush=True)
     return ra
 def kinh_can(s, gong, mat_kinh, day=1.0, vuong=.5, to=1.0):
     """Kính cận: hai tròng, cầu mũi, gọng ôm tới tai."""

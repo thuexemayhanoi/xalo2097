@@ -1,8 +1,8 @@
 {
   "ma": "VL-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -62,5 +62,36 @@
   "ram_dinh_mib": 810.4,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "Preview, mẫu sàn, góc dưới bên phải: váng xanh nhạt lốm đốm còn giống muối hoặc bọt xà phòng, chưa ra màu dầu nâu đen khi nhìn nghiêng. Nên giảm spec vùng wet từ 0,24 xuống khoảng 0,12 và giảm biên độ hat_ trong wet.",
+    "Tấm phẳng và cầu: lòng vết dầu phẳng một màu nâu, đốm lớn còn hơi giống da bò. Nên có tâm đậm, rìa nhạt.",
+    "Do_gi không có tác dụng (hồ sơ đã ghi đúng).",
+    "Hat_giong = 0: mảng bẩn bị cắt thẳng ở đúng trục giữa vật (thấy ở tấm phẳng của preview). Nhiều khả năng do nhiễu lấy gốc ngay tâm vật. Sửa chung trong nut.py: cộng sẵn một khoảng lệch lớn vào s.P và s.UV. Trong lúc chờ, đặt Hat_giong khác 0."
+  ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Kiểm lỗi cũ lô 19: 5 đến 6 mảng trắng xanh mép sắc như lỗ thủng đã hết. Chỗ đó nay là váng xanh nhạt lốm đốm, mép mềm, sáng gần bằng bê tông.",
+    "Kiểm lỗi cũ lô 19: mặt 20 m đã có vùng sạch lớn hơn và dầu gom cụm hơn, nhưng góc dưới trái và giữa vẫn còn đốm kiểu rằn ri. Lỗi này đỡ, chưa hết.",
+    "Đo tương quan trên mặt 20 m: cao nhất 0,12, không thấy lặp.",
+    "Ảnh thử riêng cùng cảnh với lô 19 (sàn 14 m, máy cao 1,6 m): mép dầu mềm hơn, không có mảng trắng xanh, ra đúng sàn gara.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "27"
 }

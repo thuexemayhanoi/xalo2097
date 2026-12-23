@@ -119,26 +119,59 @@ def tay_truc(N, sd):
 def ngon_truc(N, i, sd):
     """Trục gập ngón: vuông góc với ngón và pháp tuyến lòng bàn tay, dấu sao cho ngón cụp vào lòng."""
     B = N.rig.data.bones; d = (B[f'finger{i}-1.{sd}'].tail_local - B[f'finger{i}-1.{sd}'].head_local).normalized(); n = B[f'finger5-1.{sd}'].head_local - B[f'finger2-1.{sd}'].head_local; p = d.cross(n).normalized(); lo = B[f'finger1-3.{sd}'].tail_local - (B[f'finger2-1.{sd}'].head_local + B['wrist.' + sd].head_local) / 2; p = p if p.dot(lo) > 0 else -p; return d.cross(p).normalized()
-def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42):
-    """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng rồi dựng lưng, tay đặt lên đùi."""
-    h = (N.rig.matrix_world @ N.rig.data.bones['upperleg01.L'].head_local).z; xuong = h - cao - .085; tay_nghi(N); N.ngoi0 = {}
-    def khung_(f, cuoi):
-        F = f0 + f; t = f / n; k = muot(t / den); g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1)
-        hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, 0), F); N.xoay('neck03', (0, 0, 1), 10 * muot((t - .62) / .3), F)
-        for sd, sg in (('L', 1), ('R', -1)):
-            ik.dat(sd, (sg * .035, 0, 0), 0, F); T = tuple(tay_truc(N, sd)); c0, a0, b0 = tay_nghi(N)[sd]; (c1, a1, b1), p1, gap = N.ngoi0.get(sd, ((c0, a0, b0), 0, -20)); nhac = math.sin(math.pi * sau); xoay_vai(N, sd, -26 * g * (1 - sau) + (a1 - a0) * sau - 10 * nhac, F, (c1 - c0) * sau - 6 * nhac); N.xoay('lowerarm01.' + sd, T, b0 * (1 - sau) - 32 * g * (1 - sau) + b1 * sau - 42 * nhac, F); xoay_ban(N, sd, N.ban0[sd] * (1 - sau) + p1 * sau, F, gap * sau)
-    khung_(n, False); N.sc.frame_set(f0 + n); bpy.context.view_layer.update(); IM = N.rig.matrix_world.inverted()   # đo đùi ở dáng ngồi rồi mới đặt tay lên
-    V_, F_ = _luoi_the_gioi(N, (N.body,), True); bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if V_[f[0]][2] < cao + .24]); KQ = {}
+def _vai_vao(N, sd, goc):
+    """Cổ tay ở dáng gốc của bộ xương ứng với bộ góc (dạng, vai, khuỷu)."""
+    c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; v0 = B['upperarm01.' + sd].head_local; u = B['lowerarm01.' + sd].head_local - v0; w = B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local; Q = Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)); return v0 + Q @ (u + Quaternion(tay_truc(N, sd), R(b)) @ w)
+def lun_tay(N, sd):
+    """Độ lún lớn nhất (m) của các đốt ngón vào quần áo; âm = còn hở."""
+    V_, F_ = _luoi_the_gioi(N, (N.body,), True); P = [N.diem(f'finger{i}-{j}.{sd}', t) for i in range(1, 6) for j in (1, 2, 3) for t in (False, True)]; c = np.mean([tuple(p) for p in P], 0); g = np.linalg.norm(V_ - c, axis=1) < .24; bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if g[f[0]]]) if g.any() else None; tot = -1.
+    for p in P if bv else []:
+        q = bv.find_nearest(p, .09)
+        if q[0]: d = (p - q[0]).dot(q[1]); tot = max(tot, -d if abs(d) > .4 * q[3] else -q[3])
+    return tot
+def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
+    """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng, hai tay lên mặt đùi rồi trượt theo đùi, dựng lưng."""
+    den += (0, .05, -.03)[kieu % 3]; kL, kR = ((.60, .70), (.72, .56), (.54, .64))[kieu % 3]; tre = ((.00, .05), (.06, .01), (.02, .09))[kieu % 3]
+    h = (N.rig.matrix_world @ N.rig.data.bones['upperleg01.L'].head_local).z; xuong = h - cao - .085; tay_nghi(N); N.ngoi0 = {}; PB = N.rig.pose.bones; B = N.rig.data.bones; ph = 1.9 * kieu
+    def than(f):
+        F = f0 + f; t = f / n; g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1 + ph)
+        hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, ph), F); N.xoay('neck03', (0, 0, 1), (10, -8, 5)[kieu % 3] * muot((t - .62) / .3), F)
+        for sd, sg in (('L', 1), ('R', -1)): ik.dat(sd, (sg * .035, 0, 0), 0, F)
+    def tay(sd, goc, up, gap, F): c0, a0, b0 = tay_nghi(N)[sd]; c1, a1, b1 = goc; xoay_vai(N, sd, a1 - a0, F, c1 - c0); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), b1, F); xoay_ban(N, sd, up, F, gap)
+    def dung_(F): N.sc.frame_set(F); bpy.context.view_layer.update()
+    than(n); dung_(f0 + n)   # đo đùi ở dáng ngồi rồi mới đặt tay lên
+    V_, F_ = _luoi_the_gioi(N, (N.body,), True); bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if V_[f[0]][2] < cao + .24]); KQ = {}; CU = {}
     for sd, sg in (('L', 1), ('R', -1)):
-        m = N.rig.pose.bones['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = N.rig.pose.bones['upperleg01.' + sd].head; g1 = N.rig.pose.bones['lowerleg01.' + sd].head; k = .60 if sd == 'L' else .70; dich = h1.lerp(g1, k) + Vector((0, .015, .108)); vai = D @ N.rig.data.bones['upperarm01.' + sd].head_local; gap = -20
+        m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); h1 = PB['upperleg01.' + sd].head; g1 = PB['lowerleg01.' + sd].head; dich = h1.lerp(g1, kL if sd == 'L' else kR) + Vector((0, .015, .108)); vai = D @ B['upperarm01.' + sd].head_local; gap = -20
         for vong in range(6):   # nâng cổ tay và chỉnh độ gập tới khi ngón vừa chạm mặt đùi
             goc = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .10, .07, -.05))); up = up_tay(N, sd, goc, (0, -.1, -1), D); thu = []
             for g_ in ([max(-42, min(28, gap + e)) for e in (-24, -12, 0, 12, 24)] if vong < 2 else [gap]):
-                N.ngoi0[sd] = (goc, up, g_); khung_(n, False); N.sc.frame_set(f0 + n); bpy.context.view_layer.update(); H_ = ho_tay(N, sd, bv); thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
-            _, gap, thap = min(thu); N.ngoi0[sd] = (goc, up, gap); KQ[sd] = round(thap * 1000, 1)
+                tay(sd, goc, up, g_, f0 + n); dung_(f0 + n); H_ = ho_tay(N, sd, bv); thu.append((np.mean([abs(h - np.median(H_)) for h in H_]) + .0004 * max(0, abs(g_ + 8) - 22), g_, min(H_)))
+            _, gap, thap = min(thu); KQ[sd] = round(thap * 1000, 1)
             if vong < 5: dich = dich + Vector((0, 0, (.002 - thap) / N.rig.scale.x))
-    print('NGOI', N.ngoi0, 'khe tay-đùi (mm)', KQ, flush=True)
-    for f in range(n + 1): khung_(f, True)
+        L_ = PB['upperleg01.' + sd].matrix.inverted(); CU[sd] = (goc, up, gap, L_ @ dich, L_.to_3x3() @ Vector((0, 0, 1)), (B['lowerleg01.' + sd].head_local - B['upperleg01.' + sd].head_local).length); N.ngoi0[sd] = (goc, up, gap)
+    G_ = {sd: [] for sd in 'LR'}; S_ = {}; Q_ = {}
+    for f in range(n + 1):   # đích của cổ tay: buông theo trọng lực -> mặt trước đùi -> trượt theo đùi xuống chỗ đặt cuối
+        than(f); dung_(f0 + f); t = f / n
+        for sd, sg, tr in (('L', 1, tre[0]), ('R', -1, tre[1])):
+            goc1, up1, gap1, dl, nl, dai = CU[sd]; s = muot((t - tr - .02) / (den * .74)); truot = muot((t - tr) / (den * 1.12)); m = PB['upperarm01.' + sd].parent; D = m.matrix @ m.bone.matrix_local.inverted(); M = PB['upperleg01.' + sd].matrix; vai = D @ B['upperarm01.' + sd].head_local; n_ = (M.to_3x3() @ nl).normalized()
+            p0 = vai + (_vai_vao(N, sd, tay_nghi(N)[sd]) - B['upperarm01.' + sd].head_local); tr_ = (PB['lowerleg01.' + sd].head - PB['upperleg01.' + sd].head).normalized(); p1 = M @ dl - tr_ * dai * .30 * (1 - truot); vong_ = math.sin(math.pi * s); P = p0.lerp(p1, s) + n_ * (.050 * vong_ + .012 * (1 - truot)) + Vector((sg * .030 * vong_, 0, 0)); c, a, b = G_[sd][-1][:3] if f else tay_nghi(N)[sd]
+            r = lambda x, k, d: [x + d * i for i in range(-k, k + 1)]
+            goc = voi(N, sd, D, P, (vai + P) / 2 + Vector((sg * .10, .07, -.05)) * (.35 + .65 * s), r(c, 3, 3), r(a, 4, 3), r(b, 4, 4)) if 0 < s else tay_nghi(N)[sd]
+            huong = Vector((-sg, .30, 0)).normalized().lerp(-n_ + Vector((0, -.1, 0)), s).normalized(); up = up_tay(N, sd, goc, huong, D) if s > 0 else N.ban0[sd]; G_[sd].append([*goc, up, gap1 * s])
+    lam = lambda A, k=1.6: np.array([(lambda w: (w[:, None] * A).sum(0) / w.sum())(np.exp(-((np.arange(len(A)) - i) / k) ** 2 / 2)) for i in range(len(A))])
+    for sd in 'LR': A = np.array(G_[sd]); c = np.array([*CU[sd][0], CU[sd][1], CU[sd][2]]); e = np.array([muot((f / n - den) / .25) for f in range(n + 1)])[:, None]; A = A * (1 - e) + c * e; G_[sd] = np.concatenate([A[:1], lam(A)[1:-1], A[-1:]])
+    for vong in range(3):   # còn lún vào quần thì nâng cẳng tay ở đúng khung đó, làm mượt lại
+        x = 0.
+        for f in range(n + 1): [tay(sd, G_[sd][f][:3], G_[sd][f][3], G_[sd][f][4], f0 + f) for sd in 'LR']
+        T_ = {sd: np.zeros(n + 1) for sd in 'LR'}
+        for f in range(4, n - 6, 3):
+            dung_(f0 + f)
+            for sd in 'LR': d = lun_tay(N, sd) - .004; x = max(x, d); T_[sd][max(0, f - 1):f + 2] = max(0, d)
+        print('LUN', vong, round(x * 1000, 1), {sd: [round(v * 1000) for v in T_[sd][4::6]] for sd in 'LR'}, flush=True)
+        if x < .004 or vong == 2: break
+        for sd in 'LR': w = lam(T_[sd][:, None], 2.2)[:, 0] * 1.5; G_[sd][:, 2] -= np.degrees(w / .30); G_[sd][:, 1] -= np.degrees(w / .55) * .5
+    print('NGOI', kieu, N.ngoi0, 'khe tay-đùi (mm)', KQ, 'lún lớn nhất (mm)', round(x * 1000, 1), flush=True); N.lun_ngoi = round(x * 1000, 1)
 def dang_dung(N, khung=None, lech=1.0):
     """Đứng nghỉ tự nhiên: dồn chân trái, vai hơi nghiêng, hai tay khác nhau."""
     for sd, sg in (('L', 1), ('R', -1)):

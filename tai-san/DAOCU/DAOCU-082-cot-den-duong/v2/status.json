@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-082",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 9036,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -40,12 +40,35 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Bốn que chống chim (x 0,30 đến 0,66) xuyên thủng tay đèn, ló đầu xuống dưới. Ở can-canh trông như đinh đóng xuyên ống. Cắt phần dưới, cho que mọc từ một nẹp trên lưng ống.",
+    "Mảng gỉ trên tay đèn bị cắt thẳng đứng ở vài chỗ, lộ ranh giới vật liệu. Làm mờ mép theo dọc ống.",
+    "Biển số \"Đ-09\" chữ cao khoảng 25 mm, không đọc được ở ảnh giao.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 9.036 tam giác, 1,616×0,352×4,449 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp: tay cong cắm vào cột và vào chụp đèn, tấm LED gắn liền chụp, dây dính cột.",
+    "Đo bốn que trên tay cong: cao 100 mm, xuyên qua ống, ló cả dưới bụng ống.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "25"
 }

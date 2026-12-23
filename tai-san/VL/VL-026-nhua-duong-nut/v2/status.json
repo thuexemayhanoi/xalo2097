@@ -1,8 +1,8 @@
 {
   "ma": "VL-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -60,5 +60,32 @@
   "ram_dinh_mib": 808.8,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "Mảng nhựa vá hỏng: thấy ở nửa trên bên phải của hai cầu lớn, góc dưới phải hai tấm phẳng, mép trước mẫu mặt đường trong preview và góc dưới phải can-canh. Bề mặt nhăn, lóe bạc như giấy bạc vò; trong can-canh mảng này còn ra màu nâu thay vì đen.",
+    "Cách sửa: trong v026, phần bump đang để vết nứt cr × -3,2 và lose × -1,8 chạy dưới mảng vá bóng (nhám 0,40). Nhân cả hai với s.inv(seal). Bụi d cũng phủ lên seal làm nó hóa nâu: nhân d với s.inv(seal).",
+    "Bản bẩn (Do_gi 0,8): nứt phủ 100% mặt 20 m, màu nâu đất nên giống bùn khô hơn nhựa đường. Nên chừa vùng còn lành, giảm sắc nâu của d và lose, giữ xám đen.",
+    "can-canh: đá dăm trông như giọt nước nổi trên mặt phẳng.",
+    "Hat_giong = 0: mảng bẩn bị cắt thẳng ở đúng trục giữa vật (thấy ở tấm phẳng của preview). Nhiều khả năng do nhiễu lấy gốc ngay tâm vật. Sửa chung trong nut.py: cộng sẵn một khoảng lệch lớn vào s.P và s.UV. Trong lúc chờ, đặt Hat_giong khác 0."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Lần đầu chấm V2. Đo tương quan trên mặt 20 m: cao nhất 0,04, không thấy lặp.",
+    "Ảnh thử riêng 480×270, 8 mẫu: mặt đường 20 m bản bẩn, máy cao 1,6 m: vết nứt da cá sấu đúng cỡ, nhưng phủ kín mặt đường và ngả nâu, giống đất nứt khô.",
+    "Dãy 5 cầu nhỏ: Do_gi đổi từ lành tới nứt kín, có tác dụng rõ.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "27"
 }

@@ -1,5 +1,5 @@
 """Phòng chụp, ảnh nghiệm thu, clip và ghi file cho nhân vật V2."""
-import os, shutil, subprocess, tempfile, time, resource
+import re, os, shutil, subprocess, tempfile, time, resource
 from nen_ng import *
 from nen_ng import _nut
 from bieu_cam import BIEU_CAM, KHAU_HINH, doc
@@ -7,7 +7,7 @@ from bieu_cam import BIEU_CAM, KHAU_HINH, doc
 class Phong:
     """Nền xám trung tính, ba đèn cố định; các vật tên NG_nen_* chỉ để chụp."""
     def __init__(s, N, cao=1.75):
-        s.N, s.sc = N, N.sc; sc = s.sc; s.cao = cao; s.den = []; w = bpy.data.worlds.new('NG_nen_troi'); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes['Background']; bg.inputs[0].default_value = (.30, .33, .37, 1); bg.inputs[1].default_value = .42
+        s.N, s.sc = N, N.sc; sc = s.sc; s.cao = cao; sc.cycles.sample_clamp_direct = 5; sc.cycles.sample_clamp_indirect = 2; s.den = []; w = bpy.data.worlds.new('NG_nen_troi'); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes['Background']; bg.inputs[0].default_value = (.30, .33, .37, 1); bg.inputs[1].default_value = .42
         V, F = [], []; n = 20; pf = [(-8, 0)] + [(2.2 + 1.6 * math.sin(i / n * math.pi / 2), 1.6 - 1.6 * math.cos(i / n * math.pi / 2)) for i in range(n + 1)] + [(3.8, 7)]
         for y, z in pf: V += [(-14, y, z), (14, y, z)]
         for i in range(len(pf) - 1): F.append((2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2))
@@ -61,6 +61,16 @@ def do_truot(N, ik, f0, n):
             cu[sd] = (p.copy(), p.z)
     return round(tr * 1000, 2), round(ch * 1000, 2)
 
+def mu_toc(N, tran=760):
+    """Khối tóc thấp cho bản nhẹ: bọc các sợi tóc bằng khối đặc rồi giảm mặt, gắn vào đầu."""
+    X = []
+    for o in N.rig.children_recursive:
+        if o.type == 'CURVES' and 'toc' in o.name and not o.hide_render: a = np.empty(len(o.data.points) * 3, np.float32); o.data.position_data.foreach_get('vector', a); X.append(a.reshape(-1, 3))
+    if not X: return None
+    X = np.concatenate(X); X = X[np.random.default_rng(1).choice(len(X), min(len(X), 45000), replace=False)]; me = bpy.data.meshes.new('NG_tam_toc'); me.from_pydata([Vector(p) for p in X], [], []); q = bpy.data.objects.new('NG_tam_toc', me); N.sc.collection.objects.link(q); g = bpy.data.node_groups.new('NG_boc_toc', 'GeometryNodeTree'); g.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry'); g.interface.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry'); n = g.nodes; k = g.links
+    a, b, c, d, e = n.new('NodeGroupInput'), n.new('GeometryNodeMeshToPoints'), n.new('GeometryNodePointsToVolume'), n.new('GeometryNodeVolumeToMesh'), n.new('NodeGroupOutput'); c.resolution_mode = d.resolution_mode = 'VOXEL_SIZE' if hasattr(c, 'resolution_mode') else None; c.inputs['Voxel Size'].default_value = .0034; c.inputs['Radius'].default_value = .0062; c.inputs['Density'].default_value = 1; d.inputs['Voxel Size'].default_value = .0042; d.inputs['Threshold'].default_value = .1
+    k.new(a.outputs[0], b.inputs[0]); k.new(b.outputs[0], c.inputs[0]); k.new(c.outputs[0], d.inputs[0]); k.new(d.outputs[0], e.inputs[0]); m = q.modifiers.new('boc', 'NODES'); m.node_group = g; bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); M2 = bpy.data.meshes.new_from_object(q.evaluated_get(dg)); q.modifiers.clear(); q.data = M2; x = q.modifiers.new('min', 'SMOOTH'); x.factor = .5; x.iterations = 4; t = sum(len(p.vertices) - 2 for p in M2.polygons); x = q.modifiers.new('giam', 'DECIMATE'); x.ratio = min(1, tran / max(1, t)); bpy.context.view_layer.update(); M3 = bpy.data.meshes.new_from_object(q.evaluated_get(bpy.context.evaluated_depsgraph_get())); q.modifiers.clear(); q.data = M3; bpy.data.node_groups.remove(g)
+    cu = next(o for o in N.rig.children_recursive if o.type == 'CURVES' and 'toc' in o.name).data.materials[0]; mau = tuple(cu.diffuse_color[:3]); mt = bpy.data.materials.new(f'{N.ma}_toc_nhe'); mt.use_nodes = True; bs = mt.node_tree.nodes['Principled BSDF']; bs.inputs['Base Color'].default_value = (*[v * 1.15 for v in mau], 1); bs.inputs['Roughness'].default_value = .62; bs.inputs['Specular IOR Level'].default_value = .25; M3.materials.clear(); M3.materials.append(mt); print('TOC_NHE', N.ma, t, '->', sum(len(p.vertices) - 2 for p in M3.polygons), flush=True); v = q.vertex_groups.new(name='head'); v.add(range(len(M3.vertices)), 1., 'REPLACE'); return q
 def ban_nhe(N, ten, tran=12000):
     """Bản nhẹ cho đám đông: gộp thân, đồ, tóc nền thành một lưới, giảm mặt, giữ trọng số xương; không cơ mặt, không tóc sợi."""
     vl = bpy.context.view_layer; L = []; tam = []
@@ -70,7 +80,9 @@ def ban_nhe(N, ten, tran=12000):
         if o.parent_type == 'BONE': g = q.vertex_groups.new(name=o.parent_bone); g.add(range(len(me.vertices)), 1.0, 'REPLACE'); me.transform(N.rig.data.bones[o.parent_bone].matrix_local @ Matrix.Translation((0, N.rig.data.bones[o.parent_bone].length, 0)) @ o.matrix_parent_inverse @ o.matrix_basis)
         else: [q.vertex_groups.new(name=g.name) for g in o.vertex_groups if g.name not in q.vertex_groups]
         L.append(q)
-    bpy.ops.object.select_all(action='DESELECT'); [q.select_set(True) for q in L]; vl.objects.active = L[0]; bpy.ops.object.join(); q = vl.objects.active; q.name = q.data.name = ten; n = sum(len(p.vertices) - 2 for p in q.data.polygons); m = q.modifiers.new('giam', 'DECIMATE'); m.ratio = min(1, tran / n); bpy.ops.object.modifier_apply(modifier='giam'); [setattr(p, 'use_smooth', True) for p in q.data.polygons]; [q.data.attributes.remove(a) for a in [a for a in q.data.attributes if a.name in ('da_rau_',)]]
+    bpy.ops.object.select_all(action='DESELECT'); [q.select_set(True) for q in L]; vl.objects.active = L[0]; bpy.ops.object.join(); q = vl.objects.active; q.name = q.data.name = ten; n = sum(len(p.vertices) - 2 for p in q.data.polygons); m = q.modifiers.new('giam', 'DECIMATE'); m.ratio = min(1, tran / n); bpy.ops.object.modifier_apply(modifier='giam'); tc = mu_toc(N)
+    if tc: bpy.ops.object.select_all(action='DESELECT'); tc.select_set(True); q.select_set(True); vl.objects.active = q; bpy.ops.object.join()
+    [setattr(p, 'use_smooth', True) for p in q.data.polygons]; [q.data.attributes.remove(a) for a in [a for a in q.data.attributes if a.name in ('da_rau_',)]]
     for g in [g for g in q.vertex_groups if g.name not in N.rig.data.bones]: q.vertex_groups.remove(g)
     for sl in q.material_slots:   # lưới thưa làm độ cong nhảy loạn: bỏ lớp bạc màu theo gờ
         if not sl.material or not sl.material.use_nodes: continue
@@ -117,7 +129,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
             if b.name.startswith(('spine', 'neck', 'head', 'clavicle', 'upperarm', 'lowerarm', 'wrist', 'toe', 'root')): b.rotation_mode = 'QUATERNION'; b.keyframe_insert('rotation_quaternion', frame=1); b.keyframe_insert('rotation_quaternion', frame=240)
         r = q.rig.pose.bones['root']; [r.keyframe_insert(k, frame=f) for k in ('location', 'rotation_quaternion') for f in (1, 240)]; ik.bat(0, 1); ik.bat(0, 240); ik.bat(1, 261); q.rig.location = y0; CD.di(q, ik, 261, 52, nhip=(26, 28, 27)[i % 3], sai=(.60, .54, .57)[i % 3] * CAO[i] / 1.78, tay=(1., .8, .9)[i % 3]); q.rig.location = y0; q.rig.keyframe_insert('location', frame=331)
         for sd in 'LR': ik.dat(sd, (0, 0, 0), 0, 331)
-        CD.dang_dung(q, 330); CD.ngoi(q, ik, 331, 60)
+        CD.dang_dung(q, 330); CD.ngoi(q, ik, 331, 60, kieu=i + int(re.sub(r'\D', '', ma)[-3:] or 1) - 1)
         for c in [c for x in (q.rig, ik.E['L'][0], ik.E['R'][0]) for c in x.animation_data.action.fcurves] + list(q.body.data.shape_keys.animation_data.action.fcurves):
             for k in c.keyframe_points: k.interpolation = 'LINEAR'
         if getattr(q, 'run', 0):   # tay run: nhiễu nhỏ, nhanh trên cổ tay và ngón
@@ -141,7 +153,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
             q.rig.data.pose_position = 'REST'; bpy.context.view_layer.update(); n, o = ban_nhe(q, f'{ma}_nhe_{i + 1}'); q.rig.data.pose_position = 'POSE'; NH.append((n, o)); c = bpy.data.collections.get(f'{ma}_ban_nhe') or bpy.data.collections.new(f'{ma}_ban_nhe')
             if c.name not in sc.collection.children: sc.collection.children.link(c)
             [k.objects.unlink(o) for k in list(o.users_collection)]; c.objects.link(o)
-        an = [(o, o.hide_render) for q in Ls for o in q.rig.children_recursive]; [setattr(o, 'hide_render', True) for o, _ in an]; [setattr(o, 'hide_render', False) for _, o in NH]; sc.frame_set(275); p = Vector((xg, N.rig.location.y, cao * .53)); P.sang(p, 1.25); P.ngam(p, cao * 2.9, -20, 4, 50); P.chup(out / 'ban-nhe-dam-dong.png', 960, 540, 10); [setattr(o, 'hide_render', h) for o, h in an]; sc.frame_set(1)
+        an = [(o, o.hide_render) for q in Ls for o in q.rig.children_recursive]; [setattr(o, 'hide_render', True) for o, _ in an]; [setattr(o, 'hide_render', False) for _, o in NH]; sc.frame_set(275); p = Vector((xg, N.rig.location.y, cao * .49)); P.sang(p, 1.25); P.ngam(p, cao * 3.25, -20, 4, 50); P.chup(out / 'ban-nhe-dam-dong.png', 960, 540, 10); [setattr(o, 'hide_render', h) for o, h in an]; sc.frame_set(1)
     rs(720, 1200); P.N = N; P.than(az=-24); sc.cycles.samples = 24; sc.render.filepath = '//preview.png'
     tri = [sum(len(p.vertices) - 2 for o in q.rig.children_recursive if o.type == 'MESH' and not o.hide_render for p in o.data.polygons) for q in Ls]; SO = []
     for q, h in zip(Ls, CAO): A, B = moc_mat(q); k = q.rig.scale.x; SO.append(dict(chieu_cao_m=h, khoang_cach_mat_mm=round((A - B).length * k * 1000, 1), do_cao_mat_m=round((A.z + B.z) / 2 * k + q.rig.location.z, 3), bo_xuong=q.rig.name))

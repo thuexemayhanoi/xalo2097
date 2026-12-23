@@ -1,0 +1,220 @@
+[
+ {
+  "ma": "KX-004",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "File mở được, clip a và b 5,0 giây, 60 khung, 480x270",
+   "Lỗi cũ đã hết: đỉnh lốp và mặt đất chạy ngược chiều, khớp tốc độ (a 0,095 và 0,096 m mỗi khung; b 0,213 và 0,221)",
+   "Mâm gắn trục quay, quay thật; nhà nền đã có cửa sổ",
+   "Alpha đo được 0 đến 255, ghép sạch; không có chớp",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Bụi trắng như bông so với đất nâu, rõ nhất ở cụm đầu sau tấm chắn bùn của bản a (preview.png, x 480-610, y 260-385)",
+   "Tấm chắn bùn là mảng đen phẳng",
+   "Khe sáng chữ V ở đỉnh vòm chắn bùn (preview.png, khoảng x 693, y 187)",
+   "Nhà nền còn đơn giản"
+  ],
+  "nhan_xet": "Dùng được ở trung cảnh. Nên ngả màu bụi theo màu đất.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-005",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Clip a và b 5,0 giây, 60 khung, 640x360",
+   "Hạt đã tròn và gọn hơn lô 16; đo cùng cỡ ảnh, 7% đốm tắt ở khung kế, lô 16 là 8 đến 10%",
+   "Hạt trôi chậm, trung vị khoảng 0,9 px mỗi khung",
+   "Alpha đo được 44 đến 255; không có chớp",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Lỗi cũ CHƯA hết: lớp alpha mất hạt khi ghép. fx-alpha.png ghép lên nền còn khoảng 170 đốm so với 358 trong phần màu; lop-alpha.webm khung 30 còn khoảng 20 so với 71",
+   "Lớp alpha phủ 100% khung (thấp nhất 44) và dính bóng bàn thợ, bóng thanh cửa sổ: ghép vào cảnh khác sẽ thấy hình bàn",
+   "Còn vài hạt thành vệt ngắn hoặc dính đôi"
+  ],
+  "nhan_xet": "Cảnh mẫu đẹp nhưng lớp để ghép chưa dùng được. Cần xuất hạt thành lớp riêng, alpha đủ đậm, không có bóng đồ vật.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-006",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 11,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Clip a và b 5,0 giây, 60 khung; hai biến thể khác rõ: a bốc từ nắp két, b phụt ngang từ cổ ống",
+   "Alpha đo được 0 đến 254 (ảnh), 0 đến 255 (clip); không có chớp",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Hơi không tan mờ mà vỡ thành mảnh trắng cứng như bông xé: a khung 25-60, b khung 25, 31, 49, 60",
+   "Lõi hơi thành xám khi ghép lớp alpha lên nền sáng",
+   "Cảnh mẫu trống: thấy mép tròn của đĩa sàn, ống đứng trơ, nền tối không có gì"
+  ],
+  "nhan_xet": "Phần phụt ổn, phần tan hỏng. Cần hạ ngưỡng cắt mật độ để mép mờ dần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-007",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng lặp 10,0 giây liền: chênh khung cuối sang khung đầu a 3,08 (lớn nhất trong clip 3,00), b 2,46 (lớn nhất 2,93)",
+   "Ánh sáng chập chờn trên tường và thùng gỗ, bước nhảy lớn nhất 2,0 (a) và 2,8 (b) trên 255, không có chớp",
+   "Alpha đo được 0 đến 149 (ảnh), 0 đến 180 (clip)",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Lớp alpha ghép lên nền tối: lõi lửa thành trắng xám, mất quầng sáng; cần lớp phát sáng cộng hoặc EXR",
+   "Biến thể b gần cùng dáng và độ nghiêng với a, chỉ thấp hơn",
+   "Clip b chỉ 8 khung mỗi giây (a 12)"
+  ],
+  "nhan_xet": "Lửa đẹp, sáng tác động đúng lên cảnh. Dùng được khi render cả cảnh; ghép bằng lớp alpha thì phải sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-009",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 11,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đủ 3 cỡ: b nhỏ, a vừa, c lớn; mỗi clip 5,0 giây, 60 khung",
+   "Chỉ một lần loé rồi tắt, không quá 3 lần mỗi giây",
+   "Alpha đo được 0 đến 255",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Mảng sáng hình chữ nhật mép thẳng trên đất dưới khối lửa: c khung 13-31, bien-the-c.png x 290-710, y 415-465; cũng thấy ở preview.png và a khung 19. Nghi là mép hộp khối lửa, chưa xác minh",
+   "Khối lửa a và b lơ lửng trên mặt đất",
+   "Mảnh văng là khối vuông đen trơn",
+   "Nền là hàng tháp đều nhau trên đất trống; đất không cháy sém, xe và thùng rác không phản ứng",
+   "status.json thiếu clip-c.mp4, bien-the-c.png và không nhắc biến thể c"
+  ],
+  "nhan_xet": "Bản c gần đạt. Mảng sáng chữ nhật là lỗi người xem thấy ngay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-010",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 11,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Clip a và b 5,0 giây, 60 khung; vành bụi chạy sát đất tốt, hai biến thể khác tốc độ",
+   "Độ sáng đổi chiều nhiều nhất 2 lần trong cả clip, không quá 3 lần mỗi giây",
+   "Alpha đo được 0 đến 255",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Méo không khí trông như vòm kính viền xanh đen cứng: a khung 5-11, b khung 7-25, hai góc trên preview.png",
+   "Cọc tiêu, rào chắn, xe con và xe tải đứng yên hoàn toàn khi sóng đi qua",
+   "Bản a gần hết bụi từ khung 25, còn khoảng 3 giây cảnh tĩnh",
+   "Lớp alpha dính viền vòm gần đục và bị khoét theo hình xe, rào của cảnh mẫu"
+  ],
+  "nhan_xet": "Vành bụi dùng được, vòm kính thì không. Nên bỏ viền tối, chỉ giữ khúc xạ nhẹ, và cho đồ vật rung hoặc đổ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-011",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Clip a và b 5,0 giây, 60 khung; mảnh vỡ rơi, nảy, nằm lại thật (a 178 mảnh, b 360 mảnh)",
+   "Biến thể b, 5 chai trượt khỏi kệ vỡ lần lượt, khác hẳn a",
+   "Alpha đo được 0 đến 255; không có chớp",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Mảnh kính đen đục, nằm sàn trông như đá phiến: a khung 9-60, đáy khung",
+   "Thanh KX-011_thanh_sat bay ngang giữa không, không ai cầm, không xoay, độ cao 1,62 m suốt clip; thấy trong ô cửa cả clip a",
+   "Kính đã có vết nứt và mảng tối ở khung 1, trước va chạm",
+   "2 mảnh trượt khỏi mép sàn, rơi tới z -28,6 và -47,7 ở khung 120",
+   "Ngoài cửa sổ chỉ là mảng xanh xám phẳng"
+  ],
+  "nhan_xet": "Va chạm tốt, chất liệu sai. Sửa kính cho trong, mép sáng, và cho thanh sắt có lý do chuyển động.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-026",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lỗi cũ phần lớn đã hết: khung 1 vạch sơn và mặt đường liền, chỉ còn nét nứt mảnh; mép gãy có lớp nhựa, đá, đất; nhà có cửa sổ; lớp alpha không còn nhà và đất xa",
+   "Mảng đường bản a sụt lan từ gần ra xa: mảng gần rơi khoảng khung cảnh 19, mảng xa khoảng khung cảnh 109",
+   "Bản a hố rộng, bản b khe hẹp; clip 5,0 giây, 60 khung",
+   "Alpha đo được 0 đến 255; không có chớp",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+  ],
+  "loi_con_lai": [
+   "Bản b có lỗ trắng lởm chởm ở cuối khe nứt: bien-the-b.png x 630-667, y 125-167 và một đốm ở khoảng x 297, y 339; trong clip b thấy từ khung 49. Nghi hở lưới, chưa xác minh",
+   "Bụi hiện thành cục rời phía trước vết nứt (a khung 7-24) và che gần hết lúc đường nứt tới khoảng khung 25",
+   "Lớp alpha không có vách và lòng hố, ghép vào cảnh khác sẽ không có hố",
+   "Đất trái bó vỉa loang nâu như nước bùn",
+   "Vệt bóng như kim loại trên mặt đường, clip khoảng x 365, y 115, mọi khung"
+  ],
+  "nhan_xet": "Tiến bộ rõ so với lô 16. Còn lỗ trắng ở bản b và thiếu lòng hố trong lớp ghép.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

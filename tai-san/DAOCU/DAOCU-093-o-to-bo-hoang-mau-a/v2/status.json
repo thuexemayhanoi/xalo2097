@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-093",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac": 19766,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,11 +41,39 @@
   "ram_dinh_mib": 773.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Kính trước trông như bìa cứng bị khoét hình sao, không ra kính vỡ. Giảm lớp bụi đục xuống khoảng một nửa, cho vết rạn nhỏ quanh lỗ, bớt tia dài.",
+    "Hai nẹp đen trên nóc lơ lửng, thấy ở preview và goc-2. Hạ xuống sát nóc và uốn theo nóc.",
+    "Khoang máy trống đen dưới nắp ca-pô mở. Thêm khối máy như DAOCU-094.",
+    "Hai hộp đèn trước là khối chữ nhật gắn ngoài mặt xe, không nằm trong hốc.",
+    "Còn 234 tam giác tới giới hạn, muốn thêm máy thì phải bớt chỗ khác, ví dụ lốp hoặc lá khô."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.8,
     "da_khep": 55,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to chỗ nghi ngờ từ ảnh gốc.",
+    "Mở .blend: 19.766 tam giác, 2,219×4,660×1,465 m; hệ mét, tỉ lệ 1, đáy ở z -0,8 mm, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo hai nẹp nóc: đáy nẹp cách mặt nóc 21 đến 24 mm suốt 0,99 m, chỉ có một chốt nhỏ ẩn bên dưới.",
+    "Đo đèn hậu: mép ngoài hở thân xe 44 mm, mép trong 3 mm.",
+    "Phóng to preview, can-canh: kính trước màu kem đục, lỗ vỡ hình sao cạnh thẳng. Khoang máy trống, đen đặc.",
+    "Biển số ghi \"SỐ 9 · 2061\", hư cấu. Không thấy logo, không giống hẳn mẫu xe thật nào.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "26"
 }

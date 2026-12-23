@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-086",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 70,
   "tam_giac": 10134,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,12 +41,38 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: miệng thùng xanh đâm xuyên nắp thành vệt xanh ở góc trước trái và góc sau phải. Thấy ở preview và can-canh. Nâng góc nắp hoặc hạ viền miệng khoảng 15 mm.",
+    "LỖI CHÍNH: ba gân trên nắp (x -0,09; 0; 0,09) là que thẳng cắm vào nắp cong, hai đầu chĩa lên trời như gai. Phải uốn gân theo mặt nắp.",
+    "LỖI CHÍNH: hai thanh goc_nhom và goc_nhom.001 rời khỏi thân, nhìn như que treo cạnh thùng. Rõ nhất bên phải ở preview và bên trái ở goc-2. Uốn theo thân hoặc bỏ mặt, giữ tên object.",
+    "Chữ \"RÁC\" phẳng trên thân lượn sóng, nổi cách mặt tới 5,9 mm, chữ C gãy khúc. Chữ U trong \"KHU\" đứt đáy.",
+    "Hồ sơ ghi không còn bộ phận hở là chưa đúng.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.0,
     "da_khep": 16,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 11,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 10.134 tam giác, 0,522×0,559×0,889 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo hai thanh góc: hở khỏi thân 8,7 mm ở đầu trên, 28 mm ở đầu dưới.",
+    "Đo nắp: lưới thân thùng cắt xuyên nắp (74 và 176 cặp mặt). Ba gân nắp là que thẳng, hai đầu hở mặt nắp khoảng 17 và 25 đến 31 mm.",
+    "Phóng to nắp, thân, chữ ở preview, can-canh, goc-2.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "25"
 }

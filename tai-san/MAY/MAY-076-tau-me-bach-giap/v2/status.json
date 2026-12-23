@@ -1,9 +1,9 @@
 {
   "ma": "MAY-076",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 131194,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 133066,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1420.0,
@@ -54,44 +54,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 76,
   "giay_render": {
-    "preview.png": 11.32,
-    "goc-02.png": 12.6,
-    "goc-03.png": 12.43,
-    "goc-04.png": 18.09,
-    "can-canh.png": 74.27,
-    "turn.mp4": 57.9
+    "preview.png": 11.76,
+    "goc-02.png": 8.71,
+    "goc-03.png": 7.38,
+    "goc-04.png": 12.05,
+    "can-canh.png": 73.4,
+    "turn.mp4": 68.0
   },
-  "ram_dinh_mib": 917.3,
+  "ram_dinh_mib": 931.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-076",
-  "ghi_chu": "Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử.",
-  "loi_con_lai": [
-    "Lỗi chính, bụng tàu: đề yêu cầu vỏ trắng nhẵn nhưng nhìn từ dưới phần lớn là lớp lót xám tối (vật liệu lop_lot trên MAY-076_vo), trống nhất ở giữa bụng, dưới mũi và phía đuôi. Cần phủ tấm trắng hoặc làm sáng lớp lót, chỉ chừa khe tối hẹp.",
-    "Bản xa và mảng bụng gần lệch hẳn màu và độ sáng. Cắt từ cảnh xa sang cảnh gần sẽ trông như hai con tàu. Cần dùng chung tấm trắng, dải đèn và đèn tròn.",
-    "Vỏ trên có ô tấm nhỏ chéo và khe đen to (preview), trông như gạch lát hoặc mai rùa, làm tàu nhỏ hơn 3 km. Nên gộp thành tấm lớn, khe mảnh.",
-    "Mép tấm bị cắt cụt ở mũi và hông dưới, lộ lớp lót.",
-    "Mảng bụng gần thiếu vật so cỡ nên giống trần nhà ga; đầu dầm đen chìa ra ngoài mép mảng ở can-canh.",
-    "Clip quay từ trên xuống nên không thấy nắp hông mở. Nên thêm một góc nhìn từ dưới."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 11,
-    "ky_thuat": 14,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem preview, goc-02, goc-03, goc-04, can-canh, ảnh V1 và các khung tách từ turn.mp4.",
-    "Mở .blend: 131.194 tam giác (ngưỡng 150.000), 1.448,7 × 3.001,1 × 289,8 m, đúng cỡ khoảng 3 km; có đủ bản xa và mảng bụng gần 29 × 20 m. Tên, vị trí object V1 còn đủ, không vật liệu hay nút lỗi.",
-    "Đo từng khung: 14 nắp hông xoay 0 đến 34 độ, đúng chiều cả hai bên. Dựng 1 ảnh thử nhỏ từ dưới lên ở khung 12: nắp mở và đèn xanh trong khoang hiện rõ.",
-    "Dò tia từ dưới lên: chỉ 29% diện tích bụng là vỏ trắng, 56% là lớp lót xám tối, 8% khe sâu, 6% tấm xám lạnh. Nhìn từ trên thì 68% là vỏ trắng.",
-    "Đo độ sáng: bụng tàu ở goc-02 khoảng 41/255, mảng bụng gần ở can-canh khoảng 175 đến 184/255.",
-    "Thu 160 px, đen trắng: vẫn nhận ra tàu mẹ.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép vào nền trời của cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "20",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Hai phần trong một file: collection tau_3000m (cả tàu) và canh_gam_30m (mảng bụng gần, mặc định ẩn). Bầu trời, thành phố chỉ thuộc cảnh chụp thử."
 }

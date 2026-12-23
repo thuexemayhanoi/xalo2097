@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-079",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 11079,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,7 +39,10 @@
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Hai tấm rào (tam_rao và tam_rao.001) có mảng tróc, gỉ giống hệt nhau, đúng cùng vị trí. Thấy ở preview và can-canh. Đổi seed hoặc dời tọa độ vật liệu cho một tấm.",
+    "Dấu sắc của \"SỐ\" chạm và lấn mép trên bảng 3 mm. Hạ chữ khoảng 10 mm. Hồ sơ chưa ghi.",
+    "Chữ O trong \"CẤM VÀO\" thành hình thoi vì nét quá ít đoạn. Tăng độ mịn, món còn dư khoảng 8.900 tam giác.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước, đúng như hồ sơ đã ghi."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -47,5 +50,25 @@
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Thêm hai đèn cảnh báo trên đầu cột"
+  "ghi_chu": "Thêm hai đèn cảnh báo trên đầu cột",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to ảnh gốc.",
+    "Mở .blend: 11.079 tam giác, 1,470×0,520×1,073 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Phóng to bảng số và cột phải: bu lông có đủ hai bên, bảng treo bằng hai móc vào hai tấm rào.",
+    "Đo chữ: dấu sắc của \"SỐ\" lên tới z 0,683 m, mép trên bảng ở z 0,680 m.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "25"
 }

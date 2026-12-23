@@ -1,8 +1,8 @@
 {
   "ma": "VL-060",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -74,5 +74,38 @@
   "ram_dinh_mib": 862.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "loi_con_lai": [
+    "status.json vẫn ghi sai: bảo đặt khóa Do_gi để nguội dần, trong khi cùng file ghi Do_gi không có tác dụng. Phải sửa thành Do_nong. Lỗi này đã nêu ở lô 19.",
+    "can-canh và tấm bẩn ở preview: lõi sáng là mảng hồng cam gần như phẳng. Nên cho lõi biến thiên nhiệt rõ hơn (tâm vàng, rìa đỏ sẫm).",
+    "Mặt 6 m: đốm rải đều như vải rằn ri. Mặt rộng nên có vùng nóng và vùng nguội lớn.",
+    "Bản bẩn vẫn hơi giống dung nham vì mép vảy phẳng. Nên thêm độ nổi ở mép. Cảnh phim nên dùng Do_ban từ 0,1 đến 0,35.",
+    "Hat_giong = 0: mảng bẩn bị cắt thẳng ở đúng trục giữa vật (thấy ở tấm phẳng của preview). Nhiều khả năng do nhiễu lấy gốc ngay tâm vật. Sửa chung trong nut.py: cộng sẵn một khoảng lệch lớn vào s.P và s.UV. Trong lúc chờ, đặt Hat_giong khác 0."
+  ],
+  "anh_ban_nhap_cu": [
+    "kiem-cau-mat-phang.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+    "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend.",
+    "Kiểm lỗi cũ lô 19: vảy tự sáng nâu hổ phách đã hết, vảy nay tối và nguội hơn lõi.",
+    "Kiểm lỗi cũ lô 19: lõi phẳng màu hồng cam, đốm rải đều ở mặt 6 m, hồ sơ ghi sai Do_gi: cả ba vẫn còn.",
+    "Đo tương quan trên mặt 6 m: cao nhất 0,08, không thấy lặp.",
+    "Ảnh thử cùng cảnh với lô 19: 4 thanh thép bản bẩn ở Do_nong 0,35; 0,5; 0,62; 0,8: vảy đen, lõi đỏ tới vàng cam, đọc ra thép nung. Mức 0,8 đầu phải vảy còn ánh vàng ô liu.",
+    "Do_nong và Cuong_do có nối dây, đổi màu từ đen tới trắng, đặt khóa được theo khung hình.",
+    "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 2,
+  "lo_v2": "27"
 }
