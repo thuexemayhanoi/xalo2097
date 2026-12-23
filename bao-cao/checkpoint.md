@@ -336,3 +336,10 @@
 
 - Đợt 6/7 · V1 · lô 94: NGUOI-009, NGUOI-010, NGUOI-019, NGUOI-020, NGUOI-027, NGUOI-030 QA 40; 580/698 Đạt, 17 lỗi, 118 chưa Đạt.
 - Kế tiếp nhóm DAOCU đợt 6: 102, 103, 104, 105, 106, 128, 129, 130, 131, 133. Các đạo cụ tín hiệu chỉ là hình tĩnh hư cấu và phi chức năng. Chưa viết kịch bản khi chưa đủ 698.
+
+- Đợt 6/7 · V1 · lô 95: DAOCU-102, DAOCU-103, DAOCU-104, DAOCU-105, DAOCU-106, DAOCU-128, DAOCU-129, DAOCU-130, DAOCU-133 QA 40; 589/698 Đạt, 17 lỗi, 109 chưa Đạt.
+- Kế tiếp DAOCU-135 và DAOCU-152 đợt 6. Chưa viết kịch bản khi chưa đủ 698.
+
+- Bổ sung đợt 6/7 · V1 · lô 95: DAOCU-131 giữ Lỗi sau lần sửa; tổng 589/698 Đạt, 18 lỗi, 109 chưa Đạt.
+  - DAOCU-131: Bản sửa đã đúng dáng giấy mỏng và chữ Việt, nhưng góc 640×360 thấy vé còn lơ lửng khỏi mép đỡ. Không bàn giao bản nháp, kiểm lại bằng ảnh và Blender sau lượt đầu.
+- Kế tiếp: DAOCU-135 và DAOCU-152 đợt 6. Tạo hình tượng trưng, không tái tạo vũ khí. Chưa viết kịch bản khi chưa đủ 698.

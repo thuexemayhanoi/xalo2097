@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-128",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Hai ray và các tà vẹt tiêu chuẩn bối cảnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.58,
+    "ram_dinh_mib": 246.6,
+    "blender": "4.3.2",
+    "tam_giac": 660,
+    "code": "DAOCU-128",
+    "kich_thuoc_m": [
+      2.48,
+      5.66,
+      0.425
+    ],
+    "do_cao_day_m": 0.001
+  }
+}

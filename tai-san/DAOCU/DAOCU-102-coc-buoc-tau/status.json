@@ -1,0 +1,26 @@
+{
+  "ma": "DAOCU-102",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tạo hình và vật liệu thủ tục nguyên bản, chỉ dùng làm đạo cụ hình ảnh.",
+  "giay_phep": "Tạo hình nguyên bản, dùng nguồn nội bộ dự án khi có.",
+  "qa": "Đã mở ảnh 640×360 và mở lại Blender để kiểm hệ mét, mặt trước, kích thước và giới hạn 3.000 tam giác. Cọc buộc tàu đôi với nền thép xước, chỉ làm mô-đun hình ảnh.",
+  "loi_con_lai": [
+    "Tạo hình cho phim, không phải hệ thống thật. Không chấm V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 7.18,
+    "ram_dinh_mib": 239.6,
+    "blender": "4.3.2",
+    "tam_giac": 728,
+    "code": "DAOCU-102",
+    "kich_thuoc_m": [
+      0.63,
+      0.5,
+      0.453
+    ],
+    "do_cao_day_m": 0.0
+  }
+}
