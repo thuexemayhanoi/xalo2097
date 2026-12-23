@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-022",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 17872,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 19808,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.361,
@@ -11,13 +11,13 @@
     0.035
   ],
   "kich_thuoc_v2_m": [
-    0.3584,
-    0.223,
-    0.0373
+    0.3581,
+    0.2241,
+    0.0362
   ],
   "object_v1_giu_ten": 14,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 0,
+  "object_them": 2,
   "vat_lieu": [
     "DAOCU-022_VL-050",
     "DAOCU-022_VL-051",
@@ -30,43 +30,45 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 14.64,
-    "goc-2.png": 3.42,
-    "can-canh.png": 19.39
+    "preview.png": 14.81,
+    "goc-2.png": 3.49,
+    "can-canh.png": 22.54
   },
-  "ram_dinh_mib": 769.4,
+  "ram_dinh_mib": 745.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Miếng vá đầu ngón và dải da trên mu ngón đâm xuyên thân găng, mép lởm chởm, thấy từ ảnh mẫu.",
-    "Mu bàn tay là một mảng chữ nhật phẳng, mép cứng, bóng khác hẳn phần còn lại; rõ nhất ở chiếc bên phải.",
-    "Vân da quá to và sâu, giống bùn khô nứt hơn là da bò.",
-    "Đường chỉ đứt đoạn vì chìm vào da; hai ngón giữa dính nhau gần tới đầu ngón.",
-    "Mép da nối với cổ vải lởm chởm."
+    "Vài mũi chỉ lệch: có mũi chìa khỏi mép ngón trỏ, một mũi dài gấp ba và một chỗ đứt trên mu (can-canh).",
+    "Khe giữa các ngón còn nông, đầu ngón hơi tròn trơn.",
+    "Vết dầu nhạt, chưa rõ là găng thợ máy lâu năm.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 12,
+    "da_khep": 0,
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 12,
-    "ky_thuat": 11,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
     "ho_so": 10
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
-    "Mở .blend bằng kiem_ky_thuat.py: 17.872 tam giác (giới hạn 20.000), phủ bì 0,358×0,223×0,037 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Phóng to can-canh: miếng vá đầu ngón và dải da trên ngón chìm nổi so với thân găng, mép rách lởm chởm; nhiều mũi chỉ mất hút trong da.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 19.808, sát giới hạn tam giác (giới hạn 20.000), 0,358×0,224×0,036 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ miếng vá đâm xuyên thân găng và mu tay chữ nhật phẳng: đã hết, da là một khối liền, đường may lượn theo mu.",
+    "Lỗi cũ vân da quá to, mép cổ lởm chởm: đã giảm rõ, cổ vải bo gọn.",
+    "Lỗi cũ chỉ đứt đoạn, ngón dính: đỡ nhiều; ngón giữa tách tới khoảng nửa ngón.",
+    "Dò mảng rời: 2 cụm, đúng hai chiếc găng.",
     "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "6"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

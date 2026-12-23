@@ -2,8 +2,8 @@
   "ma": "DAOCU-031",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 10908,
+  "diem_qa": 83,
+  "tam_giac": 12546,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.65,
@@ -12,12 +12,12 @@
   ],
   "kich_thuoc_v2_m": [
     0.65,
-    0.2891,
-    0.473
+    0.2894,
+    0.4722
   ],
   "object_v1_giu_ten": 5,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 4,
+  "object_them": 6,
   "vat_lieu": [
     "DAOCU-031_VL-001",
     "DAOCU-031_VL-004",
@@ -31,43 +31,43 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 22.02,
-    "goc-2.png": 5.2,
-    "can-canh.png": 66.22
+    "preview.png": 20.38,
+    "goc-2.png": 5.23,
+    "can-canh.png": 48.08
   },
-  "ram_dinh_mib": 771.2,
+  "ram_dinh_mib": 761.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vệt dầu là 6 sợi đen mép sắc, bắt đầu lơ lửng giữa mặt trước, trông như sợi tóc hoặc vết rạch. Thấy ngay ở ảnh mẫu. Phải làm vệt loang trong vật liệu, chảy liền từ cổ rót xuống.",
-    "Vệt dầu và gân dập đi xuyên qua chữ \"DẦU DIESEL 60 LÍT\", chữ L-Í-T dính nhau, khó đọc.",
-    "Đường hàn dọc nóc đè lên vành cổ rót thay vì dừng ở mép vành.",
-    "Xích nắp cắm mất vào nóc bình, không có tai móc.",
-    "Đai thép gấp khúc thô ở góc, cận cảnh thấy từng đoạn."
+    "Hai gân dập che mất nửa chữ U và nửa chữ E: ảnh mẫu đọc ra \"DẦ J DIE SEL\". Lỗi này đã nêu ở lần trước. Phải dời hoặc cắt ngắn hai gân giữa, hoặc đặt chữ nằm gọn giữa hai gân.",
+    "Đoạn vệt dầu trên nóc phản chiếu thành mảng trắng cạnh thẳng, trông như dải băng dính dán lên. Nên cho mép loang mềm và giảm bóng.",
+    "Mép phải vệt dầu bên trái có hàng chấm đứt quãng, thấy ở can-canh.",
+    "Đai thép còn gấp khúc từng đoạn ở góc khi quay gần."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 33,
+    "da_khep": 2,
     "con_ho": []
   },
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 13,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
     "ky_thuat": 11,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
-    "Mở .blend: 10.908 tam giác, 0,650×0,289×0,473 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Đo vệt dầu mặt trước (DAOCU-031_vet_dau): lưới dải rời, có chỗ cách vỏ bình tới 11 mm, đầu trên ở z = 0,36 m, không nối lên cổ rót.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
+    "Mở .blend: 12.546 tam giác, 0,650×0,289×0,472 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Đối chiếu 5 lỗi cũ: vệt dầu chảy liền từ cổ rót (đã sửa); đường hàn nóc dừng ở vành (đã sửa); xích có tai móc (đã sửa); đai góc mịn hơn, cận cảnh còn thấy đoạn gãy (sửa một phần); gân cắt qua chữ (CHƯA sửa).",
+    "Đo chữ và gân: gân x từ -0,001 đến 0,011 đè nửa trái chữ U (x 0,002 đến 0,023); gân x từ 0,079 đến 0,091 đè nửa phải chữ E (x 0,074 đến 0,088). Gân nhô ra trước mặt chữ 2 mm.",
+    "Thu còn 160 px: nhận ra bình dầu, tách khỏi nền, nhưng vẫn thấy dòng chữ thiếu nét.",
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "7"
+  "lan_kiem": 2,
+  "lo_v2": "9"
 }

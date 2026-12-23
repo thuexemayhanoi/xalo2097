@@ -18,7 +18,7 @@
   "Ngăn kéo chưa có hoạt cảnh kéo ra"
  ],
  "DAOCU-011": [
-  "Tay quay và hàm kẹp chưa có hoạt cảnh"
+  "Rãnh kẹp chưa có phoi thép và vết kẹp thật"
  ],
  "DAOCU-012": [
   "Ngăn kéo chưa có hoạt cảnh kéo ra"
@@ -27,10 +27,10 @@
   "Cần và xi lanh chưa có hoạt cảnh nâng hạ"
  ],
  "DAOCU-014": [
-  "Chưa có dây dẫn khí nối ra ngoài"
+  "Dây điện và ống dẫn khí tới súng hơi chưa kèm theo"
  ],
  "DAOCU-015": [
-  "Đầu khẩu và cò chưa có hoạt cảnh"
+  "Pin chưa tháo rời được bằng khớp riêng"
  ],
  "DAOCU-016": [
   "Chân đèn chưa có hoạt cảnh gập"
@@ -42,7 +42,7 @@
   "Xích là một tư thế nằm cố định, chưa có bộ xương để kéo căng"
  ],
  "DAOCU-019": [
-  "Xích treo thẳng cố định, chưa có hoạt cảnh kéo"
+  "Xích đứng yên, chưa có khớp kéo; cần khớp thì thêm ở V3"
  ],
  "DAOCU-020": [
   "Vết móp nhẹ, chỉ rõ ở góc gần"
@@ -51,34 +51,34 @@
   "Dầu đọng là hình tĩnh, không chảy"
  ],
  "DAOCU-022": [
-  "Găng nằm phẳng cố định, chưa có bộ xương để đeo vào tay"
+  "Ngón tay chưa có xương để tạo dáng cầm nắm"
  ],
  "DAOCU-023": [
-  "Lưỡi thước kéo ra một độ dài cố định"
+  "Lưỡi thước kéo một độ dài cố định"
  ],
  "DAOCU-024": [
   "Nét bản vẽ là hình khối đơn giản, chưa phải bản thiết kế thật của Trâu Sắt"
  ],
  "DAOCU-025": [
-  "Số đếm là hình tĩnh 07:00, muốn đếm phải đổi lưới chữ số"
+  "Số đếm là lưới tĩnh 07:00, đổi số phải chạy lại script"
  ],
  "DAOCU-026": [
-  "Chưa kèm bộ bu lông rời để làm cảnh tháo lắp"
+  "Chưa kèm bu lông rời để làm cảnh lắp giáp"
  ],
  "DAOCU-027": [
   "Lốp không có vành đi kèm"
  ],
  "DAOCU-028": [
-  "Vết nứt nông, chỉ rõ ở góc gần"
+  "Lốp không biến dạng khi chịu tải"
  ],
  "DAOCU-029": [
-  "Xích ôm sát bánh, chưa có hoạt cảnh tháo lắp"
+  "Xích ôm lốp ở tư thế tĩnh, không mô phỏng trượt"
  ],
  "DAOCU-030": [
   "Dây kẹp là một tư thế cố định"
  ],
  "DAOCU-031": [
-  "Nắp chưa có hoạt cảnh mở"
+  "Chưa kèm giá treo vào khung xe"
  ],
  "DAOCU-032": [
   "Cánh tản nhiệt gộp theo cụm để giữ lưới dưới giới hạn"
@@ -87,12 +87,84 @@
   "Dây đai và quạt chưa có hoạt cảnh quay"
  ],
  "DAOCU-034": [
-  "Cần số chưa có hoạt cảnh"
+  "Không có bánh răng bên trong"
  ],
  "DAOCU-035": [
   "Moay ơ chưa có hoạt cảnh quay"
  ],
  "DAOCU-036": [
   "Lưỡi cày chưa kèm càng gắn vào khung xe"
+ ],
+ "DAOCU-037": [
+  "Bản lề và chốt đặt tĩnh, chưa có khớp mở"
+ ],
+ "DAOCU-038": [
+  "Độ sáng đèn chỉnh trong vật liệu, chưa có điều khiển riêng"
+ ],
+ "DAOCU-039": [
+  "Đầu gương xoay chưa đặt khóa chuyển động"
+ ],
+ "DAOCU-040": [
+  "Dây hơi cắt ở mép vì chưa nối vào xe"
+ ],
+ "DAOCU-041": [
+  "Nắp lật ở miệng ống chưa có khớp"
+ ],
+ "DAOCU-042": [
+  "Cáp tời cuốn tĩnh, chưa kéo ra được"
+ ],
+ "DAOCU-043": [
+  "Móc và ma ní đặt một tư thế nằm"
+ ],
+ "DAOCU-044": [
+  "Kim đồng hồ là object riêng nhưng chưa đặt khóa quay"
+ ],
+ "DAOCU-045": [
+  "Chưa kèm trục lái"
+ ],
+ "DAOCU-046": [
+  "Cụm cần số chưa có khớp gạt từng số"
+ ],
+ "DAOCU-047": [
+  "Đệm không lún khi có người ngồi"
+ ],
+ "DAOCU-048": [
+  "Đèn báo sáng tĩnh"
+ ],
+ "DAOCU-049": [
+  "Kim dò sóng và núm vặn chưa có khớp"
+ ],
+ "DAOCU-050": [
+  "Hình trên màn là tĩnh; bản động thuộc KX-023"
+ ],
+ "DAOCU-051": [
+  "Nắp chưa mở được"
+ ],
+ "DAOCU-052": [
+  "Nắp chưa mở được"
+ ],
+ "DAOCU-053": [
+  "Vòi chưa có nước chảy"
+ ],
+ "DAOCU-054": [
+  "Nước trong chai đứng yên"
+ ],
+ "DAOCU-055": [
+  "Chưa có bản mở nắp"
+ ],
+ "DAOCU-056": [
+  "Vải đứng yên, không mô phỏng"
+ ],
+ "DAOCU-057": [
+  "Nắp và dây nối đặt tĩnh"
+ ],
+ "DAOCU-058": [
+  "Bản lề chưa có khớp gập"
+ ],
+ "DAOCU-059": [
+  "Lửa bếp là hiệu ứng riêng, chưa kèm"
+ ],
+ "DAOCU-060": [
+  "Ngọn lửa tĩnh, chưa có khóa chập chờn"
  ]
 }

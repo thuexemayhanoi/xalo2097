@@ -47,6 +47,10 @@ class Bang:
         if mat: c.materials.append(mat)
         return o
 
+def schlick(N, K, manh=1.0):
+    """Phản chiếu theo góc nhìn cho kính mỏng, giống nhau ở mặt trước và mặt sau (nút Fresnel phản xạ toàn phần ở mặt sau)."""
+    w = N.new('ShaderNodeLayerWeight'); w.inputs['Blend'].default_value = .5; p = N.new('ShaderNodeMath'); p.operation = 'POWER'; p.inputs[1].default_value = 5; K.new(w.outputs['Facing'], p.inputs[0]); a = N.new('ShaderNodeMath'); a.operation = 'MULTIPLY_ADD'; a.inputs[1].default_value = .96 * manh; a.inputs[2].default_value = .04 * manh; K.new(p.outputs[0], a.inputs[0]); return a.outputs[0]
+
 def simple(name, col, rough=.7, metal=0, emit=0):
     m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
     b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = metal

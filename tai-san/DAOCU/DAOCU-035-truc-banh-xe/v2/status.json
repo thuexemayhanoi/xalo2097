@@ -1,22 +1,74 @@
 {
   "ma": "DAOCU-035",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tự dựng hình dáng cho cảnh; dùng vật liệu gara có sẵn trong nguon-co-san/trau-sat-gara/scene.py.; thuộc chủ dự án.",
-  "giay_phep": "Bề mặt bổ sung tự viết trên tài sản của dự án.",
-  "phan_loai": {
-    "thep": "001",
-    "thep_va": "002",
-    "khung_den": "019"
-  },
-  "tam_giac": 380,
-  "bao_toan": "Tên object, lưới V1, gốc và tỷ lệ giữ nguyên.",
-  "anh": [
-    640,
-    360
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 19848,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    2.1,
+    0.574,
+    0.438
   ],
-  "giay_render": 24.5,
-  "bo_nho_dinh_mib": 486.5,
-  "ghi_chu": [],
-  "oidn": true
+  "kich_thuoc_v2_m": [
+    2.092,
+    0.583,
+    0.438
+  ],
+  "object_v1_giu_ten": 5,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "vat_lieu": [
+    "DAOCU-035_VL-001",
+    "DAOCU-035_VL-002",
+    "DAOCU-035_VL-004",
+    "DAOCU-035_VL-009",
+    "DAOCU-035_VL-017",
+    "DAOCU-035_gang_son"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 14.47,
+    "goc-2.png": 5.36,
+    "can-canh.png": 21.01
+  },
+  "ram_dinh_mib": 785.9,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Mười gân trên vỏ cầu chìa ra như mẩu thép dán lên quả bóng. Nên uốn gân theo mặt cầu.",
+    "Quang nhíp gấp thành chữ V và hở khỏi đáy ống trục 18 mm, thấy ở can-canh. Nên bo tròn ôm sát ống.",
+    "Đầu trục chủ động là đĩa tối trơn, chưa có mặt bích nối các-đăng.",
+    "Đặt rời trên sàn thì cả trục đứng thăng bằng trên vỏ cầu. Khi vào cảnh phải kê giá đỡ hoặc gắn dưới xe.",
+    "Sát trần tam giác: 19.848 trên 20.000."
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": -0.0,
+    "da_khep": 0,
+    "con_ho": []
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và phóng to chỗ nghi ngờ từ ảnh gốc 800×450. Không dựng thêm ảnh.",
+    "Mở .blend: 19.848 tam giác, 2,092×0,583×0,438 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
+    "Đo mười gân vỏ cầu: hộp thẳng dài 110 mm chạy song song trục trên mặt cầu cong, nên đầu ngoài chìa khỏi vỏ.",
+    "Đo điểm tựa: chỉ vỏ cầu chạm đất, hai tang trống cách đất 34 mm.",
+    "Thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 1,
+  "lo_v2": "9"
 }

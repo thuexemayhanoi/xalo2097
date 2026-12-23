@@ -28,30 +28,34 @@ def can(D, x0, cu, n, w, d, h, y0, vo, nap, thep, ten_vo, chu):
     def gan(v):
         if abs(v.y) < d * .44: return v
         x, z = v.x / (w * .5), (v.z - h * .46) / (h * .5); t = 0
-        if abs(x) < .72 and abs(z) < .74: t = max(math.exp(-((x - z * .95) / .085) ** 2), math.exp(-((x + z * .95) / .085) ** 2), math.exp(-((max(abs(x) / .74, abs(z) / .76) - 1) / .05) ** 2) * 1.0) * .0048 + (-.0022 if max(abs(x) / .74, abs(z) / .76) < 1 else 0)
+        if abs(x) < .72 and abs(z) < .74: t = max(math.exp(-((x - z * .95) / .085) ** 2), math.exp(-((x + z * .95) / .085) ** 2), math.exp(-((max(abs(x) / .74, abs(z) / .76) - 1) / .05) ** 2) * 1.0) * .0048 * (1 if v.y > 0 or max(abs(x), abs(z)) > .68 else max(0, min(1, (max(abs(x) / .62, abs(z - .02) / .56) - 1) / .12))) + (-.0022 if max(abs(x) / .74, abs(z) / .76) < 1 else 0)
         return Vector((v.x, v.y + (1 if v.y > 0 else -1) * t, v.z))
     # lưới mặt trước/sau dày hơn để gân sắc
     for s in (-1, 1): L.grid(26, 30, lambda u, v: gan(Vector(((u - .5) * (w - d * .56), s * (d / 2 + .0002), h * .05 + h * .90 * v))))
     if cu: rnd = random.Random(int(D.ma[-3:]) + n); mop(L, [((rnd.uniform(-.3, .3) * w, -d / 2, rnd.uniform(.2, .8) * h), .055, .012, (0, 1, 0)), ((w / 2, 0, h * .30), .05, .010, (-1, 0, 0)), ((-w * .3, d / 2, h * .6), .06, .010, (0, -1, 0))])
     for s in (-1, 1): L.tube([(s * (w / 2 + .0008), 0, z) for z in [h * (.05 + .9 * i / 12) for i in range(13)]], .0020, 6)
-    D.thay(ten_vo, tr(L, x0, y0), vo, goc=40)
+    D.thay(ten_vo, tr(L, x0, y0), vo, goc=40); from mathutils.bvhtree import BVHTree; cay = BVHTree.FromPolygons([tuple(v) for v in L.v], [tuple(f) for f in L.f])
+    def bam(C, yc):  # chữ phun bám sát mặt thép, kể cả chỗ móp
+        for i, v in enumerate(C.v): c = cay.ray_cast(Vector((v.x, y0 - d, v.z)), Vector((0, 1, 0)))[0]; C.v[i] = Vector((v.x, (c.y if c else yc) - .0007 + (v.y - yc), v.z))
+        return C
+    return bam
 
 def d051(D):  # can xăng 5 lít: thép dập, quai ba thanh, nắp gạt có xích, chữ phun hư cấu
     son = [D.vl('004', .10, .15, .02), D.vl('004', .60, .65, .62, 1, 5)]; nap = [D.vl('019', .15, .2, 0), D.vl('019', .6, .6, 0, 1, 3)]; th = [D.vl('001', .15, .2, .02), D.vl('002', .5, .5, .55)]; ch = [D.tron('chu', (.62, .59, .50), .6), D.paint((.56, .53, .45), ban=.5, xuoc=.7, gi=.5, rough=.75, coat=0, ten='chu_mon')]
     def f(x0, cu, n):
-        k = 1 if cu else 0; can(D, x0, cu, n, .230, .112, .322, 0, son[k], nap[k], th[k], ngoac(D, 'than_can', n), ch[k]); L = Luoi(); [L.tube(smooth([(x0 - .088, y, .318), (x0 - .086, y, .362), (x0 - .070, y, .384), (x0 + .006, y, .384), (x0 + .020, y, .362), (x0 + .022, y, .318)], 3), .0066, 12) for y in (-.022, 0, .022)]; D.thay(ngoac(D, 'quai_can', n), L, son[k])
+        k = 1 if cu else 0; bam = can(D, x0, cu, n, .230, .112, .322, 0, son[k], nap[k], th[k], ngoac(D, 'than_can', n), ch[k]); L = Luoi(); [L.tube(smooth([(x0 - .088, y, .318), (x0 - .086, y, .362), (x0 - .070, y, .384), (x0 + .006, y, .384), (x0 + .020, y, .362), (x0 + .022, y, .318)], 3), .0066, 12) for y in (-.022, 0, .022)]; D.thay(ngoac(D, 'quai_can', n), L, son[k])
         a = Vector((x0 + .076, 0, 0)); L = Luoi().lathe([(.030, .318), (.030, .328), (.026, .332), (.026, .342)], a, 'Z', 32, 1); L.lathe([(.0295, .338), (.0310, .341), (.0310, .356), (.0285, .361), (.012, .3635), (0, .3635)], a, 'Z', 36, 0); [L.box((a.x + math.cos(R(q)) * .0310, math.sin(R(q)) * .0310, .3485), (.003, .0045, .013), .0008, 1, (0, 0, q), 0) for q in range(0, 360, 24)]; L.box((a.x + .012, 0, .368), (.040, .012, .006), .002, 2, (0, -8, 0), 1); L.cyl((a.x - .012, 0, .366), .004, .030, 'Y', 12, .0008, 1); D.thay(ngoac(D, 'nap_kin', n), L, nap[k], th[k])
         L = Luoi(); [L.box((x0 + e * .083, -.0572, .165), (.003, .0016, .170), .0006, 1) for e in (-1, 1)]; [L.box((x0, -.0572, z), (.166, .0016, .003), .0006, 1) for z in (.080, .250)]; D.thay(ngoac(D, 'gan_doc', n), L, son[k]); L = Luoi().tube(smooth([(x0 + .030, .057, .250), (x0 + .058, .064, .170), (x0 + .030, .060, .092), (x0 - .030, .060, .092)], 3), .0022, 7); [L.lathe([(0, .003), (.005, .0025), (.0065, 0)], (x, .0565, z), (0, 1, 0), 14) for x, z in ((x0 + .030, .250), (x0 - .030, .092))]; D.thay(ngoac(D, 'dan_gan', n), L, th[k])
-        L = Luoi().text('5 L', .052, (x0, -.0592, .186), (90, 0, 0), 0, .0004); D.thay(ngoac(D, 'dung_tich', n), L, ch[k]); L = Luoi().text('KHO 09', .021, (x0, -.0592, .138), (90, 0, 0), 0, .0004).text('DỄ CHÁY', .0135, (x0, -.0592, .110), (90, 0, 0), 0, .0004, min_=1); D.thay(ngoac(D, 'nhan_hu_cau', n), L, ch[k])
+        L = Luoi().text('5 L', .052, (x0, -.0592, .186), (90, 0, 0), 0, .0004); D.thay(ngoac(D, 'dung_tich', n), bam(L, -.0592), ch[k]); L = Luoi().text('KHO 09', .021, (x0, -.0592, .138), (90, 0, 0), 0, .0004).text('DỄ CHÁY', .0135, (x0, -.0592, .110), (90, 0, 0), 0, .0004, min_=1); D.thay(ngoac(D, 'nhan_hu_cau', n), bam(L, -.0592), ch[k])
     cap(D, .26, f); return dict(goc=(-28, 20), can=((.26, -.05, .22), .34, -22, 14))
 
 def d052(D):  # can xăng 20 lít: hai vai, ba quai, nắp gạt có khóa, đế chống lật
     son = [D.vl('004', .60, .65, .60, 1, 2), D.vl('004', .10, .15, .02, 1, 1)]; nap = [D.vl('002', .5, .5, .4), D.vl('001', .15, .2, .02)]; den = D.vl('017', .4, .4, 0); ch = [D.paint((.56, .53, .45), ban=.5, xuoc=.7, gi=.5, rough=.75, coat=0, ten='chu_mon'), D.tron('chu', (.62, .59, .50), .6)]
     for n, x0 in enumerate((-.21, .21)):  # V1: bản cũ bên trái, bản mới bên phải
-        cu = n == 0; y0 = .009; can(D, x0, cu, n, .318, .172, .392, y0, son[n], nap[n], nap[n], ngoac(D, 'can', n), ch[n]); G = sorted(o.name for o in D.v1 if o.name.startswith(D.ma + '_gan')); yf = y0 - .0905
+        cu = n == 0; y0 = .009; bam = can(D, x0, cu, n, .318, .172, .392, y0, son[n], nap[n], nap[n], ngoac(D, 'can', n), ch[n]); G = sorted(o.name for o in D.v1 if o.name.startswith(D.ma + '_gan')); yf = y0 - .0905
         for j, e in enumerate((-1, 1)): L = Luoi().box((x0 + e * .1595, y0, .200), (.0040, .012, .330), .0012, 1); L.box((x0 + e * .095, y0, .0035), (.055, .150, .007), .002, 1); D.thay(G[2 * n + j], L, son[n])
         a = Vector((x0 + .118, y0, 0)); L = Luoi().lathe([(.034, .388), (.034, .400), (.029, .404), (.029, .412)], a, 'Z', 36); L.lathe([(.0335, .407), (.0350, .410), (.0350, .420), (.031, .424), (0, .425)], a, 'Z', 36); L.box((a.x - .004, y0, .4275), (.062, .020, .005), .002, 2); L.cyl((a.x - .036, y0, .417), .0055, .046, 'Y', 14, .001); L.box((a.x + .037, y0, .413), (.006, .024, .030), .002, 2); [L.box((a.x - .036, y0 + e * .018, .404), (.014, .005, .030), .0015, 1) for e in (-1, 1)]; D.thay(ngoac(D, 'nap', n), L, nap[n])
-        L = Luoi().text('XĂNG', .046, (x0, yf - .0030, .235), (90, 0, 0), 0, .0004).text('20 L', .060, (x0, yf - .0030, .175), (90, 0, 0), 0, .0004).text('KHO 09 · DỄ CHÁY', .0155, (x0, yf - .0030, .128), (90, 0, 0), 0, .0004, min_=1); D.thay(ngoac(D, 'nhan', n), L, ch[n])
+        L = Luoi().text('XĂNG', .046, (x0, yf - .0030, .235), (90, 0, 0), 0, .0004).text('20 L', .060, (x0, yf - .0030, .175), (90, 0, 0), 0, .0004).text('KHO 09 · DỄ CHÁY', .0155, (x0, yf - .0030, .128), (90, 0, 0), 0, .0004, min_=1); D.thay(ngoac(D, 'nhan', n), bam(L, yf - .0030), ch[n])
     L = Luoi(); [L.tube(smooth([(x0 - .110, y, .388), (x0 - .108, y, .432), (x0 - .090, y, .446), (x0 + .040, y, .446), (x0 + .058, y, .432), (x0 + .060, y, .388)], 3), .0072, 12, 0 if x0 < 0 else 1) for x0 in (-.21, .21) for y in (-.030, .009, .048)]; D.thay('quai', L, son[0], son[1]); return dict(goc=(-28, 18), can=((-.21, -.08, .26), .34, -22, 14), note='V1 thiếu quai ở can bên phải, bản V2 đủ quai cả hai can')
 
 def d053(D):  # thùng nước nhựa xanh: gân ngang, vai tròn, nắp ren, khuyên thép có tay nắm, vòi, tem
@@ -108,7 +112,7 @@ def d055(D):  # đồ hộp: thân gân, viền ghép mí, nhãn in hình, khoen
     cap(D, .107, f); return dict(goc=(-20, 24), can=((.107, -.04, .07), .42, -16, 18))
 
 def d056(D):  # bao gạo: vải bố căng phồng, nếp gấp miệng khâu, tem in, bản cũ vá, rò gạo
-    vai = [D.vl('049', .12, .15, 0, .55, 1), D.vl('049', .70, .70, 0, .55, 6)]; chi = [D.tron('chi', (.58, .52, .38), .85), D.tron('chi_cu', (.40, .33, .22), .85)]; tem = [D.paint((.60, .55, .42), ban=.08, xuoc=.03, gi=0, rough=.85, coat=0, ten='tem_moi'), D.paint((.52, .44, .30), ban=.60, xuoc=.5, gi=0, rough=.9, coat=0, ten='tem_cu')]; ch = D.tron('muc', (.05, .035, .025), .8); gao = D.tron('gao', (.72, .69, .60), .45); va = D.vl('050', .55, .5, 0, 1, 2)
+    vai = [D.vl('049', .12, .15, 0, .55, 1), D.vl('049', .62, .22, 0, .55, 6)]; chi = [D.tron('chi', (.58, .52, .38), .85), D.tron('chi_cu', (.40, .33, .22), .85)]; tem = [D.paint((.60, .55, .42), ban=.08, xuoc=.03, gi=0, rough=.85, coat=0, ten='tem_moi'), D.paint((.52, .44, .30), ban=.60, xuoc=.5, gi=0, rough=.9, coat=0, ten='tem_cu')]; ch = D.tron('muc', (.05, .035, .025), .8); gao = D.tron('gao', (.72, .69, .60), .45); va = D.vl('050', .55, .5, 0, 1, 2)
     def f(x0, cu, n):
         rnd = random.Random(56 + n)
         def th(u, v, o=0):  # u quanh thân, v dưới lên; hẹp dần thành miệng dẹt
@@ -143,11 +147,11 @@ def d057(D):  # thùng pin: hộp thép có vách đen, sáu cell vàng quấn n
     cap(D, .359, f); return dict(goc=(-24, 28), can=((-.359, -.06, .19), .36, -18, 30), note='Nắp mở đứng để thấy cell nên cao hơn V1')
 
 def d058(D):  # pin mặt trời gập: khung nhôm, cell xanh có đường dẫn bạc, bản lề, chân chống, dây; bản cũ nứt cell, bám bụi
-    kh = [D.vl('007', .15, .2, .02), D.vl('007', .6, .6, .5)]; gang = [D.vl('019', .1, .1, 0), D.vl('019', .6, .6, 0, 1, 2)]; kinh = [D.vl('021', .06, .08, 0), D.vl('021', .75, .55, 0, 1, 4)]; bac = D.tron('duong_bac', (.62, .64, .66), .35, .9); day = D.vl('017', .3, .3, 0); nut = D.tron('vet_nut', (.70, .74, .78), .4); cam = D.vl('004', .3, .3, .1); D.done |= {o.name for o in D.v1 if o.type == 'EMPTY'}
+    kh = [D.vl('007', .15, .2, .02), D.vl('007', .6, .6, .5)]; gang = [D.vl('019', .1, .1, 0), D.vl('019', .6, .6, 0, 1, 2)]; kinh = [D.kinh('kinh_moi', .06, nham=.06), D.kinh('kinh_bui', .34, nham=.14)]; lot = [D.tron('tam_lot_moi', (.58, .60, .61), .6), D.tron('tam_lot_cu', (.46, .44, .38), .75)]; bac = D.tron('duong_bac', (.62, .64, .66), .35, .9); day = D.vl('017', .3, .3, 0); nut = D.tron('vet_nut', (.70, .74, .78), .4); cam = D.vl('004', .3, .3, .1); D.done |= {o.name for o in D.v1 if o.type == 'EMPTY'}
     def cell(col, ten, cu): m = D.paint(col, tuple(min(1, x * 1.5) for x in col), ban=.5 if cu else .04, xuoc=.3 if cu else .02, gi=0, rough=.28 if not cu else .45, coat=.3 if not cu else .05, ten=ten); return m
-    C = [cell((.012, .030, .085), 'cell_moi', 0), cell((.016, .030, .070), 'cell_cu', 1)]; K = sorted(o.name for o in D.v1 if 'khung_pin_gap' in o.name); O = sorted(o.name for o in D.v1 if 'o_pin_mat_troi' in o.name); T = .1285
+    C = [cell((.014, .050, .19), 'cell_moi', 0), cell((.022, .050, .14), 'cell_cu', 1)]; K = sorted(o.name for o in D.v1 if 'khung_pin_gap' in o.name); O = sorted(o.name for o in D.v1 if 'o_pin_mat_troi' in o.name); T = .1285
     for i, nm in enumerate(K):
-        n = i // 2; lo, hi = D.dims([bpy.data.objects[nm]]); c = (lo + hi) / 2; w, d = hi.x - lo.x, hi.y - lo.y; L = Luoi(); [L.box((c.x, c.y + e * (d / 2 - .009), .112), (w, .018, .036), .003, 2) for e in (-1, 1)]; [L.box((c.x + e * (w / 2 - .009), c.y, .112), (.018, d - .03, .036), .003, 2) for e in (-1, 1)]; L.box((c.x, c.y, .118), (w - .03, d - .03, .006), 0, 1, k=1); [L.box((c.x + a * (w / 2 - .016), c.y + b * (d / 2 - .016), .1125), (.036, .036, .038), .004, 2, k=1) for a in (-1, 1) for b in (-1, 1)]; D.thay(nm, L, kh[n], gang[n])
+        n = i // 2; lo, hi = D.dims([bpy.data.objects[nm]]); c = (lo + hi) / 2; w, d = hi.x - lo.x, hi.y - lo.y; L = Luoi(); [L.box((c.x, c.y + e * (d / 2 - .009), .112), (w, .018, .036), .003, 2) for e in (-1, 1)]; [L.box((c.x + e * (w / 2 - .009), c.y, .112), (.018, d - .03, .036), .003, 2) for e in (-1, 1)]; L.box((c.x, c.y, .118), (w - .03, d - .03, .006), 0, 1, k=2); [L.box((c.x + a * (w / 2 - .016), c.y + b * (d / 2 - .016), .1125), (.036, .036, .038), .004, 2, k=1) for a in (-1, 1) for b in (-1, 1)]; D.thay(nm, L, kh[n], gang[n], lot[n])
         L = Luoi().box((c.x, c.y, .1310), (w - .034, d - .034, .0024), .0004, 1); D.them(f'kinh_{i}', L, kinh[n]); L = Luoi(); [L.tube([(c.x + a * .15, c.y + e * (d / 2 - .02), .098), (c.x + a * .15, c.y + e * (d / 2 + .0), .005)], .0055, 8) for a in (-1, 1) for e in (-1, 1)]; [L.cyl((c.x + a * .15, c.y + e * (d / 2), .004), .012, .008, 'Z', 14, .002, 1) for a in (-1, 1) for e in (-1, 1)]; D.them(f'chan_{i}', L, kh[n], gang[n])
     rnd = random.Random(58); N = {}
     for i, nm in enumerate(O):

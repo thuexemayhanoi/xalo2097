@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-029",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 73,
-  "tam_giac": 12600,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 17910,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.145,
@@ -11,9 +11,9 @@
     1.1502
   ],
   "kich_thuoc_v2_m": [
-    1.1441,
-    0.4749,
-    1.1219
+    0.9811,
+    0.3725,
+    0.9759
   ],
   "object_v1_giu_ten": 93,
   "object_v1_chua_thay_luoi": [],
@@ -30,40 +30,47 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.11,
-    "goc-2.png": 3.9,
-    "can-canh.png": 35.9
+    "preview.png": 16.36,
+    "goc-2.png": 4.37,
+    "can-canh.png": 25.66
   },
-  "ram_dinh_mib": 742.5,
+  "ram_dinh_mib": 761.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Không phải xích: hai vòng bên là thanh thép thẳng nối thành đa giác, có khoen rời kẹp quanh. Phải thay bằng mắt xích thật móc vào nhau.",
-    "Dây ngang là một vòng thuôn dài hết bề rộng lốp, cứng như thang. Phải là chuỗi mắt xích nhỏ, võng và ôm theo gai.",
-    "Vòng xích lơ lửng quanh lốp, thấy rõ khe nền ở mép phải ảnh mẫu.",
-    "Không khớp bánh Trâu Sắt: hở khoảng 7 cm mỗi phía. Phải lấy cỡ theo lốp MAY-001.",
-    "status.json ghi \"xích ôm sát bánh\", không đúng số đo. Cũng cần ghi rõ bánh chỉ để xem thử."
+    "Dây cao su đen lượn sóng ở mặt trước không chạm móc: dây ở bán kính 0,28 đến 0,36 m, móc ở 0,39 đến 0,42 m. Kéo sáu đỉnh dây ra tới móc hoặc bỏ dây. Màu tối nên ở trung cảnh khó thấy, nhưng quay gần hoặc tháo bánh là lộ.",
+    "Dây căng chỉ có ở một mặt.",
+    "Object V1 còn đỉnh rời làm phủ bì đo ra to hơn thật khoảng 10 cm.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
-  "ghi_chu": "90 mắt xích giữ nguyên vị trí và hướng V1",
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 87,
+    "con_ho": []
+  },
+  "ghi_chu": "Đo theo lốp MAY-001: bán kính 0,471 m, rộng 0,296 m. Bánh trong ảnh chỉ để xem thử, không nằm trong món. Từng mắt là object V1 cũ, dải ngang gồm tám mắt",
   "diem_thanh_phan": {
-    "nhan_ra": 14,
-    "ty_le_dang_chuyen_dong": 12,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
     "ky_thuat": 11,
-    "ho_so": 8
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
-    "Mở .blend: xích có 12.600 tam giác, 1,144×0,475×1,122 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Bánh xe trong ảnh chỉ là vật xem thử (DAOCU-029_xemthu_lop, xemthu_mam), không thuộc món.",
-    "Dựng 1 ảnh nhỏ 480×270, 8 mẫu, ẩn bánh xem thử: món chỉ còn một lồng thép cứng hình trống.",
-    "Đo khe từ mắt xích tới lốp xem thử: 14 đến 23 mm. Lốp MAY-001 có bán kính 0,471 m, rộng 0,296 m; vòng xích bán kính khoảng 0,54 m, hai vòng cách nhau 0,43 m, nên hở khoảng 7 cm mỗi phía.",
-    "Thu còn 160 px: đọc ra bánh xe bọc khung, chưa đọc ra xích.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 17.910 tam giác (giới hạn 20.000), 0,981×0,373×0,976 (số của công cụ là 1,082×0,433×1,091 vì object V1 còn đỉnh rời không có mặt) m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ không phải xích: đã hết. Hai vòng bên và 16 dây ngang đều là mắt xích móc vào nhau, thấy rõ ở can-canh.",
+    "Lỗi cũ lơ lửng và sai cỡ: đã hết. Xích cách mặt lốp giữa khoảng 15 mm gồm cả bề dày mắt, ôm theo gai, cỡ theo lốp MAY-001.",
+    "Lỗi cũ hồ sơ: đã hết, status.json ghi rõ bánh chỉ để xem thử.",
+    "Dò mảng rời: các đoạn xích cách nhau 1,2 đến 1,6 mm, đúng kiểu mắt móc lỏng.",
+    "Dây cao su căng xích (trong vong_xich_luoi_v2) cách mắt xích và móc gần nhất 20 mm, cách mặt lốp 15 đến 37 mm: treo lơ lửng, không móc vào đâu.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "7"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

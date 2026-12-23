@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-011",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 12488,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -13,13 +13,14 @@
   "kich_thuoc_v2_m": [
     0.274,
     0.4345,
-    0.228
+    0.2294
   ],
   "object_v1_giu_ten": 9,
   "object_v1_chua_thay_luoi": [],
   "object_them": 0,
   "vat_lieu": [
     "DAOCU-011_VL-001",
+    "DAOCU-011_VL-001.001",
     "DAOCU-011_VL-002",
     "DAOCU-011_VL-004",
     "DAOCU-011_VL-010"
@@ -29,18 +30,16 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 18.42,
-    "goc-2.png": 4.87,
-    "can-canh.png": 29.65
+    "preview.png": 20.34,
+    "goc-2.png": 5.01,
+    "can-canh.png": 26.11
   },
-  "ram_dinh_mib": 748.5,
+  "ram_dinh_mib": 753.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Dải đen trên đỉnh hai hàm nhìn như khe rỗng hoặc lỗi hình. Nâng tấm kẹp cao hơn thân hàm khoảng 1 mm hoặc khoét hốc cho tấm kẹp.",
-    "Hàm trước không lộ tấm kẹp có khía. Đẩy tấm ra phía sau khoảng 5 mm như hàm sau.",
-    "Chữ \"Ê-TÔ\" ở hông vỡ nét, không đọc được.",
-    "Khía trên tấm kẹp hắt sáng trắng cháy, nhìn như tấm đục lỗ.",
+    "Chữ \"Ê-TÔ\" ở hông vẫn vỡ nét, không đọc được, trông như vết bẩn (goc-2). Làm lại bằng chữ sơn hoặc bỏ.",
+    "Khía trên tấm kẹp vẫn hắt trắng cháy thành hàng gạch trắng, nhìn hơi giống tấm đục lỗ. Tăng độ nhám.",
     "Ít dấu dầu ở vít và mặt kẹp.",
     "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
@@ -51,24 +50,25 @@
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 14,
     "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 9
+    "ky_thuat": 13,
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh.",
-    "Mở .blend bằng kiem_ky_thuat.py: 12.488 tam giác (giới hạn 20.000), 0,274×0,435×0,228 m, đáy z = 0,0 mm, hệ mét, tên và ma trận object V1 còn đủ, không vật liệu trống, không thiếu ảnh ngoài.",
-    "Preview, goc-2, can-canh đều thấy một dải đen tuyền chạy dọc đỉnh cả hai hàm.",
-    "Đo: mặt trên tấm kẹp và mặt trên hàm cùng ở z = 0,228 m và chồng diện tích, tức trùng mặt. V1 cũng có dải đen này, V2 chưa sửa.",
-    "Bắn 559 tia từ giữa hai hàm vào hàm trước: 559 tia gặp thân sơn cam, 0 tia gặp tấm kẹp. Tấm kẹp trước lún 0,2 mm trong thân hàm. Hàm sau thì 559/559 tia gặp tấm kẹp.",
-    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 12.488 tam giác (giới hạn 20.000), 0,274×0,435×0,229 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ dải đen trên đỉnh hàm: đã hết. Mặt kẹp nay cao hơn thân hàm 1 mm, bắn tia từ trên xuống 853 điểm có cả hai lớp, 0 điểm trùng mặt.",
+    "Lỗi cũ hàm trước thiếu mặt kẹp: đã hết. Bắn 559 tia vào mỗi hàm, cả hai hàm đều 559/559 tia gặp tấm kẹp.",
+    "Lỗi cũ chữ Ê-TÔ vỡ nét và khía cháy trắng: còn.",
+    "Dò mảng rời, không coi mặt đất là chỗ nối: 1 cụm liền.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "5"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

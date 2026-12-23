@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-015",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 9606,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 10166,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.125,
@@ -30,43 +30,45 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 26.19,
-    "goc-2.png": 8.74,
-    "can-canh.png": 21.19
+    "preview.png": 22.23,
+    "goc-2.png": 5.62,
+    "can-canh.png": 25.33
   },
-  "ram_dinh_mib": 799.8,
+  "ram_dinh_mib": 765.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Không thấy cò bấm: cò nằm chìm trong tay cầm. Cần đưa ra mặt trước, y khoảng 0,065 đến 0,085, ló ra ít nhất 10 mm.",
-    "Hai hàng gờ chống trượt chìa ra khỏi tay cầm như răng lược, thấy ngay ở ảnh mẫu. Cần ôm sát mặt cong hoặc bỏ.",
-    "Bốn gờ trên đầu nhôm nửa chìm nửa nổi, nhìn như tôn bị rách.",
-    "Vỏ cam gần như sạch, chưa có sứt sơn và dầu theo yêu cầu."
+    "Bốn gờ trên đầu nhôm vẫn uốn lượn như mép tôn, thấy khi nhìn kỹ ảnh mẫu. Nên làm gờ thẳng, dày hơn hoặc bỏ.",
+    "Tấm đệm cao su trên lưng phẳng, hai mép chìa khỏi thân tròn.",
+    "Vỏ cam còn khá sạch, ít sứt sơn và dầu.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 8,
+    "da_khep": 0,
     "con_ho": []
   },
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 16,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 10
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
-    "Mở .blend bằng kiem_ky_thuat.py: 9.606 tam giác (giới hạn 20.000), phủ bì 0,123×0,389×0,279 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Đo lát cắt: cò bấm (co_bam) nằm ở y 0,108 đến 0,129, trong khi tay cầm cùng độ cao chiếm y 0,077 đến 0,145. Cò chìm hẳn trong tay cầm, không ảnh nào thấy cò.",
-    "Phóng to preview và goc-2: 7 thanh gờ mỗi bên tay cầm chìa ra ngoài như răng lược, lệch khỏi mặt cong.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 10.166 tam giác (giới hạn 20.000), 0,123×0,389×0,279 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ không thấy cò: đã hết. Bắn tia từ phía trước ở z 0,18 m: gặp cò ở y 0,068, tay cầm ở y 0,080, cò ló ra 12 mm và thấy rõ ở cả ba ảnh.",
+    "Lỗi cũ gờ tay cầm như răng lược: đã hết, gờ ôm mặt cong, chỉ nhô mỏng.",
+    "Lỗi cũ gờ trên đầu nhôm: còn. Đo gờ nhô khoảng 3 mm và uốn theo bậc của thân côn (bán kính thân lệch đều, không móp).",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, góc trước trái: dáng súng đúng, gờ trông như sợi dây mỏng, không gây hiểu sai món.",
     "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "6"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

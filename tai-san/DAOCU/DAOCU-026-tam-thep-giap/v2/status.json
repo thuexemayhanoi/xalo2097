@@ -2,8 +2,8 @@
   "ma": "DAOCU-026",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 19692,
+  "diem_qa": 83,
+  "tam_giac": 19308,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.83,
@@ -12,19 +12,18 @@
   ],
   "kich_thuoc_v2_m": [
     0.834,
-    0.0766,
-    0.736
+    0.079,
+    0.7361
   ],
   "object_v1_giu_ten": 14,
   "object_v1_chua_thay_luoi": [],
   "object_them": 7,
   "vat_lieu": [
     "DAOCU-026_VL-001",
+    "DAOCU-026_VL-001.001",
     "DAOCU-026_VL-002",
     "DAOCU-026_VL-002.001",
     "DAOCU-026_VL-004",
-    "DAOCU-026_VL-011",
-    "DAOCU-026_VL-014",
     "DAOCU-026_chu_phun"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -32,43 +31,47 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 21.48,
-    "goc-2.png": 5.03,
-    "can-canh.png": 43.0
+    "preview.png": 47.01,
+    "goc-2.png": 6.17,
+    "can-canh.png": 74.47
   },
-  "ram_dinh_mib": 764.3,
+  "ram_dinh_mib": 750.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Vệt cháy quanh tấm vá và đường hàn là hình răng cưa đen, mép sắc, trông như giấy cắt hoặc gai nhọn. Thấy ngay ở ảnh mẫu, rất rõ ở cận cảnh. Phải thay bằng vệt loang mềm trong vật liệu, tối ở mép hàn rồi nhạt dần.",
-    "Đường hàn dưới là 9 khúc rời hai đầu xanh tím, giống mắt xích hơn là mối hàn. Nên nối liền và giảm màu xanh.",
-    "Viền hàn ở góc vát trên trái đổi sang trắng như răng, các cạnh khác xanh xám.",
-    "Có mảng tròn nhạt cạnh chữ \"GIÁP 09\" và cung tròn bên phải, không rõ nguyên nhân."
+    "Đĩa tròn nhạt mép sắc nằm ngay sau chữ G của \"GIÁP 09\", thấy ngay ở ảnh mẫu. Do vết lõm của lớp mặt chìm sau tấm nền. Lõm cả tấm nền theo, hoặc giảm độ sâu lõm, hoặc cắt bỏ mặt trước của tấm nền.",
+    "Vùng tròn thứ hai bên phải cắt cụt mảng gỉ thành cung tròn, cùng nguyên nhân.",
+    "Mối hàn ở góc vát trên trái của tấm vá trắng như hàng răng, khác hẳn các cạnh khác.",
+    "status.json chưa ghi lỗi hai tấm xuyên nhau.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 4,
+    "da_khep": 0,
     "con_ho": []
   },
   "ghi_chu": "Thêm hai tai cẩu phía trên; vị trí bu lông, đường hàn, kích thước tấm giữ như V1",
   "diem_thanh_phan": {
-    "nhan_ra": 17,
+    "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 12,
-    "ky_thuat": 12,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem ảnh gốc V1, preview, goc-2, can-canh và ảnh ghép; phóng to các chỗ nghi ngờ.",
-    "Mở .blend: 19.692 tam giác, sát giới hạn 20.000; 0,834×0,077×0,736 m; hệ mét, tỉ lệ 1, đáy chạm z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài.",
-    "Vệt cháy quanh mối hàn (DAOCU-026_quang_nhiet) là lưới phẳng 344 mặt, dày 0,05 mm, mép gãy khúc, không mờ dần.",
-    "Ảnh mẫu thu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng chung khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 19.308, sát giới hạn tam giác (giới hạn 20.000), 0,834×0,079×0,736 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ vệt cháy răng cưa: đã hết, nay là bóng tối loang mềm.",
+    "Lỗi cũ đường hàn dưới rời khúc: đã hết, nối liền một dải.",
+    "Lỗi cũ viền hàn góc trên trái trắng như răng: CÒN, thấy ở preview và can-canh.",
+    "Lỗi cũ mảng tròn cạnh chữ: CÒN và đã rõ nguyên nhân. Quét 80×33 tia từ phía trước: tấm nền DAOCU-026_tam_giap chọc ra trước lớp mặt DAOCU-026_mat_giap ở 3 vùng tròn, đường kính khoảng 0,12, 0,16 và 0,20 m.",
+    "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "7"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

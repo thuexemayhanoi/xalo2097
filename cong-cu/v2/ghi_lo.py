@@ -9,7 +9,7 @@ HINH = dict(nhan_ra=20, ty_le_dang_chuyen_dong=20, vat_lieu_chi_tiet=20, phong_c
 TIENG = dict(nhan_ra=25, thoi_luong_nhip=20, do_day=20, hop_the_gioi=15, ky_thuat=10, ho_so=10)
 TEN = dict(nhan_ra='Nhận ra', ty_le_dang_chuyen_dong='Tỷ lệ, dáng, chuyển động', vat_lieu_chi_tiet='Vật liệu, chi tiết', phong_cach='Phong cách', ky_thuat='Kỹ thuật', ho_so='Hồ sơ', thoi_luong_nhip='Thời lượng, nhịp', do_day='Độ dày', hop_the_gioi='Hợp thế giới')
 
-LENH = dict(VL='cong-cu/v2/vl/chay_vl.py', DAOCU='cong-cu/v2/dc/nen.py')
+LENH = dict(VL='cong-cu/v2/vl/chay_vl.py', DAOCU='cong-cu/v2/dc/nen.py', MAY='cong-cu/v2/may/nen_may.py', CANH='cong-cu/v2/canh/nen_canh.py', KX='cong-cu/v2/kx/nen_kx.py', SV='cong-cu/v2/sv/nen_sv.py', NGUOI='cong-cu/v2/nguoi/nen_nguoi.py', SFX='cong-cu/v2/am/nen_am.py', NHAC='cong-cu/v2/am/nen_am.py', GIONG='cong-cu/v2/am/nen_am.py')
 
 def script(ma, d):
     """Script chạy lại món: gọi bộ dựng chung với đúng mã."""
@@ -33,7 +33,7 @@ def main():
         ma = q['ma']; r = row[ma]; d = ROOT / ws.cell(r, 15).value; st = d / 'v2/status.json'; j = json.loads(st.read_text()); mx = TIENG if ma.split('-')[0] in ('SFX', 'NHAC', 'GIONG') else HINH
         assert set(q['diem']) == set(mx), (ma, q['diem'].keys()); assert all(0 <= q['diem'][k] <= mx[k] for k in mx), (ma, q['diem']); tong = sum(q['diem'].values())
         cho = bool(q.get('cho_qa')); dat = tong >= 85 and not q.get('loai_ngay') and bool(q.get('bang_chung')) and not cho; tt = 'Đạt' if dat else 'Chờ QA' if cho else 'Lỗi'
-        lan = j.get('lan_kiem', 0) + 1; j.update(trang_thai=tt, diem_qa=tong, diem_thanh_phan=q['diem'], bang_chung_qa=q.get('bang_chung', []), loi_con_lai=q.get('loi_con_lai', []), nguoi_kiem=q.get('nguoi_kiem', 'Người kiểm độc lập, không tham gia dựng'), ngay_kiem=today, lan_kiem=lan, lo_v2=lo, cap_nhat=today)
+        lan = 1 + sum(any(x['ma'] == ma for x in (g['mon'] if isinstance(g, dict) else g)) for f in OUT.glob('lo-*.json') if f.stem != f'lo-{lo}' for g in [json.loads(f.read_text())]); j.update(trang_thai=tt, diem_qa=tong, diem_thanh_phan=q['diem'], bang_chung_qa=q.get('bang_chung', []), loi_con_lai=q.get('loi_con_lai', []), nguoi_kiem=q.get('nguoi_kiem', 'Người kiểm độc lập, không tham gia dựng'), ngay_kiem=today, lan_kiem=lan, lo_v2=lo, cap_nhat=today)
         assert j.get('nguon') and j.get('giay_phep'), ma + ' thiếu nguồn'; st.write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
         ws.cell(r, 10).value = 'Đạt' if dat else 'Đang làm' if cho else 'Lỗi'; ws.cell(r, 12).value = tong; ws.cell(r, 17).value = j['nguon'] + '. ' + j['giay_phep']
         if q.get('v1', {}).get('dat'):  # nền V1 vừa gỡ lỗi, người kiểm xác nhận 4 điều kiện mục 4.1

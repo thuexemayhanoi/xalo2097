@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-023",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 10485,
+  "trang_thai": "Đạt",
+  "diem_qa": 90,
+  "tam_giac": 9671,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.085,
@@ -11,8 +11,8 @@
     0.0905
   ],
   "kich_thuoc_v2_m": [
-    0.0574,
-    0.2772,
+    0.0585,
+    0.2788,
     0.0917
   ],
   "object_v1_giu_ten": 14,
@@ -30,44 +30,45 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 11.57,
-    "goc-2.png": 4.07,
-    "can-canh.png": 23.49
+    "preview.png": 12.04,
+    "goc-2.png": 4.57,
+    "can-canh.png": 22.2
   },
-  "ram_dinh_mib": 756.3,
+  "ram_dinh_mib": 748.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "Kẹp thắt lưng đọc ra như mẩu dây nhôm méo dán lên hông, nằm ngay mặt chính của ảnh mẫu. Cần một lá thép cong liền, có vít giữ.",
-    "Vệt đen hình lưỡi dao ở mặt trước vỏ do viền cao su đâm xuyên. Cần hạ viền hoặc cắt gọn.",
-    "Mép viền cao su dưới nút khóa lượn sóng, không gọn.",
-    "Chữ 9M bên trái bị kẹp che."
+    "Kẹp thắt lưng phẳng, xám đều, hơi giống dải băng keo; đầu vít bị cháy sáng (goc-2). Nên uốn cong nhẹ và thêm mép dày.",
+    "Vỏ còn khá sạch so với đồ nghề lâu năm.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và xước (người dựng đã ghi)."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.2,
-    "da_khep": 1,
+    "da_khep": 0,
     "con_ho": []
   },
   "ghi_chu": "Vỏ thước hẹp lại 5 cm cho đúng tỷ lệ thước thật; băng thước và chiều cao giữ như V1",
   "diem_thanh_phan": {
     "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 10,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
     "ho_so": 10
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-2, can-canh; mở lại ảnh gốc hoặc phóng to vùng nghi ngờ.",
-    "Mở .blend bằng kiem_ky_thuat.py: 10.485 tam giác (giới hạn 20.000), phủ bì 0,057×0,277×0,092 m, hệ mét, tỉ lệ 1, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh ngoài hay thư viện ngoài.",
-    "Phóng to preview và can-canh: kẹp thắt lưng là một dây kim loại vặn xoắn cộng một tấm thép rời, che gần hết chữ 9M.",
-    "Viền cao su đâm qua vỏ (364 cặp tam giác), lòi ra một vệt đen hình lưỡi dao ở mặt trước và mép lượn sóng dưới nút khóa.",
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to các vùng có lỗi cũ.",
+    "Mở .blend bằng kiem_ky_thuat.py: 9.671 tam giác (giới hạn 20.000), 0,058×0,279×0,092 m; hệ mét, tỉ lệ 1, đáy sát z = 0, tên và ma trận object V1 còn đủ, không vật liệu trống, không ảnh hay thư viện ngoài bị thiếu.",
+    "Lỗi cũ kẹp thắt lưng méo và che chữ: đã hết. Kẹp nay là một lá thép liền ở mặt sau, có vít; mặt trước hiện đủ chữ 9M.",
+    "Lỗi cũ vệt đen hình lưỡi dao và viền cao su lượn sóng: đã hết ở cả ba ảnh.",
+    "Số trên băng thước đi đúng thứ tự, số 10 màu đỏ.",
+    "Dò mảng rời: 1 cụm liền.",
     "Thu ảnh mẫu còn 160 px và chuyển đen trắng: vẫn nhận ra món, tách khỏi nền.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt trong một khung hình, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "6"
+  "lan_kiem": 2,
+  "lo_v2": "8"
 }

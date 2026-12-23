@@ -107,8 +107,22 @@ class Luoi:
         A, B = Vector(a), Vector(b); M = axis_mat(tuple(B - A)); L = (B - A).length; return s.tube([A + M @ Vector((R0 * math.cos(math.tau * i / spt), R0 * math.sin(math.tau * i / spt), L * i / (turns * spt))) for i in range(turns * spt + 1)], r, m, k)
     def grid(s, nx, ny, fn, k=None, closeu=False):
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
+    THAY_CHU = {'Đ': ('D', 1), 'đ': ('d', 2), **{a: (b, 3) for a, b in zip('ƠỜỚỞỠỢ', 'OÒÓỎÕỌ')}, **{a: (b, 4) for a, b in zip('ơờớởỡợ', 'oòóỏõọ')}}  # phông gốc chồng nét nên bị tô đặc ruột: dựng nét gạch và râu riêng
     def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=2):
-        c = bpy.data.curves.new('chu', 'FONT'); c.body = t; c.size = size; c.extrude = depth if depth >= .0005 else 0; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); return s.raw(vs, fs, k, s.rot(rot), loc)
+        c = bpy.data.curves.new('chu', 'FONT'); c.body = ''.join(s.THAY_CHU.get(q, (q,))[0] for q in t); c.size = 1; e = depth / size if depth >= .0005 else 0; c.extrude = e; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = min_; dac = [i for i, q in enumerate(t) if q in s.THAY_CHU]; tam = [bpy.data.materials.new('tam') for _ in range(len(dac) + 1)] if dac else []; [c.materials.append(m) for m in tam]
+        for n, i in enumerate(dac): c.body_format[i].material_index = n + 1
+        o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; mi = [p.material_index for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); [bpy.data.materials.remove(m) for m in tam]
+        if dac: yb = min(v.y for v in vs) if not any(q in 'gpqyjQ,;ọạẹịụợựậệộặỵ' for q in t.lower()) else None
+        for n, i in enumerate(dac):
+            P = [vs[v] for f, m in zip(fs, mi) if m == n + 1 for v in f]
+            if not P: continue
+            x0, x1, y0, y1 = min(v.x for v in P), max(v.x for v in P), min(v.y for v in P), max(v.y for v in P); w = x1 - x0; kieu = s.THAY_CHU[t[i]][1]; H = .73 if kieu < 4 else .52; goc = (yb if yb is not None else y0)
+            if t[i] in 'ỢợĐđ' and yb is None: goc = y0 if t[i] in 'Đđ' else y1 - H
+            if kieu == 1: y = goc + H * .52; D = [(x0 - .085, y - .040), (x0 + w * .50, y - .040), (x0 + w * .50, y + .040), (x0 - .085, y + .040)]
+            elif kieu == 2: y = y1 - .125; D = [(x1 - w * .52, y - .034), (x1 + .065, y - .034), (x1 + .065, y + .034), (x1 - w * .52, y + .034)]
+            else: y = goc + H; r = .5 * (.60 if kieu == 4 else 1); D = [(x1 - .115 * r * 2, y - .13 * r * 2 - .02), (x1 - .005, y - .10 * r * 2), (x1 + .075, y - .045), (x1 + .110, y + .035), (x1 + .110, y + .100), (x1 + .030, y + .100), (x1 + .030, y + .045), (x1 + .005, y + .005), (x1 - .055, y - .035)]
+            b = len(vs); m = len(D); z = (-e, e) if e else (0,); vs += [Vector((x, yy, q)) for q in z for x, yy in D]; fs += [tuple(range(b, b + m))] + ([tuple(range(b + m, b + 2 * m))] + [(b + q, b + (q + 1) % m, b + m + (q + 1) % m, b + m + q) for q in range(m)] if e else [])
+        return s.raw([v * size for v in vs], fs, k, s.rot(rot), loc)
     def thit(s, voxel=.003, tron=6, ti_le=1.0, day=None, k=0):
         """Hòa các khối thành một da liền (remesh thể tích + làm mượt), dùng cho da, vải, đệm, tay cầm."""
         me = bpy.data.meshes.new('tam'); me.from_pydata(s.v, [], s.f); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new('tam', me); bpy.context.scene.collection.objects.link(o)
@@ -196,6 +210,35 @@ class DaoCu:
                 for q in Q:
                     n = np.array(q.normal); a1, a2, a3 = abs(n @ e1), abs(n @ e2), abs(n @ e3); u, v = (e2, e1) if a3 >= max(a1, a2) else (e3, e1) if a2 >= a1 else (e2, e3)
                     for li in q.loop_indices: p = C[me.loops[li].vertex_index]; at.data[li].vector = (float(p @ u) + du, float(p @ v) + dv, da)
+    def kinh(s, ten, bui=.15, mau=(.42, .38, .30), nham=.10):
+        """Tấm kính mỏng nhìn xuyên: phản chiếu theo góc cộng lớp bụi loang; vật phía sau vẫn đủ sáng."""
+        m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; b = N['Principled BSDF']; b.inputs['Base Color'].default_value = (*mau, 1); b.inputs['Roughness'].default_value = .75; g = N.new('ShaderNodeBsdfGlossy'); g.inputs['Roughness'].default_value = nham; t = N.new('ShaderNodeBsdfTransparent'); a = N.new('ShaderNodeMixShader'); K.new(bang_mau.schlick(N, K), a.inputs[0]); K.new(t.outputs[0], a.inputs[1]); K.new(g.outputs[0], a.inputs[2])
+        q = N.new('ShaderNodeTexNoise'); q.inputs['Scale'].default_value = 6; q.inputs['Detail'].default_value = 8; q.inputs['Distortion'].default_value = 1.2; c = N.new('ShaderNodeTexCoord'); K.new(c.outputs['Object'], q.inputs['Vector']); r = N.new('ShaderNodeMapRange'); r.inputs['From Min'].default_value = .40; r.inputs['From Max'].default_value = .78; r.inputs['To Min'].default_value = bui * .12; r.inputs['To Max'].default_value = bui; K.new(q.outputs[0], r.inputs['Value']); x = N.new('ShaderNodeMixShader'); K.new(r.outputs[0], x.inputs[0]); K.new(a.outputs[0], x.inputs[1]); K.new(b.outputs[0], x.inputs[2]); K.new(x.outputs[0], N['Material Output'].inputs['Surface']); m.diffuse_color = (*mau, .3); return m
+    def vet(s, ten, G, kieu='chay', col=(.016, .010, .005), rough=.14, dam=.92, hat=0):
+        """Vết loang mép mềm nằm sát bề mặt: G = [(hàm(u, v) → điểm, nx, ny)]. kieu 'chay' dầu chảy dọc v, 'loang' vũng tròn, 'quang' quầng cháy mạnh ở giữa u."""
+        V, F, A = [], [], []
+        for q, (fn, nx, ny) in enumerate(G):
+            b = len(V); V += [Vector(fn(i / nx, j / ny)) for j in range(ny + 1) for i in range(nx + 1)]; A += [(i / nx, j / ny, (q * 7.31 + hat) % 97) for j in range(ny + 1) for i in range(nx + 1)]; F += [(b + j * (nx + 1) + i, b + j * (nx + 1) + i + 1, b + (j + 1) * (nx + 1) + i + 1, b + (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)]
+        me = bpy.data.meshes.new(ten); me.from_pydata(V, [], F); a = me.attributes.new('vet', 'FLOAT_VECTOR', 'POINT'); a.data.foreach_set('vector', [c for q in A for c in q]); m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; b = N['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = rough; m.diffuse_color = (*col, 1)
+        def mt(op, x, y=None, clamp=False):
+            n = N.new('ShaderNodeMath'); n.operation = op; n.use_clamp = clamp
+            for i, w in enumerate((x, y)):
+                if w is None: continue
+                if isinstance(w, (int, float)): n.inputs[i].default_value = w
+                else: K.new(w, n.inputs[i])
+            return n.outputs[0]
+        def bac(x, lo, hi): n = N.new('ShaderNodeMapRange'); n.interpolation_type = 'SMOOTHSTEP'; K.new(x, n.inputs['Value']); n.inputs['From Min'].default_value = lo; n.inputs['From Max'].default_value = hi; return n.outputs[0]
+        at = N.new('ShaderNodeAttribute'); at.attribute_name = 'vet'; sp = N.new('ShaderNodeSeparateXYZ'); K.new(at.outputs['Vector'], sp.inputs[0]); u, v, w = sp.outputs
+        def nhieu(x, y, k):
+            c = N.new('ShaderNodeCombineXYZ'); K.new(x, c.inputs[0]) if not isinstance(x, (int, float)) else None; K.new(y, c.inputs[1]); K.new(w, c.inputs[2]); n = N.new('ShaderNodeTexNoise'); n.inputs['Scale'].default_value = k; n.inputs['Detail'].default_value = 4; K.new(c.outputs[0], n.inputs['Vector']); return n.outputs[0]
+        uu = mt('SUBTRACT', mt('MULTIPLY', u, 2.0), 1.0)
+        if kieu == 'chay':  # đầu trên rộng, thắt dần, cuối đọng giọt
+            lech = mt('MULTIPLY', mt('SUBTRACT', nhieu(0, v, 3.0), .5), .55); rong = mt('ADD', mt('SUBTRACT', .62, mt('MULTIPLY', v, .34)), mt('MULTIPLY', mt('SUBTRACT', nhieu(0, v, 9.0), .5), .30)); d = mt('DIVIDE', mt('ABSOLUTE', mt('SUBTRACT', uu, lech)), mt('MAXIMUM', rong, .05)); che = mt('MULTIPLY', mt('SUBTRACT', 1.0, bac(d, .55, 1.05)), mt('SUBTRACT', 1.0, bac(v, .86, .99))); che = mt('MULTIPLY', che, mt('ADD', .55, mt('MULTIPLY', nhieu(u, v, 7.0), .8)), True)
+        elif kieu == 'loang':
+            vv = mt('SUBTRACT', mt('MULTIPLY', v, 2.0), 1.0); d = mt('SQRT', mt('ADD', mt('MULTIPLY', uu, uu), mt('MULTIPLY', vv, vv))); d = mt('ADD', d, mt('MULTIPLY', mt('SUBTRACT', nhieu(u, v, 4.0), .5), .75)); che = mt('MULTIPLY', mt('SUBTRACT', 1.0, bac(d, .52, .86)), mt('ADD', .6, mt('MULTIPLY', nhieu(u, v, 9.0), .7)), True)
+        else:
+            d = mt('ADD', mt('ABSOLUTE', uu), mt('MULTIPLY', mt('SUBTRACT', nhieu(u, v, 6.0), .5), .5)); dau = mt('MULTIPLY', bac(v, 0.0, .10), mt('SUBTRACT', 1.0, bac(v, .90, 1.0))); che = mt('MULTIPLY', mt('SUBTRACT', 1.0, bac(d, .05, .82)), dau)
+        t = N.new('ShaderNodeBsdfTransparent'); mx = N.new('ShaderNodeMixShader'); K.new(mt('MULTIPLY', che, dam, True), mx.inputs[0]); K.new(t.outputs[0], mx.inputs[1]); K.new(b.outputs[0], mx.inputs[2]); K.new(mx.outputs[0], N['Material Output'].inputs['Surface']); me.materials.append(m); me.update(); [setattr(p, 'use_smooth', True) for p in me.polygons]; o = bpy.data.objects.new(f'{s.ma}_{ten}', me); s.col.objects.link(o); s.new.append(o); o.visible_shadow = False; return o
     def tri(s):
         dg = bpy.context.evaluated_depsgraph_get(); t = 0
         for o in s.v1 + s.new:
@@ -222,6 +265,9 @@ class DaoCu:
         if fast == 'kiem':  # chỉ dựng lưới, đếm, không render
             print('ROI', s.ma, 'cụm', s.roi[0], 'đáy', s.roi[2], 'đã khép', len(s.da_khep), max([q[1] for q in s.da_khep] or [0]), 'còn', [(q[0][0][10:], q[1], q[2]) for q in s.roi[1] if q[1] > .8][:6], flush=True); print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
         for o in s.aux: o.hide_render = True
+        for o in vis:  # đường cong có bề dày cũng tính vào khung và mặt sàn
+            if o.type == 'CURVE' and o.data.bevel_depth > 0:
+                for q in o.bound_box: p = o.matrix_world @ Vector(q); lo = Vector(map(min, lo, p)); hi = Vector(map(max, hi, p))
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S)
         [B.col.objects.link(o) for o in s.xem]
         for o in [q for q in B.col.objects if q not in s.xem]: o.location.z += lo.z if not o.name.endswith('camera') else 0
