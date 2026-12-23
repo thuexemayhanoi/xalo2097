@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -387,6 +387,46 @@ def asset(code,out):
    a0=.31+.05*a;x=.18*np.sin(math.tau*(129*t-24*t*t))*e([(0,0),(.16,.12),(.42,.63),(.83,0),(2.50,0)])
    for j,at in enumerate([.81+a0,1.03+a0,1.21+a0,1.51+a0]):
     u=np.maximum(0,t-at);x+=(t>=at)*np.exp(-u/(.19/(1+j*.27)))*((.76-j*.12)*bp(44,270)+.24*bp(660,2360))
+  elif k in (38,39):
+   gate=e([(0,0),(.22,0),(.40,.76),(1.54,.81),(1.91,.29),(2.20,0),(2.5,0)])
+   f=(120+79*np.clip((t-.25)/1.55,0,1) if k==38 else 208-86*np.clip((t-.25)/1.57,0,1))+a*13
+   p=math.tau*np.cumsum(f)/SR
+   x=gate*(.19*np.sin(p)+.14*np.sin(4.1*p)+(.53 if k==38 else .35)*bp(640,2730))
+   x+=.12*tap(1.95 if k==38 else 1.51,118+a*12,.069)
+  elif k==42:
+   x=np.zeros(n)
+   for j in range(23):
+    at=.43+j*.039+(j/30)**2*.15
+    x+=(.22+.27*np.cos(j*.38)**2)*tap(at,650+43*j+a*32,.042)+(0.04+.09*(j%4==0))*tap(at+.008,1751+j*64,.024)
+  elif k==43:
+   at=.63+.045*a;u=np.maximum(0,t-at)
+   x=.61*tap(at,640+a*63,.080)+.26*tap(at+.039,307,.091)+.38*(t>=at)*np.exp(-u/.051)*bp(950,7430)
+  elif k==45:
+   x=.44*tap(.35,583+a*26,.078)+.36*tap(.48,982+a*27,.114)+.21*tap(.67,1550+a*36,.193)
+   x+=.06*bp(880,2710)*e([(0,0),(.31,0),(.35,.74),(1.12,.14),(1.43,0),(2.5,0)])
+  elif k==52:
+   z0=importlib.util.spec_from_file_location("ocean_audio",root/'nguon-co-san/am-thanh/ocean_audio.py')
+   ocean=importlib.util.module_from_spec(z0);z0.loader.exec_module(ocean)
+   x=.39*np.roll(ocean.cue('metal_creak',dur,SR),int(.054*a*SR))
+   f=(67+312*np.clip((t-.27)/1.46,0,1))*(1+.036*np.sin(t*83))
+   p=math.tau*np.cumsum(f)/SR
+   x+=.33*np.sin(p)*e([(0,0),(.13,0),(.38,.41),(1.58,1),(1.77,.60),(2.28,0),(2.5,0)])
+  elif k==53:
+   u=np.maximum(0,t-.489);h=(t>.489)*(1-np.exp(-u/.026))*np.exp(-u/(.25+a*.08))
+   x=.81*h*bp(927,4830)+.20*tap(.44,674,.053)
+  elif k==55:
+   u=np.maximum(0,t-.28);h=(t>.28)*np.exp(-u/.63)
+   f=186-103*np.clip(u/.87,0,1);p=math.tau*np.cumsum(f)/SR
+   x=h*(.32*np.sin(p)+.28*np.sin(2.66*p)+.11*bp(320,1428))+.27*tap(.91+a*.085,111,.088)
+  elif k==73:
+   u=np.maximum(0,t-.32);x=.36*np.sin(math.tau*(74*u+113*u*u))*e([(0,0),(.31,0),(.67,.49),(1.02,1),(1.18,.53),(1.56,0),(2.5,0)])
+   for j in range(19):
+    at=.63+j*.030+rng.uniform(.12,.30);x+=(.05+.016*j)*tap(at,520+58*j+a*32,.069)
+   x+=.28*tap(1.73,89,.18)
+  elif k==74:
+   gate=.63+.25*np.sin(math.tau*t/5)**2+.10*np.sin(math.tau*t/2.5+.9*a)
+   ph=math.tau*np.cumsum(44+a*3+.85*np.sin(math.tau*t/10))/SR
+   x=gate*(.46*bp(37,228)+.22*np.sin(ph)+.18*np.sin(2.0*ph+.4)+.095*bp(490,1200))
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:
