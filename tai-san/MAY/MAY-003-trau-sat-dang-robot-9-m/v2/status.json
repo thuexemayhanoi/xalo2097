@@ -1,9 +1,9 @@
 {
   "ma": "MAY-003",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 101326,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 106164,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     5.99,
@@ -86,46 +86,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 3,
   "giay_render": {
-    "preview.png": 21.66,
-    "goc-02.png": 14.17,
-    "goc-03.png": 17.38,
-    "goc-04.png": 14.71,
-    "can-canh.png": 28.72,
-    "turn.mp4": 390.5
+    "preview.png": 21.3,
+    "goc-02.png": 14.48,
+    "goc-03.png": 14.66,
+    "goc-04.png": 16.5,
+    "can-canh.png": 39.04,
+    "turn.mp4": 326.7
   },
-  "ram_dinh_mib": 1030.4,
+  "ram_dinh_mib": 1035.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-003",
-  "ghi_chu": "Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001.",
-  "loi_con_lai": [
-    "Bàn chân (de_chan, mui_chan, gai_chan) lún dưới sàn tới 23 cm: khung 14 đến 25 (clip hình 39 đến 72) và 43 đến 54 (clip hình 126 đến 159). Xuất hiện khi hạ xe 18 cm. Sửa: chỉ hạ cụm xe khi chân đã co hết (khoảng khung 26), hoặc đặt khóa độ cao để đáy chân luôn ở z = 0 trong đoạn này; lượt về làm ngược lại.",
-    "Khung sau (box.063, các xà box.064 đến 079, trục cyl.003) cắt qua đùi, chậu, vai, tay trên ở khung 14 đến 24 và 48 đến 56, sâu tới khoảng 0,5 m. AGENTS mục 9 yêu cầu không xuyên. Sửa: lùi khớp khung_sau ra sau trước khi gập, hoặc co tay chân sớm hơn.",
-    "Dạng robot: gan_lung hở lưng 11,6 cm quanh (0; 1,76; 6,04); đinh tán riv.126 đến 146 hở khoảng 2,6 cm.",
-    "Mặt hai đèn pha (chao_den) lệch lên 2,8 cm so với tâm kính và nhô qua kính, nhìn xiên thấy mảnh nhọn như đèn vỡ. Lưới lấy từ MAY-001 nên cả nhóm cùng bị; các lần chấm trước bỏ sót.",
-    "Hồ sơ ghi 101.326 tam giác, đo 92.648. Còn tệp thừa MAY-003.blend1."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 18,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 7
-  },
-  "bang_chung_qa": [
-    "Mở được, 92.648 tam giác, cao 8,98 m, đáy z = 0 ở dạng robot. Có nguồn và giấy phép. Có một gốc cha chung.",
-    "Dời xe 1 m (toàn cảnh cùng dời): lệch 0,001 đến 0,006% điểm ảnh ở cả dạng robot và dạng xe. Vân bám theo thân. Bản cũ MAY-004 lệch 7,48% cùng phép thử nên phép thử bắt được lỗi.",
-    "Đã hết: xe treo 18 cm. Khung 35: 456 trên 456 vật chung trùng vị trí MAY-001, lệch dưới 1 cm, bánh chạm sàn.",
-    "Đã hết: cabin bay rời thân. Hai tay đòn mới giữ cabin ở khung 14, 18, 22; clip thấy đúng.",
-    "Đã hết: mốc thời gian sai. DANG_ROBOT = 1, DANG_XE = 30, VE_ROBOT = 40 khớp diễn hoạt.",
-    "Lỗi mới: đo đáy bàn chân ở từng khung 10 đến 57. Lún dưới sàn ở khung 14 đến 25 và 43 đến 54, sâu nhất 23 cm. Bản trước, đo 13 khung, lún tối đa 5 cm.",
-    "Ảnh thử khung 19: bàn chân bị sàn cắt mất, chỉ còn tấm mũi chân nằm rời trên sàn. Clip hình 51 đến 54 cũng thấy.",
-    "Clip 10,5 giây đúng diễn hoạt trong tệp, đủ robot, xe, robot.",
-    "Ảnh 160 px và đen trắng: vẫn nhận ra robot và cabin, tách khỏi nền. Đạt cả 5 câu mục 2.3.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "39",
-  "cap_nhat": "2026-12-23"
+  "ghi_chu": "Biến hình là diễn hoạt điện ảnh hư cấu: phần tay chân thu nhỏ còn khoảng 0,27 lần, nằm trong khoang gầm khi ở dạng xe; mọi khối của xe về đúng vị trí của MAY-001."
 }

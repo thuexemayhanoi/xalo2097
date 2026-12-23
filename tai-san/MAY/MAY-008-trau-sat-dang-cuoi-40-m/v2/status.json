@@ -75,5 +75,8 @@
   },
   "ram_dinh_mib": 1104.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-008",
-  "ghi_chu": "Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng."
+  "ghi_chu": "Dáng và tỉ lệ giữ nguyên V1; thang, lan can, cửa 2 m và đèn báo cho thấy cỡ 40 m. Chuyển động chậm để thấy trọng lượng.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

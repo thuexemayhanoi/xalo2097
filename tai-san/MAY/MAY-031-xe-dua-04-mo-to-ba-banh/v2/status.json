@@ -61,5 +61,8 @@
   },
   "ram_dinh_mib": 967.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-031",
-  "ghi_chu": "Xe đua 04 vô chủ: ba bánh đuôi dài, yên trống võng dấu người ngồi, mũ bảo hiểm bỏ lại treo ở quai đuôi. Khớp: ba bánh lăn, cụm lái quay quanh cổ nghiêng. Máy chỉ là vỏ hình phim. Bản V1 đã dựng lại trước khi nâng V2."
+  "ghi_chu": "Xe đua 04 vô chủ: ba bánh đuôi dài, yên trống võng dấu người ngồi, mũ bảo hiểm bỏ lại treo ở quai đuôi. Khớp: ba bánh lăn, cụm lái quay quanh cổ nghiêng. Máy chỉ là vỏ hình phim. Bản V1 đã dựng lại trước khi nâng V2.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

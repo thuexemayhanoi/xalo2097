@@ -57,5 +57,8 @@
   },
   "ram_dinh_mib": 901.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-032",
-  "ghi_chu": "Xe đua 05, đối thủ chính: điện, kín gió, không ghế lái, không cửa. Khớp: bốn bánh lăn, hai bánh trước lái, bản cánh sau dựng lên hãm gió. Bản V1 đã dựng lại trước khi nâng V2."
+  "ghi_chu": "Xe đua 05, đối thủ chính: điện, kín gió, không ghế lái, không cửa. Khớp: bốn bánh lăn, hai bánh trước lái, bản cánh sau dựng lên hãm gió. Bản V1 đã dựng lại trước khi nâng V2.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

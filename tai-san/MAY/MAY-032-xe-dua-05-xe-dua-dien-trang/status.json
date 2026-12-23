@@ -9,5 +9,16 @@
   "loi_con_lai": [
     "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-23",
+  "metrics": {
+    "giay": 19.77,
+    "ram_dinh_mib": 300.7,
+    "blender": "4.3.2",
+    "nguon": "Mô hình ngoài nguyên bản, tách bánh, thân và đạo cụ; chỉ dùng để dàn cảnh.",
+    "kich_thuoc_m": [
+      2.69,
+      4.72,
+      1.23
+    ]
+  }
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-069",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 16926,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -40,7 +40,13 @@
   "ram_dinh_mib": 792.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: ngọn lửa chỉ đúng khi pháo đứng trên sàn ở z = 0. Cầm tay, đặt lên bàn hoặc nâng quá vài cm là lửa nhạt đi và lộ đầu sáng loi_sang tròn trắng. Đây là pháo cầm tay nên cảnh phim nào cũng gặp. Sửa ở hàm lua_ của d069 (cong-cu/v2/dc/lo_061.py): thay Geometry Position bằng tọa độ của vật (Texture Coordinate, cổng Object) hoặc chiều dọc của lưỡi lửa, chỉnh lại hai mốc. Thử lại: nâng 1 m và nghiêng 45 độ, lửa phải giữ nguyên.",
+    "Đầu sáng loi_sang là khối tròn trắng cháy, nên hạ sáng hoặc làm gồ ghề để không thành bóng đèn khi lửa mỏng.",
+    "Chữ O vẫn là đa giác 8 cạnh, thấy ở can-canh.",
+    "Vài hạt tro ở bản cũ (the_dau_tin_hieu.001) vẫn lơ lửng khoảng 2 mm; chỉ thấy khi quay sát.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -96,5 +102,29 @@
       ]
     ]
   },
-  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong"
+  "ghi_chu": "Chỉ là vỏ đạo cụ phát sáng, không có cơ cấu thật bên trong",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 16.926 tam giác, khớp hồ sơ; 0,377×0,103×0,388 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ ngọn lửa là khối hồng đặc: trong ảnh giao đã hết. Nay có lõi sáng trắng, thân cam trong dần, ngọn đỏ, 16 tia lửa. Ảnh thử cảnh tối ra đúng lửa pháo sáng.",
+    "Lỗi mới, đo trong vật liệu: ngon_lua và loi_lua lấy màu và độ trong theo độ cao z của thế giới (Geometry, cổng Position), mốc 0,292 đến 0,372 m và 0,290 đến 0,345 m, có chặn hai đầu.",
+    "Thử nâng cả cảnh lên 1 m, giữ nguyên góc máy và đèn, dựng 2 ảnh nhỏ. Cảnh sáng: thân lửa nhạt còn lớp đỏ mờ, lộ một quả cầu trắng như bóng đèn. Cảnh tối: lửa đỏ mỏng hơn, vẫn đọc ra lửa.",
+    "Chữ SOS 09 / TÍN HIỆU CỨU HỘ đọc được, không ngược. Hồ sơ đã ghi giới hạn xuất GLB.",
+    "Thu còn 160 px và đổi đen trắng: ra ống pháo có lửa, tách khỏi nền.",
+    "Là vỏ đạo cụ, không trừ điểm vì thiếu cơ cấu.",
+    "Đã dựng 3 ảnh thử nhỏ, vượt mức 1 ảnh, vì lỗi độ cao quyết định đạt hay không.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "41"
 }

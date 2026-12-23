@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-074",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 19468,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,11 +37,41 @@
   "ram_dinh_mib": 755.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: mép đai răng cưa vì tao dây đâm qua, rõ ở can-canh. Đai phải cuộn mới x -0,336 đến -0,254 và cuộn cũ x 0,756 đến 0,838; y -0,014 đến 0,034; z 0,001 đến 0,054. Sửa: tính đường bao riêng cho từng hàng của đai theo mặt cắt dây ở đúng y đó, tăng số hàng ngang, rồi ép đai nằm ngoài dây 1 đến 2 mm. Đuôi đai thò ngang cứng như tấm nhựa, nên cho rủ ôm theo bó.",
+    "LỖI CHÍNH: ống chỉ quấn ở đầu dây phía trước rỗng như cái cốc sâu khoảng 2,8 cm, chùm xơ mọc từ một điểm lơ lửng giữa miệng ống. Cuộn mới (-0,32; -0,11; 0,016), cuộn cũ (0,81; -0,11; 0,016). Thấy ở preview và can-canh. Sửa: kéo ba tao dây chạy hết ống và ló ra 1 đến 2 cm, xơ mọc từ đầu tao.",
+    "Tao dây gập góc tại đai: (-0,263; 0,01; 0,017), (-0,816; 0,01; 0,013), (0,829; 0,01; 0,017), (0,276; 0,01; 0,013). Trải chỗ ép ra dài hơn (hệ số .62 trong hàm duong của d074) và thêm điểm chia quanh đai.",
+    "Tao dây vẫn trơn như bột nặn hoặc sợi mây, không thấy thớ. Lỗi này đã ghi ở lô 34 và 36. Thêm vân sợi chạy chéo theo tao bằng bump, không tốn tam giác.",
+    "Hai cuộn gần như cùng một dáng, chỉ khác màu và xơ.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 19.468 tam giác, khớp hồ sơ; 1,680×0,418×0,060 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đai phình rỗng: đỡ nhiều, chưa hết. Mặt đai cách dây trung bình khoảng 4 mm, chỗ xa nhất 11 đến 12 mm (trước 24 đến 25 mm).",
+    "Lỗi cũ đầu dây cụt lộ trong đai: đã hết. Hai đầu dây nay ra khỏi đai và có chỉ quấn.",
+    "Đo góc gãy từng tao: lớn nhất 46 đến 52 độ, ngay chỗ buộc đai (lô 36 là 24 đến 26 độ). Mỗi tao chia đoạn dài 32 đến 61 mm nên thấy khúc thẳng.",
+    "Dây đâm qua đai: 6 đến 8 cặp mặt cắt nhau ở mỗi đai.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, gần đai phải cuộn mới: thấy mép đai răng cưa, khe hở nhìn xuyên qua và ống chỉ rỗng.",
+    "Thu còn 160 px và đổi đen trắng: ra cuộn dây, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 3,
+  "lo_v2": "41"
 }

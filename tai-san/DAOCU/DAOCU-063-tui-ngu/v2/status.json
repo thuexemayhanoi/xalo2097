@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-063",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 19530,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -41,11 +41,40 @@
   "ram_dinh_mib": 769.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: ô hở ở mũi chân hai túi. Túi mới x -0,543 đến -0,457, z 0,036 đến 0,061; túi cũ x 0,457 đến 0,543, z 0,036 đến 0,051; đều ở y -0,648. Lớp chăn trên bắt đầu bằng một hàng cong hở, phía dưới không có gì bịt (hàm Ut của d063). Sửa: bịt mặt cho hàng đầu, hoặc kéo hàng đầu xuống sát nệm, thấp hơn đỉnh viền vien_khau_quanh.",
+    "LỖI CHÍNH: dải cam đứt đoạn dọc mép trái khi máy quay thấp, là góc hay dùng khi túi nằm dưới đất. Túi mới x -0,748 đến -0,52, túi cũ x 0,25 đến 0,48; y -0,64 đến 0,35; z 0,02 đến 0,06. Sửa: đổi mặt lót ở mép trái sang vải ngoài, hoặc nâng viền vien_khau_quanh khoảng 10 mm và đẩy sát vào thân.",
+    "Vải ngoài bóng mịn như da hoặc cao su, ít nếp nhăn nhỏ.",
+    "Đầu phải viền mũ (x -0,24; y 0,37) còn cắt cụt, lộ mặt phẳng ở preview và can-canh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+    "Mở .blend: 19.530 tam giác, khớp hồ sơ; 1,534×1,437 m, dày thật 0,176 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Lỗi cũ đã hết: sọc tối kiểu ván gỗ trên lót cam; gối quá nhỏ (nay 0,268×0,150 m); sọc chần xuyên gối. Hồ sơ đã ghi giới hạn xuất GLB.",
+    "Lỗi cũ khe ở mũi chân: đỡ nhiều, chưa hết. Viền phồng che phần dưới, còn một ô hở hình vòm ở cả hai túi, viền nâu cam, có vạch đen bên trong. Phóng to preview là thấy.",
+    "Lỗi cũ dải cam mép trái: ở góc máy cao của preview gần như hết. Bắn tia từ bên trái, máy cao 10 đến 40 độ: túi mới còn lộ cam trên 81% đến 52% chiều dài mép, rộng nhất 15 mm; túi cũ 77% đến 19%, rộng nhất 9 mm.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, máy thấp từ phía chân: thấy rõ cả ô hở lẫn dải cam.",
+    "Thu còn 160 px và đổi đen trắng: ra túi ngủ, tách khỏi nền.",
+    "Đường khoa_keo của V1 còn nằm ở z 0,307 đến 0,335 nhưng không có bề dày nên không hiện khi render. Kích thước giữ theo V1, không trừ điểm.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-23",
+  "lan_kiem": 4,
+  "lo_v2": "41"
 }

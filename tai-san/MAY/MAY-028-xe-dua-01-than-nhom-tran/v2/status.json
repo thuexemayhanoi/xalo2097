@@ -66,5 +66,8 @@
   },
   "ram_dinh_mib": 990.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-028",
-  "ghi_chu": "Xe đua 01 vô chủ: thân nhôm trần tán đinh, ghế trống, hộp tự lái giữ vô lăng, một mắt cảm biến ở mũi, bốn bánh hở. Khớp: bốn bánh lăn, hai bánh trước lái cùng vô lăng. Máy chữ V chỉ là vỏ hình phim."
+  "ghi_chu": "Xe đua 01 vô chủ: thân nhôm trần tán đinh, ghế trống, hộp tự lái giữ vô lăng, một mắt cảm biến ở mũi, bốn bánh hở. Khớp: bốn bánh lăn, hai bánh trước lái cùng vô lăng. Máy chữ V chỉ là vỏ hình phim.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

@@ -85,5 +85,8 @@
   },
   "ram_dinh_mib": 1006.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-030",
-  "ghi_chu": "Xe đua 03 vô chủ: bọ cát khung ống, thùng tôn vàng cháy, ghế trống. Khớp: bốn bánh lăn, hai bánh trước lái, bốn góc treo nhún độc lập kéo theo càng và phuộc."
+  "ghi_chu": "Xe đua 03 vô chủ: bọ cát khung ống, thùng tôn vàng cháy, ghế trống. Khớp: bốn bánh lăn, hai bánh trước lái, bốn góc treo nhún độc lập kéo theo càng và phuộc.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

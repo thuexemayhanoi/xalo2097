@@ -1,0 +1,103 @@
+[
+ {
+  "ma": "DAOCU-063",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 19.530 tam giác, khớp hồ sơ; 1,534×1,437 m, dày thật 0,176 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ đã hết: sọc tối kiểu ván gỗ trên lót cam; gối quá nhỏ (nay 0,268×0,150 m); sọc chần xuyên gối. Hồ sơ đã ghi giới hạn xuất GLB.",
+   "Lỗi cũ khe ở mũi chân: đỡ nhiều, chưa hết. Viền phồng che phần dưới, còn một ô hở hình vòm ở cả hai túi, viền nâu cam, có vạch đen bên trong. Phóng to preview là thấy.",
+   "Lỗi cũ dải cam mép trái: ở góc máy cao của preview gần như hết. Bắn tia từ bên trái, máy cao 10 đến 40 độ: túi mới còn lộ cam trên 81% đến 52% chiều dài mép, rộng nhất 15 mm; túi cũ 77% đến 19%, rộng nhất 9 mm.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, máy thấp từ phía chân: thấy rõ cả ô hở lẫn dải cam.",
+   "Thu còn 160 px và đổi đen trắng: ra túi ngủ, tách khỏi nền.",
+   "Đường khoa_keo của V1 còn nằm ở z 0,307 đến 0,335 nhưng không có bề dày nên không hiện khi render. Kích thước giữ theo V1, không trừ điểm.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ô hở ở mũi chân hai túi. Túi mới x -0,543 đến -0,457, z 0,036 đến 0,061; túi cũ x 0,457 đến 0,543, z 0,036 đến 0,051; đều ở y -0,648. Lớp chăn trên bắt đầu bằng một hàng cong hở, phía dưới không có gì bịt (hàm Ut của d063). Sửa: bịt mặt cho hàng đầu, hoặc kéo hàng đầu xuống sát nệm, thấp hơn đỉnh viền vien_khau_quanh.",
+   "LỖI CHÍNH: dải cam đứt đoạn dọc mép trái khi máy quay thấp, là góc hay dùng khi túi nằm dưới đất. Túi mới x -0,748 đến -0,52, túi cũ x 0,25 đến 0,48; y -0,64 đến 0,35; z 0,02 đến 0,06. Sửa: đổi mặt lót ở mép trái sang vải ngoài, hoặc nâng viền vien_khau_quanh khoảng 10 mm và đẩy sát vào thân.",
+   "Vải ngoài bóng mịn như da hoặc cao su, ít nếp nhăn nhỏ.",
+   "Đầu phải viền mũ (x -0,24; y 0,37) còn cắt cụt, lộ mặt phẳng ở preview và can-canh.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Nhìn từ trên xuống là túi ngủ rõ và đẹp, gối và mũ đã đúng. Máy hạ thấp thì ô hở ở mũi chân và dải cam bên trái lộ ra, sửa hai chỗ này là đủ sức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-069",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 16.926 tam giác, khớp hồ sơ; 0,377×0,103×0,388 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ ngọn lửa là khối hồng đặc: trong ảnh giao đã hết. Nay có lõi sáng trắng, thân cam trong dần, ngọn đỏ, 16 tia lửa. Ảnh thử cảnh tối ra đúng lửa pháo sáng.",
+   "Lỗi mới, đo trong vật liệu: ngon_lua và loi_lua lấy màu và độ trong theo độ cao z của thế giới (Geometry, cổng Position), mốc 0,292 đến 0,372 m và 0,290 đến 0,345 m, có chặn hai đầu.",
+   "Thử nâng cả cảnh lên 1 m, giữ nguyên góc máy và đèn, dựng 2 ảnh nhỏ. Cảnh sáng: thân lửa nhạt còn lớp đỏ mờ, lộ một quả cầu trắng như bóng đèn. Cảnh tối: lửa đỏ mỏng hơn, vẫn đọc ra lửa.",
+   "Chữ SOS 09 / TÍN HIỆU CỨU HỘ đọc được, không ngược. Hồ sơ đã ghi giới hạn xuất GLB.",
+   "Thu còn 160 px và đổi đen trắng: ra ống pháo có lửa, tách khỏi nền.",
+   "Là vỏ đạo cụ, không trừ điểm vì thiếu cơ cấu.",
+   "Đã dựng 3 ảnh thử nhỏ, vượt mức 1 ảnh, vì lỗi độ cao quyết định đạt hay không.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ngọn lửa chỉ đúng khi pháo đứng trên sàn ở z = 0. Cầm tay, đặt lên bàn hoặc nâng quá vài cm là lửa nhạt đi và lộ đầu sáng loi_sang tròn trắng. Đây là pháo cầm tay nên cảnh phim nào cũng gặp. Sửa ở hàm lua_ của d069 (cong-cu/v2/dc/lo_061.py): thay Geometry Position bằng tọa độ của vật (Texture Coordinate, cổng Object) hoặc chiều dọc của lưỡi lửa, chỉnh lại hai mốc. Thử lại: nâng 1 m và nghiêng 45 độ, lửa phải giữ nguyên.",
+   "Đầu sáng loi_sang là khối tròn trắng cháy, nên hạ sáng hoặc làm gồ ghề để không thành bóng đèn khi lửa mỏng.",
+   "Chữ O vẫn là đa giác 8 cạnh, thấy ở can-canh.",
+   "Vài hạt tro ở bản cũ (the_dau_tin_hieu.001) vẫn lơ lửng khoảng 2 mm; chỉ thấy khi quay sát.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Ngọn lửa trong ảnh giao đã đẹp, lỗi cũ coi như xong. Nhưng nhấc pháo khỏi sàn là lửa hỏng, nên chưa dùng được cho cảnh cầm tay; sửa xong lỗi này là đủ sức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-074",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 19.468 tam giác, khớp hồ sơ; 1,680×0,418×0,060 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ đai phình rỗng: đỡ nhiều, chưa hết. Mặt đai cách dây trung bình khoảng 4 mm, chỗ xa nhất 11 đến 12 mm (trước 24 đến 25 mm).",
+   "Lỗi cũ đầu dây cụt lộ trong đai: đã hết. Hai đầu dây nay ra khỏi đai và có chỉ quấn.",
+   "Đo góc gãy từng tao: lớn nhất 46 đến 52 độ, ngay chỗ buộc đai (lô 36 là 24 đến 26 độ). Mỗi tao chia đoạn dài 32 đến 61 mm nên thấy khúc thẳng.",
+   "Dây đâm qua đai: 6 đến 8 cặp mặt cắt nhau ở mỗi đai.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, gần đai phải cuộn mới: thấy mép đai răng cưa, khe hở nhìn xuyên qua và ống chỉ rỗng.",
+   "Thu còn 160 px và đổi đen trắng: ra cuộn dây, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: mép đai răng cưa vì tao dây đâm qua, rõ ở can-canh. Đai phải cuộn mới x -0,336 đến -0,254 và cuộn cũ x 0,756 đến 0,838; y -0,014 đến 0,034; z 0,001 đến 0,054. Sửa: tính đường bao riêng cho từng hàng của đai theo mặt cắt dây ở đúng y đó, tăng số hàng ngang, rồi ép đai nằm ngoài dây 1 đến 2 mm. Đuôi đai thò ngang cứng như tấm nhựa, nên cho rủ ôm theo bó.",
+   "LỖI CHÍNH: ống chỉ quấn ở đầu dây phía trước rỗng như cái cốc sâu khoảng 2,8 cm, chùm xơ mọc từ một điểm lơ lửng giữa miệng ống. Cuộn mới (-0,32; -0,11; 0,016), cuộn cũ (0,81; -0,11; 0,016). Thấy ở preview và can-canh. Sửa: kéo ba tao dây chạy hết ống và ló ra 1 đến 2 cm, xơ mọc từ đầu tao.",
+   "Tao dây gập góc tại đai: (-0,263; 0,01; 0,017), (-0,816; 0,01; 0,013), (0,829; 0,01; 0,017), (0,276; 0,01; 0,013). Trải chỗ ép ra dài hơn (hệ số .62 trong hàm duong của d074) và thêm điểm chia quanh đai.",
+   "Tao dây vẫn trơn như bột nặn hoặc sợi mây, không thấy thớ. Lỗi này đã ghi ở lô 34 và 36. Thêm vân sợi chạy chéo theo tao bằng bump, không tốn tam giác.",
+   "Hai cuộn gần như cùng một dáng, chỉ khác màu và xơ.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Từ xa ra cuộn dây rõ, đai và đầu dây đã tiến bộ. Ở ảnh cận vẫn thấy đai răng cưa, ống chỉ rỗng và dây trơn không thớ, chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

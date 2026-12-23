@@ -1,0 +1,80 @@
+{
+  "ma": "MAY-048",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 85744,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.082,
+    5.392,
+    2.865
+  ],
+  "kich_thuoc_v2_m": [
+    2.019,
+    5.547,
+    2.874
+  ],
+  "object_v1_giu_ten": 28,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 18,
+  "khop": [
+    "MAY-048_khop_ban_nang",
+    "MAY-048_khop_cang_T",
+    "MAY-048_khop_cang_T_1",
+    "MAY-048_khop_cang_T_2",
+    "MAY-048_khop_cang_P",
+    "MAY-048_khop_cang_P_1",
+    "MAY-048_khop_cang_P_2",
+    "MAY-048_khop_mat_cua_T",
+    "MAY-048_khop_mat_cua_P",
+    "MAY-048_khop_den_noc",
+    "MAY-048_khop_banh_1",
+    "MAY-048_khop_lai_T",
+    "MAY-048_khop_banh_2",
+    "MAY-048_khop_banh_3",
+    "MAY-048_khop_lai_P",
+    "MAY-048_khop_banh_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-048.blend"
+  ],
+  "vat_lieu": [
+    "MAY-048_VL-001",
+    "MAY-048_VL-002",
+    "MAY-048_VL-007",
+    "MAY-048_VL-009",
+    "MAY-048_VL-010",
+    "MAY-048_VL-017",
+    "MAY-048_da_cu",
+    "MAY-048_day_dai",
+    "MAY-048_gam_xe",
+    "MAY-048_nen_so",
+    "MAY-048_ong_xa_chay",
+    "MAY-048_sat_gi",
+    "MAY-048_so_son_tay",
+    "MAY-048_son_dam",
+    "MAY-048_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 48,
+  "giay_render": {
+    "preview.png": 36.22,
+    "goc-02.png": 29.88,
+    "goc-03.png": 45.27,
+    "goc-04.png": 25.96,
+    "can-canh.png": 29.07,
+    "turn.mp4": 122.5
+  },
+  "ram_dinh_mib": 984.4,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-048",
+  "ghi_chu": "Xe nâng Cua Vàng. Khớp: bàn nâng, hai càng khép mở kèm xi lanh, hai mắt đèn, đèn nóc, bốn bánh, lái cầu sau."
+}

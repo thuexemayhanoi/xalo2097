@@ -45,7 +45,9 @@
   "bang_chung_qa": [
     "bao-cao/v2-phim-01/QA-MAY-001.md: bốn ảnh, tệp Blender, 15.858 tam giác, turn.mp4 48/48 khung giải mã"
   ],
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ],
   "nguoi_kiem": "QA độc lập trước lam-v2, xem bao-cao/v2-phim-01/QA-MAY-001.md",
   "ngay_kiem": "2026-12-23",
   "lan_kiem": 1,

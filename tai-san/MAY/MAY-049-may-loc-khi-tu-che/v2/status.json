@@ -1,0 +1,69 @@
+{
+  "ma": "MAY-049",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 97324,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.233,
+    1.38,
+    1.669
+  ],
+  "kich_thuoc_v2_m": [
+    2.334,
+    1.346,
+    2.483
+  ],
+  "object_v1_giu_ten": 77,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 10,
+  "khop": [
+    "MAY-049_khop_quat_ket",
+    "MAY-049_khop_quat_hut"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-049.blend"
+  ],
+  "vat_lieu": [
+    "MAY-049_VL-001",
+    "MAY-049_VL-002",
+    "MAY-049_VL-007",
+    "MAY-049_VL-009",
+    "MAY-049_VL-017",
+    "MAY-049_VL-019",
+    "MAY-049_VL-034",
+    "MAY-049_VL-034.001",
+    "MAY-049_day_dai",
+    "MAY-049_gam_xe",
+    "MAY-049_ket_do",
+    "MAY-049_ket_kem",
+    "MAY-049_nen_so",
+    "MAY-049_sat_gi",
+    "MAY-049_so_son_tay",
+    "MAY-049_son_dam",
+    "MAY-049_son_vo",
+    "MAY-049_vai_loc"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 49,
+  "giay_render": {
+    "preview.png": 29.77,
+    "goc-02.png": 22.77,
+    "goc-03.png": 21.93,
+    "goc-04.png": 15.46,
+    "can-canh.png": 99.96,
+    "turn.mp4": 159.0
+  },
+  "ram_dinh_mib": 1010.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-049",
+  "ghi_chu": "Máy lọc khí ghép từ 12 két nước cũ. Khớp: quạt két trước, quạt hút sau."
+}

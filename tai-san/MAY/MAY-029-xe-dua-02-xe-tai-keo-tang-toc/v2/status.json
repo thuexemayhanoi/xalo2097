@@ -68,5 +68,8 @@
   },
   "ram_dinh_mib": 1003.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-029",
-  "ghi_chu": "Xe đua 02 vô chủ: đầu kéo mũi dài hạ nóc, máy nén lộ, bốn lốp trơn lớn, dù hãm và càng chống bốc đầu. Khớp: sáu bánh lăn, hai bánh trước lái. Máy chỉ là vỏ hình phim."
+  "ghi_chu": "Xe đua 02 vô chủ: đầu kéo mũi dài hạ nóc, máy nén lộ, bốn lốp trơn lớn, dù hãm và càng chống bốc đầu. Khớp: sáu bánh lăn, hai bánh trước lái. Máy chỉ là vỏ hình phim.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
