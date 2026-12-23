@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-020",
+  "nhan_vat": "Drovik hư cấu",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Hải Đăng",
+  "samples": [
+    {
+      "tep": "GIONG-020-01.wav",
+      "cau": "Tôi hiểu rồi.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4118,
+      "giay": 0.96927
+    },
+    {
+      "tep": "GIONG-020-02.wav",
+      "cau": "Để cửa mở thêm một lúc.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4119,
+      "giay": 1.57215
+    },
+    {
+      "tep": "GIONG-020-03.wav",
+      "cau": "Nói nhỏ thôi.",
+      "cam_xuc": "gap",
+      "tempo": 0.98,
+      "pitch_semitone": -0.74,
+      "seed": 4120,
+      "giay": 1.07567
+    },
+    {
+      "tep": "GIONG-020-04.wav",
+      "cau": "Nói cho tôi biết.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4121,
+      "giay": 1.11179
+    },
+    {
+      "tep": "GIONG-020-05.wav",
+      "cau": "Tôi sẽ đợi ở đây.",
+      "cam_xuc": "quyet",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4122,
+      "giay": 1.41863
+    },
+    {
+      "tep": "GIONG-020-06.wav",
+      "cau": "Những câu đó chưa đủ.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4123,
+      "giay": 1.23615
+    },
+    {
+      "tep": "GIONG-020-07.wav",
+      "cau": "Ta còn một lựa chọn.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9149999999999999,
+      "pitch_semitone": -0.97,
+      "seed": 4124,
+      "giay": 1.39008
+    },
+    {
+      "tep": "GIONG-020-08.wav",
+      "cau": "Không phải lúc quay về.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4125,
+      "giay": 1.36992
+    },
+    {
+      "tep": "GIONG-020-09.wav",
+      "cau": "Giữ nguyên ánh sáng.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4126,
+      "giay": 1.17783
+    },
+    {
+      "tep": "GIONG-020-10.wav",
+      "cau": "Giờ thì hãy im lặng.",
+      "cam_xuc": "ket",
+      "tempo": 0.94,
+      "pitch_semitone": -0.85,
+      "seed": 4127,
+      "giay": 1.15565
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-007",
+  "nhan_vat": "Thầy Lâm",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Thiền Tâm Đức",
+  "samples": [
+    {
+      "tep": "GIONG-007-01.wav",
+      "cau": "Tôi vẫn nhớ chiếc xe cũ.",
+      "cam_xuc": "thuong",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2805,
+      "giay": 2.30585
+    },
+    {
+      "tep": "GIONG-007-02.wav",
+      "cau": "Lấy giúp tôi cái hộp nhỏ.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2806,
+      "giay": 2.05308
+    },
+    {
+      "tep": "GIONG-007-03.wav",
+      "cau": "Chậm một chút thôi.",
+      "cam_xuc": "gap",
+      "tempo": 0.9,
+      "pitch_semitone": -0.53,
+      "seed": 2807,
+      "giay": 1.48558
+    },
+    {
+      "tep": "GIONG-007-04.wav",
+      "cau": "Hôm nay trời trở lạnh.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2808,
+      "giay": 1.86421
+    },
+    {
+      "tep": "GIONG-007-05.wav",
+      "cau": "Cho tôi xem tấm ảnh.",
+      "cam_xuc": "quyet",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2809,
+      "giay": 1.97377
+    },
+    {
+      "tep": "GIONG-007-06.wav",
+      "cau": "Tôi để kính trên bàn.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2810,
+      "giay": 1.89158
+    },
+    {
+      "tep": "GIONG-007-07.wav",
+      "cau": "Đừng để trà nguội.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.835,
+      "pitch_semitone": -0.76,
+      "seed": 2811,
+      "giay": 1.5201
+    },
+    {
+      "tep": "GIONG-007-08.wav",
+      "cau": "Đây là cái máy cũ.",
+      "cam_xuc": "thuong",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2812,
+      "giay": 2.05725
+    },
+    {
+      "tep": "GIONG-007-09.wav",
+      "cau": "Bây giờ thì rõ rồi.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2813,
+      "giay": 1.67217
+    },
+    {
+      "tep": "GIONG-007-10.wav",
+      "cau": "Tôi sẽ chờ ở trong nhà.",
+      "cam_xuc": "ket",
+      "tempo": 0.86,
+      "pitch_semitone": -0.64,
+      "seed": 2814,
+      "giay": 2.16296
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-018",
+  "nhan_vat": "Thị trưởng thị trấn",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Minh Đức",
+  "samples": [
+    {
+      "tep": "GIONG-018-01.wav",
+      "cau": "Mọi người chờ ở đây.",
+      "cam_xuc": "thuong",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3916,
+      "giay": 1.49348
+    },
+    {
+      "tep": "GIONG-018-02.wav",
+      "cau": "Căn nhà còn sáng đèn.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3917,
+      "giay": 1.82912
+    },
+    {
+      "tep": "GIONG-018-03.wav",
+      "cau": "Hôm nay đường dài quá.",
+      "cam_xuc": "gap",
+      "tempo": 0.9600000000000001,
+      "pitch_semitone": -0.27,
+      "seed": 3918,
+      "giay": 1.80531
+    },
+    {
+      "tep": "GIONG-018-04.wav",
+      "cau": "Ta nghỉ ở đây nhé.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3919,
+      "giay": 1.25442
+    },
+    {
+      "tep": "GIONG-018-05.wav",
+      "cau": "Tôi sẽ mở cửa.",
+      "cam_xuc": "quyet",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3920,
+      "giay": 1.32754
+    },
+    {
+      "tep": "GIONG-018-06.wav",
+      "cau": "Đừng quên chùm chìa khóa.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3921,
+      "giay": 1.89129
+    },
+    {
+      "tep": "GIONG-018-07.wav",
+      "cau": "Tôi nhận ra con đường này.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.895,
+      "pitch_semitone": -0.5,
+      "seed": 3922,
+      "giay": 1.6845
+    },
+    {
+      "tep": "GIONG-018-08.wav",
+      "cau": "Chúng ta vẫn còn thời gian.",
+      "cam_xuc": "thuong",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3923,
+      "giay": 2.19192
+    },
+    {
+      "tep": "GIONG-018-09.wav",
+      "cau": "Anh cứ đi trước.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3924,
+      "giay": 1.25033
+    },
+    {
+      "tep": "GIONG-018-10.wav",
+      "cau": "Tôi sẽ nghe thêm một lần.",
+      "cam_xuc": "ket",
+      "tempo": 0.92,
+      "pitch_semitone": -0.38,
+      "seed": 3925,
+      "giay": 1.7414
+    }
+  ]
+}

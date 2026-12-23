@@ -1,0 +1,99 @@
+{
+  "ma": "GIONG-008",
+  "nhan_vat": "Người gác đèo",
+  "engine": "VieNeu-TTS 3.8.7 v3 Turbo ONNX CPU",
+  "precision": "int8",
+  "preset": "Minh Đức",
+  "samples": [
+    {
+      "tep": "GIONG-008-01.wav",
+      "cau": "Gió thổi cả buổi rồi.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2906,
+      "giay": 1.63258
+    },
+    {
+      "tep": "GIONG-008-02.wav",
+      "cau": "Anh đứng gần đèn nhé.",
+      "cam_xuc": "y_nhi",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2907,
+      "giay": 1.40781
+    },
+    {
+      "tep": "GIONG-008-03.wav",
+      "cau": "Tôi sẽ mở cửa bên này.",
+      "cam_xuc": "gap",
+      "tempo": 0.98,
+      "pitch_semitone": -0.67,
+      "seed": 2908,
+      "giay": 1.54342
+    },
+    {
+      "tep": "GIONG-008-04.wav",
+      "cau": "Đêm nay trời lạnh.",
+      "cam_xuc": "giu_nhip",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2909,
+      "giay": 1.47319
+    },
+    {
+      "tep": "GIONG-008-05.wav",
+      "cau": "Ở đây không có ai khác.",
+      "cam_xuc": "quyet",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2910,
+      "giay": 1.77265
+    },
+    {
+      "tep": "GIONG-008-06.wav",
+      "cau": "Nhìn cái biển trước mặt.",
+      "cam_xuc": "quan_sat",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2911,
+      "giay": 1.7449
+    },
+    {
+      "tep": "GIONG-008-07.wav",
+      "cau": "Cửa kia chưa mở đâu.",
+      "cam_xuc": "ha_giong",
+      "tempo": 0.9149999999999999,
+      "pitch_semitone": -0.9,
+      "seed": 2912,
+      "giay": 1.5045
+    },
+    {
+      "tep": "GIONG-008-08.wav",
+      "cau": "Xin đứng sát mái hiên.",
+      "cam_xuc": "thuong",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2913,
+      "giay": 1.72356
+    },
+    {
+      "tep": "GIONG-008-09.wav",
+      "cau": "Đợi gió nhẹ rồi đi.",
+      "cam_xuc": "nhe_nhom",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2914,
+      "giay": 1.5589
+    },
+    {
+      "tep": "GIONG-008-10.wav",
+      "cau": "Tôi nhìn thấy ánh đèn.",
+      "cam_xuc": "ket",
+      "tempo": 0.94,
+      "pitch_semitone": -0.78,
+      "seed": 2915,
+      "giay": 1.45198
+    }
+  ]
+}
