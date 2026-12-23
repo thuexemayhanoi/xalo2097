@@ -9,7 +9,7 @@ src=root/'nguon-co-san/am-thanh/hsfx.py'
 spec=importlib.util.spec_from_file_location("hsfx",src);hs=importlib.util.module_from_spec(spec);spec.loader.exec_module(hs)
 SR=48000
 def asset(code,out):
- k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166);dur=20 if loop else (8 if k==2 else 2.5)
+ k=int(code[-3:]); loop=k in (3,4,56,57,58,66,68,71,82,90,94,113,122,155,208,212,5,13,14,18,101,105,123,125,156,157,164,191,10,11,17,74,91,95,96,124,145,150,166,21,25,27,40,41,76,83,84);dur=20 if loop else (8 if k==2 else 2.5)
  n=int(SR*dur);t=np.arange(n)/SR;count=2 if loop else 3
  out.mkdir(parents=True,exist_ok=True);stats=[]
  for a in range(count):
@@ -607,6 +607,45 @@ def asset(code,out):
    gate=np.exp(-.5*(u/(.38 if k==172 else .29))**2)*e([(0,0),(.38,.67),(.58,1),(2.02,.86),(2.5,0)])
    x=gate*(.47*np.sin(ph)+.24*np.sin(ph*(2.01 if k==172 else 2.83))+.31*bp(486,2100))
    if k==172:x+=.27*hs.impact_whoosh(dur,rng)
+  elif k==21:
+   x=.93*truck(18.4+a*1.15+.55*np.sin(math.tau*t/10))
+   x*=.81+.15*np.cos(math.tau*t/5)+.11*np.sin(math.tau*t/4)
+   x+=.34*bp(56,290)*(.54+.37*np.sin(math.tau*t/.50)**8)
+   for j in range(14):x+=.12*tap(.36+j*1.31,194+15*(j%3),.13)
+  elif k==25:
+   x=.61*bp(288,3690)*(.52+.33*np.cos(math.tau*t/2.5)**2)+.43*bp(37,230)
+   x*=.82+.14*np.cos(math.tau*t/5)+.13*np.cos(math.tau*t/10)
+   for j in range(32):x+=.15*tap(.14+j*.617,601+67*(j%5),.025)
+  elif k==27:
+   x=.73*hs.chains(dur,rng,density=11+a*1.4)+.35*bp(185,1900)
+   x*=.77+.18*np.cos(math.tau*t/5)
+   for j in range(31):x+=.15*tap(.18+j*.61,632+127*(j%4),.110)
+  elif k in (40,41):
+   f0=64+a*3 if k==40 else 289+a*21
+   f=f0*(1+.036*np.sin(math.tau*t/10)+.011*np.sin(math.tau*t/2.5));ph=math.tau*np.cumsum(f)/SR
+   x=.59*np.sin(ph)+.16*np.sin(2*ph)+.13*np.sin(4*ph)+(.094 if k==40 else .21)*bp(460,2800)
+   x*=.91+.14*np.cos(math.tau*t/4)-.071*np.cos(math.tau*t/10)
+   if k==41:x*=.91+.15*np.sin(math.tau*t*.40)**6
+  elif k==54:
+   x=(.24*bp(99,470)+.58*bp(410,5900))*e([(0,0),(.43,0),(.52,.89),(.69,.41),(.83,.62),(1.1,0),(2.5,0)])
+   for j,at in enumerate([.41,.57,.62,.76,.95,1.05]):
+    x+=(.59 if j==0 else .31)*tap(at+a*.05,305+111*(j%4),.086 if j<3 else .059)
+  elif k==76:
+   f=61+a*11+4.1*np.sin(math.tau*t/4);ph=math.tau*np.cumsum(f)/SR
+   x=(.46*np.sin(ph)+.34*np.sin(ph*2.8)+.22*bp(431,6950))*(.83+.19*np.sin(math.tau*t/4)+.12*np.sin(math.tau*t/.80)**2)
+   for j in range(40):x+=.039*tap(.16+j*.49,989+40*(j%7),.057)
+  elif k in (83,84):
+   w=hs.wind(dur,rng,intensity=.60 if k==83 else .83)
+   f=108+a*17+(35 if k==83 else 72)*np.sin(math.tau*t/10+.6*a)+6*np.sin(math.tau*t/2.5)
+   ph=math.tau*np.cumsum(f)/SR
+   if k==83:x=(.73*hs.filt(w,'bandpass',[60,2040])+.19*np.sin(ph)+.11*bp(2200,4900))*(.71+.27*np.cos(math.tau*t/5))
+   else:x=(.64*hs.filt(w,'bandpass',[52,4350])+.39*bp(2400,7800)+.07*np.sin(ph))*(.67+.18*np.cos(math.tau*t/4)+.14*np.sin(math.tau*t/10))
+  elif k==85:
+   x=np.zeros(n);wet=bp(750,4620);low=bp(83,520)
+   for j,v in enumerate((.28,.77,1.28,1.86)):
+    z=v+a*.017;u=np.maximum(0,t-z);cr=(t>=z)*np.exp(-u/(.091+.017*(j%3)))
+    x+=cr*(wet*(.60+.18*np.sin(u*310)**4)+.52*low)+.45*tap(z,93+j*13,.062)
+   x+=.38*hs.filt(hs.footsteps(dur,rng,surface='snow',pace=1.96+a*.13,intensity=.37),'lowpass',605)
   else:raise ValueError(code)
   x=np.asarray(x,dtype='float64');x-=x.mean()
   if loop:

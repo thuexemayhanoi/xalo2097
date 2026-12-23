@@ -1,0 +1,40 @@
+{
+  "ma": "SFX-084",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Âm thanh mô phỏng nguyên bản của dự án, sinh bởi cong-cu/khuon/am_gara.py; không chèn bản ghi bên ngoài. Tái dùng nguồn nội bộ nguon-co-san/am-thanh/hsfx.py / wind.",
+  "giay_phep": "Tài sản âm thanh tự tổng hợp và mã nguồn nội bộ thuộc dự án.",
+  "qa": "Đã mở ảnh phổ 640×360 và đối chiếu dấu hiệu của từng chi tiết âm với yêu cầu; giải mã mọi WAV, đo PCM 24 bit, 48 kHz, thời lượng, đỉnh, phổ và điểm nối khi có lặp. Gió tuyết dày và rít nhiều dải hơn gió núi. Chưa nghe trực tiếp trên thiết bị người duyệt.",
+  "loi_con_lai": [
+    "Duyệt nghe trong cảnh và hòa âm ở V2."
+  ],
+  "cap_nhat": "2026-12-23",
+  "tep": [
+    {
+      "tep": "SFX-084-01.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.258,
+      "chenh_moi_noi": 3.61e-05,
+      "trong_tam_pho_hz": 5060.86,
+      "chenh_bien_do_phan_vi_db": 6.15,
+      "sha256": "6bd38bf95edf06e319a6fe1e49c2084371d8cda3779961408b962f2c96a7478b",
+      "bytes": 2880102
+    },
+    {
+      "tep": "SFX-084-02.wav",
+      "thoi_luong_giay": 20.0,
+      "kenh": 1,
+      "dinh_dbfs": -3.16,
+      "rms_dbfs": -19.479,
+      "chenh_moi_noi": 2.96e-05,
+      "trong_tam_pho_hz": 5038.43,
+      "chenh_bien_do_phan_vi_db": 6.21,
+      "sha256": "9ec92e0abe2d07add238c24ad4bb9b752c8676807709038eb32f2d25b8f16803",
+      "bytes": 2880102
+    }
+  ],
+  "seed": 5205
+}
