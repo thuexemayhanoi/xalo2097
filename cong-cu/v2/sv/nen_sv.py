@@ -219,6 +219,7 @@ def xong(S_, fast, anh, clip, note=None, ten_xuong=None, nguon='', them=None):
         if bpy.data.objects.get(n) or n.endswith('_rig'): continue
         c = min(S_.con, key=lambda c: (not n.startswith(c.ten), min((Vector(vt) - (h + t) / 2).length for h, t, _ in c.B.values()))); b = min(c.B, key=lambda b: (Vector(vt) - (c.B[b][0] + c.B[b][1]) / 2).length); e = bpy.data.objects.new(n, None); S_.col.objects.link(e); e.empty_display_size = .05; e.hide_render = True; e.parent = c.rig; e.parent_type = 'BONE'; e.parent_bone = b; bpy.context.view_layer.update(); e.matrix_world = Matrix.Translation(vt)
     print('V2_SV_DO', S_.ma, tr, 'kt', kt, 'đáy', day, 'xương', {c.ten: len(c.B) for c in S_.con}, S_.do, flush=True)
+    if fast and day < -.5: print('DAY', [(o.name, round(float(diem_(o.data)[:, 2].min()), 2)) for c in S_.con for o in [c.o] + c.phu], flush=True)
     if fast == 'kiem': return
     def dat(A, f, p, n, ln):
         for c, a in A.items():

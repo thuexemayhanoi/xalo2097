@@ -498,3 +498,4 @@
 - V2 lô 98 (2026-12-24): Đạt MAY-019, MAY-020, KX-018, KX-021, KX-022, KX-023, KX-024; Lỗi không; Chờ QA không. Đạt ≥77: 295 · Lỗi: 2 · Chờ QA: 0 · Còn lại: 401 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 99 (2026-12-24): Đạt MAY-012, VL-035; Lỗi không; Chờ QA không. Đạt ≥77: 297 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 401 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 100 (2026-12-24): Đạt không; Lỗi SV-001; Chờ QA không. Đạt ≥77: 297 · Lỗi: 1 · Chờ QA: 0 · Còn lại: 400 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 101 (2026-12-24): Đạt SV-008; Lỗi KX-025; Chờ QA không. Đạt ≥77: 298 · Lỗi: 2 · Chờ QA: 0 · Còn lại: 398 · Tổng: 698. Kế tiếp: ?.
