@@ -193,3 +193,23 @@ _r132 = r132
 def r132(A, j):
     if j: return _r132(A, j)
     y = .7 * th(132, A, 0); [A.dat(y, t, sk(i, r, dd, q), a) for t, i, r, dd, q, a in ((.25, '136629', .5, 4., 0, .9), (.8, '164747', .75, 5., 1, .7), (1.8, '164764', .6, 5., 0, .6))]; return y
+# ---- lần sửa thứ ba: chọn theo tai máy đo trung bình cả vòng lặp; 130 bỏ 159197 (ghép nhiều tiếng không ghi nguồn)
+def ru_dien(A, p0=0., f0=520, bien=.32):   # tiếng rít mô-tơ điện lên xuống theo tốc độ, khép kín theo vòng
+    f = f0 * (1 + bien * np.sin(TAU * A.t / A.T + p0) + .08 * np.sin(TAU * 3 * A.t / A.T + 1.3)); y = np.zeros(A.n)
+    for h, a in ((1, .5), (2.02, 1.), (3.03, .55), (4.98, .35), (7.1, .18)): q = f * h; q = q * np.round(q.mean() * A.T) / (q.mean() * A.T); y += a * np.sin(TAU * np.cumsum(q) / FS + h) * (.75 + .25 * A.cham(1.2, .35, 1.))
+    return nho(y * (f / f0) ** 2, -20.)
+def r013(A, j): i, g, p = (('133751', .2, 2.), ('258002', .6, 4.))[j]; return nen(A, i, 1., 110, None, deu=.9) * (1 + .32 * np.sin(TAU * A.t / A.T + p)) ** 1.5 + g * ru_dien(A, p)
+def r038(A, j):
+    r, d = ((.9, 1.7), (1.05, 1.5), (.82, 1.9))[j]; y = .12 * th(38, A, j); x = chan(nguyen('340648', r, 0, None, 110, None, .1, .1), 2.); n = int((d + .08) * FS); x = x[:n] if len(x) >= n else vong(type(A)(d + .08, False, j), x); A.dat(y, .1, mep(x * np.linspace(.6, 1, len(x)), .12, .05), 2.5)
+    A.dat(y, d + .1, sk('340632', 1.15 + .1 * j, .6), .75); A.dat(y, d + .16, mep(nho(dai_loc(A.g.standard_normal(int(.4 * FS)), 1500, 9000) * np.exp(-np.arange(int(.4 * FS)) / FS / .1)), .01, .1), .22); return y
+def r067(A, j):   # cần kích đạp xuống từng nhát rồi xả hơi ngắn, chung một nhịp
+    y = np.zeros(A.n); r, b, n, a = ((.95, .7, 4, .2), (.88, .82, 3, .12), (1.08, .62, 4, .12))[j]
+    for k in range(n): A.dat(y, .05 + b * k, mep(sk('126043', r * (1 + .03 * k), .45, k % 2, 120, ra=.06), .02, .06), 1.); A.dat(y, .05 + b * k + .4, mep(sk('388565', 1.2 * (1 + .03 * k), .2, k % 2, 800, ra=.06), .02, .06), a)
+    return y
+def r086(A, j):
+    y = np.zeros(A.n); K = (((.05, 1., 1.), (1.9, .8, .25)), ((.3, .9, 1.), (2.2, 1.1, .22)), ((.05, 1.1, 1.), (1.3, .85, .3)))[j]
+    for q, (t, r, a) in enumerate(K): A.dat(y, t, sk('405634' if j == 0 and q else '135446', r, 1.6, 0, 90, None, ra=.3), a)
+    return dai_loc(y * A.bao((0, 1), (3., 1), (3.5, 0)), None, 3500)
+def r112(A, j): r, a = ((1., 7.), (.93, 5.85), (1.07, 7.6))[j]; y = np.zeros(A.n); A.dat(y, .02, nguyen('244591', r, a, a + 2.9 * r, 250, None, .04, .3), 1.); return chan(y, 3.6)
+def r130(A, j):
+    y = np.zeros(A.n); K = (((.03, '209996', .85, 1.), (.35, '376463', 1., .5)), ((.03, '209996', 1.1, 1.),), ((.03, '376463', .9, .8), (.12, '209996', .95, .8)))[j]; [A.dat(y, t, sk(i, r, 2.), a) for t, i, r, a in K]; return y

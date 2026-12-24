@@ -1,0 +1,69 @@
+{
+  "ma": "CANH-016",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 550545,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1134633,
+  "kich_thuoc_v2_m": [
+    1040.0,
+    1039.9,
+    129.97
+  ],
+  "object_v1_giu_ten": 265,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 28,
+  "dao_cu_kho": {
+    "MAY-056": 1,
+    "MAY-004": 1,
+    "MAY-023": 1,
+    "DAOCU-082": 8,
+    "DAOCU-012": 1,
+    "DAOCU-052": 1,
+    "DAOCU-020": 2,
+    "DAOCU-087": 2,
+    "DAOCU-086": 1,
+    "DAOCU-095": 1,
+    "DAOCU-040": 1,
+    "DAOCU-053": 2,
+    "DAOCU-059": 1,
+    "DAOCU-062": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.1,
+    0.75,
+    1.2
+  ],
+  "duong_may": "CANH-016_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-016.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 16,
+  "giay_render": {
+    "preview.png": 64.8,
+    "goc-02.png": 57.2,
+    "goc-03.png": 36.3,
+    "sang-1-ngay.png": 26.3,
+    "sang-2-hoang-hon.png": 27.1,
+    "sang-3-dem.png": 27.5
+  },
+  "ram_dinh_mib": 1821.7,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-016",
+  "ghi_chu": "60 nhà giữ đúng tâm V1 nhưng to lên thành cỡ người ở (rộng 2,75 đến 4,1 m; V1 chỉ rộng 2,4 m), cửa quay về lò. Lò giữa là MAY-056 đặt trên bệ gạch, ống khói cao 16 m",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
