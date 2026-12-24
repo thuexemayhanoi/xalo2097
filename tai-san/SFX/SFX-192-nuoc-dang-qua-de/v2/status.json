@@ -1,0 +1,128 @@
+{
+  "ma": "SFX-192",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 123816",
+      "ten": "ocean_waves.wav",
+      "nguoi_thu": "LyricMuse",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3606b1192d1a310c207578791057177efe8cd8b80a76ec1758e8e7b1b07c82d7"
+    },
+    {
+      "ma": "freesound 222468",
+      "ten": "Furious sea-waves hit coast's rocks",
+      "nguoi_thu": "theodoros_mix",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e435b18794522cd8ddc9ad183ef9118575b6dc63b5d5737af94dd63a13b68660"
+    },
+    {
+      "ma": "freesound 240333",
+      "ten": "Water Flowing Over Dam.wav",
+      "nguoi_thu": "kaldark",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6bcb763e24de81161bb463318e10f5c6e332e19a51928d5c01574b593dcd71e8"
+    },
+    {
+      "ma": "freesound 376799",
+      "ten": "Crashing Waves into Rocks 1",
+      "nguoi_thu": "amholma",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b03d43eec23dbe85676a5626f8b96698a9b47712872ab04a48e794a018b82688"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a surge of water splashing over a wall",
+  "tep": [
+    {
+      "tep": "SFX-192-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.286,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.7,
+      "san_dbfs": -36.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-192-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.431,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.16,
+      "san_dbfs": -57.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-192-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.289,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.2,
+      "san_dbfs": -40.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-192-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.376,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.65,
+      "san_dbfs": -55.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-192-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.29,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.39,
+      "san_dbfs": -34.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-192-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.42,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.35,
+      "san_dbfs": -57.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19201,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 3,29 s cả ba, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 1/2/5 (0,65/0,70/0,53).",
+    "Khác nhau giữa biến thể 2,3/3,8/3,6 dB; bản xa nhỏ hơn 8,0–8,5 dB.",
+    "123816 và 222468 đã được xem lại; 240333 và 376799 chưa. Cả bốn CC0 theo FSD50K."
+  ],
+  "loi_con_lai": [
+    "Lớp nước tràn vào ở khoảng 0,9 s hơi lộ mép ở dải cao; kéo dài đoạn vào thêm 0,3 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

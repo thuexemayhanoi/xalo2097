@@ -1,0 +1,13 @@
+{
+  "ma": "SFX-215",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: nhận ra vụ nổ lớn có khoảng lặng phía trước, 13,6 s, không vỡ tiếng, tệp mở được, có ảnh phổ và status.json, bốn bản thu CC0. Chưa có người nghe.",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

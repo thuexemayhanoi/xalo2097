@@ -1,0 +1,30 @@
+[
+ {
+  "ma": "SFX-112",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 6,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,44/3,14/3,01 s, 3 biến thể, khoảng cách bước 0,50–0,78 s và đã không đều. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Biến thể 01: từng bước là một khối 0,45 s, giữa các khối tụt từ −20 xuống −60 dB.",
+   "Biến thể 01: phần dưới 120 Hz nhảy từ −30 dB (bước 1–3) lên −15 dB (bước 4–5).",
+   "RMS −20,3/−27,1/−30,8 dB; tai máy hạng 8/14/2 (0,37/0,36/0,39).",
+   "Trang gốc 74924, 376797 chưa được xem lại trong hồ sơ."
+  ],
+  "loi_con_lai": [
+   "Vết cắt ghép lộ và tiếng ù trầm nhảy đột ngột ở biến thể 01, 02. Sửa: lấy một đoạn liền 3 s của 376797 và 244591 (bước trên cát sỏi, CC0) thay vì cắt từng bước; lọc bỏ dưới 150 Hz.",
+   "Độ to lệch 10 dB giữa các biến thể: đưa về cùng mức.",
+   "Biến thể 03 bị cắt giữa bước cuối ở 3,0 s."
+  ],
+  "nhan_xet": "Chưa đạt: đã là cát thật và ba biến thể khác nhau, nhưng ghép còn lộ. Biến thể 03 tốt nhất. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

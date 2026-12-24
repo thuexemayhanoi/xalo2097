@@ -1,0 +1,260 @@
+[
+ {
+  "ma": "SFX-034",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,58/3,60/3,60 s, 3 biến thể, đúng 0,5–4 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/1/1 (0,71/0,68/0,72).",
+   "54–79% năng lượng dưới 60 Hz; phần trên 250 Hz chỉ −30,6 đến −32,1 dB. Bản xa nhỏ hơn 9,1–9,9 dB.",
+   "Ba bản thu đều CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Có cú thứ hai ở 1,6–2,1 s, dễ thành hai bước; khi ghép một bước thì cắt trước 1,6 s.",
+   "Loa điện thoại nghe yếu vì tiếng nằm quá trầm."
+  ],
+  "nhan_xet": "Đạt: bước chân nặng, có đá rơi, ba biến thể khác nhau. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-044",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 1,27/1,27/1,24 s, 3 biến thể, đúng 0,5–4 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/3/2 (0,45/0,36/0,43); hai mô tả lấn trên cũng là robot.",
+   "Khác nhau giữa biến thể 3,2/6,9/5,5 dB; bản xa nhỏ hơn 8,5/5,0/5,4 dB.",
+   "Không còn 146249, 146234, 146209. 386097 là CC0; tôi mở lại trang 50895 và 333080, cả hai ghi CC0."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 có cú bật −9 dB ở khoảng 0,57 s, to hơn phần mô-tơ 10 dB.",
+   "Tiếng mô-tơ mảnh, 99% năng lượng trên 250 Hz; đầu robot rất lớn nên thêm lớp trầm khi dựng cảnh."
+  ],
+  "nhan_xet": "Đạt: hai lượt xoay lên, đều, xuống rõ trên ảnh phổ, có mô-tơ thật làm nền. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-047",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 21,3/21,3 s, 2 biến thể, đúng 15–25 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/1 (0,76/0,75).",
+   "46–52% năng lượng dưới 60 Hz, khoảng 8% ở 1–4 kHz là đá rơi; cú lớn ở 14,6 s. Bản xa nhỏ hơn 8,1/8,5 dB.",
+   "Ba bản thu CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Hai biến thể chỉ khác 0,9 dB, nghe gần như một."
+  ],
+  "nhan_xet": "Đạt tốt: rền dài, ba đợt đá rơi, một cú lớn rồi tắt dần, đúng cảnh Robot Núi đứng dậy. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-055",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,16/3,70/3,59 s, 3 biến thể, đúng 0,5–4 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Cao độ trượt xuống liền mạch rồi chốt bằng tiếng kim loại ở 2,35/2,75 s (biến thể 01, 03).",
+   "Tai máy hạng 4/4/2 (0,41/0,45/0,42). Bản xa nhỏ hơn 5,7–7,2 dB.",
+   "Không còn ba bản thu đã bỏ. 271658 và 340684 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 to dần lên từ −22 dB (1,9 s) đến −15 dB (2,7 s), ngược ý tắt nguồn; sửa: cho bản thu quạt 271658 nhỏ dần từ 1,5 s.",
+   "Biến thể 01 và 03 cùng một bản thu, chỉ khác 1,7 dB."
+  ],
+  "nhan_xet": "Đạt: dáng xuống ga rõ ở 01 và 03. Biến thể 02 kém nhất, nên ít dùng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-106",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 4,13/3,76/3,88 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/3/18 (0,68/0,53/0,36).",
+   "Biến thể 02, 03: phần thu thật chỉ mạnh tới 1,6 s và 0,8 s, sau đó còn lớp tổng hợp ở khoảng −28 dB, thấp hơn 12–15 dB.",
+   "Không còn ba bản thu đã bỏ. 383828 \"Opening Old Garage Door\", 154725, 386196 đều CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 và 03 hụt lực ở nửa sau; sửa: lặp thêm đoạn cuốn của bản thu hoặc tăng lớp lạch cạch khoảng 8 dB.",
+   "Biến thể 01 dài hơn mức 4 s một chút (4,13 s)."
+  ],
+  "nhan_xet": "Đạt: biến thể 01 rất đúng tiếng cửa cuốn. Hai biến thể kia yếu dần quá sớm. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-107",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 14,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 4,20/4,30/4,30 s (yêu cầu 0,5–4 s), 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 2/9/10 (0,56/0,45/0,42).",
+   "Độ to lệch nhau: RMS −30,0/−18,6/−27,0 dB.",
+   "Nguồn chính là cửa tàu (349138, 234303, 341200) và cửa sập 315935; máy dò không thấy giọng nói. Trang gốc 341200, 349138 chưa được xem lại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03: 60% năng lượng trên 4 kHz là tiếng xì khí của cửa tàu, cú to nhất ở đầu chứ không ở lúc đóng; sửa: lọc bớt trên 4 kHz và nâng cú đập 2,8 s.",
+   "Biến thể 01: phần cuốn chỉ −32 đến −36 dB, gần như mất; nâng khoảng 10 dB."
+  ],
+  "nhan_xet": "Đạt sát mức: biến thể 02 đúng nhất, có đoạn cuốn rền rồi hai cú đập. Nên cân lại độ to trước khi dùng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-108",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 14,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 4,13/3,20/3,56 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 2/1/1 (0,56/0,70/0,66).",
+   "Khác nhau giữa biến thể 8,3/15,8/13,3 dB; bản xa nhỏ hơn 7,0–8,6 dB.",
+   "Ba bản thu CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 01 có ba cú đập (0,08; 0,91; 1,76 s), nghe như đóng ba lần; sửa: chỉ giữ cú đầu và đuôi vang."
+  ],
+  "nhan_xet": "Đạt: cửa sắt nặng, đuôi vang dài, biến thể 02 và 03 rõ một lần đóng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-113",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 20,0/20,0 s, nối vòng lệch 0,02/0,0, 2 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Bước cách nhau 0,28–0,31 s, đúng nhịp chạy.",
+   "Tai máy hạng 1/1 (0,52/0,65).",
+   "Bản thu 181572 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Một đoạn khoảng 5 s lặp bốn lần, độ to phình xẹp 10 dB (−21 đến −11 dB) theo chu kỳ đó; sửa: ép đều độ to trước khi ghép.",
+   "Hai biến thể cùng một bản thu, chỉ khác 1,6 dB."
+  ],
+  "nhan_xet": "Đạt: đúng tiếng chạy, vòng lặp khít. Nghe lâu dễ nhận ra chỗ lặp. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-114",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 2,30/2,38/2,31 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Phần dưới 250 Hz chỉ còn 1–8%, không còn tiếng tách lẻ ở 2,25 s: hai lỗi lần 1 đã sửa.",
+   "Tai máy hạng 6/9/20 (0,43/0,36/0,42), lẫn với bước trên tuyết, tuyết lở.",
+   "Đỉnh thật biến thể 01 là −2,2 dBTP (đỉnh mẫu −4,0). Ba bản thu quần áo thật, CC0; trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+   "RMS −16 đến −18 dB, quá to và đặc so với tiếng vải; khi dựng hạ khoảng 12 dB.",
+   "Đỉnh thật biến thể 01 vượt −3 dBTP; hạ 1 dB."
+  ],
+  "nhan_xet": "Đạt: giờ đúng là tiếng áo khoác sột soạt, hết ù. Biến thể 03 khó nhận nhất. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-116",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 1,79/1,86/1,85 s, 3 biến thể, khác nhau 5,8/3,2/7,4 dB. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Trình tự: bật nắp kèm xì hơi 0,1 s, cào kim loại 0,45–1,3 s, leng keng 1,45–1,55 s; đã bỏ bốn vạch âm tổng hợp.",
+   "Tai máy hạng 34/62/61 (0,20/0,12/0,18): nghe thành đồ nhỏ rơi, lục hoặc xé kim loại.",
+   "Nguồn là lon nhôm bị bóp (119460–119462), cạo kim loại, kẹp sắt; CC0, bốn trên năm trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+   "Không có bản thu mở hộp thật, máy không nhận ra; nên thay khi tìm được bản thu khui nắp CC0.",
+   "Đỉnh thật biến thể 02 là −2,4 dBTP; hạ 1 dB."
+  ],
+  "nhan_xet": "Vừa đủ điểm: có hình tay mở hộp thì hiểu được, đứng một mình thì khó. Nên cho người nghe trước khi dùng cận cảnh. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

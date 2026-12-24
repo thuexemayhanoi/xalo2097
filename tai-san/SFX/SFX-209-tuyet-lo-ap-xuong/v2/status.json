@@ -6,11 +6,11 @@
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 132929",
-      "ten": "Explosion and Rubble/Debris",
-      "nguoi_thu": "CkSned",
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
       "giay_phep": "CC0 1.0",
-      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
     },
     {
       "ma": "freesound 237974",
@@ -38,8 +38,8 @@
       "kenh": 1,
       "thoi_luong_giay": 11.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -24.41,
-      "san_dbfs": -32.4,
+      "rms_dbfs": -19.96,
+      "san_dbfs": -26.9,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -48,8 +48,8 @@
       "kenh": 1,
       "thoi_luong_giay": 11.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -30.76,
-      "san_dbfs": -36.2,
+      "rms_dbfs": -27.02,
+      "san_dbfs": -31.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -58,8 +58,8 @@
       "kenh": 1,
       "thoi_luong_giay": 11.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -23.19,
-      "san_dbfs": -30.6,
+      "rms_dbfs": -18.75,
+      "san_dbfs": -26.4,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -68,33 +68,36 @@
       "kenh": 1,
       "thoi_luong_giay": 11.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -29.17,
-      "san_dbfs": -34.2,
+      "rms_dbfs": -26.95,
+      "san_dbfs": -32.2,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 20901,
-  "diem_qa": 72,
+  "diem_qa": 77,
   "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "thoi_luong_nhip": 16,
-    "do_day": 13,
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
     "hop_the_gioi": 12,
-    "ky_thuat": 8,
-    "ho_so": 8
+    "ky_thuat": 7,
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Đo bản gần: dài 11,3/11,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,4/−23,2 dBFS; biến thể lệch nhau 6,7 dB; máy nghe xếp hạng 6/5 trên 216.",
-    "Máy cho gần vỡ đập và sập đổ; tiếng to nhất của 01 là các cú va ở khoảng giây 3."
+    "Dài 11,3/11,3 s, 2 biến thể, đúng 8–12 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 4/1 (0,67/0,72); hai biến thể khác nhau 6,0 dB.",
+    "Biến thể 02 có một vệt huýt gió chạy suốt ở 500–1000 Hz, chiếm 49% năng lượng dải 250–1000 Hz.",
+    "164764, 237974, 407010 CC0, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "01 gần như không dâng (5,4 dB), 02 có vạch gió hú 500–1.000 Hz trôi suốt tệp: thêm khối ầm lớn dần và lọc vạch hú.",
-    "Nguồn gốc bản thu 132929 chưa xác minh được."
+    "Tiếng huýt gió ở biến thể 02 lấn tiếng tuyết; sửa: khoét dải 500–1000 Hz của 407010 khoảng 8 dB.",
+    "Kết hơi cụt: 0,5 s cuối còn −24/−27 dB; kéo tắt dần thêm 1,5 s.",
+    "Có tiếng tách ở 0,1 s đầu."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "134",
+  "lan_kiem": 2,
+  "lo_v2": "145",
   "cap_nhat": "2026-12-24"
 }

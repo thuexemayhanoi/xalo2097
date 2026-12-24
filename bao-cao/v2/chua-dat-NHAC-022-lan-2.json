@@ -1,0 +1,28 @@
+[
+ {
+  "ma": "NHAC-022",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 13,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 4,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 63,00 s, đỉnh −4,0 dBFS, −13,4 LUFS, 3 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Giây 48,6–51,4: violin giữ Đô thăng trên hợp âm Rê thứ. Đo bản tổng: Đô#5 0 dB, Rê4 và Rê5 −2 dB, chọi ngang sức.",
+   "Giây 52,4–55,2: violin và cello giữ Rê trên hợp âm La trưởng. Đo bản tổng: Đô#5 0 dB, Đô#4 0 dB, Rê5 −1 dB.",
+   "Kết nay về Rê thứ, hết hụt; hợp âm cuối viết tới 62,86 s nên chỉ mờ đi trong 1,2 s cuối, không có đuôi vang."
+  ],
+  "loi_con_lai": [
+   "Hòa âm đoạn kết vào chậm 4 phách so với giai điệu, chọi tổng 5,7 giây (lần 1 là 1,9 giây). Sửa trong n022: đổi D[:6] thành D[:5] ở đoạn từ phách 32, và đặt ba nốt đàn cuối (Rê, La, Rê) vào phách 48, 51, 54.",
+   "Kéo Ban từ 63 lên khoảng 65 giây để còn đuôi vang."
+  ],
+  "nhan_xet": "Chưa đạt: ý hai giai điệu giằng nhau rõ, nhưng câu kết chọi hòa âm nặng hơn lần 1. Lỗi chỉ ở một con số, sửa rất nhanh. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

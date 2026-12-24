@@ -6,18 +6,18 @@
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 146234",
-      "ten": "saw_switched_off_2.wav",
-      "nguoi_thu": "Ferdinger",
-      "giay_phep": "CC0 1.0",
-      "sha256": "149f222179895d8a456ed518de28e693871d6cad48b411cca82fd7a27af66ca6"
-    },
-    {
       "ma": "freesound 271658",
       "ten": "Fan slow down.wav",
       "nguoi_thu": "HonorHunter",
       "giay_phep": "CC0 1.0",
       "sha256": "51b421a42e34ee3e999fb37b487f7edd3939c43915d5f081c75f03ec2115671b"
+    },
+    {
+      "ma": "freesound 340684",
+      "ten": "JCB_Engine_Revving_Down.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "cccf843a40df3ddf28bc702aeb711b016931c5e79d41a3782d6a93e8f721d58a"
     }
   ],
   "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
@@ -29,30 +29,30 @@
       "tep": "SFX-055-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.7,
+      "thoi_luong_giay": 3.156,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -21.84,
-      "san_dbfs": -46.4,
+      "rms_dbfs": -19.64,
+      "san_dbfs": -55.4,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-055-01-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 3.7,
+      "thoi_luong_giay": 3.445,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -27.68,
-      "san_dbfs": -40.9,
+      "rms_dbfs": -26.4,
+      "san_dbfs": -62.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-055-02-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.7,
+      "thoi_luong_giay": 3.696,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.07,
-      "san_dbfs": -44.1,
+      "rms_dbfs": -20.25,
+      "san_dbfs": -51.6,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -61,18 +61,18 @@
       "kenh": 1,
       "thoi_luong_giay": 3.7,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -26.4,
-      "san_dbfs": -41.2,
+      "rms_dbfs": -25.86,
+      "san_dbfs": -54.2,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-055-03-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.7,
+      "thoi_luong_giay": 3.59,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -19.83,
-      "san_dbfs": -46.7,
+      "rms_dbfs": -21.0,
+      "san_dbfs": -53.1,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -81,32 +81,35 @@
       "kenh": 1,
       "thoi_luong_giay": 3.7,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -26.41,
-      "san_dbfs": -46.4,
+      "rms_dbfs": -28.16,
+      "san_dbfs": -57.0,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 5501,
-  "diem_qa": 77,
+  "diem_qa": 81,
   "diem_thanh_phan": {
-    "nhan_ra": 18,
+    "nhan_ra": 19,
     "thoi_luong_nhip": 15,
     "do_day": 15,
-    "hop_the_gioi": 12,
-    "ky_thuat": 8,
-    "ho_so": 9
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,7/3,7/3,7 giây, rms −21,8/−20,1/−19,8 dBFS, phổ biến thể lệch 0,9/8,7/8,7 dB, tai máy hạng 2/2/5.",
-    "Ảnh phổ có vạch cao độ hạ dần ở cả ba bản, nhưng mức giữ gần phẳng tới khoảng 3,4 giây rồi tắt nhanh."
+    "Dài 3,16/3,70/3,59 s, 3 biến thể, đúng 0,5–4 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Cao độ trượt xuống liền mạch rồi chốt bằng tiếng kim loại ở 2,35/2,75 s (biến thể 01, 03).",
+    "Tai máy hạng 4/4/2 (0,41/0,45/0,42). Bản xa nhỏ hơn 5,7–7,2 dB.",
+    "Không còn ba bản thu đã bỏ. 271658 và 340684 CC0, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "Biến thể 1 và 2 cùng một bản thu máy cưa tắt, chỉ lệch 0,9 dB; nên đổi nguồn cho một bản và kéo dài đoạn tắt dần."
+    "Biến thể 02 to dần lên từ −22 dB (1,9 s) đến −15 dB (2,7 s), ngược ý tắt nguồn; sửa: cho bản thu quạt 271658 nhỏ dần từ 1,5 s.",
+    "Biến thể 01 và 03 cùng một bản thu, chỉ khác 1,7 dB."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "113",
+  "lan_kiem": 2,
+  "lo_v2": "143",
   "cap_nhat": "2026-12-24"
 }

@@ -2,29 +2,22 @@
   "ma": "SFX-034",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 132929",
-      "ten": "Explosion and Rubble/Debris",
-      "nguoi_thu": "CkSned",
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
       "giay_phep": "CC0 1.0",
-      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
     },
     {
-      "ma": "freesound 186925",
-      "ten": "cannon_boom1.wav",
-      "nguoi_thu": "ReadeOnly",
+      "ma": "freesound 372086",
+      "ten": "Distant Explosion.wav",
+      "nguoi_thu": "Mr_KeybOred",
       "giay_phep": "CC0 1.0",
-      "sha256": "25a4e7213baf985bc77518f0813d1923e24bd0f3fc37d85b569a58573f0b73d5"
-    },
-    {
-      "ma": "freesound 186945",
-      "ten": "cannon_boom5.wav",
-      "nguoi_thu": "ReadeOnly",
-      "giay_phep": "CC0 1.0",
-      "sha256": "9188b3ba9e1bd98973f8d31344d121f545daae9e04ca847387eade4e64551c49"
+      "sha256": "d613d519e72b15fbec715627874b3a3c9b0e71764009dd09c11aba993eb79b2f"
     },
     {
       "ma": "freesound 401630",
@@ -43,39 +36,39 @@
       "tep": "SFX-034-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 4.102,
+      "thoi_luong_giay": 3.576,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.77,
-      "san_dbfs": -47.1,
+      "rms_dbfs": -20.19,
+      "san_dbfs": -44.4,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-034-01-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 4.196,
+      "thoi_luong_giay": 3.66,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -27.81,
-      "san_dbfs": -51.3,
+      "rms_dbfs": -30.08,
+      "san_dbfs": -59.5,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-034-02-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 4.054,
+      "thoi_luong_giay": 3.6,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -23.62,
-      "san_dbfs": -53.3,
+      "rms_dbfs": -23.38,
+      "san_dbfs": -51.1,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-034-02-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 4.129,
+      "thoi_luong_giay": 3.732,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -34.12,
+      "rms_dbfs": -32.87,
       "san_dbfs": -61.1,
       "noi_vong_chenh_va_buoc_p999": null
     },
@@ -83,51 +76,47 @@
       "tep": "SFX-034-03-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 4.079,
+      "thoi_luong_giay": 3.604,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -25.14,
-      "san_dbfs": -52.6,
+      "rms_dbfs": -20.66,
+      "san_dbfs": -42.2,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-034-03-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 4.2,
+      "thoi_luong_giay": 3.67,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -31.3,
-      "san_dbfs": -55.6,
+      "rms_dbfs": -29.82,
+      "san_dbfs": -53.8,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 3401,
-  "diem_qa": 82,
+  "diem_qa": 84,
   "diem_thanh_phan": {
     "nhan_ra": 22,
-    "thoi_luong_nhip": 15,
+    "thoi_luong_nhip": 16,
     "do_day": 14,
     "hop_the_gioi": 13,
     "ky_thuat": 9,
-    "ho_so": 9
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Một lần, dài 4,10 / 4,05 / 4,08 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,2–10,5 dB; biến thể khác nhau 2,3–8,5 dB. Tự đo lại, khớp bảng đo có sẵn.",
-    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 77/16/1/1/0; 02: 52/13/14/14/1; 03: 76/14/3/2/1.",
-    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,73), gần với Robot Núi đứng dậy (SFX-047), Cửa sắt hầm đóng (SFX-108); 02 hạng 1 (khớp 0,73), gần với Bê tông sập (SFX-132), Nổ gần (SFX-135); 03 hạng 1 (khớp 0,72), gần với Robot Núi đứng dậy (SFX-047), Cửa sắt hầm đóng (SFX-108).",
-    "Ảnh phổ: cú dậm rồi đất đá rơi. Bản 01 có cú dội thứ hai quanh giây 1,6.",
-    "Bản 02 giữ dải 250–4000 Hz tốt nhất (đỉnh −4,7 dB). Bản 01 và 03 yếu hơn, đỉnh khoảng −15,5 dB.",
-    "Nguồn: 132929, 186925, 186945, 401630 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
-    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+    "Dài 3,58/3,60/3,60 s, 3 biến thể, đúng 0,5–4 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 1/1/1 (0,71/0,68/0,72).",
+    "54–79% năng lượng dưới 60 Hz; phần trên 250 Hz chỉ −30,6 đến −32,1 dB. Bản xa nhỏ hơn 9,1–9,9 dB.",
+    "Ba bản thu đều CC0, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "Dài 4,05–4,10 giây, bản xa đến 4,20. Rút bớt đuôi cho dưới 4 giây.",
-    "Bản 01 và 03 dồn 76–77% dưới 80 Hz. Thêm dải trung như bản 02.",
-    "Bản 01 có hai cú, dễ thành hai bước chân."
+    "Có cú thứ hai ở 1,6–2,1 s, dễ thành hai bước; khi ghép một bước thì cắt trước 1,6 s.",
+    "Loa điện thoại nghe yếu vì tiếng nằm quá trầm."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "120",
+  "lan_kiem": 2,
+  "lo_v2": "143",
   "cap_nhat": "2026-12-24"
 }

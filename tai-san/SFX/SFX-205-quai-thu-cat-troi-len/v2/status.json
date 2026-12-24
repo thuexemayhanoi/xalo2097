@@ -1,0 +1,108 @@
+{
+  "ma": "SFX-205",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 97605",
+      "ten": "gravel drive.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81b6986f68fdd7600357d4dcbcdaae6553b4f287ab4501fb328f89e27051d330"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 341178",
+      "ten": "Growling Beast",
+      "nguoi_thu": "pnthr",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a7066e9b9fad06f9817a953af60cd57dbc36d94ed187fd4684eeaa023e1879b0"
+    },
+    {
+      "ma": "freesound 410343",
+      "ten": "Roar.wav",
+      "nguoi_thu": "waxsocks",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9c396fdc624076eeb94e95808a0c7d420ad983b99909edcdd16a4963ec35e2cd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a giant monster rising from sand, deep rumble and pouring sand",
+  "tep": [
+    {
+      "tep": "SFX-205-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.886,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.43,
+      "san_dbfs": -46.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-205-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.71,
+      "san_dbfs": -57.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-205-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.12,
+      "san_dbfs": -52.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-205-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.57,
+      "san_dbfs": -58.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20501,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 5,89/5,90 s, 2 biến thể, đúng 3–6 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Hai biến thể khác nhau 3,6 dB (lần 1 là 0,5 dB); bản xa nhỏ hơn 8,3/7,5 dB.",
+    "Tai máy hạng 8/8 (0,54/0,56), lẫn với nhà sập, núi lửa.",
+    "Đã bỏ 366090. 341178 và 410343 CC0 theo FSD50K, trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+    "Phần cát đổ yếu (1–4 kHz chỉ 12/7%); nâng lớp 97605 khoảng 4 dB sau cú trồi ở 2 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

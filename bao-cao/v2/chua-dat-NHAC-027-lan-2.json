@@ -1,0 +1,28 @@
+[
+ {
+  "ma": "NHAC-027",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 6,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": true,
+  "bang_chung": [
+   "Dài 54,28 s, đỉnh −4,0 dBFS, −14,1 LUFS, 4 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Câu mở mới: Sol Mi Rê Đô Rê Đô, trường độ 1–1,5–0,5–1 phách. Đây là đúng 6 nốt mở của dân ca \"My Bonnie Lies Over the Ocean\", bốn nốt đầu trùng cả trường độ.",
+   "Câu này là chủ đề chính: kèn cor chơi ở 0 s, trumpet và violin lặp ở 10,4 s, rồi dịch giọng ở 20,9 s.",
+   "Đo lớp giai điệu ở 0–3,8 s khớp các nốt trên. Giai điệu gốc tôi đối chiếu theo trí nhớ, chưa mở được bản nhạc in."
+  ],
+  "loi_con_lai": [
+   "Giai điệu mở lại trùng một bài có thật rất quen. Sửa: viết lại câu M trong n027, không mở bằng Sol nhảy lên Mi rồi đi xuống Rê Đô, đổi luôn trường độ 1–1,5–0,5–1; chạy qa/sfx-f/so_bai.py để so với khoảng 60 bài quen trước khi xuất.",
+   "21/289 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (cor, violin)."
+  ],
+  "nhan_xet": "Loại vì giống bài có thật: hết giống Quốc tế ca và Greensleeves nhưng lại thành My Bonnie. Bài dân ca cổ nên rủi ro bản quyền thấp, song người xem sẽ nhận ra và trái luật nguyên bản. Phần hùng rồi hạ xuống (−15 về −26 dB) làm đúng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

@@ -1,0 +1,100 @@
+{
+  "ma": "NHAC-023",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "SViolinVib",
+      "SViolinVib-Quiet"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      56
+    ],
+    [
+      30,
+      50
+    ]
+  ],
+  "so_not": 20,
+  "diem_cat_giay": [
+    15.75,
+    33.02,
+    46.22
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "giai điệu",
+    "bè nền mảnh",
+    "không khí phòng"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-023-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 57.42,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.1
+    },
+    {
+      "tep": "NHAC-023-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 57.42,
+      "dinh_dbfs": -4.82,
+      "rms_dbfs": -18.76
+    },
+    {
+      "tep": "NHAC-023-lop-hoi-day.wav",
+      "noi_dung": "lớp bè nền mảnh",
+      "kenh": 1,
+      "thoi_luong_giay": 57.42,
+      "dinh_dbfs": -27.2,
+      "rms_dbfs": -40.43
+    },
+    {
+      "tep": "NHAC-023-lop-phong.wav",
+      "noi_dung": "lớp không khí phòng",
+      "kenh": 1,
+      "thoi_luong_giay": 57.42,
+      "dinh_dbfs": -21.22,
+      "rms_dbfs": -31.66
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 23,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 57,42 s, đỉnh −4,0 dBFS, −14,1 LUFS, 3 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+    "Đã đổi từ cả bè cello sang violin độc tấu (SViolinVib): đúng yêu cầu một nhạc cụ.",
+    "Nốt cuối hết ở 55,1 s, đuôi tắt về −62 dB, không còn bị cắt.",
+    "Không chọi hòa âm; so khoảng 60 bài quen không trùng câu mở."
+  ],
+  "loi_con_lai": [
+    "status.json chưa ghi lớp không khí phòng tự tổng hợp.",
+    "Bè nền mảnh chỉ −40 dB, gần như không nghe thấy.",
+    "Nốt ngân dài 4–7 phách được nối dài từ mẫu, có thể lộ chỗ nối; cần người nghe."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "146",
+  "cap_nhat": "2026-12-24"
+}

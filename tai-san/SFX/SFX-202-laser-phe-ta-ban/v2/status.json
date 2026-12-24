@@ -6,13 +6,6 @@
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 155790",
-      "ten": "shipboard_railgun.mp3",
-      "nguoi_thu": "roper1911",
-      "giay_phep": "CC0 1.0",
-      "sha256": "c68f5f224424e14255741a917724311b099ad733ef434eca2ae228cbe42dd7dd"
-    },
-    {
       "ma": "freesound 389706",
       "ten": "Sci Fi Explosion 1.wav",
       "nguoi_thu": "suspensiondigital",
@@ -29,10 +22,10 @@
       "tep": "SFX-202-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 1.247,
+      "thoi_luong_giay": 1.25,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.22,
-      "san_dbfs": -51.8,
+      "rms_dbfs": -19.05,
+      "san_dbfs": -48.6,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -41,8 +34,8 @@
       "kenh": 1,
       "thoi_luong_giay": 1.25,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -27.99,
-      "san_dbfs": -51.7,
+      "rms_dbfs": -26.53,
+      "san_dbfs": -49.5,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -51,8 +44,8 @@
       "kenh": 1,
       "thoi_luong_giay": 1.25,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -19.92,
-      "san_dbfs": -46.4,
+      "rms_dbfs": -18.87,
+      "san_dbfs": -48.4,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -61,8 +54,8 @@
       "kenh": 1,
       "thoi_luong_giay": 1.25,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -25.98,
-      "san_dbfs": -45.2,
+      "rms_dbfs": -26.39,
+      "san_dbfs": -48.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -71,8 +64,8 @@
       "kenh": 1,
       "thoi_luong_giay": 1.25,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.75,
-      "san_dbfs": -48.4,
+      "rms_dbfs": -17.78,
+      "san_dbfs": -47.6,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -81,33 +74,35 @@
       "kenh": 1,
       "thoi_luong_giay": 1.25,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -27.36,
-      "san_dbfs": -46.9,
+      "rms_dbfs": -25.27,
+      "san_dbfs": -48.1,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 20201,
-  "diem_qa": 81,
+  "diem_qa": 82,
   "diem_thanh_phan": {
     "nhan_ra": 20,
-    "thoi_luong_nhip": 15,
+    "thoi_luong_nhip": 14,
     "do_day": 16,
-    "hop_the_gioi": 14,
-    "ky_thuat": 8,
-    "ho_so": 8
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Đo bản gần: dài 1,25/1,25/1,25 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,2/−19,9/−20,8 dBFS; biến thể lệch nhau 2,6/2,8/2,3 dB; máy nghe xếp hạng 1/2/2 trên 216.",
-    "Trọng tâm 361–661 Hz, trầm và ấm hơn hẳn laser địch."
+    "Dài tệp 1,25 s, phần nghe được 1,13–1,15 s (yêu cầu 0,3–1 s), 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Trọng tâm phổ 331–410 Hz, 17–22% dưới 60 Hz: ấm và nặng.",
+    "Tai máy hạng 2/2/2, chỉ thua mô tả laser lạnh của địch.",
+    "Bản thu 389706 CC0, tác giả tự làm, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "Dài 1,25 giây so với yêu cầu 0,3–1 giây: cắt đuôi về dưới 1 giây.",
-    "Bản thu 155790 phối từ các tiếng không ghi tên: nên thay."
+    "Dài quá mức khoảng 0,15 s; cắt đuôi còn 1,0 s cho cảnh bắn dồn.",
+    "Ba biến thể khá gần nhau (1,4–2,7 dB)."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "133",
+  "lan_kiem": 2,
+  "lo_v2": "144",
   "cap_nhat": "2026-12-24"
 }

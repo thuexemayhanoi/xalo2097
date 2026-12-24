@@ -1,0 +1,28 @@
+[
+ {
+  "ma": "SFX-132",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 17,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 3
+  },
+  "loai_ngay": true,
+  "bang_chung": [
+   "Dài 7,39/7,95/7,42 s, 3 biến thể, đúng 4–10 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/1/1 (0,74/0,73/0,72); nhiều cú sập, mảnh vỡ, tắt dần.",
+   "Biến thể 01 dùng 245581. Tác giả ghi bản này ghép từ 184365 (CC0) và 131385; 131385 lại ghép từ \"1004_crash.wav\" của FatLane (92019).",
+   "92019 là CC BY 3.0: ghi trong dữ liệu FSD50K và cả trên trang Freesound xem ngày 24/12/2026. 131385 còn lấy \"Car Start and Drive.mp3\" của han1, không tìm thấy trang nên không rõ giấy phép."
+  ],
+  "loi_con_lai": [
+   "245581 không phải CC0 sạch. Sửa: thay ở biến thể 01 bằng 136629 hoặc 164747 (đã dùng ở hai biến thể kia), đổi cỡ và chỗ cắt.",
+   "Trang gốc 164747 chưa được xem lại."
+  ],
+  "nhan_xet": "Loại vì giấy phép, không phải vì tiếng: phần âm thanh tốt. Chỉ cần thay một bản thu ở biến thể 01. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

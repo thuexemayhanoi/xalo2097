@@ -1,0 +1,109 @@
+{
+  "ma": "SFX-215",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 258195",
+      "ten": "Deep Explosion",
+      "nguoi_thu": "Kodack",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5fa09d135f976ff74c4e4ecb59b7552ee96d56651f9a74d1908267943d077c17"
+    },
+    {
+      "ma": "freesound 401630",
+      "ten": "Booms.wav",
+      "nguoi_thu": "studiomandragore",
+      "giay_phep": "CC0 1.0",
+      "sha256": "076ebcf3fecaaecd94d3ff2778755005037009973b0305f75d5bb33b45a53965"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a gigantic explosion after a silence",
+  "tep": [
+    {
+      "tep": "SFX-215-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 13.555,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.79,
+      "san_dbfs": -58.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-215-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 13.555,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.48,
+      "san_dbfs": -61.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-215-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 13.58,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.92,
+      "san_dbfs": -58.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-215-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 13.58,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.23,
+      "san_dbfs": -63.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21501,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 12,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 13,56/13,58 s, 2 biến thể, đúng 10–15 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Có khoảng lặng trước nổ: −51 đến −57 dB ở 2,4–3,9 s; nổ ở 3,95/4,38 s, đỉnh −4 dBFS.",
+    "Hai biến thể chỉ khác nhau 0,3 dB.",
+    "Tai máy hạng 6/7 (0,58). 258195 chưa được xem lại trang gốc, ba bản còn lại đã xem, đều CC0."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể gần như một; sửa: đổi cỡ 258195 và 401630 lệch nhau 15–20% ở biến thể 02.",
+    "Tên món ghi \"rồi im bặt\" nhưng sau nổ ù kéo tới 13,4 s; nếu cảnh cần im hẳn thì cắt ở khoảng 6–7 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "145",
+  "cap_nhat": "2026-12-24"
+}

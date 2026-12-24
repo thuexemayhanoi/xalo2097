@@ -1,48 +1,100 @@
 {
   "ma": "SFX-113",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 181572",
+      "ten": "Running 06.wav",
+      "nguoi_thu": "kingsrow",
+      "giay_phep": "CC0 1.0",
+      "sha256": "97e33f3b30c12838cfdeb76badc84e86e7c8b0eb177563986db88f693fa3a65b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a person running, fast footsteps on pavement",
   "tep": [
     {
       "tep": "SFX-113-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -26.558,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.02,
+      "san_dbfs": -27.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00487,
+        0.23701
+      ]
     },
     {
       "tep": "SFX-113-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.315,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.72,
+      "san_dbfs": -36.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00355,
+        0.02374
+      ]
     },
     {
       "tep": "SFX-113-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -26.583,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.07,
+      "san_dbfs": -29.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00013,
+        0.17604
+      ]
     },
     {
       "tep": "SFX-113-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.64,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.58,
+      "san_dbfs": -34.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00089,
+        0.02066
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11301,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Dài 20,0/20,0 s, nối vòng lệch 0,02/0,0, 2 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Bước cách nhau 0,28–0,31 s, đúng nhịp chạy.",
+    "Tai máy hạng 1/1 (0,52/0,65).",
+    "Bản thu 181572 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+    "Một đoạn khoảng 5 s lặp bốn lần, độ to phình xẹp 10 dB (−21 đến −11 dB) theo chu kỳ đó; sửa: ép đều độ to trước khi ghép.",
+    "Hai biến thể cùng một bản thu, chỉ khác 1,6 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "143",
+  "cap_nhat": "2026-12-24"
 }

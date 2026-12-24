@@ -2,16 +2,9 @@
   "ma": "SFX-107",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
-    {
-      "ma": "freesound 146206",
-      "ten": "train_door_1.wav",
-      "nguoi_thu": "Ferdinger",
-      "giay_phep": "CC0 1.0",
-      "sha256": "ee9cc1008985ab9c00fdc83abc1ae375768a1e4837f752d549a979e56d5c2915"
-    },
     {
       "ma": "freesound 234303",
       "ten": "Slidingdoor open 3 times.WAV",
@@ -25,6 +18,20 @@
       "nguoi_thu": "iamslenderman",
       "giay_phep": "CC0 1.0",
       "sha256": "d344a1f1f6dc704dbdb47e6e953687a1639f13903a71668dcd01bccef1bf10b8"
+    },
+    {
+      "ma": "freesound 341200",
+      "ten": "train door close 1a",
+      "nguoi_thu": "Yoyodaman234",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f9c43d75b3ea26b3f8b233d814908e35a405080afb4831b6449c224bb6fbb9d2"
+    },
+    {
+      "ma": "freesound 349138",
+      "ten": "Tilt Train Door Close 2A",
+      "nguoi_thu": "Yoyodaman234",
+      "giay_phep": "CC0 1.0",
+      "sha256": "60c78eaec0017bfe6dd29ed05ca4cbd8913b091f6dfa8b649c8f6427dc3c77e3"
     }
   ],
   "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
@@ -36,10 +43,10 @@
       "tep": "SFX-107-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 4.3,
+      "thoi_luong_giay": 4.198,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -22.83,
-      "san_dbfs": -38.6,
+      "rms_dbfs": -30.01,
+      "san_dbfs": -50.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -48,8 +55,8 @@
       "kenh": 1,
       "thoi_luong_giay": 4.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -30.17,
-      "san_dbfs": -41.7,
+      "rms_dbfs": -36.97,
+      "san_dbfs": -54.1,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -58,8 +65,8 @@
       "kenh": 1,
       "thoi_luong_giay": 4.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -18.78,
-      "san_dbfs": -35.1,
+      "rms_dbfs": -18.61,
+      "san_dbfs": -44.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -68,8 +75,8 @@
       "kenh": 1,
       "thoi_luong_giay": 4.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -28.5,
-      "san_dbfs": -42.3,
+      "rms_dbfs": -27.82,
+      "san_dbfs": -45.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -78,8 +85,8 @@
       "kenh": 1,
       "thoi_luong_giay": 4.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -22.68,
-      "san_dbfs": -38.5,
+      "rms_dbfs": -26.96,
+      "san_dbfs": -51.4,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -88,32 +95,35 @@
       "kenh": 1,
       "thoi_luong_giay": 4.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -29.97,
-      "san_dbfs": -41.6,
+      "rms_dbfs": -32.18,
+      "san_dbfs": -45.2,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 10701,
-  "diem_qa": 79,
+  "diem_qa": 71,
   "diem_thanh_phan": {
-    "nhan_ra": 20,
+    "nhan_ra": 16,
     "thoi_luong_nhip": 14,
-    "do_day": 16,
+    "do_day": 14,
     "hop_the_gioi": 12,
-    "ky_thuat": 8,
-    "ho_so": 9
+    "ky_thuat": 7,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −22,8/−18,8/−22,7 dBFS, phổ biến thể lệch 3,1/1,4/2,2 dB, tai máy hạng 1/2/1.",
-    "Có vài cú dập đều ở cuối, cú cuối sát chỗ cắt 4,3 giây; biến thể 1 và 3 cùng bản thu, trùng cả với SFX-177 biến thể 2 (khớp khoảng 0,9)."
+    "Dài 4,20/4,30/4,30 s (yêu cầu 0,5–4 s), 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 2/9/10 (0,56/0,45/0,42).",
+    "Độ to lệch nhau: RMS −30,0/−18,6/−27,0 dB.",
+    "Nguồn chính là cửa tàu (349138, 234303, 341200) và cửa sập 315935; máy dò không thấy giọng nói. Trang gốc 341200, 349138 chưa được xem lại."
   ],
   "loi_con_lai": [
-    "Nên cho cửa chạm đất một cú rồi tắt dần, đổi nguồn biến thể 3."
+    "Biến thể 03: 60% năng lượng trên 4 kHz là tiếng xì khí của cửa tàu, cú to nhất ở đầu chứ không ở lúc đóng; sửa: lọc bớt trên 4 kHz và nâng cú đập 2,8 s.",
+    "Biến thể 01: phần cuốn chỉ −32 đến −36 dB, gần như mất; nâng khoảng 10 dB."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "117",
+  "lan_kiem": 2,
+  "lo_v2": "143",
   "cap_nhat": "2026-12-24"
 }

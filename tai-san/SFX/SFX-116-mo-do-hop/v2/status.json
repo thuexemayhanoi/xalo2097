@@ -1,66 +1,136 @@
 {
   "ma": "SFX-116",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 119460",
+      "ten": "Aluminum Can 1.wav",
+      "nguoi_thu": "ingudios",
+      "giay_phep": "CC0 1.0",
+      "sha256": "169100cbb4d87cc48f69967679458edab0e11d7dc0255c81235d67e9dfd45767"
+    },
+    {
+      "ma": "freesound 119461",
+      "ten": "Aluminum Can 2.wav",
+      "nguoi_thu": "ingudios",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a530d6147721e1884857dd69efbcc39dee3ab5fa69c7e6c178528a57014e7619"
+    },
+    {
+      "ma": "freesound 119462",
+      "ten": "Aluminum Can 3.wav",
+      "nguoi_thu": "ingudios",
+      "giay_phep": "CC0 1.0",
+      "sha256": "20ac21ed7c25d59e19c2e2a584df75347e0e0db30179548b44be8ae83fdb3700"
+    },
+    {
+      "ma": "freesound 386196",
+      "ten": "Leg vise - Clang",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0d51ca45236c874d5ebd3acb35900abc143be17460050dd563795489730c5a77"
+    },
+    {
+      "ma": "freesound 391752",
+      "ten": "METAL SFX & FOLEY, Metal scrapes on sand paper .wav",
+      "nguoi_thu": "Alexbuk",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e994a9dae07a8ca18a5415724c98002dd5a9fc05400919af1503c5006883f7d3"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "opening a tin can",
   "tep": [
     {
       "tep": "SFX-116-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.683,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.794,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.92,
+      "san_dbfs": -58.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-116-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.859,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.97,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.86,
+      "san_dbfs": -62.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-116-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.747,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.859,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.39,
+      "san_dbfs": -65.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-116-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.862,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.111,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -40.11,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-116-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.729,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.852,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.52,
+      "san_dbfs": -62.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-116-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.884,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.199,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.99,
+      "san_dbfs": -60.8,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11601,
+  "diem_qa": 70,
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 1,79/1,86/1,85 s, 3 biến thể, khác nhau 5,8/3,2/7,4 dB. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Trình tự: bật nắp kèm xì hơi 0,1 s, cào kim loại 0,45–1,3 s, leng keng 1,45–1,55 s; đã bỏ bốn vạch âm tổng hợp.",
+    "Tai máy hạng 34/62/61 (0,20/0,12/0,18): nghe thành đồ nhỏ rơi, lục hoặc xé kim loại.",
+    "Nguồn là lon nhôm bị bóp (119460–119462), cạo kim loại, kẹp sắt; CC0, bốn trên năm trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+    "Không có bản thu mở hộp thật, máy không nhận ra; nên thay khi tìm được bản thu khui nắp CC0.",
+    "Đỉnh thật biến thể 02 là −2,4 dBTP; hạ 1 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "143",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,0 +1,121 @@
+{
+  "ma": "SFX-161",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340647",
+      "ten": "Laser_Machine_Move_Away_Fast_2.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c2fd8c1f57d93537b960c13d98dc78599af37901278481b5fa590b7780f7c40e"
+    },
+    {
+      "ma": "freesound 340711",
+      "ten": "Industrial_Compressor.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a72f12469aea5a6f2ea2ecb45508168e60c5ca59e6fee26e66a79656f6c11ee1"
+    },
+    {
+      "ma": "freesound 341200",
+      "ten": "train door close 1a",
+      "nguoi_thu": "Yoyodaman234",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f9c43d75b3ea26b3f8b233d814908e35a405080afb4831b6449c224bb6fbb9d2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "an automatic barrier gate closing with a motor",
+  "tep": [
+    {
+      "tep": "SFX-161-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.279,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.61,
+      "san_dbfs": -45.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-161-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.412,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.31,
+      "san_dbfs": -57.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-161-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.246,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.35,
+      "san_dbfs": -47.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-161-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.376,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.21,
+      "san_dbfs": -55.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-161-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.192,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.7,
+      "san_dbfs": -37.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-161-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.323,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.33,
+      "san_dbfs": -56.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16101,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,28/3,25/3,19 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Mô-tơ lên, đều, xuống rồi chốt ở 2,45 s; có hai tiếng bíp đầu.",
+    "Tai máy hạng 2/2/8 (chỉ thua mô tả cổng thu phí mở).",
+    "340647 và 340711 CC0, trang gốc đã được xem lại; 341200 chưa. Máy nghe chữ không đọc ra lời nói nào."
+  ],
+  "loi_con_lai": [
+    "Cả ba biến thể chốt cùng thời điểm, nên lệch nhau 0,2–0,3 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

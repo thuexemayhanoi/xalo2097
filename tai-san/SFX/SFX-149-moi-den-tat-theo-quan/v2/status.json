@@ -1,0 +1,115 @@
+{
+  "ma": "SFX-149",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 249931",
+      "ten": "pressing a light toggle switch",
+      "nguoi_thu": "hintringer",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ad3ba6df75bcc0ac939df86f46fe8b9216e8377c9b6a9e617c94236f56e53cbf"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "big electrical switches turning off one after another",
+  "tep": [
+    {
+      "tep": "SFX-149-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.327,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.46,
+      "san_dbfs": -48.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-149-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.526,
+      "dinh_dbfs": -12.01,
+      "rms_dbfs": -36.46,
+      "san_dbfs": -57.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-149-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.362,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.19,
+      "san_dbfs": -45.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-149-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.588,
+      "dinh_dbfs": -13.42,
+      "rms_dbfs": -37.19,
+      "san_dbfs": -54.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-149-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.414,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.93,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-149-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.611,
+      "dinh_dbfs": -12.86,
+      "rms_dbfs": -36.93,
+      "san_dbfs": -58.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14901,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 17,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Dài 3,33/3,36/3,41 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "4–5 cú cách không đều (0,50–0,98 s), yếu dần; tiếng ù 50 Hz tụt từng nấc rồi hết.",
+    "Tai máy hạng 20/29/31 (0,28/0,22/0,19).",
+    "Đã bỏ 228610; 249931 và 340632 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+    "Đứng một mình khó nhận ra là đèn tắt, phải đi cùng hình.",
+    "RMS thấp (−31,5 đến −32,2 dB); nâng khoảng 6 dB khi dựng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

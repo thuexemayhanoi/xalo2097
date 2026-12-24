@@ -1,0 +1,121 @@
+{
+  "ma": "SFX-135",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 162265",
+      "ten": "Explosive",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c663a1ce77ba113a68d27a18bf7ac6450a512395c33bee3282418a86c59699f3"
+    },
+    {
+      "ma": "freesound 258195",
+      "ten": "Deep Explosion",
+      "nguoi_thu": "Kodack",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5fa09d135f976ff74c4e4ecb59b7552ee96d56651f9a74d1908267943d077c17"
+    },
+    {
+      "ma": "freesound 434430",
+      "ten": "explosion05.wav",
+      "nguoi_thu": "V-ktor",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ffdc22e31a16b1cd47352fabfc34017abefae158394b13c9a373b9cd108dab56"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a loud close explosion",
+  "tep": [
+    {
+      "tep": "SFX-135-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.559,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.71,
+      "san_dbfs": -50.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-135-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.719,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.3,
+      "san_dbfs": -61.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-135-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.477,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.96,
+      "san_dbfs": -53.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-135-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.507,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.93,
+      "san_dbfs": -62.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-135-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.804,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.01,
+      "san_dbfs": -44.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-135-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.873,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.74,
+      "san_dbfs": -53.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13501,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,56/3,48/3,80 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 2/3/3 (0,55/0,51/0,52).",
+    "43–87% năng lượng dưới 60 Hz; phần trên 250 Hz chỉ −33,9 đến −37,4 dB.",
+    "162265 và 434430 CC0, trang gốc đã được xem lại; 258195 chưa."
+  ],
+  "loi_con_lai": [
+    "Dải cao ít nên hơi giống nổ xa, loa điện thoại nghe yếu; sửa: thêm lớp nổ khô 1–4 kHz ở 0,1 s đầu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

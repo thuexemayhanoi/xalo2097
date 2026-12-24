@@ -2,16 +2,9 @@
   "ma": "SFX-106",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
-    {
-      "ma": "freesound 146209",
-      "ten": "train_door_5.wav",
-      "nguoi_thu": "Ferdinger",
-      "giay_phep": "CC0 1.0",
-      "sha256": "375ab11e548cfca21c054e5cd4837446a9da086ea49f35b476cda9563ec477ca"
-    },
     {
       "ma": "freesound 154725",
       "ten": "SLIDING_DOOR_OPENING_1-2.aif",
@@ -25,6 +18,13 @@
       "nguoi_thu": "deleted_user_7146007",
       "giay_phep": "CC0 1.0",
       "sha256": "a53ba251d28d5e0e49187057b4de1f7c53d26911f28253cb09318c8ef6b1c72e"
+    },
+    {
+      "ma": "freesound 386196",
+      "ten": "Leg vise - Clang",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0d51ca45236c874d5ebd3acb35900abc143be17460050dd563795489730c5a77"
     }
   ],
   "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
@@ -36,84 +36,87 @@
       "tep": "SFX-106-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.947,
+      "thoi_luong_giay": 4.129,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -27.79,
-      "san_dbfs": -47.6,
+      "rms_dbfs": -22.45,
+      "san_dbfs": -53.0,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-106-01-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 4.168,
+      "thoi_luong_giay": 4.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -35.46,
-      "san_dbfs": -59.7,
+      "rms_dbfs": -28.7,
+      "san_dbfs": -58.1,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-106-02-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 4.154,
+      "thoi_luong_giay": 3.755,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -23.12,
-      "san_dbfs": -50.0,
+      "rms_dbfs": -22.03,
+      "san_dbfs": -52.0,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-106-02-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 4.3,
+      "thoi_luong_giay": 4.011,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -28.81,
-      "san_dbfs": -55.9,
+      "rms_dbfs": -29.78,
+      "san_dbfs": -60.9,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-106-03-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.059,
+      "thoi_luong_giay": 3.881,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -21.73,
-      "san_dbfs": -49.9,
+      "rms_dbfs": -24.32,
+      "san_dbfs": -50.6,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-106-03-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 3.085,
+      "thoi_luong_giay": 4.057,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -28.8,
-      "san_dbfs": -60.1,
+      "rms_dbfs": -32.23,
+      "san_dbfs": -58.9,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 10601,
-  "diem_qa": 84,
+  "diem_qa": 80,
   "diem_thanh_phan": {
-    "nhan_ra": 21,
-    "thoi_luong_nhip": 16,
-    "do_day": 16,
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
     "hop_the_gioi": 13,
     "ky_thuat": 9,
-    "ho_so": 9
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,95/4,15/3,06 giây, rms −27,8/−23,1/−21,7 dBFS, phổ biến thể lệch 8,9/4,9/6,3 dB, tai máy hạng 1/1/1.",
-    "Có tiếng kéo chạy dài rồi dừng; một bản là cửa gara thật, hai bản là cửa trượt lớn."
+    "Dài 4,13/3,76/3,88 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 1/3/18 (0,68/0,53/0,36).",
+    "Biến thể 02, 03: phần thu thật chỉ mạnh tới 1,6 s và 0,8 s, sau đó còn lớp tổng hợp ở khoảng −28 dB, thấp hơn 12–15 dB.",
+    "Không còn ba bản thu đã bỏ. 383828 \"Opening Old Garage Door\", 154725, 386196 đều CC0, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "Một bản dài 4,15 giây, hơi quá khoảng 4 giây."
+    "Biến thể 02 và 03 hụt lực ở nửa sau; sửa: lặp thêm đoạn cuốn của bản thu hoặc tăng lớp lạch cạch khoảng 8 dB.",
+    "Biến thể 01 dài hơn mức 4 s một chút (4,13 s)."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "117",
+  "lan_kiem": 2,
+  "lo_v2": "143",
   "cap_nhat": "2026-12-24"
 }

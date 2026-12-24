@@ -1,0 +1,27 @@
+[
+ {
+  "ma": "SFX-039",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 8,
+   "ky_thuat": 5,
+   "ho_so": 6
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,10/3,04/2,97 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Biến thể 03 lấy bản thu 341199 \"train door close 2a… with a warning announcement\": đoạn đã cắt nằm ở giây 1,72–3,45 của bản gốc, đúng chỗ có người nói.",
+   "Máy nghe chữ đọc bản gốc ra \"DOORS CLOSING, PLEASE STAND CLEAR\" (1,4–4,4 s); đọc SFX-039-03 trả về tốc độ gốc ra \"Door's closed\", dò thấy giọng nói ở 0–2,1 s.",
+   "Tai máy hạng 9/8/9 (0,49/0,53/0,42). Bản thu 341199 chưa được xem lại trang gốc."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03 lẫn giọng người đọc loa trên tàu. Sửa: bỏ hẳn 341199 (sau 4,5 s bản này còn tiếng bíp đều ở khoảng 2,9 kHz), thay bằng 340647 hoặc 340711 cắt chỗ khác, đổi cỡ 0,72, hoặc 340686 (trợ lực thủy lực, CC0)."
+  ],
+  "nhan_xet": "Chưa đạt: một trong ba biến thể có giọng nói lọt vào tiếng máy. Hai biến thể 01 và 02 dùng được: cao độ đi xuống rồi xả hơi ở khoảng 1,5 s. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

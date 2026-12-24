@@ -1,0 +1,108 @@
+{
+  "ma": "NHAC-021",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSusVib",
+      "CelloEnsSusVib-Quiet",
+      "ContrabassSusVB",
+      "FHornSus",
+      "GM-StylePerc",
+      "Harp",
+      "SViolinVib",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TubaSus",
+      "UprightPiano",
+      "ViolaEnsSusVib",
+      "ViolaEnsSusVib-Quiet",
+      "ViolinEnsSusVib"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      66
+    ]
+  ],
+  "so_not": 143,
+  "diem_cat_giay": [
+    6.96,
+    14.23,
+    28.77,
+    43.32
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nền ngân",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-021-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 55.15,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.18
+    },
+    {
+      "tep": "NHAC-021-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 55.15,
+      "dinh_dbfs": -9.14,
+      "rms_dbfs": -33.09
+    },
+    {
+      "tep": "NHAC-021-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 55.15,
+      "dinh_dbfs": -5.76,
+      "rms_dbfs": -21.49
+    },
+    {
+      "tep": "NHAC-021-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 55.15,
+      "dinh_dbfs": -7.83,
+      "rms_dbfs": -22.86
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 55,15 s, đỉnh −4,0 dBFS, −13,7 LUFS, 4 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+    "Hòa âm đã khớp: Đô thăng (36,4–39,1 s) nay nằm trên hợp âm Rê, câu giọng Mi (từ 43,6 s) nằm trên hợp âm Mi.",
+    "Độ to mở dần từ −35 lên −14 dB, đúng tên \"Phát hiện sự thật\".",
+    "Nốt cuối hết ở 52,8 s, đuôi tắt về −70 dB, không bị cắt."
+  ],
+  "loi_con_lai": [
+    "status.json chưa ghi lớp điện tử tự tổng hợp (nền ngân), chỉ ghi bộ mẫu VSCO.",
+    "6/140 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (kèn cor)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "146",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,263 @@
+[
+ {
+  "ma": "SFX-135",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,56/3,48/3,80 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 2/3/3 (0,55/0,51/0,52).",
+   "43–87% năng lượng dưới 60 Hz; phần trên 250 Hz chỉ −33,9 đến −37,4 dB.",
+   "162265 và 434430 CC0, trang gốc đã được xem lại; 258195 chưa."
+  ],
+  "loi_con_lai": [
+   "Dải cao ít nên hơi giống nổ xa, loa điện thoại nghe yếu; sửa: thêm lớp nổ khô 1–4 kHz ở 0,1 s đầu."
+  ],
+  "nhan_xet": "Đạt: có cú nổ, mảnh văng, đuôi rền. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-138",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,95/3,47/3,95 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 4/13/4 (0,66/0,40/0,61).",
+   "Khác nhau giữa biến thể 5,0/3,5/6,0 dB; bản xa nhỏ hơn 6,9–8,3 dB.",
+   "164764 và 245681 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 01 và 03 cùng một bản thu đá lăn, liền khối như trút đá.",
+   "Biến thể 02 nhỏ hơn 7 dB; nâng lên cùng mức."
+  ],
+  "nhan_xet": "Đạt: biến thể 02 có mảnh rời rõ nhất, hợp với mảnh vụn rơi. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-149",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,33/3,36/3,41 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "4–5 cú cách không đều (0,50–0,98 s), yếu dần; tiếng ù 50 Hz tụt từng nấc rồi hết.",
+   "Tai máy hạng 20/29/31 (0,28/0,22/0,19).",
+   "Đã bỏ 228610; 249931 và 340632 CC0, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Đứng một mình khó nhận ra là đèn tắt, phải đi cùng hình.",
+   "RMS thấp (−31,5 đến −32,2 dB); nâng khoảng 6 dB khi dựng."
+  ],
+  "nhan_xet": "Đạt: hai lỗi lần 1 về giấy phép và nhịp đều đã sửa. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-161",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,28/3,25/3,19 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Mô-tơ lên, đều, xuống rồi chốt ở 2,45 s; có hai tiếng bíp đầu.",
+   "Tai máy hạng 2/2/8 (chỉ thua mô tả cổng thu phí mở).",
+   "340647 và 340711 CC0, trang gốc đã được xem lại; 341200 chưa. Máy nghe chữ không đọc ra lời nói nào."
+  ],
+  "loi_con_lai": [
+   "Cả ba biến thể chốt cùng thời điểm, nên lệch nhau 0,2–0,3 s."
+  ],
+  "nhan_xet": "Đạt: rõ thanh chắn hạ xuống và khóa lại. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-177",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 2,31/2,63/2,54 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 5/42/16 (0,57/0,30/0,56).",
+   "Khác nhau giữa biến thể 11,3/2,7/9,4 dB; bản xa nhỏ hơn 7,9–10,4 dB.",
+   "Ba bản thu CC0, trang gốc đã được xem lại; món này không có lớp tổng hợp nên hồ sơ ghi đúng."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 là ba cú cửa đập (0,10; 0,83; 1,59 s), 60% dưới 60 Hz, không giống nối toa; sửa: dùng 340632 cỡ 0,5 và chỉ một cú chính.",
+   "Biến thể 01 và 03 cùng một bản thu."
+  ],
+  "nhan_xet": "Đạt: 01 và 03 có cú va kim loại nặng rồi giãn ra. Nên tránh biến thể 02. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-179",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 11,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 20,0/20,0 s, nối vòng lệch 0,02/0,17, 2 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/1 (0,65/0,61).",
+   "Gần như không có năng lượng trên 1 kHz; phần trên 250 Hz chỉ −30,4/−27,6 dB.",
+   "Đã bỏ 341264. Bản thu 352418 CC0, trang gốc đã được xem lại; máy dò không thấy giọng nói trong bản gốc."
+  ],
+  "loi_con_lai": [
+   "Loa điện thoại gần như không nghe thấy; sửa: thêm lớp gió 1–4 kHz ở khoảng −30 dB.",
+   "Chất liệu lặp lại sau 11,0 s và 8,75 s.",
+   "Bản xa sáng hơn bản gần, ngược lẽ thường."
+  ],
+  "nhan_xet": "Đạt: ù đều trong toa, lặp khít. Thiếu dải cao nên hơi bí. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-192",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 16,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,29 s cả ba, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/2/5 (0,65/0,70/0,53).",
+   "Khác nhau giữa biến thể 2,3/3,8/3,6 dB; bản xa nhỏ hơn 8,0–8,5 dB.",
+   "123816 và 222468 đã được xem lại; 240333 và 376799 chưa. Cả bốn CC0 theo FSD50K."
+  ],
+  "loi_con_lai": [
+   "Lớp nước tràn vào ở khoảng 0,9 s hơi lộ mép ở dải cao; kéo dài đoạn vào thêm 0,3 s."
+  ],
+  "nhan_xet": "Đạt: một đợt sóng ập rồi nước tràn, ba biến thể cùng một loại tiếng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-200",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 20,0/20,0 s, nối vòng lệch 0,07/0,46, 2 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Đỉnh −36,0 dBFS, RMS −50,5/−51,5 dB; lần 1 là −16,8 dB.",
+   "Hai biến thể khác nhau 7,9 dB (lần 1 là 0,6 dB); bản xa nhỏ hơn 7,3–7,5 dB.",
+   "Tổng hợp hoàn toàn trong dự án, không có bản thu ngoài."
+  ],
+  "loi_con_lai": [
+   "Tiếng quá nhỏ nên hạng tai máy (108/117) không có ý nghĩa, chưa xác nhận được cảm giác khoảng không.",
+   "Loa điện thoại sẽ không nghe thấy; đó là chủ ý."
+  ],
+  "nhan_xet": "Đạt: thật sự gần như im lặng, chỉ còn nền rất mỏng và tiếng ù 56/72 Hz. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: đúng loại tiếng nền gần im lặng (RMS −50,5/−51,5 dB), không vỡ tiếng, tệp mở được, có ảnh phổ và status.json, tự tổng hợp nên giấy phép rõ. Chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-202",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 14,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài tệp 1,25 s, phần nghe được 1,13–1,15 s (yêu cầu 0,3–1 s), 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Trọng tâm phổ 331–410 Hz, 17–22% dưới 60 Hz: ấm và nặng.",
+   "Tai máy hạng 2/2/2, chỉ thua mô tả laser lạnh của địch.",
+   "Bản thu 389706 CC0, tác giả tự làm, trang gốc đã được xem lại."
+  ],
+  "loi_con_lai": [
+   "Dài quá mức khoảng 0,15 s; cắt đuôi còn 1,0 s cho cảnh bắn dồn.",
+   "Ba biến thể khá gần nhau (1,4–2,7 dB)."
+  ],
+  "nhan_xet": "Đạt: hai vệt quét xuống rõ, có đuôi nổ, khác laser phe địch. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "SFX-205",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 5,89/5,90 s, 2 biến thể, đúng 3–6 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+   "Hai biến thể khác nhau 3,6 dB (lần 1 là 0,5 dB); bản xa nhỏ hơn 8,3/7,5 dB.",
+   "Tai máy hạng 8/8 (0,54/0,56), lẫn với nhà sập, núi lửa.",
+   "Đã bỏ 366090. 341178 và 410343 CC0 theo FSD50K, trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+   "Phần cát đổ yếu (1–4 kHz chỉ 12/7%); nâng lớp 97605 khoảng 4 dB sau cú trồi ở 2 s."
+  ],
+  "nhan_xet": "Đạt: rền dâng, cú trồi ở khoảng 2 s, có tiếng gầm rồi cát đổ. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

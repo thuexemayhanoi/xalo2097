@@ -6,11 +6,11 @@
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 132929",
-      "ten": "Explosion and Rubble/Debris",
-      "nguoi_thu": "CkSned",
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
       "giay_phep": "CC0 1.0",
-      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
     },
     {
       "ma": "freesound 237974",
@@ -20,11 +20,11 @@
       "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
     },
     {
-      "ma": "freesound 366086",
-      "ten": "Huge Explosion Part 3 - Long Crash",
-      "nguoi_thu": "benjaminharveydesign",
+      "ma": "freesound 401630",
+      "ten": "Booms.wav",
+      "nguoi_thu": "studiomandragore",
       "giay_phep": "CC0 1.0",
-      "sha256": "9db4be13599776f0bc4dc9e0652e5a608880d9041820752730464187a09be24a"
+      "sha256": "076ebcf3fecaaecd94d3ff2778755005037009973b0305f75d5bb33b45a53965"
     }
   ],
   "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
@@ -38,8 +38,8 @@
       "kenh": 1,
       "thoi_luong_giay": 21.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -22.67,
-      "san_dbfs": -47.4,
+      "rms_dbfs": -19.22,
+      "san_dbfs": -41.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -48,8 +48,8 @@
       "kenh": 1,
       "thoi_luong_giay": 21.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -30.71,
-      "san_dbfs": -54.5,
+      "rms_dbfs": -27.25,
+      "san_dbfs": -45.2,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -58,8 +58,8 @@
       "kenh": 1,
       "thoi_luong_giay": 21.3,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -22.15,
-      "san_dbfs": -45.9,
+      "rms_dbfs": -19.47,
+      "san_dbfs": -36.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -68,37 +68,34 @@
       "kenh": 1,
       "thoi_luong_giay": 21.3,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -30.52,
-      "san_dbfs": -53.2,
+      "rms_dbfs": -28.04,
+      "san_dbfs": -42.1,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 4701,
-  "diem_qa": 84,
+  "diem_qa": 86,
   "diem_thanh_phan": {
-    "nhan_ra": 21,
+    "nhan_ra": 22,
     "thoi_luong_nhip": 17,
     "do_day": 15,
     "hop_the_gioi": 13,
     "ky_thuat": 9,
-    "ho_so": 9
+    "ho_so": 10
   },
   "bang_chung_qa": [
-    "Một lần, dài 21,30 / 21,30 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 8,0–8,4 dB; biến thể khác nhau 0,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
-    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 52/25/8/3/0; 02: 52/27/7/2/0.",
-    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,66), gần với Giàn khoan bước đi (SFX-049), Bước chân robot 40 m (SFX-034); 02 hạng 1 (khớp 0,68), gần với Đê vỡ (SFX-142), Núi lửa phun (SFX-210).",
-    "Dài 21,3 giây. 77–79% năng lượng dưới 250 Hz, có lớp đất đá rơi trên phổ. Đúng yêu cầu rất trầm.",
-    "Nguồn: 132929, 237974, 366086 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
-    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+    "Dài 21,3/21,3 s, 2 biến thể, đúng 15–25 s. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 1/1 (0,76/0,75).",
+    "46–52% năng lượng dưới 60 Hz, khoảng 8% ở 1–4 kHz là đá rơi; cú lớn ở 14,6 s. Bản xa nhỏ hơn 8,1/8,5 dB.",
+    "Ba bản thu CC0, trang gốc đã được xem lại."
   ],
   "loi_con_lai": [
-    "Hai biến thể gần giống nhau (0,9 dB).",
-    "Chỉ 11% năng lượng trên 250 Hz. Nâng lớp đá rơi 2–3 dB cho loa nhỏ."
+    "Hai biến thể chỉ khác 0,9 dB, nghe gần như một."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "121",
+  "lan_kiem": 2,
+  "lo_v2": "143",
   "cap_nhat": "2026-12-24"
 }

@@ -1,0 +1,122 @@
+{
+  "ma": "SFX-177",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 315935",
+      "ten": "Door Bang 1.wav",
+      "nguoi_thu": "iamslenderman",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d344a1f1f6dc704dbdb47e6e953687a1639f13903a71668dcd01bccef1bf10b8"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "train wagons coupling with a loud metal bang",
+  "tep": [
+    {
+      "tep": "SFX-177-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.306,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.63,
+      "san_dbfs": -53.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-177-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.473,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.54,
+      "san_dbfs": -58.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-177-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.633,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.91,
+      "san_dbfs": -53.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-177-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.764,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.29,
+      "san_dbfs": -60.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-177-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.543,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.22,
+      "san_dbfs": -44.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-177-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.667,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.9,
+      "san_dbfs": -56.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17701,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Dài 2,31/2,63/2,54 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 5/42/16 (0,57/0,30/0,56).",
+    "Khác nhau giữa biến thể 11,3/2,7/9,4 dB; bản xa nhỏ hơn 7,9–10,4 dB.",
+    "Ba bản thu CC0, trang gốc đã được xem lại; món này không có lớp tổng hợp nên hồ sơ ghi đúng."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 là ba cú cửa đập (0,10; 0,83; 1,59 s), 60% dưới 60 Hz, không giống nối toa; sửa: dùng 340632 cỡ 0,5 và chỉ một cú chính.",
+    "Biến thể 01 và 03 cùng một bản thu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "144",
+  "cap_nhat": "2026-12-24"
+}

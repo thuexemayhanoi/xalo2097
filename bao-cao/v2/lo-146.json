@@ -1,0 +1,138 @@
+[
+ {
+  "ma": "NHAC-004",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 43,91 s, đỉnh −4,0 dBFS, −14,0 LUFS, 5 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Câu mở mới là Rê Đô Rê Si La | Si Đô Si La. So máy quãng nối tiếp với khoảng 60 bài quen: không trùng từ 4 nốt đầu trở lên; đã hết giống Silent Night.",
+   "Không có nốt ngân nào chọi nửa cung với hòa âm; 192 nốt, không nốt nào kéo xa từ 4 nửa cung.",
+   "Kết tắt hẳn: −58 dB ở 0,25 s cuối."
+  ],
+  "loi_con_lai": [
+   "Hai chỗ kết câu (phách 28–31 và 52–55) giai điệu về Sol nhưng bè đệm vẫn ở Rê bảy; đổi hợp âm sang Sol cho trọn câu."
+  ],
+  "nhan_xet": "Đạt: lỗi trùng Silent Night đã sửa. Kèn trầm và dây búng hợp tính mộc mạc của Ông Bảy. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "NHAC-021",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 55,15 s, đỉnh −4,0 dBFS, −13,7 LUFS, 4 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Hòa âm đã khớp: Đô thăng (36,4–39,1 s) nay nằm trên hợp âm Rê, câu giọng Mi (từ 43,6 s) nằm trên hợp âm Mi.",
+   "Độ to mở dần từ −35 lên −14 dB, đúng tên \"Phát hiện sự thật\".",
+   "Nốt cuối hết ở 52,8 s, đuôi tắt về −70 dB, không bị cắt."
+  ],
+  "loi_con_lai": [
+   "status.json chưa ghi lớp điện tử tự tổng hợp (nền ngân), chỉ ghi bộ mẫu VSCO.",
+   "6/140 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (kèn cor)."
+  ],
+  "nhan_xet": "Đạt: lỗi lệch hòa âm ở cao trào đã sửa đúng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "NHAC-023",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 57,42 s, đỉnh −4,0 dBFS, −14,1 LUFS, 3 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Đã đổi từ cả bè cello sang violin độc tấu (SViolinVib): đúng yêu cầu một nhạc cụ.",
+   "Nốt cuối hết ở 55,1 s, đuôi tắt về −62 dB, không còn bị cắt.",
+   "Không chọi hòa âm; so khoảng 60 bài quen không trùng câu mở."
+  ],
+  "loi_con_lai": [
+   "status.json chưa ghi lớp không khí phòng tự tổng hợp.",
+   "Bè nền mảnh chỉ −40 dB, gần như không nghe thấy.",
+   "Nốt ngân dài 4–7 phách được nối dài từ mẫu, có thể lộ chỗ nối; cần người nghe."
+  ],
+  "nhan_xet": "Đạt: cả ba lỗi chính lần 1 về nhạc cụ và đoạn kết đã sửa. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "NHAC-030",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 63,66 s, đỉnh −4,0 dBFS, −13,2 LUFS, 3 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Câu mở mới là Đô Rê La Đô Sol Mi Rê, mỗi nốt 2–8 phách; hết giống Zarathustra, so khoảng 60 bài quen không trùng.",
+   "Không có nốt ngân nào chọi nửa cung với hòa âm.",
+   "Nốt cuối hết ở 60,0 s, đuôi tắt về −70 dB."
+  ],
+  "loi_con_lai": [
+   "Khoảng 1,5 s cuối dưới −45 dB, có thể cắt.",
+   "11/128 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (cor, violin, trống định âm)."
+  ],
+  "nhan_xet": "Đạt: rộng, chậm, dâng dần, đúng chất kỳ vĩ. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "NHAC-037",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 180,85 s, đúng 3 phút, đỉnh −4,0 dBFS, −13,9 LUFS, 8 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+   "Đã thêm chủ đề Điều Phối (34–41 s) và Drovik (khoảng 112,5–125 s, kèn trombone).",
+   "Khoảng trống dưới −45 dB ở 36,5–39,3 s không còn; đoạn này nay −36 đến −42 dB.",
+   "Kết tắt dần về −72 dB, không bị cắt."
+  ],
+  "loi_con_lai": [
+   "Vẫn thiếu chủ đề Kẻ Nuốt Sao (NHAC-043: Sol, La giáng, Mi giáng rất trầm). Đoạn KL ở 93 s là chủ đề khủng long. Sửa: chèn ba nốt đó cho tuba và trombone trước cao trào ở 100 s.",
+   "Đoạn 33–39 s nhỏ hơn phần quanh nó khoảng 18 dB, chủ đề Điều Phối dễ bị bỏ qua; nâng 8–10 dB.",
+   "Bản tổng vẫn chia 2 tệp (149,42 + 31,43 s), phải ghép khi dùng.",
+   "105/1034 nốt kéo xa 4–8 nửa cung; status.json chưa ghi tiếng xung điện tử tự tổng hợp."
+  ],
+  "nhan_xet": "Đạt: gom được gần hết các chủ đề, có mở, cao trào và kết. Chưa đủ mọi chủ đề vì thiếu Kẻ Nuốt Sao. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: nhận ra nhạc kết gom chủ đề, 180,85 s, không vỡ tiếng, tệp mở được, có ảnh phổ và status.json, giai điệu tự viết, mẫu nhạc cụ CC0. Chưa có người nghe."
+  }
+ }
+]

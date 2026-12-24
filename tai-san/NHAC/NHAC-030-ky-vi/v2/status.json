@@ -1,0 +1,106 @@
+{
+  "ma": "NHAC-030",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSusVib",
+      "ContrabassSusVB",
+      "FHornSus",
+      "GM-StylePerc",
+      "OrganLoud",
+      "OrganLoudPedal",
+      "Timpani",
+      "TromboneSus",
+      "TrumpetSus",
+      "TubaSus",
+      "TubularBells",
+      "ViolaEnsSusVib",
+      "ViolinEnsSusVib"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      60
+    ]
+  ],
+  "so_not": 134,
+  "diem_cat_giay": [
+    16.0,
+    32.0,
+    48.0
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nền ngân",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-030-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 63.66,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.11
+    },
+    {
+      "tep": "NHAC-030-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 63.66,
+      "dinh_dbfs": -8.81,
+      "rms_dbfs": -29.69
+    },
+    {
+      "tep": "NHAC-030-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 63.66,
+      "dinh_dbfs": -6.68,
+      "rms_dbfs": -21.97
+    },
+    {
+      "tep": "NHAC-030-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 63.66,
+      "dinh_dbfs": -6.49,
+      "rms_dbfs": -20.44
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 30,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 63,66 s, đỉnh −4,0 dBFS, −13,2 LUFS, 3 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+    "Câu mở mới là Đô Rê La Đô Sol Mi Rê, mỗi nốt 2–8 phách; hết giống Zarathustra, so khoảng 60 bài quen không trùng.",
+    "Không có nốt ngân nào chọi nửa cung với hòa âm.",
+    "Nốt cuối hết ở 60,0 s, đuôi tắt về −70 dB."
+  ],
+  "loi_con_lai": [
+    "Khoảng 1,5 s cuối dưới −45 dB, có thể cắt.",
+    "11/128 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (cor, violin, trống định âm)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "146",
+  "cap_nhat": "2026-12-24"
+}

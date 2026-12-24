@@ -1,0 +1,101 @@
+{
+  "ma": "NHAC-004",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "BassoonVib",
+      "ClarinetSus",
+      "ContrabassPizz",
+      "GM-StylePerc",
+      "SViolinVib-Quiet",
+      "ViolaEnsPizz",
+      "ViolinEnsPizz"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      92
+    ]
+  ],
+  "so_not": 240,
+  "diem_cat_giay": [
+    5.22,
+    15.65,
+    20.87,
+    31.3,
+    41.74
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-004-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 43.91,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.76
+    },
+    {
+      "tep": "NHAC-004-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 43.91,
+      "dinh_dbfs": -7.6,
+      "rms_dbfs": -20.87
+    },
+    {
+      "tep": "NHAC-004-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 43.91,
+      "dinh_dbfs": -8.06,
+      "rms_dbfs": -26.51
+    },
+    {
+      "tep": "NHAC-004-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 43.91,
+      "dinh_dbfs": -6.58,
+      "rms_dbfs": -20.12
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 43,91 s, đỉnh −4,0 dBFS, −14,0 LUFS, 5 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+    "Câu mở mới là Rê Đô Rê Si La | Si Đô Si La. So máy quãng nối tiếp với khoảng 60 bài quen: không trùng từ 4 nốt đầu trở lên; đã hết giống Silent Night.",
+    "Không có nốt ngân nào chọi nửa cung với hòa âm; 192 nốt, không nốt nào kéo xa từ 4 nửa cung.",
+    "Kết tắt hẳn: −58 dB ở 0,25 s cuối."
+  ],
+  "loi_con_lai": [
+    "Hai chỗ kết câu (phách 28–31 và 52–55) giai điệu về Sol nhưng bè đệm vẫn ở Rê bảy; đổi hợp âm sang Sol cho trọn câu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "146",
+  "cap_nhat": "2026-12-24"
+}

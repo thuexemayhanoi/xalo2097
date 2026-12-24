@@ -1,66 +1,122 @@
 {
   "ma": "SFX-114",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 60380",
+      "ten": "clothes into rucksack and zip up 001.WAV",
+      "nguoi_thu": "uwesoundboiz",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3706f06b6cc6a1e45cf543ee5fceb3781c4ac5b466a0b4446358c0b71f25d7b6"
+    },
+    {
+      "ma": "freesound 208689",
+      "ten": "jacket zipping and rustling",
+      "nguoi_thu": "Ownederd",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9db08d5fcd1ca12fc3ee59b2f94b437283b1678d1121dd5af02d5063e12e696c"
+    },
+    {
+      "ma": "freesound 381656",
+      "ten": "oblékání a svlékání bundy - dressing and undressing jackets.wav",
+      "nguoi_thu": "13FPanska_Prochazkova_Lucie",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5b63a18e1d217e4c3899014082a4fc8825da1e9480ae563d5b1a71f96acdd60b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "cloth rustling, clothes fabric movement",
   "tep": [
     {
       "tep": "SFX-114-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.075,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.303,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.29,
+      "san_dbfs": -23.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-114-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.61,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.79,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.19,
+      "san_dbfs": -52.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-114-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.133,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.384,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.81,
+      "san_dbfs": -30.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-114-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.169,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.785,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.59,
+      "san_dbfs": -54.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-114-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.145,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.305,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.93,
+      "san_dbfs": -24.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-114-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.363,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.742,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.75,
+      "san_dbfs": -54.6,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11401,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 2,30/2,38/2,31 s, 3 biến thể. 48 kHz 24 bit, 0 mẫu chạm trần, tự đo khớp do-sfx.json.",
+    "Phần dưới 250 Hz chỉ còn 1–8%, không còn tiếng tách lẻ ở 2,25 s: hai lỗi lần 1 đã sửa.",
+    "Tai máy hạng 6/9/20 (0,43/0,36/0,42), lẫn với bước trên tuyết, tuyết lở.",
+    "Đỉnh thật biến thể 01 là −2,2 dBTP (đỉnh mẫu −4,0). Ba bản thu quần áo thật, CC0; trang gốc chưa được xem lại."
+  ],
+  "loi_con_lai": [
+    "RMS −16 đến −18 dB, quá to và đặc so với tiếng vải; khi dựng hạ khoảng 12 dB.",
+    "Đỉnh thật biến thể 01 vượt −3 dBTP; hạ 1 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "143",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,0 +1,146 @@
+{
+  "ma": "NHAC-037",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "BassoonVib",
+      "CelloEnsSpic",
+      "CelloEnsSusVib",
+      "CelloEnsSusVib-Quiet",
+      "ContrabassSpic",
+      "ContrabassSusVB",
+      "ContrabassSusVB-Quiet",
+      "FHornSus",
+      "GM-StylePerc",
+      "Glockenspiel",
+      "Marimba",
+      "SViolinVib",
+      "SViolinVib-Quiet",
+      "Timpani",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TrumpetSus",
+      "TubaStac",
+      "TubaSus",
+      "TubularBells",
+      "UprightPiano",
+      "ViolaEnsSusVib",
+      "ViolaEnsSusVib-Quiet",
+      "ViolinEnsSusVib",
+      "ViolinEnsSusVib-Quiet",
+      "Xylophone"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      61
+    ],
+    [
+      40,
+      71
+    ],
+    [
+      112,
+      78
+    ],
+    [
+      176,
+      56
+    ]
+  ],
+  "so_not": 1843,
+  "diem_cat_giay": [
+    19.67,
+    39.34,
+    52.87,
+    66.39,
+    86.67,
+    100.19,
+    124.8,
+    149.42
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-037-mix-phan1.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 149.42,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.33
+    },
+    {
+      "tep": "NHAC-037-mix-phan2.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 31.43,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.34
+    },
+    {
+      "tep": "NHAC-037-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 180.85,
+      "dinh_dbfs": -5.79,
+      "rms_dbfs": -27.47
+    },
+    {
+      "tep": "NHAC-037-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 180.85,
+      "dinh_dbfs": -5.92,
+      "rms_dbfs": -22.32
+    },
+    {
+      "tep": "NHAC-037-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 180.85,
+      "dinh_dbfs": -6.73,
+      "rms_dbfs": -25.03
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 37,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Dài 180,85 s, đúng 3 phút, đỉnh −4,0 dBFS, −13,9 LUFS, 8 điểm cắt. 48 kHz 24 bit, ba lớp cộng lại khớp bản tổng.",
+    "Đã thêm chủ đề Điều Phối (34–41 s) và Drovik (khoảng 112,5–125 s, kèn trombone).",
+    "Khoảng trống dưới −45 dB ở 36,5–39,3 s không còn; đoạn này nay −36 đến −42 dB.",
+    "Kết tắt dần về −72 dB, không bị cắt."
+  ],
+  "loi_con_lai": [
+    "Vẫn thiếu chủ đề Kẻ Nuốt Sao (NHAC-043: Sol, La giáng, Mi giáng rất trầm). Đoạn KL ở 93 s là chủ đề khủng long. Sửa: chèn ba nốt đó cho tuba và trombone trước cao trào ở 100 s.",
+    "Đoạn 33–39 s nhỏ hơn phần quanh nó khoảng 18 dB, chủ đề Điều Phối dễ bị bỏ qua; nâng 8–10 dB.",
+    "Bản tổng vẫn chia 2 tệp (149,42 + 31,43 s), phải ghép khi dùng.",
+    "105/1034 nốt kéo xa 4–8 nửa cung; status.json chưa ghi tiếng xung điện tử tự tổng hợp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "146",
+  "cap_nhat": "2026-12-24"
+}
