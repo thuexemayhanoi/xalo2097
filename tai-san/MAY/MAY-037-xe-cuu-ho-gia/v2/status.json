@@ -1,0 +1,75 @@
+{
+  "ma": "MAY-037",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 98296,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.637,
+    5.482,
+    2.27
+  ],
+  "kich_thuoc_v2_m": [
+    2.557,
+    5.735,
+    2.303
+  ],
+  "object_v1_giu_ten": 27,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 14,
+  "khop": [
+    "MAY-037_khop_lai_T",
+    "MAY-037_khop_banh_1",
+    "MAY-037_khop_lai_P",
+    "MAY-037_khop_banh_2",
+    "MAY-037_khop_banh_3",
+    "MAY-037_khop_banh_4",
+    "MAY-037_khop_den_xoay_1",
+    "MAY-037_khop_den_xoay_2",
+    "MAY-037_khop_moc_dung_dua"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-037.blend"
+  ],
+  "vat_lieu": [
+    "MAY-037_VL-001",
+    "MAY-037_VL-002",
+    "MAY-037_VL-010",
+    "MAY-037_VL-017",
+    "MAY-037_VL-021",
+    "MAY-037_co_dai",
+    "MAY-037_da_cu",
+    "MAY-037_gam_xe",
+    "MAY-037_nen_so",
+    "MAY-037_reu",
+    "MAY-037_reu_vang",
+    "MAY-037_son_dam",
+    "MAY-037_son_vo",
+    "MAY-037_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 37,
+  "giay_render": {
+    "preview.png": 105.39,
+    "goc-02.png": 106.55,
+    "goc-03.png": 99.13,
+    "goc-04.png": 75.17,
+    "can-canh.png": 154.71,
+    "turn.mp4": 377.4
+  },
+  "ram_dinh_mib": 1000.5,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-037",
+  "ghi_chu": "Xe cứu hộ già: hai đèn xoay còn quay chậm. Khớp: hai chóa đèn, móc cẩu, bốn bánh, lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

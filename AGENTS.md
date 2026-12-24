@@ -190,7 +190,7 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 - **V1 không được xuất hiện trong phim đăng YouTube.**
 - **Ngưỡng V2 là 70** (7/10) cho mọi loại, chủ dự án chốt ngày 24/12/2026 để làm nhanh hơn (trước đó là 85, rồi 77). Tài liệu cũ ghi 85 hoặc 77 thì theo 70. Món đủ 70 ở lần chấm đầu thì ghi `Đạt`, push, làm món kế tiếp; không dựng lại chỉ để lên điểm, lỗi nhỏ ghi vào `loi_con_lai`.
 - Hạ ngưỡng không đổi thang điểm và không đổi hai điều: vẫn phải có người chấm độc lập, và lỗi loại ngay ở mục 8 vẫn loại dù đủ điểm. V1 giữ 40, V3 giữ 92.
-- **Giọng đọc** (`GIONG`): chủ dự án duyệt ngày 24/12/2026. Người chấm độc lập chấm bằng máy (Whisper kiểm chữ, đo âm lượng, đỉnh, ảnh phổ) và ghi rõ trong `status.json` là chưa có người nghe; đủ 70 thì ghi `Đạt` và push.
+- **Giọng đọc, tiếng động, nhạc** (`GIONG`, `SFX`, `NHAC`): chủ dự án duyệt ngày 24/12/2026 cách chấm bằng máy, và cho đẩy tệp WAV lên `lam-v2` dù kho lên khoảng 6,5 GB. Người chấm độc lập chấm bằng máy (giọng: Whisper kiểm chữ; tiếng động: máy nhận dạng tiếng; tất cả: đo âm lượng, đỉnh, vòng lặp, ảnh phổ, công cụ `cong-cu/v2/do_am.py`) và ghi rõ trong `status.json` là chưa có người nghe; đủ 70 thì ghi `Đạt` và push.
 - Nâng cấp bằng cách sửa script cũ. Giữ nguyên mã, tên object, gốc tọa độ và tỷ lệ để cảnh đã dựng không bị vỡ.
 - Trước khi nâng cấp, commit bản đang đạt để có thể quay lại.
 
