@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-138",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
   "tam_giac": 11296,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,13 +35,38 @@
   },
   "ram_dinh_mib": 747.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Đường sóng cháy thành trắng, ánh xanh lạnh còn yếu (can-canh.png, 45-630 × 58-420; vật liệu anh_xanh). Giảm cường độ từ 9 còn khoảng 4.",
+    "Chữ ĐỘ SÂU 9 m và CẢM BIẾN 09 nằm đè vạch lưới, chữ nhỏ khó đọc ở preview (490-529 × 72-82; object chu_man, luoi_toa_do). Dừng lưới dưới dòng chữ, tăng cỡ chữ.",
+    "Dây cáp sau cắt cụt trên sàn (goc-2.png, 246-290 × 208-250; object cap).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "V2 dựng mới bằng mã, không còn dùng hình từ glb của V1"
+  "ghi_chu": "V2 dựng mới bằng mã, không còn dùng hình từ glb của V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc chỗ nghi ngờ.",
+    "Mở .blend: 11.296 tam giác, 0,826×0,723×0,755 m, đáy z = 0. Vỏ V2 dựng mới bằng mã, không thư viện ngoài.",
+    "Phóng to chữ CẢM BIẾN 09 và ĐỘ SÂU 9 m: đủ dấu, không có biểu tượng thật.",
+    "Hệ mét, đủ tên và vị trí object V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài; có nguồn và giấy phép, không logo, không địa danh thật.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "83"
 }

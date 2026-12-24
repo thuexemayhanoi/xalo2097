@@ -1,13 +1,13 @@
 {
   "ma": "DAOCU-131",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": null,
-  "qa": "Bản sửa đã đúng dáng giấy mỏng và chữ Việt, nhưng góc 640×360 thấy vé còn lơ lửng khỏi mép đỡ. Không bàn giao bản nháp, kiểm lại bằng ảnh và Blender sau lượt đầu.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Mở lại .blend và ảnh 640×360: nhận ra ngay vé tàu, 0,18×0,08 m, đáy ở z = 0,6 mm, chỉ mép phải cong lên 10 mm nên không còn lơ lửng, chữ Việt đủ dấu; có ảnh, status.json, nguồn và giấy phép. status.json V1 còn ghi Lỗi, cần cập nhật.",
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản thô V1"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24"
 }

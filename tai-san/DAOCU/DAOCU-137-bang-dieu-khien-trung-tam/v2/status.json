@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 13896,
+  "tam_giac": 14200,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.23,
@@ -29,11 +29,11 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 19.78,
-    "goc-2.png": 6.53,
-    "can-canh.png": 12.22
+    "preview.png": 12.04,
+    "goc-2.png": 3.95,
+    "can-canh.png": 11.7
   },
-  "ram_dinh_mib": 745.5,
+  "ram_dinh_mib": 760.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [],

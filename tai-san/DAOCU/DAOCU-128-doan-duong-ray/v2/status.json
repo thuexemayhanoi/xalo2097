@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-128",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 10148,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,13 +39,39 @@
   },
   "ram_dinh_mib": 811.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Khổ ray hẹp hơn khổ tiêu chuẩn 1,435 m khoảng 74 mm vì lấy theo tim ray. Hồ sơ ghi \"ray đúng khổ\" là chưa đúng. Dịch mỗi ray ra 37 mm hoặc sửa ghi chú.",
+    "Vạch đen khe nối thò ra ngoài đầu ray như que đen (can-canh.png, 296-319 × 121-127; vật liệu khe_ray, object lap_lach). Thu vào trong đầu ray.",
+    "Tà vẹt sáng và sạch như gỗ mới, không hợp ray gỉ nặng. Làm sậm, thêm vệt gỉ dưới đế ray.",
+    "Đá ba lát chỉ có ở ảnh thử, mép trước còn lơ lửng (preview.png, 480-800 × 280-400). Khi vào phim cần nền đá thật ở mã bối cảnh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.8,
     "da_khep": 8,
     "con_ho": []
   },
-  "ghi_chu": "Ray đúng khổ và nối tiếp được theo trục Y (dài 5,66 m); đá ba lát chỉ để xem thử"
+  "ghi_chu": "Ray đúng khổ và nối tiếp được theo trục Y (dài 5,66 m); đá ba lát chỉ để xem thử",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc chỗ nghi ngờ.",
+    "Mở .blend: 10.148 tam giác, 2,628×5,66×0,409 m, thấp nhất -0,8 mm do gốc cỏ. Đá ba lát 98.400 tam giác nằm trong nhóm chỉ để chụp ảnh nên không tính.",
+    "Đo khổ ray: giữa hai mép trong đầu ray 1,361 m; giữa hai tim ray 1,436 m.",
+    "Hệ mét, đủ tên và vị trí object V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài; có nguồn và giấy phép, không logo, không địa danh thật.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "83"
 }
