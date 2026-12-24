@@ -1,0 +1,355 @@
+[
+ {
+  "ma": "GIONG-012",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,66 dBFS, đỉnh thật đo 4 lần mẫu −3,65. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,36 giây.",
+   "Độ to gần đúng −22,9 đến −19,3 LUFS, lệch chuẩn 1,1 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 140 Hz. Nhịp 4,39 âm tiết mỗi giây (3,9–5,3), bỏ quãng nghỉ là 4,83. Có 9 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,28 giây. Tỷ số họa âm trên nhiễu 8,2 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,52 âm tiết/giây, độ to giãn 3,1 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,95, trung bình 3,83. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 13,6%, tệp giao sai 20,9% (tệp chép có sẵn) và 19,6% (tự chép lại bằng Whisper small).",
+   "Phổ tối nhất trong 7 giọng thường của lô (12 đến 18): ở 4 kHz thấp hơn đỉnh 42 dB (giọng 13 và 16 thấp hơn 26–27 dB).",
+   "Mỉa mai cao hơn bình tĩnh 1,8 nửa cung và chậm hơn. Giận dữ to hơn bình tĩnh 2,4 dB, nhanh hơn. Khác nhau đo được.",
+   "So từng câu: \"vui tính\" ra \"dưu tính\", \"đèn vàng\" ra \"điện dàng\", \"một vòng\" ra \"một dòng\". Giọng gốc Minh Triết là miền Nam, nên v thành d nhiều khả năng là do vùng miền, không phải nuốt chữ.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Câu 06 \"cặp đèn vàng\" và câu 09 \"Đua một vòng… chìa khóa\" máy chép sai cả hai lần (37,5% và 40%). Đây là hai câu quan trọng, nên đọc lại lượt khác (bản đọc thô đã sai 25% và 30%) hoặc giảm khàn giận dữ từ 0,16 xuống khoảng 0,08.",
+   "Yêu cầu \"lớn\": thiếu dải 3–5 kHz nên có thể nghe bí. Nên nâng khoảng 4 dB quanh 3,2 kHz.",
+   "Quyết đoán và bình tĩnh gần nhau (lệch 0,1 nửa cung, 1 dB).",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Số đo khớp nam trung niên, 5 cảm xúc tách được. Lời hơi mờ ở 2 câu, giọng tối so với chữ \"lớn\". Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-013",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 17,
+   "do_day": 17,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,73 dBFS, đỉnh thật đo 4 lần mẫu −3,73. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,24 giây.",
+   "Độ to gần đúng −23,9 đến −20,4 LUFS, lệch chuẩn 1,1 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 216 Hz. Nhịp 2,89 âm tiết mỗi giây (2,7–3,1), bỏ quãng nghỉ là 3,44. Có 17 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,34 giây. Tỷ số họa âm trên nhiễu 11,6 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,6 nửa cung, nhịp giãn 0,56 âm tiết/giây, độ to giãn 3,4 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 1,00, trung bình 2,83. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 3,8%, tệp giao sai 9,7% (tệp chép có sẵn) và 9,7% (tự chép lại bằng Whisper small).",
+   "Chậm nhất trong 11 giọng, nghỉ dài 0,3–0,8 giây giữa hai vế: khớp chữ \"chắc\" và tuổi cao.",
+   "So từng câu: \"Nước giếng\" ra \"Nước diễn\", \"Làng\" ra \"Làm\", \"đuốc\" ra \"đốt\". Các từ còn lại đúng.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Cao độ 216 Hz cao hơn cả bác sĩ 40 tuổi (205 Hz). Số đo chưa nói lên tuổi 60. Nên hạ thêm 1,5–2 nửa cung, về khoảng 190–197 Hz.",
+   "Câu 01 đoạn \"Nước giếng chia đều\" máy chép sai cả hai lần, nên nghe lại.",
+   "Quyết đoán và bình tĩnh gần nhau (0,4 nửa cung, 0,6 dB).",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Giọng nữ rõ, chậm và chắc theo số đo. Điểm yếu là cao độ còn trẻ so với tuổi 60. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-014",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 17,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,77 dBFS, đỉnh thật đo 4 lần mẫu −3,76. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,24 giây.",
+   "Độ to gần đúng −24,7 đến −20,2 LUFS, lệch chuẩn 1,4 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 205 Hz. Nhịp 3,80 âm tiết mỗi giây (3,4–4,2), bỏ quãng nghỉ là 4,31. Có 11 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,30 giây. Tỷ số họa âm trên nhiễu 13,0 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,6 nửa cung, nhịp giãn 0,32 âm tiết/giây, độ to giãn 4,1 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 0,58, trung bình 2,14. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 3,5%, tệp giao sai 6,0% (tệp chép có sẵn) và 6,0% (tự chép lại bằng Whisper small).",
+   "Họa âm sạch (13,0 dB), nhịp đều: khớp chữ \"bình tĩnh\". Căng thẳng to hơn buồn 4,1 dB.",
+   "Lời rõ, không câu nào sai quá 15%. Chỉ lệch \"Thở\" ra \"cờ\", \"rửa\" ra \"sửa\", \"trực\" ra \"trước\".",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Gần giọng An: hạng ba trong 231 cặp, cao độ 205 so với 218 Hz. Hai người cùng có mặt ở phim 9, 12, 13, 20, 33. Nên hạ bác sĩ thêm khoảng 1 nửa cung hoặc cỡ thanh quản 0,97.",
+   "Câu 10 có biên nhận giọng thấp thứ nhì trong 110 câu (0,58), dễ lẫn với giọng trưởng làng (GIONG-013).",
+   "Câu 06 có tiếng bụp trầm ở phụ âm, thấp hơn đỉnh 20 dB. Nên cắt dưới 90 Hz.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Rõ lời, đều, đúng khung nữ trưởng thành. Việc cần để ý là gần giọng An trong cùng phim. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-015",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −4,08 dBFS, đỉnh thật đo 4 lần mẫu −4,08. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,27 giây.",
+   "Độ to gần đúng −22,9 đến −20,2 LUFS, lệch chuẩn 0,8 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 238 Hz. Nhịp 4,09 âm tiết mỗi giây (3,6–4,6), bỏ quãng nghỉ là 4,78. Có 10 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,29 giây. Tỷ số họa âm trên nhiễu 12,3 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 2,0 nửa cung, nhịp giãn 0,54 âm tiết/giây, độ to giãn 2,4 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 1,32, trung bình 3,64. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 2,2%, tệp giao sai 7,7% (tệp chép có sẵn) và 12,1% (tự chép lại bằng Whisper small).",
+   "Dải tần hẹp: gần như hết ở 8,5 kHz (giọng 13, 16, 17 tới 13–14 kHz). Trên 8 kHz thấp hơn tổng 47–64 dB.",
+   "Mỉa mai và bình tĩnh gần như trùng: lệch 0,1 nửa cung, 0,16 âm tiết/giây, 0,2 dB.",
+   "Căng thẳng cao hơn bình tĩnh 1,8 nửa cung và to hơn 1,5 dB.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Mỉa mai chưa khác bình tĩnh trên số đo. Nên cho chậm hẳn (nhịp 0,88), nâng cao độ 1 nửa cung, kéo dài chữ cuối.",
+   "Câu 05 \"Bẻ lái!\" ra \"bày lại\", \"mở lại\"; câu 08 \"Tôi chặn… Đoàn xe\" ra \"Coi chặn… loàn xe\" ở cả hai lần chép. Nên đọc lại hai câu này.",
+   "Yêu cầu \"sắc\" nhưng thiếu hẳn dải trên 8,5 kHz. Nên thêm chút hài bậc cao hoặc đổi lượt đọc.",
+   "Câu 04 có tiếng bụp trầm thấp hơn đỉnh 17 dB, nên cắt dưới 90 Hz.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Đủ dùng, cao độ đúng nữ trẻ. Mỉa mai chưa tách, tiếng hẹp dải. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-016",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,79 dBFS, đỉnh thật đo 4 lần mẫu −3,79. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,25 giây.",
+   "Độ to gần đúng −22,2 đến −19,9 LUFS, lệch chuẩn 0,7 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 163 Hz. Nhịp 5,10 âm tiết mỗi giây (4,2–6,1), bỏ quãng nghỉ là 5,59. Có 8 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,23 giây. Tỷ số họa âm trên nhiễu 8,6 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,95 âm tiết/giây, độ to giãn 1,9 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 3,00, trung bình 3,67. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 3,0%, tệp giao sai 4,8% (tệp chép có sẵn) và 7,8% (tự chép lại bằng Whisper small).",
+   "Nhanh nhất trong 22 giọng, cao độ cao nhất trong nhóm nam của lô: khớp nam 22, nhanh.",
+   "Căng thẳng nhanh nhất (6,04 âm tiết/giây khi bỏ nghỉ) và to nhất. Lo lắng có đặt rung 7,4 Hz trong mã, chưa đo riêng được trên tệp giao.",
+   "Hai con số \"số chín\", \"ba mươi mét\" đều chép đúng.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Vui chưa bật lên: cao độ bằng mức trung bình, còn thấp hơn bình tĩnh 0,5 nửa cung và chậm nhất. Nên nâng khoảng 1,5 nửa cung, nhịp 1,08.",
+   "Câu 10 \"chắc bà ngất mất\" ra \"chắc bản mất mất\", câu 06 \"Xăng\" ra \"sẵn\" ở cả hai lần. Nên chậm lại 5% ở hai câu.",
+   "Câu 02 không có chỗ nghỉ, 6,1 âm tiết/giây, dễ mất chữ khi có tiếng động cơ.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Khớp yêu cầu rõ nhất trong nhóm nam giọng thường theo số đo. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-017",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 16,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −4,08 dBFS, đỉnh thật đo 4 lần mẫu −4,08. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,23 giây.",
+   "Độ to gần đúng −23,4 đến −20,4 LUFS, lệch chuẩn 0,9 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 267 Hz. Nhịp 4,37 âm tiết mỗi giây (3,8–5,2), bỏ quãng nghỉ là 4,89. Có 9 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,24 giây. Tỷ số họa âm trên nhiễu 13,5 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 2,5 nửa cung, nhịp giãn 0,64 âm tiết/giây, độ to giãn 2,9 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,67, trung bình 3,46. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 1,1%, tệp giao sai 6,1% (tệp chép có sẵn) và 6,1% (tự chép lại bằng Whisper small).",
+   "Họa âm sạch, ít nhiễu, độ to vừa: hợp chữ \"mềm\". Sợ hãi cao hơn bình tĩnh 2,5 nửa cung.",
+   "So từng câu: 8/10 câu sai không quá 10%, câu 04, 07, 08, 09, 10 đúng hết ở bản chép có sẵn.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Câu 05 \"Tay ba lạnh ngắt\" ra \"Đây vào lạnh ngắt\" cả hai lần, bản đọc thô cũng sai. Đây là câu cảm xúc chính, cần đọc lại.",
+   "Cao độ 267 Hz, cao hơn cả robot trẻ em (258 Hz), nghe có thể trẻ hơn 24. Nên hạ khoảng 1 nửa cung.",
+   "Ấm áp và bình tĩnh còn gần nhau (0,9 nửa cung, 0,3 dB, cùng nhịp).",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Giọng nữ trẻ, sạch, đủ 5 cảm xúc. Cần sửa câu 05. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-018",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 17,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,74 dBFS, đỉnh thật đo 4 lần mẫu −3,74. Không vỡ, không cắt đỉnh. Im lặng đầu 0,11–0,13 giây, cuối 0,22–0,27 giây.",
+   "Độ to gần đúng −24,3 đến −20,4 LUFS, lệch chuẩn 1,4 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 118 Hz. Nhịp 3,57 âm tiết mỗi giây (3,0–3,9), bỏ quãng nghỉ là 4,19. Có 12 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,38 giây. Tỷ số họa âm trên nhiễu 8,3 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 2,0 nửa cung, nhịp giãn 0,53 âm tiết/giây, độ to giãn 3,6 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,57, trung bình 2,85. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 4,9%, tệp giao sai 10,8% (tệp chép có sẵn) và 6,9% (tự chép lại bằng Whisper small).",
+   "Trầm và chậm, năng lượng dưới 300 Hz chiếm phần lớn: khớp nam 55. Mệt mỏi nhỏ hơn bình tĩnh 2,2 dB, nghỉ 0,43–0,58 giây.",
+   "So từng câu: câu 03, 04, 07, 08 đúng hết khi bỏ dấu. Lệch \"Thêm\" ra \"Em\", \"kho thóc\" ra \"khô thấp\".",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Mệt mỏi và buồn gần như trùng (0,4 nửa cung, cùng độ to, 0,08 âm tiết/giây). Nên thêm hơi thở ra và nghỉ dài hơn cho mệt mỏi.",
+   "Hơi thở đầu câu chỉ có ở câu 01, câu 02 mệt mỏi thì không.",
+   "Câu 05 \"Đừng chen lấn! Phụ nữ\" và câu 01 chữ \"Thêm\" máy chép sai cả hai lần, nên nghe lại.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Khớp tuổi và vẻ mệt theo số đo, ấm và đều. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-019",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 16,
+   "do_day": 17,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,64 dBFS, đỉnh thật đo 4 lần mẫu −3,63. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,24 giây.",
+   "Độ to gần đúng −24,1 đến −20,5 LUFS, lệch chuẩn 1,2 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 140 Hz. Nhịp 4,19 âm tiết mỗi giây (3,7–4,9), bỏ quãng nghỉ là 4,58. Có 8 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,28 giây. Tỷ số họa âm trên nhiễu 8,1 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,68 âm tiết/giây, độ to giãn 3,2 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 0,96, trung bình 1,80. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 0,0%, tệp giao sai 1,9% (tệp chép có sẵn) và 2,8% (tự chép lại bằng Whisper small).",
+   "Méo kim loại có thật trong phổ: hai đỉnh cộng hưởng ở 4,3 và 6,7 ms, mạnh gấp 6,0 và 6,4 lần nền; giọng 12 và 18 không có. Điều biên 71 Hz gấp 1,9 lần nền.",
+   "Vẫn ấm: dưới 300 Hz chỉ kém tổng 2–4 dB, dải 3,4–5 kHz thấp hơn tổng 28–39 dB.",
+   "Lời rõ nhất trong 11 giọng dù có hiệu ứng, 8/10 câu đúng hết ở bản chép không dấu.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Câu 06 \"Ba hát con nghe nhé\" ra \"bà hát còn nghe\", \"3 hát còn ngày\". Nên nghe lại vì là câu cảm động.",
+   "Ấm áp và bình tĩnh gần nhau (0,4 nửa cung, 0,3 dB, cùng nhịp).",
+   "Âm sắc gần Thầy Lâm nhất (gần nhất trong 231 cặp) nhưng hai người không chung phim và cao độ khác hẳn (140 so với 97 Hz).",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Đo được cả méo kim loại lẫn nền ấm, lời vẫn rõ. Tốt nhất lô. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-020",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,74 dBFS, đỉnh thật đo 4 lần mẫu −3,73. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,12 giây, cuối 0,22–0,24 giây.",
+   "Độ to gần đúng −23,8 đến −20,0 LUFS, lệch chuẩn 1,2 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 71 Hz. Nhịp 3,33 âm tiết mỗi giây (3,0–3,8), bỏ quãng nghỉ là 3,80. Có 18 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,17 giây. Tỷ số họa âm trên nhiễu 1,4 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 0,6 nửa cung, nhịp giãn 0,95 âm tiết/giây, độ to giãn 3,5 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 6,53, trung bình 8,83. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 6,1%, tệp giao sai 18,3% (tệp chép có sẵn) và 18,3% (tự chép lại bằng Whisper small).",
+   "Trầm nhất trong 22 giọng. Kiểm bằng khoảng cách họa âm: 66–70 Hz, khớp với 71 Hz.",
+   "Mặt nạ thở có thật trong phổ: cộng hưởng ống ở 3,2 ms gấp 7,4 lần nền; tiếng hơi 0,3 giây trước cả 10 câu, thấp hơn lời 15–20 dB; lời bị lọc trên 5,2 kHz.",
+   "Lời mờ đi do xử lý, không phải do giọng đọc: câu 05 thô sai 25%, sau xử lý 62,5%; câu 06 thô 0%, sau xử lý 37,5%; câu 04 từ 27% lên 36%.",
+   "Đã hạ 3,2 nửa cung và đổi cỡ thanh quản 0,85 nên khác hẳn giọng gốc. Tên phe trong lời là hư cấu, không có khẩu hiệu có thật.",
+   "Cao độ gần như không đổi theo cảm xúc (0,6 nửa cung), khác nhau chủ yếu ở nhịp và độ to.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Câu 05 \"Ai ra lệnh rút lui? Bước lên đây!\" và câu 06 \"Nghiền nát chiếc xe tải\" máy không chép ra được, cả hai lần. Cách sửa: giảm trộn cộng hưởng 3,2 ms từ 0,28 xuống 0,15, giảm khàn khi giận từ 0,26 xuống khoảng 0,12, nâng 3 dB ở 2,5–3 kHz thay vì cắt 3 dB.",
+   "Tiếng hơi chỉ có một kiểu hít ở đầu câu, cách lời đúng 0,05 giây ở cả 10 câu, không có hơi ra. Nên thêm hơi ra cuối câu và đổi độ dài.",
+   "Câu 04 \"Bình Đoàn Hắc Thiết\" ra \"hát thiết\", tên riêng cần nghe lại.",
+   "Giọng gốc tên \"Adam\", trùng tên một giọng thương mại quen tai của dịch vụ khác. Gói không ghi nguồn gốc giọng này, máy không xác minh được. Chủ dự án nên nghe, hoặc đổi sang giọng gốc khác như bản V1 (Hải Đăng).",
+   "Giọng trầm qua mặt nạ thở dễ gợi tới nhân vật phản diện phim đã có. Cần người nghe xác nhận là không giống.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Trầm, chậm, đúng chất mặt nạ thở. Hai câu giận dữ mất lời do hiệu ứng. Không thấy dấu hiệu nhái người thật trong số đo và hồ sơ, nhưng máy không khẳng định được. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "GIONG-022",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 14,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −4,47 dBFS, đỉnh thật đo 4 lần mẫu −4,46. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,23–0,32 giây.",
+   "Độ to gần đúng −23,6 đến −20,8 LUFS, lệch chuẩn 1,0 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 258 Hz. Nhịp 3,82 âm tiết mỗi giây (3,4–4,9), bỏ quãng nghỉ là 4,21. Có 8 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,21 giây. Tỷ số họa âm trên nhiễu 13,0 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,3 nửa cung, nhịp giãn 1,27 âm tiết/giây, độ to giãn 2,0 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 0,55, trung bình 3,79. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 2,5%, tệp giao sai 5,4% (tệp chép có sẵn) và 8,2% (tự chép lại bằng Whisper small).",
+   "Trẻ em: cộng hưởng miệng cao nhất trong 22 giọng (F2 khoảng 2.120 Hz, F4 khoảng 4.930 Hz), tức thanh quản ngắn hơn giọng người lớn.",
+   "Tổng hợp: cao độ bám bậc nửa cung (0,20–0,40, giọng người 17 đối chứng 0,08), điều biên 48 Hz gấp 1,7 lần nền, cộng hưởng 5,8 ms gấp 3,2 lần nền.",
+   "Tò mò cao hơn bình tĩnh 1,1 nửa cung; câu 02 lên tới 320 Hz.",
+   "So từng câu: câu 01, 02, 04, 07, 08, 09, 10 đúng hết khi bỏ dấu.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Yêu cầu \"nói từng cụm ngắn\" chưa đạt đủ: câu 01 và 02 chỉ ngừng khoảng 0,1–0,2 giây ở một dấu chấm, câu 05 gần như không ngừng. \"Vì sao. Nước rơi.\" nối liền nhau. Nên chèn nghỉ 0,3–0,45 giây ở mỗi dấu chấm.",
+   "Câu 03 \"Em biết đếm! … Bảy!\" máy chép sai cả hai lần (\"bây\", \"bình tĩnh là… bay\"), câu 06 \"tháo pin\" ra \"theo pin\". Nên đọc lại.",
+   "Vui và bình tĩnh còn gần nhau (0,5 nửa cung, cùng độ to).",
+   "Cao độ 258 Hz thấp hơn giọng nữ 24 tuổi (267 Hz). Nên nâng thêm 1,5–2 nửa cung.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Đo được chất trẻ em và chất máy, lời rõ. Thiếu quãng nghỉ giữa cụm. Giọng gốc là giọng nữ có sẵn trong gói (Quỳnh Anh), thêm hiệu ứng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

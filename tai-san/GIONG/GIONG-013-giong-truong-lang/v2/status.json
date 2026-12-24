@@ -1,0 +1,57 @@
+{
+  "ma": "GIONG-013",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Kim Thanh\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-013-01.wav",
+    "GIONG-013-02.wav",
+    "GIONG-013-03.wav",
+    "GIONG-013-04.wav",
+    "GIONG-013-05.wav",
+    "GIONG-013-06.wav",
+    "GIONG-013-07.wav",
+    "GIONG-013-08.wav",
+    "GIONG-013-09.wav",
+    "GIONG-013-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 17,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,73 dBFS, đỉnh thật đo 4 lần mẫu −3,73. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,24 giây.",
+    "Độ to gần đúng −23,9 đến −20,4 LUFS, lệch chuẩn 1,1 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 216 Hz. Nhịp 2,89 âm tiết mỗi giây (2,7–3,1), bỏ quãng nghỉ là 3,44. Có 17 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,34 giây. Tỷ số họa âm trên nhiễu 11,6 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 1,6 nửa cung, nhịp giãn 0,56 âm tiết/giây, độ to giãn 3,4 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 1,00, trung bình 2,83. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 3,8%, tệp giao sai 9,7% (tệp chép có sẵn) và 9,7% (tự chép lại bằng Whisper small).",
+    "Chậm nhất trong 11 giọng, nghỉ dài 0,3–0,8 giây giữa hai vế: khớp chữ \"chắc\" và tuổi cao.",
+    "So từng câu: \"Nước giếng\" ra \"Nước diễn\", \"Làng\" ra \"Làm\", \"đuốc\" ra \"đốt\". Các từ còn lại đúng.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Cao độ 216 Hz cao hơn cả bác sĩ 40 tuổi (205 Hz). Số đo chưa nói lên tuổi 60. Nên hạ thêm 1,5–2 nửa cung, về khoảng 190–197 Hz.",
+    "Câu 01 đoạn \"Nước giếng chia đều\" máy chép sai cả hai lần, nên nghe lại.",
+    "Quyết đoán và bình tĩnh gần nhau (0,4 nửa cung, 0,6 dB).",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

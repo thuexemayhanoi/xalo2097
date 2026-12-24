@@ -1,0 +1,57 @@
+{
+  "ma": "GIONG-018",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thái Sơn\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-018-01.wav",
+    "GIONG-018-02.wav",
+    "GIONG-018-03.wav",
+    "GIONG-018-04.wav",
+    "GIONG-018-05.wav",
+    "GIONG-018-06.wav",
+    "GIONG-018-07.wav",
+    "GIONG-018-08.wav",
+    "GIONG-018-09.wav",
+    "GIONG-018-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 17,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,74 dBFS, đỉnh thật đo 4 lần mẫu −3,74. Không vỡ, không cắt đỉnh. Im lặng đầu 0,11–0,13 giây, cuối 0,22–0,27 giây.",
+    "Độ to gần đúng −24,3 đến −20,4 LUFS, lệch chuẩn 1,4 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 118 Hz. Nhịp 3,57 âm tiết mỗi giây (3,0–3,9), bỏ quãng nghỉ là 4,19. Có 12 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,38 giây. Tỷ số họa âm trên nhiễu 8,3 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 2,0 nửa cung, nhịp giãn 0,53 âm tiết/giây, độ to giãn 3,6 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,57, trung bình 2,85. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 4,9%, tệp giao sai 10,8% (tệp chép có sẵn) và 6,9% (tự chép lại bằng Whisper small).",
+    "Trầm và chậm, năng lượng dưới 300 Hz chiếm phần lớn: khớp nam 55. Mệt mỏi nhỏ hơn bình tĩnh 2,2 dB, nghỉ 0,43–0,58 giây.",
+    "So từng câu: câu 03, 04, 07, 08 đúng hết khi bỏ dấu. Lệch \"Thêm\" ra \"Em\", \"kho thóc\" ra \"khô thấp\".",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Mệt mỏi và buồn gần như trùng (0,4 nửa cung, cùng độ to, 0,08 âm tiết/giây). Nên thêm hơi thở ra và nghỉ dài hơn cho mệt mỏi.",
+    "Hơi thở đầu câu chỉ có ở câu 01, câu 02 mệt mỏi thì không.",
+    "Câu 05 \"Đừng chen lấn! Phụ nữ\" và câu 01 chữ \"Thêm\" máy chép sai cả hai lần, nên nghe lại.",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

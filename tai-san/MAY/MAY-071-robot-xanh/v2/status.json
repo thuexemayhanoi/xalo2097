@@ -1,0 +1,66 @@
+{
+  "ma": "MAY-071",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 88948,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.101,
+    1.261,
+    4.75
+  ],
+  "kich_thuoc_v2_m": [
+    2.114,
+    1.047,
+    4.736
+  ],
+  "object_v1_giu_ten": 23,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 8,
+  "khop": [
+    "MAY-071_khop_hong_L",
+    "MAY-071_khop_goi_L",
+    "MAY-071_khop_co_chan_L",
+    "MAY-071_khop_hong_R",
+    "MAY-071_khop_goi_R",
+    "MAY-071_khop_co_chan_R",
+    "MAY-071_khop_than",
+    "MAY-071_khop_vai_R",
+    "MAY-071_khop_khuyu_R",
+    "MAY-071_khop_vai_L",
+    "MAY-071_khop_khuyu_L",
+    "MAY-071_khop_dau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-071.blend"
+  ],
+  "vat_lieu": [
+    "MAY-071_VL-007",
+    "MAY-071_VL-017",
+    "MAY-071_VL-019",
+    "MAY-071_son_chinh",
+    "MAY-071_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 71,
+  "giay_render": {
+    "preview.png": 20.41,
+    "goc-02.png": 14.09,
+    "goc-03.png": 14.91,
+    "goc-04.png": 14.7,
+    "can-canh.png": 33.49,
+    "turn.mp4": 200.1
+  },
+  "ram_dinh_mib": 906.4,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-071",
+  "ghi_chu": "Clip thử: bước dài tại chỗ, tay trái giơ lên vẫy, đầu quay. Cao gầy, hai mắt nhỏ, khớp lộ: đối lập với Robot Đỏ."
+}

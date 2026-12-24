@@ -1,0 +1,43 @@
+[
+ {
+  "ma": "GIONG-021",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −4,88 dBFS, đỉnh thật đo 4 lần mẫu −4,87. Không vỡ, không cắt đỉnh. Im lặng đầu 0,09–0,10 giây, cuối 0,19–0,20 giây.",
+   "Độ to gần đúng −22,8 đến −20,1 LUFS, lệch chuẩn 0,9 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+   "Cao độ trung vị 215 Hz. Nhịp 4,14 âm tiết mỗi giây (3,9–4,5), bỏ quãng nghỉ là 4,57. Có 12 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,15 giây. Tỷ số họa âm trên nhiễu 7,8 dB.",
+   "Giữa 5 cảm xúc: cao độ giãn 1,7 nửa cung, nhịp giãn 0,81 âm tiết/giây, độ to giãn 2,4 dB.",
+   "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 5,72, trung bình 6,21. Phép đo này có tính cả màu của hiệu ứng.",
+   "Chép lời không dấu: bản đọc thô sai 10,0%, tệp giao sai 33,5% (tệp chép có sẵn) và 23,5% (tự chép lại bằng Whisper small).",
+   "Bộ đàm mũ có thật trong phổ: dải 260–4.300 Hz, ở 4,5–6 kHz thấp hơn dải giữa 23–30 dB; tiếng tách ở đầu và cuối cả 10 câu; nhiễu nền −45 đến −50 dBFS khi ngừng, thấp hơn lời khoảng 29 dB.",
+   "Khàn đo được: tỷ số họa âm trên nhiễu 7,8 dB, các giọng nữ khác trong lô 11,6–13,5 dB (một phần do nhiễu bộ đàm).",
+   "Câu 10 ở tệp chép có sẵn ghi \"Xin chào và hẹn gặp lại mọi người\": đó là máy bịa. Tự chép lại ra \"Chị xanh đầu tiên của chúng tôi, tảng các anh\", sai 10%.",
+   "Câu 03, 05, 06, 07, 08 sai 27–60% ở cả hai lần chép. Bản thô của các câu 03, 07, 08 chỉ sai 0–14%, nên lời mờ chủ yếu do hiệu ứng. Câu 05 thô đã sai 40%.",
+   "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+   "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+   "Nửa số câu máy không chép ra đủ, gồm cả câu báo động 05 \"Vỡ mái vòm số ba\" và câu 07 \"Người Mặt Trăng không quỳ\". Cách sửa: giảm khàn từ 0,22 xuống 0,12, giảm trộn cộng hưởng từ 0,22 xuống 0,10, nâng 4 dB ở 2–3,5 kHz, đọc lại câu 05.",
+   "Câu 01 \"Trạm Tĩnh Lặng\": sát nghĩa tên một nơi có thật trên Mặt Trăng (Biển Tĩnh Lặng, nơi Apollo 11 hạ cánh). Excel không có tên này. Luật 1.4 cấm nơi có thật, nên đổi sang tên hư cấu trước khi dùng. Điều phối cần quyết.",
+   "Bình tĩnh, ấm áp và lạnh lùng còn gần nhau về độ to và cao độ.",
+   "Cao độ 215 Hz, chưa nói lên tuổi 50.",
+   "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nhan_xet": "Đúng nữ, khàn, qua bộ đàm. Yếu nhất lô vì lời mờ ở 5 câu. Vừa qua ngưỡng 70, nên sửa trước khi dùng câu thoại chính. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Xét 4 điều kiện mục 4.1 trên tệp V2, chưa có người nghe. (1) Số đo nhận ra giọng nữ khàn qua bộ đàm, 5 câu lời còn mờ. (2) Âm thanh đúng loại, đỉnh cao nhất −4,88 dBFS, không vỡ. (3) Mở được 10 WAV 48 kHz 24 bit, có preview.png và status.json. (4) Có nguồn, giấy phép Apache-2.0, không logo; tên \"Trạm Tĩnh Lặng\" ở câu 01 nên đổi vì sát tên nơi có thật."
+  }
+ }
+]

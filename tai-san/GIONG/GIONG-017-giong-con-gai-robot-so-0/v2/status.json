@@ -1,0 +1,57 @@
+{
+  "ma": "GIONG-017",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Trúc Ly\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-017-01.wav",
+    "GIONG-017-02.wav",
+    "GIONG-017-03.wav",
+    "GIONG-017-04.wav",
+    "GIONG-017-05.wav",
+    "GIONG-017-06.wav",
+    "GIONG-017-07.wav",
+    "GIONG-017-08.wav",
+    "GIONG-017-09.wav",
+    "GIONG-017-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −4,08 dBFS, đỉnh thật đo 4 lần mẫu −4,08. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,23 giây.",
+    "Độ to gần đúng −23,4 đến −20,4 LUFS, lệch chuẩn 0,9 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 267 Hz. Nhịp 4,37 âm tiết mỗi giây (3,8–5,2), bỏ quãng nghỉ là 4,89. Có 9 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,24 giây. Tỷ số họa âm trên nhiễu 13,5 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 2,5 nửa cung, nhịp giãn 0,64 âm tiết/giây, độ to giãn 2,9 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,67, trung bình 3,46. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 1,1%, tệp giao sai 6,1% (tệp chép có sẵn) và 6,1% (tự chép lại bằng Whisper small).",
+    "Họa âm sạch, ít nhiễu, độ to vừa: hợp chữ \"mềm\". Sợ hãi cao hơn bình tĩnh 2,5 nửa cung.",
+    "So từng câu: 8/10 câu sai không quá 10%, câu 04, 07, 08, 09, 10 đúng hết ở bản chép có sẵn.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Câu 05 \"Tay ba lạnh ngắt\" ra \"Đây vào lạnh ngắt\" cả hai lần, bản đọc thô cũng sai. Đây là câu cảm xúc chính, cần đọc lại.",
+    "Cao độ 267 Hz, cao hơn cả robot trẻ em (258 Hz), nghe có thể trẻ hơn 24. Nên hạ khoảng 1 nửa cung.",
+    "Ấm áp và bình tĩnh còn gần nhau (0,9 nửa cung, 0,3 dB, cùng nhịp).",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

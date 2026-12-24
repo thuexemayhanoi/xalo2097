@@ -24,9 +24,10 @@ def dung(k, j):
         x = B_.loc(x, 24, None, 1); Y.append(B_.vang(chuan(x), c['kg'], c['uot'])[:B_.n] if c['uot'] else x)
     x = np.stack(Y, -1); z = xa(B_, x.mean(-1), c)[:B_.n]
     if not c['lap']:
-        def cat(v): m = np.abs(v if v.ndim == 1 else v.max(-1)); q = np.where(m > m.max() * 10 ** (-52 / 20))[0][-1] + 1; q = min(len(v), max(q, int(.5 * FS)), int(c.get('max', c['T'] + .3) * FS)); r = v[:q].copy(); f = min(int(.04 * FS), q // 4); r[-f:] *= (np.linspace(1, 0, f) ** 1.5).reshape((-1,) + (1,) * (v.ndim - 1)); r[:24] *= np.linspace(0, 1, 24).reshape((-1,) + (1,) * (v.ndim - 1)); return r
+        def cat(v): m = np.abs(v if v.ndim == 1 else v.max(-1)); q = np.where(m > m.max() * 10 ** (-52 / 20))[0][-1] + 1; q = min(len(v), max(q, int(.5 * FS)), int(c.get('max', c['T'] + .3) * FS)); r = v[d0:q].copy(); q -= d0; f = min(int(.04 * FS), q // 4); r[-f:] *= (np.linspace(1, 0, f) ** 1.5).reshape((-1,) + (1,) * (v.ndim - 1)); r[:24] *= np.linspace(0, 1, 24).reshape((-1,) + (1,) * (v.ndim - 1)); return r
+        m_ = np.abs(x).max(-1); d0 = max(0, int(np.argmax(m_ > m_.max() * 10 ** (-45 / 20))) - int(.06 * FS)); d0 = d0 if d0 > .15 * FS else 0   # bỏ khoảng im đầu bản thu
         x, z = cat(x), cat(z)
-    return x * 10 ** (-4 / 20) / np.abs(x).max(), (z * 10 ** (-12 / 20) / np.abs(z).max())
+    x = x * 10 ** (-4 / 20) / np.abs(x).max(); z = z * 10 ** (-12 / 20) / np.abs(z).max(); r_ = lambda v: np.sqrt((v ** 2).mean()); return x, z * min(1, r_(x) * 10 ** (-5 / 20) / r_(z))   # bản xa luôn nhỏ hơn bản gần ít nhất 5 dB
 def mon(k):
     ma = f'SFX-{k:03d}'; d = glob.glob(f'{GOC}/tai-san/SFX/{ma}-*')
     if not d: d = [f'{GOC}/{CT.thu_muc(k)}']

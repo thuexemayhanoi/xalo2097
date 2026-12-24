@@ -21,7 +21,7 @@ def anh(z, L, cat, p):
 def bai(k, ham=None):
     b = (ham or G[k])(); z, L = b.xong(); 
     if getattr(b, 'meo', False): z = meo(z); L = {a: meo(v) for a, v in L.items()}
-    z, L, a = gon(z, L, .25 if len(z) < 8 * FS else .8); du = int(DU.get(k, 0) * FS) - len(z); z = np.pad(z, ((0, max(0, du)), (0, 0))); L = {i: np.pad(v, ((0, max(0, du)), (0, 0))) for i, v in L.items()}; q = 10 ** (-4 / 20) / np.abs(z).max(); return z * q, {i: v * q for i, v in L.items()}, sorted(round(c - a, 2) for c in b.cat if .5 < c - a < len(z) / FS - .3), b
+    z, L, a = gon(z, L, .25 if len(z) < 8 * FS else .8); du = int(DU.get(k, 0) * FS) - len(z); z = np.pad(z, ((0, max(0, du)), (0, 0))); L = {i: np.pad(v, ((0, max(0, du)), (0, 0))) for i, v in L.items()}; q = 10 ** (-4 / 20) / np.abs(z).max(); return z * q, {i: v * q for i, v in L.items()}, sorted(round(c - a, 2) for c in b.cat if .5 < c - a < len(z) / FS - .3) or [round(float(np.argmax(np.convolve(np.abs(z).max(1), np.ones(960) / 960, 'same'))) / FS, 2)], b
 def mon(k):
     ma = f'NHAC-{k:03d}'; d = (glob.glob(f'{GOC}/tai-san/NHAC/{ma}-*') or [f'{GOC}/' + {5: 'tai-san/NHAC/NHAC-005-chu-de-linh', 13: 'tai-san/NHAC/NHAC-013-nen-mua-5-len-quy-dao', 37: 'tai-san/NHAC/NHAC-037-nhac-ket-loat-phim', 43: 'tai-san/NHAC/NHAC-043-chu-de-ke-nuot-sao'}[k]])[0]; v2 = d + '/v2'; os.makedirs(v2, exist_ok=True); [os.remove(f) for f in glob.glob(f'{v2}/*.wav')]; tep = []; dung = set()
     def ghi(ten, x, mt):

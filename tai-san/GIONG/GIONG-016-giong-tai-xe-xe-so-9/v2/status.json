@@ -1,0 +1,58 @@
+{
+  "ma": "GIONG-016",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Hải Đăng\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-016-01.wav",
+    "GIONG-016-02.wav",
+    "GIONG-016-03.wav",
+    "GIONG-016-04.wav",
+    "GIONG-016-05.wav",
+    "GIONG-016-06.wav",
+    "GIONG-016-07.wav",
+    "GIONG-016-08.wav",
+    "GIONG-016-09.wav",
+    "GIONG-016-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,79 dBFS, đỉnh thật đo 4 lần mẫu −3,79. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,25 giây.",
+    "Độ to gần đúng −22,2 đến −19,9 LUFS, lệch chuẩn 0,7 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 163 Hz. Nhịp 5,10 âm tiết mỗi giây (4,2–6,1), bỏ quãng nghỉ là 5,59. Có 8 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,23 giây. Tỷ số họa âm trên nhiễu 8,6 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,95 âm tiết/giây, độ to giãn 1,9 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 3,00, trung bình 3,67. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 3,0%, tệp giao sai 4,8% (tệp chép có sẵn) và 7,8% (tự chép lại bằng Whisper small).",
+    "Nhanh nhất trong 22 giọng, cao độ cao nhất trong nhóm nam của lô: khớp nam 22, nhanh.",
+    "Căng thẳng nhanh nhất (6,04 âm tiết/giây khi bỏ nghỉ) và to nhất. Lo lắng có đặt rung 7,4 Hz trong mã, chưa đo riêng được trên tệp giao.",
+    "Hai con số \"số chín\", \"ba mươi mét\" đều chép đúng.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Vui chưa bật lên: cao độ bằng mức trung bình, còn thấp hơn bình tĩnh 0,5 nửa cung và chậm nhất. Nên nâng khoảng 1,5 nửa cung, nhịp 1,08.",
+    "Câu 10 \"chắc bà ngất mất\" ra \"chắc bản mất mất\", câu 06 \"Xăng\" ra \"sẵn\" ở cả hai lần. Nên chậm lại 5% ở hai câu.",
+    "Câu 02 không có chỗ nghỉ, 6,1 âm tiết/giây, dễ mất chữ khi có tiếng động cơ.",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

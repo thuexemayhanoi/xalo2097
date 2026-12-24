@@ -1,0 +1,58 @@
+{
+  "ma": "GIONG-019",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Quốc Tuấn\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-019-01.wav",
+    "GIONG-019-02.wav",
+    "GIONG-019-03.wav",
+    "GIONG-019-04.wav",
+    "GIONG-019-05.wav",
+    "GIONG-019-06.wav",
+    "GIONG-019-07.wav",
+    "GIONG-019-08.wav",
+    "GIONG-019-09.wav",
+    "GIONG-019-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 17,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,64 dBFS, đỉnh thật đo 4 lần mẫu −3,63. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,24 giây.",
+    "Độ to gần đúng −24,1 đến −20,5 LUFS, lệch chuẩn 1,2 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 140 Hz. Nhịp 4,19 âm tiết mỗi giây (3,7–4,9), bỏ quãng nghỉ là 4,58. Có 8 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,28 giây. Tỷ số họa âm trên nhiễu 8,1 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,68 âm tiết/giây, độ to giãn 3,2 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 0,96, trung bình 1,80. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 0,0%, tệp giao sai 1,9% (tệp chép có sẵn) và 2,8% (tự chép lại bằng Whisper small).",
+    "Méo kim loại có thật trong phổ: hai đỉnh cộng hưởng ở 4,3 và 6,7 ms, mạnh gấp 6,0 và 6,4 lần nền; giọng 12 và 18 không có. Điều biên 71 Hz gấp 1,9 lần nền.",
+    "Vẫn ấm: dưới 300 Hz chỉ kém tổng 2–4 dB, dải 3,4–5 kHz thấp hơn tổng 28–39 dB.",
+    "Lời rõ nhất trong 11 giọng dù có hiệu ứng, 8/10 câu đúng hết ở bản chép không dấu.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Câu 06 \"Ba hát con nghe nhé\" ra \"bà hát còn nghe\", \"3 hát còn ngày\". Nên nghe lại vì là câu cảm động.",
+    "Ấm áp và bình tĩnh gần nhau (0,4 nửa cung, 0,3 dB, cùng nhịp).",
+    "Âm sắc gần Thầy Lâm nhất (gần nhất trong 231 cặp) nhưng hai người không chung phim và cao độ khác hẳn (140 so với 97 Hz).",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

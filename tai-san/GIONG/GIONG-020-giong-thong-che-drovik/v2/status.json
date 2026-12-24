@@ -1,0 +1,62 @@
+{
+  "ma": "GIONG-020",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Adam\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-020-01.wav",
+    "GIONG-020-02.wav",
+    "GIONG-020-03.wav",
+    "GIONG-020-04.wav",
+    "GIONG-020-05.wav",
+    "GIONG-020-06.wav",
+    "GIONG-020-07.wav",
+    "GIONG-020-08.wav",
+    "GIONG-020-09.wav",
+    "GIONG-020-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,74 dBFS, đỉnh thật đo 4 lần mẫu −3,73. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,12 giây, cuối 0,22–0,24 giây.",
+    "Độ to gần đúng −23,8 đến −20,0 LUFS, lệch chuẩn 1,2 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 71 Hz. Nhịp 3,33 âm tiết mỗi giây (3,0–3,8), bỏ quãng nghỉ là 3,80. Có 18 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,17 giây. Tỷ số họa âm trên nhiễu 1,4 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 0,6 nửa cung, nhịp giãn 0,95 âm tiết/giây, độ to giãn 3,5 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 6,53, trung bình 8,83. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 6,1%, tệp giao sai 18,3% (tệp chép có sẵn) và 18,3% (tự chép lại bằng Whisper small).",
+    "Trầm nhất trong 22 giọng. Kiểm bằng khoảng cách họa âm: 66–70 Hz, khớp với 71 Hz.",
+    "Mặt nạ thở có thật trong phổ: cộng hưởng ống ở 3,2 ms gấp 7,4 lần nền; tiếng hơi 0,3 giây trước cả 10 câu, thấp hơn lời 15–20 dB; lời bị lọc trên 5,2 kHz.",
+    "Lời mờ đi do xử lý, không phải do giọng đọc: câu 05 thô sai 25%, sau xử lý 62,5%; câu 06 thô 0%, sau xử lý 37,5%; câu 04 từ 27% lên 36%.",
+    "Đã hạ 3,2 nửa cung và đổi cỡ thanh quản 0,85 nên khác hẳn giọng gốc. Tên phe trong lời là hư cấu, không có khẩu hiệu có thật.",
+    "Cao độ gần như không đổi theo cảm xúc (0,6 nửa cung), khác nhau chủ yếu ở nhịp và độ to.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Câu 05 \"Ai ra lệnh rút lui? Bước lên đây!\" và câu 06 \"Nghiền nát chiếc xe tải\" máy không chép ra được, cả hai lần. Cách sửa: giảm trộn cộng hưởng 3,2 ms từ 0,28 xuống 0,15, giảm khàn khi giận từ 0,26 xuống khoảng 0,12, nâng 3 dB ở 2,5–3 kHz thay vì cắt 3 dB.",
+    "Tiếng hơi chỉ có một kiểu hít ở đầu câu, cách lời đúng 0,05 giây ở cả 10 câu, không có hơi ra. Nên thêm hơi ra cuối câu và đổi độ dài.",
+    "Câu 04 \"Bình Đoàn Hắc Thiết\" ra \"hát thiết\", tên riêng cần nghe lại.",
+    "Giọng gốc tên \"Adam\", trùng tên một giọng thương mại quen tai của dịch vụ khác. Gói không ghi nguồn gốc giọng này, máy không xác minh được. Chủ dự án nên nghe, hoặc đổi sang giọng gốc khác như bản V1 (Hải Đăng).",
+    "Giọng trầm qua mặt nạ thở dễ gợi tới nhân vật phản diện phim đã có. Cần người nghe xác nhận là không giống.",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

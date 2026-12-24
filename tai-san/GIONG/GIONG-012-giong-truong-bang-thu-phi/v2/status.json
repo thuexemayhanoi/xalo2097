@@ -1,0 +1,58 @@
+{
+  "ma": "GIONG-012",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Minh Triết\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-012-01.wav",
+    "GIONG-012-02.wav",
+    "GIONG-012-03.wav",
+    "GIONG-012-04.wav",
+    "GIONG-012-05.wav",
+    "GIONG-012-06.wav",
+    "GIONG-012-07.wav",
+    "GIONG-012-08.wav",
+    "GIONG-012-09.wav",
+    "GIONG-012-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit (bước lượng tử 20 bit). Đỉnh cao nhất −3,66 dBFS, đỉnh thật đo 4 lần mẫu −3,65. Không vỡ, không cắt đỉnh. Im lặng đầu 0,12–0,13 giây, cuối 0,22–0,36 giây.",
+    "Độ to gần đúng −22,9 đến −19,3 LUFS, lệch chuẩn 1,1 dB. Hai câu cùng cảm xúc lệch nhau tối đa 1 dB.",
+    "Cao độ trung vị 140 Hz. Nhịp 4,39 âm tiết mỗi giây (3,9–5,3), bỏ quãng nghỉ là 4,83. Có 9 chỗ nghỉ giữa câu từ 0,12 giây, trung vị 0,28 giây. Tỷ số họa âm trên nhiễu 8,2 dB.",
+    "Giữa 5 cảm xúc: cao độ giãn 1,8 nửa cung, nhịp giãn 0,52 âm tiết/giây, độ to giãn 3,1 dB.",
+    "Một người nói: bỏ từng câu rồi nhận lại trong 22 giọng bằng MFCC, đúng 10/10 câu; biên nhỏ nhất 2,95, trung bình 3,83. Phép đo này có tính cả màu của hiệu ứng.",
+    "Chép lời không dấu: bản đọc thô sai 13,6%, tệp giao sai 20,9% (tệp chép có sẵn) và 19,6% (tự chép lại bằng Whisper small).",
+    "Phổ tối nhất trong 7 giọng thường của lô (12 đến 18): ở 4 kHz thấp hơn đỉnh 42 dB (giọng 13 và 16 thấp hơn 26–27 dB).",
+    "Mỉa mai cao hơn bình tĩnh 1,8 nửa cung và chậm hơn. Giận dữ to hơn bình tĩnh 2,4 dB, nhanh hơn. Khác nhau đo được.",
+    "So từng câu: \"vui tính\" ra \"dưu tính\", \"đèn vàng\" ra \"điện dàng\", \"một vòng\" ra \"một dòng\". Giọng gốc Minh Triết là miền Nam, nên v thành d nhiều khả năng là do vùng miền, không phải nuốt chữ.",
+    "Hồ sơ: giọng có sẵn trong gói VieNeu-TTS 3.8.7, Apache-2.0, có trong danh sách 25 giọng v3. Lời không có tên người kể.",
+    "Chưa kiểm: chưa có người nghe; chưa nghe được dấu thanh, vùng miền, độ tự nhiên; chưa chạy lại mã với cùng seed; chưa thử trong cảnh có nhạc và tiếng động."
+  ],
+  "loi_con_lai": [
+    "Câu 06 \"cặp đèn vàng\" và câu 09 \"Đua một vòng… chìa khóa\" máy chép sai cả hai lần (37,5% và 40%). Đây là hai câu quan trọng, nên đọc lại lượt khác (bản đọc thô đã sai 25% và 30%) hoặc giảm khàn giận dữ từ 0,16 xuống khoảng 0,08.",
+    "Yêu cầu \"lớn\": thiếu dải 3–5 kHz nên có thể nghe bí. Nên nâng khoảng 4 dB quanh 3,2 kHz.",
+    "Quyết đoán và bình tĩnh gần nhau (lệch 0,1 nửa cung, 1 dB).",
+    "Gói VieNeu-TTS không ghi 25 giọng có sẵn lấy từ ai. Giấy phép hợp lệ, danh tính giọng thì chưa rõ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "112",
+  "cap_nhat": "2026-12-24"
+}

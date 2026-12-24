@@ -509,3 +509,4 @@
 - V2 lô 108 (2026-12-24): Đạt MAY-078, MAY-080, MAY-026, MAY-027; Lỗi không; Chờ QA không. Đạt ≥77: 313 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 385 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 110 (2026-12-24): Đạt MAY-040, MAY-041, MAY-042; Lỗi không; Chờ QA không. Đạt ≥77: 316 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 382 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 111 (2026-12-24): Đạt MAY-060, MAY-077, MAY-079, MAY-025, MAY-043, MAY-044, MAY-045; Lỗi không; Chờ QA không. Đạt ≥77: 323 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 375 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 112 (2026-12-24): Đạt GIONG-012, GIONG-013, GIONG-014, GIONG-015, GIONG-016, GIONG-017, GIONG-018, GIONG-019, GIONG-020, GIONG-022; Lỗi không; Chờ QA không. Đạt ≥70: 333 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 365 · Tổng: 698. Kế tiếp: ?.

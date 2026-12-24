@@ -1,0 +1,69 @@
+{
+  "ma": "MAY-067",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 97858,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.808,
+    0.91,
+    2.72
+  ],
+  "kich_thuoc_v2_m": [
+    1.786,
+    1.155,
+    2.701
+  ],
+  "object_v1_giu_ten": 65,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 10,
+  "khop": [
+    "MAY-067_khop_hong_L",
+    "MAY-067_khop_goi_L",
+    "MAY-067_khop_co_chan_L",
+    "MAY-067_khop_hong_R",
+    "MAY-067_khop_goi_R",
+    "MAY-067_khop_co_chan_R",
+    "MAY-067_khop_than",
+    "MAY-067_khop_vai_R",
+    "MAY-067_khop_khuyu_R",
+    "MAY-067_khop_vai_L",
+    "MAY-067_khop_khuyu_L",
+    "MAY-067_khop_dau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-067.blend"
+  ],
+  "vat_lieu": [
+    "MAY-067_VL-007",
+    "MAY-067_VL-017",
+    "MAY-067_VL-019",
+    "MAY-067_hat_giong",
+    "MAY-067_la_duong_xi",
+    "MAY-067_reu",
+    "MAY-067_son_chinh",
+    "MAY-067_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 67,
+  "giay_render": {
+    "preview.png": 25.66,
+    "goc-02.png": 17.69,
+    "goc-03.png": 18.61,
+    "goc-04.png": 18.64,
+    "can-canh.png": 41.09,
+    "turn.mp4": 215.3
+  },
+  "ram_dinh_mib": 934.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-067",
+  "ghi_chu": "Clip thử: tay phải đưa ra gieo hạt, đầu quay, bước tại chỗ. Rêu và dương xỉ là lưới thật, bám theo thân."
+}
