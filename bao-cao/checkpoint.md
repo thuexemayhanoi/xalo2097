@@ -537,3 +537,9 @@
 - V2 lô 137 (2026-12-24): Đạt NHAC-025, NHAC-026, NHAC-028, NHAC-029, NHAC-031, NHAC-032, NHAC-033, NHAC-034, NHAC-035, NHAC-036; Lỗi không; Chờ QA không. Đạt ≥70: 555 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 143 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 138 (2026-12-24): Đạt NHAC-038, NHAC-039, NHAC-040, NHAC-041, NHAC-042, NHAC-043; Lỗi không; Chờ QA không. Đạt ≥70: 561 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 137 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 139 (2026-12-24): Đạt MAY-036, MAY-037, MAY-038, MAY-039, MAY-052, MAY-053, MAY-067, MAY-070, MAY-071, MAY-082; Lỗi không; Chờ QA không. Đạt ≥70: 571 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 127 · Tổng: 698. Kế tiếp: ?.
+
+### Ghi chú âm thanh, 24/12/2026
+- Chủ dự án duyệt chấm bằng máy cho giọng, tiếng động, nhạc; mọi hồ sơ ghi "chưa có người nghe".
+- Bản thu ghi CC0 trong FSD50K vẫn phải đối chiếu trang gốc và mô tả của tác giả. Không dùng các bản sau (nay cấm thương mại, đổi giấy phép, hoặc ghép từ nguồn không rõ quyền): 45659, 107640, 114049, 132929, 146205, 146206, 146209, 146234, 146249, 155790, 177556, 186925, 186945, 228610, 341264, 366086, 366090.
+- 12 món đã Đạt trước đó có dùng các bản trên và đã dựng lại, chờ chấm lần 2: SFX-034, 039, 044, 047, 055, 106, 107, 108, 132, 138, 202, 209. Tệp WAV trên GitHub của 12 món này còn là bản cũ, chưa dùng cho phim.
+- Công thức các món sửa: `cong-cu/v2/am/rieng.py`. Đo hàng loạt: `cong-cu/v2/do_am.py`.
