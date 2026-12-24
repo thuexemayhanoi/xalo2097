@@ -29,11 +29,11 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 11.5,
-    "goc-2.png": 3.41,
-    "can-canh.png": 11.83
+    "preview.png": 14.66,
+    "goc-2.png": 4.32,
+    "can-canh.png": 15.99
   },
-  "ram_dinh_mib": 742.7,
+  "ram_dinh_mib": 743.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [],

@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 17418,
+  "tam_giac": 19334,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.2413,
@@ -11,9 +11,9 @@
     1.231
   ],
   "kich_thuoc_v2_m": [
-    1.2428,
-    0.4272,
-    1.294
+    1.3,
+    0.5202,
+    1.283
   ],
   "object_v1_giu_ten": 23,
   "object_v1_chua_thay_luoi": [],
@@ -34,18 +34,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 13.77,
-    "goc-2.png": 4.29,
-    "can-canh.png": 22.38
+    "preview.png": 18.1,
+    "goc-2.png": 5.94,
+    "can-canh.png": 29.85
   },
-  "ram_dinh_mib": 764.9,
+  "ram_dinh_mib": 749.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 1,
+    "da_khep": 0,
     "con_ho": []
   },
   "ghi_chu": "Băng mặt biển, nhũ băng, tuyết là object riêng, bật tắt theo empty lop_bang_tach của V1"
