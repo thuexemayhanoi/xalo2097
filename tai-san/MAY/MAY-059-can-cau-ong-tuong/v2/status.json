@@ -1,8 +1,8 @@
 {
   "ma": "MAY-059",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 140142,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -83,6 +83,38 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-059",
   "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lốp trước và lốp sau cùng cụm ăn vào nhau 0,098 m ở cả 8 cặp (tâm cách 3,70 m, đường kính 3,80 m). Khuất trong bóng, khó thấy ở trung cảnh. Sửa: thu bán kính lốp còn khoảng 1,83 m hoặc giãn tâm bánh.",
+    "Hai thanh chống sau biển ÔNG TƯỚNG cụt đầu giữa không khí ở (±4,1; -0,1; 54,3), cách vật gần nhất khoảng 1 m. Thấy đầu đen cụt ở can-canh.png (624,244). Kéo dài tới dầm sau.",
+    "Thang ở hai chân trước (x ±12,82; y -10,4; z 4,9 đến 7,2) hở thân chân 0,13 m, không có tai bắt. Nhìn ngang thành một que đen lơ lửng ở goc-04.png (71, 316-411). Thang chỉ có 2 bậc.",
+    "Thang dài sau chân (y 11,9; z 14,3 đến 54,6) hở khung chân 0,37 m, lan can trên vai hở mặt vai 0,09 m. Ở trên cao nên khó thấy.",
+    "Phần hộp chân dưới vòng thép vẫn vàng sạch (goc-04.png). Vệt gỉ trên dầm có đầu nhọn như răng cưa. Thêm bẩn đất và dầu quanh cụm bánh.",
+    "Một số vệt gỉ ở thân chân nổi khỏi mặt sơn tới 0,06 m, lộ khi quay sát.",
+    "Bánh phía trong quay mặt lõm ra ngoài (preview.png, hai chân bên phải).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem 5 ảnh cỡ gốc và 24 khung clip (48 khung riêng, 6 giây). Dựng 1 ảnh thử 480×270 gần cụm bánh.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra cẩu cổng, tách khỏi nền.",
+    "Mở .blend: 140.142 tam giác, 27,18 × 28,65 × 60,01 m, đáy z -0,009. Kiểm kỹ thuật PASS, đủ object V1, không lệch vị trí.",
+    "Lỗi cũ 1 ĐÃ HẾT: vạch cảnh báo dài ±1,01 m, nửa mép chân 1,33 m, không còn thò ra ngoài. Ảnh goc-04 và ảnh thử xác nhận.",
+    "Lỗi cũ 2 ĐÃ HẾT: 20 sàn chia đều 4 chân × 5 tầng, 14 tấm giằng chia đều hai vai. Không còn vật trùng chỗ.",
+    "Lỗi cũ 3 ĐÃ HẾT: đầu trục bánh ở x -12,8 đến -9,8, nằm trong mặt lốp (-12,98 đến -9,68).",
+    "Lỗi cũ 4 ĐÃ HẾT: vân gỉ lấy theo tọa độ của chính vật, đi theo bánh, móc, xe con.",
+    "Lỗi cũ 5 ĐÃ HẾT: đo 9 khung, xe con chỉ chạm ray dầm (80 cặp mặt, không đổi), không còn xuyên giằng nóc hay nhà máy.",
+    "Cáp co giãn khớp với móc. Bánh quay đúng tâm. Cụm lái ±22 độ có giới hạn.",
+    "Chưa kiểm: xuất GLB, cận cảnh dưới 5 m, cảnh cẩu tự chạy trên mặt đất."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "56",
+  "cap_nhat": "2026-12-24"
 }
