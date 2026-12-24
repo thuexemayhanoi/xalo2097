@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-109",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 15904,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,9 +38,12 @@
   },
   "ram_dinh_mib": 766.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Nhìn gần, tuyết mép còn thấy từng mảng chồng như vảy (can-canh.png, 190-609 × 299-449; object vo_bang_bam đến .010). Gộp thành một dải liền.",
+    "Mép dưới dải tuyết cắt thẳng, hở một vạch đen trên hàng đinh tán (can-canh.png, 270-620 × 345-449). Cho tuyết phủ không đều xuống nẹp thép.",
+    "Quanh đống tuyết có viền xám trong, bờ trơn (can-canh.png, 198-270 × 220-411).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -48,5 +51,26 @@
     "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "Tuyết và băng bám là object riêng để bật tắt; xẻng đứng nghiêng như V1"
+  "ghi_chu": "Tuyết và băng bám là object riêng để bật tắt; xẻng đứng nghiêng như V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 15.904 tam giác (trần 20.000), 0,56 × 0,62 × 1,22 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0. Công cụ đo cao 1,249 vì tính cả đường cong V1 của quai.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to. Đã thu còn 160 px và đổi đen trắng: vẫn ra xẻng, tuyết trắng tách khỏi lòng xẻng.",
+    "Lỗi cũ nhóm bật tắt đã hết: tuyet_trong_long nay chỉ nằm ở DAOCU-109_bang_tat_bat (đọc danh sách nhóm trong file).",
+    "Lỗi cũ tuyết mép rời cục đã hết ở trung cảnh: 11 đoạn nay chồng nhau khoảng 4 cm, mép dưới liền một đường, không còn khe.",
+    "Lỗi cũ đống tuyết mép dựng, gai nhọn đã hết: mép nay vụn dần ra mặt thép.",
+    "Đo: các đoạn tuyết mép dày khoảng 17 đến 25 mm, đều bám mặt thép.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim. Không dựng ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "79"
 }

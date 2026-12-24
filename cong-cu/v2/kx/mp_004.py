@@ -79,6 +79,8 @@ def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở d
     def nguon(s, t, dt):
         p = max([k * math.sin((t - a) / d * math.pi) for a, d, k in NH if a <= t < a + d] or [0])
         if p < .04: return
-        q = s.cau((m[0], m[1] + .006 * math.sin(t * 41), m[2] + .006 * math.sin(t * 29)), .026, .95); s.d = np.minimum(np.maximum(s.d, .85), s.d + q * p * 15 * dt); s.h = np.minimum(np.maximum(s.h, 1), s.h + q * 20 * dt); k = q > .05; r = s.rng.standard_normal(3) * .10; s.u[0][k] = 1.15 * p + r[0]; s.u[2][k] = -.20 * p + r[1]; s.u[1][k] = r[2]
-    def loang(s, t): s.d = mo(s.d, .62); s.h = mo(s.h, .5); s.u = [mo(q, .35) for q in s.u]   # hơi nước khuếch tán: nở rộng và nhạt dần, không vỡ vụn
-    return s, *s.chay(120, nguon, nong=.75, xoay=.45, tan=1.7, nguoi=.8, can=.9, gio=(.05, .02, .03), sau=loang)
+        q = np.zeros_like(s.d); la = .55 + .45 * math.sin(t * 97) * math.sin(t * 61 + 1)
+        for i, (x, r_) in enumerate(((-.075, .013), (-.058, .015), (-.040, .018))): q = np.maximum(q, s.cau((x, m[1] + .005 * math.sin(t * 41 + i), m[2] + .004 * math.sin(t * 29 + i) - .004 * i), r_, .95) * (1 - .18 * i))   # luồng hẹp ra từ môi, phập phồng theo hơi
+        s.d = np.minimum(np.maximum(s.d, .80), s.d + q * p * la * 24 * dt); s.h = np.minimum(np.maximum(s.h, 1), s.h + q * 20 * dt); k = q > .04; r = s.rng.standard_normal(3) * .26; s.u[0][k] = 1.55 * p + r[0] * .6; s.u[2][k] = -.24 * p + r[1]; s.u[1][k] = r[2]
+    def loang(s, t): s.d = mo(s.d, .42); s.h = mo(s.h, .5); s.u = [mo(q, .25) for q in s.u]   # hơi nước khuếch tán: nở rộng và nhạt dần, không vỡ vụn
+    return s, *s.chay(120, nguon, nong=.75, xoay=1.1, tan=1.45, nguoi=.8, can=.9, gio=(.05, .02, .03), sau=loang)

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-113",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 19738,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,9 +39,14 @@
   },
   "ram_dinh_mib": 751.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: than là một mảng hồng cam phẳng như giấy cắt, không ra từng cục (can-canh.png, 331-462 × 205-284; preview.png, 368-422 × 246-297; object mat_vang_cam). Giảm cường độ phát sáng, tăng tương phản cục đen và khe đỏ cam, chia thành nhiều cục. Có thể thêm vài lưỡi lửa thấp.",
+    "LỖI CHÍNH: tuyết quanh lưng lò xếp thành từng múi đều như váy xếp ly (goc-2.png, 202-320 × 185-237; object vo_bang_bam đến .007). Gộp thành một đống liền, đổi độ cao và bề rộng ngẫu nhiên.",
+    "LỖI KÈM: tro trên sàn vẫn như tờ giấy có bờ cứng (preview.png, 353-458 × 386-412; object tro_roi). Làm mép mỏng dần, lẫn vụn than.",
+    "Đống tuyết trước trái có mép dưới tua đen, hở sàn (preview.png, 237-330 × 329-401).",
+    "Khúc củi dự trữ cắt vào đống tuyết bên phải, chưa có vết lún.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -49,5 +54,27 @@
     "da_khep": 4,
     "con_ho": []
   },
-  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng"
+  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.738 tam giác (trần 20.000), 1,18 × 0,91 × 1,12 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to. Đã thu còn 160 px và đổi đen trắng: ra ngay lò phuy đang cháy, ô cửa sáng rõ cả khi đen trắng.",
+    "Lỗi cũ ô cửa đen đã hết: bắn lưới tia qua ô cửa ở can-canh, 152 tia tới than và 51 tia tới củi, không bị vách chặn.",
+    "Lỗi cũ than đâm ra ngoài đã hết: than không cắt vỏ thùng và khung cửa (0 cặp mặt).",
+    "Lỗi cũ củi xuyên song cửa đã hết: 0 cặp mặt cắt với cả ba song.",
+    "Lỗi cũ tuyết rời trên sàn đã đổi: nay có tuyết và nhũ băng ở chóp ống, đống tuyết quanh chân. Cả 10 object nằm trong DAOCU-113_bang_tat_bat.",
+    "Đo màu than ở can-canh: trung bình (253, 164, 128), kênh đỏ gần như bằng nhau trên cả mảng (lệch 3,9).",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim. Không dựng ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "79"
 }
