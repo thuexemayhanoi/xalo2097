@@ -1,0 +1,56 @@
+{
+  "ma": "GIONG-010",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thiện Minh\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-010-01.wav",
+    "GIONG-010-02.wav",
+    "GIONG-010-03.wav",
+    "GIONG-010-04.wav",
+    "GIONG-010-05.wav",
+    "GIONG-010-06.wav",
+    "GIONG-010-07.wav",
+    "GIONG-010-08.wav",
+    "GIONG-010-09.wav",
+    "GIONG-010-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −3,7 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Gần GIONG-001: cùng giọng gốc Thiện Minh, cao độ 114 Hz so với 106 Hz, cao hơn 1,3 nửa cung.",
+    "So trong băng bộ đàm với 21 giọng: giống GIONG-001 nhất. Khi bù kênh truyền thì GIONG-018 và GIONG-001 ngang nhau.",
+    "Bộ đàm có thật trong phổ: năng lượng gói trong 300–3.400 Hz; 80–150 Hz còn −34 dB; 3,4–8 kHz còn −28 dB; nền rè −40 đến −46 dB.",
+    "Nhịp 4,17 âm tiết mỗi giây. Độ to −21,4 LUFS, giãn 4,1 dB. Tỷ số họa âm trên nhiễu 2,4 dB, bản thô 5,8 dB.",
+    "Chép lời không dấu: sai 12%, bản thô 2%. Xác suất từ 0,79, thô 0,87. Phần mờ là do hiệu ứng.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Thiện Minh\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Câu 1 từ \"Khải\" chép thành \"Rồi\": đây là từ quan trọng nhất câu. Sửa: thêm lặng đầu, nâng độ to từ đầu câu.",
+    "Câu 5 \"sinh nhật con\" và câu 7 \"đèn vàng\" chép sai, bản thô đúng. Sửa: giảm méo và nền rè khoảng 3 dB ở hai câu này.",
+    "Câu 2 và 6 bản thô cũng bắt đầu ngay ở mép tệp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

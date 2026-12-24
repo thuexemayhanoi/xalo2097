@@ -1,0 +1,56 @@
+{
+  "ma": "GIONG-011",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thanh Bình\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-011-01.wav",
+    "GIONG-011-02.wav",
+    "GIONG-011-03.wav",
+    "GIONG-011-04.wav",
+    "GIONG-011-05.wav",
+    "GIONG-011-06.wav",
+    "GIONG-011-07.wav",
+    "GIONG-011-08.wav",
+    "GIONG-011-09.wav",
+    "GIONG-011-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −4,9 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Nhỏ: độ to −24,4 LUFS, thấp hơn các giọng khác khoảng 1,7 dB. Đúng yêu cầu.",
+    "Cao độ trung vị 162 Hz (145–197): cao với nam 40 tuổi, câu 1 lên 197 Hz. Cộng hưởng 492, 1.426, 2.531 Hz vẫn là cỡ nam.",
+    "Nhịp 4,24 âm tiết mỗi giây. Tỷ số họa âm trên nhiễu 6,3 dB, bản thô 6,5 dB.",
+    "Chép lời không dấu: sai 9%, bản thô 6%. Xác suất từ 0,74, thô 0,76. 4/10 câu không sai từ nào.",
+    "Cảm xúc lệch: câu bình tĩnh lại cao nhất, hơn trung vị 2,0 nửa cung.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Thanh Bình\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Cao độ cao so với tuổi. Sửa: hạ 2–3 nửa cung, riêng câu 1 hạ thêm.",
+    "Câu 2 \"đoạn\", \"ray\"; câu 4 \"Phong bì\"; câu 9 \"gương\" máy chép sai. Sửa: đọc lượt khác.",
+    "Câu 1, 4, 9, 10 bản thô bắt đầu ngay ở mép tệp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "124",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,54 @@
+{
+  "ma": "GIONG-007",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Đức Trí\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-007-01.wav",
+    "GIONG-007-02.wav",
+    "GIONG-007-03.wav",
+    "GIONG-007-04.wav",
+    "GIONG-007-05.wav",
+    "GIONG-007-06.wav",
+    "GIONG-007-07.wav",
+    "GIONG-007-08.wav",
+    "GIONG-007-09.wav",
+    "GIONG-007-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −4,1 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Cao độ trung vị 97 Hz (88–105). Độ lên xuống 4,1 nửa cung.",
+    "Nhịp 2,69 âm tiết mỗi giây, chậm nhất. Nghỉ giữa câu 0,4–0,9 giây: hợp người 71 tuổi. Độ to −23,2 LUFS.",
+    "Run rất mờ: biên dao động cao độ ở 4,5–6 Hz là 1,01 nửa cung, bản thô 0,84; dao động độ to 0,152, bản thô 0,168.",
+    "Chép lời không dấu: sai 3–4%, rõ nhất trong 12 mã. Xác suất từ 0,84.",
+    "Một người nói: 10/10 câu nhận đúng. Gần GIONG-001 nhất, khoảng cách 3,7 so với 2,3 trong mã.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Đức Trí\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "\"Run nhẹ\" gần như không đo thấy. Sửa: tăng biên rung lên khoảng gấp đôi, nhất là cuối câu.",
+    "Giọng miền Nam, khác vùng với phần lớn nhân vật. Điều phối cần biết khi dựng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

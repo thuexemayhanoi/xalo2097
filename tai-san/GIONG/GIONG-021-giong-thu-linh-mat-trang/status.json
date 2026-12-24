@@ -1,0 +1,13 @@
+{
+  "ma": "GIONG-021",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Xét 4 điều kiện mục 4.1 trên tệp V2 mới, chưa có người nghe. (1) Số đo nhận ra giọng nữ khàn qua bộ đàm, vài câu còn mờ. (2) Đúng loại âm thanh, đỉnh −4,0 dBFS, không vỡ. (3) Mở được 10 WAV 48 kHz 24 bit, có preview.png và status.json. (4) Có nguồn, Apache-2.0, không logo; tên trạm nay là hư cấu.",
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thùy Dung\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

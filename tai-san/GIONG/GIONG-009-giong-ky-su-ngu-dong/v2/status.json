@@ -1,0 +1,55 @@
+{
+  "ma": "GIONG-009",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thục Đoan\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-009-01.wav",
+    "GIONG-009-02.wav",
+    "GIONG-009-03.wav",
+    "GIONG-009-04.wav",
+    "GIONG-009-05.wav",
+    "GIONG-009-06.wav",
+    "GIONG-009-07.wav",
+    "GIONG-009-08.wav",
+    "GIONG-009-09.wav",
+    "GIONG-009-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −4,0 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Yếu rồi mạnh dần: độ to từ −24,5 dB ở câu 1 lên −18,8 dB ở câu 8; nhịp từ 2,5 lên 4,2 âm tiết/giây. Đúng yêu cầu.",
+    "Cao độ trung vị 256 Hz (236–274): cao hơn mọi giọng nữ khác trong phần này.",
+    "Tiếng lấy hơi có ở câu 1 và 3. Tỷ số họa âm trên nhiễu 12,1 dB, bản thô 14,3 dB.",
+    "Chép lời không dấu: sai 7%, bản thô 5%. Xác suất từ 0,68, thô 0,70.",
+    "Một người nói: 10/10 câu nhận đúng, nhưng biên nhỏ nhất chỉ 0,88.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Thục Đoan\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Cao độ dễ nghe trẻ hơn tuổi 45. Sửa: hạ 2–3 nửa cung.",
+    "Câu 3 từ \"Những\" máy chép sai, bản thô bắt đầu ngay ở mép tệp.",
+    "Giọng miền Nam."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

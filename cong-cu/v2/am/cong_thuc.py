@@ -280,6 +280,8 @@ def rap_may(A, j):
     for i, r, t, g in (('360510', .9, .3, .35), ('265311', .9, 2., .4), ('351312', .7, 3.3, .6), ('340632', .7, 4.3, .8), ('386370', .5, 5.3, .9)): A.dat(z, t, nho(su_kien(doi(lay(i), r), 2., 0), -20.), g)
     x = _bat_dau(doi(lay(('162523', '161578')[j]), .85))[:int(3.9 * FS)]; A.dat(z, 5.75, nho(mep(x, .01, .6), -20.), 1.3); return z
 RIENG = {12: coi12, 215: no_lon, 216: rap_may}
+import rieng
+RIENG.update({int(t[1:]): getattr(rieng, t) for t in dir(rieng) if re.fullmatch(r'r\d{3}', t)})
 C = {}
 for k, (T, lap, n, kg, uot, mt) in T_.items(): C[k] = dict(T=T, lap=lap, n=n, kg=kg, uot=uot, mt=mt, f=RIENG.get(k) or tron(k), th=k in B_TH and (k in RIENG or TL.get(k, (R[k][3],))[0] > 0))
 def thu_muc(k):

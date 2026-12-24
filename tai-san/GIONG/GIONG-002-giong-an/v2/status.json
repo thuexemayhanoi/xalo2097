@@ -1,0 +1,55 @@
+{
+  "ma": "GIONG-002",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Ngọc Huyền\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-002-01.wav",
+    "GIONG-002-02.wav",
+    "GIONG-002-03.wav",
+    "GIONG-002-04.wav",
+    "GIONG-002-05.wav",
+    "GIONG-002-06.wav",
+    "GIONG-002-07.wav",
+    "GIONG-002-08.wav",
+    "GIONG-002-09.wav",
+    "GIONG-002-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 13,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −5,8 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Cao độ trung vị 218 Hz (201–248): nữ, đúng yêu cầu. Độ lên xuống 3,1 nửa cung.",
+    "Nhịp 4,80 âm tiết mỗi giây, nhanh nhất trong 11 mã. Độ to −22,4 LUFS, giãn 3,1 dB.",
+    "Câu căng thẳng 4,8 âm tiết/giây (bỏ nghỉ 5,6), câu bình tĩnh 5,1 (5,7): căng không nhanh hơn. Căng chỉ cao hơn 2,2 nửa cung và to hơn 1,5 dB.",
+    "Chép lời không dấu: sai 11%, bản thô 4%. Xác suất từ 0,78, thô 0,81.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng, biên nhỏ nhất 2,4.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Ngọc Huyền\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Excel ghi \"nhanh khi căng thẳng\" nhưng đo ra không nhanh hơn. Sửa: nâng nhịp cảm xúc \"căng\" của mã này lên khoảng 1,18.",
+    "Câu 2 \"mười một giây một\" máy chép \"11x1\". Sửa: thêm quãng nghỉ sau \"giây\" hoặc đọc lượt khác.",
+    "\"rẽ\" chép thành \"dễ\", \"rõ\" thành \"gió\"."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,59 @@
+{
+  "ma": "GIONG-005",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Xuân Vĩnh\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-005-01.wav",
+    "GIONG-005-02.wav",
+    "GIONG-005-03.wav",
+    "GIONG-005-04.wav",
+    "GIONG-005-05.wav",
+    "GIONG-005-06.wav",
+    "GIONG-005-07.wav",
+    "GIONG-005-08.wav",
+    "GIONG-005-09.wav",
+    "GIONG-005-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −4,1 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Cao độ trung vị 93 Hz (84–97): thấp nhất 11 mã, nhưng chỉ thấp hơn GIONG-001 2,3 nửa cung, gần bằng GIONG-007 (97 Hz).",
+    "Độ trầm có thật trong phổ: năng lượng dồn ở 80–150 Hz; lớp quãng tám dưới −13 dB so với âm gốc, giọng khác −21 đến −35 dB.",
+    "Phần trên 250 Hz chỉ −8,7 dB, giọng khác −3 đến −5 dB: lời bị tối.",
+    "Rung động cơ 23 Hz: biên 0,060, bản thô 0,041, rất mờ. Nền động cơ trong khe câu khoảng −53 dB, thấp hơn lời khoảng 37 dB.",
+    "Rõ lời: không dấu sai 25–27%, bản thô 18%; tính cả dấu sai 37–39%, bản thô 18%. Xác suất từ 0,59, thô 0,68.",
+    "Hiệu ứng làm mất dấu: ổn thành ồn, nhớ thành nhờ, bật thành bắt, đứng thành đừng. Cuối tiếng thanh sắc đo được −0,5 nửa cung, ở GIONG-001 là +4,8.",
+    "Nhịp 3,77 âm tiết mỗi giây, độ to −23,3 LUFS. Cao độ gần như không đổi theo cảm xúc (0,6 nửa cung).",
+    "Một người nói: 10/10 câu nhận đúng, tách rõ khỏi giọng khác.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Xuân Vĩnh\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Lời chưa đủ rõ: tên \"Khải\" chép \"Khi\", \"Ba\" chép \"và\", \"Bám\" chép \"Nằm\". Sửa: giảm một nửa lớp quãng tám dưới, đổi hệ số thanh quản 0,87 lên khoảng 0,92, nâng 3–4 dB ở 1–4 kHz.",
+    "Đọc lại câu 3, 5, 6, 10.",
+    "Rung động cơ quá nhỏ. Sửa: tăng nền động cơ 6–8 dB trong khe câu, không tăng dưới lời.",
+    "Khi dùng trong phim nên kèm phụ đề cho mọi câu của Trâu Sắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

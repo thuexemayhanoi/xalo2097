@@ -1,0 +1,55 @@
+{
+  "ma": "GIONG-006",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Minh Đức\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-006-01.wav",
+    "GIONG-006-02.wav",
+    "GIONG-006-03.wav",
+    "GIONG-006-04.wav",
+    "GIONG-006-05.wav",
+    "GIONG-006-06.wav",
+    "GIONG-006-07.wav",
+    "GIONG-006-08.wav",
+    "GIONG-006-09.wav",
+    "GIONG-006-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy, pyworld",
+  "diem_qa": 88,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 17,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −5,4 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Phẳng: độ lên xuống 1,8 nửa cung, giọng khác 3–4,3.",
+    "Trung tính: cao độ 152 Hz (146–163), nằm giữa khoảng nam và nữ.",
+    "Đều: nhịp 3,35–3,57 âm tiết mỗi giây; độ to −22,7 LUFS, chỉ giãn 1,0 dB.",
+    "Chép lời không dấu: sai 6%, bản thô 1%. Xác suất từ 0,80, thô 0,84.",
+    "Lỗi vấp máy có thật: câu 9 lặp mẩu 55 ms ở 1,25 giây; câu 10 ở khoảng 1,5 giây.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Minh Đức\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Câu 10 máy chép sai cả cụm quanh chỗ vấp. Sửa: dời chỗ vấp vào khe giữa hai từ.",
+    "Năm cảm xúc gần như giống nhau. Đúng thiết kế lạnh, nhưng ít lựa chọn khi dựng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
+}

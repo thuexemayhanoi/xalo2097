@@ -520,3 +520,5 @@
 - V2 lô 120 (2026-12-24): Đạt SFX-029, SFX-031, SFX-032, SFX-033, SFX-034, SFX-036, SFX-037, SFX-039, SFX-040, SFX-041; Lỗi không; Chờ QA không. Đạt ≥70: 406 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 292 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 121 (2026-12-24): Đạt SFX-043, SFX-044, SFX-045, SFX-046, SFX-047, SFX-048, SFX-049, SFX-050, SFX-051, SFX-052; Lỗi không; Chờ QA không. Đạt ≥70: 416 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 282 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 122 (2026-12-24): Đạt SFX-053, SFX-054; Lỗi không; Chờ QA không. Đạt ≥70: 418 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 280 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 123 (2026-12-24): Đạt GIONG-001, GIONG-002, GIONG-003, GIONG-004, GIONG-005, GIONG-006, GIONG-007, GIONG-008, GIONG-009, GIONG-010; Lỗi không; Chờ QA không. Đạt ≥70: 428 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 270 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 124 (2026-12-24): Đạt GIONG-011, GIONG-021; Lỗi không; Chờ QA không. Đạt ≥70: 430 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 268 · Tổng: 698. Kế tiếp: ?.

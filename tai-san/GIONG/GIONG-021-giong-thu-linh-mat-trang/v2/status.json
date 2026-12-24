@@ -1,0 +1,59 @@
+{
+  "ma": "GIONG-021",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thùy Dung\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-021-01.wav",
+    "GIONG-021-02.wav",
+    "GIONG-021-03.wav",
+    "GIONG-021-04.wav",
+    "GIONG-021-05.wav",
+    "GIONG-021-06.wav",
+    "GIONG-021-07.wav",
+    "GIONG-021-08.wav",
+    "GIONG-021-09.wav",
+    "GIONG-021-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −4,0 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây.",
+    "Đo trên tệp mới lúc 18:55 ngày 24/12/2026. Cả 10 tệp đều đã đổi so với lần 1.",
+    "Tên trạm: lời câu 01 nay là \"Trạm Vòm Bạc\" trong voice.json và bảng lời. Kho không còn chữ \"Tĩnh Lặng\" ngoài phiếu kiểm lần 1. Lỗi tên nơi có thật đã hết.",
+    "Bớt nhiễu có thật: nền khi ngừng −48 đến −53 dB, lần 1 −46 đến −52 dB. Tỷ số họa âm trên nhiễu 8,9 dB, bản thô 12,7 dB: vẫn khàn.",
+    "Nới dải có thật: năng lượng 3,4–8 kHz từ −26,9 lên −23,4 dB; 1,5–3,5 kHz cao hơn bản thô 4–5 dB. Vẫn ra chất bộ đàm, có tiếng tách đầu và cuối cả 10 câu.",
+    "Rõ lời không dấu: sai 24%, lần 1 33% theo cùng công cụ. Nhưng phần giảm gần hết là do câu 10 hết bị máy bịa: bỏ câu 10 thì 26% ở cả hai lần. Bản thô nay sai 12%.",
+    "Câu khá lên: 05 (60% xuống 40%), 06, 07, 08. Câu kém đi: 04 (10% lên 30%). Câu 01 lời đã đổi: 42%, bản thô 8%.",
+    "Cao độ trung vị 210 Hz, nhịp 4,13 âm tiết mỗi giây. Giữa 5 cảm xúc: cao độ giãn 1,2 nửa cung, độ to giãn 2,2 dB.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng, biên nhỏ nhất 3,9.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Thùy Dung\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Câu 01 tên \"Trạm Vòm Bạc\" máy chép \"Càng phò mà có\", bản thô chép gần đúng. Đây là câu xưng danh. Sửa: giảm nền rè 3 dB, bỏ cộng hưởng thêm ở câu này, thêm lặng sau tiếng tách đầu.",
+    "Câu 03, 04, 05 còn sai 30–40%. Câu 05 bản thô đã sai 40%: phải đọc lượt khác. Câu 03 và 04 mờ do hiệu ứng: giảm trộn cộng hưởng từ 0,10 xuống 0,05.",
+    "Cảm xúc còn gần nhau, giãn cao độ ít hơn lần 1.",
+    "Cao độ 210 Hz, chưa nói lên tuổi 50."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "124",
+  "cap_nhat": "2026-12-24"
+}

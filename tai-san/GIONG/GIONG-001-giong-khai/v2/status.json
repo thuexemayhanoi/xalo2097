@@ -1,10 +1,55 @@
 {
   "ma": "GIONG-001",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
+  "trang_thai": "Đạt",
   "so_cau": 10,
   "so_cam_xuc": 5,
-  "nguon": "Kịch thoại tự viết cho dự án, preset tổng hợp Thiện Minh.",
-  "giay_phep": "VieNeu-TTS v3 Turbo Apache-2.0 theo danh mục voice_director; không clone giọng hoặc dùng bản thu ngoài.",
-  "ghi_chu": "Đã soát thông số âm lượng và định dạng. Cần đối chiếu phát âm thực tế, nhất là Trâu Sắt và tên thành phố."
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Thiện Minh\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-001-01.wav",
+    "GIONG-001-02.wav",
+    "GIONG-001-03.wav",
+    "GIONG-001-04.wav",
+    "GIONG-001-05.wav",
+    "GIONG-001-06.wav",
+    "GIONG-001-07.wav",
+    "GIONG-001-08.wav",
+    "GIONG-001-09.wav",
+    "GIONG-001-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Định dạng: 10 WAV mono 48 kHz, 24 bit. Đỉnh cao nhất −3,6 dBFS, không cắt đỉnh. Lặng đầu khoảng 0,1 giây, cuối khoảng 0,2 giây. Câu 3 và 4 có 6–7 mẫu sát bộ hạn mềm.",
+    "Cao độ trung vị 106 Hz (91–116 theo câu): nam trầm vừa, đúng yêu cầu. Độ lên xuống 4,0 nửa cung.",
+    "Nhịp 4,35 âm tiết mỗi giây. Độ to trung bình −22,7 LUFS, giãn 3,5 dB.",
+    "Cảm xúc: căng 4,8 âm tiết/giây, −19,4 dB; mệt 3,9 âm tiết/giây, −22,5 dB. Cao độ chỉ đổi tối đa 1,4 nửa cung.",
+    "Chép lời bằng Whisper, không tính dấu: sai 17%, bản đọc thô 12,5%. Xác suất từ 0,76, thô 0,77.",
+    "Một người nói: 10/10 câu nhận đúng trong 22 giọng (MFCC). Gần nhất là GIONG-007, khoảng cách 3,7 so với 2,3 trong mã.",
+    "Chạy lại khâu diễn cảm từ bản đọc thô (4 câu mẫu) ra đúng tệp giao, lệch không quá −113 dBFS.",
+    "Hồ sơ: đủ 12 tệp, voice.json khớp lời. VieNeu-TTS v3 Turbo, Apache-2.0, giọng có sẵn \"Thiện Minh\", không nhân bản người thật. Không địa danh thật, không tên người kể.",
+    "Chưa kiểm: chưa có người nghe; độ tự nhiên và diễn xuất; loa điện thoại; bản trộn có nhạc và tiếng động; chưa chạy lại bước TTS cùng seed."
+  ],
+  "loi_con_lai": [
+    "Từ đầu câu 3, 4, 5, 6 máy chép sai (Khoan, Lùi, Khóa, Còn). Bản thô có câu bắt đầu ngay ở mép tệp (câu 5, 9). Sửa: chèn lặng trước khi đọc hoặc chọn lượt đọc khác.",
+    "\"Trâu Sắt\" máy chép \"châu sắp\", \"châu sắc\": có thể do cách đọc tr/ch miền Bắc. Cần người nghe quyết.",
+    "Cảm xúc khác nhau chủ yếu ở độ to và nhịp, cao độ ít đổi."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "123",
+  "cap_nhat": "2026-12-24"
 }
