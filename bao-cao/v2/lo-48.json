@@ -1,0 +1,64 @@
+[
+ {
+  "ma": "KX-005",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 5,58 MB, 20.162 tam giác bối cảnh, 1–120 khung ở 24 hình/giây. Hai biến thể a, b đổi bằng Scene[\"bien_the\"], đã thử đổi được. Đủ object V1. Có nguồn và giấy phép.",
+   "Đã xem preview, bien-the-b, fx-alpha; tách đủ 60 khung mỗi clip, xem các khung 1, 20, 40, 60 và chuỗi 30–37 của cả a và b.",
+   "Lỗi cũ hạt thành vệt, dính đôi: gần hết. Chỉ 1 đến 2% số đốm dài gấp đôi bề ngang.",
+   "Lỗi cũ lớp alpha dính bóng bàn và thanh cửa sổ: đã hết. fx-alpha.png chỉ phủ 1,6% khung, nền trong suốt hẳn.",
+   "Lỗi cũ mất hạt khi ghép: ảnh fx-alpha.png đỡ nhiều, chỉ còn 1% hạt sáng bị mất, độ sáng còn khoảng một nửa. Lớp video lop-alpha.webm CHƯA hết: khoảng 20% hạt sáng mất hẳn, độ sáng hạt chỉ còn khoảng 18 so với 91 trong clip a (khung 10, 30, 50).",
+   "Lỗi cũ về bộ nhớ đệm và tệp nháp: status.json đã ghi rõ dữ liệu nằm trong .blend và hai tệp cũ là bản nháp.",
+   "Hạt trôi chậm: a khoảng 1,3 px, b khoảng 2,6 px mỗi khung ở cỡ 640 px. Độ sáng khung đều, không chớp.",
+   "Chưa kiểm: render lại từ .blend, ghép vào cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "lop-alpha.webm ghép lên cảnh thì hạt mờ còn khoảng một phần năm, nhìn gần như mất bụi. Xuất lớp hạt thành EXR hoặc PNG 16 bit để cộng sáng. Trước khi sửa, chỉ render từ .blend hoặc dùng clip, không ghép bằng tệp này.",
+   "Hạt ở biến thể b hơi to và tròn đều, giống đốm sáng hơn hạt bụi khi quay gần.",
+   "Luồng nắng nhạt, mép luồng khó thấy ngoài vệt tối của thanh cửa.",
+   "status.json chưa ghi lỗi mờ hạt của lop-alpha.webm. Thư mục còn KX-005.blend1 (không vào git) và thư mục cache/ rỗng."
+  ],
+  "nhan_xet": "Clip và ảnh đạt mức trung cảnh, hai lỗi cũ đã hết, một lỗi mới sửa được một phần. Vừa đủ ngưỡng, với điều kiện không ghép bằng lop-alpha.webm.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-010",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 2,28 MB, 5.348 tam giác bối cảnh, 1–120 khung ở 24 hình/giây. Khói VDB đường dẫn tương đối, có npz và cách dựng lại ghi trong status.json. Có nguồn và giấy phép.",
+   "Đã xem preview, bien-the-b, fx-alpha; tách đủ 60 khung mỗi clip, xem khung 1–17 và 15 khung sau đó của cả a và b.",
+   "Lỗi cũ đồ vật đứng yên: đã hết. Hai cọc tiêu đổ 82 độ khi sóng tới, rào lắc khoảng 7 độ, xe tải và xe con lắc 1 đến 2 độ.",
+   "Lỗi cũ vòm kính viền xanh đen: đỡ nhưng chưa hết. Viền nay xám nhạt, vẫn tối hơn trời tới 21 trên 150 ở a khung 8–9 và 11 đến 12 ở b khung 11–13.",
+   "Lỗi cũ bản a hết bụi sớm: đỡ. Bụi giữ tới khoảng khung 35, từ khung 40 gần tĩnh, còn khoảng 1,7 giây.",
+   "Lỗi cũ lớp alpha dính viền vòm: đã hết. Lỗi khoét theo hình xe, rào, cọc: CÒN, thấy ở fx-alpha.png và lop-alpha.webm khung 8–20.",
+   "Chưa kiểm: render lại từ .blend, đặt hiệu ứng vào cảnh khác."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: viền vòm bị nhiễu hoa văn như giun: preview.png hai góc trên (rõ ở x 760-930, y 0-75), bien-the-b.png cung bên trái, clip a khung 10, clip b khung 13–14. Nhiễu hiện rồi mất giữa các khung nên thành chớp. Tăng mẫu cho màng khí hoặc tách màng khỏi bước khử nhiễu.",
+   "LỖI CHÍNH: méo không khí vẫn đọc ra bong bóng kính ở a khung 7–10, vì viền là dải tối. Bỏ phần làm tối, chỉ giữ khúc xạ, làm mép dày mỏng không đều.",
+   "Lớp alpha bị khoét theo xe tải, xe con, rào và cọc của cảnh mẫu, ghép sang cảnh khác sẽ thấy hình xe. Xuất thêm một bản không khoét.",
+   "Bản a còn khoảng 1,7 giây cuối gần tĩnh. Cho bụi mỏng trôi lâu hơn hoặc cắt clip.",
+   "Nhà nền là các khối hộp phẳng, cửa sổ đều nhau. Thư mục còn KX-010.blend1 (không vào git)."
+  ],
+  "nhan_xet": "Tiến bộ rõ: đồ vật đã phản ứng, bụi tốt hơn. Nhưng viền vòm nhiễu và chớp thấy ngay trên nền trời, nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

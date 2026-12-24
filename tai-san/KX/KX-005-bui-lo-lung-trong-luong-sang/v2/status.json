@@ -1,8 +1,8 @@
 {
   "ma": "KX-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac_boi_canh": 20162,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -36,14 +36,39 @@
   "tong_giay_render": 1434,
   "ram_dinh_mib": 1011.5,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "lop-alpha.webm ghép lên cảnh thì hạt mờ còn khoảng một phần năm, nhìn gần như mất bụi. Xuất lớp hạt thành EXR hoặc PNG 16 bit để cộng sáng. Trước khi sửa, chỉ render từ .blend hoặc dùng clip, không ghép bằng tệp này.",
+    "Hạt ở biến thể b hơi to và tròn đều, giống đốm sáng hơn hạt bụi khi quay gần.",
+    "Luồng nắng nhạt, mép luồng khó thấy ngoài vệt tối của thanh cửa.",
+    "status.json chưa ghi lỗi mờ hạt của lop-alpha.webm. Thư mục còn KX-005.blend1 (không vào git) và thư mục cache/ rỗng."
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
   "ghi_chu": "Hạt sáng theo luồng nắng của cảnh mẫu (tính theo ô cửa); a bụi mịn, b hạt to thưa",
   "anh_ban_nhap_cu": [
     "cache-v2.json",
     "preset-ro.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 5,58 MB, 20.162 tam giác bối cảnh, 1–120 khung ở 24 hình/giây. Hai biến thể a, b đổi bằng Scene[\"bien_the\"], đã thử đổi được. Đủ object V1. Có nguồn và giấy phép.",
+    "Đã xem preview, bien-the-b, fx-alpha; tách đủ 60 khung mỗi clip, xem các khung 1, 20, 40, 60 và chuỗi 30–37 của cả a và b.",
+    "Lỗi cũ hạt thành vệt, dính đôi: gần hết. Chỉ 1 đến 2% số đốm dài gấp đôi bề ngang.",
+    "Lỗi cũ lớp alpha dính bóng bàn và thanh cửa sổ: đã hết. fx-alpha.png chỉ phủ 1,6% khung, nền trong suốt hẳn.",
+    "Lỗi cũ mất hạt khi ghép: ảnh fx-alpha.png đỡ nhiều, chỉ còn 1% hạt sáng bị mất, độ sáng còn khoảng một nửa. Lớp video lop-alpha.webm CHƯA hết: khoảng 20% hạt sáng mất hẳn, độ sáng hạt chỉ còn khoảng 18 so với 91 trong clip a (khung 10, 30, 50).",
+    "Lỗi cũ về bộ nhớ đệm và tệp nháp: status.json đã ghi rõ dữ liệu nằm trong .blend và hai tệp cũ là bản nháp.",
+    "Hạt trôi chậm: a khoảng 1,3 px, b khoảng 2,6 px mỗi khung ở cỡ 640 px. Độ sáng khung đều, không chớp.",
+    "Chưa kiểm: render lại từ .blend, ghép vào cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "48"
 }

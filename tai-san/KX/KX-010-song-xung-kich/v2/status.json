@@ -1,8 +1,8 @@
 {
   "ma": "KX-010",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac_boi_canh": 5348,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,34 @@
   "tong_giay_render": 1435,
   "ram_dinh_mib": 1383.4,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "LỖI CHÍNH: viền vòm bị nhiễu hoa văn như giun: preview.png hai góc trên (rõ ở x 760-930, y 0-75), bien-the-b.png cung bên trái, clip a khung 10, clip b khung 13–14. Nhiễu hiện rồi mất giữa các khung nên thành chớp. Tăng mẫu cho màng khí hoặc tách màng khỏi bước khử nhiễu.",
+    "LỖI CHÍNH: méo không khí vẫn đọc ra bong bóng kính ở a khung 7–10, vì viền là dải tối. Bỏ phần làm tối, chỉ giữ khúc xạ, làm mép dày mỏng không đều.",
+    "Lớp alpha bị khoét theo xe tải, xe con, rào và cọc của cảnh mẫu, ghép sang cảnh khác sẽ thấy hình xe. Xuất thêm một bản không khoét.",
+    "Bản a còn khoảng 1,7 giây cuối gần tĩnh. Cho bụi mỏng trôi lâu hơn hoặc cắt clip.",
+    "Nhà nền là các khối hộp phẳng, cửa sổ đều nhau. Thư mục còn KX-010.blend1 (không vào git)."
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-010 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng"
+  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 2,28 MB, 5.348 tam giác bối cảnh, 1–120 khung ở 24 hình/giây. Khói VDB đường dẫn tương đối, có npz và cách dựng lại ghi trong status.json. Có nguồn và giấy phép.",
+    "Đã xem preview, bien-the-b, fx-alpha; tách đủ 60 khung mỗi clip, xem khung 1–17 và 15 khung sau đó của cả a và b.",
+    "Lỗi cũ đồ vật đứng yên: đã hết. Hai cọc tiêu đổ 82 độ khi sóng tới, rào lắc khoảng 7 độ, xe tải và xe con lắc 1 đến 2 độ.",
+    "Lỗi cũ vòm kính viền xanh đen: đỡ nhưng chưa hết. Viền nay xám nhạt, vẫn tối hơn trời tới 21 trên 150 ở a khung 8–9 và 11 đến 12 ở b khung 11–13.",
+    "Lỗi cũ bản a hết bụi sớm: đỡ. Bụi giữ tới khoảng khung 35, từ khung 40 gần tĩnh, còn khoảng 1,7 giây.",
+    "Lỗi cũ lớp alpha dính viền vòm: đã hết. Lỗi khoét theo hình xe, rào, cọc: CÒN, thấy ở fx-alpha.png và lop-alpha.webm khung 8–20.",
+    "Chưa kiểm: render lại từ .blend, đặt hiệu ứng vào cảnh khác."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "48"
 }
