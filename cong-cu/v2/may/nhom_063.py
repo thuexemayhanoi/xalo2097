@@ -4,7 +4,7 @@ from nhom_057 import _dem_mat
 
 def m063(D):
     _dem_mat(D); rnd = random.Random(63); B = bo_xuong(D, ((.150, .050, .028), (.250, .105, .055)), 63.0, gi=.60, ban=.60); pc = lambda c, s, t, **k: D.paint(c, tuple(min(1, q * 1.4 + .03) for q in c), **{**dict(lot=(.17, .075, .040), rough=.62, ban=.84, xuoc=.40, gi=.66, tl=.26, seed=63 + s, ten=t, coat=0, chip=-.03), **k})
-    CM = [pc((.205, .052, .032), .1, 'vo_do_gach'), pc((.048, .115, .108), .2, 'vo_xanh_ket'), pc((.255, .160, .052), .3, 'vo_vang_dat'), pc((.170, .180, .180), .4, 'vo_xam'), pc((.036, .062, .108), .5, 'vo_xanh_bien')]; VT = pc((.185, .060, .032), .6, 'vo_tau_do_ri', lot=(.075, .034, .022), chip=-.05, tl=.22); VT2 = pc((.125, .046, .030), .7, 'vo_tau_nau', lot=(.24, .20, .17), chip=-.07, tl=.22); DL = pc((.470, .440, .370), .8, 'dai_lai_kem', lot=(.19, .080, .045), chip=-.04, tl=.25); SA = pc((.105, .060, .045), .9, 'san_tau', chip=-.05); RG = D.vl('007', .6, .9, .25, .5, 63.3); am = D.tron('den_am', (1, .60, .24), .4, 0, 3.0); mat = D.tron('mat_ho_phach', (1, .50, .10), .35, 0, 9.0)
+    CM = [pc((.205, .052, .032), .1, 'vo_do_gach'), pc((.048, .115, .108), .2, 'vo_xanh_ket'), pc((.255, .160, .052), .3, 'vo_vang_dat'), pc((.170, .180, .180), .4, 'vo_xam'), pc((.036, .062, .108), .5, 'vo_xanh_bien')]; VT = pc((.185, .060, .032), .6, 'vo_tau_do_ri', lot=(.075, .034, .022), chip=-.05, tl=.22); VT2 = pc((.125, .046, .030), .7, 'vo_tau_nau', lot=(.24, .20, .17), chip=-.07, tl=.22); DL = pc((.470, .440, .370), .8, 'dai_lai_kem', lot=(.36, .33, .28), chip=-.075, gi=.30, ban=.80, tl=.20); SA = pc((.105, .060, .045), .9, 'san_tau', chip=-.05); RG = D.vl('007', .6, .9, .25, .5, 63.3); am = D.tron('den_am', (1, .60, .24), .4, 0, 3.0); mat = D.tron('mat_ho_phach', (1, .50, .10), .35, 0, 9.0)
     zb = lambda y: 2.2 * max(0, (y - 10.5) / 4.7) ** 1.7; ys = lambda z: -14.0 - 4.5 * (max(0, z) / 5.15) ** .75; kep = lambda a, b, c: max(b, min(c, a))
     def hb(y, z):
         b = zb(y); zz = max(0, (z - b) / (5.15 - b) * 5.15); u = kep((y - ys(z)) / 8.2, 0, 1); return 3.34 * (.66 + .34 * min(1, zz / 1.25) ** .55) * (1 - (1 - u) ** 2.1) ** .85 * (1 - .10 * max(0, (y - 11) / 4.2) ** 2)
@@ -97,17 +97,22 @@ def m063(D):
         if g0 is None: h = hi.z - lo.z; g0 = D.thay(q.name, Luoi().prism([(-.055, .03), (-.030, -.035), (.030, -.035), (.055, .03)], h, (c.x, c.y, c.z), Matrix(((1, 0, 0), (0, 1, 0), (0, 0, 1))), 0, 0, 0), CM[mc[i]], goc=36)
         else: dung_chung(D, q, g0); doi_mau(q, {0: CM[mc[i]]})
     # dầm kê hàn dưới những hàng container nằm cao hơn mặt boong, vệt gỉ chảy từ mép nóc và góc
-    z_b = min(q[1].z for q in map(D.bb, CT)); L = Luoi(); LV = Luoi(); rv = random.Random(631)
+    z_b = 5.16; L = Luoi(); LV = Luoi(); rv = random.Random(631)
     for h_ in range(10):
         c, lo, hi = D.bb(CT[3 * h_]); g = lo.z - z_b
         if g > .05:
             for e in (-1, 1): y = c.y + e * .78; L.box((0, y, lo.z - g / 2), (6.1, .05, g - .04), 0, 1, None, 0); [L.box((0, y, z), (6.2, .20, .035), 0, 1, None, 0) for z in (lo.z - .02, lo.z - g + .02)]; [L.box((x, y, lo.z - g / 2), (.035, .18, g - .06), 0, 1, None, 0) for x in (-3.0, -2.0, -1.03, 0, 1.03, 2.0, 3.0)]; [L.box((s * 3.02, y, lo.z - .02), (.10, .26, .12), .01, 1, None, 1) for s in (-1, 1)]
     c, lo, hi = D.bb(CT[24]); [L.box((x, c.y, hi.z + .075), (.16, hi.y - lo.y - .1, .17), .01, 1, None, 0) for x in (-1.9, -.65, .65, 1.9)]
-    for i, q in enumerate(CT):
-        c, lo, hi = D.bb(q)
+    from mathutils.bvhtree import BVHTree
+    for i, q in enumerate(CT):   # vệt gỉ bám đúng mặt vách thật, kể cả vách móp
+        c, lo, hi = D.bb(q); W = q.matrix_world; cay = BVHTree.FromPolygons([W @ v.co for v in q.data.vertices], [tuple(f.vertices) for f in q.data.polygons])
+        def vet(p, u, n, w, h):
+            T_ = Luoi(); vet_chay(T_, p, u, n, w, h, rv); n, u = Vector(n), Vector(u)
+            for a in range(len(T_.v)): v = Vector(T_.v[a]); g_ = [x for x in (cay.ray_cast(v + u * d + n * .4, -n, .9)[0] for d in (-.09, -.05, 0, .05, .09)) if x]; T_.v[a] = v + n * (max(x.dot(n) for x in g_) - v.dot(n) + .005) if g_ else v - n * .06
+            LV.nhap(T_)
         for s in (-1, 1):
-            if (s > 0) == (i % 3 == 2) and i % 3 != 1: [vet_chay(LV, (c.x + s * (hi.x - lo.x) / 2 + s * .002, c.y + rv.uniform(-.85, .85), hi.z - .10), (0, 1, 0), (s, 0, 0), rv.uniform(.22, .55), rv.uniform(.4, 1.6), rv) for _ in range(3)]
-        for e in (-1, 1): vet_chay(LV, (c.x + rv.uniform(-.6, .6), c.y + e * ((hi.y - lo.y) / 2 + .002), hi.z - .10), (1, 0, 0), (0, e, 0), rv.uniform(.25, .6), rv.uniform(.4, 1.5), rv)
+            if (s > 0) == (i % 3 == 2) and i % 3 != 1: [vet((c.x + s * (hi.x - lo.x) / 2 + s * .002, c.y + rv.uniform(-.85, .85), hi.z - .10), (0, 1, 0), (s, 0, 0), rv.uniform(.22, .55), rv.uniform(.4, 1.6)) for _ in range(3)]
+        for e in (-1, 1): vet((c.x + rv.uniform(-.6, .6), c.y + e * ((hi.y - lo.y) / 2 + .002), hi.z - .10), (1, 0, 0), (0, e, 0), rv.uniform(.25, .6), rv.uniform(.4, 1.5))
     D.them('dam_ke_container', L, B['gi'], B['gam'], goc=36); D.them('vet_gi_chay', LV, vl_vet_gi(D), goc=60)
     L = Luoi()   # chằng buộc: thanh giằng chéo, dây xích, bản mã hàn giữa các container
     for s in (-1, 1):
@@ -126,6 +131,28 @@ def m063(D):
     tru = lambda x, k=0: L.tube([(x, yb, zk), (x, yt, zt)], .045, 6, k); [tru(-xw + .03 + (2 * xw - .06) * i / 5) for i in range(6)]; [L.tube([(s * (xw - .03), y, zk), (s * (xw - .03), y, zt)], .045, 6, 0) for s in (-1, 1) for y in (9.2, 10.4)]; L.box((0, 9.35, zt + .07), (4.5, 4.5, .12), .03, 2, None, 2); L.prism([(p.x, p.y) for p in bo_goc([(7.10, zt + .02), (7.10, zt + .10), (7.6, zt + .24), (11.4, zt + .24), (11.4, zt)], .03, 2)], 4.5, (0, 0, 0), MX, .01, 1, 2)
     L.box((0, 8.6, 10.12), (2.6, .55, .10), .02, 1, None, 1); L.box((0, 8.75, 9.75), (2.4, .35, .65), .02, 1, None, 1); L.ring((0, 9.05, 10.25), .26, .022, 'Y', 20, 6, 3); [L.box((-1.0 + .4 * i, 8.52, 10.19), (.26, .16, .03), .006, 1, None, 4) for i in range(6)]; [L.box((s * (xw + .01), 12.6, 10.35), (.05, 1.6, .5), .02, 1, None, 1) for s in (-1, 1)]; [L.box((s * (xw + .035), 11.95 + .22 * i, 10.35), (.02, .12, .42), 0, 1, (0, 0, 24), 1) for s in (-1, 1) for i in range(7)]
     D.thay('ca_bin_tau', L, DL, B['gam'], VT, B['thep'], am, goc=36)
+    LV, LG, rc = Luoi(), Luoi(), random.Random(632)   # vách cabin: đường hàn ghép tấm, gỉ chảy từ mép nóc, từ đường hàn và bu lông
+    for ten in ('ca_bin_tau', 'san_ca_bin'):
+        o_ = D.o(ten); c, lo, hi = D.bb(o_); W = o_.matrix_world; cay = BVHTree.FromPolygons([W @ v.co for v in o_.data.vertices], [tuple(f.vertices) for f in o_.data.polygons if o_.data.materials[f.material_index] == DL])
+        for n, u in ((X, Y), (-X, Y), (Y, X), (-Y, X)):
+            w0, w1 = lo.dot(u), hi.dot(u); far = max(lo.dot(n), hi.dot(n)) + .6; cham = lambda a, z: cay.ray_cast(u * a + n * far + Z * z + (c - u * c.dot(u) - n * c.dot(n) - Z * c.z) * 0, -n, 4.5)
+            def day(ds):   # nối những điểm nằm trên cùng một vách phẳng
+                d = []
+                for a, z in ds + [(None, None)]:
+                    h = cham(a, z) if a is not None else (None, None); ok = h[0] and h[1].dot(n) > .96 and (not d or abs(h[0].dot(n) - d[-1].dot(n)) < .02)
+                    if ok: d.append(h[0] + n * .002)
+                    else:
+                        if len(d) > 2: LG.tube([d[0], d[-1]], .011, 5, 0, cap=False)
+                        d = [h[0] + n * .002] if h[0] and h[1].dot(n) > .96 else []
+            m = max(1, int((w1 - w0) / 1.55)); [day([(w0 + (w1 - w0) * i / m, lo.z + .06 + (hi.z - lo.z - .12) * j / 60) for j in range(61)]) for i in range(1, m)]; [day([(w0 + .03 + (w1 - w0 - .06) * j / 80, z) for j in range(81)]) for z in (lo.z + (hi.z - lo.z) * .30, lo.z + (hi.z - lo.z) * .72)]
+            for _ in range(int((w1 - w0) * 3.2)):
+                a = rc.uniform(w0 + .1, w1 - .1); z = rc.choice((hi.z - .06, hi.z - .06, lo.z + (hi.z - lo.z) * .72, lo.z + (hi.z - lo.z) * .30, rc.uniform(lo.z + .8, hi.z - .2)))
+                while z > lo.z + .5 and not cham(a, z)[0]: z -= .12
+                h = cham(a, z)
+                if not h[0] or h[1].dot(n) < .96: continue
+                T_ = Luoi(); vet_chay(T_, h[0] - Z * .01, u, n, rc.uniform(.10, .55), rc.uniform(.25, 1.25), rc)
+                if all((lambda g_: g_[0] and abs(g_[0].dot(n) - h[0].dot(n)) < .03)(cay.ray_cast(Vector(v) + n * .3, -n, .6)) for v in T_.v): LV.nhap(T_)
+    D.them('duong_han_ca_bin', LG, DL, goc=60); D.them('vet_gi_ca_bin', LV, vl_vet_gi(D, 'vet_gi_vach'), goc=60)
     L = Luoi(); n = 5
     for i in range(n): a, b = -xw + .03 + (2 * xw - .06) * i / n + .04, -xw + .03 + (2 * xw - .06) * (i + 1) / n - .04; L.raw([(a, yb, zk), (b, yb, zk), (b, yt, zt), (a, yt, zt)], [(0, 1, 2, 3)], 0)
     [L.raw([(s * (xw - .03), y0, zk), (s * (xw - .03), y1, zk), (s * (xw - .03), y1, zt), (s * (xw - .03), y0 if y0 > 8.2 else yt + .05, zt)], [(0, 1, 2, 3)[::1 if s > 0 else -1]], 0) for s in (-1, 1) for y0, y1 in ((8.08, 9.15), (9.25, 10.35))]; D.thay('kinh_tau', L, B['kinh'], goc=46)
@@ -135,7 +162,7 @@ def m063(D):
     L = Luoi(); [L.tube([(s * .55, 9.7, 11.40), (0, 9.7, 13.5)], .035, 7, 0) for s in (-1, 1)]; L.tube([(0, 10.5, 11.40), (0, 9.7, 13.5)], .035, 7, 0); [L.tube([(-.55 * (1 - k), 9.7, 11.4 + 2.1 * k), (.55 * (1 - k), 9.7, 11.4 + 2.1 * k)], .018, 5, 0) for k in (.25, .5, .75)]; L.cyl((0, 9.7, 13.54), .12, .12, 'Z', 16, .01, 0); [L.tube([(s * 1.9, 9.6, 11.4), (s * 1.9, 9.6, 13.2 + .3 * s)], .012, 5, 0) for s in (-1, 1)]; D.them('cot_ra_da', L, B['gam'], goc=40)
     L = Luoi(); L.cyl((0, 9.7, 13.68), .10, .18, 'Z', 16, .01, 0); L.prism([(p.x, p.y) for p in bo_goc([(-.10, 13.76), (.12, 13.76), (.08, 14.02), (-.06, 14.02)], .02, 3)], 2.3, (0, 9.7, 0), MX, .02, 2, 1); L.box((0, 9.585, 13.89), (2.1, .012, .10), 0, 1, None, 2); rd = D.them('ra_da_quay', L, B['gam'], B['son2'], CM[2], goc=40); D.xoay('ra_da', (0, 9.7, 13.7), 'Z', [rd], lambda t: 720 * t)
     for s in (-1, 1):   # hai đèn pha trên nóc đài lái, quay quét
-        g = Vector((s * 1.55, 7.75, 11.50)); L = Luoi(); L.cyl(tuple(g + Z * .02), .11, .12, 'Z', 16, .01, 0); [L.box(tuple(g + Vector((e * .29, 0, .30))), (.04, .12, .50), .01, 1, None, 0) for e in (-1, 1)]; c = g + Z * .42; L.lathe([(.27, -.02), (.29, .0), (.29, .10), (.24, .36), (.12, .46), (0, .48)], tuple(c - Y * .22), 'Y', 28, 1); L.lathe([(0, .10), (.14, .085), (.26, .01)], tuple(c - Y * .22), 'Y', 24, 2); L.lathe([(0, .0), (.12, .004), (.265, .014)], tuple(c - Y * .225), 'Y', 24, 3); o = D.them(f'den_pha_{"trai" if s < 0 else "phai"}', L, B['gam'], VT, B['am'], B['trong'], goc=44); D.xoay(f'den_pha_{"trai" if s < 0 else "phai"}', tuple(g), 'Z', [o], lambda t, s=s: s * 34 * math.sin(math.tau * t))
+        g = Vector((s * 1.55, 7.75, 11.50)); L = Luoi(); L.cyl(tuple(g - Z * .01), .12, .20, 'Z', 16, .01, 0); L.box(tuple(g + Z * .07), (.62, .13, .045), .01, 1, None, 0); [L.box(tuple(g + Vector((e * .29, 0, .29))), (.04, .12, .48), .01, 1, None, 0) for e in (-1, 1)]; c = g + Z * .42; L.lathe([(.27, -.02), (.29, .0), (.29, .10), (.24, .36), (.12, .46), (0, .48)], tuple(c - Y * .22), 'Y', 28, 1); L.lathe([(0, .10), (.14, .085), (.26, .01)], tuple(c - Y * .22), 'Y', 24, 2); L.lathe([(0, .0), (.12, .004), (.265, .014)], tuple(c - Y * .225), 'Y', 24, 3); o = D.them(f'den_pha_{"trai" if s < 0 else "phai"}', L, B['gam'], VT, B['am'], B['trong'], goc=44); D.xoay(f'den_pha_{"trai" if s < 0 else "phai"}', tuple(g), 'Z', [o], lambda t, s=s: s * 34 * math.sin(math.tau * t))
     g = Vector((0, -11.7, 5.35)); L = Luoi(); dau = Vector((0, -16.0, 8.55)); [L.tube([g + X * s * 1.15, dau + X * s * .16], .095, 10, 0) for s in (-1, 1)]; [L.tube([(g + X * -1.15).lerp(dau - X * .16, k), (g + X * 1.15).lerp(dau + X * .16, k)], .05, 8, 0) for k in (.28, .55, .8)]; [L.tube([(g + X * -e * 1.15).lerp(dau - X * e * .16, a), (g + X * e * 1.15).lerp(dau + X * e * .16, b)], .028, 6, 0) for e in (-1, 1) for a, b in ((.28, .55), (.55, .8))]; L.cyl(tuple(dau), .24, .16, 'X', 26, .02, 1); L.cyl(tuple(dau), .05, .62, 'X', 12, .005, 1); L.cyl(tuple(g), .11, 2.7, 'X', 16, .01, 1); can = D.them('gian_moc_mui', L, B['va'], B['thep'], goc=40)
     L = Luoi(); m0 = dau + Vector((0, -.22, 0)); L.tube([m0, m0 - Z * 1.25], .022, 6, 0); L.box(tuple(m0 - Z * 1.4), (.18, .26, .36), .05, 3, None, 1); L.tube(smooth([m0 + Vector((0, q, z)) for q, z in ((0, -1.55), (0, -1.85), (-.17, -2.08), (-.36, -1.96), (-.38, -1.78))], 4), .055, 9, 0); moc = D.them('moc_keo', L, B['thep'], B['va'], goc=44)
     fc = lambda t: 13 * math.sin(math.tau * t); e1 = D.xoay('gian_moc', tuple(g), 'X', [can], fc); D.xoay('moc_keo', tuple(m0), 'X', [moc], lambda t: -fc(t) + 5 * math.sin(math.tau * 2 * t), e1)

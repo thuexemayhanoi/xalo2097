@@ -119,7 +119,7 @@ class May(DaoCu):
             q.location = M.transposed() @ Vector((cx, cy_, dist))
         C = []
         for i, (az, el) in enumerate(goc[:4]): q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong); C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
-        t = can or (c, .42); q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
+        t = can or (c, .42); t = json.loads(os.environ['XEM_MAY']) if os.environ.get('XEM_MAY') else t; q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
         dat_ = lambda q, p, d, ln: (setattr(q, 'location', Vector(p)), setattr(q, 'rotation_euler', (Vector(d) - Vector(p)).to_track_quat('-Z', 'Y').to_euler()), setattr(q.data, 'lens', ln))
         if may:   # món rất dài: đặt máy quay bằng tay để thân lùi xa theo phối cảnh thay vì thu cả đoàn thành một vạch
             for i, (q, n, az) in enumerate(C):

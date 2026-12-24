@@ -79,5 +79,8 @@
   },
   "ram_dinh_mib": 981.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-068",
-  "ghi_chu": "Đầu máy mũi nhọn và 8 toa dùng chung lưới, cửa sổ sáng tối khác nhau theo toa. Khớp: 20 trục bánh, cần lấy điện hai khúc, cửa toa 1 trượt."
+  "ghi_chu": "Đầu máy mũi nhọn và 8 toa dùng chung lưới, cửa sổ sáng tối khác nhau theo toa. Khớp: 20 trục bánh, cần lấy điện hai khúc, cửa toa 1 trượt.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

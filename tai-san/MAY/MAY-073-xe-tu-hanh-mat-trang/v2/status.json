@@ -1,0 +1,72 @@
+{
+  "ma": "MAY-073",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 72842,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.126,
+    2.513,
+    1.533
+  ],
+  "kich_thuoc_v2_m": [
+    2.12,
+    2.691,
+    1.912
+  ],
+  "object_v1_giu_ten": 83,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 72,
+  "khop": [
+    "MAY-073_khop_lai_1",
+    "MAY-073_khop_banh_1",
+    "MAY-073_khop_lai_2",
+    "MAY-073_khop_banh_2",
+    "MAY-073_khop_lai_3",
+    "MAY-073_khop_banh_3",
+    "MAY-073_khop_lai_4",
+    "MAY-073_khop_banh_4",
+    "MAY-073_khop_chao",
+    "MAY-073_khop_may_quay",
+    "MAY-073_khop_can_lai"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-073.blend"
+  ],
+  "vat_lieu": [
+    "MAY-073_VL-001",
+    "MAY-073_VL-010",
+    "MAY-073_VL-017",
+    "MAY-073_VL-021",
+    "MAY-073_chu_son",
+    "MAY-073_khung_sam",
+    "MAY-073_la_cach_nhiet",
+    "MAY-073_nhom_trang",
+    "MAY-073_tam_cam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 73,
+  "giay_render": {
+    "preview.png": 30.01,
+    "goc-02.png": 19.03,
+    "goc-03.png": 16.63,
+    "goc-04.png": 20.3,
+    "can-canh.png": 58.09,
+    "turn.mp4": 292.5
+  },
+  "ram_dinh_mib": 979.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-073",
+  "ghi_chu": "Bốn bánh lưới đan quay và bẻ lái cả trước lẫn sau, xi nhan nháy 1,5 lần mỗi giây, chảo ăng ten, máy quay và cần lái chữ T cử động.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}
