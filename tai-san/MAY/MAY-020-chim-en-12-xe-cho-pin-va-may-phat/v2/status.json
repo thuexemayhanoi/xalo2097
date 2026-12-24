@@ -1,8 +1,8 @@
 {
   "ma": "MAY-020",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 127582,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -66,6 +66,29 @@
   "ram_dinh_mib": 991.9,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-020",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "LỖI CHÍNH: chữ 'PIN · MÁY PHÁT' dài hơn vỏ máy phát, thò 17,6 cm ra khoảng không. Thấy chữ ngược lơ lửng ở goc-02.png (538-549,87-92), goc-04.png (598-613,163-168) và turn.mp4 khung 10-25. Thu chữ còn khoảng 75% hoặc dời về sau 0,2 m.",
+    "Tang cuộn dây lún vào nắp máy phát (24 mặt cắt nhau). Nâng trục tang 2-3 cm.",
+    "Dây cam cắm thẳng vào mặt máy phát, không có ổ cắm (can-canh.png vùng (105,180)).",
+    "Biển 'ĐIỆN CAO ÁP' và 'CHIM ÉN 12' đúng dấu nhưng bị vệt gỉ cắt, chỉ đọc được khi lại gần.",
+    "Kính cabin đục cùng màu vỏ, lỗi khuôn chung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở MAY-020.blend: 127.582 tam giác, 3,048×8,048×2,811 m, đáy z 0,001, đủ 59 object V1, không thiếu ảnh, không hỏng node.",
+    "Khớp khung 1-24: 2 bánh lái ±22 độ có giới hạn, 4 bánh lăn 3 vòng, tang cuộn dây quay 360 độ.",
+    "Đo object MAY-020_chu_xe: y 2,534-3,459, trong khi vỏ máy phát bắt đầu ở y 2,71, chữ thò ra 17,6 cm.",
+    "Có đủ giá 10 khối pin, máy phát có bảng đồng hồ và ống xả, tang cuộn dây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98",
+  "cap_nhat": "2026-12-24"
 }

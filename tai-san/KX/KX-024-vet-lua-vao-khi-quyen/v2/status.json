@@ -1,8 +1,8 @@
 {
   "ma": "KX-024",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 79,
   "tam_giac_boi_canh": 47363,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,8 +37,32 @@
   "giay_moi_khung": 8.93,
   "tong_giay_render": 1089,
   "ram_dinh_mib": 1051.0,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: cuối clip-b vệt lửa đè lên trước tòa nhà (khung 52-60) dù ở xa 5 km. Cho nhà khoét lớp HieuUng, hoặc dừng vệt lửa trên đường mái.",
+    "Lớp ghép mất vỏ plasma: lop-alpha chỉ còn khói mờ và tia, lop-tia-cong chỉ có tia ngắn. Đưa vỏ plasma vào lớp cộng sáng.",
+    "Plasma ở a màu hồng, mép vỏ trong như màng thạch; phần đầu tàu lốm đốm cam đọc như tảng đá. Đổi sang trắng vàng ở mũi, cam ở đuôi, để lộ thân tàu hơn.",
+    "Vượt nhẹ mức 3 lần chớp mỗi giây ở một ô nhỏ. Giảm tốc độ chảy của vân plasma khoảng 20%.",
+    "Nhà ở b là khối hộp trơn, cửa sổ thưa; chỉ nên dùng làm nền mẫu."
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-024 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a gắn vào tàu: object KX-024_tau là gốc, thay tàu khác được; b nhìn từ thành phố, vệt sáng tách nhiều mảnh"
+  "ghi_chu": "a gắn vào tàu: object KX-024_tau là gốc, thay tàu khác được; b nhìn từ thành phố, vệt sáng tách nhiều mảnh",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Biến thể a: khoang tàu, vỏ plasma, tia chảy và mảnh rời có đuôi lửa. Biến thể b: vệt lửa nhìn từ thành phố đêm. Có đủ vệt plasma và mảnh tách rời.",
+    "Chớp trong một ô 30 px: clip-a, lop-alpha, lop-tia-cong 3,5 lần mỗi giây; clip-b 0,5. Vùng 120 px là 0.",
+    "Dò tia trong .blend: vệt lửa ở b cách máy khoảng 4.920-5.040 m, vòm trời ở khoảng 606 m, tức vệt nằm sau vòm trời và sau nhà nhưng vẫn hiện.",
+    "60 khung mỗi clip giải mã đủ, bộ đệm 120 VDB và npz có sẵn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98"
 }

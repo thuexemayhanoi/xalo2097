@@ -1,8 +1,8 @@
 {
   "ma": "KX-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_boi_canh": 216602,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -36,9 +36,31 @@
   "tong_giay_render": 791,
   "ram_dinh_mib": 933.6,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Bọt ở a đọc như mảng sương nhạt, mép nhòe, nằm trên sóng: preview.png vùng (500-960,210-400), clip-a khung 5-28. Cần vệt bọt kéo theo sườn và bọt vụn ở mào.",
+    "Bụi nước là các que trắng to treo trong không khí, preview.png vùng (430-920,195-300). Thu nhỏ còn một phần ba và tăng số hạt.",
+    "Mào sóng tròn và trơn, không vỡ, nên sóng lớn thiếu sức nặng.",
+    "Lớp alpha khoét mất phao thành lỗ (khung 31, 50), không có bản không khoét và không ghi chú.",
+    "Mặt trăng là đĩa trắng phẳng, không có quầng trong trời mưa."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Mặt biển là nút Gerstner tính thẳng theo thời gian, không cần bộ nhớ đệm, chạy dài bao lâu cũng được; Cao chỉnh cỡ sóng"
+  "ghi_chu": "Mặt biển là nút Gerstner tính thẳng theo thời gian, không cần bộ nhớ đệm, chạy dài bao lâu cũng được; Cao chỉnh cỡ sóng",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đo lưới biển bán kính 60 m: a cao 7,9-9,4 m, b cao 4,1-4,9 m, hai biến thể khác nhau rõ. Phao nổi bám mặt nước.",
+    "Chớp cục bộ a 2,5, b 1,5, alpha 2,5 lần mỗi giây, dưới 3.",
+    "Xem liền khung 20-35 của clip-a: ngọn sóng đi qua dưới máy quay, liền mạch, không phải cắt cảnh.",
+    "Đêm, mưa, vệt trăng trên nước và đèn phao vàng đúng ưu tiên trong Excel."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98"
 }

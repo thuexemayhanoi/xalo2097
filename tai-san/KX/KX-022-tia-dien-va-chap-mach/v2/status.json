@@ -1,8 +1,8 @@
 {
   "ma": "KX-022",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac_boi_canh": 12352,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -36,8 +36,31 @@
   "giay_moi_khung": 9.32,
   "tong_giay_render": 1137,
   "ram_dinh_mib": 994.2,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: biến thể b có đĩa trắng như quả trứng trong vũng nước, bien-the-b.png (505-550,447-476), đo thấy ở đủ 60 trên 60 khung của clip-b. Khả năng cao là bóng của đèn điểm KX-022_anh_b vì visible_glossy đang bật. Tắt visible_glossy.",
+    "Lớp tách không mang quầng sáng: lop-alpha chỉ có tia mảnh, lop-tia-cong chỉ có tia lửa, không có hồ quang. Ghép lên cảnh khác mất chói. Thêm hồ quang và quầng vào lop-tia-cong.",
+    "Tia ở b chụm thành hình lều, hai bên gần đối xứng, lặp lại suốt clip.",
+    "Tâm hồ quang ở a cháy trắng một mảng lớn bên trái, mất nét tia."
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Độ sáng hồ quang lên xuống dưới 1,5 lần mỗi giây; hình tia đổi liên tục nhưng không chớp tắt"
+  "ghi_chu": "Độ sáng hồ quang lên xuống dưới 1,5 lần mỗi giây; hình tia đổi liên tục nhưng không chớp tắt",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem 12 khung mỗi clip ở đầu, giữa, cuối: tia đổi hình liên tục, ánh hồ quang hắt vào thành tủ, vũng nước phản chiếu.",
+    "Chớp cục bộ a 2,5, b 3,0 lần mỗi giây (vừa chạm mức tối đa), vùng 120 px chỉ 0-0,5. Độ sáng trung bình a 48-61, b 39-52, không chớp cả khung.",
+    "Hồ quang không che hết tủ điện, thanh cái vẫn đọc được. Lớp alpha sạch 4 góc, 60 khung giải mã đủ.",
+    "Đổi biến thể bằng thuộc tính bien_the chạy đúng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98"
 }

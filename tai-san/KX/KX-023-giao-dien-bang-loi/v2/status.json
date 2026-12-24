@@ -1,8 +1,8 @@
 {
   "ma": "KX-023",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 80,
   "tam_giac_boi_canh": 26956,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -35,8 +35,31 @@
   "giay_moi_khung": 8.52,
   "tong_giay_render": 1039,
   "ram_dinh_mib": 1026.1,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH: lớp alpha gần như rỗng vì vật liệu là Trong suốt cộng Phát sáng. Màu vẫn còn trong kênh RGB. Xuất thêm lop-tia-cong.mp4 để cộng sáng như KX-022, hoặc tính alpha từ độ sáng, và ghi rõ cách ghép trong ghi_chu.",
+    "Dòng trạng thái bị gạch ngang giữa chữ: preview.png (380-580,378), bien-the-b.png (355-600,378), rõ nhất ở 'KIỂM TRA MÁY'. Nguyên nhân là hai trạng thái kia bị ép dẹt về 0 mà vẫn hiện thành vạch. Đặt hide_render khi scale bằng 0.",
+    "'TRÂU SẮT · 1998' và 'TẢI MÁY' quá nhỏ, nhòe ở clip 480×270.",
+    "Ở b, hình xe giữa bảng vẫn vàng trong khi cả bảng đỏ."
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Mỗi trạng thái là vật thể riêng, mở và đóng theo chiều cao trong 6 khung nên không chớp. Chữ là lưới thật, sửa chữ trong kx_020.py"
+  "ghi_chu": "Mỗi trạng thái là vật thể riêng, mở và đóng theo chiều cao trong 6 khung nên không chớp. Chữ là lưới thật, sửa chữ trong kx_020.py",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 9,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đọc hết chữ ở hai biến thể: LÕI 09, TRÂU SẮT · 1998, Dầu, Điện, Nước, Lốp, TẢI MÁY, SẴN SÀNG, ĐANG PHÂN TÍCH, ĐÃ KHỚP, KIỂM TRA MÁY, NƯỚC QUÁ NÓNG, TẮT MÁY TRONG 05 GIÂY. Đúng dấu.",
+    "Ba trạng thái đổi trong clip 5 giây, a vàng ấm, b đỏ cảnh báo. Chớp 1,0 lần mỗi giây.",
+    "lop-alpha.webm: alpha cao nhất 15 trên 255; fx-alpha.png cao nhất 9 trên 255. Ghép lên nền tối, nền sáng và cảnh thật đều không thấy bảng.",
+    "Đo tỷ lệ object: trạng thái chưa dùng có scale z = 0 nhưng vẫn bật render."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98"
 }
