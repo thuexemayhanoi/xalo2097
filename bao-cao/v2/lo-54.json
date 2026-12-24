@@ -1,0 +1,139 @@
+[
+ {
+  "ma": "MAY-059",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem 5 ảnh cỡ gốc, ảnh V1 và 16 khung clip (48 khung riêng, 6 giây).",
+   "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra cần cẩu cổng, tách khỏi nền.",
+   "Mở .blend: 138.214 tam giác, 27,18 × 28,65 × 60,01 m, đáy z -0,009. Kiểm kỹ thuật PASS, đủ object V1, không thiếu vật liệu.",
+   "Cáp co giãn đúng theo móc. Xe con chạy ±3,6 m, móc và nhà container đi theo. Bánh quay đúng tâm, đúng chiều tiến. Cụm bánh lái ±22 độ, trước sau ngược nhau.",
+   "Đo hộp bao: 20 vật luoi_tam_chan trùng một chỗ, 14 vật giang_chan trùng một chỗ.",
+   "Đo cắt nhau 9 khung: xe con cắt dầm ngang 434 đến 1.855 cặp mặt.",
+   "Vết bẩn lấy theo gốc chung nên bốn chân không lặp y hệt nhau.",
+   "Chưa kiểm: xuất GLB, cận cảnh dưới 5 m, cảnh cẩu tự chạy trên mặt đất."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: vạch đen cảnh báo ở chân thò ra ngoài mép chân khoảng 0,25 m, lơ lửng trong không khí. Thấy ngay ở goc-04.png (660-720, 253-295) và (752-762, 253-265), cũng thấy ở preview.png (590,428). Đo: vạch dài tới ±1,53 m, nửa bề sâu chân chỉ 1,28 m, z 7,1 đến 9,0. Sửa: cắt vạch theo mép chân.",
+   "LỖI CHÍNH: 20 sàn luoi_tam_chan chồng khít ở một chân (x -13,28 đến -9,32; y -12,32 đến -8,35; z 7,47 đến 8,63), ba chân kia không có sàn nào. 14 tấm giang_chan cũng chồng một chỗ (x -13,56 đến -9,04; y -10,08 đến -6,88; z 51,6 đến 55,98). Do lưới V1 nằm lệch trong dữ liệu, còn gốc object đều ở (0;0;0). Sửa: đặt lại vị trí từng bản sao, hoặc xóa bản thừa.",
+   "Trục bánh là thanh tối thò ra ngoài lốp khoảng 0,63 m, nhìn như cọc cắm vào bánh (goc-04.png quanh (655,412) và (735,432)). Rút ngắn còn sát moay ơ.",
+   "Vân gỉ, xước trên phần chuyển động lấy theo gốc đứng yên MAY-059_goc_vat_lieu: bánh, cụm lái, móc, xe con quay hoặc chạy thì vết bẩn đứng yên tại chỗ. Cùng loại lỗi đã đo ở MAY-064. Sửa: ghi vị trí gốc vào từng lưới như van_bam.py.",
+   "Xe con đi xuyên thanh giằng nóc (z 57,0 đến 57,3) và nhà máy (x 0 đến 5,9; z 57 đến 58,5) khi chạy về +X. Nằm khuất giữa hai dầm, clip không lộ. Nâng giằng và nhà máy lên trên z 57,7.",
+   "Sơn vàng còn đều và sạch, chưa ra cẩu 60 m cũ. Vòng thép đen có vệt trắng như vân đá. Thêm gỉ chảy từ mối nối, dầu ở móc và trục.",
+   "Bánh phía trong ở chân xa quay mặt lõm ra ngoài (preview.png).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Dáng cẩu cổng rất rõ, biển ÔNG TƯỚNG hình quân cờ đẹp, có nhà container để thấy cỡ. Khớp cáp và móc chạy đúng. Chưa qua vì vạch cảnh báo lơ lửng ngoài mép chân thấy ngay ở trung cảnh, và 34 bản sao bị dồn một chỗ. Hai lỗi này sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-063",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem 5 ảnh cỡ gốc, ảnh V1 và 16 khung clip (48 khung riêng, 6 giây).",
+   "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu container, tách khỏi nền.",
+   "Mở .blend: 100.250 tam giác, 7,58 × 33,92 × 14,40 m, đáy z 0. Kiểm kỹ thuật PASS. Trên boong đủ 30 container.",
+   "Bắn tia từ đáy 30 container xuống boong: 9 cái hở 0,09 m, 6 cái hở 0,31 m, 9 cái hở 0,60 m, 6 cái hở 0,82 m.",
+   "Đo cắt nhau khung 1 đến 46: ra đa, móc, cần, bánh lái, đèn pha chỉ chạm giá đỡ của chính nó. Khớp có giới hạn.",
+   "30 container dùng chung 3 lưới. Vết bẩn lấy theo gốc chung nên không lặp y hệt, ảnh xác nhận.",
+   "Chưa kiểm: tàu trên mặt nước, xuất GLB, cận cảnh dưới 3 m."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: 21 trong 30 container trên boong lơ lửng từ 0,31 đến 0,82 m, bên dưới không có gì đỡ. Thấy khe sáng ở goc-04.png (280-740, 258-266), khe đen ở preview.png và goc-03.png. Theo số đuôi: .003-.005, .015-.017, .027-.029 hở 0,60; .006-.008, .018-.020 hở 0,31; .009-.011, .021-.023 hở 0,82. Sửa: hạ xuống sát boong, hoặc hàn dầm thép và chân kê bên dưới.",
+   "Đốm gỉ rải đều như muối tiêu trên mọi container và cabin, trái luật không phủ nhiễu đều. Dồn gỉ về mép, góc, mối hàn và vệt nước chảy.",
+   "Cabin sau hở khoảng 0,14 m trên container .024-.026 (đáy cabin z 7,44, nóc container z 7,30) và lún vào .027-.029 (nóc z 7,81).",
+   "Thang đuôi thò đầu dưới ra ngoài thân. Mép dưới tấm xanh cuối ở đuôi cong vênh gợn sóng (goc-03.png).",
+   "Vân gỉ trên ra đa, đèn pha, bánh lái đứng yên khi các phần này quay. Biên độ nhỏ nên khó thấy.",
+   "Container nhỏ, 1,96 × 2,35 × 2,04 m, theo cỡ V1.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Mũi mặt rồng răng, sừng, mắt sáng rất có cá tính, dáng nhớ ngay, đúng yêu cầu 30 container và mũi thép tấm. Chưa qua chỉ vì phần lớn container trên boong lơ lửng, nhìn ngang là thấy. Kê hoặc hạ container xong thì nhiều khả năng đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-064",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem 5 ảnh cỡ gốc, ảnh V1 và 20 khung clip (40 khung riêng, 5 giây), phóng to cụm bánh 12 khung.",
+   "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu hỏa cũ, tách khỏi nền.",
+   "Mở .blend: 149.274 tam giác, 3,39 × 175,52 × 4,34 m, đáy z 0. Kiểm kỹ thuật PASS.",
+   "Đủ đầu máy và 15 toa. Toa 1 đến 14 có số, toa 15 đỏ, không số, cửa sổ sáng: khác hẳn.",
+   "Thanh truyền bám bánh đúng: đo 11 khung, số cặp mặt chạm giữa chốt và mâm giữ nguyên 22 đến 26. Bánh quay đúng tâm, đúng chiều tiến.",
+   "15 toa dùng chung 4 lưới. Vỏ, khung, gỗ, bạt lấy vân theo gốc chung nên vết bẩn không lặp y hệt giữa các toa. Ảnh xác nhận.",
+   "Dựng thử một ảnh nhỏ ở khung 6 so với can-canh.png: bánh quay khoảng 92 độ nhưng đốm tróc sơn vẫn ở chỗ cũ.",
+   "Chưa kiểm: tàu chạy trên ray, tàu vào cua, xuất GLB."
+  ],
+  "loi_con_lai": [
+   "Vân gỉ và tróc sơn trên 68 bánh và hai thanh truyền đứng yên trong khi bánh quay, vì lấy theo gốc đứng yên MAY-064_goc_vat_lieu. Quay cận bánh sẽ lộ. Sửa: ghi vị trí gốc vào từng lưới như van_bam.py, hoặc cho vật liệu bánh dùng tọa độ của chính bánh.",
+   "Cần pít tông ở (±1,12; -6,75; 0,82) cụt đầu ngay trước bánh, đứng yên, không nối với thanh truyền (can-canh.png quanh (590,485)). Thêm thanh nối từ cần tới chốt bánh và cho chạy theo.",
+   "Đầu máy và toa 1 ăn vào nhau: vách sau buồng lái tới y 1,34, vách trước toa 1 bắt đầu ở y 1,29. Bánh cuối đầu máy tới y 1,59, cắt vào khung toa 1 khoảng 30 cm. Ảnh đứng yên trông như sát nhau (clip khung 37), nhưng vào cua sẽ xuyên nhau. Sửa: thu ngắn sau buồng lái và đầu toa 1 để hở ít nhất 40 cm.",
+   "149.274 tam giác, chỉ còn 726 là chạm trần 150.000.",
+   "Không có ray, bánh có gờ đứng trên sàn phẳng. Khi dựng cảnh cần ghép ray, trong clip bánh quay tại chỗ.",
+   "Đai nồi hơi cắt qua chữ ĐƯỜNG DÀI, vẫn đọc được.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Món tốt nhất lô. Đầu máy có trọng lượng, sơn xanh tróc có lý do, chữ rõ, toa nhiều kiểu, toa 15 kể được chuyện. Thanh truyền chạy đúng. Dùng được ở trung cảnh; tránh cận bánh khi chưa sửa vân gỉ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-068",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem 5 ảnh cỡ gốc, ảnh V1 và 20 khung clip (40 khung riêng, 5 giây), phóng to mũi, bánh, cửa, đuôi.",
+   "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu cao tốc, tách khỏi nền.",
+   "Mở .blend: 132.098 tam giác, 3,29 × 96,10 × 4,29 m, đáy z 0. Kiểm kỹ thuật PASS. Đủ đầu máy và 8 toa.",
+   "Bắn tia từ ngoài vào 128 ô cửa sổ: tia trúng dải sơn xanh trước ở khoảng 79%, phần còn lại là viền, nẹp và cửa. Không tia nào trúng mặt kính trong vùng đo.",
+   "Bánh quay đúng tâm, đúng chiều. Cần lấy điện gập và dựng đúng khớp, không cắt nóc. Cửa toa 1 trượt 0,82 m.",
+   "8 toa dùng chung 1 lưới. Vỏ bạc, dải xanh lấy vân theo gốc chung nên không thấy vết lặp y hệt.",
+   "Chưa kiểm: tàu chạy trên ray, xuất GLB, cận cảnh nội thất buồng lái."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: cả 128 cửa sổ toa bị dải xanh đè lên, chỉ còn viền đen và một vệt sáng 1 đến 3 cm ở mép trên. Thấy ở goc-03.png (325-420, 208-235), goc-02.png và clip khung 49 đến 115. Kính lõm sau dải sơn: ở z 2,10 kính x 1,577, dải x 1,581; ở z 2,40 kính 1,568, dải 1,570. Sửa: đẩy kính và viền ra thêm khoảng 1 cm, hoặc khoét dải xanh.",
+   "LỖI CHÍNH: cửa toa 1 mở ra nhìn hỏng. Dải xanh, vạch bạc và miếng kính cũ vẫn chắn ngang ô cửa, mảng sáng bị cắt thành ba miếng phẳng (clip khung 40 đến 49). Do lưới toa dùng chung vẫn còn nguyên vỏ. Sửa: cho toa 1 lưới riêng, khoét ô cửa thật, đặt khoang sáng lùi vào trong.",
+   "Cửa sổ đầu và cuối mỗi toa nằm đè lên cửa lên xuống (toa 1: cửa sổ y 1,98 đến 2,76, cửa y 1,77 đến 2,53). Thấy ở goc-03.png quanh (412,225). Bỏ cửa sổ này hoặc dời đi.",
+   "Lò xo ở trục đầu tiên (±1,10; -6,79 và -6,31; z 0,62 đến 0,86) cắt xuyên mâm bánh và chui ra ngoài váy che, thành mảnh vụn lơ lửng. Thanh đỡ bên cạnh cũng lòi ra. Thấy ở can-canh.png (550-560, 407-425) và (588,428). Kéo vào trong hoặc bỏ ở trục này.",
+   "Kính lái và kính hông màu xám nhạt gần bằng màu vỏ, thấy cả khe ghép vỏ xuyên qua kính (can-canh.png 295-400, 185-222). Đọc như màng dán trên thép. Làm kính tối hơn hoặc khoét vỏ sau kính.",
+   "Đèn đuôi trái bị khung ống nối đen che cắt đôi (goc-03.png quanh (447,204)). Toa cuối còn khung ống nối hở, chưa giống đuôi tàu.",
+   "Gỉ mâm bánh dùng tọa độ riêng từng vật nên các bánh cùng lưới có vết giống nhau. Vân thép trên vành và moay ơ lấy theo gốc đứng yên nên không quay theo bánh. Khuất sau váy, ít thấy.",
+   "Chòm sao vẽ như đường biểu đồ, bảy sao chưa ra hình cái gầu. Nên khép bốn sao thành gầu.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Đầu máy đẹp: mũi nhọn, vỏ bạc xước nhẹ, dải xanh và chữ BẮC ĐẨU rõ. Chưa qua vì tám toa khách nhìn như không có cửa sổ, cửa toa 1 mở ra bị dải sơn chắn ngang. Người xem thường nhận ra ngay khi máy lướt dọc toa. Cảnh chỉ quay đầu máy thì gần đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -451,3 +451,4 @@
 - V2 lô 51 (2026-12-24): Đạt KX-011; Lỗi KX-010; Chờ QA không. Đạt ≥85: 168 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 512 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 52 (2026-12-24): Đạt không; Lỗi NGUOI-022; Chờ QA không. Đạt ≥85: 168 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 512 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 53 (2026-12-24): Đạt không; Lỗi KX-012; Chờ QA không. Đạt ≥85: 168 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 512 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 54 (2026-12-24): Đạt MAY-064; Lỗi MAY-059, MAY-063, MAY-068; Chờ QA không. Đạt ≥85: 169 · Lỗi: 21 · Chờ QA: 0 · Còn lại: 508 · Tổng: 698. Kế tiếp: ?.

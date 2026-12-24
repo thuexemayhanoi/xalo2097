@@ -1,8 +1,8 @@
 {
   "ma": "MAY-064",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 149274,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -100,6 +100,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-064",
   "ghi_chu": "Đầu máy và 15 toa, toa 15 đỏ sẫm, không số, có đèn riêng. Các toa cùng kiểu dùng chung lưới. Khớp: 34 trục bánh, hai thanh truyền đầu máy.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Vân gỉ và tróc sơn trên 68 bánh và hai thanh truyền đứng yên trong khi bánh quay, vì lấy theo gốc đứng yên MAY-064_goc_vat_lieu. Quay cận bánh sẽ lộ. Sửa: ghi vị trí gốc vào từng lưới như van_bam.py, hoặc cho vật liệu bánh dùng tọa độ của chính bánh.",
+    "Cần pít tông ở (±1,12; -6,75; 0,82) cụt đầu ngay trước bánh, đứng yên, không nối với thanh truyền (can-canh.png quanh (590,485)). Thêm thanh nối từ cần tới chốt bánh và cho chạy theo.",
+    "Đầu máy và toa 1 ăn vào nhau: vách sau buồng lái tới y 1,34, vách trước toa 1 bắt đầu ở y 1,29. Bánh cuối đầu máy tới y 1,59, cắt vào khung toa 1 khoảng 30 cm. Ảnh đứng yên trông như sát nhau (clip khung 37), nhưng vào cua sẽ xuyên nhau. Sửa: thu ngắn sau buồng lái và đầu toa 1 để hở ít nhất 40 cm.",
+    "149.274 tam giác, chỉ còn 726 là chạm trần 150.000.",
+    "Không có ray, bánh có gờ đứng trên sàn phẳng. Khi dựng cảnh cần ghép ray, trong clip bánh quay tại chỗ.",
+    "Đai nồi hơi cắt qua chữ ĐƯỜNG DÀI, vẫn đọc được.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem 5 ảnh cỡ gốc, ảnh V1 và 20 khung clip (40 khung riêng, 5 giây), phóng to cụm bánh 12 khung.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu hỏa cũ, tách khỏi nền.",
+    "Mở .blend: 149.274 tam giác, 3,39 × 175,52 × 4,34 m, đáy z 0. Kiểm kỹ thuật PASS.",
+    "Đủ đầu máy và 15 toa. Toa 1 đến 14 có số, toa 15 đỏ, không số, cửa sổ sáng: khác hẳn.",
+    "Thanh truyền bám bánh đúng: đo 11 khung, số cặp mặt chạm giữa chốt và mâm giữ nguyên 22 đến 26. Bánh quay đúng tâm, đúng chiều tiến.",
+    "15 toa dùng chung 4 lưới. Vỏ, khung, gỗ, bạt lấy vân theo gốc chung nên vết bẩn không lặp y hệt giữa các toa. Ảnh xác nhận.",
+    "Dựng thử một ảnh nhỏ ở khung 6 so với can-canh.png: bánh quay khoảng 92 độ nhưng đốm tróc sơn vẫn ở chỗ cũ.",
+    "Chưa kiểm: tàu chạy trên ray, tàu vào cua, xuất GLB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "54",
+  "cap_nhat": "2026-12-24"
 }
