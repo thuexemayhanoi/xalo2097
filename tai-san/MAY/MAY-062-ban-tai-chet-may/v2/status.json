@@ -1,0 +1,80 @@
+{
+  "ma": "MAY-062",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 82966,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.175,
+    6.253,
+    2.033
+  ],
+  "kich_thuoc_v2_m": [
+    3.258,
+    6.488,
+    1.871
+  ],
+  "object_v1_giu_ten": 29,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 8,
+  "khop": [
+    "MAY-062_khop_lai_T",
+    "MAY-062_khop_lai_P",
+    "MAY-062_khop_nap_ca_po",
+    "MAY-062_khop_cua_trai",
+    "MAY-062_khop_thanh_sau",
+    "MAY-062_khop_que_chong",
+    "MAY-062_khop_ket_nuoc"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-062.blend"
+  ],
+  "vat_lieu": [
+    "MAY-062_VL-001",
+    "MAY-062_VL-002",
+    "MAY-062_VL-007",
+    "MAY-062_VL-009",
+    "MAY-062_VL-010",
+    "MAY-062_VL-017",
+    "MAY-062_VL-021",
+    "MAY-062_VL-034.001",
+    "MAY-062_VL-049.001",
+    "MAY-062_can_nuoc",
+    "MAY-062_chu_son",
+    "MAY-062_da_ghe",
+    "MAY-062_day_dai",
+    "MAY-062_gam_xe",
+    "MAY-062_muoi_bam",
+    "MAY-062_mut_ghe",
+    "MAY-062_nen_so",
+    "MAY-062_sat_gi",
+    "MAY-062_so_son_tay",
+    "MAY-062_son_dam",
+    "MAY-062_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 62,
+  "giay_render": {
+    "preview.png": 49.68,
+    "goc-02.png": 42.78,
+    "goc-03.png": 34.8,
+    "goc-04.png": 19.99,
+    "can-canh.png": 53.21,
+    "turn.mp4": 209.1
+  },
+  "ram_dinh_mib": 1017.2,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-062",
+  "ghi_chu": "Bán tải chết máy: cửa phải rơi, lốp sau phải xẹp, két nước tháo rời; clip lắp két vào ổ rồi đóng ca pô. Nền V1 treo cao 25 cm nên đã hạ nút can_day xuống đất. Khớp: két nước, ca pô, cửa trái, thành sau, bánh lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

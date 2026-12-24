@@ -1,0 +1,85 @@
+{
+  "ma": "MAY-058",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 129347,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.202,
+    7.911,
+    2.881
+  ],
+  "kich_thuoc_v2_m": [
+    3.219,
+    8.03,
+    3.161
+  ],
+  "object_v1_giu_ten": 50,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 30,
+  "khop": [
+    "MAY-058_khop_lai_T",
+    "MAY-058_khop_banh_1",
+    "MAY-058_khop_lai_P",
+    "MAY-058_khop_banh_2",
+    "MAY-058_khop_banh_3",
+    "MAY-058_khop_banh_4",
+    "MAY-058_khop_banh_5",
+    "MAY-058_khop_banh_6",
+    "MAY-058_khop_cua_T",
+    "MAY-058_khop_nap_1",
+    "MAY-058_khop_nap_2",
+    "MAY-058_khop_nap_3",
+    "MAY-058_khop_van_1",
+    "MAY-058_khop_van_2",
+    "MAY-058_khop_thang_gap"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-058.blend"
+  ],
+  "vat_lieu": [
+    "MAY-058_VL-001",
+    "MAY-058_VL-002",
+    "MAY-058_VL-007",
+    "MAY-058_VL-010",
+    "MAY-058_VL-017",
+    "MAY-058_VL-019",
+    "MAY-058_VL-021",
+    "MAY-058_cat_do",
+    "MAY-058_chu_son",
+    "MAY-058_da_ghe",
+    "MAY-058_gam_xe",
+    "MAY-058_mut_ghe",
+    "MAY-058_nen_so",
+    "MAY-058_sat_gi",
+    "MAY-058_so_son_tay",
+    "MAY-058_son_dam",
+    "MAY-058_son_van_den",
+    "MAY-058_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 58,
+  "giay_render": {
+    "preview.png": 50.83,
+    "goc-02.png": 34.78,
+    "goc-03.png": 36.19,
+    "goc-04.png": 39.72,
+    "can-canh.png": 55.36,
+    "turn.mp4": 195.9
+  },
+  "ram_dinh_mib": 1013.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-058",
+  "ghi_chu": "Xe bồn Hổ Lửa vằn đen cam, giáp thoi treo cách vỏ. Khớp: 6 bánh, lái, cửa trái, ba nắp nạp, hai van, thang gập.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}
