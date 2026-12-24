@@ -15,12 +15,12 @@
       "l-cheek-bones-incr": 0.39,
       "r-cheek-bones-incr": 0.321,
       "mouth-scale-horiz-incr": 0.15,
-      "chin-prominent-incr": 0.2,
-      "eyebrows-angle-up": 0.25,
+      "chin-prominent-incr": 0.05,
+      "mouth-scale-vert-incr": 0.15,
       "asym-brown-1-r": 0.142,
       "asym-brown-1-l": 0.158,
-      "asym-eye-4-r": 0.273,
-      "asym-eye-7-r": 0.277,
+      "asym-eye-4-r": 0.123,
+      "asym-eye-7-r": 0.124,
       "asym-jaw-1-r": 0.301,
       "asym-jaw-1-l": 0.239,
       "asym-mouth-1-l": 0.283,
@@ -32,7 +32,7 @@
     "da": "young_asian_female"
   },
   "so_do": {
-    "chieu_cao_m": 1.654,
+    "chieu_cao_m": 1.639,
     "khoang_cach_mat_mm": 59.6,
     "do_cao_mat_m": 1.528,
     "bo_xuong": "NGUOI-002_rig"
@@ -41,7 +41,9 @@
     "Trang phục chính"
   ],
   "bieu_cam": {
-    "binh_thuong": {},
+    "binh_thuong": {
+      "mouth-corner-puller": 0.12
+    },
     "mim_cuoi": {
       "mouth-corner-puller": 0.55,
       "eye-slit": 0.18,
@@ -114,7 +116,9 @@
       "neck-platysma": 0.0
     },
     "ngac_nhien": {
-      "eyebrows-up": 1.0,
+      "eyebrows-up": 0.75,
+      "eyebrows-inner-up": 0.75,
+      "eyebrows-extern-up": 0.25,
       "eye-opened-up": 0.8,
       "mouth-open": 0.3,
       "mouth-protusion": 0.18
@@ -157,8 +161,8 @@
       "eyebrows-down": 0.42,
       "eyebrows-extern-up": 0.3,
       "eye-slit": 0.16,
-      "mouth-compression": 0.95,
-      "mouth-corner-puller": 0.12,
+      "mouth-compression": 0.62,
+      "mouth-elevation": 0.1,
       "nose-dilatation": 0.55
     }
   },
@@ -260,6 +264,6 @@
   "thoai_thu": "Trâu Sắt ơi, mình về nhà thôi. Còn xăng, còn đường, thì còn đi được.",
   "do_dong": {
     "truot_ban_chan_mm": 2.53,
-    "sai_khoa_co_chan_mm": 0.03
+    "sai_khoa_co_chan_mm": 0.04
   }
 }
