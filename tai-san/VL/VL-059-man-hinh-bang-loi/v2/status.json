@@ -1,8 +1,8 @@
 {
   "ma": "VL-059",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -69,8 +69,36 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 816.8,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Không được đổi Hat_giong: màn bị lệch và cắt làm bốn. Muốn các màn khác nhau phải dùng Thoi_gian. Hồ sơ chưa ghi điều này. Nên cho Hat_giong chỉ đổi dữ liệu, không dời khung.",
+    "Tường nhiều màn sẽ giống hệt nhau nếu cùng Thoi_gian (kiem-lap.png, toàn khung).",
+    "Khung cố định 40 × 25 cm. Màn tỉ lệ khác sẽ bị cắt, như hai tấm mẫu (preview.png, 66-268 × 267-376; 280-468 × 267-376).",
+    "Do_gi là hàng điểm chết, tên dễ nhầm, hồ sơ chưa ghi.",
+    "Hoa văn quấn méo trên cầu và cạnh tấm (preview.png, 123-285 × 118-267; 310-468 × 118-267). Chỉ ở mẫu trưng bày.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,44 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
+    "Yêu cầu chỉnh độ sáng theo khung hình: ĐẠT. Đã thử Cuong_do 0,15 màn mờ hẳn. Thoi_gian = 50 làm vòng xoay, đồ thị và cột đổi.",
+    "Do_gi = hàng điểm chết, có tác dụng. Do_ban ra vệt tay. Ti_le phóng từ tâm.",
+    "Hat_giong = 37 làm VỠ bố cục: tấm mẫu hiện bốn màn bị cắt, có chữ thập viền ở giữa (thu-VL-059.png).",
+    "Không logo, không chữ, không địa danh. Bố cục là vòng, đồ thị, cột tự vẽ.",
+    "Mặt rộng: các màn 40 × 25 cm giống hệt nhau, r = 0,93. Đúng cho một màn, không dùng làm tường nhiều màn.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra màn hình điều khiển.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "93"
 }

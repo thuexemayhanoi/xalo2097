@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-150",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 17777,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,14 +39,40 @@
   },
   "ram_dinh_mib": 786.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI KÈM: xước gần như chỉ nằm ngang và rải đều cả mặt, nhìn như nét cọ. Đo ở can-canh: 89% đường viền trong vùng kính là nằm ngang, tính cả sợi sáng (preview.png, 260-540 × 75-330; object DAOCU-150_mat_chan_trang_tri). Đổi hướng ngẫu nhiên, gom ở chỗ hay chạm.",
+    "Đầu phải của sợi sáng còn cụt trước khung (can-canh.png, 545-580 × 165-182 và 545-580 × 297-312; object DAOCU-150_soi_quang_trang_tri*_luoi_v2). Cho tắt dần hoặc kéo thêm 21 mm.",
+    "Mặt sau khung trơn, chưa có bu lông và sọc như mặt trước (goc-2.png, 173-305 × 25-230; object DAOCU-150_khung_chan_luoi_v2).",
+    "Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 17.777 tam giác (trần 20.000), kích thước 1,543 × 0,380 × 1,486 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ đã hết: mặt chắn có bụi dồn ở mép dưới và góc, có xước mảnh, không còn phẳng một màu.",
+    "Lỗi kèm cũ về chữ đã hết: \"CHẮN TỪ · SỐ 9\" nằm trên biển cam, đủ dấu, đọc rõ ở preview (358-466 × 41-62).",
+    "Lỗi kèm cũ về sợi sáng đã hết phần lớn: đầu sợi cách cuộn dây 0,3 đến 18 mm (trước 24 đến 28), cách khung 21 đến 22 mm (trước 52 đến 54).",
+    "Cuộn dây không còn nhìn như vệt nguệch, không cắt mặt chắn (0 cặp). Tay cầm hết gai.",
+    "kiem_roi.py: không có bộ phận rời.",
+    "Ảnh 160 px và đen trắng: nhận ra tấm chắn phát sáng có tay cầm, tách nền rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "92"
 }

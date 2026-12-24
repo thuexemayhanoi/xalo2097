@@ -1,8 +1,8 @@
 {
   "ma": "VL-036",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -65,8 +65,35 @@
   ],
   "ram_dinh_mib": 858.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Các làn vẫn phần lớn thẳng và song song, nhìn từ trên hơi giống vết cào trên bê tông (kiem-lap.png, 5-45 × 0-450; 630-745 × 0-450). Không quay thẳng từ trên xuống. Lần sau cho vài làn cong.",
+    "Ô gai vẫn là hình bình hành sạch, viền đều như cắt giấy (can-canh.png, 290-570 × 0-450). Chưa mòn, chưa lấp tuyết. Tránh cận cảnh.",
+    "Tuyết ngoài vệt gần như trống (can-canh.png, 0-260 và 640-800 × 0-450).",
+    "Chỗ bóng băng nhăn như giấy bạc (preview.png, 767-800 × 305-315; 748-772 × 366-385; 853-898 × 325-385).",
+    "Vet_lop mặc định bằng 1, hai cầu mẫu dính vệt méo (preview.png, 175-230 × 120-265; 365-420 × 120-265). Vật không phải mặt đường phải đặt 0.",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,90 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
+    "Lỗi cũ 1, vệt lốp lặp mỗi 8,6 m: HẾT. Tự tương quan theo chiều ngang không còn đỉnh chu kỳ. Các làn khác bề rộng, có làn cắt chéo, có làn đứt, có khoảng trống (kiem-lap.png, toàn khung).",
+    "Lỗi cũ 2, không tắt được vệt lốp: HẾT. Có thêm Vet_lop. Đã thử: 0 mất hẳn vệt, 0,5 vệt nông đi, 1 đủ vệt.",
+    "Tự dựng ảnh thử 480×270, 8 mẫu, mỗi ô đổi một thông số rồi đo lệch so với ô gốc: nhiễu nền 4,9; Do_ban lệch 11,3, đất nâu bám đúng rãnh lốp; Do_xuoc 5,0, chỉ làm băng trong rãnh xanh hơn chút. Ti_le và Hat_giong có tác dụng.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra tuyết bị xe cán, nhờ gai xương cá.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "93"
 }

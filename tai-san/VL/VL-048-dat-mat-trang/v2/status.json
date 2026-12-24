@@ -1,8 +1,8 @@
 {
   "ma": "VL-048",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,8 +61,37 @@
   ],
   "ram_dinh_mib": 836.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "LỖI CHÍNH: mép quầng hố lớn vẫn cắt gọn như dán hai tấm vật liệu. Một bên mịn sáng, một bên sần tối (can-canh.png, cung từ 0,226 qua 133,315 tới 330,393; preview.png, ranh thẳng 697,278 tới 727,385; cung 655-664 × 225-290; cung 805-895 × 340-385). Trong v048 cho quầng và độ sần tắt dần về 0 trước ranh ô Voronoi, làm nhòe mép ít nhất 0,3 bán kính hố.",
+    "LỖI KÈM: đoạn thẳng tối tiếp tuyến với vành hố khi đèn xiên. Cảnh Mặt Trăng luôn dùng đèn xiên nên sẽ lộ (vị trí ở bằng chứng). Cùng nguyên nhân với lỗi trên, sửa một lần.",
+    "LỖI KÈM: vết xước trắng mảnh trên bột đất (can-canh.png, 40-210 × 330-420; 745-762 × 195-235; 85-165 × 10-100). v048 không dùng Do_xuoc nên lớp xước chung trong nut.py tự phủ lên. Dùng Do_xuoc cho dấu kéo trên bụi.",
+    "Sỏi vẫn là chấm đen hoặc vòng tròn đều cỡ (can-canh.png, toàn khung).",
+    "Hố nhìn từ trên dễ đọc thành bướu nổi (kiem-lap.png, 218-278 × 48-110; 48-110 × 235-305). Render lại với đèn từ trên trái.",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,93 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
+    "Lỗi cũ 1, đường nứt đen dài gãy góc: gần HẾT. Vẫn còn đoạn thẳng ngắn sát vành hố, hiện rõ khi đèn xiên trong ảnh thử của tôi (thu-VL-048.png, 202-212 × 100-137; 443-449 × 205-237; 410-441 × 239-246).",
+    "Lỗi cũ 2, mép hố như hai vật liệu chồng nhau: CÒN. Đo ngang ranh thẳng ở preview.png từ 697,278 tới 727,385: sáng tụt từ 117 xuống 110 trong khoảng 4 pixel, đều suốt 100 pixel.",
+    "Lỗi cũ 3, xước trắng và sỏi chấm đen: CÒN.",
+    "Tự dựng ảnh thử 480×270, 8 mẫu, mỗi ô đổi một thông số rồi đo lệch so với ô gốc: nhiễu nền 1,5; Do_ban lệch 4,4, chỉ tối nhẹ; Do_xuoc 1,7, gần như không thấy ở mặt 6 m. Ti_le và Hat_giong có tác dụng.",
+    "Tự tương quan kiem-lap.png: không có cụm lặp ở mặt rộng. Hố đủ cỡ, phân bố tự nhiên.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra mặt Mặt Trăng.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "93"
 }

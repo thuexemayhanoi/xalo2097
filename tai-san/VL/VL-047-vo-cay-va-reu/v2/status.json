@@ -1,8 +1,8 @@
 {
   "ma": "VL-047",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -59,8 +59,36 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 829.7,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Rêu nhìn sát vẫn là hạt tròn bóng đều cỡ, giống da bò sát (can-canh.png, 80-240 × 20-200; 630-800 × 200-450). Tránh cận cảnh rêu.",
+    "Rãnh giữa phiến là vệt tối nhòe như phun sơn (preview.png, 740-800 × 57-67; 703-727 × 167-187; 683-700 × 217-230; can-canh.png, 340-400 × 60-190; 600-740 × 90-190).",
+    "Viền đen mảnh như nét mực và khe đen đứt đoạn trên rêu (can-canh.png, 160-260 × 200-380; 480-625 × 290-440).",
+    "Phiến vỏ bị cắt ngang thẳng ở chỗ mặt đổi hướng (preview.png, cầu trái 153-283 × 157-163; khúc gỗ nằm 593-693 × 306-317). Khúc gỗ nằm nên gắn VL_uv.",
+    "Do_gi dùng làm độ phủ rêu, tên dễ nhầm, hồ sơ chưa ghi.",
+    "Thân cây mẫu rỗng, đỉnh bị cắt khung (preview.png, 684-810 × 0-18). Chỉ ở mẫu trưng bày.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 7.812 tam giác bảng mẫu, 1,45 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
+    "Lỗi cũ 1, vỏ cây chưa ra vỏ: HẾT phần chính. Phiến vỏ nay có thớ dọc, nứt nhỏ, mép sứt (preview.png, 680-800 × 20-250; can-canh.png, 340-560 × 0-190). Rãnh tối nhòe còn sót.",
+    "Lỗi cũ 2, vết xước trắng trên rêu: HẾT. Do_xuoc nay chỉ làm lộ phiến vỏ cam.",
+    "Lỗi cũ 3, ảnh kiểm lặp trống: HẾT. Độ lệch sáng từ 1,0 lên 12,4; có mảng rêu và vỏ. Tự tương quan tối đa 0,07, không lặp.",
+    "Tự dựng ảnh thử 480×270, 8 mẫu, mỗi ô đổi một thông số rồi đo lệch so với ô gốc: Do_gi là độ phủ rêu, tác dụng rất rõ từ 0 đến 1; Do_xuoc 4,5; Do_ban yếu 3,2. Ti_le và Hat_giong có tác dụng.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra thân cây có rêu.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "93"
 }

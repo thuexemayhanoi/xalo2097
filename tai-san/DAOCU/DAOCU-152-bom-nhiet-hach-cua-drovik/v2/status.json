@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-152",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 18484,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,9 +39,16 @@
   },
   "ram_dinh_mib": 789.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: tán dù treo cách nóc 82 đến 182 mm, không chạm chỗ nào, nên trông như mái hiên cứng chứ chưa ra dù (preview.png, 278-606 × 113-183; goc-2.png, 168-345 × 38-73; object DAOCU-152_tan_du). Hạ cho vải nằm lên nóc và mặt trước, thêm nếp rũ không đều.",
+    "LỖI CHÍNH: chùm dây dù không buộc vào tán, đầu dây cách vải 17 đến 41 mm; hai sợi cụt đầu ngay trước mặt vải, cả chùm nhìn như cây chổi (can-canh.png, 627-720 × 30-200, hai đầu cụt quanh 691 × 32 và 714 × 32; preview.png, 565-625 × 158-298; object DAOCU-152_tui_du). Nối đầu dây vào viền vải, cho dây chùng và tỏa rộng.",
+    "LỖI KÈM: bảy tấm vải dưới đất không tấm nào chạm sàn, hở 20 đến 92 mm, phẳng như bìa, lộ khe tối bên dưới (preview.png, 565-725 × 290-312; goc-2.png, 176-298 × 195-240; object DAOCU-152_vai_bo_san đến .006). Hạ xuống sàn, thêm nếp nhăn.",
+    "Lõi đèn vẫn cháy hồng trắng (preview.png, 77-89 × 130-140, 261-275 × 183-197, 592-606 × 164-178, 707-717 × 105-115; object DAOCU-152_den_do). Giảm sáng lõi cho ra màu đỏ.",
+    "Chùm dây che đèn đỏ bên phải (can-canh.png, 676-712 × 72-110). Dời dây hoặc đèn.",
+    "Hồ sơ tự ghi khe hở 70 mm ở vai_bo_san.001 nhưng không đưa vào lỗi còn lại.",
+    "Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -98,5 +105,29 @@
       ]
     ]
   },
-  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động"
+  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 18.484 tam giác (trần 20.000), kích thước 8,000 × 3,393 × 2,336 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ 1 đã hết: cả 66 sọc đỏ đều nhô 6,0 mm trước nẹp, thấy đủ ở preview.",
+    "Lỗi chính cũ 2 đã hết phần thấy được: tán dù cam và xám, túi dù, dây dù đều hiện từ góc chính.",
+    "Lỗi kèm cũ về túi dù đã đổi: túi nay nằm trên tán dù và chạm tán. Nhưng tán dù không chạm thân (0 cặp).",
+    "Bắn tia dọc ở 6 vị trí: tán dù cách nóc thân 82 đến 182 mm.",
+    "Lỗi kèm cũ về lõi đèn CHƯA hết: lõi đo được 255, 186-224, 176-219, vẫn hồng trắng.",
+    "Đã dựng một ảnh thử 480×270, 8 mẫu từ bên phải: tán dù vểnh cứng ở góc phải, không ôm nóc.",
+    "Chỉ chấm vẻ ngoài của vỏ hư cấu theo Excel, không trừ điểm vì rỗng hoặc thiếu chi tiết bên trong.",
+    "Ảnh 160 px và đen trắng: tách nền rõ, đọc ra thùng thép niêm phong có bạt phủ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "92"
 }

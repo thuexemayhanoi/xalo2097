@@ -1,8 +1,8 @@
 {
   "ma": "VL-052",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,8 +61,35 @@
   ],
   "ram_dinh_mib": 934.8,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục, chưa nướng ra ảnh"
-  ]
+    "Mép sọc đỏ cắt ngang thẳng qua giữa mũi đan, mũi nửa đỏ nửa trắng (can-canh.png, 0-800 × 86-92 và 172-178). Đổi màu theo từng hàng mũi.",
+    "Cận cảnh mũi đan nhẵn như lá hoặc đất nặn, thiếu xơ và sợi se; mũi đỏ có vệt trắng ngang (can-canh.png, toàn khung). Tránh cận cảnh.",
+    "Sọc đỏ cố định, không có thanh tắt hoặc đổi màu. Mọi món len sẽ giống nhau. Nên thêm Soc và Mau_soc.",
+    "Hạt xù chỉ là đốm trắng nhỏ (preview.png, 380,158; 349,208).",
+    "Vật không có VL_uv bị thêm cung sọc cụt trên đỉnh (preview.png, 146-241 × 148-170; 337-433 × 148-170).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 44.116 tam giác bảng mẫu, 6,70 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
+    "Mũi đan khoảng 7,2 × 5,6 mm, đúng cỡ len dày đan tay. Đúng yêu cầu tỷ lệ sợi trong Excel.",
+    "Tự dựng ảnh thử 480×270, 8 mẫu, mỗi ô đổi một thông số rồi đo lệch so với ô gốc: nhiễu nền 6,1; Do_ban lệch 7,6, vệt tối mềm; Do_xuoc thêm vài hạt xù. Ti_le và Hat_giong có tác dụng.",
+    "Tự tương quan kiem-lap.png: sọc đỏ lặp mỗi 6,8 cm, r = 0,95. Đây là hoa văn dệt, hợp lý trên khăn và áo.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra len đan có sọc.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "93"
 }
