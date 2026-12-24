@@ -1,8 +1,8 @@
 {
   "ma": "MAY-060",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac": 77372,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -65,6 +65,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-060",
   "ghi_chu": "Tay phải là xẻng, tay trái là cửa máy giặt, mặt là đèn pha xe tải. Clip thử: giơ xẻng xúc, đầu quay, bước tại chỗ.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Hai lò xo day_lo_ngoai_luoi_v2 và day_lo_ngoai.001_luoi_v2 treo cạnh sườn, đầu dưới không gắn vào đâu (goc-03, goc-04). Lò xo trái còn bị tam_tay.001_luoi_v2 cắt 6 đến 26 mặt ở 17/40 khung. Nên thêm tai bắt ở sườn và đẩy ra khoảng 2 cm.",
+    "Tấm che nắng trên đèn là tấm phẳng mỏng, trông như lơ lửng trên vành đèn. Nên uốn cong và thêm hai chân đỡ.",
+    "Bàn chân đang chạm sàn vẫn trượt hơn 40 cm mỗi nhịp như đi trên băng chuyền. Vào phim phải cho cả thân tiến đúng nhịp.",
+    "Lưới ngực phẳng và trống, xẻng hơi nhỏ so với thân; không thấy số 0 trên vỏ."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đúng cột H: tay phải là xẻng (xeng_dau_tay), tay trái là cửa máy giặt (mat_cua_tron, kinh_may_giat), mặt là đèn xe (mat_den_xe).",
+    "Clip 40 khung, tách đủ 40: xẻng xúc và nhấc ở khung 9 đến 31, đầu quay, chân bước. Không thấy cửa hay xẻng cắt vào chân.",
+    "77.372 tam giác, cao 2,94 m, gốc tọa độ và mét đúng, không thiếu vật liệu, có nguồn và giấy phép.",
+    "Ảnh 160 px và đen trắng vẫn nhận ra dáng, đèn, cửa tròn.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }

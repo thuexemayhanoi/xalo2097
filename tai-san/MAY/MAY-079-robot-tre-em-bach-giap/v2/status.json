@@ -1,8 +1,8 @@
 {
   "ma": "MAY-079",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 79,
   "tam_giac": 92784,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -57,6 +57,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-079",
   "ghi_chu": "Clip thử: mũ lật ra sau để lộ vỏ trắng và khe sáng, đầu quay hai phía.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Đội mũ vẫn lộ robot: ống chân trắng ong_chan_nho hở giữa vạt áo và ủng, bàn tay khung xương ban_tay_R, ban_tay_L thò ra khỏi tay áo. Lỗi cũ chưa sửa. Nên kéo vạt áo hoặc cổ ủng thêm khoảng 6 cm, cho tay áo trùm hết ngón hoặc đeo găng.",
+    "Miệng mũ hở hình thoi, thấy mảng vỏ trắng và khe đen, nhìn ngang có vết khuyết ở mép (goc-04). Nên kéo vành mũ thấp hơn và để trong mũ tối hẳn.",
+    "Khe sáng cháy gần trắng, chưa xanh dịu như yêu cầu. Nên giảm khe_diu từ 5 xuống khoảng 2 và chọn xanh đậm hơn.",
+    "Mũ gập sau lưng có vân sọc ở mép dưới (can-canh), tay áo phồng từng khúc như lốp.",
+    "Chưa có khớp chân để đi, chỉ đứng, quay đầu và lật mũ."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lúc mũ lật (khung 5 đến 10 và 32 đến 34): viền mũ vien_mu_roi_luoi_v2 chỉ sượt mặt vỏ đầu dau_vo_trang (nhiều nhất 48 mặt ở khung 9 và 32). Không có đỉnh nào của mũ nằm trong đầu. Nhìn clip phóng to không thấy xuyên.",
+    "Không có mảnh bay rời. Mũ mở ra rồi gập xuống lưng bằng shape key, hết kiểu bát cứng ở lần 1.",
+    "Khe sáng tắt khi còn mũ (độ sáng 0,1), chỉ bật khoảng khung 14 sau khi mũ đã lật (lên 5,0).",
+    "Cao 1,11 m, 92.784 tam giác. Ảnh 160 px và đen trắng vẫn nhận ra trẻ mặc áo mưa.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }

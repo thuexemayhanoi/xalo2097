@@ -1,8 +1,8 @@
 {
   "ma": "MAY-044",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 55846,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,6 +70,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-044",
   "ghi_chu": "Càng nâng thay bàn tay; clip thử: hai càng nâng lên hạ xuống, bánh sườn quay, bước tại chỗ.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lốp lop_banh vẫn ăn vào hông thân 265 đến 270 mặt ở mọi khung, không có hốc bánh. Lỗi cũ chưa sửa, nhìn ảnh ít thấy.",
+    "Lưng càng chạm cang_tay_R, cang_tay_L 37 đến 42 mặt khi tay hạ (khung 1 đến 8 và 33 đến 40).",
+    "Bàn chân chạm sàn vẫn trượt khoảng 35 cm mỗi nhịp. Vào phim phải cho thân tiến đúng nhịp.",
+    "Hai đèn mặt cháy trắng, mất chi tiết."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tay đã nối thân bằng trục vai và gối đỡ đen, thấy rõ ở goc-03, goc-04 và clip.",
+    "Càng nâng dài 0,54 m, dẹt, thép sáng. Tay nâng thì càng lên theo và giữ ngang (khung 11 đến 27).",
+    "Tấm trượt ban_truot_R, ban_truot_L không còn cắt cẳng tay.",
+    "55.846 tam giác, cao 2,03 m. Ảnh 160 px và đen trắng nhận ra xe nâng.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }

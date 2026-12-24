@@ -1,8 +1,8 @@
 {
   "ma": "MAY-045",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac": 73546,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -75,6 +75,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-045",
   "ghi_chu": "Vỏ trắng nhẵn của Điều Phối, đã có ba miếng vá đóng đinh, vết khâu, khăn buộc và chữ bạn học vẽ. Clip thử: đầu quay, bước tại chỗ.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Dáng còn chung chung kiểu robot trắng, chỉ khác nhờ miếng vá.",
+    "Khăn mảnh như sợi dây, chưa ra khăn buộc. Nên làm bản rộng 5 đến 6 cm và có nút.",
+    "Miếng vá mieng_va_mau.001 vẫn chạm cằm mat_nau_khoi 6 đến 13 mặt ở khung 23 đến 37. Hạ thêm 2 cm là hết.",
+    "Dòng chữ dưới số 05 quá nhỏ, không đọc được trong clip.",
+    "Bàn chân chạm sàn vẫn trượt khi bước, giống MAY-043. Vào phim phải cho thân tiến đúng nhịp."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tay đã liền vai qua vòng cao su tối, thấy rõ ở mọi góc.",
+    "net_ve, duong_khau và các mieng_va đã nằm dưới khop_than; số 05 và dòng chữ nhỏ không còn chìm khi thân nhún (xem khung 1 đến 5 và 33 đến 40).",
+    "Khăn khan_buoc dùng vật liệu vải riêng, hết gỉ.",
+    "73.546 tam giác, cao 2,31 m. Ảnh 160 px và đen trắng vẫn tách nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }

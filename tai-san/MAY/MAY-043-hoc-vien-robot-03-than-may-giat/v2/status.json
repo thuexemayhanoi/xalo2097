@@ -1,8 +1,8 @@
 {
   "ma": "MAY-043",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 68640,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -73,6 +73,28 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-043",
   "ghi_chu": "Mắt là cửa kính tròn; con ngươi liếc hai bên, lồng giặt quay phía sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bàn chân chạm sàn vẫn trượt khoảng 35 cm mỗi nhịp, có khung cả hai chân hở sàn tới 1,5 cm. Lỗi cũ chưa sửa. Vào phim phải cho thân tiến đúng nhịp.",
+    "Mắt là đĩa phẳng cháy trắng, không có chi tiết nên ít biểu cảm.",
+    "Ống đen gập sau lưng trông lệch, như chưa gắn chắc."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Bốn lỗi cũ về mắt và lồng đã hết: vỏ có lỗ thật, thấy lồng thép có lỗ và ba gờ xanh quay.",
+    "con_nguoi_trong_kinh không cắt vỏ hay lồng ở khung nào. long_giat đã nằm dưới khop_than. Không còn ô vuông dính ở mắt.",
+    "68.640 tam giác, cao 1,91 m. Số 03 đọc được. Vai liền thân.",
+    "Ảnh 160 px và đen trắng nhận ra máy giặt.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }

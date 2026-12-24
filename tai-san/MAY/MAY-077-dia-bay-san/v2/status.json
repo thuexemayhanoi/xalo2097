@@ -1,8 +1,8 @@
 {
   "ma": "MAY-077",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 52854,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -52,6 +52,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-077",
   "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Gốc tọa độ vẫn ở mặt đất, nên nghiêng hết cỡ thì mép đĩa xuống dưới sàn 1,41 m. Cảnh phim phải nâng đĩa lên ít nhất 1,5 m trước khi cho nghiêng.",
+    "Vành xoay vo_dia_anh cắt vào vo_mat_den (86 đến 92 mặt) và mat_den_toa (36 đến 40 mặt) ở cả 36 khung. Nên chừa khe quanh mắt đèn.",
+    "Lõi mắt đèn cháy trắng, ít xanh. Nên giảm độ sáng của vật liệu mat_xanh (đang là 26).",
+    "Các ô sáng chữ nhật quanh thân trông như cửa sổ có người, chưa hợp máy không người. Vỏ hơi bóng nhựa."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lỗi cũ viền sáng đứng yên đã hết: vien_sang_ngoai và vien_sang_ngoai_luoi_v2 nằm dưới khop_nghieng, clip cho thấy viền nghiêng cùng đĩa.",
+    "Nghiêng tối đa 24 độ mỗi bên, vành xoay liên tục. Trong clip không chạm sàn: điểm thấp nhất z -1,41 m, sàn dựng clip MAY-077_v2_phong_nen ở z -2,66 m.",
+    "Rộng 11,79 m, 52.854 tam giác. Ảnh goc-04 nay thấy rõ bụng đĩa.",
+    "Ảnh 160 px và đen trắng vẫn tách khỏi nền.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong cùng khung, dùng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "111",
+  "cap_nhat": "2026-12-24"
 }
