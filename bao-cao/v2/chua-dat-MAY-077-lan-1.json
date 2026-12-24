@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "MAY-077",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 9,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to preview và goc-03, tách 18 khung turn.mp4.",
+   "Số đo: 52.854 tam giác (giới hạn 150.000), rộng 11,8 m (yêu cầu 12 m), hệ mét, đủ tên V1, không vật liệu lỗi. Đáy ở 0,54 m vì là máy bay lơ lửng.",
+   "Khớp: vành ngoài ba mảnh xoay quanh trục đúng. Thân nghiêng 24 độ. Nhưng vòng sáng xanh MAY-077_vien_sang_ngoai_luoi_v2 gắn vào gốc chung, không gắn vào khớp nghiêng, nên nằm ngang yên một chỗ trong khi đĩa nghiêng. Mép lệch tới 2,1 m.",
+   "goc-04.png gần như đen hoàn toàn, không thấy đĩa: camera 4 nằm dưới sàn (cao -2,87 m), ngoài phông.",
+   "Mục 2.3: 160 px nhận ra đĩa bay (đạt); đen trắng tách nền vừa (đạt); trắng và xanh lạnh đúng phe (đạt); chất vỏ hơi bóng nhựa (tạm); cùng thế giới (tạm). Không trùng hẳn đĩa bay phim nào đã biết. Nguồn và giấy phép có ghi.",
+   "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vòng sáng xanh tách khỏi đĩa khi nghiêng (turn.mp4 giây 0,3-1,8 và 2,5-4,2): đĩa nghiêng mà vòng sáng vẫn nằm ngang, xuyên qua thân. Ai xem cũng thấy ngay. Nguyên nhân: cong-cu/v2/may/nhom_077.py dòng 56 loại vật có cha là vien_sang_ngoai khỏi khớp. Cách sửa: gắn cả vien_sang_ngoai (đường cong cha) vào khớp nghieng hoặc bỏ điều kiện đó, rồi xem lại khung nghiêng lớn nhất.",
+   "goc-04.png là ảnh đen. Cách sửa: nâng đĩa lên cao trong cảnh chụp rồi đặt camera trên mặt sàn, nhìn chếch lên bụng đĩa.",
+   "Trong clip mép vành và thân chìm dưới sàn tới 1,4 m khi nghiêng. Cách sửa: nâng cả đĩa ít nhất 2,5 m lúc quay thử.",
+   "can-canh.png còn nhỏ hơn preview, không thấy rõ mắt đèn. Cách sửa: kéo máy lại gần vùng mắt, giảm sáng lõi mắt để ra màu xanh, hiện lõi cháy trắng.",
+   "Các ô sáng quanh thân trông như cửa sổ khoang khách, trái ý 'không có chỗ cho người'; vỏ có vệt loá mạnh hơi giống nhựa (preview.png 480-560, 190-240). Cách sửa: đổi ô sáng thành khe mảnh, tăng độ nhám."
+  ],
+  "nhan_xet": "Chưa đạt, 68/100. Dáng tĩnh đẹp và sạch, nhưng khi nghiêng vào cua thì vòng sáng rời khỏi đĩa, đúng động tác mà yêu cầu cần. Sửa một chỗ gắn khớp và chụp lại hai ảnh là chấm lại được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 39864,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -55,6 +55,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-027",
   "ghi_chu": "Clip thử: bốn cụm cánh quay, camera cầu quét hai bên.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "goc-04.png là ảnh đen, thiếu góc nhìn từ dưới lên, là góc khán giả hay thấy nhất. Cần nâng drone và chụp lại.",
+    "Camera cầu thấp hơn càng đáp 17 cm, chìm dưới gốc tọa độ: khi đáp xuống sẽ đè lên camera. Nên hạ càng hoặc nâng cả máy.",
+    "Chữ TUẦN TRA trên nóc nhạt và bị vệt loá che, gần như không đọc được (preview.png 420-510, 235-250).",
+    "Đèn quét chưa có chùm sáng và không quét, chỉ là vòng sáng tĩnh ở mũi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to preview và goc-03, tách 12 khung turn.mp4.",
+    "Số đo: 39.864 tam giác, rộng 4,49 m, hệ mét, đủ tên V1, không vật liệu lỗi.",
+    "Khớp: bốn cánh quạt xoay ngược chiều nhau từng cặp, nằm gọn trong vòng bao; camera cầu quay 46 độ mỗi bên. Không thấy va chạm trong clip.",
+    "goc-04.png gần như đen hoàn toàn: camera 4 nằm dưới sàn (cao -1,86 m).",
+    "Mục 2.3: 160 px nhận ra drone bốn cánh (đạt); đen trắng tách nền (đạt); trắng, xanh lạnh đúng phe (đạt); vỏ sơn trắng đọc ra, hơi loá (tạm); cùng nhóm với lính robot (đạt). Không chỗ cho người. Chữ TUẦN TRA tiếng Việt, không logo.",
+    "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "108",
+  "cap_nhat": "2026-12-24"
 }

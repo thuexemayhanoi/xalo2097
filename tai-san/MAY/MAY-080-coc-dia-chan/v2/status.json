@@ -1,8 +1,8 @@
 {
   "ma": "MAY-080",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 120382,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -58,6 +58,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-080",
   "ghi_chu": "Ba bản trong một file, chung lưới thân: trên cạn (mặc định), moc_bang (trong băng), moc_duoi_nuoc (dưới nước). goc-03 là bản băng, goc-04 là bản dưới nước. Trời, đất, nhà xa chỉ thuộc cảnh chụp thử.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Sóng sáng chạy dọc quá yếu ở toàn cảnh, xem cỡ thường gần như không thấy (turn.mp4); nên tăng độ chênh sáng tối giữa các vành.",
+    "Chân cọc trông như đặt trên mặt đất, đất trồi và nứt ít so với cọc 400 m (preview.png 400-510, 460-490).",
+    "Mảng xám vá trên thân phân bố ngẫu nhiên, nhìn xa hơi giống lỗi vật liệu (preview.png 440-490, 180-300).",
+    "Bản băng và bản dưới nước không có vành xoay; chưa có ảnh toàn thân của hai bản này."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, tách 12 khung turn.mp4 và phóng to 8 khung thân cọc.",
+    "Số đo: cọc cao 400 m, đường kính gốc khoảng 64 m, hệ mét, đủ tên V1. Bản trên cạn 120.382 tam giác (giới hạn 150.000). Con số 524.002 của máy đo gồm cả thành phố nền và hai bản đang ẩn.",
+    "Đủ ba bản: trên cạn, trong băng (goc-03), dưới nước (goc-04). Ba bản dùng chung một lưới thân, hai bản kia ẩn sẵn trong nhóm riêng.",
+    "Ánh sáng ở các vành có chạy dọc: phóng to thấy vành sáng mạnh lần lượt. Hai vành trên cùng xoay, không chạm thân.",
+    "Mục 2.3: 160 px nhận ra trụ khổng lồ xoắn (đạt); đen trắng tách nền rất rõ (đạt); trắng lạnh trên nền đất nóng (đạt); vỏ tấm ghép đọc ra (đạt); quy mô có nhà nhỏ bên cạnh (đạt). Không cửa, không chỗ cho người.",
+    "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "108",
+  "cap_nhat": "2026-12-24"
 }

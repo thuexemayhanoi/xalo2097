@@ -1,8 +1,8 @@
 {
   "ma": "MAY-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac": 12700,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -51,6 +51,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-026",
   "ghi_chu": "Có bản xa một lưới 268 tam giác (ban_xa_800, mặc định ẩn) để nhân 10.000 con; goc-04 thử 420 bản dùng chung lưới.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "goc-04.png không phải ảnh bầy như hồ sơ ghi; cần tắt phông nền khi chụp để thấy 420 con.",
+    "Vài thanh trên cánh lơ lửng: thanh bạc và thanh đen ngoài cùng hở 16 mm so với mặt cánh (preview.png 85-150, 220-265).",
+    "Nhìn thẳng trước mặt giống mặt thú hoạt hình: hai đèn xếch như mắt giận, mũi và miệng sáng (goc-04.png). Tránh góc này ở cận cảnh.",
+    "Thân trơn, chưa có bụi cát bám theo hướng gió; dáng giống máy bay nhỏ hơn drone."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to cánh và goc-04, xem 8 khung turn.mp4. Tự dựng 2 ảnh 480x270: bản xa đứng một mình và bầy 420 con có sẵn trong file.",
+    "Số đo: bản gần 12.700 tam giác, bản xa 268 tam giác (yêu cầu tối đa 800). 420 con dùng chung đúng 1 lưới. Rộng 1,87 m, đáy chạm đất, hệ mét, đủ tên V1.",
+    "Thử bầy: 420 con nhìn ra đàn máy bay nhỏ có đèn cam, dày và có chiều sâu, dùng được cho phim 31.",
+    "Hồ sơ ghi goc-04 là ảnh thử 420 con, nhưng ảnh thật chỉ có một con nhìn trước mặt: bầy bị phông che.",
+    "Mục 2.3: 160 px nhận ra máy bay nhỏ (đạt); đen trắng tách nền (đạt); màu cát, đèn cam hợp mùa 3 (đạt); chất vỏ phẳng, ít chi tiết (tạm); cùng thế giới (đạt).",
+    "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "108",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,0 +1,75 @@
+{
+  "ma": "MAY-043",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 67900,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.47,
+    0.812,
+    1.839
+  ],
+  "kich_thuoc_v2_m": [
+    1.471,
+    0.895,
+    1.905
+  ],
+  "object_v1_giu_ten": 30,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 8,
+  "khop": [
+    "MAY-043_khop_hong_L",
+    "MAY-043_khop_goi_L",
+    "MAY-043_khop_co_chan_L",
+    "MAY-043_khop_hong_R",
+    "MAY-043_khop_goi_R",
+    "MAY-043_khop_co_chan_R",
+    "MAY-043_khop_than",
+    "MAY-043_khop_vai_R",
+    "MAY-043_khop_khuyu_R",
+    "MAY-043_khop_co_tay_R",
+    "MAY-043_khop_ngon_R1",
+    "MAY-043_khop_ngon_R2",
+    "MAY-043_khop_cai_R",
+    "MAY-043_khop_vai_L",
+    "MAY-043_khop_khuyu_L",
+    "MAY-043_khop_co_tay_L",
+    "MAY-043_khop_ngon_L1",
+    "MAY-043_khop_ngon_L2",
+    "MAY-043_khop_cai_L",
+    "MAY-043_khop_con_nguoi_ngang",
+    "MAY-043_khop_long_quay"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-043.blend"
+  ],
+  "vat_lieu": [
+    "MAY-043_VL-007",
+    "MAY-043_VL-017",
+    "MAY-043_VL-019",
+    "MAY-043_son_chinh",
+    "MAY-043_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 43,
+  "giay_render": {
+    "preview.png": 21.95,
+    "goc-02.png": 15.48,
+    "goc-03.png": 14.97,
+    "goc-04.png": 15.35,
+    "can-canh.png": 46.31,
+    "turn.mp4": 139.7
+  },
+  "ram_dinh_mib": 902.8,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-043",
+  "ghi_chu": "Mắt là cửa kính tròn; con ngươi liếc hai bên, lồng giặt quay phía sau."
+}

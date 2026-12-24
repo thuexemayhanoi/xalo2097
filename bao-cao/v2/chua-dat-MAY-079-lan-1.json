@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "MAY-079",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 11,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to can-canh và goc-03, tách 20 khung turn.mp4 cùng 8 khung lúc lật mũ. Tự dựng 1 ảnh 480x270 nhìn trước khi bỏ mũ.",
+   "Số đo: 92.480 tam giác, cao 1,11 m đúng yêu cầu, đáy chạm đất, hệ mét, đủ tên V1.",
+   "So yêu cầu 'khi bỏ mũ mới lộ vỏ trắng và khe sáng': SAI Ý. Lúc còn đội mũ, preview, goc-02, goc-04 và can-canh đều thấy trọn mặt trắng cùng khe sáng.",
+   "Khớp mũ: mũ không chạm đầu lúc đội, nhưng từ khung 9 đến 33 vỏ mũ cắt vào đầu (137 đến 267 mặt lưới chạm nhau).",
+   "Mục 2.3: 160 px nhận ra trẻ mặc áo mưa vàng (đạt); đen trắng tách nền (đạt); vàng trầm, trắng, xanh hợp mùa 1 (đạt); áo mưa đọc ra chất nhựa cao su (đạt); cạnh các máy khác hơi giống đồ chơi (tạm). Nguồn và giấy phép có ghi.",
+   "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Đội mũ mà vẫn lộ hết mặt robot (preview.png 440-500, 90-190; can-canh.png): mất cú lật của phim 4. Cách sửa: kéo vành mũ ra trước và xuống thấp thêm 5-7 cm, để đầu lùi sâu vào bóng, tắt khe sáng khi đội mũ và chỉ bật dần khi mũ lật.",
+   "Ống chân trắng, bàn tay robot cũng lộ ngay từ đầu (preview.png 355-400, 340-400). Cách sửa: nối dài tay áo che nửa bàn tay hoặc đeo găng, kéo áo hoặc ống ủng lên che chân.",
+   "Mũ lật ra sau vẫn cứng nguyên khối như cái bát, vành mũ cắt vào gáy và chìa ngang sau đầu (turn.mp4 giây 1,3-3,4). Cách sửa: thêm dạng lưới mũ xẹp xuống lưng (shape key), dời trục lật ra sau 4-5 cm, đo lại để không chạm đầu.",
+   "Khe sáng cháy trắng, chưa 'xanh dịu'. Cách sửa: giảm cường độ, đậm màu xanh hơn.",
+   "Dây rút ở cổ chìa ra không khí khi mũ lật (turn.mp4 quanh giây 4,0); tay áo phồng từng khúc như lốp hơi; chân, tay chưa có khớp nên chưa đi được."
+  ],
+  "nhan_xet": "Chưa đạt, 75/100. Hình đẹp, tạo ấn tượng tốt, nhưng lộ là robot ngay khi còn đội mũ, trái yêu cầu chính, và mũ cắt vào đầu khi lật.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

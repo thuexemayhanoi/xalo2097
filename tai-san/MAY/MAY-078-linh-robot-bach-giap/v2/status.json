@@ -1,8 +1,8 @@
 {
   "ma": "MAY-078",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac": 82806,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -66,6 +66,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-078",
   "ghi_chu": "Clip thử: chu kỳ bước, quay đầu, giơ tay. Có sẵn bản lưới nhẹ ẩn để nhân bản hàng trăm con.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Giơ tay chỉ tới ngang ngực, và trong clip bị thân che vì máy quay đang ở sau lưng (turn.mp4 giây 2,6-3,6).",
+    "Vỏ trắng bóng sạch hoàn toàn, nhìn gần hơi giống đồ chơi nhựa; dáng còn chung chung, ít nét riêng.",
+    "Bàn chân lún dưới sàn tối đa 2 cm khi đi; bước đi tại chỗ nên khi dùng phải khớp tốc độ di chuyển, tránh trượt chân.",
+    "Bàn tay nhỏ và mảnh so với thân, ngón ngắn (can-canh.png 580-620, 510-540)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to can-canh, tách 24 khung và 10 khung liền lúc giơ tay.",
+    "Số đo: 82.806 tam giác, cao 2,20 m đúng yêu cầu, đáy chạm đất, hệ mét, đủ tên V1. Bản nhẹ 2.368 tam giác có gắn đủ 15 xương nên nhân hàng trăm con đi được.",
+    "Khớp: đo chạm nhau 8 mốc. Ống chân với đùi, cẳng tay với bắp tay, tay với đùi, đầu với ngực, hai đùi với nhau đều không chạm. Vai và hông chỉ lồng vào ổ khớp như thiết kế, lúc đứng yên cũng vậy.",
+    "Có đủ đi, quay đầu 14 độ, giơ tay. Tay phải gập vai 54 độ, bàn tay lên cao 1,40 m, thấp hơn vai (1,64 m).",
+    "Mục 2.3: 160 px nhận ra (đạt); đen trắng tách nền (đạt); trắng, khe xanh lạnh đúng phe (đạt); chất vỏ như sứ bóng, hơi gần nhựa (tạm); cùng thế giới (đạt). Không mặt, không chỗ cho người, không logo.",
+    "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "108",
+  "cap_nhat": "2026-12-24"
 }

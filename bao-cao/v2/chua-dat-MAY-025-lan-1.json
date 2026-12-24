@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "MAY-025",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 11,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to goc-03, tách 24 khung cả clip, 24 khung đầu và 10 khung cuối. Tự dựng 1 ảnh 480x270 nhìn thẳng lúc chớp mắt (khung 9).",
+   "Số đo: 37.428 tam giác, rộng 1,71 m cả tay, thân 1,35 m, đáy chạm đất, hệ mét, đủ tên V1. Hai tay có vai, khuỷu, ngón kẹp; tay vẫy không chạm thân.",
+   "Yêu cầu 'có biểu cảm bằng mắt': HỎNG. Khi mí khép, tròng mắt và con ngươi chọc xuyên ra trước mí (đo: mí trên chạm con ngươi 238-270 mặt ở khung 9 và 13). Ảnh tự dựng thấy vòng tròng sáng nằm đè lên mí.",
+   "Clip không cho thấy lỗi này: lúc chớp mắt (giây 0,75-1,6) máy đã xoay sang ngang, chỉ thấy cạnh mắt.",
+   "Mục 2.3: 160 px nhận ra ngay (đạt); đen trắng tách nền (đạt); cam đất, đồng hợp phe đoàn (đạt); sơn, thép, mí hoen đọc ra chất, vết tróc có lý do (đạt); cạnh Trâu Sắt cùng tông cam (đạt), mắt hơi hoạt hình (tạm).",
+   "Clip giải mã sạch nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần) nên hơi giật. Trong file .blend khung đặt 24 hình/giây, chạy thẳng sẽ nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tròng mắt xuyên qua mí khi chớp và khi nheo. Cách sửa: đẩy MAY-025_mang_mat, con_nguoi và hai đốm sáng lùi vào sau mặt trong của mí (khoảng 5-6 cm về +Y) hoặc uốn cong theo cầu kính, hoặc tăng bán kính mí; đo lại để mí chạm tròng bằng 0 ở mọi khung.",
+   "Mí chưa khép kín: mí trên xoay tối đa khoảng 26 độ, còn hở khe giữa. Cách sửa: tăng góc khép cho hai mí gặp nhau.",
+   "Clip không chứng minh được biểu cảm. Cách sửa: giữ máy nhìn trước mặt trong lúc chớp, nheo, liếc rồi mới xoay vòng.",
+   "Hai quạt trên lưng không có khớp, đứng yên suốt clip trong khi đây là drone bay. Cách sửa: tách cánh quạt, thêm hai khớp xoay.",
+   "Thân là hình trứng dẹt ngang, nhìn sau giống quả bí hoặc khí cầu hơn vỏ đèn tròn (goc-03.png); tròng mắt cháy sáng, phẳng như hình dán."
+  ],
+  "nhan_xet": "Chưa đạt, 75/100. Tạo hình có hồn và chất liệu tốt, nhưng chớp mắt là hỏng ngay vì tròng mắt lòi ra ngoài mí. Nhân vật này có mặt trong 13 phim nên cần sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
