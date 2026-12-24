@@ -107,7 +107,7 @@ class Luoi:
         A, B = Vector(a), Vector(b); M = axis_mat(tuple(B - A)); L = (B - A).length; return s.tube([A + M @ Vector((R0 * math.cos(math.tau * i / spt), R0 * math.sin(math.tau * i / spt), L * i / (turns * spt))) for i in range(turns * spt + 1)], r, m, k)
     def grid(s, nx, ny, fn, k=None, closeu=False):
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
-    THAY_CHU = {'Đ': ('D', 1), 'đ': ('d', 2), **{a: (b, 3) for a, b in zip('ƠỜỚỞỠỢ', 'OÒÓỎÕỌ')}, **{a: (b, 4) for a, b in zip('ơờớởỡợ', 'oòóỏõọ')}}  # phông gốc chồng nét nên bị tô đặc ruột: dựng nét gạch và râu riêng
+    THAY_CHU = {'Đ': ('D', 1), 'đ': ('d', 2), **{a: (b, 3) for a, b in zip('ƠỜỚỞỠỢƯỪỨỬỮỰ', 'OÒÓỎÕỌUÙÚỦŨỤ')}, **{a: (b, 4) for a, b in zip('ơờớởỡợưừứửữự', 'oòóỏõọuùúủũụ')}}  # phông gốc chồng nét nên bị tô đặc ruột: dựng nét gạch và râu riêng
     def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=3):
         c = bpy.data.curves.new('chu', 'FONT'); c.body = ''.join(s.THAY_CHU.get(q, (q,))[0] for q in t); c.size = 1; e = depth / size if depth >= .0005 else 0; c.extrude = e; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = max(2, min_); dac = [i for i, q in enumerate(t) if q in s.THAY_CHU]; tam = [bpy.data.materials.new('tam') for _ in range(len(dac) + 1)] if dac else []; [c.materials.append(m) for m in tam]
         for n, i in enumerate(dac): c.body_format[i].material_index = n + 1
@@ -117,7 +117,7 @@ class Luoi:
             P = [vs[v] for f, m in zip(fs, mi) if m == n + 1 for v in f]
             if not P: continue
             x0, x1, y0, y1 = min(v.x for v in P), max(v.x for v in P), min(v.y for v in P), max(v.y for v in P); w = x1 - x0; kieu = s.THAY_CHU[t[i]][1]; H = .73 if kieu < 4 else .52; goc = (yb if yb is not None else y0)
-            if t[i] in 'ỢợĐđ' and yb is None: goc = y0 if t[i] in 'Đđ' else y1 - H
+            if t[i] in 'ỢợĐđỰự' and yb is None: goc = y0 if t[i] in 'Đđ' else y1 - H
             if kieu == 1: y = goc + H * .52; D = [(x0 - .085, y - .040), (x0 + w * .50, y - .040), (x0 + w * .50, y + .040), (x0 - .085, y + .040)]
             elif kieu == 2: y = y1 - .125; D = [(x1 - w * .52, y - .034), (x1 + .065, y - .034), (x1 + .065, y + .034), (x1 - w * .52, y + .034)]
             else: y = goc + H; r = .5 * (.60 if kieu == 4 else 1); D = [(x1 - .115 * r * 2, y - .13 * r * 2 - .02), (x1 - .005, y - .10 * r * 2), (x1 + .075, y - .045), (x1 + .110, y + .035), (x1 + .110, y + .100), (x1 + .030, y + .100), (x1 + .030, y + .045), (x1 + .005, y + .005), (x1 - .055, y - .035)]
