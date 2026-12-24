@@ -81,5 +81,8 @@
   "ram_dinh_mib": 2386.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-026",
-  "ghi_chu": "Rồng Rỉ là MAY-063 đặt rời, tắt đi khi quay lúc chưa ghép tàu. Tháp thành phố ngập đứng ngoài khơi phía bắc"
+  "ghi_chu": "Rồng Rỉ là MAY-063 đặt rời, tắt đi khi quay lúc chưa ghép tàu. Tháp thành phố ngập đứng ngoài khơi phía bắc",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

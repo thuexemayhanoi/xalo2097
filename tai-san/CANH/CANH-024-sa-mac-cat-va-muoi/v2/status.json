@@ -58,5 +58,8 @@
   "ram_dinh_mib": 1581.0,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-024",
-  "ghi_chu": "Ba vùng trong một cảnh: đồi cát phía bắc, lòng chảo quanh (-4, 11), vùng muối phía nam. Hố sụt phim 29 mở ở vùng muối"
+  "ghi_chu": "Ba vùng trong một cảnh: đồi cát phía bắc, lòng chảo quanh (-4, 11), vùng muối phía nam. Hố sụt phim 29 mở ở vùng muối",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

@@ -64,5 +64,8 @@
   "ram_dinh_mib": 1841.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-027",
-  "ghi_chu": "Khoảng sập từ x = 8 đến 25: ray còn treo. Tàu MAY-064 đặt rời, đuôi nằm trong hầm Mũi Sóng. Tuyến thép phía đông chạy vào thành phố ngập"
+  "ghi_chu": "Khoảng sập từ x = 8 đến 25: ray còn treo. Tàu MAY-064 đặt rời, đuôi nằm trong hầm Mũi Sóng. Tuyến thép phía đông chạy vào thành phố ngập",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

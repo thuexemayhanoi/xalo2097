@@ -62,5 +62,8 @@
   "ram_dinh_mib": 1755.5,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-025",
-  "ghi_chu": "Vòm đá phía tây nam là cửa hang quái thú, đường đua chui qua. Xe đua là MAY-028 đến MAY-032"
+  "ghi_chu": "Vòm đá phía tây nam là cửa hang quái thú, đường đua chui qua. Xe đua là MAY-028 đến MAY-032",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }
