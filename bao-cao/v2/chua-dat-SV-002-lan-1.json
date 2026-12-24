@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "SV-002",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết; đã tự mở v2/SV-002.blend bằng Blender -t 1. Mẹ 81.856 tam giác, con 53.856 tam giác (giới hạn 150.000 mỗi con). Hệ mét, đáy chạm đất, mặt trước về -Y, không ảnh ngoài, không nút lỗi, không mất tên bộ phận V1.",
+   "Đo ở thế nghỉ: mẹ dài 18,15 m, cao 6,50 m; con cao 1,07 m, dài 2,83 m. Đúng yêu cầu 18 m và 1 m. Có người đứng cạnh để thấy cỡ.",
+   "Chân không trượt: đo trên lưới da từng khung cả 4 động tác, đế chân đứng yên, chỉ nhích 1-14 mm lúc nhấc gót. Đi 1,2 m/giây, chạy 2,7 m/giây. Mẹ và con cách nhau ít nhất 2,2 m, không xuyên nhau.",
+   "Đã tách 20 khung dong-tac.mp4 (5 giây, 24 khung/giây), thêm 12 khung bước chân và 11 khung lúc gầm; 10 khung chay.mp4 (2,5 giây, 12 khung/giây) và 12 khung liền nhau. Giải mã sạch.",
+   "Miệng lúc gầm: tự dựng 3 ảnh nhỏ 480x270 ở khung 100 và đo bằng tia. Khe giữa hai hàm chỉ sâu khoảng 8 cm trên hàm dài 83 cm, toàn bộ răng và lưỡi nằm trong da.",
+   "Mục 2.3: 160 px nhận ra ngay (đạt); đen trắng mẹ tách nền, con đứng trước chân mẹ hơi chìm (tạm); xám lạnh với con non vàng đất, đúng cảnh tuyết (đạt); da có vảy và nếp, nhưng nhìn gần giống đất nứt (tạm); hợp thế giới chung (đạt). Mắt nhỏ, không máu me, không giống riêng con thú phim nào. Nguồn và giấy phép ghi rõ.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 14, 18, 21, 46, 55 hoặc cạnh Trâu Sắt; động tác chạy chỉ xem ở 12 khung/giây. Thư mục v2 lúc kiểm chưa được commit."
+  ],
+  "loi_con_lai": [
+   "NẶNG. Gầm mà miệng không mở: hàm quay 14 độ nhưng da hai hàm dính liền thành một khối, không có khoang miệng, răng chìm hết, mép trên có mảng đỏ như sơn (dong-tac.mp4 giây 3,7-4,6; khung 100). Con non kêu cũng vậy (goc-04.png 145-215, 80-130). Nguyên nhân: _an_co trong cong-cu/v2/sv/loai_4chan.py không khoét khoang giữa hai hàm, góc mở lúc dựng chỉ 14 độ. SV-003 có dòng K.tru khoét miệng và mở 24 độ. Cách sửa: thêm K.tru từ môi vào gần khớp hàm, nâng g_ham và ham_mo lên 24-28, giới hạn mặt nạ 'mieng' trong khoang, đặt lại chân răng theo mép môi.",
+   "NẶNG. Chân kiểu đất nặn: đi mà gối gập sâu như ngồi xổm, đùi chúc tới 53 độ, ống chân ngả ngược 41 độ, chân trước vươn thẳng ra trước (preview.png 400-720, 420-540; dong-tac.mp4 giây 1,2-2,6). Khủng long 18 m phải có chân trụ gần thẳng khi chịu lực. Cách sửa: giảm khuyu từ .11 xuống khoảng .03, rút sải bước mẹ từ 2,55 m xuống khoảng 1,9 m, duỗi gối ở pha chạm đất.",
+   "Đầu gật quá mạnh: lúc chạy đầu mẹ lên xuống 1,35 m, 1,7 lần mỗi giây; đầu con lên xuống 25 cm gần 5 lần mỗi giây trên thân cao 1 m, trông như lò xo. Lúc gầm mẹ đứng im 21 khung rồi rơi đầu 2 m trong 0,4 giây ở cuối clip. Cách sửa: gat_co mẹ chạy từ 2,6 xuống khoảng 0,8, con xuống khoảng 0,8; kéo dài nhịp hạ đầu.",
+   "Móng chân gần như không thấy: 94% móng chìm trong da, bàn chân thành cục tròn (goc-04.png 575-685, 190-278). Object SV-002_me_mong, SV-002_con_mong: đẩy ra ngoài 6-8 cm với mẹ.",
+   "Răng nhọn như thú săn mồi, trái với dáng hiền của con ăn cỏ (can-canh.png 305-390, 535-560); nên đổi thành răng dẹt, ngắn. Vảy trên đầu là đa giác góc cạnh, nhìn gần giống đất nứt. Đuôi và gốc đuôi gồ từng khúc (goc-02.png 290-410, 240-312)."
+  ],
+  "nhan_xet": "Chưa đạt, 73/100, thiếu 4 điểm. Cỡ, dáng tổng thể, da ở xa và chân không trượt đều tốt. Nhưng gầm là động tác bắt buộc mà miệng không mở ra, và chân đi như ngồi xổm. Sửa hai lỗi đầu rồi giảm gật đầu là đủ để chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

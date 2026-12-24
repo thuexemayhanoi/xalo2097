@@ -1,8 +1,8 @@
 {
   "ma": "SV-007",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 79,
   "tam_giac": 95952,
   "tam_giac_tung_con": {
     "SV-007": 95952
@@ -95,7 +95,30 @@
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Bản bầy 16300 tam giác mỗi con, 12 pha chạy dùng chung lưới, thử 135 con; tốc độ nhân theo cỡ nên chân không trượt.",
-    "Vỏ dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
-  ]
+    "Ba chân treo lơ lửng 10 cm trên đất suốt đoạn đứng dọa, từ khung 66 tới 120: truocL, giuaR, sauL (dong-tac.mp4 giây 2,7-5; goc-04.png). Bước dừng ở pha 2,70, đúng lúc ba chân này đang vung. Sửa w0 trong m007, cong-cu/v2/sv/loai_bo.py: 2,55/2,25 thay cho 2,7/2,25 để cả sáu chân chạm đất.",
+    "Đốt râu rời nhau, hở 6-12 mm, nhìn thấy nền qua khe như râu lơ lửng (preview.png 180-345, 268-318; can-canh.png 360-505, 0-155). Object SV-007_rau: nối đốt bằng cổ nhỏ hoặc cho gối lên nhau.",
+    "File .blend mở ra sai trạng thái: con đơn đang ở động tác bò khung 25 nhưng bầy vẫn bật render và chạy xuyên qua con đơn. Khi dựng cảnh phải tắt SV-007_bay_dan hoặc đổi con đơn sang động tác SV-007_chay.",
+    "Trong bầy có 19-37 cặp chạm hoặc xuyên chân nhau ở mỗi khung đã đo, con gần nhất cách tâm 2,26 m trong khi mỗi con rộng 3 m; có con chạy xuyên người mốc (bay-chay.mp4 giây 2-2,5). Cả bầy cùng hướng, cùng màu. Nên giãn hàng và lệch hướng vài độ.",
+    "Đuôi cánh cứng bị cắt ngang, hở một lỗ vuông (goc-02.png 245-280, 280-302). Ống chân gồ từng cục như cành cây hơn là chân bọ. Bàn chân trước bị cắt khỏi khung từ giây 3 của dong-tac.mp4."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết; đã tự mở v2/SV-007.blend bằng Blender -t 1. Bản đơn 95.952 tam giác (giới hạn 150.000), bản bầy 16.300 tam giác mỗi con. Hệ mét, đáy chạm đất, mặt trước về -Y, không ảnh ngoài, không nút lỗi, không mất tên bộ phận V1.",
+    "Đo ở thế nghỉ: thân dài 2,9 m, cả râu 3,36 m, rộng cả chân 3,03 m, cao 1,53 m. Đúng cỡ con trâu. Giáp nâu bóng mờ, đủ 6 chân.",
+    "Bản bầy: 135 con nhân bản bằng 12 pha chạy dùng chung lưới, cỡ từ 0,84 đến 1,14. Chân bầy đo được trượt 0 mm. Chân bản đơn cũng trượt 0 mm khi bò và khi chạy 2,7 m/giây, đi đúng kiểu ba chân một nhịp.",
+    "Đã tách 20 khung dong-tac.mp4 (5 giây, 24 khung/giây: bò, quay đầu, dừng, ngẩng đầu mở cánh cứng dọa, càng mở tới 75 độ) và 10 khung cộng 12 khung liền của bay-chay.mp4 (2,5 giây, 12 khung/giây). Giải mã sạch. Tự dựng 1 ảnh nhỏ nhìn từ sau.",
+    "Mục 2.3: 160 px nhận ra ngay, cả con đơn lẫn bầy (đạt); đen trắng tách nền (đạt); màu nâu đất cùng tông với cát, có trời xám và áo cam (tạm); vỏ cứng đọc đúng chất, bóng mờ không giống nhựa (đạt); hợp thế giới chung (đạt). Ba sừng và gai vai là dáng riêng, không giống rõ con bọ phim nào. Mắt đen nhỏ, không máu me. Nguồn và giấy phép ghi rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 27 hoặc cạnh Trâu Sắt; bầy chạy chỉ xem ở 12 khung/giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "105"
 }

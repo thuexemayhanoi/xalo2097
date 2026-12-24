@@ -3,13 +3,8 @@ import sys, os, json, wave, glob, zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from thuc import *
 import thuc, cong_thuc as CT
-GOC = os.path.abspath(os.path.join(DAY, '..', '..', '..'))
-def ghi_wav(p, x):
-    x = np.atleast_2d(x.T).T; z = np.round(np.clip(x, -1, 1) * 8388607).astype('<i4').view('uint8').reshape(-1, 4)[:, :3]
-    with wave.open(p, 'wb') as w: w.setnchannels(x.shape[1]); w.setsampwidth(3); w.setframerate(FS); w.writeframes(z.copy().tobytes())
-def doc_wav(p):
-    with wave.open(p, 'rb') as w: k = (w.getnchannels(), w.getsampwidth(), w.getframerate(), w.getnframes()); b = np.frombuffer(w.readframes(k[3]), 'uint8').reshape(-1, 3)
-    return k, ((b[:, 0].astype(np.int32) | (b[:, 1].astype(np.int32) << 8) | (b[:, 2].astype(np.int8).astype(np.int32) << 16)) / 8388608).reshape(-1, k[0])
+from tep_am import *
+from tep_am import GOC
 def xa(A, x, c):
     """Bản nghe từ xa: không khí nuốt tiếng cao, tiếng vang của nơi chốn nhiều hơn tiếng thẳng."""
     y = A.loc(x, c.get('xa_lo', 70), None, 1); y = A.loc(y, None, c.get('xa_hi', 2400), 1); y = A.loc(y, None, c.get('xa_hi', 2400) * 1.6, 1); return A.vang(chuan(y), c.get('kg_xa', c['kg'] if c['kg'] not in ('phong', 'ngoai') else 'pho'), c.get('uot_xa', .55))
@@ -46,7 +41,7 @@ def mon(k):
             if vt == 'gan' or j == 0: X.append(w.mean(-1))
     X = X[:1] + X[2:] + X[1:2]; anh_pho(X, f'{v2}/preview.png'); ng = [dict(ma='freesound ' + i, ten=bang()[i]['ten'], nguoi_thu=bang()[i]['nguoi'], giay_phep='CC0 1.0', sha256=bang()[i]['sha256']) for i in sorted(thuc.DUNG, key=int)]
     open(f'{v2}/{ma}.py', 'w').write(f'"""Dựng lại {ma} bản V2. Công thức: cong-cu/v2/am/cong_thuc.py, mục {k}."""\nimport os, sys, runpy\nP = os.path.join(os.path.dirname(os.path.abspath(__file__)), *[".."] * 4, "cong-cu", "v2", "am", "tieng.py")\nsys.argv = [P, "{k}"]; runpy.run_path(P, run_name="__main__")\n')
-    json.dump(dict(ma=ma, cap='V2', trang_thai='Chờ QA độc lập', nguon=('Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp' if ng else 'Tổng hợp nguyên bản của dự án') + (' cùng tiếng tổng hợp của dự án' if ng and c.get('th') else ''), giay_phep='CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án' if ng else 'Thuộc chủ dự án', ban_thu=ng, dinh_dang='WAV PCM 24 bit 48 kHz', lap_vong=c['lap'], so_bien_the=c['n'], mo_ta_nghe=c['mt'], tep=tep, cong_cu='numpy, scipy, ffmpeg', seed=k * 100 + 1), open(f'{v2}/status.json', 'w'), ensure_ascii=False, indent=1); return tep
+    json.dump(dict(ma=ma, cap='V2', trang_thai='Chờ QA độc lập', nguon=('Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp' if ng else 'Tổng hợp nguyên bản của dự án') + (' cùng tiếng tổng hợp của dự án' if ng and c.get('th') else ''), giay_phep='CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án' if ng else 'Thuộc chủ dự án', ban_thu=ng, dinh_dang='WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit', lap_vong=c['lap'], so_bien_the=c['n'], mo_ta_nghe=c['mt'], tep=tep, cong_cu='numpy, scipy, ffmpeg', seed=k * 100 + 1), open(f'{v2}/status.json', 'w'), ensure_ascii=False, indent=1); return tep
 if __name__ == '__main__':
     for k in [int(a) for a in sys.argv[1:]] or sorted(CT.C):
         t = mon(k); print('SFX_V2', k, len(t), round(sum(os.path.getsize(f) for f in glob.glob(f'{GOC}/tai-san/SFX/SFX-{k:03d}-*/v2/*.wav')) / 1e6, 1), 'MB', flush=True)
