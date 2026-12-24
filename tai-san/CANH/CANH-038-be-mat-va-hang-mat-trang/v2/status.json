@@ -1,0 +1,72 @@
+{
+  "ma": "CANH-038",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 869560,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1244673,
+  "kich_thuoc_v2_m": [
+    1660.0,
+    1614.17,
+    228.44
+  ],
+  "object_v1_giu_ten": 64,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 44,
+  "dao_cu_kho": {
+    "MAY-074": 1,
+    "DAOCU-016": 3,
+    "MAY-073": 1,
+    "DAOCU-139": 1,
+    "DAOCU-099": 2,
+    "DAOCU-066": 1,
+    "DAOCU-014": 1,
+    "DAOCU-017": 1,
+    "DAOCU-013": 1,
+    "DAOCU-012": 1,
+    "DAOCU-030": 1,
+    "DAOCU-144": 1,
+    "DAOCU-149": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.3,
+    0.55,
+    1.0
+  ],
+  "duong_may": "CANH-038_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-038.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 38,
+  "giay_render": {
+    "preview.png": 47.6,
+    "goc-02.png": 25.5,
+    "goc-03.png": 33.2,
+    "goc-04.png": 38.3,
+    "goc-05.png": 32.9,
+    "sang-1-ngay.png": 18.4,
+    "sang-2-hoang-hon.png": 18.9,
+    "sang-3-dem.png": 20.8
+  },
+  "ram_dinh_mib": 1698.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-038",
+  "ghi_chu": "Lỗ cửa hang và giếng trời cắt thẳng trong lưới mặt đất; Cỗ Máy Gốc đặt bằng bản liên kết MAY-074, bật tắt đèn ngay trên bản gốc",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
