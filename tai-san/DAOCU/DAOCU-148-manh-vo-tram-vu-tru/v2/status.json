@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-148",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 19211,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -43,8 +43,15 @@
   },
   "ram_dinh_mib": 814.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Mảnh vỡ nhỏ đâm xuyên chân vỏ, cắt nhau 85 cặp mặt (preview.png, 240-328 × 293-314; object DAOCU-148_manh_vo_chi_canh.004, DAOCU-148_manh_tram_tai_bo_cuc). Dời mảnh ra khoảng 10 cm.",
+    "Chân giàn xuyên qua tấm pin, cắt 46 cặp mặt (preview.png, 540-610 × 240-288; object DAOCU-148_gian_mop, DAOCU-148_manh_vo_chi_canh.006).",
+    "Ống cong bên phải cắm ra ngoài mảng đất (preview.png, 640-653 × 300-325; object DAOCU-148_gian_mop). Khi vào cảnh có nền thật thì không lộ.",
+    "Mảng nền trông như nổi trên sàn do bóng đổ lệch (preview.png, 240-560 × 380-430; object DAOCU-148_de_san_khau). Khi vào cảnh nên ẩn đế.",
+    "Đất mảng nền mịn, thiếu hạt so với VL-048 (can-canh.png, 400-640 × 300-440).",
+    "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -56,5 +63,28 @@
       ]
     ]
   },
-  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1"
+  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.211 tam giác (trần 20.000), kích thước 1,389 × 1,212 × 0,652 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ về chữ đã hết: bắn tia từ hai máy quay tới năm mảnh của \"SỐ 9\", không mảnh nào bị che. Dấu sắc hiện ở can-canh.png 213-227 × 255-266.",
+    "Lỗi chính cũ về đầu phải lơ lửng đã hết: có giàn thép móp bốn chân chạm đất và hai ống cong chạm đất đỡ vỏ. Dây nay rũ cong hoặc đứt lửng, không còn đứng như cột.",
+    "Lỗi kèm cũ về đất bóng xanh như nhựa ướt đã hết: đất nay nhám đều. Đổi lại hơi mịn, ít hạt.",
+    "Lỗi cũ về tấm pin kênh đã hết: cả bảy mảnh vỡ đều có điểm chạm đất, khe từ -4,1 đến 1,0 mm.",
+    "Đã dựng một ảnh thử 480×270, 8 mẫu từ bên phải: giàn đỡ và lá cách nhiệt đọc ra xác trạm, không còn cảm giác treo.",
+    "Đế là mảng đất Mặt Trăng như V1, không trừ điểm vì có đế.",
+    "Ảnh 160 px và đen trắng: tách nền rõ. Dáng vòm vẫn hơi giống mái che.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "94"
 }

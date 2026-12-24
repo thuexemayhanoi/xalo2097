@@ -25,10 +25,22 @@ def bam_truoc(s, D, cao=.008, n=60):
 def mo_mat(s, key, tren=.040, rong=.052):
     """Cắt mái tóc CC0 che mắt: bỏ mảng tóc nằm trước mặt, thấp hơn lông mày."""
     o = s.phu[key]; H = G.hinh_goc(s, o); L, Rr = G.moc_mat(s); xau = lambda p, k=0.: p[1] < L.y + .030 + k * .6 and abs(p[0]) < rong + k and p[2] < L.z + tren + k; s.xau_toc = xau; return o
+def vanh_tai(s):
+    """Chỉ số các đỉnh vành tai trên lưới người MPFB, đọc từ bộ target CC0 chỉnh cỡ tai."""
+    if getattr(s, '_vanh_tai', None) is None:
+        import gzip, sys; goc_ = next(Path(m.__file__).parent for k, m in list(sys.modules.items()) if k.endswith('mpfb') and getattr(m, '__file__', None)); R_ = set()
+        for b in 'lr':
+            T_ = [l.split() for l in gzip.open(goc_ / 'data' / 'targets' / 'ears' / f'{b}-ear-wing-incr.target.gz', 'rt') if l.strip() and l[0] != '#']; D = {int(t[0]): sum(float(q) ** 2 for q in t[1:4]) ** .5 for t in T_}; to = max(D.values()); R_ |= {k for k, v in D.items() if v > .10 * to}
+        s._vanh_tai = R_
+    return s._vanh_tai
 def mep_buoc(s, key):
-    """Đường chân tóc cho kiểu buộc sau gáy: vát từ thái dương lên trên vành tai, bỏ mảng thẻ tóc vuông trước tai."""
-    L, Rr = G.moc_mat(s); X0, Y0 = [-.02, .008, .020, .034, .050, .064, .076, .098], [.046, .034, .012, -.004, -.013, -.012, .006, .012]
-    def xau(p, k=0.): y = p[1] - L.y; return y < .098 and abs(p[0]) > .030 and p[2] - L.z < float(np.interp(y, X0, Y0)) + k
+    """Đường chân tóc cho kiểu buộc sau gáy: vát từ thái dương tới trước tai; quanh tai chỉ khoét đúng hình vành tai, tóc trên và sau tai giữ nguyên."""
+    L, Rr = G.moc_mat(s); X0, Y0 = [-.02, .008, .020, .034, .050, .064], [.046, .034, .012, -.004, -.013, -.012]; P = G.hinh_goc(s); T2, xo = {}, {}
+    for e in (-1, 1): I = [i for i in vanh_tai(s) if P[i][0] * e > 0]; K_ = KDTree(len(I)); [K_.insert((0, P[i][1], P[i][2]), n) for n, i in enumerate(I)]; K_.balance(); T2[e] = K_; xo[e] = min(abs(P[i][0]) for i in I)
+    def xau(p, k=0.):
+        y = p[1] - L.y; e = 1 if p[0] > 0 else -1
+        if y < .058: return abs(p[0]) > .030 and p[2] - L.z < float(np.interp(y, X0, Y0)) + k
+        return abs(p[0]) > xo[e] - .004 and T2[e].find((0, p[1], p[2]))[2] < .0030 + k * .35
     s.xau_toc = xau; return (0., L.y + .158, L.z + .026)
 def ha_rang(s, tren=.0036, duoi=.0030):
     """Hạ hai hàm răng vài mm để há miệng thấy cả răng trên; lúc ngậm miệng môi vẫn che kín."""
@@ -52,11 +64,11 @@ def cat_the(s, key, le=.030):
     o = s.phu[key]; H = G.hinh_goc(s, o); bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table(); bmesh.ops.delete(bm, geom=[bm.verts[i] for i, p in enumerate(H) if s.xau_toc(p, le)], context='VERTS'); bm.to_mesh(o.data); bm.free()
 def nen_da_dau(s, key, mau):
     """Nhuộm sẫm da đầu dưới tóc để khe tóc không lộ da sáng."""
-    P = G.hinh_goc(s); o = s.phu[key]; H = G.hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = G.moc_mat(s); al = G.anh_alpha(o); v = np.zeros(len(P))
+    P = G.hinh_goc(s); o = s.phu[key]; H = G.hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = G.moc_mat(s); al = G.anh_alpha(o); v = np.zeros(len(P)); TAI = vanh_tai(s)
     for i in range(13380):
         if P[i][2] > L.z - .06 and P[i][1] > L.y + (.012 if P[i][2] > L.z + .055 else .062):
             h = th.find_nearest(Vector(P[i]), .022)
-            if key.startswith('ponytail') and P[i][1] < L.y + .116 and (P[i][2] < L.z + .016 and P[i][1] > L.y + .062 or s.xau_toc(P[i], -.002)): continue   # vành tai và thái dương giữ màu da
+            if i in TAI or key.startswith('ponytail') and P[i][1] < L.y + .048 and s.xau_toc(P[i], -.002): continue   # đúng vành tai và thái dương giữ màu da, sau tai vẫn sẫm
             if h[0]: v[i] = 1 if P[i][1] > L.y + .10 else min(1, al(h[0], h[2]) * 1.2)
     if key == 'short01': i = np.nonzero((P[:, 2] > L.z - .06) & (np.arange(len(P)) < 13380))[0]; v[i] = np.clip((G.lam_mem(P[i], P[i], v[i], .014) - .30) * 2.4, 0, 1)
     G.thuoc_tinh(s, 'da_dau', v)

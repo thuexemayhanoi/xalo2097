@@ -39,7 +39,9 @@
   "giay_moi_khung": 5.34,
   "tong_giay_render": 977,
   "ram_dinh_mib": 1096.7,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-018 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng"

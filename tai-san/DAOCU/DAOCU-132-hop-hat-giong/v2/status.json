@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-132",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 19886,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -44,12 +44,38 @@
   },
   "ram_dinh_mib": 826.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Chân dòng chữ phụ \"SỐ 9 · GIỮ KHÔ\" lún vào nẹp dưới (preview.png, 423-473 × 358-374; can-canh.png, 420-540 × 425-450; object DAOCU-132_chu_hop, DAOCU-132_vo_hop_hat). Nâng dòng phụ khoảng 4 mm.",
+    "Chữ \"MÌ\" vẫn dính nhau (can-canh.png, 384-404 × 129-149; object DAOCU-132_chu_nhan). Chữ giấy dặn vẫn nhòe ở preview (303-367 × 115-159; object DAOCU-132_nhan_nap).",
+    "Đốm gỉ nâu trên bìa kraft vẫn lạc (goc-2.png, 230-237 × 86-91; 196-202 × 106-111; 159-164 × 128-133; object DAOCU-132_o_hat_giong và các bản .001 đến .005).",
+    "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 216,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.886 tam giác (trần 20.000), kích thước 0,614 × 0,479 × 0,522 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ đã hết: tam giác từ 22.334 xuống 19.886. Đống hạt nhìn vẫn dày, không lộ chỗ trống.",
+    "Lỗi kèm cũ về dấu chữ Ố đã hết: tên hộp cắt vỏ 0 cặp mặt (lần trước 5). Dấu cao nhất ở z 0,104 m, nẹp trên từ z 0,117 m. Dấu mũ và dấu sắc hiện đủ ở preview và can-canh.",
+    "Lỗi mới do hạ chữ: dòng phụ \"SỐ 9 · GIỮ KHÔ\" ở z 0,032 đến 0,048 m chạm nẹp dưới ở z 0,030 đến 0,033 m, cắt nhau 41 cặp mặt.",
+    "Kiểm bộ phận rời: 1 cụm liền, không khe hở.",
+    "Ảnh 160 px và đen trắng: đọc được HẠT GIỐNG, tách nền rõ.",
+    "Không dựng thêm ảnh thử, ảnh đã giao đủ để kết luận. Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "94"
 }

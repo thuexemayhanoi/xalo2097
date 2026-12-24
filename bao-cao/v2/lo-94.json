@@ -1,0 +1,101 @@
+[
+ {
+  "ma": "DAOCU-132",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 19.886 tam giác (trần 20.000), kích thước 0,614 × 0,479 × 0,522 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+   "Lỗi chính cũ đã hết: tam giác từ 22.334 xuống 19.886. Đống hạt nhìn vẫn dày, không lộ chỗ trống.",
+   "Lỗi kèm cũ về dấu chữ Ố đã hết: tên hộp cắt vỏ 0 cặp mặt (lần trước 5). Dấu cao nhất ở z 0,104 m, nẹp trên từ z 0,117 m. Dấu mũ và dấu sắc hiện đủ ở preview và can-canh.",
+   "Lỗi mới do hạ chữ: dòng phụ \"SỐ 9 · GIỮ KHÔ\" ở z 0,032 đến 0,048 m chạm nẹp dưới ở z 0,030 đến 0,033 m, cắt nhau 41 cặp mặt.",
+   "Kiểm bộ phận rời: 1 cụm liền, không khe hở.",
+   "Ảnh 160 px và đen trắng: đọc được HẠT GIỐNG, tách nền rõ.",
+   "Không dựng thêm ảnh thử, ảnh đã giao đủ để kết luận. Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Chân dòng chữ phụ \"SỐ 9 · GIỮ KHÔ\" lún vào nẹp dưới (preview.png, 423-473 × 358-374; can-canh.png, 420-540 × 425-450; object DAOCU-132_chu_hop, DAOCU-132_vo_hop_hat). Nâng dòng phụ khoảng 4 mm.",
+   "Chữ \"MÌ\" vẫn dính nhau (can-canh.png, 384-404 × 129-149; object DAOCU-132_chu_nhan). Chữ giấy dặn vẫn nhòe ở preview (303-367 × 115-159; object DAOCU-132_nhan_nap).",
+   "Đốm gỉ nâu trên bìa kraft vẫn lạc (goc-2.png, 230-237 × 86-91; 196-202 × 106-111; 159-164 × 128-133; object DAOCU-132_o_hat_giong và các bản .001 đến .005).",
+   "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
+  "nhan_xet": "Hai lỗi giữ món lại đã sửa thật: đủ trần tam giác và chữ Ố đủ dấu. Còn chân dòng chữ nhỏ chạm nẹp, chỉ thấy khi soi gần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-148",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 19.211 tam giác (trần 20.000), kích thước 1,389 × 1,212 × 0,652 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+   "Lỗi chính cũ về chữ đã hết: bắn tia từ hai máy quay tới năm mảnh của \"SỐ 9\", không mảnh nào bị che. Dấu sắc hiện ở can-canh.png 213-227 × 255-266.",
+   "Lỗi chính cũ về đầu phải lơ lửng đã hết: có giàn thép móp bốn chân chạm đất và hai ống cong chạm đất đỡ vỏ. Dây nay rũ cong hoặc đứt lửng, không còn đứng như cột.",
+   "Lỗi kèm cũ về đất bóng xanh như nhựa ướt đã hết: đất nay nhám đều. Đổi lại hơi mịn, ít hạt.",
+   "Lỗi cũ về tấm pin kênh đã hết: cả bảy mảnh vỡ đều có điểm chạm đất, khe từ -4,1 đến 1,0 mm.",
+   "Đã dựng một ảnh thử 480×270, 8 mẫu từ bên phải: giàn đỡ và lá cách nhiệt đọc ra xác trạm, không còn cảm giác treo.",
+   "Đế là mảng đất Mặt Trăng như V1, không trừ điểm vì có đế.",
+   "Ảnh 160 px và đen trắng: tách nền rõ. Dáng vòm vẫn hơi giống mái che.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Mảnh vỡ nhỏ đâm xuyên chân vỏ, cắt nhau 85 cặp mặt (preview.png, 240-328 × 293-314; object DAOCU-148_manh_vo_chi_canh.004, DAOCU-148_manh_tram_tai_bo_cuc). Dời mảnh ra khoảng 10 cm.",
+   "Chân giàn xuyên qua tấm pin, cắt 46 cặp mặt (preview.png, 540-610 × 240-288; object DAOCU-148_gian_mop, DAOCU-148_manh_vo_chi_canh.006).",
+   "Ống cong bên phải cắm ra ngoài mảng đất (preview.png, 640-653 × 300-325; object DAOCU-148_gian_mop). Khi vào cảnh có nền thật thì không lộ.",
+   "Mảng nền trông như nổi trên sàn do bóng đổ lệch (preview.png, 240-560 × 380-430; object DAOCU-148_de_san_khau). Khi vào cảnh nên ẩn đế.",
+   "Đất mảng nền mịn, thiếu hạt so với VL-048 (can-canh.png, 400-640 × 300-440).",
+   "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa thật: chữ đủ dấu, đầu phải có giàn đỡ chạm đất. Vừa đủ dùng ở trung cảnh, còn vài mảnh xuyên nhau nên chỉnh khi có dịp.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-152",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 19.428 tam giác (trần 20.000), kích thước 8,000 × 3,393 × 2,267 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+   "Lỗi chính cũ về tán dù đã hết: đo 10 vị trí dọc nóc, vải nay cách nóc 4 đến 52 mm ở phần phẳng (lần trước 82 đến 182 mm), không cắt thân. Nhìn ra vải phủ có nếp, mép rũ không đều.",
+   "Lỗi chính cũ về dây dù đã hết: năm dây có nút, đầu dây cách vải 0,2 đến 3,1 mm (lần trước 17 đến 41 mm), chùng và tỏa ra chân.",
+   "Lỗi kèm cũ về vải dưới đất đã hết phần hở: cả bảy tấm thấp nhất 1 đến 9 mm so với sàn (lần trước 20 đến 92 mm).",
+   "Lỗi kèm cũ về lõi đèn CHƯA hết: hai đèn thân đo được 255, 222-226, 217-220, vẫn hồng trắng. Hai đèn đỉnh đỡ hơn: 246-248, 141-155, 130-145.",
+   "Đã dựng một ảnh thử 480×270, 8 mẫu từ bên phải: tán dù ôm nóc, không còn vểnh.",
+   "Chỉ chấm vẻ ngoài của vỏ hư cấu theo Excel, không trừ điểm vì rỗng hoặc thiếu chi tiết bên trong.",
+   "Ảnh 160 px và đen trắng: tách nền rõ, đọc ra khối thép niêm phong có dù phủ.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Vải dưới đất mỏng và phẳng, từ phía sau nhìn như vết ố trên sàn (goc-2.png, 176-298 × 195-240; preview.png, 565-725 × 288-312; object DAOCU-152_vai_bo_san.001, .003, .005). Thêm nếp gồ 3 đến 8 cm và mép dày.",
+   "Đèn thân bên phải đâm xuyên mép vải, cắt 22 cặp mặt (preview.png, 592-606 × 162-177; can-canh.png, 678-711 × 72-110; object DAOCU-152_den_do, DAOCU-152_tan_du). Khoét vải hoặc dời mép vải.",
+   "Lõi đèn thân cháy hồng trắng (preview.png, 260-276 × 179-196, 592-606 × 162-177; vật liệu DAOCU-152_den_do). Giảm sáng lõi cho ra màu đỏ.",
+   "Hai dây đai túi dù cụt ngang trước mặt vải (can-canh.png, 368-378 × 0-110, 497-506 × 0-108; object DAOCU-152_tui_du).",
+   "Ranh màu cam và xám trên vải bị răng cưa theo ô lưới (preview.png, 428-433 × 133-161, 475-480 × 141-158, 518-524 × 133-156; object DAOCU-152_tan_du).",
+   "Dây dù lún nhẹ vào biển, cắt 14 đến 28 cặp mặt ở bốn dây (can-canh.png, 340-600 × 150-290; object DAOCU-152_tui_du, DAOCU-152_bien_bao_do_hoa).",
+   "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
+  "nhan_xet": "Dù nay ra dáng vải phủ thật và dây đã buộc vào vải. Thép gỉ, sọc cảnh báo, xích và biển chữ vẫn tốt. Các lỗi còn lại nhỏ ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

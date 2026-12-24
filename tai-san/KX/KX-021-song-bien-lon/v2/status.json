@@ -35,7 +35,9 @@
   "giay_moi_khung": 6.48,
   "tong_giay_render": 791,
   "ram_dinh_mib": 933.6,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
   "ghi_chu": "Mặt biển là nút Gerstner tính thẳng theo thời gian, không cần bộ nhớ đệm, chạy dài bao lâu cũng được; Cao chỉnh cỡ sóng"

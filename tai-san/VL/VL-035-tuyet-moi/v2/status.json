@@ -1,8 +1,8 @@
 {
   "ma": "VL-035",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,39 @@
   ],
   "ram_dinh_mib": 834.4,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: ở cỡ khung 1,2 m vẫn ra tường sơn phồng rộp, chưa ra tuyết. Hạt là chỏm cầu nhẵn, tròn đều, đứng rời nhau (can-canh.png, 700-712 × 383-400; 365-380 × 108-123; 735-752 × 143-160; 435-452 × 240-252; rải khắp khung; object VL-035_v2_tam_1, vật liệu VL-035_mau_ban). Trong v035, biến cum: méo hạt bằng nhiễu mạnh hơn, cho hạt chồng và dính nhau, bỏ bớt cỡ to nhất (tầng 30), giữ nền giữa các cụm mịn và mềm.",
+    "LỖI KÈM: còn vệt tối như nứt ở sườn dốc (can-canh.png, 469-495 × 284-301; 410-424 × 261-268; 745-756 × 370-377; 576-585 × 335-344). Do các lớp gồ cộng dồn quá dốc. Giảm độ cao lớp cum hoặc song khoảng một nửa ở chỗ dốc.",
+    "Mặt 50 m nhìn từ trên như vải bò loang nâu xanh, chưa ra tuyết (kiem-lap.png, toàn khung). Ảnh này dùng mẫu bẩn Do_ban = 0,5; nên dựng thêm bản sạch.",
+    "Hõm xanh khá đậm, nhìn từ trên như mây trời vẽ lên mặt phẳng hơn là chỗ trũng có bóng.",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,89 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối (195 nút, 270 dây).",
+    "Lỗi chính cũ, cận cảnh như vữa trát: ĐỠ MỘT PHẦN. Hết lỗ rỗ khắp khung, còn 25 vết tối nhỏ. Vết lớn nhất sáng 122 trên nền 186. Hạt tròn mới thêm lại trông như bọt phồng trên tường sơn.",
+    "Cỡ khung can-canh: máy cách mặt 2,8 m, khung rộng khoảng 1,2 m, bằng cỡ khung trung cảnh có mặt đất. Ảnh này dựng bằng mẫu bẩn VL-035_mau_ban; lớp hạt không phụ thuộc thanh bẩn nên mẫu sạch cũng có.",
+    "Lỗi kèm cũ về hai thanh chỉnh: HẾT. Do_ban = 1 lệch 27,8, Do_xuoc = 1 lệch 4,6 và hiện rõ sống gió bào.",
+    "Năm cầu nhỏ nay khác nhau: màu trung bình từ 176,178,181 xuống 151,152,152.",
+    "Lỗi cũ về hạt lóng lánh đều cỡ: hết, hạt nay thưa và nhỏ.",
+    "Tự dựng một ảnh thử 480×270, 8 mẫu, ngang tầm mắt, mặt dài 60 m, nắng xiên: từ khoảng 4 m trở ra đọc ra đồng tuyết, không thấy lặp.",
+    "Dựng thêm ba ảnh đo rất nhỏ 200×112, 4 mẫu để đo tác dụng của Do_ban và Do_xuoc (vượt mức một ảnh thử của bản hướng dẫn, ghi rõ để biết).",
+    "Tự tương quan kiem-lap.png: đỉnh ngoài vùng sát gốc chỉ 0,12, không lặp ở mặt 50 m.",
+    "Ảnh 160 px và đen trắng: nhận ra tuyết nhờ tấm địa hình; cầu và tấm phẳng dễ đọc ra đá trắng.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "95"
 }

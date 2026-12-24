@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-152",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 19428,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,8 +39,16 @@
   },
   "ram_dinh_mib": 781.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Vải dưới đất mỏng và phẳng, từ phía sau nhìn như vết ố trên sàn (goc-2.png, 176-298 × 195-240; preview.png, 565-725 × 288-312; object DAOCU-152_vai_bo_san.001, .003, .005). Thêm nếp gồ 3 đến 8 cm và mép dày.",
+    "Đèn thân bên phải đâm xuyên mép vải, cắt 22 cặp mặt (preview.png, 592-606 × 162-177; can-canh.png, 678-711 × 72-110; object DAOCU-152_den_do, DAOCU-152_tan_du). Khoét vải hoặc dời mép vải.",
+    "Lõi đèn thân cháy hồng trắng (preview.png, 260-276 × 179-196, 592-606 × 162-177; vật liệu DAOCU-152_den_do). Giảm sáng lõi cho ra màu đỏ.",
+    "Hai dây đai túi dù cụt ngang trước mặt vải (can-canh.png, 368-378 × 0-110, 497-506 × 0-108; object DAOCU-152_tui_du).",
+    "Ranh màu cam và xám trên vải bị răng cưa theo ô lưới (preview.png, 428-433 × 133-161, 475-480 × 141-158, 518-524 × 133-156; object DAOCU-152_tan_du).",
+    "Dây dù lún nhẹ vào biển, cắt 14 đến 28 cặp mặt ở bốn dây (can-canh.png, 340-600 × 150-290; object DAOCU-152_tui_du, DAOCU-152_bien_bao_do_hoa).",
+    "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -96,5 +104,28 @@
       ]
     ]
   },
-  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động"
+  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.428 tam giác (trần 20.000), kích thước 8,000 × 3,393 × 2,267 m, chạm đất, đủ object V1 và đúng vị trí, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ về tán dù đã hết: đo 10 vị trí dọc nóc, vải nay cách nóc 4 đến 52 mm ở phần phẳng (lần trước 82 đến 182 mm), không cắt thân. Nhìn ra vải phủ có nếp, mép rũ không đều.",
+    "Lỗi chính cũ về dây dù đã hết: năm dây có nút, đầu dây cách vải 0,2 đến 3,1 mm (lần trước 17 đến 41 mm), chùng và tỏa ra chân.",
+    "Lỗi kèm cũ về vải dưới đất đã hết phần hở: cả bảy tấm thấp nhất 1 đến 9 mm so với sàn (lần trước 20 đến 92 mm).",
+    "Lỗi kèm cũ về lõi đèn CHƯA hết: hai đèn thân đo được 255, 222-226, 217-220, vẫn hồng trắng. Hai đèn đỉnh đỡ hơn: 246-248, 141-155, 130-145.",
+    "Đã dựng một ảnh thử 480×270, 8 mẫu từ bên phải: tán dù ôm nóc, không còn vểnh.",
+    "Chỉ chấm vẻ ngoài của vỏ hư cấu theo Excel, không trừ điểm vì rỗng hoặc thiếu chi tiết bên trong.",
+    "Ảnh 160 px và đen trắng: tách nền rõ, đọc ra khối thép niêm phong có dù phủ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "94"
 }

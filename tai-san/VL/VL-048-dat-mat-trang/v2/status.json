@@ -1,8 +1,8 @@
 {
   "ma": "VL-048",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,38 @@
   ],
   "ram_dinh_mib": 842.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Lòng một hố bị nhăn đen như giấy vò, khác hẳn mặt bột mịn xung quanh (can-canh.png, 0-56 × 94-200; chớm lại ở 0-6 × 298-325; object VL-048_v2_tam_1, vật liệu VL-048_mau_ban; máy cách mặt 3,5 m). Do lớp gồ lump và hố cộng dồn ở sườn dốc. Trong v048 giảm lump theo biến hom trong lòng hố.",
+    "Do_ban và Do_xuoc còn yếu, kéo hết cỡ khó thấy (preview.png, năm cầu nhỏ 26-472 × 382-446). Hồ sơ chỉ khai Do_gi vô hiệu. Tăng độ đậm hoặc ghi đúng trong status.json.",
+    "Vài viên sỏi là đĩa tròn viền đen (can-canh.png, 82-90 × 314-323; 76-84 × 373-381; 46-54 × 208-216).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Hồ sơ chưa ghi các lỗi trên. Vật liệu thủ tục chưa nướng ra ảnh (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,94 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối (352 nút, 499 dây).",
+    "Lỗi chính cũ, mép quầng hố cắt gọn: HẾT ở cả ba ảnh. Quầng tan dần vào nền.",
+    "Lỗi kèm cũ, đoạn thẳng tối khi đèn xiên: HẾT. Tự dựng một ảnh thử 480×270, 8 mẫu, ngang tầm mắt, mặt dài 60 m, nắng xiên: không thấy đoạn thẳng nào, kể cả sau khi tăng tương phản.",
+    "Lỗi kèm cũ, xước trắng mảnh trên bột đất: HẾT.",
+    "Lỗi cũ, hố đọc thành bướu ở kiem-lap: HẾT, đèn đã đổi sang trên trái, hố đọc đúng là hố.",
+    "Sỏi đỡ hơn: thưa, nhiều cỡ. Một số viên vẫn là đĩa tròn có viền đen.",
+    "Dựng thêm ba ảnh đo rất nhỏ 200×112, 4 mẫu để đo tác dụng của Do_ban và Do_xuoc (vượt mức một ảnh thử của bản hướng dẫn, ghi rõ để biết).",
+    "Do_ban = 1 chỉ lệch 2,6, tối nhẹ. Do_xuoc = 1 lệch 0,4, chỉ ra vài vệt mảnh khó thấy.",
+    "Kiểm lặp kiem-lap.png: không có cụm lặp, đỉnh tự tương quan 0,24 chỉ ở sát gốc.",
+    "Ảnh 160 px và đen trắng: đọc ngay ra mặt Mặt Trăng.",
+    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "95"
 }
