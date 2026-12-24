@@ -67,5 +67,8 @@
   "ram_dinh_mib": 1581.7,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-004",
-  "ghi_chu": "goc-05 tắt quận 1, goc-06 tắt quận 2 và 3. Bật tắt đèn từng quận: Scene[\"quan_1\"]..[\"quan_4\"] = 1 hoặc 0. Khối V1 Mesh_* giữ tên và gốc, lưới mới đặt đúng cỡ thật cách phố 100 đến 600 m"
+  "ghi_chu": "goc-05 tắt quận 1, goc-06 tắt quận 2 và 3. Bật tắt đèn từng quận: Scene[\"quan_1\"]..[\"quan_4\"] = 1 hoặc 0. Khối V1 Mesh_* giữ tên và gốc, lưới mới đặt đúng cỡ thật cách phố 100 đến 600 m",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }
