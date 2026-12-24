@@ -63,5 +63,8 @@
   "ram_dinh_mib": 1616.0,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-015",
-  "ghi_chu": "Thân tàu dựng lại theo đường vỏ thật dài 32,6 m, lùi đuôi 3,5 m so với V1 để không cắm vào nhà sau. Mái đầu hồi cao thêm 3 m so với giàn V1. Ba xe hộp làm mốc tỉ lệ của V1 giữ trong file, không render"
+  "ghi_chu": "Thân tàu dựng lại theo đường vỏ thật dài 32,6 m, lùi đuôi 3,5 m so với V1 để không cắm vào nhà sau. Mái đầu hồi cao thêm 3 m so với giàn V1. Ba xe hộp làm mốc tỉ lệ của V1 giữ trong file, không render",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

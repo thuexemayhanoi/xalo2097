@@ -1,0 +1,71 @@
+{
+  "ma": "CANH-018",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 551626,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1125808,
+  "kich_thuoc_v2_m": [
+    201.6,
+    155.4,
+    73.38
+  ],
+  "object_v1_giu_ten": 650,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 26,
+  "dao_cu_kho": {
+    "DAOCU-082": 16,
+    "DAOCU-093": 3,
+    "DAOCU-094": 3,
+    "MAY-021": 1,
+    "MAY-023": 1,
+    "DAOCU-085": 1,
+    "DAOCU-087": 2,
+    "DAOCU-086": 1,
+    "DAOCU-076": 2,
+    "DAOCU-077": 1,
+    "DAOCU-092": 1,
+    "DAOCU-090": 1,
+    "DAOCU-091": 1,
+    "DAOCU-088": 2,
+    "DAOCU-079": 1,
+    "DAOCU-016": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.35,
+    0.75,
+    1.15
+  ],
+  "duong_may": "CANH-018_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-018.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 18,
+  "giay_render": {
+    "preview.png": 122.3,
+    "goc-02.png": 75.6,
+    "goc-03.png": 67.7,
+    "sang-1-ngay.png": 34.0,
+    "sang-2-hoang-hon.png": 38.8,
+    "sang-3-dem.png": 37.1
+  },
+  "ram_dinh_mib": 1760.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-018",
+  "ghi_chu": "Hang băng cao 68 m, lớp băng dày 200 m nằm phía trên trần nên không dựng khối. Sáu nhà mặt phố dựng chi tiết, còn lại là tháp nhìn xa. Lỗ khoan ở (-19,5; -27,5) để Chuột Chũi chui xuống",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

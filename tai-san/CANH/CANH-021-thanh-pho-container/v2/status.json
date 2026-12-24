@@ -1,0 +1,67 @@
+{
+  "ma": "CANH-021",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 1633875,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 2131719,
+  "kich_thuoc_v2_m": [
+    2600.0,
+    2600.0,
+    92.93
+  ],
+  "object_v1_giu_ten": 717,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 444,
+  "dao_cu_kho": {
+    "MAY-059": 1,
+    "MAY-006": 1,
+    "DAOCU-053": 2,
+    "DAOCU-064": 1,
+    "DAOCU-020": 1,
+    "DAOCU-059": 1,
+    "DAOCU-087": 1,
+    "DAOCU-010": 1,
+    "DAOCU-014": 1,
+    "DAOCU-058": 1,
+    "DAOCU-092": 1,
+    "MAY-050": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.6,
+    0.35,
+    1.55
+  ],
+  "duong_may": "CANH-021_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-021.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 21,
+  "giay_render": {
+    "preview.png": 46.7,
+    "goc-02.png": 39.6,
+    "goc-03.png": 41.5,
+    "sang-1-ngay.png": 18.0,
+    "sang-2-hoang-hon.png": 19.5,
+    "sang-3-dem.png": 21.7
+  },
+  "ram_dinh_mib": 1930.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-021",
+  "ghi_chu": "89 ô, mỗi ô là một cặp container 20 feet ghép cạnh nhau, vỏ gắn theo container_tach nên kéo ô nào thì cả cụm đi theo, xếp lại được. Luống cát quanh thành phố là vệt quái thú đi ngầm",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

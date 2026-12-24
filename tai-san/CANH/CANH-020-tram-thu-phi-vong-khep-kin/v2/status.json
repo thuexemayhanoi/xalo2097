@@ -1,0 +1,60 @@
+{
+  "ma": "CANH-020",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 306163,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1201133,
+  "kich_thuoc_v2_m": [
+    2400.0,
+    2400.0,
+    111.99
+  ],
+  "object_v1_giu_ten": 105,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 25,
+  "dao_cu_kho": {
+    "DAOCU-094": 14,
+    "DAOCU-086": 14,
+    "DAOCU-088": 14,
+    "DAOCU-028": 14,
+    "MAY-006": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.7,
+    0.3,
+    1.1
+  ],
+  "duong_may": "CANH-020_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-020.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 20,
+  "giay_render": {
+    "preview.png": 47.7,
+    "goc-02.png": 36.7,
+    "goc-03.png": 17.6,
+    "sang-1-ngay.png": 15.2,
+    "sang-2-hoang-hon.png": 19.2,
+    "sang-3-dem.png": 19.7
+  },
+  "ram_dinh_mib": 1300.1,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-020",
+  "ghi_chu": "14 cổng dùng chung một mẫu, chỉ khác giờ trên bảng: mỗi cổng lùi một giờ. Đồ rơi quanh cổng lặp y hệt là chủ ý. Phía bắc là chỗ thế giới giả lập hở: khoi_vo, nen_ao, mang_nhieu_troi tắt được",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
