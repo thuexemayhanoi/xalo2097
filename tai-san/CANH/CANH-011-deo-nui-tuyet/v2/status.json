@@ -1,8 +1,8 @@
 {
   "ma": "CANH-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 80,
   "tam_giac_luoi_rieng": 885862,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1272734,
   "kich_thuoc_v2_m": [
@@ -71,6 +71,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-011",
   "ghi_chu": "Nền V1 dựng bù theo Excel: đường cua, vực, trạm gác trên đỉnh. Lò sưởi và dấu chân thuộc phim 13; phim 15 thì ẩn dau_chan_ba_ngon và MAY-004",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Kè đá ke_da_ta_luy hở chân, có đoạn treo trên rãnh: (64, -13,2, 50,9) hở 3,0 m; (61,6, -13,3) hở 2,6 m; dãy Y -44,9 từ X -56 đến -11 hở 1,5 đến 1,8 m; dãy Y 43,1 từ X -44 đến -27 hở khoảng 1,7 m. Thấy ở goc-03 bên trái. khu_011.py dòng 48 đến 53: đặt Z từng hòn theo cao_deo tại đúng vị trí, chêm thêm hàng dưới",
+    "Tấm pin DAOCU-058 lơ lửng 0,25 m tại (14,6, 114, 88,5), thấy ở goc-04. khu_011.py dòng 78: đổi ZT + .25 thành ZT + .02",
+    "Biển báo DAOCU-115 tại (-85,5, -37,6, 36,9) có một chân hẫng 1 đến 2,8 m; biển tại (89, -6, 51,7) treo sát mép vực. Dời vào phía đường 1 đến 1,5 m",
+    "Đá gần trạm gác còn nhiều mặt phẳng, vân đá kéo sọc ở vách dốc; không quay cận. Dấu hiệu năm 2097 ít, chỉ có ra đa, tấm pin và biển sáng"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: đèo cua tay áo phủ tuyết, xe tải đèn vàng, dấu chân ba ngón, trạm gác có ra đa trên đỉnh; ba lớp rõ, nóng lạnh rõ",
+    "Ba mức sáng: 149, 114, 75; 66 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 255,6 m: không xuyên vật, gần nhất 16,3 m",
+    "RAM đỉnh 1726 MiB theo status.json, tự đo 1456 MiB; mở được, 20,9 MB",
+    "Dò kè đá theo ô 2 m: 65 trong 210 cột có hòn dưới cùng hở trên 1 m so với mặt dưới nó, chỗ nhiều nhất 3,0 m; ảnh thử thấy một đầu kè nhô ra khỏi sườn",
+    "Không thấy logo thật, địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

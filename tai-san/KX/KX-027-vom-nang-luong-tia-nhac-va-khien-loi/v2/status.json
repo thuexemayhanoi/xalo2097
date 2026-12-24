@@ -1,0 +1,44 @@
+{
+  "ma": "KX-027",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 35792,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b, 3 là c"
+  },
+  "bo_nho_dem": {
+    "b": "1.39 MB",
+    "c": "1.21 MB"
+  },
+  "goc_dat": "KX-027_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-027.blend",
+    "bien-the-c.png",
+    "clip-c.mp4"
+  ],
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 27,
+  "giay_moi_khung": 5.78,
+  "tong_giay_render": 1057,
+  "ram_dinh_mib": 1261.9,
+  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
+  "ghi_chu": "Ba kiểu nằm ở ba sân cách nhau 400 m trong cùng tệp; bien_the 1 vòm, 2 tia nhấc, 3 khiên. Màng xanh là phe Bạch Giáp, khiên vàng cam là Trâu Sắt"
+}

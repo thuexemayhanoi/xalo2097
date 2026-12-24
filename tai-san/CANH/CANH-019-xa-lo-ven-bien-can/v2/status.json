@@ -1,0 +1,102 @@
+{
+  "ma": "CANH-019",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
+  "tam_giac_luoi_rieng": 2122391,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 2605539,
+  "kich_thuoc_v2_m": [
+    3400.0,
+    3400.0,
+    230.0
+  ],
+  "object_v1_giu_ten": 113,
+  "object_v1_chua_thay_luoi": [
+    "CANH-019_san_xam_trung_bay"
+  ],
+  "object_them": 4120,
+  "dao_cu_kho": {
+    "DAOCU-067": 1,
+    "DAOCU-052": 6,
+    "DAOCU-113": 1,
+    "DAOCU-111": 1,
+    "DAOCU-121": 1,
+    "DAOCU-106": 1,
+    "DAOCU-104": 1,
+    "DAOCU-099": 1,
+    "DAOCU-062": 1,
+    "DAOCU-051": 2,
+    "MAY-006": 1,
+    "DAOCU-093": 2,
+    "DAOCU-094": 3,
+    "DAOCU-084": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.35,
+    0.1,
+    1.0
+  ],
+  "duong_may": "CANH-019_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-019.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 19,
+  "giay_render": {
+    "preview.png": 39.2,
+    "goc-02.png": 18.1,
+    "goc-03.png": 33.5,
+    "goc-04.png": 21.6,
+    "goc-05.png": 25.7,
+    "sang-1-ngay.png": 14.3,
+    "sang-2-hoang-hon.png": 16.2,
+    "sang-3-dem.png": 16.6
+  },
+  "ram_dinh_mib": 2108.5,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-019",
+  "ghi_chu": "Nền V1 dựng bù theo Excel: đường chạy dọc đáy biển khô, xác tàu. Rãnh và bồn xăng rách thuộc phim 23; phim 55 (buổi sáng yên bình) thì ẩn ranh_quai_thu_cat, bon_xang_rach, vet_xang_loang",
+  "loi_con_lai": [
+    "Thư mục v2 thiếu CANH-019.py (tám mã kia đều có); bổ sung tệp gọi khuôn trước khi nộp",
+    "Hai núi mặt bàn ở nền giống hệt nhau và đứng cạnh nhau ngay góc chính. khu_019.py dòng 167, nui_ban_xa: đổi góc xoay và cỡ một núi, hoặc dời đi",
+    "Đạo cụ trên dốc hở góc: DAOCU-094_23 tại (69,4, 108,1) hở tới 0,30 m; DAOCU-051_14 tại (1,6, -84,6) hở tới 0,24 m; DAOCU-093_16 tại (14, -57) hở tới 0,19 m. Nghiêng theo mặt đất hoặc hạ xuống",
+    "Dấu hiệu năm 2097 gần như không có, trông như sa mạc thời nay; thêm một, hai món như trạm nạp, xác máy bay không người lái",
+    "Mức hoàng hôn gần như một màu cam, thiếu mảng lạnh; thêm xanh nhẹ ở vùng bóng"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: đường đắp cao chạy dọc đáy biển nứt nẻ, xác tàu lớn, hải đăng, trạm xăng, cầu cảng cạn; nhận ra ngay, ba lớp rõ",
+    "Chữ \"SỐ 1\", \"THÚ CÁT…\", \"TẮT MÁY · …\" đúng dấu ở ảnh; các dòng còn lại đúng trong mã nhưng nhỏ ở ảnh giao",
+    "Ba mức sáng: 150, 94, 37; 44 driver, 0 hỏng; đêm có đèn xe, đèn đường và tia hải đăng",
+    "Đường máy 120 khung, dài 283,5 m, xoay nhiều nhất 1,25 độ mỗi khung: không xuyên vật, gần nhất 12,0 m",
+    "RAM đỉnh 2108,5 MiB theo status.json, tự đo ảnh thử nhỏ 1843 MiB; mở được, 27,9 MB",
+    "Đạo cụ không lồng nhau. Không thấy logo thật; không có tên địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
+}

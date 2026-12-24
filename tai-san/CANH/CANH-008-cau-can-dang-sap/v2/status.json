@@ -1,8 +1,8 @@
 {
   "ma": "CANH-008",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 80,
   "tam_giac_luoi_rieng": 910518,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 3088878,
   "kich_thuoc_v2_m": [
@@ -76,6 +76,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-008",
   "ghi_chu": "Nền V1 dựng bù theo Excel: cầu 300 m, mười nhịp, mỗi nhịp bốn mảnh rời để mô phỏng sập tiếp. Trên cầu có 128 người. MAY-003, 021, 022, 023 lấy từ kho",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Hai xe MAY-021 lồng vào nhau tại (-37,75, -2,34, 18,8) và (-37,5, -3,4, 18,8), phần chồng 4,35 x 1,70 x 1,57 m, đã xem bằng ảnh thử. khu_008.py dòng 97: dời xe thêm (-37,5, -3,4, 118) ra xa ít nhất 3 m, hoặc bỏ",
+    "Ba người lơ lửng: nguoi_chay_1_017 tại (37,2, 5,2, 14,3) hở 1,12 m; nguoi_chay_8_026 tại (-14,7, -4,8, 15,8) hở 0,96 m; nguoi_chay_8_024 tại (44,5, -2,3, 14,2) hở 0,24 m. Dò tia xuống mặt cầu rồi đặt lại Z trong khu_008.py",
+    "Người là hình nộm đơn giản, goc-02 thấy hai người áo cam giống hệt cạnh nhau; không quay gần, đổi màu một người",
+    "Góc chính: tiền cảnh là khoảng đất xám trống lớn, robot nhỏ và tối; nên hạ máy và thêm đèn viền cho robot"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: cầu cạn gãy nhịp giữa, robot đỡ nhịp cầu, xe buýt chênh vênh ở mép, người chạy, nền phố có đèn; ba lớp rõ",
+    "Chữ đọc đúng: LỐI XUỐNG 3, BÃI ĐỖ · CHỢ (dấu ngã nhòe khi xem nhỏ), TRUNG TÂM SỐ 9, TRỤ 6",
+    "Ba mức sáng: 136, 84, 47; 47 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 106,5 m: không xuyên vật, gần nhất 1,89 m (chưa dò với khối phố xa khoi_pho)",
+    "RAM đỉnh 1930 MiB theo status.json, tự đo 1669 MiB; mở được, 15,4 MB",
+    "Không thấy logo thật, địa danh thật; không máu me",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

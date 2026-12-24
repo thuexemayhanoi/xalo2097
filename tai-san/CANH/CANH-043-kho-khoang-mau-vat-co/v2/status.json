@@ -1,8 +1,8 @@
 {
   "ma": "CANH-043",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 20206792,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 20334591,
   "kich_thuoc_v2_m": [
@@ -62,6 +62,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-043",
   "ghi_chu": "104 khoang V1 nằm giữa lối đi hoặc chồng lên tám khoang gần được ẩn, giữ nguyên trong file. Năm kiểu sinh vật và khoang tắt là collection riêng, đổi bằng instance_collection",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Hai thùng DAOCU-099 lồng nhau tại (-3,8, -10,6) và (-4,7, -9,9), phần chồng 0,36 x 0,44 x 0,81 m. khu_043.py: dời thùng thứ hai tới khoảng (-5,3, -9,3)",
+    "Mẫu vật trong khoang gần (goc-02) là bóng đen đơn giản, đùi bị cắt phẳng, không có bàn chân; chỉ quay trung cảnh hoặc thêm sương trên kính",
+    "Dây đèn sát máy 0,5 m ở khung 76; nâng dây hoặc hạ máy 0,5 m",
+    "Ngày và hoàng hôn gần như giống nhau; nếu phim cần đổi giờ thì đổi màu đèn khoang"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: hang lạnh khổng lồ, hàng nghìn khoang mẫu vật sáng, khoang 0000 đỏ ở cuối trục, xe cam và lỗ khoan vàng; chủ thể rõ, nóng lạnh mạnh",
+    "Chữ \"MẪU 0417\", \"66 TRIỆU NĂM\", \"KHOANG 0000\" đúng dấu ở ảnh render",
+    "Ba mức sáng gần nhau: 112, 102, 100, hợp lý vì là hang kín; khác chủ yếu ở độ ngả xanh; 68 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 86,5 m: không xuyên vật, gần nhất 0,5 m (dây đèn khung 76)",
+    "RAM đỉnh 1592 MiB theo status.json, không tự đo; mở được, 11,0 MB, 20,2 triệu tam giác",
+    "Dò hộp bao 895 khoang và 9 đạo cụ: khoang cùng cao độ 0,31 m, không khoang nào lồng nhau; đạo cụ chạm sàn trong 6 cm",
+    "104 khoang V1 bị ẩn để mở lối đi, vẫn giữ trong file. Không thấy logo thật, địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

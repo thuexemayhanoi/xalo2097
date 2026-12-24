@@ -1,8 +1,8 @@
 {
   "ma": "CANH-039",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac_luoi_rieng": 380047,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 823079,
   "kich_thuoc_v2_m": [
@@ -60,6 +60,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-039",
   "ghi_chu": "Hướng nắng cố định cho cả ba mức; mức đêm là lúc Mặt Trời bị che. V1 đặt địa cầu mô hình bán kính 24 m, V2 giữ tên và gốc object nhưng dựng chỏm cầu lớn để thấy đường chân trời cong như từ quỹ đạo thấp. Trái Đất và Mặt Trời chỉ hiện với máy quay",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Mức ngày sàn bị sáng quá, chữ \"BẾN 9\" gần như mất ở góc chính; giảm nắng hoặc đổi bu_sang mức 1 từ 0,05 về khoảng -0,3",
+    "Cuối đường máy (ba ô cuối của duong-may.jpg) tay máy quét ngang và che tháp; lệch điểm cuối ra ngoài 1 đến 2 m",
+    "Máy ảnh goc-02 chỉ cách cáp cang_kep_lan_can 0,49 m, tay máy sáng che góc trái khung",
+    "Khối nhà trực ở goc-02 còn trơn, ít chi tiết; không quay cận"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: sân ga quỹ đạo tám cạnh, tháp mô-đun ghép từ xe, tay máy, giàn pin, phi hành gia, trạm cũ và đường cong hành tinh; ba lớp rất rõ",
+    "Chữ sàn \"BẾN 9\", \"THÀNH PHỐ SỐ 9\" đúng dấu, đọc rõ ở goc-04 và mức đêm",
+    "Ba mức sáng: 44, 39, 26; mức đêm là lúc nắng bị che, đèn sân ga nổi rõ; 22 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 49,6 m, xoay nhiều nhất 1,24 độ mỗi khung: không xuyên vật, gần nhất 3,94 m",
+    "RAM đỉnh 1525 MiB theo status.json, không tự đo; mở được, 12,0 MB",
+    "Đồ phi hành và mũ lồng nhau là chủ ý (mũ đội trên đồ). Không thấy logo thật, địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

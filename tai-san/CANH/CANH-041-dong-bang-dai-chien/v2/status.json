@@ -1,8 +1,8 @@
 {
   "ma": "CANH-041",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac_luoi_rieng": 30853112,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 65603782,
   "kich_thuoc_v2_m": [
@@ -97,6 +97,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-041",
   "ghi_chu": "Tổng số ngọn đèn đếm được trong lưới: 1.209.978. Mỗi ô là một khối quân 14 x 9 cỗ máy dùng chung lưới; MAY-008, 046, 051, 083 và các máy khác lấy từ kho. Đồi V1 nhập vào mặt đất V2",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Tay phải Trâu Sắt (MAY-008) xuyên tay MAY-081, thấy ở goc-02, quanh (11,7, 144, 21). khu_041.py dòng 97: đổi X của MAY-081 từ 58 thành khoảng 66",
+    "Máy xúc MAY-047 tại (25, 143) nằm lọt trong chân MAY-081. khu_041.py dòng 97: dời ra trước, khoảng (30, 118), rồi dò lại khoảng cách",
+    "Hai món DAOCU-049 và DAOCU-060 chìm trong thùng DAOCU-099 ở trại, quanh (-77,6, 61,9): mặt thùng cao 0,79 m nhưng món đặt ở 0,44 m. khu_041.py dòng 115: đổi .44 thành .80 cho cả hai",
+    "Góc chính: các ô quân đều và vuông, nhìn lướt giống ruộng hoặc mái nhà hơn là robot; hạ máy hoặc cho một khối quân đứng sát tiền cảnh",
+    "Biển \"ĐOÀN CHIM ÉN\" ở trại quá tối, khó đọc; thêm đèn hắt nhỏ"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: hai đạo quân bằng ô đèn vàng và đỏ, robot khổng lồ, trại nghỉ của đoàn xe, hàng robot địch, cột khói. Toàn cảnh hư cấu, không máu me, không người chết",
+    "Hai phe tách rõ bằng màu ở cả ba mức sáng: 77, 56, 50; 66 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 1073,7 m: không xuyên vật, gần nhất 6,0 m; khối quân cách đường máy ít nhất 451 m",
+    "RAM đỉnh 4121 MiB theo status.json, tự đo ảnh thử nhỏ 3781 MiB; dưới 5 GB nhưng cao nhất lô",
+    "Mở được, 44,4 MB, 30,9 triệu tam giác (65,6 triệu tính cả nhân bản)",
+    "Dò cắt mặt lưới: MAY-008 và MAY-081 cắt nhau 1090 cặp mặt, MAY-047 và MAY-081 cắt nhau 3328 cặp; ảnh thử thấy hai cánh tay robot xuyên nhau",
+    "Lốp ở trại đứng chạm đất, không lơ lửng. Không thấy logo thật, địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

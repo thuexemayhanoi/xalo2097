@@ -1,8 +1,8 @@
 {
   "ma": "CANH-038",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 869560,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1244673,
   "kich_thuoc_v2_m": [
@@ -67,6 +67,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-038",
   "ghi_chu": "Lỗ cửa hang và giếng trời cắt thẳng trong lưới mặt đất; Cỗ Máy Gốc đặt bằng bản liên kết MAY-074, bật tắt đèn ngay trên bản gốc",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Cột đèn DAOCU-149 đứng giữa lòng đường tại (21,6, -40), thấy ngay ở góc chính và chân lún 0,12 m. khu_038.py dòng 64: dời ra ngoài bó vỉa, X khoảng 19,0, đặt Z theo mặt đất tại đó",
+    "goc-04: bộ đồ phi hành DAOCU-144 đứng một mình không có mũ tại (hc.x + 4,4, hc.y - 7,6), nhìn như người mất đầu. khu_038.py dòng 64: thêm mũ DAOCU-145 như ở khu_039.py, hoặc treo lên giá",
+    "Hai thùng DAOCU-099 lồng nhau tại (42,6, -9,8) và (43,4, -8,8), phần chồng 0,46 x 0,20 x 0,81 m, và hở đất 0,10 m. khu_038.py dòng 64: dời thùng thứ hai tới (44,0, -8,1), hạ Z của cả hai 0,10 m",
+    "MAY-074 hở 0,16 đến 0,28 m so với bệ tại (44,4, 82,0); trong hang khá tối, mức đêm phải bù sáng 1,0"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview và bốn góc: mặt trăng nhiều hố, đường lát có đèn, xe tự hành, cửa hang dung nham sáng vàng, Cỗ Máy Gốc dưới giếng trời, Trái Đất trên trời; ba lớp rõ",
+    "Biển \"KM 900\" đọc rõ; dòng \"HẾT ĐƯỜNG · HANG GỐC\" đúng dấu trong mã nhưng quá nhỏ ở góc chính, chỉ đọc được khi máy tới gần",
+    "Ba mức sáng: 63, 45, 28; 52 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 106,2 m: không xuyên vật, gần nhất 1,73 m (cột đèn khung 57)",
+    "RAM đỉnh 1698 MiB theo status.json, tự đo 1408 MiB; mở được, 20,4 MB",
+    "Dò mặt đường tại Y -40: lòng đường từ X 20,4 đến 27,2; cột DAOCU-149 đứng ở X 21,6, tức trong lòng đường",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

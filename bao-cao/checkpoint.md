@@ -571,3 +571,4 @@
 - V2 lô 154 (2026-12-24): Đạt CANH-030, CANH-031, CANH-032, CANH-033, CANH-035, CANH-037, CANH-040, CANH-042; Lỗi không; Chờ QA không. Đạt ≥70: 651 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 47 · Tổng: 698. Kế tiếp: ?.
 - **CANH-033 (đê, nước dâng):** dừng mức nước ở +6,0 m (khung 19), cao hơn thì nước đứng thành vách. Kéo đường máy quay ra khoảng 400 khung để không quá nhanh.
 - **Xe đỗ trong bối cảnh dựng trước 22 giờ ngày 24/12:** bánh vẫn quay tại chỗ. Gỡ hoạt cảnh của xe trước khi quay cận.
+- V2 lô 155 (2026-12-24): Đạt CANH-007, CANH-008, CANH-011, CANH-028, CANH-038, CANH-039, CANH-041, CANH-043, CANH-019; Lỗi không; Chờ QA không. Đạt ≥70: 660 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 38 · Tổng: 698. Kế tiếp: ?.

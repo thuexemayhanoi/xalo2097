@@ -1,13 +1,13 @@
 {
   "ma": "CANH-011",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": null,
-  "qa": "Dựng lại nền V1, chờ người kiểm độc lập.",
-  "nguon": "Tự dựng bằng mã trong cong-cu/khuon/boi_canh_bo_sung.py. Đèo núi tuyết: đường cua tay áo bám sườn, vực một bên, trạm gác nhỏ có chảo ra đa trên đỉnh.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Đạt 4 điều kiện: đường cua tay áo liền mạch bám sườn, có vực, trạm gác và chảo ra đa; 420 x 300 x 104,2 m, đáy z 0,0; file mở được, có preview và status.json; có nguồn, giấy phép, không logo, không địa danh thật",
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
   "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Bản khối V1, chưa có vật liệu và đồ kể chuyện"
+    "Bản thô V1"
   ],
   "cap_nhat": "2026-12-24",
   "seed": 20970911,

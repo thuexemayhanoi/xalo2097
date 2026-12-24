@@ -1,8 +1,8 @@
 {
   "ma": "CANH-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_luoi_rieng": 1157556,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1385482,
   "kich_thuoc_v2_m": [
@@ -62,6 +62,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-028",
   "ghi_chu": "Nền V1 dựng bù theo Excel: biển êm phía nam, biển động phía bắc, sương, chân trời. Rồng Rỉ (MAY-063) ẩn được khi quay phim 37; vệt nước sủi đánh dấu chỗ quái vật trồi lên",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Biển \"LUỒNG 09\" trên phao bị thanh khung che một phần, dấu huyền nhòe khi xem nhỏ; đưa tấm biển ra ngoài khung khoảng 0,2 m (khu_028.py)",
+    "goc-04: bọt sóng thành các chấm sáng đều theo hàng, nhìn như hoa văn lặp; thêm nhiễu cỡ và khoảng cách bọt",
+    "goc-04: hai vệt nước tỏa từ mũi tàu quá thẳng và đều, giống tia sáng; bẻ cong và làm loãng dần",
+    "Góc chính: phao và tàu khá nhỏ trong khung; dấu hiệu năm 2097 còn ít"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview, bốn góc và ảnh thử: biển êm có phao tiêu, tàu hàng, giàn khoan, chim, đồ trôi; phía xa sóng lớn. Nhận ra ngay là biển, ba lớp rõ",
+    "Ba mức sáng: 154, 127, 74; 85 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 204,8 m: không xuyên vật, gần nhất 4,5 m (nóc container trôi)",
+    "RAM đỉnh 1517 MiB theo status.json, tự đo ảnh thử nhỏ 1262 MiB; mở được, 25,1 MB",
+    "Phao, tàu, container nằm đúng mực nước trong ảnh; phép dò tia khe hở không dùng được với mặt biển nên chưa có số đo",
+    "Không thấy logo thật, địa danh thật",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }

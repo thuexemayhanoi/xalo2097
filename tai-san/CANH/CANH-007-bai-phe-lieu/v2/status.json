@@ -1,8 +1,8 @@
 {
   "ma": "CANH-007",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 3111576,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 3941269,
   "kich_thuoc_v2_m": [
@@ -72,6 +72,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-007",
   "ghi_chu": "Nền V1 dựng bù theo Excel: núi xe ép, lò nung, đường ray cẩu. Mảnh tàu lạ và vòng sắt bò thuộc phim 7; muốn bãi trước khi tàu rơi (phim 26) thì ẩn các object manh_tau_roi, khe_sang_tau_la, sat_vun và khoi_ho",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Đường máy xuyên chân cầu trục, khung 99 đến 103 tại (-16,57, -12,2, 4,16). Sửa điểm cuối đường máy trong cong-cu/v2/canh/khu_007.py: đưa X từ khoảng -17 về -14,5 trở lên, hoặc -19 trở xuống, ở đoạn Y -17 đến -9",
+    "Biển cổng đọc thành \"BÃI PHẾ LIÊU SỐ 9\": dấu nặng của chữ LIỆU dính vào dấu mũ chữ KHÔNG ở dòng dưới. khu_007.py, dòng chữ chính tại (0, -70,056, 7,62): nâng thêm 0,15 m, hoặc hạ và thu nhỏ dòng hai (z 7,02, cỡ 0,40)",
+    "Năm chồng lốp DAOCU-027, DAOCU-028 lơ lửng và móc vào nhau như mắt xích tại (33, -52), (34,2, -52,3), (33,4, -51), (-46, -60), (-45, -59,2). Lốp trong kho dựng đứng sẵn; khu_007.py khoảng dòng 88 phải thêm xoay X 90 độ và tính lại độ cao. Các góc đã giao không thấy vì container che",
+    "Ban đêm biển cổng tối, khó đọc; tăng đèn hắt biển"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "preview, goc-02, goc-03, goc-04: cổng cân, núi xe ép, lò rót kim loại, cầu trục nam châm, mảnh vỏ trắng khe xanh lơ, nền phố neon; đủ ba lớp, nóng lạnh rõ, có dấu hiệu năm 2097",
+    "Ba mức sáng khác rõ: độ sáng trung bình 126, 83, 46 trên 255; 54 driver, 0 hỏng",
+    "Đường máy 120 khung, dài 89,6 m: camera xuyên chân cầu trục chan_cau_truc ở khung 99 đến 103, quanh (-16,57, -12,2, 4,16). Ảnh thử khung 100 và 101 thấy chân cầu trục chắn đột ngột khoảng 14% bên trái",
+    "RAM đỉnh 1820 MiB theo status.json, tự đo ảnh thử nhỏ 1555 MiB; dưới 5 GB",
+    "Mở được bằng Blender 4.3.2, đơn vị mét, 3,1 triệu tam giác, 13,8 MB; không thiếu ảnh hay thư viện",
+    "Không thấy logo thật, địa danh thật; không giống phim có sẵn",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
+    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "155",
+  "cap_nhat": "2026-12-24"
 }
