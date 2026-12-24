@@ -1,9 +1,9 @@
 {
   "ma": "MAY-073",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 72842,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 73770,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.126,
@@ -56,49 +56,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 73,
   "giay_render": {
-    "preview.png": 30.01,
-    "goc-02.png": 19.03,
-    "goc-03.png": 16.63,
-    "goc-04.png": 20.3,
-    "can-canh.png": 58.09,
-    "turn.mp4": 292.5
+    "preview.png": 29.24,
+    "goc-02.png": 29.38,
+    "goc-03.png": 19.19,
+    "goc-04.png": 20.27,
+    "can-canh.png": 46.08,
+    "turn.mp4": 333.5
   },
-  "ram_dinh_mib": 979.1,
+  "ram_dinh_mib": 981.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-073",
-  "ghi_chu": "Bốn bánh lưới đan quay và bẻ lái cả trước lẫn sau, xi nhan nháy 1,5 lần mỗi giây, chảo ăng ten, máy quay và cần lái chữ T cử động.",
-  "loi_con_lai": [
-    "LỖI CHÍNH: tấm cờ cam lơ lửng giữa không khí bên phải xe (x âm), không có cột hay dây. Vị trí (-0,77; -0,18 đến 0,08; z 1,16 đến 1,32), trong lưới MAY-073_khung_uon_luoi_v2, vật liệu tam_cam, cách vật gần nhất 12,5 cm. Thấy ngay ở goc-04.png (375-417, 138-164), goc-02.png (296-325, 109-135), goc-03.png (464-486, 123-140) và gần như suốt clip. Sửa: gắn cờ vào thanh khung hoặc thêm cột cờ, không thì xóa.",
-    "LỖI CHÍNH: chảo ăng ten bay trên đầu cột, hở 3,5 cm. Đỉnh cột MAY-073_cot_ang_ten z 1,53, khớp chảo ở (0,56; -1,02; 1,60). Thấy ở goc-04.png (206, 98-107), preview.png (674, 115-123). Sửa: kéo cột lên z khoảng 1,58 hoặc thêm cổ khớp nối cột với quả cầu sau chảo.",
-    "Bánh ăn vào khung gầm. Đi thẳng đã chạm 1 cm (mặt trong bánh x ±0,71, ống khung tới ±0,724). Lái hết cỡ ăn sâu khoảng 11 cm ở khung 16 và 46, cắt cả tấm đáy và ống giảm xóc. Khuất dưới chắn bùn, clip ít lộ. Sửa: thu ống khung quanh bánh về ±0,64 và hạ góc lái còn 12 độ, hoặc thu về ±0,56 nếu giữ 24 độ.",
-    "Chữ MT 07 ở biển hông dồn sát mép dưới: chữ bắt đầu ở z 0,479, biển ở z 0,480. Chữ gần cùng màu nền nên khó đọc trong clip (goc-04.png 380-440, 298-316). Nâng chữ lên khoảng 3,5 cm và sơn tối hơn.",
-    "Khóa dây an toàn lơ lửng khoảng 5 cm trên mặt ghế, ở (±0,38; 0,10; 0,87). Nhỏ, thấy như hai đốm sáng.",
-    "Xẻng, cào và cuộn ống sau xe hở 2 đến 4 cm với giá đỡ. Khó thấy.",
-    "Dây trên thanh nóc (goc-04.png 345-505, 105-115) hai đầu cụt, chĩa ra ngoài khung.",
-    "Bốn xi nhan và đèn bảng điều khiển dùng chung một vật liệu nên nháy cùng lúc. Muốn báo rẽ một bên phải tách vật liệu trái, phải.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 14,
-    "ky_thuat": 9,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem 5 ảnh cỡ gốc, ảnh V1 và 26 khung clip (180 khung riêng, 7,5 giây), phóng to chảo, cờ, bánh, biển số.",
-    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra xe Mặt Trăng, tách khỏi nền. Hợp với Trâu Sắt.",
-    "Mở .blend: 72.842 tam giác, 2,12 × 2,69 × 1,91 m, đáy z -0,002. Kiểm kỹ thuật PASS, đủ object V1, không lệch, không thiếu vật liệu.",
-    "Đủ yêu cầu: bánh lưới đan, đèn pha, xi nhan nháy 1,5 lần mỗi giây.",
-    "Bánh quay đúng tâm, đúng chiều tiến. Bánh trước lái ±24 độ, bánh sau ±14,4 độ ngược chiều, có giới hạn. Chảo ±40, máy quay ±60, cần lái ±16 độ, đều có giới hạn.",
-    "Tách 994 khối rời rồi đo khe hở từng khối: cờ cam hở 12,5 cm với mọi thứ, chảo hở 3,5 cm với cột. Kiểm 8 khung: chảo không chạm vật nào.",
-    "Vân bẩn trên bánh đi theo bánh khi quay (vật liệu dùng tọa độ của chính lưới).",
-    "Không logo, không địa danh thật. Có nguồn và giấy phép.",
-    "Chưa kiểm: xe chạy trên đất Mặt Trăng, người ngồi vào ghế, xuất GLB. Không dựng ảnh thử vì ảnh giao đã đủ rõ."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "58",
-  "cap_nhat": "2026-12-24"
+  "ghi_chu": "Bốn bánh lưới đan quay và bẻ lái cả trước lẫn sau, xi nhan nháy chậm đều, chảo ăng ten, máy quay và cần lái chữ T cử động."
 }

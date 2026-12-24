@@ -1,9 +1,9 @@
 {
   "ma": "MAY-081",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 118448,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 138166,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     21.694,
@@ -12,7 +12,7 @@
   ],
   "kich_thuoc_v2_m": [
     21.265,
-    11.211,
+    11.574,
     30.138
   ],
   "object_v1_giu_ten": 80,
@@ -63,17 +63,44 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 81,
   "giay_render": {
-    "preview.png": 19.08,
-    "goc-02.png": 12.93,
-    "goc-03.png": 13.94,
-    "goc-04.png": 16.07,
-    "can-canh.png": 35.35,
-    "turn.mp4": 255.4
+    "preview.png": 19.27,
+    "goc-02.png": 13.63,
+    "goc-03.png": 13.7,
+    "goc-04.png": 15.55,
+    "can-canh.png": 40.33,
+    "turn.mp4": 293.3
   },
-  "ram_dinh_mib": 1184.3,
+  "ram_dinh_mib": 1251.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-081",
-  "ghi_chu": "Ba cỡ 18 m, 30 m, 45 m dùng chung lưới: collection co_18m và co_45m bật bằng một nút (goc-04 chụp cả ba); muốn cỡ khác vẫn cử động thì phóng asset_root. Thu mình, ưỡn ngực gầm, dậm chân phải; chân trái đứng yên. Một xe con đứng cạnh để thấy cỡ. Khớp: hông, eo, cổ, hàm, 2 vai, 2 khuỷu, 2 cổ tay, 2 cụm ngón, 2 ngón cái, 2 háng, 2 gối, 2 cổ chân.",
+  "ghi_chu": "Ba cỡ 18 m, 30 m, 45 m dùng chung lưới: collection co_18m và co_45m đặt sẵn hai bên bản 30 m, muốn dùng thì mở cả biểu tượng mắt lẫn máy ảnh của collection (goc-04 chụp cả ba); hai bản này đứng yên, muốn cỡ khác vẫn cử động thì phóng asset_root. Thu mình, ưỡn ngực gầm, dậm chân trái (phía +X); chân phải đứng yên. Khoá trong file đã giãn 3 lần (214 khung) cho đúng sức nặng. Một xe con đứng cạnh để thấy cỡ. Khớp: hông, eo, cổ, hàm, 2 vai, 2 khuỷu, 2 cổ tay, 2 cụm ngón, 2 ngón cái, 2 háng, 2 gối, 2 cổ chân.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Sơn lốm đốm mới hết một phần. Tấm cam, đỏ, kem, xanh đã sạch, nhưng vật liệu sat_gi vẫn phủ đốm trắng xám đều như đá mài. can-canh.png: bắp tay (150-225, 335-480), vai (120-310, 190-330), cổ áo (325-390, 140-210), mảnh tam giác trên lõi (455-490, 245-295). Vai còn mảng vuông kiểu ô ảnh",
+    "Các mảnh nhỏ hở còn nguyên như lô 59: lốp ngực trái (-4,70; -3,47; 19,73) 16 cm, dây đầu (2,20; -1,22; 28,00) 17 cm, nẹp kính (-1,94; -1,94; 27,57) 14 cm, tấm tai (-2,55; -1,20; 27,30) 12 cm, Mesh_1 (-4,47; -2,71; 4,59) 10 cm, Mesh_3 (7,41; -2,64; 20,89) 10 cm, đùi (-1,82; 1,62; 12,86) 7 cm",
+    "Lõi ngực tâm vẫn cháy trắng, hơi giống giấy bóng nhăn",
+    "Mắt trái là hình nứt tỏa tia, nhìn giống ngôi sao dán (can-canh.png 415-460, 50-85)",
+    "Phần lớn xác xe ở tay chân vẫn có kính đen phẳng",
+    "Ba cỡ vẫn là cùng một thân phóng to, xe con mẫu cũng to theo khi phóng asset_root",
+    "Trong clip nhỏ miệng gầm chưa há rõ"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Kiểm lại sau lần sửa thứ nhất. Đã xem 5 ảnh cỡ gốc, 34 khung của turn.mp4 (480x270, 216 khung, 9 giây), thử 160 px và đen trắng, so với kết quả lô 59",
+    "File mở được, thân 136.708 tam giác, cao 30,14 m, đáy z = 0, đủ tên object V1",
+    "Đo 72 mốc trên 214 khung: chân trụ lệch 0,2 mm, không lún sàn, không hở khớp, không xuyên, khung cuối trùng khung đầu",
+    "Lỗi cũ đã hết: lưng, vai sau, gót hết hộp trơn; mảng sáng mặt nằm trong ô kính; tốc độ tay còn 13,6 m/s; ba cỡ 18, 30, 45 m đặt tách nhau, mỗi cỡ đủ 81 vật; ghi chú chân đúng",
+    "Lỗi cũ gần hết: lõi ngực có khe nứt, sáng lệch tâm; hàm hạ 1,11 m, clip quay mặt ra trước lúc gầm",
+    "Có nguồn, giấy phép, script"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "61",
+  "cap_nhat": "2026-12-24"
 }

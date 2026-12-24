@@ -1,0 +1,97 @@
+{
+  "ma": "MAY-074",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 118978,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    5.543,
+    5.801,
+    6.187
+  ],
+  "kich_thuoc_v2_m": [
+    5.221,
+    5.369,
+    5.904
+  ],
+  "object_v1_giu_ten": 65,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 15,
+  "khop": [
+    "MAY-074_khop_phien_1",
+    "MAY-074_khop_dia_1",
+    "MAY-074_khop_phien_2",
+    "MAY-074_khop_dia_2",
+    "MAY-074_khop_phien_3",
+    "MAY-074_khop_dia_3",
+    "MAY-074_khop_phien_4",
+    "MAY-074_khop_dia_4",
+    "MAY-074_khop_phien_5",
+    "MAY-074_khop_dia_5",
+    "MAY-074_khop_truc",
+    "MAY-074_khop_cau",
+    "MAY-074_khop_vanh_1",
+    "MAY-074_khop_vanh_2",
+    "MAY-074_khop_vanh_3"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-074.blend"
+  ],
+  "vat_lieu": [
+    "MAY-074_gom_dong_den",
+    "MAY-074_gom_dong_nhat",
+    "MAY-074_long_ranh"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 74,
+  "giay_render": {
+    "preview.png": 28.88,
+    "goc-02.png": 19.93,
+    "goc-03.png": 19.58,
+    "goc-04.png": 19.04,
+    "can-canh.png": 84.43,
+    "turn.mp4": 293.3
+  },
+  "ram_dinh_mib": 936.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-074",
+  "ghi_chu": "Không bu lông, không mối hàn: phiến, cuống nối và bệ chảy liền nhau. Đèn: 42 trên 2106 ô còn sáng (2.0%). Năm phiến hé ra, năm đĩa xoay theo bậc, trục xoắn quay và nâng, quả cầu gương cùng ba vành nổi lên. Một phiến sứt góc, mảnh vỡ nằm dưới đất.",
+  "loi_con_lai": [
+    "Vật liệu đọc ra gỗ hoặc đá chạm hơn là máy lạ: sọc dọc mảnh như vân gỗ, màu nâu xám ấm, rõ nhất ở can-canh.png trên hai mặt phiến và viền phiến bên phải (x 380-430). Chưa ra tông đen sâu và ánh bạc của mùa 5. Bỏ sọc dọc, hạ sáng và kéo lạnh vật liệu gom_dong_den, gom_dong_nhat, thêm ánh bạc ở gờ",
+    "Đèn sáng quá nhỏ: mất hẳn ở 160 px, ở preview chỉ là chấm, không hắt sáng ra mặt bên cạnh",
+    "vanh_3 xoay 180 độ quanh Y nên cuối clip lệch đầu clip khoảng 69 độ (tới 1,48 m), lặp bị giật. Ở khung 1 và 60 vành này còn cắt nhẹ đỉnh trục (goc-03.png quanh 390,145). Xoay 360 độ, nâng tâm cầu vài cm",
+    "Máy hở sàn: đáy bệ cao 5,5 cm, phiến 1 cao 3,5 cm, chỉ mảnh vỡ chạm sàn. Hạ máy hoặc thêm chân bệ",
+    "Đỉnh trục cắt phẳng, trơn như trụ bê tông khi cầu nổi lên (clip khung 100-135)",
+    "Khóa trong .blend dài 60 khung, chạy nhanh gấp 3 clip; đĩa bật 72 độ trong 6 khung",
+    "Không có vật so cỡ cho máy cao 5,9 m"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã xem 5 ảnh cỡ gốc, bản V1, 23 khung của turn.mp4 (480x270, 180 khung, 7,5 giây), thử 160 px và đen trắng",
+    "Tự đếm đèn trong file: 42 ô sáng trên 2.106 ô đèn (mỗi dấu khắc tính 1 ô) = 1,99%, đúng 2%. Đếm thô theo mặt lưới hoặc theo diện tích là 1,78%. Đèn tắt có độ phát sáng 0",
+    "Không có bu lông, không có mối hàn. Hình học lạ, khác hẳn V1",
+    "File mở được, 118.978 tam giác, 5,22 x 5,37 x 5,90 m, 66 object V1 còn đủ tên",
+    "Đo 10 khung chuyển động: phiến hé 11 độ, đĩa bật 5 bậc, trục quay và nâng; không hở khớp, không xuyên mới, không lún sàn. Dấu khắc cách mặt phiến nhiều nhất 1,6 cm",
+    "Không mặt suy biến, không cạnh dùng chung trên 2 mặt. Có nguồn, giấy phép, script"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "61",
+  "cap_nhat": "2026-12-24"
+}

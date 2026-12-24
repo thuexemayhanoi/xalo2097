@@ -1,0 +1,101 @@
+[
+ {
+  "ma": "MAY-074",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 5 ảnh cỡ gốc, bản V1, 23 khung của turn.mp4 (480x270, 180 khung, 7,5 giây), thử 160 px và đen trắng",
+   "Tự đếm đèn trong file: 42 ô sáng trên 2.106 ô đèn (mỗi dấu khắc tính 1 ô) = 1,99%, đúng 2%. Đếm thô theo mặt lưới hoặc theo diện tích là 1,78%. Đèn tắt có độ phát sáng 0",
+   "Không có bu lông, không có mối hàn. Hình học lạ, khác hẳn V1",
+   "File mở được, 118.978 tam giác, 5,22 x 5,37 x 5,90 m, 66 object V1 còn đủ tên",
+   "Đo 10 khung chuyển động: phiến hé 11 độ, đĩa bật 5 bậc, trục quay và nâng; không hở khớp, không xuyên mới, không lún sàn. Dấu khắc cách mặt phiến nhiều nhất 1,6 cm",
+   "Không mặt suy biến, không cạnh dùng chung trên 2 mặt. Có nguồn, giấy phép, script"
+  ],
+  "loi_con_lai": [
+   "Vật liệu đọc ra gỗ hoặc đá chạm hơn là máy lạ: sọc dọc mảnh như vân gỗ, màu nâu xám ấm, rõ nhất ở can-canh.png trên hai mặt phiến và viền phiến bên phải (x 380-430). Chưa ra tông đen sâu và ánh bạc của mùa 5. Bỏ sọc dọc, hạ sáng và kéo lạnh vật liệu gom_dong_den, gom_dong_nhat, thêm ánh bạc ở gờ",
+   "Đèn sáng quá nhỏ: mất hẳn ở 160 px, ở preview chỉ là chấm, không hắt sáng ra mặt bên cạnh",
+   "vanh_3 xoay 180 độ quanh Y nên cuối clip lệch đầu clip khoảng 69 độ (tới 1,48 m), lặp bị giật. Ở khung 1 và 60 vành này còn cắt nhẹ đỉnh trục (goc-03.png quanh 390,145). Xoay 360 độ, nâng tâm cầu vài cm",
+   "Máy hở sàn: đáy bệ cao 5,5 cm, phiến 1 cao 3,5 cm, chỉ mảnh vỡ chạm sàn. Hạ máy hoặc thêm chân bệ",
+   "Đỉnh trục cắt phẳng, trơn như trụ bê tông khi cầu nổi lên (clip khung 100-135)",
+   "Khóa trong .blend dài 60 khung, chạy nhanh gấp 3 clip; đĩa bật 72 độ trong 6 khung",
+   "Không có vật so cỡ cho máy cao 5,9 m"
+  ],
+  "nhan_xet": "Đúng yêu cầu Excel: hình học lạ, không bu lông, tỉ lệ đèn sáng đúng 2%. Chuyển động sạch. Dùng được ở trung cảnh. Yếu nhất là chất liệu còn giống gỗ chạm và đèn quá nhỏ, nên sửa trước khi quay gần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-083",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 5 ảnh cỡ gốc, bản V1, 20 khung của turn.mp4 (480x270, 144 khung, 6 giây), thử 160 px và đen trắng, 1 ảnh thử nhỏ mũi khoan",
+   "File mở được. Biến thể 1: 78.164 tam giác, 17,62 x 92,62 x 15,14 m. Biến thể 2: 83.590 tam giác, 15,82 x 92,40 x 15,14 m. Cả hai đáy z = 0",
+   "Hai biến thể khác rõ: mũi bánh gầu, 3 bồn, tay xúc, số 12; thân hẹp hơn, mũi khoan, 5 bồn, băng tải, số 27",
+   "133 object V1 còn đủ tên, không lệch gốc, không thiếu vật liệu, không mặt suy biến",
+   "Đo 13 khung chuyển động, dò mảnh rời cả hai biến thể. Bánh gầu 10 gầu quay 216 độ nên lặp liền; tay xúc, đèn soi có giới hạn góc và về đúng chỗ cũ",
+   "Có nguồn, giấy phép. Không thấy tệp script MAY-083.py trong thư mục v2 (kiểm lại lần cuối lúc 05:13)"
+  ],
+  "loi_con_lai": [
+   "Thiếu tệp giao v2/MAY-083.py (MAY-074 và MAY-081 đều có). Phải bổ sung trước khi gộp",
+   "Bánh gầu mũi không có trục: moay-ơ dừng ở x ±1,05, chạc ở x ±1,65, hở 0,6 m mỗi bên quanh điểm (0; -41,2; 4,35), chỗ gần nhất vẫn cách 0,48 m. Bánh 7,6 m đang lơ lửng giữa chạc. Thêm trục xuyên x -1,7 đến 1,7",
+   "goc-04.png dưới mũi khoan có các mảng trắng cháy (175-245, 300-328): cánh xoắn vật liệu thep_bac phản sáng quá mạnh, nhìn như dính giấy. Đổi cánh sang khung_gam hoặc tăng độ nhám",
+   "Mũi khoan quay 300 độ trong khi có 3 cánh xoắn (chia 120 độ), cuối lệch đầu 60 độ nên lặp bị giật. Đổi thành 240 hoặc 360",
+   "Một thanh nhỏ của tay_xuc_tay ở khuỷu, tâm (-4,6; 21,0; 12,5) ở khung 1, lơ lửng cách tay 0,3 m, thấy được ở goc-02 và goc-03",
+   "Tay xúc khi xoay cắt lan can: bệ cắt hai thanh tay vịn quanh (-6; 13,5; 10,5) từ khung 9 đến 37, gầu cắt lan can quanh (-6,3; 27; 10) ở khung 5. Tư thế nghỉ gầu lún nhẹ vào chân đài chỉ huy và tấm sàn ở (-4,6; 28,3; 9,5)",
+   "Khe nhỏ không dính thân: con lăn xích hông hở 12 cm, mâm bánh hông hở 9 cm, đĩa sáng trong ống phụt hở 9-10 cm. Chỉ thấy khi quay sát",
+   "Máy mỏ cũ nhưng gần như chưa có gỉ và vệt chảy; vỏ là nhiều ô xám phẳng sạch, trong clip hơi giống vải rằn ri. Lỗ trên bánh gầu là đĩa đen phẳng",
+   "Clip: khung 48-96 cắt mũi hoặc đuôi tàu, từ khung 36 lộ mép phông cong như trần tối. Lùi máy, mở rộng phông",
+   "Dài 92,6 m so với 90 m (dư 2,9%). Không có người hay xe nhỏ để so cỡ"
+  ],
+  "nhan_xet": "Đạt sát ngưỡng. Đọc ra ngay tàu ghép từ máy mỏ, xám bụi, dây đèn vàng nhỏ, hai biến thể khác rõ, dàn hạm đội được. Trừ điểm vì thiếu tệp script, bánh gầu không có trục, vài chỗ cắt và lơ lửng, vỏ còn sạch so với máy cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-081",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Kiểm lại sau lần sửa thứ nhất. Đã xem 5 ảnh cỡ gốc, 34 khung của turn.mp4 (480x270, 216 khung, 9 giây), thử 160 px và đen trắng, so với kết quả lô 59",
+   "File mở được, thân 136.708 tam giác, cao 30,14 m, đáy z = 0, đủ tên object V1",
+   "Đo 72 mốc trên 214 khung: chân trụ lệch 0,2 mm, không lún sàn, không hở khớp, không xuyên, khung cuối trùng khung đầu",
+   "Lỗi cũ đã hết: lưng, vai sau, gót hết hộp trơn; mảng sáng mặt nằm trong ô kính; tốc độ tay còn 13,6 m/s; ba cỡ 18, 30, 45 m đặt tách nhau, mỗi cỡ đủ 81 vật; ghi chú chân đúng",
+   "Lỗi cũ gần hết: lõi ngực có khe nứt, sáng lệch tâm; hàm hạ 1,11 m, clip quay mặt ra trước lúc gầm",
+   "Có nguồn, giấy phép, script"
+  ],
+  "loi_con_lai": [
+   "Sơn lốm đốm mới hết một phần. Tấm cam, đỏ, kem, xanh đã sạch, nhưng vật liệu sat_gi vẫn phủ đốm trắng xám đều như đá mài. can-canh.png: bắp tay (150-225, 335-480), vai (120-310, 190-330), cổ áo (325-390, 140-210), mảnh tam giác trên lõi (455-490, 245-295). Vai còn mảng vuông kiểu ô ảnh",
+   "Các mảnh nhỏ hở còn nguyên như lô 59: lốp ngực trái (-4,70; -3,47; 19,73) 16 cm, dây đầu (2,20; -1,22; 28,00) 17 cm, nẹp kính (-1,94; -1,94; 27,57) 14 cm, tấm tai (-2,55; -1,20; 27,30) 12 cm, Mesh_1 (-4,47; -2,71; 4,59) 10 cm, Mesh_3 (7,41; -2,64; 20,89) 10 cm, đùi (-1,82; 1,62; 12,86) 7 cm",
+   "Lõi ngực tâm vẫn cháy trắng, hơi giống giấy bóng nhăn",
+   "Mắt trái là hình nứt tỏa tia, nhìn giống ngôi sao dán (can-canh.png 415-460, 50-85)",
+   "Phần lớn xác xe ở tay chân vẫn có kính đen phẳng",
+   "Ba cỡ vẫn là cùng một thân phóng to, xe con mẫu cũng to theo khi phóng asset_root",
+   "Trong clip nhỏ miệng gầm chưa há rõ"
+  ],
+  "nhan_xet": "Đã qua ngưỡng sau khi sửa. Các lỗi nặng của lô 59 đã hết, chuyển động sạch, không có lỗi mới đáng kể. Dùng được ở trung cảnh. Quay gần vai và bắp tay thì còn lộ đốm của sat_gi, cần sửa trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

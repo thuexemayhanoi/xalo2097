@@ -1,0 +1,99 @@
+{
+  "ma": "MAY-083",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 78164,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    16.908,
+    90.0,
+    12.186
+  ],
+  "kich_thuoc_v2_m": [
+    17.62,
+    92.621,
+    15.142
+  ],
+  "object_v1_giu_ten": 132,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 18,
+  "khop": [
+    "MAY-083_khop_banh_gau",
+    "MAY-083_khop_ra_da",
+    "MAY-083_khop_tay_xuc_xoay",
+    "MAY-083_khop_tay_xuc_can",
+    "MAY-083_khop_tay_xuc_tay",
+    "MAY-083_khop_tay_xuc_gau",
+    "MAY-083_khop_den_soi_trai",
+    "MAY-083_khop_den_soi_phai",
+    "MAY-083_khop_mui_khoan",
+    "MAY-083_khop_ra_da_bt2",
+    "MAY-083_khop_den_soi_trai_bt2",
+    "MAY-083_khop_den_soi_phai_bt2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-083.blend"
+  ],
+  "vat_lieu": [
+    "MAY-083_khung_gam",
+    "MAY-083_son_may_mo",
+    "MAY-083_vo_xam_bui",
+    "MAY-083_vo_xam_nhat",
+    "MAY-083_vo_xam_sam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 83,
+  "giay_render": {
+    "preview.png": 40.34,
+    "goc-02.png": 21.14,
+    "goc-03.png": 29.14,
+    "goc-04.png": 26.75,
+    "can-canh.png": 43.76,
+    "turn.mp4": 183.9
+  },
+  "ram_dinh_mib": 940.5,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-083",
+  "ghi_chu": "Hai biến thể trong một file: bien_the_mo_1 mũi bánh gầu, 3 bồn, tay máy xúc; bien_the_mo_2 thân hẹp hơn, mũi khoan, 5 bồn, hai băng tải (goc-04). Bật tắt bằng hide_render của từng nhóm. Khớp: bánh gầu, mũi khoan, ra đa, bệ xoay và ba đốt tay xúc, đèn soi mũi.",
+  "loi_con_lai": [
+    "Thiếu tệp giao v2/MAY-083.py (MAY-074 và MAY-081 đều có). Phải bổ sung trước khi gộp",
+    "Bánh gầu mũi không có trục: moay-ơ dừng ở x ±1,05, chạc ở x ±1,65, hở 0,6 m mỗi bên quanh điểm (0; -41,2; 4,35), chỗ gần nhất vẫn cách 0,48 m. Bánh 7,6 m đang lơ lửng giữa chạc. Thêm trục xuyên x -1,7 đến 1,7",
+    "goc-04.png dưới mũi khoan có các mảng trắng cháy (175-245, 300-328): cánh xoắn vật liệu thep_bac phản sáng quá mạnh, nhìn như dính giấy. Đổi cánh sang khung_gam hoặc tăng độ nhám",
+    "Mũi khoan quay 300 độ trong khi có 3 cánh xoắn (chia 120 độ), cuối lệch đầu 60 độ nên lặp bị giật. Đổi thành 240 hoặc 360",
+    "Một thanh nhỏ của tay_xuc_tay ở khuỷu, tâm (-4,6; 21,0; 12,5) ở khung 1, lơ lửng cách tay 0,3 m, thấy được ở goc-02 và goc-03",
+    "Tay xúc khi xoay cắt lan can: bệ cắt hai thanh tay vịn quanh (-6; 13,5; 10,5) từ khung 9 đến 37, gầu cắt lan can quanh (-6,3; 27; 10) ở khung 5. Tư thế nghỉ gầu lún nhẹ vào chân đài chỉ huy và tấm sàn ở (-4,6; 28,3; 9,5)",
+    "Khe nhỏ không dính thân: con lăn xích hông hở 12 cm, mâm bánh hông hở 9 cm, đĩa sáng trong ống phụt hở 9-10 cm. Chỉ thấy khi quay sát",
+    "Máy mỏ cũ nhưng gần như chưa có gỉ và vệt chảy; vỏ là nhiều ô xám phẳng sạch, trong clip hơi giống vải rằn ri. Lỗ trên bánh gầu là đĩa đen phẳng",
+    "Clip: khung 48-96 cắt mũi hoặc đuôi tàu, từ khung 36 lộ mép phông cong như trần tối. Lùi máy, mở rộng phông",
+    "Dài 92,6 m so với 90 m (dư 2,9%). Không có người hay xe nhỏ để so cỡ"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem 5 ảnh cỡ gốc, bản V1, 20 khung của turn.mp4 (480x270, 144 khung, 6 giây), thử 160 px và đen trắng, 1 ảnh thử nhỏ mũi khoan",
+    "File mở được. Biến thể 1: 78.164 tam giác, 17,62 x 92,62 x 15,14 m. Biến thể 2: 83.590 tam giác, 15,82 x 92,40 x 15,14 m. Cả hai đáy z = 0",
+    "Hai biến thể khác rõ: mũi bánh gầu, 3 bồn, tay xúc, số 12; thân hẹp hơn, mũi khoan, 5 bồn, băng tải, số 27",
+    "133 object V1 còn đủ tên, không lệch gốc, không thiếu vật liệu, không mặt suy biến",
+    "Đo 13 khung chuyển động, dò mảnh rời cả hai biến thể. Bánh gầu 10 gầu quay 216 độ nên lặp liền; tay xúc, đèn soi có giới hạn góc và về đúng chỗ cũ",
+    "Có nguồn, giấy phép. Không thấy tệp script MAY-083.py trong thư mục v2 (kiểm lại lần cuối lúc 05:13)"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "61",
+  "cap_nhat": "2026-12-24"
+}

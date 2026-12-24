@@ -1,13 +1,13 @@
 {
   "ma": "NGUOI-022",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
-    137148,
-    128404,
-    127940
+    136544,
+    128324,
+    127854
   ],
   "chieu_cao_m": [
     1.601,
@@ -20,13 +20,13 @@
   "khau_hinh": 16,
   "trang_phuc": 3,
   "soi_toc": [
-    12942,
-    14150,
-    14145
+    16784,
+    16201,
+    16212
   ],
   "truot_ban_chan_mm": 2.74,
   "sai_khoa_co_chan_mm": 0.04,
-  "blend_mb": 28.5,
+  "blend_mb": 29.5,
   "tep": [
     "NGUOI-022.blend",
     "ban-nhe-dam-dong.png",
@@ -46,54 +46,13 @@
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1232,
-  "tong_giay": 2108,
-  "ram_dinh_mib": 2820.6,
+  "giay_render": 1210,
+  "tong_giay": 2089,
+  "ram_dinh_mib": 2861.6,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-022",
   "ban_nhe_tam_giac": [
-    12760,
     12759,
+    12760,
     12760
-  ],
-  "loi_con_lai": [
-    "1. Tạp dề người 2 gãy góc ngang hông khi đứng và đi. Sửa ở cong-cu/v2/nguoi/do_them.py dòng 243: B_goc trả góc 4,995 trong khi driver Blender cho 1,288. Phải lấy góc nhỏ hơn giữa a và 2 pi - a, rồi chỉnh lại ngưỡng vì khi ngồi độ lệch chỉ khoảng 1,04-1,11 rad. Bản nhẹ người 2 không có khóa hình và cũng dính dáng gãy này, cần dựng lại.",
-    "2. Tóc người 1 ở preview và di-ngoi là khối đen đặc như mũ bảo hiểm, mép cắt thẳng bên má, có vết nứt đen trên mái. Tóc người 2 và 3 cắt vuông ở thái dương, đỉnh tai đâm qua tóc (can-mat).",
-    "3. Khi ngồi, hai góc bên tạp dề còn nhọn và cứng, dưới gấu có mảng đen (di-ngoi khung 74-123).",
-    "4. Cười lớn cả 3 người: khe đen giữa hai hàm, răng xám, môi trên che răng cửa nên trông gượng. Quát chủ yếu lộ răng dưới.",
-    "5. Khăn người 3 dày như bìa, mép trắng, ôm sát cằm. Đốm trắng nhấp nháy trên tóc người 3 ở di-ngoi khung 5, 11, 52, 56, 74, 90.",
-    "6. Tay người 3 lún vào quần tới 50 mm khi đi.",
-    "7. Bản nhẹ: tóc là khối trơn bóng, có đốm đen trên mái người 1 và đỉnh đầu người 3. Chỉ dùng ở hậu cảnh.",
-    "8. Hồ sơ: loi_con_lai trong status.json chưa ghi lỗi tóc, khăn, bản nhẹ. Khẩu hình và clip biểu cảm chỉ có người 1."
-  ],
-  "anh_ban_nhap_cu": [
-    "goc-ben.png"
-  ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Đã xem: preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong, khung tách từ di-ngoi.mp4 (đi, ngồi) và bieu-cam-10s.mp4 (chớp mắt, cười lớn).",
-    "kiem_ky_thuat.py đạt: hệ mét, 393.068 tam giác, 28,45 MB, không thiếu ảnh, không lưới hỏng, có nguồn và giấy phép.",
-    "LỖI CŨ tạp dề cứng khi ngồi: ĐỠ NHIỀU. Gấu đã võng giữa hai đùi, không chìa ngang. Hai góc bên vẫn thành tam giác nhọn, rộng hơn quần khoảng 5 cm mỗi bên (khung clip 74-123).",
-    "LỖI CŨ hai chấm đỏ khi cười lớn: ĐÃ HẾT ở người 1 và 3. Vệt đỏ khóe miệng khi quát, hoảng hốt: vẫn hết ở cả 3 người (xem ảnh tĩnh).",
-    "LỖI CŨ chớp mắt lệch: ĐÃ HẾT. Khóa hình hai mắt bằng nhau ở mọi khung 1-391, cả 3 người.",
-    "LỖI CŨ đùi xuyên tạp dề, chân lơ lửng, dây tạp dề đứt: nhìn vẫn hết. Đế giày cách sàn -6 đến 4 mm, không khung nào hai chân cùng rời sàn.",
-    "LỖI CŨ viền đen cổ tay áo khoác: GẦN HẾT, lòng cổ tay trái người 1 còn tối ở preview. Khăn người 3: ĐỠ, không còn ngang miệng nhưng còn ôm sát cằm và dày như bìa.",
-    "LỖI CŨ tóc: CÒN. LỖI CŨ vải trơn: ĐỠ RÕ, đã có nếp tay áo, gối, nẹp cúc, túi, vết bẩn.",
-    "LỖI CŨ tay lún vào quần khi đi: CÒN theo số đo. Người 3 tay trái 49 mm (khung .blend 265), 50 mm (268), tay phải 34 mm (307); người 1 và 2 tới 32 mm. Trong clip nhìn không rõ. Khi ngồi tay chỉ lún tối đa 4 mm.",
-    "LỖI MỚI, đo được: khóa hình ngoi_ru của tạp dề bằng 1,0 ở mọi khung đã đo, kể cả đứng và đi. Driver nhận gL = gR = 1,288 rad khi đứng, còn công thức trừ 4,9950 (bằng 2 pi trừ 1,288). Nhìn thấy ở xoay-8-goc và di-ngoi khung 1-45: mép bên tạp dề gãy góc ở ngang hông.",
-    "Thử sửa trong bộ nhớ, không lưu: trừ 1,2882, ngưỡng (x-.5)/.5. Đứng và đi hết gãy góc, ngồi vẫn rủ như bản giao. Mới xem bằng ảnh khối ở 7 khung (1, 261, 268, 337, 340, 343, 391).",
-    "Phiếu 2.3: 160 px nhận ra 3 người khác nhau; đen trắng vẫn tách nền; màu hợp; chất liệu đạt một phần (tóc, khăn yếu); chưa đặt cạnh Trâu Sắt."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 3,
-  "lo_v2": "52",
-  "cap_nhat": "2026-12-24"
+  ]
 }

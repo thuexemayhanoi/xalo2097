@@ -1,0 +1,41 @@
+[
+ {
+  "ma": "MAY-081",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem 5 ảnh ở cỡ gốc và ảnh V1; phóng to đầu, lõi, chân, lưng. Tách 24 khung đều nhau của turn.mp4 và thêm 15 khung đoạn dậm chân. Dựng 1 ảnh thử 480×270, 8 mẫu, khung 33 lúc gầm nhìn từ trước: /tmp/claude-0/s/579598986807/scratchpad/qa/lo59/gam3.png.",
+   "Mở .blend: hệ mét, bản 30 m cao 30,138 m, rộng 21,27 m, đáy z = 0, gốc ở giữa đáy, mặt trước về -Y. 117.098 tam giác, dưới mức 150.000. Đủ tiền tố tên, không vật thiếu vật liệu, không ảnh ngoài.",
+   "Ba cỡ: mở được thật. Bật collection co_18m và co_45m thì mỗi cỡ hiện đủ 81/81 vật, dùng chung lưới, cao 18,083 m và 45,207 m, đáy z = 0. Số đáy -4,67 m của kiem_ky_thuat.py là do đọc collection đang ẩn, không phải lỗi.",
+   "Đo đủ 72 khung: chân đứng yên lệch nhiều nhất 0,2 mm, không xoay; chân dậm về đúng chỗ; không khung nào lún sàn. Kiểm 16 khung: không khớp nào hở, tay không cắt đùi, hông hay ngực, chân không chạm xe con. Khung 72 trùng khung 1 nên lặp liền.",
+   "Phóng asset_root 1,5 lần: khớp vẫn chạy, chân vẫn chạm sàn ở khung 30 và 53. Dời asset_root thì cả máy đi theo.",
+   "Tìm mảnh rời ở khung 1: 10 cụm hở từ 0,06 đến 0,17 m. Vân gỉ bám theo vật, không trôi khi cử động.",
+   "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); đúng màu mùa 1 xám thép và cam (3/3); chất liệu và lý do gỉ (2/3); cùng phim với Trâu Sắt (2/3).",
+   "Bản quyền: không nhận ra robot phim có sẵn nào. Lõi tròn sáng giữa ngực là yêu cầu trong Excel, miệng hốc rách và vảy xỉ làm nó khác lõi ngực quen thuộc của phim siêu anh hùng. Không chữ, không logo. Đây là đánh giá bằng mắt, chưa tra ảnh đối chiếu.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa dựng cảnh đêm hoặc bãi phế liệu, chưa xem lưng ở cỡ lớn hơn ảnh đã giao."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: sơn vỏ xe phủ đốm trắng xám đều khắp, nhìn như đá mài, không ra sơn cũ. Thấy ở can-canh.png: tấm cam (405-447, 232-272) và (548-590, 230-268), tấm đỏ (380-415, 285-325), cánh tay đỏ (130-225, 335-480), xe đỏ trên vai (612-740, 170-270). Vật liệu MAY-081_vo_xe_cam, vo_xe_do. Trái luật không phủ nhiễu đều, cùng kiểu lỗi với MAY-063 lô 56. Sửa: bỏ đốm trên mặt phẳng, dồn xước và gỉ về mép, góc gãy, chân kính, cộng vệt nước chảy.",
+   "LỖI CHÍNH: lưng, hai vai sau và hai gót là khối hộp trơn, chỉ tô mảng vuông màu như ô pixel, không ra kiện sắt ép. Thấy ở goc-03.png: lưng (367-480, 130-207), gót (333-400, 387-420) và (420-467, 373-403), và khoảng một phần ba clip. Sửa: cho kien_ep có nếp gấp và gờ nổi thật, mép mảng gãy xiên thay vì vuông, gắn thêm xác xe hoặc dầm lên lưng và gót.",
+   "Mảng sáng ở mặt dán lên thép: mảng thứ ba của kinh_toi_dau, tâm (0,68; -1,92; 27,08), nằm trên trụ thép giữa hai ô kính, nổi 5,9 cm. Thấy ở can-canh.png (484-500, 73-81). Hai mảng khác nổi trước kính 13 đến 19 cm. Sửa: dời mảng này vào ô kính và ép sát mặt kính 1 đến 2 cm.",
+   "Lõi ngực là mảng trắng phẳng cháy sáng, lấm chấm đen, quanh viền xám trơn, nhìn như miếng dán (can-canh.png 440-535, 285-410). Đây là vật then chốt của phim 7. Sửa: cho sáng giảm dần từ tâm ra viền, có khe nứt nối nhau, thêm đèn điểm để hắt sáng lên tôn quanh miệng hốc.",
+   "Gầm chưa ra gầm: đỉnh răng hàm dưới chỉ hạ 0,59 m trên cái đầu cao khoảng 5,5 m, nhìn trước gần như ngậm miệng. Trong turn.mp4 lúc gầm lại quay lưng, không thấy mặt. Sửa: tăng góc khớp ham từ 20 lên khoảng 38 độ, làm khoang miệng tối phía sau, đổi góc bắt đầu của clip để lúc gầm quay mặt ra trước.",
+   "File .blend chạy 24 hình/giây thì quá nhanh so với cỡ 30 m: tay tới 40 m/s ở khung 25, chân rơi 1,95 m trong 4 khung (0,17 giây, rơi tự do cần 0,63 giây). turn.mp4 trông nặng vì đã chậm lại 3 lần. Sửa: giãn khóa ra khoảng 200 khung.",
+   "Xác xe ở tay, chân dễ đọc thành khối có sọc đen: kính là mảng đen phẳng, không khung, không đèn, không khe cửa. Đọc ra xe rõ nhất ở hai bàn chân và vai. Thêm đèn, cản, khe cửa cho 6 đến 8 xe quay ra trước.",
+   "Ba cỡ là cùng một thân phóng to, nên xác xe cũng to theo: ở bản 45 m xe dài gấp 1,5 lần xe thật. Đủ yêu cầu Excel, nhưng tránh đặt hai cỡ chung khung. Bản to nên có thêm mảnh vụn bám.",
+   "Bật cỡ khác không phải một nút: phải mở cả hide_viewport lẫn hide_render, rồi dời MAY-081_moc_co_18m, moc_co_45m vì cả hai đang nằm chồng lên bản 30 m ở gốc. Hai bản này đứng yên, không có khớp. Phóng asset_root thì xe con so cỡ cũng to theo. Sửa: dời sẵn mốc, tách xe con khỏi asset_root, ghi đúng cách bật.",
+   "Mảnh nhỏ hở, chỉ lộ khi quay sát: lốp và mâm ngực trái (-4,70; -3,47; 19,73) hở 0,16 m; nẹp kính trái (-1,94; -1,94; 27,57) 0,14 m; tấm tai trái (-2,55; -1,20; 27,30) 0,12 m; dây bên phải đầu (2,20; -1,22; 28,00) 0,17 m; ống ở cụm máy cẳng chân Mesh_1 (-4,47; -2,71; 4,59) 0,10 m.",
+   "Ghi chú ghi dậm chân phải, nhưng chân nhấc là chân +X, tức chân trái của quái vật. Có 476 mặt lưới diện tích gần bằng 0, không thấy ảnh hưởng."
+  ],
+  "nhan_xet": "Dáng quái vật rất tốt, nhận ra ngay kể cả ở 160 px, khớp và bàn chân sạch hiếm thấy, đủ ba cỡ mở được. Chưa qua vì bề mặt: sơn lốm đốm như đá mài ở khung ngực và đầu, lưng là hộp trơn tô ô vuông. Sửa vật liệu, mảng sáng ở mặt và hàm là đủ, không cần dựng lại khối.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

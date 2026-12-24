@@ -95,7 +95,7 @@ class May(DaoCu):
             if tt: setattr(c, f'use_min_{x}', True); setattr(c, f'use_max_{x}', True)
             else: setattr(c, f'use_limit_{x}', True)
             setattr(c, f'min_{x}', f(a)); setattr(c, f'max_{x}', f(b))
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12, moc=None, may=None):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12, moc=None, may=None, clip0=0, cham=1):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc; s.ve_goc(); s.gioi_han(); bpy.context.view_layer.update()
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
@@ -153,12 +153,20 @@ class May(DaoCu):
             if may and 'clip' in may: q.parent = None; q.data.clip_start = .05; q.data.clip_end = 4000
             for f in range(1, N + 1):
                 if may and 'clip' in may: dat_(q, *may['clip']((f - 1) / (N - 1))); [q.keyframe_insert(k, frame=f) for k in ('location', 'rotation_euler')]
-                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai + R(may.get('nen', 0) if may else 0); san.keyframe_insert('rotation_euler', index=2, frame=f)
+                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai + R(clip0) + R(may.get('nen', 0) if may else 0); san.keyframe_insert('rotation_euler', index=2, frame=f)
             sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 480, 270; cy.samples = 6; t0 = time.monotonic()
             for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '8', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
             for i, f in enumerate((1, N // 3, 2 * N // 3, N)): shutil.copy(tmp / f'{f:04d}.png', out / f'khop-{i + 1}.png') if thu else None
             shutil.rmtree(tmp); sc.frame_set(1)
+            if cham > 1:   # giãn khoá trong file cho đúng nhịp của clip: vật lớn cử động chậm
+                for a in bpy.data.actions:
+                    if a.use_fake_user: continue
+                    for fc in a.fcurves:
+                        for kp in fc.keyframe_points: x = 1 + (kp.co.x - 1) * cham; d = x - kp.co.x; kp.co.x = x; kp.handle_left.x += d; kp.handle_right.x += d
+                        fc.update()
+                for mk in sc.timeline_markers: mk.frame = 1 + (mk.frame - 1) * cham
+                sc.frame_end = 1 + (N - 1) * cham; sc.frame_set(1)
         san.rotation_euler.z = 0; sc.camera = C[0][0]; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; cy.samples = 26; sc.render.filepath = '//preview.png'; ten_vl = sorted({m.name for m in s.mats.values() if m.users}); bpy.ops.outliner.orphans_purge(do_recursive=True)
         bpy.context.preferences.filepaths.save_version = 0
         if not fast: bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True)
