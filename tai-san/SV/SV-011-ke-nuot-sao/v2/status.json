@@ -1,8 +1,8 @@
 {
   "ma": "SV-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 95324,
   "tam_giac_tung_con": {
     "SV-011": 95324
@@ -134,12 +134,37 @@
   },
   "ram_dinh_mb": 1298,
   "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
-  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động theo đường cong. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Mặt Trăng, dải khí và đá trong ảnh là vật mẫu tự dựng để thấy cỡ.",
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Dài khoảng 4.400 km, cố ý chuyển động rất chậm; đi, chạy không áp dụng cho loài trôi trong không gian.",
-    "Mặt Trăng, đá vụn, dòng khí là vật mẫu để thấy cỡ, không thuộc mô hình.",
-    "Vỏ dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
-  ]
+    "Dòng khí sáng chui vào miệng là khối đứng yên, không trôi vào, nhìn như bó rơm hoặc chùm tia bắn ra (dong-tac.mp4 mọi khung; preview.png 565-1240, 285-405). Đá vụn cũng đứng yên. Đây là vật mẫu, nhưng khi quay phim nuốt sao phải làm cho nó trôi.",
+    "Vành sáng méo và gãy khúc nhẹ khi nhìn thẳng (goc-04.png 298-648, 28-380) và ở cận cảnh (can-canh.png 420-735, 160-720).",
+    "Thân quá tối, ngoài vùng có ánh vành sáng gần như mất chi tiết vỏ (goc-02.png 330-700, 190-290). Nên thêm viền sáng nhẹ khi quay toàn thân.",
+    "goc-02 và troi-ngang.mp4 cho thấy trọn con vật, trái với yêu cầu chỉ thấy từng phần. Chỉ dùng để kiểm cỡ, không đưa góc này vào phim.",
+    "status.json ghi nhầm mẫu chung: nói chuyển động tính từ dấu chân và có người NGUOI-001 làm thước, trong khi món này không có chân và không có người. Lưới thân còn 83 cạnh dính ba mặt."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, tự mở v2/SV-011.blend bằng Blender -t 1, xem 5 ảnh gốc và ảnh V1, tách 12 khung dong-tac.mp4 (5 giây, 24 khung/giây), 6 khung troi-ngang.mp4, 6 khung nuot-sang.mp4 và 8 khung liền nhau. Cả ba clip giải mã sạch.",
+    "Kích thước: dài 4.560 km, Mặt Trăng mẫu 3.474 km, tức dài gấp 1,31 lần. Đúng yêu cầu. Trong ba động tác thân luôn cách mặt Mặt Trăng mẫu ít nhất 0,6 bán kính, không xuyên vào.",
+    "Con vật 95.324 tam giác (giới hạn 150.000); con số 166.090 của máy đo gồm cả Mặt Trăng, đá vụn, dòng khí làm mẫu. Có xương: đầu, 9 đốt thân, 9 càng hai đốt, 8 tua bảy đốt.",
+    "Chuyển động rất chậm: điểm nhanh nhất đi 0,04 lần thân dài mỗi giây khi há miệng, 0,08 khi trôi ngang. Đầu quay 11 độ, càng mở 32 độ trong 5 giây. Miệng và các càng mở dần, mượt, không giật khung.",
+    "Ánh sáng cả khung đổi đều, không chớp. Lúc nuốt sáng vành sáng dần lên trong 3 giây.",
+    "Thân tối che sao và che Mặt Trăng, vành sáng quanh miệng đọc ra ngay. preview, goc-04, can-canh chỉ thấy từng phần, đúng yêu cầu.",
+    "Mục 2.3: 160 px nhận ra vành miệng và càng (đạt); đen trắng tách nền nhờ vành sáng, thân cố ý chìm (đạt); đen sâu, ánh bạc và cam nóng, đúng mùa 5 (đạt); vỏ nứt như đá nguội có lửa bên trong (đạt); hợp thế giới chung (đạt). Không giống riêng con quái phim nào.",
+    "Không ảnh ngoài, không nút lỗi, không object thiếu vật liệu. Tên các vành sáng V1 còn. Object sao nền của V1 không còn, đã thay bằng bầu trời sao của cảnh.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 49, 54; hai clip phụ chỉ có 12 khung/giây; kiem_ky_thuat.py không so được với V1."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "107"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "SV-002",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac": 136592,
   "tam_giac_tung_con": {
     "SV-002_me": 82296,
@@ -146,7 +146,33 @@
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh; bụng và cổ chưa mô phỏng rung.",
-    "Thân V1 ghép nhiều khối được thay bằng một lớp da liền, tên bộ phận cũ giữ bằng gốc rỗng bám xương."
-  ]
+    "Hạ đầu sau khi gầm quá nhanh: 2 m trong 0,4 giây, clip kết thúc khi đầu còn đang rơi; trước đó đứng im 21 khung như tượng (dong-tac.mp4 giây 3,7-5,0). Khi dùng nên cắt ở giây 4,5.",
+    "Răng nhọn hình nón như thú săn mồi, trái với dáng hiền của con ăn cỏ (can-canh.png 230-470, 365-545).",
+    "Vảy trên đầu và mõm là đa giác góc cạnh, nhìn sát giống đất nứt; mép môi trước lem đỏ như son (can-canh.png 180-250, 300-365 và 245-330, 510-590). Tránh cận mặt.",
+    "Đầu con non nhún nhanh, gần 5 lần mỗi giây, mỗi lần khoảng 10-13 cm, còn hơi giống lò xo.",
+    "Đuôi và gốc đuôi gồ từng khúc (goc-02.png 190-420, 210-310; preview.png 690-900, 320-420). Móng chân trước vẫn gần như chìm."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chấm lại lần 2. Chạy kiem_ky_thuat.py, tự mở v2/SV-002.blend bằng Blender -t 1, xem 5 ảnh gốc, 20 khung dong-tac.mp4 và 20 khung chay.mp4, thêm các khung liền nhau lúc bước, gầm, hạ đầu. Hai clip giải mã sạch.",
+    "Lỗi cũ 1, miệng không mở: ĐÃ HẾT. Hàm mở 27 độ ở mẹ, 23 độ ở con, có khoang miệng, lưỡi và răng nhìn thấy. Tự dựng 1 ảnh 480x270 ở khung 98 từ file .blend, khớp với can-canh.png. Răng bám vào hàm, không cái nào lơ lửng lúc gầm.",
+    "Lỗi cũ 2, chân như ngồi xổm: ĐỠ NHIỀU, chưa hết. Lúc chịu lực khi đi, gối mẹ còn gập trung bình 30-42 độ, đùi sau chúc 19-33 độ (trước tới 53). Nhìn clip ra con thú nặng đang bước, không còn cảm giác ngồi xổm.",
+    "Lỗi cũ 3, đầu gật: ĐỠ. Lúc chạy đầu mẹ lên xuống 0,62 m (trước 1,35), con 13 cm (trước 25). Phần gầm chưa sửa: mẹ đứng im 21 khung (90-110) rồi hạ đầu 2 m trong 0,4 giây.",
+    "Lỗi cũ 4, móng chìm: ĐỠ. Nhô ra tối đa 3,8 cm, đã thấy rõ ở chân sau (goc-04.png). Lỗi cũ 5, răng nhọn, vảy đa giác, đuôi gồ khúc: CÒN.",
+    "Số đo: mẹ 82.296 tam giác, con 54.296 (giới hạn 150.000). Mẹ dài 18,15 m cao 6,50 m, con cao 1,07 m. Hệ mét, đáy chạm đất, mặt trước về -Y, có xương, không ảnh ngoài, không nút lỗi, không mất tên bộ phận V1.",
+    "Chân không trượt: đo trên da từng khung cả 4 động tác, nhích nhiều nhất 10 mm mỗi khung lúc nhấc gót. Mẹ và con cách nhau ít nhất 2,3 m.",
+    "Mục 2.3: 160 px nhận ra ngay (đạt); đen trắng mẹ tách nền, con đứng trước chân mẹ vẫn hơi chìm (tạm); màu xám lạnh và vàng đất hợp cảnh tuyết (đạt); chất da đạt ở trung cảnh, nhìn sát giống đất nứt (tạm); hợp thế giới chung (đạt). Không máu me, không giống riêng con thú phim nào. Nguồn và giấy phép ghi rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 14, 18, 21, 46, 55 hoặc cạnh Trâu Sắt; động tác chạy chỉ xem ở 12 khung/giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "107"
 }

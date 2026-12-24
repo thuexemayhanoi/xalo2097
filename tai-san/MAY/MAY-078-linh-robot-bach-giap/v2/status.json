@@ -1,0 +1,68 @@
+{
+  "ma": "MAY-078",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 82806,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.32,
+    0.449,
+    2.199
+  ],
+  "kich_thuoc_v2_m": [
+    1.261,
+    0.451,
+    2.2
+  ],
+  "object_v1_giu_ten": 34,
+  "object_v1_chua_thay_luoi": [
+    "MAY-078_rig"
+  ],
+  "object_them": 0,
+  "khop": [
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "upper_arm.L",
+    "forearm.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hips",
+    "spine",
+    "head"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-078.blend"
+  ],
+  "vat_lieu": [
+    "MAY-078_VL-006",
+    "MAY-078_VL-007",
+    "MAY-078_VL-019",
+    "MAY-078_lot_xam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 78,
+  "giay_render": {
+    "preview.png": 16.85,
+    "goc-02.png": 11.94,
+    "goc-03.png": 11.38,
+    "goc-04.png": 9.25,
+    "can-canh.png": 20.15,
+    "turn.mp4": 176.2
+  },
+  "ram_dinh_mib": 903.5,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-078",
+  "ghi_chu": "Clip thử: chu kỳ bước, quay đầu, giơ tay. Có sẵn bản lưới nhẹ ẩn để nhân bản hàng trăm con."
+}
