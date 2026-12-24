@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-149",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 12162,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 12444,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.52,
@@ -12,7 +12,7 @@
   ],
   "kich_thuoc_v2_m": [
     0.52,
-    1.0366,
+    1.1196,
     3.0161
   ],
   "object_v1_giu_ten": 7,
@@ -27,6 +27,7 @@
     "DAOCU-149_phan_quang",
     "DAOCU-149_pin_mat_troi",
     "DAOCU-149_son_cam",
+    "DAOCU-149_vo_cot",
     "DAOCU-149_vo_vu_tru"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -34,47 +35,45 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 9.99,
-    "goc-2.png": 3.24,
-    "can-canh.png": 17.77
+    "preview.png": 11.68,
+    "goc-2.png": 3.31,
+    "can-canh.png": 15.0
   },
-  "ram_dinh_mib": 786.6,
+  "ram_dinh_mib": 775.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "LỖI CHÍNH: chữ ML-09 phẳng, số 9 lơ lửng ngoài mép cột (preview.png, 385-399 × 296-301; goc-2.png, 244-246 × 173-176 thành chấm nổi; object DAOCU-149_so_cot). Uốn chữ theo mặt trụ hoặc thu nhỏ còn khoảng nửa bề ngang.",
-    "LỖI CHÍNH: tấm pin đâm xuyên thân cột (goc-2.png, 240-258 × 54-72; object DAOCU-149_tam_pin cắt DAOCU-149_cot_den_mo). Đẩy pin ra ngoài trên giá DAOCU-149_gia_pin.",
-    "LỖI KÈM: miếng cam trên cột cũng phẳng, hở 3,6 đến 13,1 mm, mép nổi khi nhìn nghiêng (preview.png, 388-397 × 326-355; goc-2.png, 244-246 × 189-205; object DAOCU-149_cot_den_mo, vật liệu son_cam). Uốn theo cột.",
-    "LỖI KÈM: Excel đòi xước và bám bụi, nhưng thân cột gần như sạch. Thêm bụi xám dày ở chân và mặt trên, xước ở tầm tay.",
-    "Đĩa bụi chân cột chỉ để xem thử, trông như tấm xám phẳng có chấm đen và khe tối quanh đế (preview.png, 314-461 × 406-434; object DAOCU-149_xemthu_dat). Bỏ hoặc làm gồ ghề.",
-    "Gân đế nhọn như gai (preview.png, 360-371 và 404-415 × 398-411; object DAOCU-149_de_cot_mo).",
+    "LỖI KÈM: xước và bụi trên thân còn nhẹ so với Excel (preview.png, 382-400 × 40-390; object DAOCU-149_cot_den_mo). Thêm bụi xám dày ở chân, xước ở tầm tay.",
+    "Chữ ML-09 cao 25 mm, ở preview chỉ còn vệt (388-399 × 296-301; object DAOCU-149_so_cot). Phóng khoảng 2 lần hoặc xếp dọc cột.",
+    "Đĩa bụi để xem thử phẳng, có khe đen quanh đế (preview.png, 318-464 × 406-434; object DAOCU-149_xemthu_dat, nằm trong bang_V2 nên không vào phim).",
+    "Gân đế mỏng và nhọn (preview.png, 360-420 × 395-415; object DAOCU-149_de_cot_mo).",
     "Hồ sơ chưa ghi các lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 2,
+    "da_khep": 0,
     "con_ho": []
   },
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 11,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 12.162 tam giác, kích thước 0,520 × 1,037 × 3,016 m, chạm đất, đủ nguồn và giấy phép.",
-    "Nhận ra cột đèn đường ngay, kể cả ảnh 160 px và đen trắng. Mặt đèn vàng ấm, lá tản nhiệt và tấm pin rõ. Không logo.",
-    "Đo chữ ML-09: tấm phẳng áp lên cột tròn. Số 9 hở cột 9,0 đến 22,2 mm, số 0 hở 1,5 đến 10,9 mm, chữ M hở 1,2 đến 19,2 mm. Tia preview.png (397,298) trúng chữ, (398,297) đã ra nền: số 9 thò khỏi mép cột.",
-    "Đo tấm pin: 88 cặp tam giác cắt nhau với cột (tam_pin và cot_den_mo).",
-    "Thanh chống đèn chạm vỏ đầu đèn (0,0 mm), không rơi.",
+    "kiem_ky_thuat.py: đạt. 12.444 tam giác (trần 20.000), kích thước 0,520 × 1,120 × 3,016 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ 1 đã hết: chữ ML-09 uốn theo cột, cách mặt cột đều 1,2 đến 1,5 mm.",
+    "Lỗi chính cũ 2 đã hết: tấm pin cách thân cột 29,6 mm, không cắt cột, có giá đỡ dính cả hai đầu.",
+    "Lỗi kèm cũ đã hết: miếng cam uốn theo cột ở bán kính 73 đến 77 mm.",
+    "Ảnh 160 px và đen trắng: nhận ra cột đèn đường, tách nền rõ.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "89"
+  "lan_kiem": 2,
+  "lo_v2": "91"
 }

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-153",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 76,
-  "tam_giac": 15330,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 14738,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.2734,
@@ -11,13 +11,13 @@
     1.8545
   ],
   "kich_thuoc_v2_m": [
-    1.3632,
+    1.4215,
     1.12,
     1.99
   ],
   "object_v1_giu_ten": 7,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 15,
+  "object_them": 13,
   "vat_lieu": [
     "DAOCU-153_VL-004",
     "DAOCU-153_VL-006",
@@ -32,37 +32,45 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 21.63,
-    "goc-2.png": 6.98,
-    "can-canh.png": 32.07
+    "preview.png": 32.89,
+    "goc-2.png": 9.85,
+    "can-canh.png": 35.73
   },
-  "ram_dinh_mib": 766.2,
+  "ram_dinh_mib": 785.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "LỖI CHÍNH: hai que sáng làm đốm sáng thành kim đồng hồ, trái yêu cầu đốm sáng treo giữa vòng từ (preview.png, 385-395 × 112-136 và 438-453 × 143-148; can-canh.png, 372-404 × 131-221 và 528-573 × 229-242; object DAOCU-153_chan_noi_2, DAOCU-153_chan_noi_1). Xóa cả hai, ghi hồ sơ là treo có chủ ý.",
-    "LỖI CHÍNH: bốn thanh giằng chìa đầu trên ra không khí, không giữ bình (preview.png, đầu tại (336,281), (369,294), (456,289); goc-2.png, (212,166), (259,170), (273,158); object DAOCU-153_de_gan_san_xe). Kéo dài thêm khoảng 55 mm và thêm tai bắt trên thân.",
-    "LỖI KÈM: dòng SỐ 9 · KHÔNG CHẠM nhỏ và nhạt, không đọc được (preview.png, 397-442 × 369-375; object DAOCU-153_bang_trung_bay_luoi_v2). Phóng to khoảng gấp đôi, tô đậm. Chữ HIỆN VẬT cũng mảnh và nhạt.",
-    "LỖI KÈM: vòng từ to nhỏ không đều, chồng chéo như nét vẽ nguệch (can-canh.png, 276-532 × 124-358; object DAOCU-153_cung_quang_vat_the_luoi_v2 và .001_luoi_v2). Làm vòng tròn đều, tách rõ từng vòng, có giá đỡ kim loại.",
-    "Màn mờ hình vuông quanh đốm sáng trong kính (can-canh.png, 312-475 × 88-313). Kiểm đèn diện hoặc phản chiếu trong kính.",
-    "Dây cáp hở đế 14 mm, đầu kia cắt cụt trên sàn, không có giắc (goc-2.png, 246-270 × 187-250; preview.png, 464-491 × 358-366; object DAOCU-153_cap).",
-    "Thân gốm gần như sạch, dấu dùng ít. Thêm vết tay, xước quanh đế và chỗ giằng.",
-    "Hai đường cong V1 không có bề dày còn nằm trong DAOCU-153_asset, không hiện ảnh nhưng làm khung bao phình ngang tới ±0,61 m (object DAOCU-153_cung_quang_vat_the, DAOCU-153_cung_quang_vat_the.001). Ẩn khỏi collection giao.",
+    "LỖI KÈM: thân gốm gần như sạch (preview.png, 310-440 × 235-420; object DAOCU-153_de_gom_canh_phim). Thêm xước quanh đế và chỗ bắt giằng.",
+    "Vệt sáng gãy khúc trong kính phía trên vòng, là ảnh phản chiếu của vòng (preview.png, 343-395 × 90-106; can-canh.png, 312-480 × 88-315; object DAOCU-153_vo_kinh). Làm mượt lưới kính hoặc giảm phản chiếu.",
+    "Cáp cắm thẳng vào thân, chưa có ổ (goc-2.png, 250-258 × 183-190; object DAOCU-153_cap).",
+    "Hai đường cong V1 không bề dày còn trong collection giao, làm khung bao rộng tới x -0,61 m (object DAOCU-153_cung_quang_vat_the, DAOCU-153_cung_quang_vat_the.001). Nên ẩn.",
     "Hồ sơ chưa ghi các lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 4,
+    "da_khep": 1,
     "con_ho": [
       [
         "DAOCU-153_hat_sang",
-        81.81
+        89.18
       ],
       [
         "DAOCU-153_hat_sang",
         81.23
+      ],
+      [
+        "DAOCU-153_hat_sang",
+        76.92
+      ],
+      [
+        "DAOCU-153_cung_quang_vat_the.001_luoi_v2",
+        64.75
+      ],
+      [
+        "DAOCU-153_hat_sang",
+        64.75
       ],
       [
         "DAOCU-153_hat_sang",
@@ -78,10 +86,6 @@
       ],
       [
         "DAOCU-153_hat_sang",
-        61.84
-      ],
-      [
-        "DAOCU-153_hat_sang",
         61.17
       ],
       [
@@ -93,39 +97,31 @@
         53.92
       ],
       [
-        "DAOCU-153_hat_sang",
-        49.17
-      ],
-      [
-        "DAOCU-153_hat_sang",
-        48.51
-      ],
-      [
-        "DAOCU-153_hat_sang",
-        48.0
+        "DAOCU-153_dom_sang_trung_tam",
+        53.91
       ]
     ]
   },
   "ghi_chu": "Đạo cụ hình ảnh hư cấu, không mô phỏng cơ chế; thêm đế gắn thùng xe Trâu Sắt",
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 10,
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 15.330 tam giác, kích thước 1,363 × 1,120 × 1,990 m, chạm đất, đủ nguồn và giấy phép.",
-    "Bình trắng cao gần 2 m, đốm sáng trong kính, đế cam: đọc ra bình chứa ở ảnh 160 px và đen trắng. Không logo.",
-    "Hai que sáng DAOCU-153_chan_noi_2 (nối đốm sáng với vòng, z 1,345 đến 1,521) và DAOCU-153_chan_noi_1 (nối vòng với cột, x 0,231 đến 0,332) là chi tiết thêm để hết báo rời.",
-    "Đo 4 thanh giằng: đầu trên cách thân bình 54,1 đến 54,9 mm, không chạm gì.",
-    "Chữ HIỆN VẬT đủ dấu, đọc được. Chữ cách mặt gốm 1,2 đến 1,6 mm.",
-    "Đầu trên dây cáp cách đế gốm 14,3 mm, không cắt vào đế.",
+    "kiem_ky_thuat.py: đạt. 14.738 tam giác (trần 20.000), kích thước 1,472 × 1,120 × 1,990 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ 1 đã hết: xóa hai que sáng, đốm sáng treo giữa hai vòng đúng ý Excel. Không trừ điểm vì treo.",
+    "Lỗi chính cũ 2 đã hết: bốn thanh giằng chạm thân (cách 0,5 đến 1,5 mm) và có tai bắt.",
+    "Lỗi kèm cũ đã hết: \"HIỆN VẬT / KHÔNG CHẠM\" đọc được ở preview, cách thân 1,2 mm; cáp chạm thân (1,0 mm) và có đầu nối.",
+    "Vòng sáng cách kính hơn 90 mm, không xuyên. Chỉ chấm vẻ ngoài hư cấu, không trừ điểm vì thiếu cơ chế.",
+    "Ảnh 160 px và đen trắng: nhận ra bình sáng có vòng và đốm giữa, tách nền rõ.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "89"
+  "lan_kiem": 2,
+  "lo_v2": "91"
 }

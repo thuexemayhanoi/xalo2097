@@ -1,0 +1,73 @@
+{
+  "ma": "MAY-013",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 103692,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.016,
+    8.352,
+    2.798
+  ],
+  "kich_thuoc_v2_m": [
+    3.044,
+    8.456,
+    3.234
+  ],
+  "object_v1_giu_ten": 72,
+  "object_v1_chua_thay_luoi": [
+    "MAY-013_san_thung"
+  ],
+  "object_them": 18,
+  "khop": [
+    "MAY-013_khop_lai_T",
+    "MAY-013_khop_banh_1",
+    "MAY-013_khop_lai_P",
+    "MAY-013_khop_banh_2",
+    "MAY-013_khop_banh_3",
+    "MAY-013_khop_banh_4",
+    "MAY-013_khop_canh_sau_T",
+    "MAY-013_khop_canh_sau_P"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-013.blend"
+  ],
+  "vat_lieu": [
+    "MAY-013_VL-001",
+    "MAY-013_VL-002",
+    "MAY-013_VL-005",
+    "MAY-013_VL-007",
+    "MAY-013_VL-010",
+    "MAY-013_VL-017",
+    "MAY-013_VL-019",
+    "MAY-013_VL-021",
+    "MAY-013_VL-049",
+    "MAY-013_VL-049.001",
+    "MAY-013_chu_son",
+    "MAY-013_gam_xe",
+    "MAY-013_son_dam",
+    "MAY-013_son_tay",
+    "MAY-013_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 13,
+  "giay_render": {
+    "preview.png": 75.43,
+    "goc-02.png": 52.25,
+    "goc-03.png": 33.97,
+    "goc-04.png": 64.13,
+    "can-canh.png": 70.64,
+    "turn.mp4": 203.6
+  },
+  "ram_dinh_mib": 986.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-013"
+}

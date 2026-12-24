@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-151",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 72,
-  "tam_giac": 19020,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
+  "tam_giac": 18856,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     4.51,
@@ -12,12 +12,12 @@
   ],
   "kich_thuoc_v2_m": [
     3.999,
-    4.4407,
-    3.9386
+    4.4366,
+    3.9396
   ],
   "object_v1_giu_ten": 11,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 6,
+  "object_them": 10,
   "vat_lieu": [
     "DAOCU-151_VL-002",
     "DAOCU-151_VL-005",
@@ -31,55 +31,96 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 19.53,
-    "goc-2.png": 7.25,
-    "can-canh.png": 54.5
+    "preview.png": 21.63,
+    "goc-2.png": 6.42,
+    "can-canh.png": 87.93
   },
-  "ram_dinh_mib": 777.1,
+  "ram_dinh_mib": 775.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "LỖI CHÍNH: ba bản không tách được. Đổi sang bản nguyên vẫn còn vết nứt và mảnh vỡ; đổi sang bản nở thì vết nứt lơ lửng (object DAOCU-151_vo_ran_nut_luoi_v2, DAOCU-151_vo_ran_no_luoi_v2). Đưa về collection dang_nut và dang_no như V1.",
-    "LỖI CHÍNH: dây chằng lúc hở lúc chìm vào vỏ, nhìn như bị đứt (preview.png, 283-319 × 25-140 và 427-501 × 36-183; goc-2.png, 200-205 × 68-72, 233-238 × 68-108, 291-296 × 80-94; object DAOCU-151_dai_chang_luoi_v2 và .001_luoi_v2). Ép sát từng bản trứng; bản nở cần dây riêng, đã tuột hoặc đứt.",
-    "LỖI CHÍNH: đường nứt nhìn xuyên ra nền sau trứng (can-canh.png, 413-463 × 135-185, 469-479 × 202-212, 62-67 × 130-136; preview.png, 292-298 × 143-146, 448-454 × 135-140, 468-483 × 148-159; object DAOCU-151_trung_nut). Kéo dài dải tối bên trong hoặc thêm lõi tối.",
-    "LỖI KÈM: Excel đòi vỏ xù có vân, nhưng vỏ nhẵn như xi măng, viền gãy cạnh. Thêm sần nổi, đốm màu, vân theo mảng.",
-    "LỖI KÈM: rơm trông như tấm vải phủ, ít cọng (preview.png, 291-477 × 299-343; object DAOCU-151_rom). Thêm cọng, phá mép.",
-    "Vết nứt nhỏ đứt thành từng gạch rời (can-canh.png, 135-162 × 314-446). Mảnh vỡ dày như gạch lát và đã rơi khi trứng chưa mất miếng nào.",
-    "Dây chằng chỉ chạm thanh gỗ, không có móc (preview.png, 340-344 × 340-343).",
-    "Hồ sơ không ghi các lỗi trên, hướng dẫn đổi bản bằng hide_render trên 3 object không đúng cách file đang tách. Không có ảnh giao của bản nguyên và bản nở.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "LỖI KÈM: dây chằng gãy góc và hở khỏi vỏ ở hai mép bóng, nhìn chưa căng (preview.png, 270-290 × 125-180 và 485-505 × 95-175; can-canh.png, 500-552 × 100-450; object DAOCU-151_dai_chang_nut_1, DAOCU-151_dai_chang_nut_2; bản nguyên cũng hở tương tự ở DAOCU-151_dai_chang_luoi_v2 và .001_luoi_v2). Tăng số đoạn, ép còn dưới 30 mm.",
+    "Lớp rơm vẫn có nền như tấm vải, cọng chỉ ở mép (preview.png, 291-477 × 299-343; object DAOCU-151_rom).",
+    "Mép vỏ trên bên phải tách thành lá mỏng (can-canh.png, 515-530 × 175-207; object DAOCU-151_trung_nut).",
+    "Không có ảnh giao của bản nguyên và bản nở. Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
-    "day_mm": -0.8,
-    "da_khep": 48,
+    "day_mm": 0.1,
+    "da_khep": 2,
     "con_ho": [
       [
-        "DAOCU-151_dai_chang.001_luoi_v2",
-        12.25
+        "DAOCU-151_rom",
+        45.9
+      ],
+      [
+        "DAOCU-151_rom",
+        27.51
+      ],
+      [
+        "DAOCU-151_rom",
+        25.36
+      ],
+      [
+        "DAOCU-151_rom",
+        24.67
+      ],
+      [
+        "DAOCU-151_rom",
+        22.36
+      ],
+      [
+        "DAOCU-151_rom",
+        21.93
+      ],
+      [
+        "DAOCU-151_rom",
+        21.55
+      ],
+      [
+        "DAOCU-151_rom",
+        20.43
+      ],
+      [
+        "DAOCU-151_rom",
+        19.78
+      ],
+      [
+        "DAOCU-151_rom",
+        19.77
+      ],
+      [
+        "DAOCU-151_rom",
+        19.57
+      ],
+      [
+        "DAOCU-151_rom",
+        19.56
       ]
     ]
   },
-  "ghi_chu": "Ba bản trứng là ba object: bật tắt hide_render để đổi giữa nguyên, nứt, nở",
+  "ghi_chu": "Ba bản trứng nằm trong ba collection dang_nguyen, dang_nut, dang_no như V1; mỗi bản có vết nứt, mảnh vỡ và dây chằng riêng, bật một collection là đủ",
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 12,
-    "phong_cach": 13,
-    "ky_thuat": 9,
-    "ho_so": 7
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 19.020 (cả ba bản trứng) tam giác, kích thước 3,999 × 4,441 × 3,939 m, chạm đất, đủ nguồn và giấy phép.",
-    "Nhận ra trứng khổng lồ trên xe trượt, kể cả ảnh 160 px và đen trắng. Cỡ đúng, gỗ và ray gỉ tốt.",
-    "Đo dây chằng với vỏ bản nứt: chỗ hở tới 142 và 149 mm, chỗ chìm vào vỏ 42 và 53 mm, 87 và 96 cặp tam giác cắt nhau. Với bản nguyên chỉ chìm 3 và 12 mm nhưng vẫn hở tới 143 mm.",
-    "Vết nứt DAOCU-151_vo_ran_nut_luoi_v2 và mảnh vỡ DAOCU-151_vo_ran_no_luoi_v2 nằm ở DAOCU-151_asset luôn hiện. Ở V1 chúng thuộc dang_nut và dang_no.",
-    "Ảnh thử 480×270, 8 mẫu, bật bản nở (lo89/t151no.png): dây chằng cong vồng giữa không trung trên miệng trứng, vết nứt còn nguyên. Vết nứt cách vỏ bản nở tới 448 mm.",
-    "Tia can-canh.png (430,160), (445,175), (475,205), (63,132) đi qua đường nứt ra nền phía sau.",
+    "kiem_ky_thuat.py: đạt. 18.856 cả ba bản tam giác (trần 20.000), kích thước 3,999 × 4,437 × 3,940 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ 1 đã hết: ba collection dang_nguyen, dang_nut, dang_no tách hẳn, mỗi bản có trứng và dây riêng.",
+    "Đã dựng một ảnh thử 480×270, 8 mẫu cho bản nở: vỏ hở miệng có bề dày, mảnh vỡ nằm quanh xe trượt, dây tuột xuống sàn, không dính vết nứt của bản kia.",
+    "Lỗi chính cũ 3 đã hết: vết nứt có lòng tối, bắn tia 5 điểm trong khe đều trúng khe_nut, không xuyên ra nền.",
+    "Lỗi chính cũ 2 đã giảm nhiều: dây liền mạch, không còn chìm khuất (chìm tối đa 20 mm). Còn hở: trung vị 60 mm, chỗ hở nhất trên thân 136 mm ở bản nứt.",
+    "Lỗi kèm cũ đã hết: vỏ xù có mảng và vân rõ; rơm có cọng; dây có móc ở sàn.",
+    "Ảnh 160 px và đen trắng: nhận ra ngay trứng nứt chằng trên xe trượt, tách nền rõ.",
     "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "89"
+  "lan_kiem": 2,
+  "lo_v2": "91"
 }
