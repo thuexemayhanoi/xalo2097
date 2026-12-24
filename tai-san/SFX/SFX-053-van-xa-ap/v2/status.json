@@ -1,0 +1,123 @@
+{
+  "ma": "SFX-053",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 140036",
+      "ten": "Depressurization of the brakes of a train.mp3",
+      "nguoi_thu": "Oscar de Ávila",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d859f8ce49aae680d1eb728f050e4262d0ad952c114ea6787e962b9854252d52"
+    },
+    {
+      "ma": "freesound 383368",
+      "ten": "PressureCooker.wav",
+      "nguoi_thu": "eduardogon",
+      "giay_phep": "CC0 1.0",
+      "sha256": "10514f776a2b7811f144939491d640ec9240da998c25a5de8b64c2c5db02ca57"
+    },
+    {
+      "ma": "freesound 398077",
+      "ten": "Steam.wav",
+      "nguoi_thu": "SukritSen",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4f5e63cdc9e9e5b92d21ec8510d1651359d4c6447872a34a0cc32c2dbaa428a1"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a pressure valve releasing steam, air hiss",
+  "tep": [
+    {
+      "tep": "SFX-053-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.748,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.22,
+      "san_dbfs": -51.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-053-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.177,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.07,
+      "san_dbfs": -65.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-053-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.742,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.09,
+      "san_dbfs": -55.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-053-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.8,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.33,
+      "san_dbfs": -42.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-053-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.8,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.35,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-053-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.8,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.03,
+      "san_dbfs": -50.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5301,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,75 / 2,74 / 2,80 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,2–10,6 dB; biến thể khác nhau 3,7–7,3 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/0/3/97; 02: 0/0/1/5/94; 03: 0/0/0/6/93.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,67), gần với Pháo sáng cháy (SFX-145), Pít-tông thủy lực co (SFX-039); 02 hạng 1 (khớp 0,61), gần với Cắt plasma (SFX-057), Pít-tông thủy lực co (SFX-039); 03 hạng 1 (khớp 0,48), gần với Pháo sáng cháy (SFX-145), Máy nén khí chạy (SFX-068).",
+    "93–97% năng lượng trên 4000 Hz, xì mạnh rồi tắt dần. Bản 03 có nhịp giật của phanh hơi.",
+    "Nguồn: 140036, 383368, 398077 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Dải trên 8 kHz mạnh, hạ 2–3 dB khi đặt dưới lời thoại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "122",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-027",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,18 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,0–9,5 dB; biến thể khác nhau 1,7 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 16/26/14/28/13; 02: 23/17/18/27/12.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 13 (khớp 0,43), gần với Rung trong khoang phóng (SFX-197), Núi lửa phun (SFX-210); 02 hạng 27 (khớp 0,31), gần với Rung trong khoang phóng (SFX-197), Núi lửa phun (SFX-210).",
+   "Nền nhiễu gần như phẳng (mức dao động 1,1–1,4 dB). Trên 900 Hz không thấy nhịp mắt xích.",
+   "Công thức có 46 mắt xích trong 20 giây (2,3 lần/giây) nhưng bị nền che, chỉ còn vết yếu ở 350–900 Hz.",
+   "Nguồn: 97605, 187676 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hạ lớp nhiễu tổng hợp từ 1,6 còn khoảng 0,6.",
+   "Nâng tiếng mắt xích thép lên rõ hơn nền 6–10 dB, nhịp 4–8 lần/giây.",
+   "Thêm tiếng băng vỡ 1–6 kHz theo từng nhịp."
+  ],
+  "nhan_xet": "Máy nghe ra khoang tên lửa rung và núi lửa. Đúng chất nặng nhưng không có nhịp xích. Các lớp cần thiết đã có, chỉ cần phối lại. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

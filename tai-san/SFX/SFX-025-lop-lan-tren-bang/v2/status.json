@@ -1,0 +1,108 @@
+{
+  "ma": "SFX-025",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 97605",
+      "ten": "gravel drive.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81b6986f68fdd7600357d4dcbcdaae6553b4f287ab4501fb328f89e27051d330"
+    },
+    {
+      "ma": "freesound 262603",
+      "ten": "Bike Tire on Cement.wav",
+      "nguoi_thu": "EricTuten",
+      "giay_phep": "CC0 1.0",
+      "sha256": "13a03956185b86d4d3a22aea8acd112f9233cb0d424eea412d46438a2ad93c98"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "tires rolling on ice and packed snow, crunching",
+  "tep": [
+    {
+      "tep": "SFX-025-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.16,
+      "san_dbfs": -28.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00715,
+        0.05757
+      ]
+    },
+    {
+      "tep": "SFX-025-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.55,
+      "san_dbfs": -36.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00102,
+        0.01464
+      ]
+    },
+    {
+      "tep": "SFX-025-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.81,
+      "san_dbfs": -35.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00153,
+        0.04899
+      ]
+    },
+    {
+      "tep": "SFX-025-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.82,
+      "san_dbfs": -42.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00033,
+        0.01302
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2501,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,12 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 7,0–8,4 dB; biến thể khác nhau 4,1 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 16/22/35/22/1; 02: 19/24/16/36/5.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,63), gần với Động đất rền (SFX-208), Robot Núi đứng dậy (SFX-047); 02 hạng 1 (khớp 0,63), gần với Băng nứt xa (SFX-086), Động đất rền (SFX-208).",
+    "Bản 01 mức −25,2 dB, bản 02 −32,8 dB: chênh 7,6 dB. Bản 02 có tiếng lách tách dồn ba cụm, cách nhau khoảng 7 giây.",
+    "Nguồn: 97605, 262603 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 quá nhỏ và nhiều xung nhọn (đỉnh cao hơn mức trung bình 28,8 dB). Nén rồi nâng 6–7 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "119",
+  "cap_nhat": "2026-12-24"
+}

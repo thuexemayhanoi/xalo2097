@@ -1,0 +1,31 @@
+[
+ {
+  "ma": "SFX-020",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 9,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 5,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,08 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 7,1–7,4 dB; biến thể khác nhau 11,3 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 1/13/43/38/5; 02: 0/18/66/15/0.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,66), gần với Bơm xăng (SFX-030), Máy ủi khổng lồ di chuyển (SFX-021); 02 hạng 8 (khớp 0,41), gần với Bầy xe tải trống tăng tốc (SFX-014), Trâu Sắt chạy tốc độ cao (SFX-005).",
+   "Bản 02: mức tụt từ −16 xuống −38 dB ở cuối vòng rồi dâng lại ở đầu vòng (chênh 21 dB). Vòng lặp có lỗ hổng, dù điểm nối vẫn khít.",
+   "Bản 01 không có gì trên 6,3 kHz.",
+   "Nguồn: 160679, 406194 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02: chỉ lấy 6–8 giây đều ở đầu bản 406194 rồi san mức, hoặc dùng đoạn khác của 160679.",
+   "Bản 01: thêm lớp gầu và đất đá 3–8 kHz cho sáng hơn."
+  ],
+  "nhan_xet": "Bản 01 dùng được. Bản 02 là xe ben chạy xa dần nên cứ 20 giây lại hụt tiếng. Không lặp được trong phim. Cần làm lại bản 02. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,124 @@
+{
+  "ma": "SFX-052",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 274085",
+      "ten": "rusty creak 1.wav",
+      "nguoi_thu": "sforsman",
+      "giay_phep": "CC0 1.0",
+      "sha256": "875d10a59fc0a56b716d66ef634f064e200e3460932826f61f0296dbc6019184"
+    },
+    {
+      "ma": "freesound 323554",
+      "ten": "Creak 3 PS+4.wav",
+      "nguoi_thu": "jameswrowles",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ac2bdddbcfde019645db5be0fbfe7ff2eb29da936a725d124e2b3cb8c342f3d4"
+    },
+    {
+      "ma": "freesound 399449",
+      "ten": "cemeterygate16.aif",
+      "nguoi_thu": "celadon_noise",
+      "giay_phep": "CC0 1.0",
+      "sha256": "77704a87b6905bfe60a8b78f31c873a5cccb078f3da06d13b6fdccd8b5a5af1a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "metal creaking and groaning under stress",
+  "tep": [
+    {
+      "tep": "SFX-052-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.849,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.63,
+      "san_dbfs": -56.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-052-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.076,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.46,
+      "san_dbfs": -62.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-052-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.17,
+      "san_dbfs": -54.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-052-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.84,
+      "san_dbfs": -60.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-052-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.23,
+      "san_dbfs": -44.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-052-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.71,
+      "san_dbfs": -47.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5201,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,85 / 3,30 / 3,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,9–8,6 dB; biến thể khác nhau 12,9–20,3 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/25/54/16/6; 02: 15/33/42/10/0; 03: 0/24/76/0/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,58), gần với Tấm thép kéo lê (SFX-064), Tấm thép rơi (SFX-063); 02 hạng 4 (khớp 0,46), gần với Thép co giãn vì lạnh (SFX-080), Xích bánh nghiến băng (SFX-027); 03 hạng 6 (khớp 0,46), gần với Tấm thép kéo lê (SFX-064), Khủng long lớn gầm (SFX-203).",
+    "Ba nguồn cọt kẹt khác nhau (lệch 12,9–20,3 dB). Bản 03 không có gì trên 4,5 kHz, 95% dưới 615 Hz.",
+    "Nguồn: 274085, 323554, 399449 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 03 tối, máy nhầm với tiếng sinh vật. Thêm tiếng thép rít 1–4 kHz.",
+    "Thêm cảm giác căng dần: cao độ hoặc mật độ tăng về cuối."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

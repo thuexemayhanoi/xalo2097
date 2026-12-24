@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-017",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 119455",
+      "ten": "Motorbike Idling.wav",
+      "nguoi_thu": "lmbubec",
+      "giay_phep": "CC0 1.0",
+      "sha256": "91fff81131e9334824aa9ab6a854337425c7e7dc2fc2ed51ebef86a88b50c790"
+    },
+    {
+      "ma": "freesound 160737",
+      "ten": "Mopednoise.mp3",
+      "nguoi_thu": "Izkhanilov",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a6ed6dc27b17cc644bb774801a265bcdb46a88840234a29585be1cc0b1b0a8b2"
+    },
+    {
+      "ma": "freesound 403893",
+      "ten": "wheel bicycle.wav",
+      "nguoi_thu": "mou_lou",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8b22f7d6a7f8cf1d5782829810575521f89ec59b8cbbd3b8ae20fd140c6b1a38"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a small old motorcycle engine driving on a bumpy road, rattling",
+  "tep": [
+    {
+      "tep": "SFX-017-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.57,
+      "san_dbfs": -27.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00824,
+        0.06231
+      ]
+    },
+    {
+      "tep": "SFX-017-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.42,
+      "san_dbfs": -34.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00086,
+        0.01812
+      ]
+    },
+    {
+      "tep": "SFX-017-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.66,
+      "san_dbfs": -19.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00592,
+        0.16377
+      ]
+    },
+    {
+      "tep": "SFX-017-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.07,
+      "san_dbfs": -26.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00602,
+        0.01868
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1701,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,32 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 6,4–6,8 dB; biến thể khác nhau 6,0 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 18/10/33/33/2; 02: 23/47/12/6/7.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,67), gần với Pa lăng nâng (SFX-066), Máy cày nổ máy (SFX-019); 02 hạng 1 (khớp 0,63), gần với Máy cày nổ máy (SFX-019), Ba gác nổ máy (SFX-016).",
+    "Bản 01 thấy nhiều xung xóc thưa trên nền máy; bản 02 đều hơn, ít xóc.",
+    "Nguồn: 119455, 160737, 403893 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 ít tiếng xóc. Thêm vài cú lắc thùng.",
+    "Hai biến thể chênh 6 dB về mức (−24,6 và −18,7). San lại khi ghép."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "119",
+  "cap_nhat": "2026-12-24"
+}

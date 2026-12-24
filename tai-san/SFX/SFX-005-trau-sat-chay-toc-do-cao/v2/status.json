@@ -1,0 +1,110 @@
+{
+  "ma": "SFX-005",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 134898",
+      "ten": "Truck Driving",
+      "nguoi_thu": "jberkuta14",
+      "giay_phep": "CC0 1.0",
+      "sha256": "affba7aa1e17ad67a12fcf3272b708a679f29ed09bd3f78f07cfd625e7caa036"
+    },
+    {
+      "ma": "freesound 217609",
+      "ten": "Truck Sitting On Side of Street.wav",
+      "nguoi_thu": "Steph_Nii",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e5b0f40792d703e061cbb1684897dda5322d8ebf5d07f07f5f9bfeba5d00fd10"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a heavy truck driving fast on the highway",
+  "tep": [
+    {
+      "tep": "SFX-005-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.17,
+      "san_dbfs": -22.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0173,
+        0.08731
+      ]
+    },
+    {
+      "tep": "SFX-005-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.99,
+      "san_dbfs": -31.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00568,
+        0.01638
+      ]
+    },
+    {
+      "tep": "SFX-005-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.62,
+      "san_dbfs": -17.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00267,
+        0.06329
+      ]
+    },
+    {
+      "tep": "SFX-005-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.03,
+      "san_dbfs": -25.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00176,
+        0.01101
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 501,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,35 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 6,8–8,4 dB; biến thể khác nhau 1,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 20/63/9/5/3; 02: 34/56/5/3/1.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,55), gần với Thành phố ban ngày (SFX-094), Đoàn xe chạy xa (SFX-010); 02 hạng 4 (khớp 0,46), gần với Máy phát điện chạy (SFX-164), Cỗ Máy Gốc rung nhẹ (SFX-051).",
+    "Bản 01 có hai đợt phồng quanh giây 3 và 14 (chênh 5,6 dB), cao độ uốn như xe khác vượt qua. Bản 02 đều hơn.",
+    "Nguồn: 134898, 217609 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Gần giống SFX-011 (lệch 1,4 dB, chung bản thu 134898). Nên đổi nguồn một trong hai mã.",
+    "Bản 01: san hai đợt phồng nếu quay trong cabin.",
+    "Chỉ 9–16% năng lượng trên 250 Hz. Thêm lớp gió và lốp 500–3000 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "118",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,103 @@
+{
+  "ma": "SFX-033",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a giant robot footstep, heavy metallic stomp",
+  "tep": [
+    {
+      "tep": "SFX-033-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.645,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.31,
+      "san_dbfs": -56.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-033-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.514,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.24,
+      "san_dbfs": -64.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-033-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.709,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.74,
+      "san_dbfs": -56.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-033-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.837,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.52,
+      "san_dbfs": -65.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-033-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.647,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.59,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-033-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.757,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.83,
+      "san_dbfs": -60.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 3301,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,65 / 1,71 / 1,65 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 10,2–11,8 dB; biến thể khác nhau 0,9–1,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 81/8/5/2/0; 02: 81/8/4/3/0; 03: 79/8/6/3/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,34), gần với Bước chân robot nhỏ (SFX-035), Container rơi (SFX-140); 02 hạng 4 (khớp 0,29), gần với Container rơi (SFX-140), Bước chân robot 40 m (SFX-034); 03 hạng 2 (khớp 0,28), gần với Container rơi (SFX-140), Bước chân robot 40 m (SFX-034).",
+    "Ảnh phổ: tiếng khớp chuyển, cú dậm ở giây 0,49, rồi tiếng xì. Đúng trình tự một bước.",
+    "79–81% năng lượng dưới 80 Hz, chỉ khoảng 7% trên 250 Hz.",
+    "Nguồn: tổng hợp hoàn toàn, không dùng bản thu; thuộc chủ dự án.",
+    "Đã chạy lại script bản 01: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Loa điện thoại phát rất yếu. Thêm cú chạm thép và đất 250–2000 Hz.",
+    "Hoàn toàn tổng hợp, ba biến thể gần nhau (0,9–1,4 dB). Trộn một bản thu va đập."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "120",
+  "cap_nhat": "2026-12-24"
+}

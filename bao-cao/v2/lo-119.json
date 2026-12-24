@@ -1,0 +1,284 @@
+[
+ {
+  "ma": "SFX-012",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 18,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 17,30 / 17,30 / 17,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,4–7,3 dB; biến thể khác nhau 0,3–0,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 9/8/45/36/2; 02: 8/8/45/37/2; 03: 9/8/45/37/2.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,67), gần với Còi tàu (SFX-184), Trâu Sắt còi hơi (SFX-009); 02 hạng 1 (khớp 0,70), gần với Còi tàu (SFX-184), Trâu Sắt còi hơi (SFX-009); 03 hạng 1 (khớp 0,71), gần với Còi tàu (SFX-184), Trâu Sắt còi hơi (SFX-009).",
+   "Đếm được 12 hồi còi cách nhau 1,2 giây. Bản 01 đo được 12 cao độ khác nhau, 199–755 Hz.",
+   "Sáu bản thu còi thật, mỗi bản dùng nhiều cao độ.",
+   "Nguồn: 164626, 164627, 175842, 175844, 322129, 406165 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể chỉ đổi thứ tự (lệch 0,3–0,4 dB).",
+   "Khoảng cách 1,2 giây đều nhau. Lệch nhẹ 0,1–0,2 giây sẽ tự nhiên hơn."
+  ],
+  "nhan_xet": "Đủ 12 còi, mỗi xe một cao độ, đúng 17,3 giây. Đây là món đáp ứng yêu cầu rõ nhất của lô. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-014",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,73 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 6,9–7,8 dB; biến thể khác nhau 0,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 12/23/38/19/8; 02: 11/24/38/18/9.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 3 (khớp 0,42), gần với Bầy 10.000 drone gần (SFX-174), Robot đứng dậy (SFX-036); 02 hạng 6 (khớp 0,43), gần với Đĩa bay vụt qua (SFX-213), Bầy 10.000 drone gần (SFX-174).",
+   "Ảnh phổ: bó nhiều vạch mô-tơ dâng rồi hạ; 01 một chu kỳ 20 giây, 02 hai chu kỳ.",
+   "Nguồn: 262603 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Phổ trung bình hai biến thể gần giống (0,4 dB), chỉ khác đường cao độ.",
+   "Bản thu là lốp xe đạp, có xung nhọn (đỉnh cao hơn mức trung bình 21 dB). Nén nhẹ để nâng thân tiếng.",
+   "Thêm nền trầm của xe tải nặng."
+  ],
+  "nhan_xet": "Có nhiều mô-tơ cùng tăng tốc, đúng ý bầy xe. Phần thân xe tải còn mỏng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-016",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 4,30 / 4,30 / 4,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,9–9,4 dB; biến thể khác nhau 6,0–12,1 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 20/51/11/14/2; 02: 8/6/77/6/3; 03: 73/19/2/3/1.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,64), gần với Ba gác chạy đường xấu (SFX-017), Máy cày nổ máy (SFX-019); 02 hạng 1 (khớp 0,63), gần với Máy cày nổ máy (SFX-019), Trâu Sắt đề máy hụt (SFX-001); 03 hạng 1 (khớp 0,63), gần với Máy cày nổ máy (SFX-019), Trâu Sắt đề máy hụt (SFX-001).",
+   "Ba bản thu đạp máy khác nhau: 01 có 51% ở 80–250 Hz, 02 có 77% ở 250–1000 Hz, 03 có 73% dưới 80 Hz.",
+   "Nguồn: 153578, 202809, 321073 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Dài 4,3 giây, hơn yêu cầu 0,3 giây.",
+   "Ba biến thể như ba xe (6,0–12,1 dB). Mỗi xe ba gác nên giữ một biến thể."
+  ],
+  "nhan_xet": "Đạp máy rồi nổ, máy nhận đúng cả ba lần. Nguồn thật và đa dạng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-017",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,32 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 6,4–6,8 dB; biến thể khác nhau 6,0 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 18/10/33/33/2; 02: 23/47/12/6/7.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,67), gần với Pa lăng nâng (SFX-066), Máy cày nổ máy (SFX-019); 02 hạng 1 (khớp 0,63), gần với Máy cày nổ máy (SFX-019), Ba gác nổ máy (SFX-016).",
+   "Bản 01 thấy nhiều xung xóc thưa trên nền máy; bản 02 đều hơn, ít xóc.",
+   "Nguồn: 119455, 160737, 403893 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02 ít tiếng xóc. Thêm vài cú lắc thùng.",
+   "Hai biến thể chênh 6 dB về mức (−24,6 và −18,7). San lại khi ghép."
+  ],
+  "nhan_xet": "Máy nhỏ kèm tiếng lắc, đúng xe ba gác đường xấu. Nên ưu tiên bản 01. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-018",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,74 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,4–9,3 dB; biến thể khác nhau 1,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 30/28/5/34/3; 02: 54/29/7/7/4.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,61), gần với Máy xúc làm việc (SFX-020), Máy ủi khổng lồ di chuyển (SFX-021); 02 hạng 3 (khớp 0,59), gần với Máy ủi khổng lồ di chuyển (SFX-021), Máy xúc làm việc (SFX-020).",
+   "Ảnh phổ: thấy rõ các vạch bíp lùi ngắt quãng trên nền máy. Có hai bản thu xe nâng thật.",
+   "Nguồn: 197166, 340635, 340637 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02 máy nhầm với máy xúc, máy ủi. Tăng tiếng bíp thêm 2–3 dB."
+  ],
+  "nhan_xet": "Tiếng bíp lùi giúp nhận ra ngay. Bản 01 tốt hơn bản 02. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-019",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 13,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 4,30 / 4,30 / 4,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,1–9,3 dB; biến thể khác nhau 3,6–5,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 27/31/33/6/1; 02: 68/11/7/6/1; 03: 27/17/33/21/1.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 3 (khớp 0,56), gần với Ba gác nổ máy (SFX-016), Trâu Sắt đề máy hụt (SFX-001); 02 hạng 3 (khớp 0,51), gần với Máy ủi khổng lồ di chuyển (SFX-021), Máy xúc làm việc (SFX-020); 03 hạng 5 (khớp 0,44), gần với Xe lật (SFX-128), Robot ngã (SFX-037).",
+   "Bản 02 không thấy pha đề: mức chỉ dao động khoảng 4 dB từ đầu đến cuối.",
+   "Bản 01 lấy từ một động cơ nhỏ, bản 03 là máy cày thật.",
+   "Nguồn: 165167, 256808, 321073 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02: ghép 0,5–0,8 giây tiếng đề ở đầu.",
+   "Dài 4,3 giây, hơn yêu cầu 0,3 giây."
+  ],
+  "nhan_xet": "Bản 03 đúng món nhất. Bản 02 là máy đang chạy, chưa phải nổ máy. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-021",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 14,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,07 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 5,0–6,4 dB; biến thể khác nhau 1,5 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 40/17/29/11/2; 02: 42/16/28/11/2.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,70), gần với Tàu hàng chạy đều (SFX-176), Cơ cấu đèn hải đăng quay (SFX-195); 02 hạng 1 (khớp 0,73), gần với Máy xúc làm việc (SFX-020), Cần cẩu cổng di chuyển (SFX-050).",
+   "Khoảng 1,5–2 giây cuối vòng mức tụt 7–8 dB, dải cao mất hẳn từ giây 18,9.",
+   "Nguồn: 134897 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Đoạn cuối vòng tối và nhỏ đi, lặp lại sẽ lộ. Cắt bỏ 2 giây cuối rồi nối lại.",
+   "Chỉ một bản thu xe ben, hai biến thể lệch 1,5 dB."
+  ],
+  "nhan_xet": "Tiếng máy nặng, máy nhận đúng cả hai bản. Lỗi cuối vòng nên sửa sớm. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-023",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 3,81 / 4,10 / 3,80 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,3–8,9 dB; biến thể khác nhau 2,2–3,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 4/6/83/6/1; 02: 6/5/75/12/2; 03: 6/5/84/4/0.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,62), gần với Tàu cao tốc vụt qua (SFX-180), Lốp lăn trên cát (SFX-026); 02 hạng 5 (khớp 0,49), gần với Quái vật biển rống (SFX-206), Khủng long lớn gầm (SFX-203); 03 hạng 1 (khớp 0,60), gần với Tàu cao tốc vụt qua (SFX-180), Lốp lăn trên cát (SFX-026).",
+   "Ảnh phổ: cao độ tụt rõ lúc xe đi ngang, mức lên rồi xuống. Đúng dáng vụt qua.",
+   "Nguồn: 106559, 350674 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02 dài 4,1 giây, hơn trần 0,1 giây.",
+   "Bản 02 máy nhầm với tiếng gầm. Bớt dải 100–300 Hz.",
+   "Bản 01 và 03 cùng nguồn (2,2 dB)."
+  ],
+  "nhan_xet": "Hiệu ứng vụt qua rõ và tự nhiên. Bản 01 dùng trước. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-025",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,12 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 7,0–8,4 dB; biến thể khác nhau 4,1 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 16/22/35/22/1; 02: 19/24/16/36/5.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,63), gần với Động đất rền (SFX-208), Robot Núi đứng dậy (SFX-047); 02 hạng 1 (khớp 0,63), gần với Băng nứt xa (SFX-086), Động đất rền (SFX-208).",
+   "Bản 01 mức −25,2 dB, bản 02 −32,8 dB: chênh 7,6 dB. Bản 02 có tiếng lách tách dồn ba cụm, cách nhau khoảng 7 giây.",
+   "Nguồn: 97605, 262603 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02 quá nhỏ và nhiều xung nhọn (đỉnh cao hơn mức trung bình 28,8 dB). Nén rồi nâng 6–7 dB."
+  ],
+  "nhan_xet": "Tiếng lạo xạo hợp mặt băng, máy nhận đúng cả hai. Cần cân mức bản 02. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-028",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 1,79 / 2,12 / 1,83 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,7–8,5 dB; biến thể khác nhau 2,4–11,8 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 26/16/19/34/4; 02: 1/0/54/43/2; 03: 30/14/19/33/4.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,63), gần với Nắp máy mở (SFX-078), Cửa cuốn gara đóng (SFX-107); 02 hạng 2 (khớp 0,53), gần với Kim loại căng trước khi gập (SFX-052), Nắp máy mở (SFX-078); 03 hạng 1 (khớp 0,61), gần với Xe lật (SFX-128), Cửa cuốn gara đóng (SFX-107).",
+   "Ảnh phổ bản 01: cọt kẹt uốn cao độ khoảng 1 giây rồi hai cú cạch. Đúng trình tự mở cửa.",
+   "Nguồn: 275471, 383816 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Nguồn là cửa gỗ cũ, chưa có tiếng tay nắm và thép xe tải. Thêm cú bật khóa thép ở đầu.",
+   "Bản 01 và 03 cùng nguồn (2,4 dB)."
+  ],
+  "nhan_xet": "Trình tự mở cửa rõ. Chất cửa cũ hợp cabin 1998, nhưng cần thêm thép. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

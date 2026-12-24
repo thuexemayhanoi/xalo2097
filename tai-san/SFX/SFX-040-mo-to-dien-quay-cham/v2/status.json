@@ -1,0 +1,94 @@
+{
+  "ma": "SFX-040",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "an electric motor humming slowly",
+  "tep": [
+    {
+      "tep": "SFX-040-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.13,
+      "san_dbfs": -15.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.04069,
+        0.06657
+      ]
+    },
+    {
+      "tep": "SFX-040-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.81,
+      "san_dbfs": -25.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00743,
+        0.0237
+      ]
+    },
+    {
+      "tep": "SFX-040-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.97,
+      "san_dbfs": -14.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.07709,
+        0.08547
+      ]
+    },
+    {
+      "tep": "SFX-040-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.83,
+      "san_dbfs": -24.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01205,
+        0.02545
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4001,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 16,
+    "do_day": 12,
+    "hop_the_gioi": 11,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,90 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,7–9,8 dB; biến thể khác nhau 4,6 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 17/15/46/21/0; 02: 0/35/30/33/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 7 (khớp 0,33), gần với Cơ cấu đèn hải đăng quay (SFX-195), Rung trong khoang phóng (SFX-197); 02 hạng 8 (khớp 0,37), gần với Máy ủi khổng lồ di chuyển (SFX-021), Cơ cấu đèn hải đăng quay (SFX-195).",
+    "Các vạch hài đứng yên, mức chỉ dao động 0,2–0,3 dB trong 20 giây.",
+    "Nguồn: tổng hợp hoàn toàn, không dùng bản thu; thuộc chủ dự án.",
+    "Đã chạy lại script bản 01: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Quá đều, dễ lộ tiếng tổng hợp. Thêm dao động tốc độ 1–2% và tiếng ổ bi.",
+    "Máy nhầm với cơ cấu quay lớn và máy ủi."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "120",
+  "cap_nhat": "2026-12-24"
+}

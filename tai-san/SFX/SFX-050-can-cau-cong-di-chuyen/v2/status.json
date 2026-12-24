@@ -1,0 +1,109 @@
+{
+  "ma": "SFX-050",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340633",
+      "ten": "Factory_Crane_Roll_Long.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "bfcf2865fe728f05d9205f3f22da2def109752e5edb2fe0988b41141f13b3fd2"
+    },
+    {
+      "ma": "freesound 394731",
+      "ten": "Humming Electric Sound.mp3",
+      "nguoi_thu": "jasonlee3071",
+      "giay_phep": "CC0 1.0",
+      "sha256": "770017c5a45e665662a1f01878ec2ac6726b598d32694e8acdbc8b1f85d96f84"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a gantry crane moving on rails, metal rumbling and squeaking",
+  "tep": [
+    {
+      "tep": "SFX-050-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.97,
+      "san_dbfs": -21.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01321,
+        0.05091
+      ]
+    },
+    {
+      "tep": "SFX-050-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.96,
+      "san_dbfs": -28.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00347,
+        0.01597
+      ]
+    },
+    {
+      "tep": "SFX-050-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.39,
+      "san_dbfs": -23.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0108,
+        0.10465
+      ]
+    },
+    {
+      "tep": "SFX-050-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.82,
+      "san_dbfs": -33.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00023,
+        0.0181
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5001,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,26 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 7,0–9,4 dB; biến thể khác nhau 3,8 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 2/19/53/25/1; 02: 13/48/15/22/1.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,59), gần với Máy ủi khổng lồ di chuyển (SFX-021), Tàu hàng chạy đều (SFX-176); 02 hạng 1 (khớp 0,62), gần với Cơ cấu đèn hải đăng quay (SFX-195), Tàu cao tốc bên trong (SFX-179).",
+    "Nguồn là cẩu nhà máy lăn thật và tiếng ù điện. Bản 02 cuối vòng tụt 6–7 dB.",
+    "Nguồn: 340633, 394731 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02: san đoạn cuối vòng.",
+    "Thêm tiếng bánh thép qua mối ray cho rõ cẩu cổng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

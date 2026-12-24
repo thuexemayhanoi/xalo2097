@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-013",
+  "diem": {
+   "nhan_ra": 9,
+   "thoi_luong_nhip": 13,
+   "do_day": 11,
+   "hop_the_gioi": 10,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,18 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,6–9,7 dB; biến thể khác nhau 1,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 51/19/23/2/1; 02: 46/19/23/3/1.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 24 (khớp 0,31), gần với Máy phát điện chạy (SFX-164), Máy chủ chạy nền (SFX-150); 02 hạng 31 (khớp 0,21), gần với Máy chủ chạy nền (SFX-150), Máy phát điện chạy (SFX-164).",
+   "46–51% năng lượng dưới 80 Hz, có vạch 30, 60, 110 Hz như tiếng ù điện. Mức phồng xẹp 5,7–6,5 dB mỗi 4 giây.",
+   "Bản thu gốc tự ghi là tiếng tổng hợp, không có tiếng lốp.",
+   "Nguồn: 133751 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hạ dải dưới 80 Hz ít nhất 10–12 dB.",
+   "Thêm lớp lốp 500–3000 Hz và tiếng rít mô-tơ nhẹ 1–4 kHz. Có thể lấy 170421 (xe điện thật chạy qua, CC0).",
+   "San mức để bỏ nhịp phồng 4 giây."
+  ],
+  "nhan_xet": "Máy nghe ra máy phát điện và phòng máy chủ, không ra xe. Tiếng ầm nặng, trái với chữ \"lướt êm\". Cần làm lại lớp nền rồi chấm lại. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

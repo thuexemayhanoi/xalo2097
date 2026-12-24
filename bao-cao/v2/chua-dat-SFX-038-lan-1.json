@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "SFX-038",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 13,
+   "do_day": 10,
+   "hop_the_gioi": 10,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 3,04 / 3,10 / 2,97 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,6–8,3 dB; biến thể khác nhau 4,0–8,3 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/3/14/1/82; 02: 0/3/13/1/82; 03: 0/3/14/1/82.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 4 (khớp 0,58), gần với Cổng thu phí đóng (SFX-161), Cổng thu phí mở (SFX-162); 02 hạng 10 (khớp 0,50), gần với Bước chân robot nhỏ (SFX-035), Phanh tàu hỏng (SFX-181); 03 hạng 11 (khớp 0,50), gần với Bước chân robot nhỏ (SFX-035), Cổng thu phí đóng (SFX-161).",
+   "82% năng lượng trên 4000 Hz, một dải rít đứng yên 4–8 kHz trong khoảng 1,5 giây đầu.",
+   "Ba cú gõ ở khoảng giây 0, 1,1 và 2,0. Không thấy cao độ dâng theo hành trình.",
+   "Bản thu gốc mô tả là tiếng khoan công trường kèm tiếng búa, không phải thủy lực.",
+   "Nguồn: 187865 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Đã chạy lại script bản 01: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bỏ 187865. Dùng 340686 (tay lái thủy lực) hoặc 340648, đều CC0.",
+   "Bật lớp tổng hợp thủy lực dâng 150–900 Hz.",
+   "Kết bằng một cú chặn thép và tiếng xì ngắn."
+  ],
+  "nhan_xet": "Nguồn không đúng món, máy nghe ra cổng chắn, bước robot và phanh tàu. Cần đổi nguồn rồi chấm lại. SFX-039 cùng cặp làm tốt hơn, có thể theo cách đó. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

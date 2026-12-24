@@ -1,0 +1,123 @@
+{
+  "ma": "SFX-043",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 136762",
+      "ten": "MECH007",
+      "nguoi_thu": "mitchelk",
+      "giay_phep": "CC0 1.0",
+      "sha256": "73eac3259b1c734b041985c6b9abb63a30a0e7fb7847a71f3a029557a0e8a2e0"
+    },
+    {
+      "ma": "freesound 319527",
+      "ten": "metal-fork-scrape-02.wav",
+      "nguoi_thu": "Vehicle",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6c61cda497bcae57ab3564c8aef6858ac6a6e0b64ad589f767a8f0a23f38af5d"
+    },
+    {
+      "ma": "freesound 388555",
+      "ten": "caja4.wav",
+      "nguoi_thu": "suzenako",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ccf0489e3d4634979636f235c9f27096e6f6c68c77f2bd3d3c0c2289848b31fd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a robotic metal claw clamping shut",
+  "tep": [
+    {
+      "tep": "SFX-043-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.078,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.68,
+      "san_dbfs": -57.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-043-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.403,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.05,
+      "san_dbfs": -69.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-043-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.162,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.54,
+      "san_dbfs": -59.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-043-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.566,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.58,
+      "san_dbfs": -67.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-043-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.163,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.56,
+      "san_dbfs": -59.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-043-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.562,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.44,
+      "san_dbfs": -67.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4301,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,08 / 1,16 / 1,16 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,8–10,3 dB; biến thể khác nhau 3,8–9,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 1/9/40/30/21; 02: 0/1/1/66/31; 03: 0/2/13/64/21.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,51), gần với Cửa thép bị húc (SFX-143), Gõ búa lên thép (SFX-059); 02 hạng 1 (khớp 0,48), gần với Trâu Sắt khóa khớp (SFX-032), Cột đèn đổ (SFX-139); 03 hạng 2 (khớp 0,54), gần với Máy ép xe (SFX-075), Bước chân robot nhỏ (SFX-035).",
+    "Ba nguồn khác nhau, mỗi bản một cú kẹp gọn 1,08–1,16 giây.",
+    "Nguồn: 136762, 319527, 388555 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 03 máy nhầm với vật kim loại khác. Thêm tiếng khớp chạy trước cú kẹp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

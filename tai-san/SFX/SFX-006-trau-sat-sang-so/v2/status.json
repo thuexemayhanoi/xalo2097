@@ -1,66 +1,110 @@
 {
   "ma": "SFX-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 344567",
+      "ten": "Car_BackingUp_Gear_Shifting .wav",
+      "nguoi_thu": "kmyers1316",
+      "giay_phep": "CC0 1.0",
+      "sha256": "91456708bf5a8697f3f25c249063b2222998625dfee3e2b4016ca1ff912ca021"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a truck shifting gears",
   "tep": [
     {
       "tep": "SFX-006-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.241,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.01,
+      "san_dbfs": -42.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-006-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.861,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.83,
+      "san_dbfs": -35.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-006-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.51,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.28,
+      "san_dbfs": -42.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-006-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.616,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.55,
+      "san_dbfs": -35.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-006-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.768,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.85,
+      "san_dbfs": -43.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-006-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -33.474,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.58,
+      "san_dbfs": -35.6,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 601,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 3,30 / 3,30 / 3,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 5,7–7,3 dB; biến thể khác nhau 0,4–0,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 27/23/22/23/4; 02: 28/23/22/23/4; 03: 28/21/22/24/5.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,61), gần với Trâu Sắt tắt máy (SFX-008), Trâu Sắt chạy tốc độ cao (SFX-005); 02 hạng 4 (khớp 0,64), gần với Trâu Sắt chạy tốc độ cao (SFX-005), Đoàn xe chạy qua gần (SFX-011); 03 hạng 3 (khớp 0,64), gần với Trâu Sắt tắt máy (SFX-008), Trâu Sắt chạy tốc độ cao (SFX-005).",
+    "Ảnh phổ: đoạn ga, hụt khoảng 1 giây, rồi vào số mới. Đúng trình tự sang số.",
+    "Nguồn: 344567 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể gần như giống nhau (0,4–0,9 dB), cùng một bản thu.",
+    "Nguồn là ô tô con, tiếng cần số nhẹ. Thêm cú gạt cần thép và tiếng xả hơi ngắn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "118",
+  "cap_nhat": "2026-12-24"
 }

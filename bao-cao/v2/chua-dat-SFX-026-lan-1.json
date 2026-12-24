@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-026",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 12,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,28 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 9,2–9,5 dB; biến thể khác nhau 2,6 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 3/57/19/12/10; 02: 3/57/17/12/10.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,46), gần với Lốp lăn trên băng (SFX-025), Mũi tàu rẽ nước (SFX-189); 02 hạng 2 (khớp 0,45), gần với Mũi tàu rẽ nước (SFX-189), Tuyết lở ập xuống (SFX-209).",
+   "67–69% năng lượng nằm trong dải máy xe 130–420 Hz, chỉ 21–22% trên 1000 Hz.",
+   "Cú tụt cao độ của máy xe lặp ba lần trong 20 giây (mỗi 6,4 giây).",
+   "Nguồn: 319395 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hạ các vạch 150–180 và 300–360 Hz ít nhất 15 dB, hoặc lọc bỏ dưới 300 Hz.",
+   "Trộn thêm 152657 hoặc 218301 (bánh xe trên sỏi, đất, CC0) và nhiễu cát 1–6 kHz.",
+   "Dùng đoạn dài hơn để không lộ nhịp 6,4 giây."
+  ],
+  "nhan_xet": "Tiếng máy xe lấn tiếng lốp, nên phổ giống xe đua đường đất hơn là lốp trên cát. Mẫu lặp dễ nhận ra. Phần cát có sẵn, chỉ cần đưa lên trước. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

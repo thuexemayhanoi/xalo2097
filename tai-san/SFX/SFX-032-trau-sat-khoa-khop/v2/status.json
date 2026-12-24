@@ -1,0 +1,110 @@
+{
+  "ma": "SFX-032",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a heavy metal joint locking into place with a loud clank",
+  "tep": [
+    {
+      "tep": "SFX-032-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.917,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.84,
+      "san_dbfs": -62.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-032-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.193,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.76,
+      "san_dbfs": -64.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-032-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.953,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.63,
+      "san_dbfs": -59.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-032-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.238,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.23,
+      "san_dbfs": -67.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-032-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.841,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.72,
+      "san_dbfs": -56.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-032-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.221,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.65,
+      "san_dbfs": -70.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 3201,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 16,
+    "do_day": 11,
+    "hop_the_gioi": 11,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 0,92 / 0,95 / 0,84 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 10,6–11,0 dB; biến thể khác nhau 1,1–2,7 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/2/94/3; 02: 0/0/2/95/3; 03: 0/0/2/94/4.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 6 (khớp 0,52), gần với Gõ búa lên thép (SFX-059), Lắp đoạn ray gấp (SFX-183); 02 hạng 6 (khớp 0,49), gần với Gõ búa lên thép (SFX-059), Cột đèn đổ (SFX-139); 03 hạng 5 (khớp 0,48), gần với Đinh ốc rơi sàn (SFX-062), Gõ búa lên thép (SFX-059).",
+    "94–95% năng lượng ở 1000–4000 Hz, một vạch ngân 3,2 kHz kéo gần hết bài, gần như 0% dưới 250 Hz.",
+    "Nguồn: 351312 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Nguồn là búa đập cọc nên máy nghe ra tiếng gõ kim loại. Thêm cú chốt trầm 80–250 Hz.",
+    "Hạ vạch 3,2 kHz khoảng 6 dB cho bớt ngân."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "120",
+  "cap_nhat": "2026-12-24"
+}

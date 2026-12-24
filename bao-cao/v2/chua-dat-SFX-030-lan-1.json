@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-030",
+  "diem": {
+   "nhan_ra": 10,
+   "thoi_luong_nhip": 13,
+   "do_day": 10,
+   "hop_the_gioi": 10,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 4,30 / 4,30 / 4,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 5,0–6,6 dB; biến thể khác nhau 1,8–4,5 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/12/63/18/7; 02: 0/11/64/19/7; 03: 0/11/65/17/7.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 7 (khớp 0,36), gần với Máy nén khí chạy (SFX-068), Máy phát điện chạy (SFX-164); 02 hạng 4 (khớp 0,37), gần với Máy nén khí chạy (SFX-068), Máy phát điện chạy (SFX-164); 03 hạng 11 (khớp 0,37), gần với Máy nén khí chạy (SFX-068), Máy phát điện chạy (SFX-164).",
+   "Ảnh phổ: các vạch ngang đứng yên ở khoảng 200, 370, 630 Hz từ mẫu đầu đến cuối. Không có cú bóp cò, không có tiếng chất lỏng.",
+   "Nguồn duy nhất là máy nén khí. Máy đặt SFX-068 lên đầu ở cả ba bản.",
+   "Nguồn: 328752 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Thêm tiếng cắm vòi và rút vòi: 379043, 379045 (cùng bộ thu lúc đổ xăng, CC0).",
+   "Thêm tiếng xăng chảy 500–4000 Hz, cao độ dâng dần khi bình đầy.",
+   "Hạ nền máy bơm khoảng 8 dB, rút còn dưới 4 giây."
+  ],
+  "nhan_xet": "Hiện là tiếng máy nén khí chạy đều. Không có dấu hiệu nào của việc bơm xăng. Dễ trùng với tiếng máy nén khí SFX-068. Cần thêm ba lớp trên. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

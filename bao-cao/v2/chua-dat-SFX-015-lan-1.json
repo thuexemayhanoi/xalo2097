@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-015",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 14,
+   "do_day": 10,
+   "hop_the_gioi": 11,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 0,57 / 0,59 / 0,54 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 9,7–10,1 dB; biến thể khác nhau 1,4–2,8 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/1/11/88; 02: 0/0/1/32/66; 03: 0/0/1/7/92.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 4 (khớp 0,42), gần với Lắp đoạn ray gấp (SFX-183), Tay kẹp đóng (SFX-043); 02 hạng 4 (khớp 0,42), gần với Lắp đoạn ray gấp (SFX-183), Tay kẹp đóng (SFX-043); 03 hạng 3 (khớp 0,42), gần với Tay kẹp đóng (SFX-043), Lắp đoạn ray gấp (SFX-183).",
+   "66–92% năng lượng trên 4000 Hz, 0% dưới 250 Hz. Hai vạch ngân ở khoảng 4 và 6 kHz.",
+   "Chỉ dài 0,54–0,59 giây, sát mức tối thiểu 0,5.",
+   "Nguồn: 386196 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hạ bản 386196 còn 0,4–0,5.",
+   "Thêm cú khóa nặng 80–300 Hz (340632 hoặc 59317, đều CC0).",
+   "Thêm hai, ba tiếng lẫy trước cú khóa, kéo dài khoảng 0,9–1,2 giây."
+  ],
+  "nhan_xet": "Là một tiếng \"keng\" cao và mỏng, không phải cú khóa bánh xe tuần tra. Đúng loại kim loại nhưng thiếu sức nặng. Sửa nhanh bằng cách thêm lớp trầm. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

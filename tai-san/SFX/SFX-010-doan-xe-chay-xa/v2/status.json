@@ -1,0 +1,110 @@
+{
+  "ma": "SFX-010",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 134898",
+      "ten": "Truck Driving",
+      "nguoi_thu": "jberkuta14",
+      "giay_phep": "CC0 1.0",
+      "sha256": "affba7aa1e17ad67a12fcf3272b708a679f29ed09bd3f78f07cfd625e7caa036"
+    },
+    {
+      "ma": "freesound 160684",
+      "ten": "Fast Traffic on the Highway",
+      "nguoi_thu": "antique98",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7aec18c5ffd376c611adaa193f5e43d7064b0ae9ad8304fce4f2b5da137a81b6"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a convoy of trucks driving in the distance",
+  "tep": [
+    {
+      "tep": "SFX-010-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.02,
+      "san_dbfs": -24.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00045,
+        0.0114
+      ]
+    },
+    {
+      "tep": "SFX-010-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.14,
+      "san_dbfs": -32.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0003,
+        0.00518
+      ]
+    },
+    {
+      "tep": "SFX-010-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.33,
+      "san_dbfs": -18.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00455,
+        0.02641
+      ]
+    },
+    {
+      "tep": "SFX-010-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.56,
+      "san_dbfs": -27.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0033,
+        0.00968
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1001,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,34 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 7,1–8,3 dB; biến thể khác nhau 4,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 40/53/7/0/0; 02: 18/47/28/7/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 7 (khớp 0,49), gần với Bão tuyết (SFX-084), Giàn khoan bước đi (SFX-049); 02 hạng 9 (khớp 0,44), gần với Bão tuyết (SFX-084), Tàu cao tốc bên trong (SFX-179).",
+    "Bản 01 có 93% năng lượng dưới 250 Hz và hai đợt phồng 7,6 dB, bản 02 nền đều hơn.",
+    "Nguồn: 134898, 160684 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Máy nhầm với bão và tiếng ầm lớn. Thêm vài tiếng máy riêng lẻ 150–600 Hz để ra \"nhiều xe\".",
+    "Bản 01 chỉ có 7% năng lượng trên 250 Hz, loa điện thoại phát rất nhỏ.",
+    "Dùng chung bản thu 134898 với SFX-005 và SFX-011."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "118",
+  "cap_nhat": "2026-12-24"
+}

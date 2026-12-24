@@ -1,0 +1,13 @@
+{
+  "ma": "SFX-034",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Đạt 4 điều kiện V1 trên tệp V2: máy nhận đúng món hạng 1 cả ba bản; đúng loại một lần, không vỡ tiếng (đỉnh −4,0 dB, 0 mẫu chạm trần); tệp mở được, có preview.png và status.json; nguồn CC0, không nhãn hiệu, không địa danh. Dài 4,05–4,10 giây, hơn trần 4 giây rất ít. Chưa có người nghe.",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-024",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 13,
+   "do_day": 9,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 1,83 / 1,87 / 1,83 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,7–7,2 dB; biến thể khác nhau 1,6–3,8 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 60/6/0/0/32; 02: 64/8/0/0/26; 03: 55/12/0/0/32.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 7 (khớp 0,48), gần với Van xả áp (SFX-053), Cửa sắt hầm đóng (SFX-108); 02 hạng 11 (khớp 0,47), gần với Bước chân robot 9 m (SFX-033), Bước chân robot nhỏ (SFX-035); 03 hạng 5 (khớp 0,50), gần với Van xả áp (SFX-053), Container rơi (SFX-140).",
+   "55–64% năng lượng dưới 80 Hz, 0% ở 250–4000 Hz, 26–32% là tiếng xì trên 4000 Hz.",
+   "Dải 250–4000 Hz thấp hơn toàn bài 21–23 dB. Bản 01 và 02 cần 54 và 148 ms để lên đỉnh, bản 03 cần 8 ms.",
+   "Nguồn: 398077, 434429 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Đã chạy lại script bản 01: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Thêm cú nổ đanh 300–4000 Hz, lên đỉnh dưới 5 ms (427592 hoặc 434424, đều CC0).",
+   "Hạ dải dưới 80 Hz khoảng 6 dB.",
+   "Cho tiếng xì nối ngay sau cú nổ, thêm vài tiếng cao su đập."
+  ],
+  "nhan_xet": "Có tiếng ầm và tiếng xì, nhưng không có cú nổ sắc. Trên loa điện thoại chỉ còn tiếng xì. Máy nghe ra van xả và bước chân robot. Cần thêm lớp nổ rồi chấm lại. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

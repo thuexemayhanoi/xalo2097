@@ -1,66 +1,124 @@
 {
   "ma": "SFX-029",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 32415",
+      "ten": "car-door_slam.wav",
+      "nguoi_thu": "KRAFTWERK2K1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "674692cb532257d4c2e46e756b1260a79a6770675b1dc68ac704d3467c01739a"
+    },
+    {
+      "ma": "freesound 361823",
+      "ten": "Truck Door Open and Close",
+      "nguoi_thu": "josepharaoh99",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4116d5ecfb71721c7655be117a66574d72a26fa92f71ea4e0f8358b802348c0a"
+    },
+    {
+      "ma": "freesound 387983",
+      "ten": "Car Door Open and Close 01.wav",
+      "nguoi_thu": "DCPoke",
+      "giay_phep": "CC0 1.0",
+      "sha256": "cb3d31b4d5e66e8343a80ab6cebb6d4199f248fd141488cd69431a79ca3d50cf"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a truck door slamming shut",
   "tep": [
     {
       "tep": "SFX-029-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.974,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.105,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.27,
+      "san_dbfs": -60.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-029-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.325,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.089,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.2,
+      "san_dbfs": -64.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-029-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.968,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 0.817,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.86,
+      "san_dbfs": -59.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-029-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.321,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 0.954,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.14,
+      "san_dbfs": -61.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-029-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.967,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.8,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.17,
+      "san_dbfs": -79.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-029-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.311,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.8,
+      "dinh_dbfs": -12.24,
+      "rms_dbfs": -35.17,
+      "san_dbfs": -84.2,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2901,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,11 / 0,82 / 1,80 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 5,0–8,2 dB; biến thể khác nhau 4,9–8,0 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 14/34/26/21/4; 02: 32/29/30/4/1; 03: 5/22/57/15/1.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,65), gần với Nắp máy đóng (SFX-079), Cửa thép bị húc (SFX-143); 02 hạng 2 (khớp 0,58), gần với Nắp máy đóng (SFX-079), Nắp máy mở (SFX-078); 03 hạng 2 (khớp 0,55), gần với Nắp máy đóng (SFX-079), Xe đâm nhẹ (SFX-126).",
+    "Lên đỉnh trong 8 ms ở bản 01, có một cú đóng gọn. Bản 03 có cú thứ hai ở giây 1,36.",
+    "Nguồn: 32415, 361823, 387983 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 03 có hai cú đóng. Cắt cú sau hoặc ghi chú là cửa đóng hai lần.",
+    "Máy hay nhầm với đóng nắp ca-pô. Thêm tiếng khóa ăn vào chốt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "120",
+  "cap_nhat": "2026-12-24"
 }

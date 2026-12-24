@@ -1,66 +1,126 @@
 {
   "ma": "SFX-002",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 161578",
+      "ten": "sfx-car-start-1.wav",
+      "nguoi_thu": "davilca",
+      "giay_phep": "CC0 1.0",
+      "sha256": "de216b12b6bfe35946a20ed23fc1285e54d6a0cacb8bfe47559f6299b71c67d4"
+    },
+    {
+      "ma": "freesound 162523",
+      "ten": "23_StartISmall_4062.wav",
+      "nguoi_thu": "Chippy569",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0be45bc3347fd652e2a8eeac35ef24fdc73fbf6f77d5cc3072edb0c3732337ad"
+    },
+    {
+      "ma": "freesound 162528",
+      "ten": "23_StartISmall_D6.wav",
+      "nguoi_thu": "Chippy569",
+      "giay_phep": "CC0 1.0",
+      "sha256": "39c096af7ae07d1766777e9e68a5fd876a2cf2789ab37bfb0edb81d5f49fbfd3"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a diesel truck engine starting up and then idling",
   "tep": [
     {
       "tep": "SFX-002-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -17.87,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.289,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.37,
+      "san_dbfs": -36.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-002-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.745,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.67,
+      "san_dbfs": -48.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-002-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -17.974,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.09,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.42,
+      "san_dbfs": -46.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-002-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.558,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.57,
+      "san_dbfs": -56.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-002-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.32,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.266,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.82,
+      "san_dbfs": -32.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-002-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 8,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.178,
-      "noi_vong_chenh": null,
-      "bytes": 2304044
+      "kenh": 1,
+      "thoi_luong_giay": 8.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.08,
+      "san_dbfs": -39.4,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 201,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 12,
+    "do_day": 14,
+    "hop_the_gioi": 11,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 8,29 / 8,09 / 8,27 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,3–9,3 dB; biến thể khác nhau 11,6–27,0 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 73/23/0/2/1; 02: 25/4/13/26/31; 03: 0/16/20/31/33.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,63), gần với Trâu Sắt đề máy hụt (SFX-001), Máy cày nổ máy (SFX-019); 02 hạng 2 (khớp 0,65), gần với Trâu Sắt đề máy hụt (SFX-001), Máy cày nổ máy (SFX-019); 03 hạng 3 (khớp 0,58), gần với Trâu Sắt đề máy hụt (SFX-001), Máy cày nổ máy (SFX-019).",
+    "Ảnh phổ: 01 đề 0–0,95 giây rồi nổ; 02 có các cú đề đến 1,2 giây rồi nổ từ khoảng 1,4 giây; 03 đề 0–0,8 giây rồi lách tách đều mỗi 0,17–0,18 giây ở mức khoảng −30 dB.",
+    "Yêu cầu \"hụt hai nhịp rồi nổ đều\": không tách được đúng hai nhịp hụt ở cả ba biến thể.",
+    "Nguồn: 161578, 162523, 162528 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể như ba xe khác nhau (lệch 11,6–27 dB). Nên chọn 02 làm bản chính, 01 và 03 lấy cùng nguồn.",
+    "Chưa có đúng hai nhịp hụt. Ghép thêm hai cú đề tắt trước đoạn nổ.",
+    "Nguồn là ô tô con, thiếu lực của động cơ dầu. Thêm lớp trầm 40–120 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "118",
+  "cap_nhat": "2026-12-24"
 }

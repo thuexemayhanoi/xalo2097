@@ -1,0 +1,118 @@
+{
+  "ma": "SFX-023",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 106559",
+      "ten": "rosberg.wav",
+      "nguoi_thu": "Heigh-hoo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2060e7918725517149db686695d1814c1be857f42af4d0d8cb79422f1f92cbea"
+    },
+    {
+      "ma": "freesound 350674",
+      "ten": "Car race, Nordschleife, VLN, single car passing by",
+      "nguoi_thu": "Dominik_W",
+      "giay_phep": "CC0 1.0",
+      "sha256": "434b02c64b2253e2c9fbfe1997db5a0941635002e2e990188aac1240b5743499"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a race car passing by at high speed",
+  "tep": [
+    {
+      "tep": "SFX-023-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.807,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.65,
+      "san_dbfs": -49.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-023-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.924,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.61,
+      "san_dbfs": -60.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-023-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.096,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.94,
+      "san_dbfs": -45.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-023-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.09,
+      "san_dbfs": -50.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-023-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.799,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.79,
+      "san_dbfs": -50.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-023-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.947,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.05,
+      "san_dbfs": -60.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2301,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 3,81 / 4,10 / 3,80 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,3–8,9 dB; biến thể khác nhau 2,2–3,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 4/6/83/6/1; 02: 6/5/75/12/2; 03: 6/5/84/4/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,62), gần với Tàu cao tốc vụt qua (SFX-180), Lốp lăn trên cát (SFX-026); 02 hạng 5 (khớp 0,49), gần với Quái vật biển rống (SFX-206), Khủng long lớn gầm (SFX-203); 03 hạng 1 (khớp 0,60), gần với Tàu cao tốc vụt qua (SFX-180), Lốp lăn trên cát (SFX-026).",
+    "Ảnh phổ: cao độ tụt rõ lúc xe đi ngang, mức lên rồi xuống. Đúng dáng vụt qua.",
+    "Nguồn: 106559, 350674 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 dài 4,1 giây, hơn trần 0,1 giây.",
+    "Bản 02 máy nhầm với tiếng gầm. Bớt dải 100–300 Hz.",
+    "Bản 01 và 03 cùng nguồn (2,2 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "119",
+  "cap_nhat": "2026-12-24"
+}

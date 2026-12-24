@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "SFX-004",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 10,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,43 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,5–9,7 dB; biến thể khác nhau 8,7 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 30/60/6/1/0; 02: 28/51/17/3/0.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 4 (khớp 0,50), gần với Máy ủi khổng lồ di chuyển (SFX-021), Ba gác chạy đường xấu (SFX-017); 02 hạng 4 (khớp 0,49), gần với Máy ủi khổng lồ di chuyển (SFX-021), Trâu Sắt chạy tốc độ cao (SFX-005).",
+   "Cao độ bản 02 tụt 86, 79, 74, 71, 64, 58 Hz rồi nhảy về 84, lặp mỗi 4,0 giây (r = 0,64). Đó là giảm ga, ngược yêu cầu tăng tốc.",
+   "Cao độ bản 01 lên xuống nhiều lần trong khoảng 33–84 Hz, không thành một mạch lên ga.",
+   "Lớp tổng hợp có tăng vòng tua trong công thức, nhưng bản phối chỉ dùng bản thu.",
+   "Nguồn: 113180, 340684 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02: bỏ freesound 340684 (tên gốc là giảm vòng tua). Thay bằng 331336 (xe tải tăng tốc), 393763 (xe buýt rời bến) hoặc 340635; cả ba là CC0.",
+   "Bật lại lớp tổng hợp tăng vòng tua và sang số ở mức 0,4–0,6 để cao độ đi lên.",
+   "Đo lại: cao độ phải tăng trong mỗi số, chỉ tụt nhanh lúc sang số."
+  ],
+  "nhan_xet": "Bản 02 có cao độ đi xuống nên kể sai chuyện. Bản 01 lên xuống thất thường. Phần thép và lực máy thì được. Cần đổi nguồn rồi chấm lại. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

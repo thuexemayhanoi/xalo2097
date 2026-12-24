@@ -1,0 +1,101 @@
+{
+  "ma": "SFX-045",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a sci-fi robot powering up, electronic activation sound",
+  "tep": [
+    {
+      "tep": "SFX-045-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.392,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.49,
+      "san_dbfs": -31.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-045-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.481,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.09,
+      "san_dbfs": -43.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-045-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.402,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.96,
+      "san_dbfs": -35.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-045-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.52,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.31,
+      "san_dbfs": -49.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-045-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.419,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.72,
+      "san_dbfs": -34.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-045-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.585,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.8,
+      "san_dbfs": -55.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4501,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 11,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,39 / 1,40 / 1,42 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 8,6–10,1 dB; biến thể khác nhau 2,1–4,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/37/62/0; 02: 0/0/24/75/0; 03: 0/0/19/81/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,40), gần với Ốc vui (SFX-167), Điều Phối khởi động (SFX-146); 02 hạng 1 (khớp 0,38), gần với Điều Phối khởi động (SFX-146), Ốc vui (SFX-167); 03 hạng 1 (khớp 0,41), gần với Radar quét (SFX-159), Điều Phối khởi động (SFX-146).",
+    "Ảnh phổ: hai vạch quét lên trong 0,45 giây rồi ngân và tắt.",
+    "Nguồn: tổng hợp hoàn toàn, không dùng bản thu; thuộc chủ dự án.",
+    "Đã chạy lại script bản 02: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Hoàn toàn tổng hợp và khá đơn giản. Thêm tiếng rơ-le và tiếng ù bóng đèn ấm cho hợp cặp đèn của Trâu Sắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

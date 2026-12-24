@@ -1,0 +1,131 @@
+{
+  "ma": "SFX-039",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 146205",
+      "ten": "train_door_4.wav",
+      "nguoi_thu": "Ferdinger",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4255bcf2a54af327c092da3e06d74c27febf3c1ca5e4f7791aa7a9d1a971d67e"
+    },
+    {
+      "ma": "freesound 340647",
+      "ten": "Laser_Machine_Move_Away_Fast_2.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c2fd8c1f57d93537b960c13d98dc78599af37901278481b5fa590b7780f7c40e"
+    },
+    {
+      "ma": "freesound 340711",
+      "ten": "Industrial_Compressor.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a72f12469aea5a6f2ea2ecb45508168e60c5ca59e6fee26e66a79656f6c11ee1"
+    },
+    {
+      "ma": "freesound 398077",
+      "ten": "Steam.wav",
+      "nguoi_thu": "SukritSen",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4f5e63cdc9e9e5b92d21ec8510d1651359d4c6447872a34a0cc32c2dbaa428a1"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a hydraulic piston retracting with air release",
+  "tep": [
+    {
+      "tep": "SFX-039-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.947,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.29,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-039-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.923,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.38,
+      "san_dbfs": -63.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-039-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.97,
+      "san_dbfs": -40.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-039-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.57,
+      "san_dbfs": -37.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-039-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.68,
+      "san_dbfs": -45.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-039-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.74,
+      "san_dbfs": -44.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 3901,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,95 / 3,10 / 3,10 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,6–10,1 dB; biến thể khác nhau 4,5–9,5 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 25/26/16/3/29; 02: 0/18/37/30/16; 03: 2/26/57/3/13.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 3 (khớp 0,59), gần với Cổng thu phí đóng (SFX-161), Cửa cuốn gara đóng (SFX-107); 02 hạng 3 (khớp 0,50), gần với Cổng thu phí mở (SFX-162), Cổng thu phí đóng (SFX-161); 03 hạng 3 (khớp 0,58), gần với Cổng thu phí mở (SFX-162), Cổng thu phí đóng (SFX-161).",
+    "Ảnh phổ: cú mở đầu, cú khóa ở giây 0,9, tiếng xì từ giây 1,7 đến 2,7.",
+    "Nguồn: 146205, 340647, 340711, 398077 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Máy đặt sau tiếng cổng chắn. Thêm cao độ hạ dần khi co.",
+    "Tiếng xì bản 01 vào đột ngột, làm mềm 50 ms đầu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "120",
+  "cap_nhat": "2026-12-24"
+}

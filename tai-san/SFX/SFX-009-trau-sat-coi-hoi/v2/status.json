@@ -1,66 +1,124 @@
 {
   "ma": "SFX-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 164626",
+      "ten": "Car_horn_mid.wav",
+      "nguoi_thu": "Adam_N",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5aefbdd4c721244604ff23fa855cedf96602c8352c3655b3e43ce02b8780ff6e"
+    },
+    {
+      "ma": "freesound 164627",
+      "ten": "Car_horn_long.wav",
+      "nguoi_thu": "Adam_N",
+      "giay_phep": "CC0 1.0",
+      "sha256": "43416a9584537ca8169e0fc2d6259608a40a215c24760c893903cf088d3dad2c"
+    },
+    {
+      "ma": "freesound 175842",
+      "ten": "110728_01 (13) car horn.wav",
+      "nguoi_thu": "toiletrolltube",
+      "giay_phep": "CC0 1.0",
+      "sha256": "13a42a35da5d4aa197ef830d2d60d0fbba26540064e3b289cf37925b09612d27"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a loud truck air horn",
   "tep": [
     {
       "tep": "SFX-009-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.274,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.41,
+      "san_dbfs": -35.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-009-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -23.359,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.197,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -21.6,
+      "san_dbfs": -51.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-009-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.663,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.238,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.43,
+      "san_dbfs": -43.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-009-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -24.48,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.418,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.21,
+      "san_dbfs": -61.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-009-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -14.886,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.546,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.72,
+      "san_dbfs": -52.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-009-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -23.453,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.637,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.44,
+      "san_dbfs": -60.0,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 901,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 11,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,00 / 1,24 / 2,55 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,7–9,8 dB; biến thể khác nhau 7,2–24,1 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/19/80/2; 02: 0/0/19/79/2; 03: 18/19/12/33/18.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,55), gần với Còi tàu (SFX-184), 12 tiếng còi nối nhau (SFX-012); 02 hạng 1 (khớp 0,56), gần với 12 tiếng còi nối nhau (SFX-012), Còi tàu (SFX-184); 03 hạng 2 (khớp 0,61), gần với 12 tiếng còi nối nhau (SFX-012), Còi tàu biển (SFX-194).",
+    "Bản 01, 02 có 0% năng lượng dưới 250 Hz. Bản 03 có hai hồi còi rồi nền máy ầm từ giây 0,8.",
+    "Nguồn: 164626, 164627, 175842 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Nguồn là còi ô tô con hạ cao độ, chưa có ruột trầm và hơi xì của còi hơi. Thêm lớp 120–250 Hz và tiếng van hơi đầu, cuối.",
+    "Bản 03 còn nền máy sau tiếng còi, cần cắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "118",
+  "cap_nhat": "2026-12-24"
 }

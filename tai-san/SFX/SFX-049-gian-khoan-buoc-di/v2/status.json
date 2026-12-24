@@ -1,0 +1,95 @@
+{
+  "ma": "SFX-049",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a colossal walking machine, slow massive metal footsteps and hydraulics",
+  "tep": [
+    {
+      "tep": "SFX-049-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.18,
+      "san_dbfs": -29.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00052,
+        0.02361
+      ]
+    },
+    {
+      "tep": "SFX-049-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.24,
+      "san_dbfs": -37.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00101,
+        0.00681
+      ]
+    },
+    {
+      "tep": "SFX-049-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.26,
+      "san_dbfs": -28.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00655,
+        0.0239
+      ]
+    },
+    {
+      "tep": "SFX-049-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.73,
+      "san_dbfs": -37.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00152,
+        0.0061
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4901,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 14,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,27 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 9,0–10,4 dB; biến thể khác nhau 0,5 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 66/15/5/2/0; 02: 63/19/5/2/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 7 (khớp 0,39), gần với Robot Núi đứng dậy (SFX-047), Máy xúc làm việc (SFX-020); 02 hạng 4 (khớp 0,40), gần với Robot Núi đứng dậy (SFX-047), Sáu Cẳng bước đi (SFX-048).",
+    "Mỗi 5,0 giây một bước, bốn bước trong 20 giây. 78–81% năng lượng dưới 250 Hz.",
+    "Nguồn: tổng hợp hoàn toàn, không dùng bản thu; thuộc chủ dự án.",
+    "Đã chạy lại script bản 01: trùng tệp giao, lệch lớn nhất 0,000002. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể gần như giống nhau (0,5 dB), dưới mốc 0,8.",
+    "Gần SFX-210 và SFX-208 (1,4–1,6 dB).",
+    "Hoàn toàn tổng hợp. Trộn 340632 (cẩu nhà máy đập, CC0) vào mỗi bước."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

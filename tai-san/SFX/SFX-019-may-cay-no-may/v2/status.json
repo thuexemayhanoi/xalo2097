@@ -1,0 +1,125 @@
+{
+  "ma": "SFX-019",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 165167",
+      "ten": "tractor connecting to trailer with air brk.WAV",
+      "nguoi_thu": "goose278",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a58389539aabf72bb7a1afc4b893b07deb5812d9435d2e2788a13daa964b4e3a"
+    },
+    {
+      "ma": "freesound 256808",
+      "ten": "tractor-engine-start.wav",
+      "nguoi_thu": "radwoc",
+      "giay_phep": "CC0 1.0",
+      "sha256": "27ea87e345cee8d1dbe09aa019961a7de7da62197cbc6ae5979d2ad5595a67a4"
+    },
+    {
+      "ma": "freesound 321073",
+      "ten": "Bubble Engine Starting",
+      "nguoi_thu": "elliotlp",
+      "giay_phep": "CC0 1.0",
+      "sha256": "bef9f522c80c687a4e48864b635cf3931ad10e424ca67b4680e72cdedfbb66af"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "an old farm tractor engine starting, chugging",
+  "tep": [
+    {
+      "tep": "SFX-019-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.77,
+      "san_dbfs": -44.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-019-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.94,
+      "san_dbfs": -43.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-019-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.5,
+      "san_dbfs": -42.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-019-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.77,
+      "san_dbfs": -39.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-019-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.66,
+      "san_dbfs": -45.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-019-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.82,
+      "san_dbfs": -41.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1901,
+  "diem_qa": 74,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 13,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 4,30 / 4,30 / 4,30 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,1–9,3 dB; biến thể khác nhau 3,6–5,4 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 27/31/33/6/1; 02: 68/11/7/6/1; 03: 27/17/33/21/1.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 3 (khớp 0,56), gần với Ba gác nổ máy (SFX-016), Trâu Sắt đề máy hụt (SFX-001); 02 hạng 3 (khớp 0,51), gần với Máy ủi khổng lồ di chuyển (SFX-021), Máy xúc làm việc (SFX-020); 03 hạng 5 (khớp 0,44), gần với Xe lật (SFX-128), Robot ngã (SFX-037).",
+    "Bản 02 không thấy pha đề: mức chỉ dao động khoảng 4 dB từ đầu đến cuối.",
+    "Bản 01 lấy từ một động cơ nhỏ, bản 03 là máy cày thật.",
+    "Nguồn: 165167, 256808, 321073 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02: ghép 0,5–0,8 giây tiếng đề ở đầu.",
+    "Dài 4,3 giây, hơn yêu cầu 0,3 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "119",
+  "cap_nhat": "2026-12-24"
+}

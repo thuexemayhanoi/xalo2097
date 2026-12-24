@@ -1,0 +1,115 @@
+{
+  "ma": "SFX-018",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 197166",
+      "ten": "Truck Reverse Beeper.wav",
+      "nguoi_thu": "Disasteradio",
+      "giay_phep": "CC0 1.0",
+      "sha256": "97194b244b162932314919184db9b1a8d349ead2f1f8641b7f91dbd9996191e1"
+    },
+    {
+      "ma": "freesound 340635",
+      "ten": "Forklift_Engine_Forward_to_Rev_Up.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ea66839607a2236dbd374aa1778cd1518f0acc1a2928aae47e7350f9826595d8"
+    },
+    {
+      "ma": "freesound 340637",
+      "ten": "Forklift_Engine_Reversing.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8a0d7b73c974053693b659128b0f0813b858ad6b2c7d7436d804433e45ec4285"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a forklift driving in a warehouse with reversing beeps",
+  "tep": [
+    {
+      "tep": "SFX-018-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.62,
+      "san_dbfs": -18.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0104,
+        0.09481
+      ]
+    },
+    {
+      "tep": "SFX-018-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.01,
+      "san_dbfs": -27.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00679,
+        0.02425
+      ]
+    },
+    {
+      "tep": "SFX-018-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.75,
+      "san_dbfs": -19.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.05973,
+        0.10164
+      ]
+    },
+    {
+      "tep": "SFX-018-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.12,
+      "san_dbfs": -28.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00922,
+        0.0124
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1801,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,74 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,4–9,3 dB; biến thể khác nhau 1,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 30/28/5/34/3; 02: 54/29/7/7/4.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,61), gần với Máy xúc làm việc (SFX-020), Máy ủi khổng lồ di chuyển (SFX-021); 02 hạng 3 (khớp 0,59), gần với Máy ủi khổng lồ di chuyển (SFX-021), Máy xúc làm việc (SFX-020).",
+    "Ảnh phổ: thấy rõ các vạch bíp lùi ngắt quãng trên nền máy. Có hai bản thu xe nâng thật.",
+    "Nguồn: 197166, 340635, 340637 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 máy nhầm với máy xúc, máy ủi. Tăng tiếng bíp thêm 2–3 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "119",
+  "cap_nhat": "2026-12-24"
+}

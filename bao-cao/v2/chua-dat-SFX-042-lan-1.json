@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "SFX-042",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 10,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 2,86 / 3,00 / 2,90 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 5,1–6,7 dB; biến thể khác nhau 2,3–14,6 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/0/2/98; 02: 0/0/14/73/13; 03: 0/0/0/4/96.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,48), gần với Siết ốc bằng tay (SFX-061), Ba gác chạy đường xấu (SFX-017); 02 hạng 3 (khớp 0,47), gần với Kim loại căng trước khi gập (SFX-052), Siết ốc bằng tay (SFX-061); 03 hạng 2 (khớp 0,49), gần với Siết ốc bằng tay (SFX-061), Ba gác chạy đường xấu (SFX-017).",
+   "Đếm được 13, 11 và 13 tiếng tách, khoảng cách không đều (bản 01: 0,14–0,27 giây).",
+   "Bản 02 gần như im từ giây 1,0 đến 1,95, giữa hai cụm.",
+   "Bản 01 và 03 có 96–98% năng lượng trên 4000 Hz. Mức rất nhỏ: −34,2, −28,6, −32,8 dB.",
+   "Nguồn: 376195, 386205 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Cả hai nguồn là cóc quay, nên ra tiếng bánh cóc hơn là hai bánh răng ăn khớp. Thêm lớp nghiến đều 200–2000 Hz.",
+   "Lấp khoảng im gần 1 giây ở bản 02.",
+   "Nén rồi nâng mức 8–10 dB."
+  ],
+  "nhan_xet": "Có nhịp răng nhưng mỏng, nhỏ và đứt quãng. Hai trong ba bản, máy xếp sau tiếng siết ốc bằng tay (SFX-061). Sửa được bằng cách thêm lớp, không cần làm lại từ đầu. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

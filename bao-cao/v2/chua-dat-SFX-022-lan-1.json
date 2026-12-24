@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-022",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 3,90 / 3,90 / 3,90 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 6,9–8,5 dB; biến thể khác nhau 0,7–3,7 dB. Tự đo lại, khớp bảng đo có sẵn.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 17/60/19/2/1; 02: 15/57/17/8/2; 03: 17/64/15/2/1.",
+   "Tai máy, hạng trong 216 mô tả: 01 hạng 10 (khớp 0,51), gần với Khủng long lớn gầm (SFX-203), Quái vật biển rống (SFX-206); 02 hạng 3 (khớp 0,50), gần với Khủng long lớn gầm (SFX-203), Quái vật biển rống (SFX-206); 03 hạng 11 (khớp 0,47), gần với Quái vật biển rống (SFX-206), Khủng long lớn gầm (SFX-203).",
+   "Bản 01 và 03: 94–96% năng lượng dưới 1000 Hz, trọng tâm quanh 170–205 Hz.",
+   "Ảnh phổ: khối nhiễu trên 1000 Hz bật tắt vuông cạnh ở giây 0,35, 0,7, 1,15, 1,6 và 2,1.",
+   "Nguồn: 113180, 127981 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Nâng cao độ cỡ 1,2 lần trở lên, tăng dải 800–4000 Hz.",
+   "Làm mềm mép các khối nhiễu (vào, ra 60–100 ms).",
+   "Bản 01 và 03 lệch 0,7 dB, cùng nguồn. Thay bản 03 bằng 339137 (xe đua tăng tốc, CC0)."
+  ],
+  "nhan_xet": "Máy nhầm với tiếng gầm sinh vật vì quá trầm. Chưa ra tiếng rú sắc của xe đua. Khối nhiễu bật tắt vuông là lỗi phối thấy rõ trên phổ. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

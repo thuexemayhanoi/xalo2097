@@ -1,0 +1,124 @@
+{
+  "ma": "SFX-048",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 136762",
+      "ten": "MECH007",
+      "nguoi_thu": "mitchelk",
+      "giay_phep": "CC0 1.0",
+      "sha256": "73eac3259b1c734b041985c6b9abb63a30a0e7fb7847a71f3a029557a0e8a2e0"
+    },
+    {
+      "ma": "freesound 340732",
+      "ten": "JCB_Bucket_Rotating_1.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a5bf69e14897635514fff9b9b44ab09639225833bbfbb039af321921b5daeb1"
+    },
+    {
+      "ma": "freesound 386370",
+      "ten": "Power hammer - Billeter Klunz 50kg - Suction vent start long",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d6e8043dc2fa9a4b25cce61806a5d04424467ea38f7a02cc178724d267bbb4b2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a six legged robot walking, quick metallic footsteps",
+  "tep": [
+    {
+      "tep": "SFX-048-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.334,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.6,
+      "san_dbfs": -46.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-048-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.445,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.25,
+      "san_dbfs": -59.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-048-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.297,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.62,
+      "san_dbfs": -45.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-048-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.421,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.65,
+      "san_dbfs": -60.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-048-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.274,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.57,
+      "san_dbfs": -46.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-048-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.409,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.09,
+      "san_dbfs": -61.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4801,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "thoi_luong_nhip": 17,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,33 / 2,30 / 2,27 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 9,5–10,0 dB; biến thể khác nhau 1,9–2,0 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 10/27/32/24/7; 02: 14/34/24/21/5; 03: 12/28/22/31/7.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 11 (khớp 0,17), gần với Bảng Lõi báo lỗi (SFX-153), Ốc tò mò (SFX-170); 02 hạng 11 (khớp 0,21), gần với Container rơi (SFX-140), Hàng trăm robot bước đều (SFX-214); 03 hạng 8 (khớp 0,30), gần với Cột đèn đổ (SFX-139), Container rơi (SFX-140).",
+    "Đo được sáu cú chạm cách nhau 0,26–0,31 giây ở cả ba bản, có tiếng khớp xen giữa. Đúng ý sáu chân.",
+    "Nguồn: 136762, 340732, 386370 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Máy nghe ra thùng rơi và robot diễu hành. Làm cú chạm nhẹ, sắc hơn, giảm dải 80–250 Hz.",
+    "Ba biến thể gần nhau (1,9–2,0 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}

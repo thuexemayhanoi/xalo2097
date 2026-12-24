@@ -1,0 +1,102 @@
+{
+  "ma": "SFX-051",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 163117",
+      "ten": "Idle ship noise loop",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d706e92067bf31249cb0987b20b18bb9ff9cb27744d3cf81f13000c3401c40ec"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a deep mysterious low frequency machine hum",
+  "tep": [
+    {
+      "tep": "SFX-051-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.83,
+      "san_dbfs": -17.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00097,
+        0.0235
+      ]
+    },
+    {
+      "tep": "SFX-051-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.8,
+      "san_dbfs": -25.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00223,
+        0.00859
+      ]
+    },
+    {
+      "tep": "SFX-051-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.34,
+      "san_dbfs": -17.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0008,
+        0.01969
+      ]
+    },
+    {
+      "tep": "SFX-051-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.58,
+      "san_dbfs": -26.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00382,
+        0.00784
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5101,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Lặp 20 giây; 2 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần, độ khít chỗ nối 0,49 (dưới 1 là khít). Bản xa nhỏ hơn bản gần 8,0–8,3 dB; biến thể khác nhau 1,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 37/42/19/2/0; 02: 36/45/18/1/0.",
+    "Tai máy, hạng trong 216 mô tả: 01 hạng 2 (khớp 0,55), gần với Tàu hàng chạy đều (SFX-176), Robot Núi thở (SFX-046); 02 hạng 3 (khớp 0,55), gần với Robot Núi thở (SFX-046), Tàu mẹ treo trên trời (SFX-212).",
+    "Đều, dao động 0,9–1,1 dB. 79–81% năng lượng dưới 250 Hz.",
+    "Nguồn: 163117 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Chỉ một bản thu máy tàu hạ cao độ. Thêm một nhịp đập rất chậm hoặc họa âm riêng cho Cỗ Máy Gốc.",
+    "Hai biến thể lệch 1,9 dB, khác nhau ít."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "121",
+  "cap_nhat": "2026-12-24"
+}
