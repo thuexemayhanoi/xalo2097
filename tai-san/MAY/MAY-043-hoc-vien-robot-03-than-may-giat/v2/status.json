@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 67900,
+  "tam_giac": 68640,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1.47,
@@ -62,14 +62,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 43,
   "giay_render": {
-    "preview.png": 21.95,
-    "goc-02.png": 15.48,
-    "goc-03.png": 14.97,
-    "goc-04.png": 15.35,
-    "can-canh.png": 46.31,
-    "turn.mp4": 139.7
+    "preview.png": 21.29,
+    "goc-02.png": 14.94,
+    "goc-03.png": 14.27,
+    "goc-04.png": 14.54,
+    "can-canh.png": 37.42,
+    "turn.mp4": 133.8
   },
-  "ram_dinh_mib": 902.8,
+  "ram_dinh_mib": 900.7,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-043",
   "ghi_chu": "Mắt là cửa kính tròn; con ngươi liếc hai bên, lồng giặt quay phía sau.",
   "loi_con_lai": [

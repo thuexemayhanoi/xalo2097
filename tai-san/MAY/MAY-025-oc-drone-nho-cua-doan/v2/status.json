@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 37428,
+  "tam_giac": 37820,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     2.182,
@@ -12,12 +12,12 @@
   ],
   "kich_thuoc_v2_m": [
     1.714,
-    1.252,
+    1.248,
     1.08
   ],
   "object_v1_giu_ten": 12,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 15,
+  "object_them": 16,
   "khop": [
     "MAY-025_khop_mi_tren",
     "MAY-025_khop_mi_duoi",
@@ -28,7 +28,9 @@
     "MAY-025_khop_vai_P",
     "MAY-025_khop_khuyu_P",
     "MAY-025_khop_ngon_P1",
-    "MAY-025_khop_ngon_P2"
+    "MAY-025_khop_ngon_P2",
+    "MAY-025_khop_quat_T",
+    "MAY-025_khop_quat_P"
   ],
   "tep": [
     "preview.png",
@@ -51,14 +53,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 25,
   "giay_render": {
-    "preview.png": 33.75,
-    "goc-02.png": 23.0,
-    "goc-03.png": 20.6,
-    "goc-04.png": 22.38,
-    "can-canh.png": 32.96,
-    "turn.mp4": 240.1
+    "preview.png": 27.05,
+    "goc-02.png": 19.06,
+    "goc-03.png": 17.37,
+    "goc-04.png": 18.83,
+    "can-canh.png": 27.16,
+    "turn.mp4": 178.8
   },
-  "ram_dinh_mib": 890.1,
+  "ram_dinh_mib": 894.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-025",
   "ghi_chu": "Clip thử: chớp mắt hai lần, vẫy tay phải, nheo mắt, kẹp đóng mở. Gốc và cỡ giữ như V1.",
   "loi_con_lai": [

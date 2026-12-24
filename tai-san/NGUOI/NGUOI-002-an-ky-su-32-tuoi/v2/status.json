@@ -1,0 +1,41 @@
+{
+  "ma": "NGUOI-002",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 155342,
+  "chieu_cao_m": 1.654,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 1,
+  "soi_toc": [
+    30208
+  ],
+  "truot_ban_chan_mm": 2.53,
+  "sai_khoa_co_chan_mm": 0.03,
+  "blend_mb": 11.7,
+  "tep": [
+    "NGUOI-002.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 846,
+  "tong_giay": 1571,
+  "ram_dinh_mib": 1635.8,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-002",
+  "loi_con_lai": [
+    "Áo choàng, tạp dề và tóc bám xương, chưa có mô phỏng vải"
+  ]
+}

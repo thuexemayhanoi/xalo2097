@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 51550,
+  "tam_giac": 55846,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1.55,
@@ -11,8 +11,8 @@
     1.98
   ],
   "kich_thuoc_v2_m": [
-    1.53,
-    0.793,
+    1.575,
+    1.002,
     2.027
   ],
   "object_v1_giu_ten": 31,
@@ -32,6 +32,8 @@
     "MAY-044_khop_vai_L",
     "MAY-044_khop_khuyu_L",
     "MAY-044_khop_co_tay_L",
+    "MAY-044_khop_cang_giu_ngang_R",
+    "MAY-044_khop_cang_giu_ngang_L",
     "MAY-044_khop_banh_R",
     "MAY-044_khop_banh_L"
   ],
@@ -57,14 +59,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 44,
   "giay_render": {
-    "preview.png": 20.48,
-    "goc-02.png": 15.65,
-    "goc-03.png": 13.59,
-    "goc-04.png": 13.57,
-    "can-canh.png": 40.78,
-    "turn.mp4": 124.1
+    "preview.png": 20.0,
+    "goc-02.png": 13.99,
+    "goc-03.png": 13.67,
+    "goc-04.png": 13.83,
+    "can-canh.png": 39.24,
+    "turn.mp4": 122.9
   },
-  "ram_dinh_mib": 901.5,
+  "ram_dinh_mib": 907.9,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-044",
   "ghi_chu": "Càng nâng thay bàn tay; clip thử: hai càng nâng lên hạ xuống, bánh sườn quay, bước tại chỗ.",
   "loi_con_lai": [

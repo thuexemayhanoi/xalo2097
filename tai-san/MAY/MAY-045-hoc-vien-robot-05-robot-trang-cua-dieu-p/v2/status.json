@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 70778,
+  "tam_giac": 73546,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1.47,
@@ -11,7 +11,7 @@
     2.309
   ],
   "kich_thuoc_v2_m": [
-    1.471,
+    1.391,
     0.765,
     2.312
   ],
@@ -54,6 +54,7 @@
     "MAY-045_VL-007.001",
     "MAY-045_VL-017.001",
     "MAY-045_VL-019",
+    "MAY-045_khan_vai",
     "MAY-045_lot_xam",
     "MAY-045_tam_va_cam",
     "MAY-045_tam_va_xanh"
@@ -63,14 +64,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 45,
   "giay_render": {
-    "preview.png": 15.88,
-    "goc-02.png": 11.28,
-    "goc-03.png": 10.69,
-    "goc-04.png": 10.97,
-    "can-canh.png": 22.21,
-    "turn.mp4": 123.2
+    "preview.png": 16.03,
+    "goc-02.png": 11.49,
+    "goc-03.png": 10.68,
+    "goc-04.png": 10.98,
+    "can-canh.png": 21.94,
+    "turn.mp4": 104.8
   },
-  "ram_dinh_mib": 920.9,
+  "ram_dinh_mib": 927.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-045",
   "ghi_chu": "Vỏ trắng nhẵn của Điều Phối, đã có ba miếng vá đóng đinh, vết khâu, khăn buộc và chữ bạn học vẽ. Clip thử: đầu quay, bước tại chỗ.",
   "loi_con_lai": [
