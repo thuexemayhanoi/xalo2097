@@ -185,11 +185,17 @@ def d128(D):  # đoạn đường ray: ray chữ I mòn sáng mặt lăn, lập 
         for _ in range(6): a = rnd.uniform(0, 6.28); h = rnd.uniform(.10, .26); d = Vector((math.cos(a), math.sin(a), 0)); s = Vector((-d.y, d.x, 0)) * .006; p = Vector((x, y, .15)); m = p + d * h * .22 + Vector((0, 0, h * .7)); L.raw([p - s, p + s, m + s * .7, m - s * .7, p + d * h * .55 + Vector((0, 0, h))], [(0, 1, 2, 3), (3, 2, 4)], 0 if rnd.random() < .5 else 1)
     D.them('co_moc', L, co, ck, goc=180); da(D, 128); return dict(goc=(-34, 18), can=((.55, -.35, .28), .20, -38, 18), phong=1.02, note='Ray đúng khổ và nối tiếp được theo trục Y (dài 5,66 m); đá ba lát chỉ để xem thử')
 
+def ep(L, nen_, huong, ho=.0004):
+    """Ép nét vẽ (vết nứt, lỗ đinh) sát mặt lưới nền theo hướng chiếu."""
+    from mathutils.bvhtree import BVHTree
+    b = BVHTree.FromPolygons([Vector(v) for v in nen_.v], nen_.f); d = Vector(huong); L.v = [(lambda h, v: h - d * ho if h else Vector(v))(b.ray_cast(Vector(v) - d * .5, d)[0], v) for v in L.v]; return L
 def d129(D):  # tà vẹt gỗ: nứt dọc đầu, đai chống nứt, hai đế tôn có gờ, đinh ray vuông, lỗ đinh cũ, số khắc, dầu creosote chảy
     go = D.vl('034', .72, .65, 0, 1.6, 5); gi = D.vl('003', .6, .45, .7, 1.2, 2); toi = D.tron('nut_go', (.012, .008, .005), .97); rnd = random.Random(129); L = vango(Luoi(), (0, 0, .103), (2.440, .222, .200), rnd, 0, 2.6, 0, 26)
-    D.thay('ta_vet_doc', L, go, goc=40); L = Luoi()
+    nen_ = L; D.thay('ta_vet_doc', L, go, goc=40); L = Luoi()
     for _ in range(26): x = rnd.choice((-1, 1)) * rnd.uniform(.15, 1.15); l = rnd.uniform(.12, .42); y = rnd.uniform(-.085, .085); w = rnd.uniform(.0014, .0036); P = [(max(-1.20, min(1.20, x + (t - .5) * l)), y + .006 * nz_(t * 4, x * 9), .2066) for t in [i / 9 for i in range(10)]]; L.raw([Vector((a, b + e * w * math.sin(math.pi * (.05 + .9 * i / 9)), c)) for i, (a, b, c) in enumerate(P) for e in (-1, 1)], [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(9)])
-    [L.raw([Vector((e * 1.2235, .055 * math.cos(a) * t + .012 * math.sin(a), .103 + .055 * math.sin(a) * t)) for t, w_ in ((.1, 0), (1.6, 0)) for a in (a0, a0 + .05)], [(0, 1, 3, 2)]) for e in (-1, 1) for a0 in (.3, 1.5, 2.6, 4.0, 5.2)]; [L.box((x, y, .2064), (.018, .018, .0012), 0, 1, (0, 0, 12), 0) for x, y in ((-.44, .05), (.40, -.06), (.47, .03))]; D.them('vet_nut', L, toi, goc=180)
+    [L.raw([Vector((x + a * .009, y + b * .009, .2064)) for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1))], [(0, 1, 2, 3)]) for x, y in ((-.44, .05), (.40, -.06), (.47, .03))]; ep(L, nen_, (0, 0, -1))
+    for e in (-1, 1): q = Luoi(); [q.raw([Vector((e * 1.22, .055 * math.cos(a0 + .10 * nz_(t * 3, a0)) * t + s * w_ * math.sin(a0), .103 + .055 * math.sin(a0 + .10 * nz_(t * 3, a0)) * t - s * w_ * math.cos(a0))) for t, w_ in ((.06, .0022), (.5, .0026), (.95, .0016), (1.45, .0003)) for s in (-1, 1)], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(3)]) for a0 in (.3, 1.5, 2.6, 4.0, 5.2)]; ep(q, nen_, (-e, 0, 0)); L.nhap(q)
+    D.them('vet_nut', L, toi, goc=180)
     for o in E3(D, 'tai_lap_rai'): c, lo, hi = tam(D, o); L = Luoi().box((c.x, 0, .2130), (.310, .200, .014), .003, 1); [L.box((c.x + s * .083, 0, .2235), (.022, .200, .012), .003, 1) for s in (-1, 1)]; [L.box((c.x + a * .125, b * .070, .2215), (.034, .034, .005), .001, 1) for a in (-1, 1) for b in (-1, 1)]; D.thay(o.name, L, gi)
     for j, o in enumerate(E3(D, 'bu_long_tinh')): c, lo, hi = tam(D, o); s = 1 if c.x > (.718 if c.x > 0 else -.718) else -1; L = Luoi().box((c.x, c.y, .235), (.024, .024, .055), 0, 1); L.box((c.x - s * .010, c.y, .2640), (.052, .034, .013), .004, 1, (0, s * 7, 0)); D.thay(o.name, L, gi)
     L = Luoi(); [L.box((x, 0, .103), (.026, .232, .210), .004, 1, None, 0) for x in (-1.165, 1.165)]; D.them('dai_dau', L, gi); q = Luoi().text('SỐ 9 · 61', .060, (0, -.1135, .105), (90, 0, 0), None, .0001, min_=1); D.them('so_khac', q, toi, goc=180); return dict(goc=(-24, 22), can=((.72, -.04, .21), .34, -26, 24))
