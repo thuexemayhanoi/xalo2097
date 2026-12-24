@@ -1,66 +1,116 @@
 {
   "ma": "SFX-060",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 386244",
+      "ten": "Pneumatic chisel hammer - Atlas Copco rrc 22f - Start 1",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1d316bff8597519b89874f050140464302fbeb2e89213a62157b4eb896606018"
+    },
+    {
+      "ma": "freesound 386302",
+      "ten": "Pneumatic hammer - Deprag zn231 - Forging 1",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "955195cd3ecb6db97a086f0db4977b9b36d7a15be64af78447e0462c2c125dce"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a pneumatic impact wrench",
   "tep": [
     {
       "tep": "SFX-060-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.081,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.772,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.17,
+      "san_dbfs": -51.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-060-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.408,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.057,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.55,
+      "san_dbfs": -63.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-060-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.22,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.659,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.76,
+      "san_dbfs": -54.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-060-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -29.481,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.052,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.15,
+      "san_dbfs": -66.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-060-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.851,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.374,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.52,
+      "san_dbfs": -55.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-060-03-xa.wav",
       "vi_tri": "xa",
+      "kenh": 1,
       "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.145,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.16,
+      "san_dbfs": -55.5,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6001,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 1,77 / 1,66 / 2,37 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −25,2 / −24,8 / −24,5 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/5/23/38/34; 02: 0/12/21/42/24; 03: 0/1/26/30/44.",
+    "So với lỗi lần 1: Ba bản lệch phổ 3,0–4,4 dB (lần 1: 0,1 dB), dài 1,77 / 1,66 / 2,37 giây. Bản 03 có ba nhát siết riêng. Độ giống dạng sóng giữa các bản dưới 0,07.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 1 (khớp 0,44); 02 hạng 1 (khớp 0,54); 03 hạng 1 (khớp 0,60). Tự chạy lại: hạng 1, 1, 1.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Đã chạy lại script biến thể 03: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 còn một tiếng tách rất nhỏ ở giây 1,55 (thấp hơn đỉnh 31 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
 }

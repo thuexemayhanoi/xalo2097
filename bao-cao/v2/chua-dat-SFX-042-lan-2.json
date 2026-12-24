@@ -1,0 +1,30 @@
+[
+ {
+  "ma": "SFX-042",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 12,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 3,00 / 3,00 / 3,00 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −19,2 / −19,3 / −19,0 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/4/26/47/24; 02: 0/1/16/18/65; 03: 0/2/27/36/35.",
+   "So với lỗi lần 1: Mức đã nâng lên −19 dBFS (lần 1: −28 đến −34), khoảng im ở bản 02 đã lấp. Nhịp răng không rõ: độ đều chỉ 0,25 / 0,10 / 0,29; nhịp 13, 9, 17 lần mỗi giây của công thức không hiện ra.",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 49 (khớp 0,26); 02 hạng 11 (khớp 0,41); 03 hạng 68 (khớp 0,16). Tự chạy lại: hạng 48, 13, 65.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Đã chạy lại script biến thể 01: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Không nghe theo máy ra bánh răng: hạng tụt từ 2–3 xuống 49/11/68, thấy cột đèn đổ và xe lật. Sửa: bỏ lớp \".3 * th(42)\" trong r042; thử thì hạng từ 37 và 6 lên 2 và 1.",
+   "Cụm tách dày ở giây 1,25–1,6 nghe như đồ rơi. Sửa: giữ một nhịp răng đều suốt 2 giây."
+  ],
+  "nhan_xet": "Âm lượng và khoảng im đã sửa, nhưng lớp tổng hợp thêm vào che mất nhịp bánh răng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

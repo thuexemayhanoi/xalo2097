@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-099",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 223127",
+      "ten": "general birdsong.wav",
+      "nguoi_thu": "keweldog",
+      "giay_phep": "CC0 1.0",
+      "sha256": "77b61e2d0ce7b843d8f8751f32ff8da586cbc45835fb83ce2c1ee540745e6ad4"
+    },
+    {
+      "ma": "freesound 348830",
+      "ten": "Quiet Forest Ambience from Underneath Overhang",
+      "nguoi_thu": "Yoyodaman234",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ffbbdecba74640d87ee7060e6b742cd07cad0c34de2eec4282778b88f7268d71"
+    },
+    {
+      "ma": "freesound 427085",
+      "ten": "Forest Birds singing",
+      "nguoi_thu": "Maxyspb",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f5af9f1df7ff5331d26dfd2b5c1f884c142f7569bd4c65d08458d5eba7d700ef"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "forest birds singing in the daytime",
+  "tep": [
+    {
+      "tep": "SFX-099-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.61,
+      "san_dbfs": -25.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.18038,
+        0.43298
+      ]
+    },
+    {
+      "tep": "SFX-099-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.65,
+      "san_dbfs": -29.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01765,
+        0.06378
+      ]
+    },
+    {
+      "tep": "SFX-099-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.61,
+      "san_dbfs": -21.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02173,
+        0.26909
+      ]
+    },
+    {
+      "tep": "SFX-099-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.23,
+      "san_dbfs": -29.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00452,
+        0.05494
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9901,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −17,6 / −17,6 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/7/6/43/44; 02: 0/3/7/73/16.",
+    "So với lỗi lần 1: Khoảng im −59 dB ở bản 02 đã hết: mức từng giây nay −20,0 đến −15,3 dBFS. Không thấy đoạn nào lặp dạng sóng (cao nhất 0,22).",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 1 (khớp 0,54); 02 hạng 1 (khớp 0,44). Tự chạy lại: hạng 1, 1.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "223127 là bản tác giả ghép nhiều tiếng chim, chưa xác nhận được trên trang gốc.",
+    "Bản 01 mức chim lên xuống mạnh, 12 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "142",
+  "cap_nhat": "2026-12-24"
+}

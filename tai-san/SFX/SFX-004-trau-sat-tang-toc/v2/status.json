@@ -1,48 +1,116 @@
 {
   "ma": "SFX-004",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 113180",
+      "ten": "Aston Exhaust 2.aif",
+      "nguoi_thu": "victormalloy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f092abf88566824aa4b9b51e78ce2fbbb164c16cf1aa333d68f03f71c93a8f73"
+    },
+    {
+      "ma": "freesound 331336",
+      "ten": "accelerating.wav",
+      "nguoi_thu": "razogrev",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0b016641ece32ac65bf790797b623fbdbb83ca2a24c470cc479b0a00fbf8083e"
+    },
+    {
+      "ma": "freesound 340635",
+      "ten": "Forklift_Engine_Forward_to_Rev_Up.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ea66839607a2236dbd374aa1778cd1518f0acc1a2928aae47e7350f9826595d8"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a heavy truck accelerating through the gears",
   "tep": [
     {
       "tep": "SFX-004-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.37,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.9,
+      "san_dbfs": -20.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.06323,
+        0.0827
+      ]
     },
     {
       "tep": "SFX-004-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -22.82,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.95,
+      "san_dbfs": -28.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00346,
+        0.01233
+      ]
     },
     {
       "tep": "SFX-004-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.493,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.94,
+      "san_dbfs": -24.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0188,
+        0.04508
+      ]
     },
     {
       "tep": "SFX-004-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -22.599,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.22,
+      "san_dbfs": -33.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00031,
+        0.01102
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 401,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −15,9 / −19,9 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 49/43/4/3/2; 02: 38/52/5/5/1.",
+    "So với lỗi lần 1: Lỗi giảm ga đã hết: vạch chính đi lên trong mọi số (bản 01 từ 53 lên 101 Hz, 4 số; bản 02 từ 54 lên 100 Hz, 5 số) rồi tụt nhanh lúc sang số. Đã bỏ 340684, thêm 331336 và 340635.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 6 (khớp 0,45); 02 hạng 2 (khớp 0,60). Tự chạy lại: hạng 7, 1.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Khoảng 90% năng lượng nằm dưới 250 Hz, loa điện thoại sẽ mất nhiều.",
+    "Bản 01 bốn số rất giống nhau (phổ lặp mỗi 5 giây, độ giống 0,75)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
 }

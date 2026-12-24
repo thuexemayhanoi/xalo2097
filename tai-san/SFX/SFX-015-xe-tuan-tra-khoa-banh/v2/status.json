@@ -1,0 +1,123 @@
+{
+  "ma": "SFX-015",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 59317",
+      "ten": "metal_clank.wav",
+      "nguoi_thu": "vibe_crc",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a2df4eca4d4d1459c4b6fa461c055e1c8d4dd56aa0b0275b17db8ae011c1d30"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 386196",
+      "ten": "Leg vise - Clang",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0d51ca45236c874d5ebd3acb35900abc143be17460050dd563795489730c5a77"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a heavy metal clamp locking with a clunk, mechanical lock",
+  "tep": [
+    {
+      "tep": "SFX-015-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.156,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.49,
+      "san_dbfs": -48.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-015-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.416,
+      "dinh_dbfs": -13.0,
+      "rms_dbfs": -31.49,
+      "san_dbfs": -61.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-015-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.136,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.4,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-015-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.402,
+      "dinh_dbfs": -12.97,
+      "rms_dbfs": -31.4,
+      "san_dbfs": -64.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-015-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.241,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.32,
+      "san_dbfs": -50.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-015-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.479,
+      "dinh_dbfs": -12.22,
+      "rms_dbfs": -31.32,
+      "san_dbfs": -57.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1501,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,16 / 2,14 / 2,24 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,2 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −26,5 / −26,4 / −26,3 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 1/17/40/22/20; 02: 1/15/43/22/19; 03: 1/16/30/23/29.",
+    "So với lỗi lần 1: Đủ ba việc lần 1 yêu cầu: ba tiếng lẫy ở khoảng 0,24 / 0,40 / 0,55 giây, cú khóa nặng ở 0,86 giây với 18–22% năng lượng 80–300 Hz, dài 2,1–2,2 giây (lần 1: 0,55 giây).",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 55 (khớp 0,24); 02 hạng 38 (khớp 0,27); 03 hạng 41 (khớp 0,28). Tự chạy lại: hạng 51, 39, 41.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Tai máy tụt hạng, nghe giống robot. Thử bỏ lớp tổng hợp thì hạng từ 43 và 34 lên 20 và 14; nên hạ lớp này khi có dịp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}

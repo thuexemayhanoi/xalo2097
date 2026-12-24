@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-086",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 14,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 4,30 / 4,30 / 4,30 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −30,4 / −33,4 / −28,8 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/1/21/72/6; 02: 0/6/55/24/14; 03: 0/2/33/44/21.",
+   "So với lỗi lần 1: Cú trầm đã bỏ, tiếng nứt thưa và khác thời điểm ở mỗi bản, có vang tắt dần. Ba bản lệch 3,5–4,7 dB (lần 1: 0,6–1,6). Dài 4,30 giây, quá mức 4 giây.",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 29 (khớp 0,25); 02 hạng 36 (khớp 0,19); 03 hạng 39 (khớp 0,25). Tự chạy lại: hạng 31, 36, 38.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tai máy còn thấy kết cấu thép, xích xe (hạng 29–39). Nguồn là đồ vỡ và bước chân, không phải băng. Sửa: thử 135446, 135445 (vũng nước đóng băng bị giẫm vỡ, hạng 3 và 9 khi đứng riêng); hai bản này chưa có trong bảng nguồn, phải kiểm giấy phép trước.",
+   "Vang quá đậm: bản thử khô hạng 13, thêm vang 0,4 thì tụt 56. Sửa: hạ vang còn 0,1–0,2.",
+   "Rút còn tối đa 4,0 giây.",
+   "Gợi ý lần 1 dùng 406071, 406073 là sai hướng: hai bản này chỉ hạng 85 và 102."
+  ],
+  "nhan_xet": "Bố cục đã đúng, chất băng thì chưa. Sát ngưỡng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

@@ -1,0 +1,110 @@
+{
+  "ma": "SFX-024",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 434424",
+      "ten": "explosion03.wav",
+      "nguoi_thu": "V-ktor",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4d93d040615d792e26ff34482db025361788620c669721c8fc9eba8234a96c0e"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a tire blowout, loud bang and air hiss",
+  "tep": [
+    {
+      "tep": "SFX-024-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.849,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.15,
+      "san_dbfs": -58.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-024-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.979,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.61,
+      "san_dbfs": -59.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-024-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.826,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.37,
+      "san_dbfs": -61.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-024-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.951,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.38,
+      "san_dbfs": -61.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-024-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.849,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.54,
+      "san_dbfs": -59.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-024-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.99,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.96,
+      "san_dbfs": -61.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2401,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 2,85 / 2,83 / 2,85 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −27,1 / −28,4 / −26,5 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 5/37/17/14/26; 02: 6/30/19/16/30; 03: 4/33/19/15/29.",
+    "So với lỗi lần 1: Cú nổ lên đỉnh trong 2 mili giây. Dải 250–4000 Hz nay 31–35%, dưới 80 Hz 4–6% (lần 1: gần 0% và 55–64%). Tiếng xì nối liền sau cú nổ, có cao su đập tới giây 2,6.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 7 (khớp 0,38); 02 hạng 4 (khớp 0,36); 03 hạng 8 (khớp 0,37). Tự chạy lại: hạng 13, 11, 12.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Tiếng cao su đập đều 0,2 giây một lần và trùng thời điểm ở cả ba bản.",
+    "Bản 01 và 03 phổ chỉ lệch khoảng 0,7 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}

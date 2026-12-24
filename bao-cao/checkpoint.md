@@ -544,3 +544,5 @@
 - 12 món đã Đạt trước đó có dùng các bản trên và đã dựng lại, chờ chấm lần 2: SFX-034, 039, 044, 047, 055, 106, 107, 108, 132, 138, 202, 209. Tệp WAV trên GitHub của 12 món này còn là bản cũ, chưa dùng cho phim.
 - Công thức các món sửa: `cong-cu/v2/am/rieng.py`. Đo hàng loạt: `cong-cu/v2/do_am.py`.
 - V2 lô 140 (2026-12-24): Đạt MAY-054, MAY-057, MAY-058, MAY-062, MAY-065; Lỗi không; Chờ QA không. Đạt ≥70: 576 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 122 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 141 (2026-12-24): Đạt SFX-004, SFX-015, SFX-020, SFX-024, SFX-026, SFX-027, SFX-030, SFX-035, SFX-057, SFX-060; Lỗi không; Chờ QA không. Đạt ≥70: 586 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 112 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 142 (2026-12-24): Đạt SFX-066, SFX-069, SFX-095, SFX-099; Lỗi không; Chờ QA không. Đạt ≥70: 590 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 108 · Tổng: 698. Kế tiếp: ?.

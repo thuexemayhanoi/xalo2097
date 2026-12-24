@@ -1,0 +1,31 @@
+[
+ {
+  "ma": "SFX-013",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −17,3 / −17,2 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 6/45/43/6/0; 02: 4/44/43/9/0.",
+   "So với lỗi lần 1: Hết ầm: dưới 80 Hz còn 4–6% (lần 1: 46–51%). Hết nhịp phồng 4 giây. Lớp lốp 500–1500 Hz đã có, 28–31%. Tiếng rít mô-tơ 1,5–4 kHz mới 2–3%, chưa nổi. Bản 02 lặp dạng sóng trong vòng 20 giây (độ giống 0,85, giây 2,3 và 17).",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 28 (khớp 0,38); 02 hạng 49 (khớp 0,28). Tự chạy lại: hạng 35, 21.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chưa nổi tiếng rít mô-tơ điện, tai máy thấy đường phố, xe tải, bão tuyết chứ không ra xe điện. Sửa: nâng tiếng rít 1–4 kHz thêm 8–10 dB, đi lên xuống nhẹ (chưa thử).",
+   "Cục trầm 60–130 Hz nhô 8–10 dB ở giây 11,5 (bản 01) và 15 (bản 02). Sửa: cắt dưới 130 Hz.",
+   "Hai bản cùng nguồn 280204. Sửa: đổi nguồn cho bản 02."
+  ],
+  "nhan_xet": "Đã bớt ầm rõ rệt nhưng mới ra \"xe chạy qua\", chưa ra xe điện lướt êm. Sát ngưỡng. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

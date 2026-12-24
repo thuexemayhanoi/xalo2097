@@ -1,0 +1,131 @@
+{
+  "ma": "SFX-030",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 328752",
+      "ten": "air compressor.wav",
+      "nguoi_thu": "aerror",
+      "giay_phep": "CC0 1.0",
+      "sha256": "65cbce4fa325fac9251c4b517be5610992f1a62ea8a13c3539a82b0f08ad4e16"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 386196",
+      "ten": "Leg vise - Clang",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0d51ca45236c874d5ebd3acb35900abc143be17460050dd563795489730c5a77"
+    },
+    {
+      "ma": "freesound 406067",
+      "ten": "water - plastic cup - pouring a glass of water into a sink with ice cubes in it.wav",
+      "nguoi_thu": "Anthousai",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ee8f5d7e568cd11f9cfd5d40f04d2db22392b4a949dacaacf5fdf85d48930f1f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "pumping gasoline at a gas station, fuel pump running",
+  "tep": [
+    {
+      "tep": "SFX-030-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.96,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.55,
+      "san_dbfs": -53.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-030-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.071,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.33,
+      "san_dbfs": -58.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-030-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.013,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.22,
+      "san_dbfs": -55.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-030-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.088,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.24,
+      "san_dbfs": -56.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-030-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.965,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.81,
+      "san_dbfs": -55.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-030-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.038,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.12,
+      "san_dbfs": -59.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 3001,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Một lần, dài 3,96 / 4,01 / 3,96 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −23,6 / −21,2 / −26,8 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/2/78/16/4; 02: 0/2/83/11/4; 03: 0/1/67/22/9.",
+    "So với lỗi lần 1: Đủ trình tự: cắm vòi khoảng 0,17 giây, bơm và chất lỏng 0,45–3,1 giây, rút vòi khoảng 3,2 giây. Dải 1000–4000 Hz 11–22%. Bản 02 dài 4,01 giây.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 24 (khớp 0,32); 02 hạng 32 (khớp 0,33); 03 hạng 18 (khớp 0,31). Tự chạy lại: hạng 24, 31, 19.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Cao độ tiếng chảy không dâng khi bình đầy (trọng tâm quanh 900 Hz suốt lúc bơm).",
+    "Tai máy còn thấy nước tràn, xích xe."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}

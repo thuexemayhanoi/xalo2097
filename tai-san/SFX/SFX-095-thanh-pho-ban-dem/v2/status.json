@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-095",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 319184",
+      "ten": "traffic.wav",
+      "nguoi_thu": "jjjeahh",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6b2e4928ca860383bb12df737225c3914728841c156dfb42e1892487221ef2e6"
+    },
+    {
+      "ma": "freesound 341556",
+      "ten": "Busy Intersection.wav",
+      "nguoi_thu": "dggrunzweig",
+      "giay_phep": "CC0 1.0",
+      "sha256": "50db3c8f8b1dcad1570a9f9027c8279a99a7592e973a2b8af05a0aaf8ad5a21e"
+    },
+    {
+      "ma": "freesound 344573",
+      "ten": "City_Ambience_Cars_Night.wav",
+      "nguoi_thu": "kmyers1316",
+      "giay_phep": "CC0 1.0",
+      "sha256": "303947cde3059cd328601e80ee05c2134886ad01bb6dfbb9d1b5439262e6f9c0"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a quiet city at night, distant traffic",
+  "tep": [
+    {
+      "tep": "SFX-095-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.75,
+      "san_dbfs": -18.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00335,
+        0.04061
+      ]
+    },
+    {
+      "tep": "SFX-095-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.26,
+      "san_dbfs": -26.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00079,
+        0.01476
+      ]
+    },
+    {
+      "tep": "SFX-095-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.29,
+      "san_dbfs": -18.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00282,
+        0.04622
+      ]
+    },
+    {
+      "tep": "SFX-095-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.09,
+      "san_dbfs": -26.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00195,
+        0.01667
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9501,
+  "diem_qa": 74,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −16,7 / −17,3 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 14/30/46/10/0; 02: 8/30/44/18/0.",
+    "So với lỗi lần 1: Lớp chính nay là thành phố (319184, 341556, 344573), hết dế và chó. Tai máy chọn mô tả đường phố ở vị trí đầu cho cả hai bản. Mức rất đều, dao động 1,9–2,0 dB.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 22 (khớp 0,26); 02 hạng 39 (khớp 0,24). Tự chạy lại: hạng 19, 43.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Nghiêng về phố đông hơn đêm vắng; khi ghép nên hạ mức.",
+    "Không có gì trên 4 kHz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "142",
+  "cap_nhat": "2026-12-24"
+}

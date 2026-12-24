@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-065",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 13,
+   "do_day": 11,
+   "hop_the_gioi": 11,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 2,76 / 2,74 / 2,75 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −31,7 / −29,4 / −30,8 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/4/14/72/10; 02: 47/4/7/36/6; 03: 0/1/10/45/44.",
+   "So với lỗi lần 1: Cú căng cuối ở 1,6–1,9 giây đã có. Bản 02 có 38% năng lượng dưới 50 Hz, là tiếng ầm trong bản thu 156193, đứt đột ngột ở giây 1,7. Ba bản giống dạng sóng 0,65–0,71 vì chung cú căng.",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 42 (khớp 0,20); 02 hạng 17 (khớp 0,40); 03 hạng 35 (khớp 0,27). Tự chạy lại: hạng 49, 22, 44.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Đã chạy lại script biến thể 02: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tai máy tụt từ hạng 3–6 xuống 17–42, thấy cột đèn đổ, vỡ kính. Sửa: bỏ lớp \".22 * th(65)\" và lấy 340534 tốc độ 0,6 làm chính cho cả ba; thử thì lên hạng 2, khớp 0,50.",
+   "Bản 02 có tiếng ầm dưới 50 Hz. Sửa: cắt dưới 120 Hz lớp 156193 hoặc bỏ hẳn.",
+   "Mức nhỏ, −29 đến −32 dBFS. Sửa: nén rồi nâng 6–8 dB.",
+   "Ba bản chung một cú căng. Sửa: đổi cao độ và thời điểm cú căng từng bản."
+  ],
+  "nhan_xet": "Có cú căng nhưng chưa ra xích nặng, bản 02 lẫn tiếng ầm. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

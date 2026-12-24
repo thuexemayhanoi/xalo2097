@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-020",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 152657",
+      "ten": "Wheel Spin on Gravel.wav",
+      "nguoi_thu": "alexftw123",
+      "giay_phep": "CC0 1.0",
+      "sha256": "699915d3981937e7720965b6e5f56a74f9a2b4d43131f1c1feb3524d7f7bd5f6"
+    },
+    {
+      "ma": "freesound 160679",
+      "ten": "Construction site with a tractor",
+      "nguoi_thu": "antique98",
+      "giay_phep": "CC0 1.0",
+      "sha256": "09f4e1be632a1316e76b6742e27e495faff3b94b14eb0ce7c5e7588477463c2e"
+    },
+    {
+      "ma": "freesound 406194",
+      "ten": "dump truck engine work loud close pull away.wav",
+      "nguoi_thu": "kyles",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ae0b50645904d1291df47b744e0ac2a32e34c1139f9096bddd0c155a71adae81"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "an excavator working at a construction site, diesel engine and digging",
+  "tep": [
+    {
+      "tep": "SFX-020-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.56,
+      "san_dbfs": -24.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00658,
+        0.10449
+      ]
+    },
+    {
+      "tep": "SFX-020-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.31,
+      "san_dbfs": -30.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00644,
+        0.02833
+      ]
+    },
+    {
+      "tep": "SFX-020-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.66,
+      "san_dbfs": -21.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00589,
+        0.06052
+      ]
+    },
+    {
+      "tep": "SFX-020-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.57,
+      "san_dbfs": -28.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0087,
+        0.01585
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2001,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −20,6 / −19,7 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 4/14/40/37/5; 02: 2/28/51/18/1.",
+    "So với lỗi lần 1: Lỗ hổng 21 dB ở bản 02 đã hết, mức nay dao động 3,3 dB. Có thêm lớp gầu và đất đá. Bản 02 lặp nguyên dạng sóng mỗi khoảng 6,7 giây (độ giống 0,97).",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 1 (khớp 0,70); 02 hạng 3 (khớp 0,53). Tự chạy lại: hạng 1, 15.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 lặp mỗi 6,7 giây, dùng lâu sẽ lộ.",
+    "Bản 01 vẫn tối: trên 6,3 kHz chỉ 0,5% năng lượng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}

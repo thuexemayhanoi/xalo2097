@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-081",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 13,
+   "do_day": 11,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −23,9 / −19,7 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 9/38/46/6/2; 02: 2/3/89/4/2.",
+   "So với lỗi lần 1: Đã bớt trầm. Bản 02 dồn 72% năng lượng quanh 510 Hz, thành tiếng hú. Hai bản lệch mức 4,2 dB, đều lặp dạng sóng trong 20 giây (0,91 và 0,94).",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 20 (khớp 0,37); 02 hạng 18 (khớp 0,34). Tự chạy lại: hạng 18, 21.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Đã chạy lại script biến thể 02: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản 02 hú một nốt, sai với gió nhẹ. Nguyên nhân là bản thu 407012; thử bỏ mức nâng 7 dB ở 550 Hz vẫn hú. Sửa: bỏ 407012.",
+   "Tai máy thấy bão cát, bão tuyết (hạng 18–20). Sửa: cả hai bản lấy hai đoạn của 165345, chỉ lọc dưới 90 Hz, bỏ nhiễu và mức nâng; thử thì lên hạng 4–5, khớp 0,59.",
+   "Hai bản lệch mức 4,2 dB. Sửa: cân về dưới 2 dB.",
+   "165345: trang gốc trả lỗi 404, chỉ có FSD50K làm bằng chứng CC0."
+  ],
+  "nhan_xet": "Hết ầm nhưng đổi thành gió hú, không phải gió nhẹ. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

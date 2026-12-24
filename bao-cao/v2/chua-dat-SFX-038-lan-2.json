@@ -1,0 +1,31 @@
+[
+ {
+  "ma": "SFX-038",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Một lần, dài 2,82 / 2,77 / 3,08 giây, 3 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −19,0 / −19,2 / −19,7 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/15/53/29/3; 02: 0/10/53/32/4; 03: 0/10/51/33/5.",
+   "So với lỗi lần 1: Đã bỏ 187865; phần trên 4 kHz còn 3–5% (lần 1: 82%). Trọng tâm phổ có dâng: khoảng 0,7–0,8 lên 1,5–2,0 kHz, cuối có chặn và xì.",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 80 (khớp 0,26); 02 hạng 105 (khớp 0,16); 03 hạng 69 (khớp 0,28). Tự chạy lại: hạng 83, 113, 74.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Đã chạy lại script biến thể 01: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tai máy không nhận ra pít tông (hạng 69–105), chỉ thấy robot ngã. Bản thu 340686 đứng riêng cũng hạng 112, nên đây là lỗi chọn nguồn. Sửa: dùng 340648 (đã có trong bảng nguồn) cộng cú chặn 340632; thử thì lên hạng 7–9.",
+   "Hai cú chặn lệch nhau 0,1–0,2 giây ở cuối. Sửa: gộp về một thời điểm.",
+   "Hạ lớp tổng hợp (bỏ hẳn thì hạng 93 và 116 lên 59 và 57)."
+  ],
+  "nhan_xet": "Đã hết tiếng xì gắt và có dâng, nhưng thành khối ồn đều, chưa ra pít tông. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

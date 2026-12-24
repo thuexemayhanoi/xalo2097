@@ -1,48 +1,130 @@
 {
   "ma": "SFX-066",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 386172",
+      "ten": "Chain pulley 750kg - Pulled up 1 short",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "080009813f13d4e73c326046a4f7685459267111d9fca6723772ba330b05a589"
+    },
+    {
+      "ma": "freesound 386173",
+      "ten": "Chain pulley 750kg - Pulled down 1 short",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "880e9cea50d18f07c6dd1e8cae8f606ace22e88a635b68205a28d0c4296dc7f8"
+    },
+    {
+      "ma": "freesound 386213",
+      "ten": "Steel - Chain drop",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81ff22c618d5ea75d3d79bbf0e70a78209a039c8c57eb273984d2a48f82dfb6a"
+    },
+    {
+      "ma": "freesound 395041",
+      "ten": "Turn crank_Squeak_Old_Metal_Machine_Loop.wav",
+      "nguoi_thu": "AslakHostaker",
+      "giay_phep": "CC0 1.0",
+      "sha256": "01e49ed80264f5982b1ebe51080b492fec40071d6b8a533f350d90a8ebfc161f"
+    },
+    {
+      "ma": "freesound 395042",
+      "ten": "Turn crank_Old_Metal_Machine_Loop.wav",
+      "nguoi_thu": "AslakHostaker",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b950d5ce3bcf7691c3e6ab1f315205d6a427b9f85d206a6fd413bbff8fb2a066"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a chain hoist lifting, chain clicking",
   "tep": [
     {
       "tep": "SFX-066-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.296,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.57,
+      "san_dbfs": -32.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00907,
+        0.22783
+      ]
     },
     {
       "tep": "SFX-066-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.485,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -14.74,
+      "rms_dbfs": -32.57,
+      "san_dbfs": -34.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00183,
+        0.03895
+      ]
     },
     {
       "tep": "SFX-066-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.031,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.83,
+      "san_dbfs": -29.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00627,
+        0.1556
+      ]
     },
     {
       "tep": "SFX-066-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.604,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.11,
+      "san_dbfs": -33.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00553,
+        0.04515
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6601,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −27,6 / −24,8 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/15/15/45/25; 02: 0/9/18/62/11.",
+    "So với lỗi lần 1: Nguồn mới đúng món (386172, 386173: kéo pa lăng 750 kg). Trên 4 kHz còn 11–25% (lần 1: 97%). Có 26 và 22 nhịp kéo trong 20 giây.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 4 (khớp 0,48); 02 hạng 5 (khớp 0,39). Tự chạy lại: hạng 3, 11.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Phổ lặp mỗi 10 giây, rõ nhất ở bản 01 (độ giống 0,88).",
+    "Bản 01 đầu và cuối vòng lệch mức 2,6 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "142",
+  "cap_nhat": "2026-12-24"
 }

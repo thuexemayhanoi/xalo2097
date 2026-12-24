@@ -1,48 +1,116 @@
 {
   "ma": "SFX-057",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 244230",
+      "ten": "Gas Torch Burn",
+      "nguoi_thu": "OfItAll",
+      "giay_phep": "CC0 1.0",
+      "sha256": "30f3c811ae961b274f3d7ce58c72ddaa2e7f657c6eb14eef013ed1bff200e00f"
+    },
+    {
+      "ma": "freesound 348766",
+      "ten": "ROAD FLARE.wav",
+      "nguoi_thu": "frankelmedico",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ac865c21beaf2e79b8f7456fc809d3a599e3d706ce6d36c8d6455f1dc709fcc4"
+    },
+    {
+      "ma": "freesound 383368",
+      "ten": "PressureCooker.wav",
+      "nguoi_thu": "eduardogon",
+      "giay_phep": "CC0 1.0",
+      "sha256": "10514f776a2b7811f144939491d640ec9240da998c25a5de8b64c2c5db02ca57"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a plasma torch cutting metal, loud hissing jet",
   "tep": [
     {
       "tep": "SFX-057-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.016,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.06,
+      "san_dbfs": -16.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.39784,
+        0.78447
+      ]
     },
     {
       "tep": "SFX-057-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -24.521,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.66,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01849,
+        0.07255
+      ]
     },
     {
       "tep": "SFX-057-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.611,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.06,
+      "san_dbfs": -16.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00318,
+        0.47356
+      ]
     },
     {
       "tep": "SFX-057-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.116,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.8,
+      "san_dbfs": -26.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0065,
+        0.04356
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5701,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −14,1 / −15,1 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/0/1/9/90; 02: 0/0/14/52/34.",
+    "So với lỗi lần 1: Hai bản lệch mức 1,0 dB (lần 1: 17 dB), không còn tiếng tách át đỉnh. Mức dao động 2,7 và 1,5 dB, vòng liền.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 2 (khớp 0,51); 02 hạng 7 (khớp 0,43). Tự chạy lại: hạng 3, 14.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản 02 hơi trầm, tai máy lẫn với lò đốt.",
+    "Bản 02 lặp nhẹ sau 10 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
 }

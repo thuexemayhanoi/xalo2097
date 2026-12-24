@@ -1,0 +1,32 @@
+[
+ {
+  "ma": "SFX-103",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −18,5 / −19,3 dBFS.",
+   "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 1/12/82/2/2; 02: 6/24/65/2/3.",
+   "So với lỗi lần 1: Đã có gió lên xuống (dao động 6,2 và 7,4 dB), cát xì và dế nhẹ; bản 02 đã đổi nguồn. Mức chỉ hạ 1–2 dB (−18,5 và −19,3 dBFS), chưa đủ 8 dB. Lặp dạng sóng 0,97 và 0,90.",
+   "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 17 (khớp 0,36); 02 hạng 15 (khớp 0,42). Tự chạy lại: hạng 18, 17.",
+   "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+   "Đã chạy lại script biến thể 01: lệch tệp giao không quá 0,0000022. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tai máy thấy bão tuyết, bão cát (hạng 15–17), chưa ra đêm yên. Sửa: thay nền bằng 165345 tốc độ 0,85, lọc 90–1500 Hz, cộng dế 320061 mức 0,35; thử thì lên hạng 1, khớp 0,59. 320061 chưa có trong bảng nguồn, phải kiểm giấy phép trước.",
+   "Bản 02 có vạch hú 350–700 Hz. Sửa: bỏ 407014.",
+   "Chưa hạ mức. Sửa: hạ 6–8 dB.",
+   "350578: trang gốc trả lỗi 404, chỉ có FSD50K làm bằng chứng CC0."
+  ],
+  "nhan_xet": "Có thêm gió, cát và dế nhưng vẫn to và gắt so với đêm sa mạc yên. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

@@ -1,0 +1,103 @@
+{
+  "ma": "SFX-027",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 187676",
+      "ten": "Driving Tank Engine.flac",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5b96e3085ff0495840fad48136a1ed0a583e3817fe5ff0902c844ce784fd9298"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "metal tank tracks crunching over ice",
+  "tep": [
+    {
+      "tep": "SFX-027-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.75,
+      "san_dbfs": -28.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.03238,
+        0.19912
+      ]
+    },
+    {
+      "tep": "SFX-027-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.23,
+      "san_dbfs": -34.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00562,
+        0.03124
+      ]
+    },
+    {
+      "tep": "SFX-027-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.73,
+      "san_dbfs": -29.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.05205,
+        0.21703
+      ]
+    },
+    {
+      "tep": "SFX-027-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.43,
+      "san_dbfs": -34.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00729,
+        0.03176
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2701,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −23,8 / −23,7 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/11/26/43/20; 02: 0/11/24/42/22.",
+    "So với lỗi lần 1: Nhịp mắt xích đo được 5,9 và 4,9 lần mỗi giây, nổi hơn nền 11–12 dB (lần 1: 1,1–1,4 dB). Có lớp băng vỡ 1–6 kHz theo từng nhịp.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 11 (khớp 0,22); 02 hạng 8 (khớp 0,26). Tự chạy lại: hạng 10, 10.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Hai bản gần giống phổ (lệch khoảng 1 dB), khác chủ yếu ở nhịp.",
+    "Độ khớp tai máy thấp (0,22) dù hạng 8–11.",
+    "Còn vạch đứng yên ở 914 Hz (bản 01) và 817 Hz (bản 02)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}

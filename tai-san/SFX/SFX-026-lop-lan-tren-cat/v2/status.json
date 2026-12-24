@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-026",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 152657",
+      "ten": "Wheel Spin on Gravel.wav",
+      "nguoi_thu": "alexftw123",
+      "giay_phep": "CC0 1.0",
+      "sha256": "699915d3981937e7720965b6e5f56a74f9a2b4d43131f1c1feb3524d7f7bd5f6"
+    },
+    {
+      "ma": "freesound 218301",
+      "ten": "Bike tire on dirt road.wav",
+      "nguoi_thu": "SpliceSound",
+      "giay_phep": "CC0 1.0",
+      "sha256": "366a7a4c3b90284114fa218a205f5f23262f93b14bdac10f3cd101a433647599"
+    },
+    {
+      "ma": "freesound 319395",
+      "ten": "racingcarI.wav",
+      "nguoi_thu": "Tito Lahaye",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b555a03a1c4b580c4be1a4918c7bdc15c9a20ecf9201373a0a051c1610cdd71b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "tires driving on sand and gravel",
+  "tep": [
+    {
+      "tep": "SFX-026-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.04,
+      "san_dbfs": -25.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02662,
+        0.16412
+      ]
+    },
+    {
+      "tep": "SFX-026-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.61,
+      "san_dbfs": -31.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00336,
+        0.03929
+      ]
+    },
+    {
+      "tep": "SFX-026-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.11,
+      "san_dbfs": -26.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02077,
+        0.12112
+      ]
+    },
+    {
+      "tep": "SFX-026-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.9,
+      "san_dbfs": -32.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00277,
+        0.02886
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2601,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng lặp 20 giây, 2 biến thể, có bản gần và xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa cao nhất −12,0 dBFS, 0 mẫu chạm trần. Mức trung bình bản gần −22,0 / −22,1 dBFS.",
+    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 0/1/16/64/19; 02: 0/2/37/46/16.",
+    "So với lỗi lần 1: Năng lượng trên 1000 Hz lên 83% và 61% (lần 1: 21%), dải 130–420 Hz còn 5,5–7,6%. Đã thêm 218301, 152657 và nhiễu cát.",
+    "Tai máy, hạng của mô tả đúng trong 216 mô tả: 01 hạng 1 (khớp 0,49); 02 hạng 1 (khớp 0,60). Tự chạy lại: hạng 1, 1.",
+    "Nguồn: mọi bản thu ghi CC0 trong FSD50K, tên, người thu và mã băm khớp bảng nguồn; không còn mã nào trong danh sách bỏ.",
+    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Vẫn lặp nhẹ mỗi khoảng 10 giây (bản 01) và 6,8 giây (bản 02).",
+    "Còn vạch máy xe 126 Hz, năng lượng nhỏ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "141",
+  "cap_nhat": "2026-12-24"
+}
