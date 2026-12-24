@@ -73,14 +73,21 @@ def kx010(bt):  # sóng xung kích: vành bụi chạy sát đất, trường gi
         Rt = .5 + V * .62 * (1 - math.exp(-t / .62)) + V * .10 * t; day = .55 + .75 * min(1, t * 2); cao = .35 + 1.5 * (1 - math.exp(-t * 1.6)); q = r - Rt; u = q / day; cuon = lay(T, (q * 1.7 + z * .9) + 40, (g / math.tau + .5) * 126, z * 1.6 + t * 2.2) * .6 + lay(T2, (q * .7) + 20, (g / math.tau + .5) * 46, z * .7 + t) * .6; hz = np.clip(1 - z / (cao * (.55 + .9 * cuon)), 0, 1); front = np.exp(-np.clip(u, 0, 9) ** 2 * 6) * (.72 * np.exp(-np.clip(-u, 0, 99) * .75) + .28 * np.exp(-np.clip(-u, 0, 99) * .10)); D.append((np.clip(np.clip(front * hz * (.35 + 1.1 * cuon) * 1.5, 0, 1) * math.exp(-t * (.30 if not b else .42)) * min(1, t * 9) + .30 * sot(t, Rt), 0, 1) * np.clip((10.4 - np.maximum(np.abs(x), np.abs(y))) / 1.4, 0, 1)).astype(F))
     return s, np.stack(D), np.zeros_like(np.stack(D))
 
-def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở dốc
-    import json, pathlib; from scipy.ndimage import gaussian_filter as mo
-    s = Khi((72, 40, 48), .0105, seed=16, goc=(-.09, -.21, -.20)); m = (-.045, 0, 0); NH = json.loads((pathlib.Path(__file__).parent / 'nhip-016.json').read_text())[bt]; s.f_ = 0
-    def nguon(s, t, dt):
-        p = max([k * math.sin((t - a) / d * math.pi) for a, d, k in NH if a <= t < a + d] or [0])
-        if p < .04: return
-        q = np.zeros_like(s.d); la = .55 + .45 * math.sin(t * 97) * math.sin(t * 61 + 1)
-        for i, (x, r_) in enumerate(((-.075, .013), (-.058, .015), (-.040, .018))): q = np.maximum(q, s.cau((x, m[1] + .005 * math.sin(t * 41 + i), m[2] + .004 * math.sin(t * 29 + i) - .004 * i), r_, .95) * (1 - .18 * i))   # luồng hẹp ra từ môi, phập phồng theo hơi
-        s.d = np.minimum(np.maximum(s.d, .80), s.d + q * p * la * 24 * dt); s.h = np.minimum(np.maximum(s.h, 1), s.h + q * 20 * dt); k = q > .04; r = s.rng.standard_normal(3) * .26; s.u[0][k] = 1.55 * p + r[0] * .6; s.u[2][k] = -.24 * p + r[1]; s.u[1][k] = r[2]
-    def loang(s, t): s.d = mo(s.d, .42); s.h = mo(s.h, .5); s.u = [mo(q, .25) for q in s.u]   # hơi nước khuếch tán: nở rộng và nhạt dần, không vỡ vụn
-    return s, *s.chay(120, nguon, nong=.75, xoay=1.1, tan=1.45, nguoi=.8, can=.9, gio=(.05, .02, .03), sau=loang)
+def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở dốc. Mỗi hơi là một luồng cụm hơi nhỏ phả ra thành hình nón, chậm dần, nở rộng, rách mép rồi tan
+    import json, pathlib; from scipy.ndimage import gaussian_filter as mo, map_coordinates as mc
+    s = Khi((76, 44, 52), .0100, seed=16, goc=(-.09, -.22, -.21)); NH = json.loads((pathlib.Path(__file__).parent / 'nhip-016.json').read_text())[bt]; r = s.rng; X, Y, Z = s.X; CUM = []
+    for a, d, k in NH:   # hướng cả hơi hơi khác nhau; cụm giữa hơi mạnh nhất
+        n = int(70 * d) + 10; hx = r.normal(0, .05), -.16 + r.normal(0, .05)
+        for i in range(n): q = (i + .5) / n; p = math.sin(math.pi * q) ** .6; CUM.append((a + d * q, k * p, 1.0 + .75 * p * k + r.normal(0, .12), hx[0] + r.normal(0, .15), hx[1] + r.normal(0, .15), r.uniform(.8, 1.25)))
+    def on(co, n=(150, 60, 68)): q = mo(r.standard_normal(n), co, mode='wrap'); return q / q.std()
+    N1, N2, W = on(4.2), on(1.7), [on(5.0) for _ in range(3)]; D = []
+    for f in range(120):
+        t = f / 24; d = np.zeros(s.n, F)
+        for a, k, v, hy, hz, b in CUM:
+            u = t - a
+            if not 0 < u < 1.9: continue
+            c = 4.6; x = v / c * (1 - math.exp(-c * u)); y = x * hy; z = x * hz + .10 * u * u + .035 * u; x += .05 * u; rr = (.0085 + .145 * x + .022 * math.sqrt(u)) * b; lo = [max(0, int((q - rr * 2.4 - g) / s.dx)) for q, g in zip((x - .055, y, z), s.goc)]; hi = [int((q + rr * 2.4 - g) / s.dx) + 2 for q, g in zip((x - .055, y, z), s.goc)]
+            if any(h <= l for h, l in zip(hi, lo)): continue
+            o = tuple(slice(l, h) for l, h in zip(lo, hi)); d[o] += k * (.012 / rr) ** 1.75 * math.exp(-u / .31) * np.exp(-((X[o] - x + .055) ** 2 + (Y[o] - y) ** 2 + (Z[o] - z) ** 2) / (rr * rr) * 1.5)
+        j = lambda q, vx, vz=0: q[np.ix_((np.arange(s.n[0]) - int(vx * t / s.dx)) % q.shape[0], np.arange(s.n[1]) % q.shape[1], (np.arange(s.n[2]) - int(vz * t / s.dx)) % q.shape[2])]; xa = np.clip((X + .03) / .22, 0, 1.6); P = [s.I[i] + j(W[i], .16, .05) * 2.0 * xa for i in range(3)]; d = mc(d, P, order=1).astype(F); d *= np.clip(1 + (.75 * j(N1, .20, .06) + .50 * j(N2, .24, .07)) * np.clip(.25 + xa, 0, 1.1), 0, 2.6); D.append((d * s.mep).astype(F))
+    D = np.stack(D); return s, D, np.zeros_like(D)

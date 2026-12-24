@@ -169,11 +169,25 @@ class DaoCu:
         m = bpy.data.materials.new(f'{s.ma}_{ten}'); nut.attach(m, s.groups[g], dict(Do_ban=ban, Do_xuoc=xuoc, Do_gi=gi, Ti_le=tl, Hat_giong=seed), tuple(x * .6 + y * .4 for x, y in zip(c0, c1))); s.mats[key] = m; return m
     def tron(s, ten, col, rough=.6, metal=0, emit=0):
         return bang_mau.simple(f'{s.ma}_{ten}', col, rough, metal, emit)
+    @staticmethod
+    def _giu_mat_chu(bm, goc_0):
+        """Mặt chữ là mảnh hở gần phẳng: Blender tính lại pháp tuyến hay lật ngẫu nhiên từng chữ, sinh đốm đen. Trả các mảnh đó về hướng lúc dựng."""
+        bm.faces.ensure_lookup_table(); xong = set()
+        for f0 in bm.faces:
+            if f0.index in xong: continue
+            M, ngan, ho = [f0], [f0], False; xong.add(f0.index)
+            while ngan:
+                f = ngan.pop()
+                for e in f.edges:
+                    if len(e.link_faces) == 1: ho = True
+                    for g in e.link_faces:
+                        if g.index not in xong: xong.add(g.index); M.append(g); ngan.append(g)
+            if ho and all(goc_0[f.index].dot(goc_0[f0.index]) > .8 for f in M): [f.normal_flip() for f in M if f.normal.dot(goc_0[f.index]) < 0]
     def _mesh(s, name, L, mats, inv=None, goc=32):
         me = bpy.data.meshes.new(name); me.from_pydata([(inv @ v) if inv else v for v in L.v], [], L.f)
         for m in mats: me.materials.append(m)
         if len(mats) > 1: me.polygons.foreach_set('material_index', L.k)
-        me.validate(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+        me.validate(); bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6); bm.normal_update(); goc_0 = [f.normal.copy() for f in bm.faces]; bmesh.ops.recalc_face_normals(bm, faces=bm.faces); goc >= 180 and s._giu_mat_chu(bm, goc_0); bm.to_mesh(me); bm.free()
         me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.set_sharp_from_angle(angle=R(goc)); me.update(); return me
     def thay(s, ten, L, *mats, goc=32):
         """Thay lưới trong object V1 (tên đầy đủ hoặc phần sau mã), giữ nguyên biến đổi."""
