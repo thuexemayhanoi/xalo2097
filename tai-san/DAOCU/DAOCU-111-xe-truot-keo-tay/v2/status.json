@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 17836,
+  "tam_giac": 19084,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.654,
@@ -32,16 +32,14 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 24.46,
-    "goc-2.png": 6.5,
-    "can-canh.png": 21.65
+    "preview.png": 12.96,
+    "goc-2.png": 3.44,
+    "can-canh.png": 18.89
   },
-  "ram_dinh_mib": 772.7,
+  "ram_dinh_mib": 760.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ],
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
