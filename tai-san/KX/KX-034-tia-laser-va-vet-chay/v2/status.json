@@ -1,8 +1,8 @@
 {
   "ma": "KX-034",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 80,
   "tam_giac_boi_canh": 7178,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,9 +37,35 @@
   "tong_giay_render": 996,
   "ram_dinh_mib": 1257.2,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Tia gần như trắng hẳn ở hai lớp tách, mất màu phân biệt địch xanh và ta cam. Trong kx_032.py giảm độ phát sáng ở tia_bay (đang 42) hoặc thêm quầng màu quanh lõi.",
+    "Ở a, vết đỏ sáng lên trước khi tia chạm (khung 16) vì đèn vết cháy đặt khóa thưa 3 khung. Đổi buoc=3 thành buoc=1 trong vet_chay.",
+    "Ở b, mảng sáng hổ phách hiện trên tấm thép trước mỗi lần trúng (khung 4–6, 16–19, 29–32), lệch khỏi điểm trúng.",
+    "Vết cháy là các đốm tròn giống nhau, tâm hồng trắng, nguội rất ít; vành cháy đen ở b khó thấy.",
+    "Tia cam ở a không thấy trúng gì trong khung; b không có tia xanh."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Hai phe luân phiên, 2,5 phát mỗi giây nên không vượt 3 chớp mỗi giây; vết cháy là miếng dán có giá trị nong nguội dần, dùng lại được trên mọi mặt phẳng"
+  "ghi_chu": "Hai phe luân phiên, 2,5 phát mỗi giây nên không vượt 3 chớp mỗi giây; vết cháy là miếng dán có giá trị nong nguội dần, dùng lại được trên mọi mặt phẳng",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép, 12 khung trải đều và các khung liền quanh mỗi lần trúng của hai clip.",
+    "a: tia xanh trúng tường 4 lần (khung 7, 17, 27, 38), tia cam từ phía Trâu Sắt bắn trả 4 lần, chiếu sáng tường, đường và xe. b: cận tấm thép trúng tia cam 3 lần. Hai biến thể khác nhau thật.",
+    "Đo chớp từng khung và 144 vùng: đỉnh toàn khung a ở 9, 19, 26, 30, 40; b ở 7, 20, 33. Không vùng nào quá 3 lần mỗi giây.",
+    "Lớp alpha có thật (tia, tia lửa, vết cháy); lop-tia-cong.mp4 nền đen dùng cộng sáng được.",
+    "Đo màu trong lop-tia-cong.mp4: vùng tia trung bình (251, 251, 251) khi chỉ có tia, gần như không điểm nào còn sắc màu rõ.",
+    "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, gốc tại 0, không thiếu ảnh ngoài. Thư mục gốc không có .blend V1 nên không so được object V1.",
+    "Không logo, không địa danh, không mô tả cơ chế vũ khí.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "157"
 }

@@ -1,0 +1,136 @@
+[
+ {
+  "ma": "KX-033",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép và 12 khung trải đều của hai clip, thêm 30 khung liền (18–47) của clip-b.",
+   "a tan từ thùng xe tới cabin; b từ đám bụi thấp ghép lại đúng xe, xong khoảng khung 48. Khung cuối b so với khung đầu a chỉ lệch trung bình 1,36/255.",
+   "Hai clip 5 giây, 60 khung. Sáng đổi từ từ (a 50→61→59, b 70→51), không vùng nào chớp quá 3 lần mỗi giây.",
+   "Lớp alpha có thật và mép sạch: alpha trung bình từ 36 xuống 11.",
+   "Bụi và hạt sáng hắt sáng cam lên mặt đường.",
+   "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, object V1 còn đủ, không thiếu ảnh ngoài. Dữ liệu hạt nằm trong .blend (18 MB).",
+   "Thu còn 160 px và đổi xám: nhận ra Trâu Sắt đang tan.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Excel ghi phụ thuộc MAY-008 (dạng robot cuối, phim 53, 54) nhưng bản này dùng xe MAY-001. Chỉ khớp phim 55. Trong kx_032.py, hàm xe_roi đã có tham số ma: thêm bản MAY-008 trước khi làm phim 53, 54.",
+   "Hạt sáng ở b gần như đứng yên quanh điểm (234–240, 112) từ khung 0 tới 24, chưa thấy nó kéo đám bụi. Nên cho nó bay vòng, bụi đi theo sau.",
+   "Ở a, 5 khung đầu đứng yên và bụi còn lơ lửng ở khung cuối, chưa bay đi hẳn.",
+   "Hạt to, tròn đều, ở ảnh 960 px nhìn giống hạt cườm. Cần trộn mảnh dẹt và bụi mịn.",
+   "a và b cùng góc máy, cùng ánh sáng; chỉ a có lớp alpha."
+  ],
+  "nhan_xet": "Tan và ghép rõ ràng, mượt, đúng hình xe. Dùng được cho phim 55. Phim 53 và 54 cần thêm bản dạng robot.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "KX-034",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép, 12 khung trải đều và các khung liền quanh mỗi lần trúng của hai clip.",
+   "a: tia xanh trúng tường 4 lần (khung 7, 17, 27, 38), tia cam từ phía Trâu Sắt bắn trả 4 lần, chiếu sáng tường, đường và xe. b: cận tấm thép trúng tia cam 3 lần. Hai biến thể khác nhau thật.",
+   "Đo chớp từng khung và 144 vùng: đỉnh toàn khung a ở 9, 19, 26, 30, 40; b ở 7, 20, 33. Không vùng nào quá 3 lần mỗi giây.",
+   "Lớp alpha có thật (tia, tia lửa, vết cháy); lop-tia-cong.mp4 nền đen dùng cộng sáng được.",
+   "Đo màu trong lop-tia-cong.mp4: vùng tia trung bình (251, 251, 251) khi chỉ có tia, gần như không điểm nào còn sắc màu rõ.",
+   "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, gốc tại 0, không thiếu ảnh ngoài. Thư mục gốc không có .blend V1 nên không so được object V1.",
+   "Không logo, không địa danh, không mô tả cơ chế vũ khí.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Tia gần như trắng hẳn ở hai lớp tách, mất màu phân biệt địch xanh và ta cam. Trong kx_032.py giảm độ phát sáng ở tia_bay (đang 42) hoặc thêm quầng màu quanh lõi.",
+   "Ở a, vết đỏ sáng lên trước khi tia chạm (khung 16) vì đèn vết cháy đặt khóa thưa 3 khung. Đổi buoc=3 thành buoc=1 trong vet_chay.",
+   "Ở b, mảng sáng hổ phách hiện trên tấm thép trước mỗi lần trúng (khung 4–6, 16–19, 29–32), lệch khỏi điểm trúng.",
+   "Vết cháy là các đốm tròn giống nhau, tâm hồng trắng, nguội rất ít; vành cháy đen ở b khó thấy.",
+   "Tia cam ở a không thấy trúng gì trong khung; b không có tia xanh."
+  ],
+  "nhan_xet": "Đủ tia, ánh sáng, tia lửa và vết cháy, chớp trong giới hạn. Dùng được ở trung cảnh; nên giữ màu tia ở lớp tách để ghép không lẫn phe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: nhận ra tia laser và vết cháy (lỗi V1 cũ là không thấy vết cháy, nay thấy rõ); hệ mét, gốc tại 0; tệp mở được, có preview và status.json; tự dựng, có giấy phép, không logo, không địa danh. Thư mục gốc chưa có .blend và ảnh V1 riêng."
+  }
+ },
+ {
+  "ma": "KX-028",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đối chiếu từng lỗi lần 1 (67 điểm): ở a, bụi tuyết đã đi qua xe và trạm, che kín từ khoảng khung 51 tới 59; cây phía trước không còn bị xóa ở lớp hiệu ứng; b dừng sau trạm nên kết quả khác hẳn a.",
+   "Hai clip 5 giây, 60 khung. Sáng đổi từ từ (a 133→152→149, b 134→145), không vùng nào chớp quá 3 lần mỗi giây.",
+   "Lớp alpha dùng được: alpha trung bình tăng từ 2 lên 217, mép mềm.",
+   "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, 87.386 tam giác, KX-028_nen_xa đã khoét trong lớp HieuUng, đường dẫn VDB tương đối. status.json có dung_lai_bo_nho_dem.",
+   "Thu còn 160 px và đổi xám: nhận ra tuyết lở, trạm và xe tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Khối tuyết màu xám xanh, cạnh gãy, trông như đá. Nên sáng hơn, mềm cạnh và có tuyết vụn bám.",
+   "Vài khối lơ lửng trên mặt đất ở khung 46–49.",
+   "Khung 51 của clip-a có mảng đa giác cạnh cứng trên mặt đất, chỉ một khung rồi mất. Nhiều khả năng do đống tuyết vùi trồi lên; cần kiểm lại khóa của object này.",
+   "Cảnh vùi trạm chủ yếu do mây tuyết che, chưa thấy đống tuyết phủ trạm. Nên thêm vài khung tan bụi cuối clip.",
+   "a và b cùng góc máy."
+  ],
+  "nhan_xet": "Lỗi chính của lần 1 đã hết: tuyết đi qua và nuốt trạm, lớp tách đúng thứ tự gần xa. Dùng được ở toàn cảnh, chưa nên quay cận khối tuyết.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "KX-031",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 11,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm bản dựng lại xong lúc 23:51 giờ UTC ngày 24/12/2026: có .blend, status.json mới và lop-cong-b.mp4.",
+   "Đối chiếu lỗi lần 1 (63 điểm): vạch ngang cắt đôi thành phố đã hết. Ở hàng 192, lớp cộng có cạnh 161/255 nhưng clip-a chỉ còn 2,6. Nhà gần nay che đúng cầu lửa và khói.",
+   "Đúng một lần chớp trắng ở cả hai clip. Đo từng khung: a 69→228→242 rồi giảm đều về 68; b 44→229→242 rồi giảm đều về 50. Không vùng nào trong 144 vùng sáng lại lần hai.",
+   "Hai biến thể nay khác nhau thật: a nhìn từ mặt đất cạnh Trâu Sắt, b nhìn từ trên cao thấy vòng xung kích lan qua thành phố.",
+   "Lớp alpha có thật, đã khoét theo dáng nhà. lop-cong-a.mp4 và lop-cong-b.mp4 có đủ chớp, vòng xung kích, cầu lửa trên nền đen.",
+   "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, gốc tại 0, KX-031_nen_xa đã khoét trong lớp HieuUng, object V1 còn đủ, VDB đường dẫn tương đối, không thiếu ảnh ngoài. status.json có dung_lai_bo_nho_dem.",
+   "Thu còn 160 px và đổi xám: nhận ra vụ nổ và thành phố. Không địa danh, không logo, không mô tả cơ chế vũ khí.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Vẫn chưa có hậu quả: vòng xung kích đi qua mà nhà nguyên vẹn, cửa sổ vẫn sáng, không bụi, xe không rung. status.json để trống loi_con_lai nên cần ghi thêm.",
+   "Ở b, thành phố thưa, không đường phố, mép đất cong lộ rõ nên giống mô hình thu nhỏ. Thêm nhà, đường và sương xa, hoặc hạ góc máy.",
+   "Ở b, khung 7–18 có viền tối mảnh quanh khói và vòng bụi, thấy rõ khi phóng to. Kiểm lại mép alpha khi chồng lớp lúc chớp.",
+   "Hai lớp cộng sáng có cạnh cứng ở đường chân trời và không khoét nhà. Chỉ ghép được khi đường chân trời của cảnh trùng, nếu không phải che thêm.",
+   "Ở a, đỉnh cột khói ra khỏi khung ở cuối clip; mặt đất dưới chân cột cháy trắng thành ô vuông giữa hai tòa nhà."
+  ],
+  "nhan_xet": "Các lỗi nặng của lần 1 đã hết: không còn vạch ngang, hai góc máy khác hẳn, có lớp cộng sáng. Dùng được ở toàn cảnh, nên ưu tiên bản a. Phần hậu quả lên thành phố cần bổ sung khi làm phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

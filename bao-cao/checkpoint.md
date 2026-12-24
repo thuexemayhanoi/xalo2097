@@ -573,3 +573,4 @@
 - **Xe đỗ trong bối cảnh dựng trước 22 giờ ngày 24/12:** bánh vẫn quay tại chỗ. Gỡ hoạt cảnh của xe trước khi quay cận.
 - V2 lô 155 (2026-12-24): Đạt CANH-007, CANH-008, CANH-011, CANH-028, CANH-038, CANH-039, CANH-041, CANH-043, CANH-019; Lỗi không; Chờ QA không. Đạt ≥70: 660 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 38 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 156 (2026-12-24): Đạt KX-027, KX-029, KX-030; Lỗi không; Chờ QA không. Đạt ≥70: 663 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 35 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 157 (2026-12-24): Đạt KX-033, KX-034, KX-028, KX-031; Lỗi không; Chờ QA không. Đạt ≥70: 667 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 31 · Tổng: 698. Kế tiếp: ?.

@@ -1,0 +1,37 @@
+[
+ {
+  "ma": "KX-020",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 11,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 10,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép, 30 khung đầu liền nhau của clip-a, 24 khung đầu liền nhau của clip-b và ảnh phóng to vành nước, miệng thùng.",
+   "Hai biến thể khác nhau thật: a quả cầu rơi vào bể tròn, b vòi rót làm thùng tràn. Mô phỏng Mantaflow, nước khúc xạ và phản chiếu rõ.",
+   "KHÔNG MƯỢT ở a: khung 20 còn vành nước và gợn sóng rộng gần nửa bể, khung 21 mặt nước phẳng ngay. Đo độ gợn trong vùng vành nước: 4,34 ở khung 20, còn 2,19 ở khung 21, các khung trước giữ 4,3–4,8. Từ khung 22 tới 59 gần như đứng yên (lệch trung bình 0,58/255 mỗi khung).",
+   "KHÔNG MƯỢT ở b: khung 0 sàn khô, khung 1 đã có vũng nước rộng quanh thùng, trong khi nước chỉ trào qua miệng từ khoảng khung 8.",
+   "Nguyên nhân đọc trong mã nuoc_cat.py: vành nước chỉ được cộng khi 20 <= f <= 40 rồi cắt hẳn; vũng của b bật ngay khi t > 0 với bán kính khoảng 0,40 m.",
+   "Không chớp sáng (a 49→51, b 52→53).",
+   "Lớp alpha có thật (trung bình 134–137) nhưng dính cả vành đá go_vung và quả cầu; mặt nước đục gần hết (alpha 254,5/255), có lỗ hở dưới quả cầu.",
+   "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, gốc tại 0, object V1 còn đủ, VDB đường dẫn tương đối, không thiếu ảnh ngoài. status.json có dung_lai_bo_nho_dem.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Phải sửa: cong-cu/v2/kx/nuoc_cat.py, hàm vanh và nhánh a: kéo dài sau khung 40, cho chiều cao và bề dày vành giảm dần về 0 trong khoảng 15–20 khung và để lại sóng tròn lan tới mép, thay vì cắt ở f <= 40.",
+   "Phải sửa: cùng tệp, nhánh b: vũng bắt đầu khi nước chạm sàn (khoảng khung cảnh 20), bán kính lớn dần từ mép thùng 0,27 m, không bật ở t > 0 với R = 0,40.",
+   "Phải sửa: cong-cu/v2/kx/kx_020.py, hàm k020: đưa go_vung và qua_ta ra khỏi nhóm hiệu ứng a, thung_tran và voi_nuoc ra khỏi nhóm b, để lớp tách chỉ còn nước và giọt; giữ chúng ẩn hiện theo biến thể.",
+   "Giọt bắn là mảnh góc cạnh như kính vỡ khi nhìn gần, trong khi đề ghi cận cảnh. Làm tròn giọt, tăng độ mịn lưới ở vành.",
+   "Nước ở b bọc kín thùng như lớp thạch xanh đen ở khung 16–21. Nên mỏng hơn, chảy thành dòng.",
+   "Bối cảnh trống: sàn đen loang như khói, mép sàn cong lộ rõ, nền xanh trơn. Thêm tường hoặc sàn công nghiệp, hạ góc máy để giấu mép sàn."
+  ],
+  "nhan_xet": "Dáng nước ở ảnh tĩnh khá tốt và nhận ra ngay. Chưa đạt vì cả hai clip đều có chỗ nhảy cụt một khung và lớp tách dính bể đá, quả cầu. Đều là lỗi sửa được trong mã, không cần mô phỏng lại từ đầu.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

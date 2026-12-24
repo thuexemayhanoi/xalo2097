@@ -1,11 +1,11 @@
 {
   "ma": "KX-034",
   "cap": "V1",
-  "trang_thai": "Lỗi",
-  "diem_qa": null,
-  "nguon": "Lớp sáng điện ảnh hư cấu, không cơ chế hoặc vận hành thật.",
-  "giay_phep": "Nguyên bản thuộc dự án.",
-  "qa": "Hai vệt sáng hoạt động và đã kiểm nhịp chớp; dấu cháy chưa hiện rõ trong ảnh V1 vì bị tấm minh họa che sau một lượt sửa.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: nhận ra tia laser và vết cháy (lỗi V1 cũ là không thấy vết cháy, nay thấy rõ); hệ mét, gốc tại 0; tệp mở được, có preview và status.json; tự dựng, có giấy phép, không logo, không địa danh. Thư mục gốc chưa có .blend và ảnh V1 riêng.",
   "metrics": {
     "code": "KX-034",
     "objects": 16,
@@ -14,7 +14,7 @@
     "pics_sang_moi_giay": 1
   },
   "loi_con_lai": [
-    "Kiểm điểm hiển thị của lớp dấu cháy khi quay lại vòng sửa lỗi."
+    "Bản thô V1"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24"
 }

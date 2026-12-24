@@ -1,8 +1,8 @@
 {
   "ma": "KX-033",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac_boi_canh": 690230,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -36,9 +36,35 @@
   "tong_giay_render": 1196,
   "ram_dinh_mib": 1724.7,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Excel ghi phụ thuộc MAY-008 (dạng robot cuối, phim 53, 54) nhưng bản này dùng xe MAY-001. Chỉ khớp phim 55. Trong kx_032.py, hàm xe_roi đã có tham số ma: thêm bản MAY-008 trước khi làm phim 53, 54.",
+    "Hạt sáng ở b gần như đứng yên quanh điểm (234–240, 112) từ khung 0 tới 24, chưa thấy nó kéo đám bụi. Nên cho nó bay vòng, bụi đi theo sau.",
+    "Ở a, 5 khung đầu đứng yên và bụi còn lơ lửng ở khung cuối, chưa bay đi hẳn.",
+    "Hạt to, tròn đều, ở ảnh 960 px nhìn giống hạt cườm. Cần trộn mảnh dẹt và bụi mịn.",
+    "a và b cùng góc máy, cùng ánh sáng; chỉ a có lớp alpha."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Mặt xe xóa hoặc hiện theo thuộc tính tg (giây) trên từng mặt; b là chiều ghép lại, có hạt sáng dẫn. Dùng lưới V2 của MAY-001 nên thân cuối đúng hình"
+  "ghi_chu": "Mặt xe xóa hoặc hiện theo thuộc tính tg (giây) trên từng mặt; b là chiều ghép lại, có hạt sáng dẫn. Dùng lưới V2 của MAY-001 nên thân cuối đúng hình",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép và 12 khung trải đều của hai clip, thêm 30 khung liền (18–47) của clip-b.",
+    "a tan từ thùng xe tới cabin; b từ đám bụi thấp ghép lại đúng xe, xong khoảng khung 48. Khung cuối b so với khung đầu a chỉ lệch trung bình 1,36/255.",
+    "Hai clip 5 giây, 60 khung. Sáng đổi từ từ (a 50→61→59, b 70→51), không vùng nào chớp quá 3 lần mỗi giây.",
+    "Lớp alpha có thật và mép sạch: alpha trung bình từ 36 xuống 11.",
+    "Bụi và hạt sáng hắt sáng cam lên mặt đường.",
+    "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, object V1 còn đủ, không thiếu ảnh ngoài. Dữ liệu hạt nằm trong .blend (18 MB).",
+    "Thu còn 160 px và đổi xám: nhận ra Trâu Sắt đang tan.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "157"
 }

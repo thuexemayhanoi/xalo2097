@@ -1,0 +1,34 @@
+[
+ {
+  "ma": "KX-032",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 4,
+   "ho_so": 5
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép preview, bien-the-b, fx-alpha và 12 khung trải đều của clip-a, clip-b, lop-alpha.webm.",
+   "Hai clip 480×270, 12 khung/giây, 60 khung, 5 giây. Đo từng khung và 144 vùng: sáng chuyển từ từ (a 37→46→37, b 27→49), không vùng nào chớp quá 3 lần mỗi giây.",
+   "KHÔNG ĐẠT mục bắt buộc: lop-alpha.webm chỉ 5.284 byte, alpha bằng 0 ở cả 60 khung; fx-alpha.png alpha bằng 0 toàn ảnh. Không có lớp cộng sáng thay thế.",
+   "Đã xác minh nguyên nhân: mở .blend, các màn hình man_lon, man_den_0, man_den_1, man_bang_cam_tay, man_dien_thoai nằm trong nhóm KX-032_nen_boi_canh, nhóm này bị khoét trong lớp HieuUng. Chuyển 5 màn hình sang KX-032_hieu_ung_a trên bản nháp rồi render thử khung 66: alpha trung bình lên 64,7, đủ 5 màn hình.",
+   "Mở .blend: hệ mét, khung 1–120 ở 24 khung/giây, gốc KX-032_goc tại 0, object V1 còn đủ và đã ẩn, không thiếu ảnh ngoài, 9.748 tam giác.",
+   "Hai biến thể khác nhau thật: a phòng điều khiển 5 màn hình, b bảng lớn và trạm chờ ngoài phố, ghép, vỡ rồi ghép lại. Màn hình hắt sáng lên tường, sàn, vũng nước.",
+   "Thu còn 160 px và đổi xám: vẫn nhận ra hình người trên màn hình. Không mặt, không logo, không địa danh.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Phải sửa: cong-cu/v2/kx/kx_032.py, hàm k032, bọc man_lon, man_den_*, man_bang_cam_tay, man_dien_thoai bằng rieng(D, 'a', ...) và man_tram_cho bằng rieng(D, 'b', ...), như man_bang đang làm. Xuất lại fx-alpha.png và lop-alpha.webm, nên xuất thêm lớp cho b. Đo alpha trung bình phải lớn hơn 0 trước khi giao.",
+   "Ở cỡ clip, khử nhiễu làm các con số nhòe thành vệt. Màn hình nhỏ (điện thoại, máy bảng, trạm chờ) chỉ còn bóng trắng mờ, hơi gợi bóng ma. Dùng ít hàng số hơn, chữ số to hơn, tăng mẫu hoặc tắt khử nhiễu cho màn hình.",
+   "bien-the-b.png có 445 điểm trong suốt ở hàng 362–375, cột 396–575: khe hở đường chân trời dưới bảng lớn.",
+   "status.json ghi có lớp hiệu ứng nhưng lớp rỗng. Sửa cho khớp sau khi xuất lại."
+  ],
+  "nhan_xet": "Hình ảnh tốt, đọc ra AI bằng nhiễu số, không phải ma. Chưa đạt vì lớp tách để ghép rỗng hoàn toàn. Sửa nhóm của các màn hình rồi xuất lại lớp là đủ để kiểm lại, không cần dựng lại cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

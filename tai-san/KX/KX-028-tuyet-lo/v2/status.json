@@ -1,8 +1,8 @@
 {
   "ma": "KX-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac_boi_canh": 87386,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,33 @@
   "tong_giay_render": 812,
   "ram_dinh_mib": 1320.2,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Khối tuyết màu xám xanh, cạnh gãy, trông như đá. Nên sáng hơn, mềm cạnh và có tuyết vụn bám.",
+    "Vài khối lơ lửng trên mặt đất ở khung 46–49.",
+    "Khung 51 của clip-a có mảng đa giác cạnh cứng trên mặt đất, chỉ một khung rồi mất. Nhiều khả năng do đống tuyết vùi trồi lên; cần kiểm lại khóa của object này.",
+    "Cảnh vùi trạm chủ yếu do mây tuyết che, chưa thấy đống tuyết phủ trạm. Nên thêm vài khung tan bụi cuối clip.",
+    "a và b cùng góc máy."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-028 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a vùi trạm gác, b dừng cách trạm chừng 10 m. Mảng tuyết là khối rời thật, bụi tuyết là khối VDB"
+  "ghi_chu": "a vùi trạm gác, b dừng cách trạm chừng 10 m. Mảng tuyết là khối rời thật, bụi tuyết là khối VDB",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đối chiếu từng lỗi lần 1 (67 điểm): ở a, bụi tuyết đã đi qua xe và trạm, che kín từ khoảng khung 51 tới 59; cây phía trước không còn bị xóa ở lớp hiệu ứng; b dừng sau trạm nên kết quả khác hẳn a.",
+    "Hai clip 5 giây, 60 khung. Sáng đổi từ từ (a 133→152→149, b 134→145), không vùng nào chớp quá 3 lần mỗi giây.",
+    "Lớp alpha dùng được: alpha trung bình tăng từ 2 lên 217, mép mềm.",
+    "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, 87.386 tam giác, KX-028_nen_xa đã khoét trong lớp HieuUng, đường dẫn VDB tương đối. status.json có dung_lai_bo_nho_dem.",
+    "Thu còn 160 px và đổi xám: nhận ra tuyết lở, trạm và xe tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "157"
 }

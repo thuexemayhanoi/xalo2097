@@ -1,8 +1,8 @@
 {
   "ma": "KX-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "tam_giac_boi_canh": 24956,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -25,6 +25,8 @@
     "clip-b.mp4",
     "lop-alpha.webm",
     "KX-031.blend",
+    "lop-cong-a.mp4",
+    "lop-cong-b.mp4",
     "cache/mo-phong-a.npz",
     "cache/mo-phong-b.npz"
   ],
@@ -34,13 +36,39 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 31,
-  "giay_moi_khung": 6.11,
-  "tong_giay_render": 746,
-  "ram_dinh_mib": 1229.7,
+  "giay_moi_khung": 4.67,
+  "tong_giay_render": 1131,
+  "ram_dinh_mib": 1242.6,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Vẫn chưa có hậu quả: vòng xung kích đi qua mà nhà nguyên vẹn, cửa sổ vẫn sáng, không bụi, xe không rung. status.json để trống loi_con_lai nên cần ghi thêm.",
+    "Ở b, thành phố thưa, không đường phố, mép đất cong lộ rõ nên giống mô hình thu nhỏ. Thêm nhà, đường và sương xa, hoặc hạ góc máy.",
+    "Ở b, khung 7–18 có viền tối mảnh quanh khói và vòng bụi, thấy rõ khi phóng to. Kiểm lại mép alpha khi chồng lớp lúc chớp.",
+    "Hai lớp cộng sáng có cạnh cứng ở đường chân trời và không khoét nhà. Chỉ ghép được khi đường chân trời của cảnh trùng, nếu không phải che thêm.",
+    "Ở a, đỉnh cột khói ra khỏi khung ở cuối clip; mặt đất dưới chân cột cháy trắng thành ô vuông giữa hai tòa nhà."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-031 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Chỉ một lần chớp trắng, lên trong 2 khung rồi tắt dần 1 giây, không nháy lặp. Cảnh hư cấu nhìn từ xa, không tả vũ khí"
+  "ghi_chu": "Chỉ một lần chớp trắng, lên trong 2 khung rồi tắt dần 1 giây, không nháy lặp; a nhìn từ mặt đất, b nhìn từ trên cao thấy vòng xung kích lan qua thành phố. Lớp cộng sáng: lop-cong-a, lop-cong-b. Cảnh hư cấu nhìn từ xa, không tả vũ khí",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 11,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chấm bản dựng lại xong lúc 23:51 giờ UTC ngày 24/12/2026: có .blend, status.json mới và lop-cong-b.mp4.",
+    "Đối chiếu lỗi lần 1 (63 điểm): vạch ngang cắt đôi thành phố đã hết. Ở hàng 192, lớp cộng có cạnh 161/255 nhưng clip-a chỉ còn 2,6. Nhà gần nay che đúng cầu lửa và khói.",
+    "Đúng một lần chớp trắng ở cả hai clip. Đo từng khung: a 69→228→242 rồi giảm đều về 68; b 44→229→242 rồi giảm đều về 50. Không vùng nào trong 144 vùng sáng lại lần hai.",
+    "Hai biến thể nay khác nhau thật: a nhìn từ mặt đất cạnh Trâu Sắt, b nhìn từ trên cao thấy vòng xung kích lan qua thành phố.",
+    "Lớp alpha có thật, đã khoét theo dáng nhà. lop-cong-a.mp4 và lop-cong-b.mp4 có đủ chớp, vòng xung kích, cầu lửa trên nền đen.",
+    "Mở .blend: hệ mét, 1–120 ở 24 khung/giây, gốc tại 0, KX-031_nen_xa đã khoét trong lớp HieuUng, object V1 còn đủ, VDB đường dẫn tương đối, không thiếu ảnh ngoài. status.json có dung_lai_bo_nho_dem.",
+    "Thu còn 160 px và đổi xám: nhận ra vụ nổ và thành phố. Không địa danh, không logo, không mô tả cơ chế vũ khí.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào một cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "157"
 }
