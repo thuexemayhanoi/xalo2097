@@ -1,0 +1,63 @@
+{
+  "ma": "CANH-012",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 279680,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 629220,
+  "kich_thuoc_v2_m": [
+    2800.0,
+    2800.0,
+    288.11
+  ],
+  "object_v1_giu_ten": 77,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 20,
+  "dao_cu_kho": {
+    "DAOCU-020": 2,
+    "DAOCU-014": 1,
+    "DAOCU-012": 1,
+    "DAOCU-016": 1,
+    "DAOCU-053": 1,
+    "DAOCU-082": 2,
+    "MAY-004": 1,
+    "MAY-047": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.75,
+    0.6,
+    0.95
+  ],
+  "duong_may": "CANH-012_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-012.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 12,
+  "giay_render": {
+    "preview.png": 41.1,
+    "goc-02.png": 30.7,
+    "goc-03.png": 29.1,
+    "sang-1-ngay.png": 13.7,
+    "sang-2-hoang-hon.png": 16.2,
+    "sang-3-dem.png": 14.7
+  },
+  "ram_dinh_mib": 1459.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-012",
+  "ghi_chu": "Mặt băng 108 x 72 m phẳng, trống cho cảnh giằng co; phiến băng vỡ, hố nước đen và dấu chân là object riêng, tắt được. Sương thấp là các màn mờ chỉ máy quay thấy",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

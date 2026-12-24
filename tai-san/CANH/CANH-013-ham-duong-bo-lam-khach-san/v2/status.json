@@ -1,0 +1,75 @@
+{
+  "ma": "CANH-013",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 181145,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 811498,
+  "kich_thuoc_v2_m": [
+    373.53,
+    311.54,
+    44.28
+  ],
+  "object_v1_giu_ten": 363,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 36,
+  "dao_cu_kho": {
+    "DAOCU-060": 1,
+    "DAOCU-073": 1,
+    "DAOCU-049": 1,
+    "DAOCU-054": 1,
+    "DAOCU-047": 1,
+    "DAOCU-085": 1,
+    "DAOCU-066": 1,
+    "DAOCU-087": 2,
+    "DAOCU-075": 2,
+    "DAOCU-012": 1,
+    "DAOCU-053": 1,
+    "DAOCU-056": 2,
+    "DAOCU-020": 1,
+    "DAOCU-062": 1,
+    "DAOCU-089": 1,
+    "DAOCU-088": 2,
+    "DAOCU-086": 1,
+    "MAY-023": 1,
+    "MAY-004": 1,
+    "MAY-050": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    1.15,
+    1.05,
+    1.35
+  ],
+  "duong_may": "CANH-013_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-013.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 13,
+  "giay_render": {
+    "preview.png": 62.9,
+    "goc-02.png": 41.6,
+    "goc-03.png": 50.3,
+    "sang-1-ngay.png": 22.6,
+    "sang-2-hoang-hon.png": 25.1,
+    "sang-3-dem.png": 28.5
+  },
+  "ram_dinh_mib": 2072.1,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-013",
+  "ghi_chu": "Hầm cong dài đủ 400 m theo tim đường V1, 38 cửa phòng đúng vị trí cũ. Khoang phòng chỉ có mặt tiền, chưa có nội thất bên trong. Vỏ ngoài V1 giữ trong file, không render",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

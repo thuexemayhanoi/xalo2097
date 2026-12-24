@@ -1,0 +1,59 @@
+{
+  "ma": "CANH-014",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 252807,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 441489,
+  "kich_thuoc_v2_m": [
+    1800.0,
+    2000.0,
+    282.0
+  ],
+  "object_v1_giu_ten": 97,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 84,
+  "dao_cu_kho": {
+    "MAY-004": 1,
+    "DAOCU-060": 1,
+    "DAOCU-052": 1,
+    "DAOCU-018": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.7,
+    0.55,
+    0.95
+  ],
+  "duong_may": "CANH-014_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-014.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 14,
+  "giay_render": {
+    "preview.png": 73.6,
+    "goc-02.png": 48.2,
+    "goc-03.png": 34.3,
+    "sang-1-ngay.png": 19.5,
+    "sang-2-hoang-hon.png": 22.6,
+    "sang-3-dem.png": 21.9
+  },
+  "ram_dinh_mib": 1249.0,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-014",
+  "ghi_chu": "Mỗi vết nứt là một object V1 giữ tên: vạch trắng trên mặt và màng mờ ăn sâu xuống băng. Có thể bật dần từng vết để làm cảnh băng nứt",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
