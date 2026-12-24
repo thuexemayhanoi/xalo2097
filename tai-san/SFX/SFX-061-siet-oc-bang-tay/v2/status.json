@@ -1,66 +1,119 @@
 {
   "ma": "SFX-061",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 147018",
+      "ten": "Socket Wrench",
+      "nguoi_thu": "xxqmanxx",
+      "giay_phep": "CC0 1.0",
+      "sha256": "38649a1c66b27b8223a4cd8f09c0a265bf1150078ac553999d10b83bb8b5cd3c"
+    },
+    {
+      "ma": "freesound 386202",
+      "ten": "Ratchet - Vlc - Tighten 4",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f930cdd730290035fbecd695991f3dd8c899fc57e28b714019d05d0881a4279b"
+    },
+    {
+      "ma": "freesound 386208",
+      "ten": "Ratchet drill - Unbranded - Tighten",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4e2d654cfddf4e454edbbf8e0aca6ba951563d16f7504705a6428ddcd75cc455"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a ratchet wrench clicking",
   "tep": [
     {
       "tep": "SFX-061-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.09,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.103,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -36.94,
+      "san_dbfs": -83.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-061-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.89,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.39,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -43.65,
+      "san_dbfs": -77.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-061-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.027,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.159,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -38.13,
+      "san_dbfs": -81.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-061-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.344,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.491,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -44.92,
+      "san_dbfs": -73.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-061-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.115,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.178,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.38,
+      "san_dbfs": -75.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-061-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -29.908,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.599,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.5,
+      "san_dbfs": -66.0,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6101,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 13,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,1/2,16/2,18 giây, rms −36,9/−38,1/−28,4 dBFS, phổ biến thể lệch 3,7/14,4/15,8 dB, tai máy hạng 1/1/3.",
+    "Ảnh phổ có từng tiếng tách của cờ lê; biến thể 3 có trọng tâm khoảng 13 kHz, phần lớn năng lượng trên 10 kHz."
+  ],
+  "loi_con_lai": [
+    "Biến thể 3 mỏng và gắt, nên hạ dải trên 10 kHz và thêm thân kim loại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

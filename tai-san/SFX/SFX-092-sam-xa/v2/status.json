@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-092",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 161000",
+      "ten": "stormy weather 120612.WAV",
+      "nguoi_thu": "Mafon2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3258eeca83800e840179b154d722e38a5c116076bf860126376846e929e66ad1"
+    },
+    {
+      "ma": "freesound 236996",
+      "ten": "02_08_2013_Thunder_Distant.WAV",
+      "nguoi_thu": "supercell10",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9052522ee16bfacef506379c780838c073121c9de7e474ad1859f7b7b4c5e04f"
+    },
+    {
+      "ma": "freesound 396995",
+      "ten": "Rolling thunder.MP3",
+      "nguoi_thu": "macdaddyno1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ff5cdd852d4ef81f8c7b830e4a506d450c6c9f45d46d1fdc29db021c212ce878"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "distant thunder rumbling",
+  "tep": [
+    {
+      "tep": "SFX-092-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.32,
+      "san_dbfs": -37.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-092-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.04,
+      "san_dbfs": -44.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-092-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.24,
+      "san_dbfs": -30.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-092-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.5,
+      "san_dbfs": -36.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-092-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.65,
+      "san_dbfs": -33.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-092-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.48,
+      "san_dbfs": -38.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9201,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −23,3/−20,2/−19,6 dBFS, phổ biến thể lệch 9,7/6,5/7,5 dB, tai máy hạng 2/2/2.",
+    "Không có năng lượng trên 4 kHz, hợp với sấm ở xa; cuối tệp 4,3 giây tiếng chỉ thấp hơn đỉnh 15 đến 24 dB rồi bị vuốt nhanh."
+  ],
+  "loi_con_lai": [
+    "Nên kéo dài đuôi thêm 2 đến 3 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

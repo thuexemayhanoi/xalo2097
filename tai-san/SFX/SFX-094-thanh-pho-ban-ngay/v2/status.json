@@ -1,48 +1,104 @@
 {
   "ma": "SFX-094",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 319184",
+      "ten": "traffic.wav",
+      "nguoi_thu": "jjjeahh",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6b2e4928ca860383bb12df737225c3914728841c156dfb42e1892487221ef2e6"
+    },
+    {
+      "ma": "freesound 341556",
+      "ten": "Busy Intersection.wav",
+      "nguoi_thu": "dggrunzweig",
+      "giay_phep": "CC0 1.0",
+      "sha256": "50db3c8f8b1dcad1570a9f9027c8279a99a7592e973a2b8af05a0aaf8ad5a21e"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "busy city street traffic during the day",
   "tep": [
     {
       "tep": "SFX-094-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -17.84,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.36,
+      "san_dbfs": -25.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00476,
+        0.07707
+      ]
     },
     {
       "tep": "SFX-094-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.509,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.37,
+      "san_dbfs": -33.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00145,
+        0.01468
+      ]
     },
     {
       "tep": "SFX-094-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.295,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.53,
+      "san_dbfs": -22.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0036,
+        0.03831
+      ]
     },
     {
       "tep": "SFX-094-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.187,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.14,
+      "san_dbfs": -30.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00566,
+        0.01215
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9401,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 18,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21,4/−18,5 dBFS, phổ biến thể lệch 5,6 dB, tai máy hạng 1/1.",
+    "Bản thu xe cộ thật, có xe chạy qua, không thấy đoạn lặp bên trong 20 giây."
+  ],
+  "loi_con_lai": [
+    "Nguồn là phố thời nay, nên phủ thêm lớp máy bay hoặc tiếng máy năm 2097 khi phối cảnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
 }

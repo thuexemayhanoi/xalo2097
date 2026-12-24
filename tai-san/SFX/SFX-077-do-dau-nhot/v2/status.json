@@ -1,66 +1,112 @@
 {
   "ma": "SFX-077",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 124720",
+      "ten": "water-pour-fill.aif",
+      "nguoi_thu": "alienistcog",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4fa6916f509d28e741e923f0a75350e4ddb3ad23e4b12ad62adbf326e9dba5e6"
+    },
+    {
+      "ma": "freesound 144200",
+      "ten": "water pouring.wav",
+      "nguoi_thu": "lolamadeus",
+      "giay_phep": "CC0 1.0",
+      "sha256": "53f65464726b22961ea5fdee3bc2038d51de83c0c02ea07c25d3d509ca593a73"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "pouring thick oil, glugging",
   "tep": [
     {
       "tep": "SFX-077-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.126,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.131,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.79,
+      "san_dbfs": -44.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-077-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.756,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.487,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.51,
+      "san_dbfs": -50.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-077-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.488,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.166,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.67,
+      "san_dbfs": -41.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-077-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.823,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.493,
+      "dinh_dbfs": -12.31,
+      "rms_dbfs": -36.67,
+      "san_dbfs": -49.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-077-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.794,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.165,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.97,
+      "san_dbfs": -41.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-077-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.468,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.444,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -36.1,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7701,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,13/3,17/3,17 giây, rms −29,8/−31,7/−30 dBFS, phổ biến thể lệch 15,8/3,6/16,2 dB, tai máy hạng 1/2/3.",
+    "Nguồn là tiếng rót nước hạ cao độ còn 0,6 đến 0,65; biến thể 1 và 3 cùng một bản thu (khớp 0,88)."
+  ],
+  "loi_con_lai": [
+    "Biến thể 2 còn giống nước, nên hạ dải trên 2 kHz cho đặc hơn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
 }

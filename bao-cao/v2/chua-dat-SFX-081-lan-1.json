@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-081",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 13,
+   "do_day": 11,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,8/−22,3 dBFS, phổ biến thể lệch 24,9 dB, tai máy hạng 4/5.",
+   "Biến thể 1 có khoảng 98% năng lượng dưới 200 Hz (trọng tâm 60 Hz) nên khó nghe trên điện thoại; biến thể 2 có hai cơn gió y hệt cách nhau 8,8 giây, chỗ nối vòng lệch 11,5 dB."
+  ],
+  "loi_con_lai": [
+   "Sửa: cắt dưới 100 Hz, nâng dải 200 đến 1500 Hz, san đều cơn gió, cân mức hai bản, hoặc thay bản thu gió nhẹ khác."
+  ],
+  "nhan_xet": "Một bản chỉ còn tiếng rền, bản kia giống bão cát hơn gió nhẹ. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,66 +1,119 @@
 {
   "ma": "SFX-107",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 146206",
+      "ten": "train_door_1.wav",
+      "nguoi_thu": "Ferdinger",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ee9cc1008985ab9c00fdc83abc1ae375768a1e4837f752d549a979e56d5c2915"
+    },
+    {
+      "ma": "freesound 234303",
+      "ten": "Slidingdoor open 3 times.WAV",
+      "nguoi_thu": "Sandermotions",
+      "giay_phep": "CC0 1.0",
+      "sha256": "78f71d03eb581c4f370d5aec7e227421d1762885aabeebc80e701606169835da"
+    },
+    {
+      "ma": "freesound 315935",
+      "ten": "Door Bang 1.wav",
+      "nguoi_thu": "iamslenderman",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d344a1f1f6dc704dbdb47e6e953687a1639f13903a71668dcd01bccef1bf10b8"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a metal garage door closing with a bang",
   "tep": [
     {
       "tep": "SFX-107-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.802,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.83,
+      "san_dbfs": -38.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-107-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.559,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.17,
+      "san_dbfs": -41.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-107-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.83,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.78,
+      "san_dbfs": -35.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-107-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.312,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.5,
+      "san_dbfs": -42.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-107-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.788,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.68,
+      "san_dbfs": -38.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-107-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.625,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.97,
+      "san_dbfs": -41.6,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10701,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 16,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −22,8/−18,8/−22,7 dBFS, phổ biến thể lệch 3,1/1,4/2,2 dB, tai máy hạng 1/2/1.",
+    "Có vài cú dập đều ở cuối, cú cuối sát chỗ cắt 4,3 giây; biến thể 1 và 3 cùng bản thu, trùng cả với SFX-177 biến thể 2 (khớp khoảng 0,9)."
+  ],
+  "loi_con_lai": [
+    "Nên cho cửa chạm đất một cú rồi tắt dần, đổi nguồn biến thể 3."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "117",
+  "cap_nhat": "2026-12-24"
 }

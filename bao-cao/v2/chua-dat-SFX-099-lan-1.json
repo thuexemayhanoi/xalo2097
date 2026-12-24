@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-099",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 11,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −26/−26 dBFS, phổ biến thể lệch 6,3 dB, tai máy hạng 1/1.",
+   "Biến thể 2 có khoảng một nửa thời gian tụt xuống gần −59 dB giữa các đoạn chim, chênh khoảng 40 dB và lặp sau 9,1 giây; biến thể 1 tốt, không lặp."
+  ],
+  "loi_con_lai": [
+   "Sửa: trải một lớp nền rừng liên tục dưới biến thể 2, hoặc thay bản thu khác."
+  ],
+  "nhan_xet": "Biến thể 1 dùng được, biến thể 2 đứt đoạn nên không làm nền được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

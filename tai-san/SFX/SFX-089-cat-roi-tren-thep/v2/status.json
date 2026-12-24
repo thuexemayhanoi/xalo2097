@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-089",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 30936",
+      "ten": "rain_loop_made_from_stickytape_tinfoil.wav",
+      "nguoi_thu": "aust_paul",
+      "giay_phep": "CC0 1.0",
+      "sha256": "63130ff934a2f4899c99f0371e9fc6f99d5082cdd0f638953c6ea768aa803775"
+    },
+    {
+      "ma": "freesound 167476",
+      "ten": "boil6.wav",
+      "nguoi_thu": "superandy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "76c14cb1a551434100d7028ac8cf0fd4fe2d180e615ccc871d6d353d5bcf4ba0"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "sand pouring on a metal surface",
+  "tep": [
+    {
+      "tep": "SFX-089-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.05,
+      "san_dbfs": -22.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.06935,
+        0.38956
+      ]
+    },
+    {
+      "tep": "SFX-089-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.74,
+      "san_dbfs": -29.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00735,
+        0.05522
+      ]
+    },
+    {
+      "tep": "SFX-089-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.25,
+      "san_dbfs": -30.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01291,
+        0.15008
+      ]
+    },
+    {
+      "tep": "SFX-089-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -13.22,
+      "rms_dbfs": -34.25,
+      "san_dbfs": -35.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00211,
+        0.0367
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8901,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −20/−29,2 dBFS, phổ biến thể lệch 7,5 dB, tai máy hạng 2/3.",
+    "Nguồn là giấy bạc giả mưa và nước sôi, hai biến thể chênh 9 dB; máy nghe ra mưa và nồi sôi trước."
+  ],
+  "loi_con_lai": [
+    "Nên thêm vài hạt va thép có tiếng ngân và cân mức hai bản."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

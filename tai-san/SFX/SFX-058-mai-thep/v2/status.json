@@ -1,48 +1,104 @@
 {
   "ma": "SFX-058",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 386097",
+      "ten": "Angle grinder - Fein 230mm - Grind 1 times",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "44055e0eeac4b8984b5901f01904b686d7ad31311c0a30ea526e321e07007601"
+    },
+    {
+      "ma": "freesound 386138",
+      "ten": "Belt grinder - Arboga - Brushing steel",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e2b3ceb321b94bb14a047d76a8fe2be876b8031854f58249b5358c720b8fe15b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "an angle grinder grinding steel",
   "tep": [
     {
       "tep": "SFX-058-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.013,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.25,
+      "san_dbfs": -29.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02094,
+        0.2554
+      ]
     },
     {
       "tep": "SFX-058-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.977,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.99,
+      "san_dbfs": -32.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00019,
+        0.05603
+      ]
     },
     {
       "tep": "SFX-058-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.671,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.56,
+      "san_dbfs": -21.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.25936,
+        0.39105
+      ]
     },
     {
       "tep": "SFX-058-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.626,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.46,
+      "san_dbfs": -27.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00314,
+        0.04621
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5801,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 13,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −22,3/−18,6 dBFS, phổ biến thể lệch 7,5 dB, tai máy hạng 1/1.",
+    "Biến thể 1 là một đoạn 2 giây lặp khoảng 10 lần, mức lên xuống khoảng 11 dB theo đúng nhịp đó."
+  ],
+  "loi_con_lai": [
+    "Nhịp lặp 2 giây dễ lộ ở cảnh dài; nên ghép hai ba đoạn mài khác nhau."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

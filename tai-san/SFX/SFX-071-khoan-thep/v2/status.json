@@ -1,48 +1,104 @@
 {
   "ma": "SFX-071",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 95562",
+      "ten": "drill.wav",
+      "nguoi_thu": "j1987",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1b847ff62b631001e33f67273864578d204b130f129813a122943353f0d8274d"
+    },
+    {
+      "ma": "freesound 147019",
+      "ten": "Power Drill.wav",
+      "nguoi_thu": "xxqmanxx",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9b4487fb760ffd2a31b36bff31432237c9ee9f546121945a8caa0a31917f9754"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a power drill drilling into metal",
   "tep": [
     {
       "tep": "SFX-071-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.243,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.82,
+      "san_dbfs": -42.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00241,
+        0.39024
+      ]
     },
     {
       "tep": "SFX-071-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.02,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.68,
+      "san_dbfs": -41.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00015,
+        0.0871
+      ]
     },
     {
       "tep": "SFX-071-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -15.842,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.67,
+      "san_dbfs": -47.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00667,
+        0.20296
+      ]
     },
     {
       "tep": "SFX-071-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -24.405,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.83,
+      "san_dbfs": -50.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00438,
+        0.04165
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7101,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 23,
+    "thoi_luong_nhip": 13,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,8/−23,7 dBFS, phổ biến thể lệch 9,8 dB, tai máy hạng 1/1.",
+    "Biến thể 1 là một cú khoan 5 giây lặp y hệt 4 lần, giữa các cú có khoảng nghỉ 1,3 giây; biến thể 2 lặp sau 9,2 giây."
+  ],
+  "loi_con_lai": [
+    "Lặp lộ nếu dùng quá 5 giây, nên thêm cú khoan có độ dài khác."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
 }

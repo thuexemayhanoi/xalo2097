@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-066",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 15,
+   "do_day": 8,
+   "hop_the_gioi": 10,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −33,6/−33,1 dBFS, phổ biến thể lệch 5,8 dB, tai máy hạng 4/4.",
+   "Nguồn duy nhất là bánh cóc đồ chơi rất nhỏ, khoảng 97% năng lượng trên 4 kHz; không có tiếng mô tơ hay thân tải, máy nghe ra cờ lê bánh cóc."
+  ],
+  "loi_con_lai": [
+   "Sửa: bật lớp dựng mô tơ và xích (0,6 đến 1), hạ bánh cóc còn 0,5 đến 0,6 cao độ, thêm lớp xích, dùng bản thu khác cho biến thể 2."
+  ],
+  "nhan_xet": "Mỏng và nhỏ, chưa ra pa lăng nâng vật nặng. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-098",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 116135",
+      "ten": "Rooster and chicks.mp3",
+      "nguoi_thu": "Barbamiz",
+      "giay_phep": "CC0 1.0",
+      "sha256": "18ef0d0ab34b69edd5d6a8ae82c3021151d8d435a779263738d9ea9312ea081e"
+    },
+    {
+      "ma": "freesound 320323",
+      "ten": "_rooster crowing.mp3",
+      "nguoi_thu": "sielxm3d",
+      "giay_phep": "CC0 1.0",
+      "sha256": "103daec0785c1134acc735f1f111d20484ab1e4bdc42bb8d21ae66317b172ef5"
+    },
+    {
+      "ma": "freesound 414710",
+      "ten": "Morning birds",
+      "nguoi_thu": "fauzansensei",
+      "giay_phep": "CC0 1.0",
+      "sha256": "004ecdb44525d951f7f1284e44247243009d300805ce645b446610e442462121"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a farm village in the morning, birds chirping and a rooster crowing",
+  "tep": [
+    {
+      "tep": "SFX-098-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.1,
+      "san_dbfs": -32.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.04492,
+        0.15567
+      ]
+    },
+    {
+      "tep": "SFX-098-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.13,
+      "san_dbfs": -38.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00121,
+        0.04342
+      ]
+    },
+    {
+      "tep": "SFX-098-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.85,
+      "san_dbfs": -34.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00853,
+        0.21011
+      ]
+    },
+    {
+      "tep": "SFX-098-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -14.23,
+      "rms_dbfs": -30.85,
+      "san_dbfs": -35.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0048,
+        0.0599
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9801,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 23,
+    "thoi_luong_nhip": 15,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21,1/−25,9 dBFS, phổ biến thể lệch 8,6 dB, tai máy hạng 1/1.",
+    "Ảnh phổ có tiếng gà gáy và chim rõ."
+  ],
+  "loi_con_lai": [
+    "Tiếng gà lặp lại sau 10 giây, mỗi vòng có hai lần."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-101",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 382902",
+      "ten": "Bathroom water leak 01.wav",
+      "nguoi_thu": "Daphne_in_Wonderland",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e4b51f88fb6fc221d734d17ba847452002e1ecf8611b8e4303640bf2997652c9"
+    },
+    {
+      "ma": "freesound 419741",
+      "ten": "Water Echo.wav",
+      "nguoi_thu": "eeriedescence",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4d6843e4cdb5fb1202e518e58d9f1a728e08a2d05bda2696081e4a0b20ef67ac"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "ambience of an empty underground tunnel with echo and dripping water",
+  "tep": [
+    {
+      "tep": "SFX-101-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.13,
+      "san_dbfs": -34.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00609,
+        0.04133
+      ]
+    },
+    {
+      "tep": "SFX-101-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.19,
+      "san_dbfs": -41.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00254,
+        0.01441
+      ]
+    },
+    {
+      "tep": "SFX-101-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -33.14,
+      "san_dbfs": -37.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00716,
+        0.11067
+      ]
+    },
+    {
+      "tep": "SFX-101-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -18.17,
+      "rms_dbfs": -38.14,
+      "san_dbfs": -42.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00128,
+        0.01253
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10101,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −28,1/−33,1 dBFS, phổ biến thể lệch 19,6 dB, tai máy hạng 1/1.",
+    "Có giọt nước vang trong không gian kín, không thấy lặp bên trong vòng; biến thể 2 mất lớp cao từ khoảng giây 14."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể khác nhau nhiều (phổ lệch 19,6 dB), không nên thay nhau trong cùng cảnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-100",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 238728",
+      "ten": "Night in a Minnesota Pond",
+      "nguoi_thu": "fkunze",
+      "giay_phep": "CC0 1.0",
+      "sha256": "30c79de560c3e920bb56a419f149d515626753398746f0abeb08d046ba45015c"
+    },
+    {
+      "ma": "freesound 396993",
+      "ten": "Frogs on a summer night.MP3",
+      "nguoi_thu": "macdaddyno1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "92724337c0b5d2d97a2601ad0e45bba3e442a122ba3c8efbec194f99f1ae35fa"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "crickets chirping in a forest at night with frogs",
+  "tep": [
+    {
+      "tep": "SFX-100-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.9,
+      "san_dbfs": -35.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00067,
+        0.10085
+      ]
+    },
+    {
+      "tep": "SFX-100-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.57,
+      "san_dbfs": -37.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00012,
+        0.04492
+      ]
+    },
+    {
+      "tep": "SFX-100-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.2,
+      "san_dbfs": -30.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0203,
+        0.12128
+      ]
+    },
+    {
+      "tep": "SFX-100-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.33,
+      "san_dbfs": -38.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00845,
+        0.04316
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10001,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 10,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 5,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,9/−23,2 dBFS, phổ biến thể lệch 8,5 dB, tai máy hạng 1/1.",
+    "Biến thể 1 hụt tiếng gần 1 giây ở giây 9,1 đến 10, trong đó 0,2 giây im tuyệt đối, và hụt lần nữa ở chỗ nối vòng; biến thể 2 liền mạch."
+  ],
+  "loi_con_lai": [
+    "Phải cắt đoạn mờ đầu và cuối của bản thu trước khi nối ở biến thể 1; tạm thời chỉ dùng biến thể 2."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

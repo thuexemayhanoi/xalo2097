@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-102",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 271442",
+      "ten": "New Lift.wav",
+      "nguoi_thu": "RoooDyDoooDy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8de8870e42070dafe2afa4632b2406b3d0a14e1e5434b58cbb0fed2735c5e9ee"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "ambience of a large empty factory hall, reverberant metal clanks",
+  "tep": [
+    {
+      "tep": "SFX-102-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.99,
+      "san_dbfs": -29.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00064,
+        0.0228
+      ]
+    },
+    {
+      "tep": "SFX-102-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.93,
+      "san_dbfs": -36.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00318,
+        0.00807
+      ]
+    },
+    {
+      "tep": "SFX-102-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.07,
+      "san_dbfs": -33.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00094,
+        0.03047
+      ]
+    },
+    {
+      "tep": "SFX-102-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.52,
+      "san_dbfs": -41.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00026,
+        0.01068
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10201,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −26/−27,1 dBFS, phổ biến thể lệch 4,2 dB, tai máy hạng 1/3.",
+    "Nền thang nâng lọc trầm và một cú kim loại vang mỗi vòng (giây 0,2 và 1,6)."
+  ],
+  "loi_con_lai": [
+    "Cú vang lặp mỗi 20 giây dễ lộ, chỗ nối vòng biến thể 1 chênh khoảng 10 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

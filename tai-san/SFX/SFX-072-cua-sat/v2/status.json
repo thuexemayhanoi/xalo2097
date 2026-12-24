@@ -1,66 +1,112 @@
 {
   "ma": "SFX-072",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 186555",
+      "ten": "Metal Saw",
+      "nguoi_thu": "mainswor",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7969db228347e360cedbdf24889d3322f51f0dbde4fbcd969c36d102c3d7744a"
+    },
+    {
+      "ma": "freesound 204947",
+      "ten": "Metal_Saw_Hand.wav",
+      "nguoi_thu": "CapsLok",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a8e008f656d1f88d09540a06899bfc902414e0f7a48bc0003870466324c19d40"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "sawing metal with a hacksaw",
   "tep": [
     {
       "tep": "SFX-072-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.535,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.472,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.96,
+      "san_dbfs": -48.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-072-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.365,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.72,
+      "san_dbfs": -47.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-072-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.559,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.789,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.09,
+      "san_dbfs": -46.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-072-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.515,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.943,
+      "dinh_dbfs": -12.92,
+      "rms_dbfs": -32.09,
+      "san_dbfs": -50.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-072-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.198,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.38,
+      "san_dbfs": -50.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-072-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.191,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.31,
+      "san_dbfs": -46.4,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7201,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,47/2,79/3,5 giây, rms −25/−27,1/−18,4 dBFS, phổ biến thể lệch 1,4/16,2/15,9 dB, tai máy hạng 1/1/2.",
+    "Biến thể 1 và 2 có nhịp cưa đều trên ảnh phổ; biến thể 3 là tiếng liên tục, không có nhịp, máy nghe ra máy mài trước."
+  ],
+  "loi_con_lai": [
+    "Biến thể 3 lệch loại, nên thay bằng bản cưa tay có nhịp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
 }

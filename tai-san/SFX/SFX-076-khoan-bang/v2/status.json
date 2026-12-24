@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-076",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 95562",
+      "ten": "drill.wav",
+      "nguoi_thu": "j1987",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1b847ff62b631001e33f67273864578d204b130f129813a122943353f0d8274d"
+    },
+    {
+      "ma": "freesound 318203",
+      "ten": "Drilling into stone.wav",
+      "nguoi_thu": "PapercutterJohn",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2da42b9a5e5a0935c247aab4bf296e21178c619dc7595c3bad90c2ff0cb1f128"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "drilling into ice with a power auger",
+  "tep": [
+    {
+      "tep": "SFX-076-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.38,
+      "san_dbfs": -19.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.07014,
+        0.18991
+      ]
+    },
+    {
+      "tep": "SFX-076-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.64,
+      "san_dbfs": -28.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00355,
+        0.03178
+      ]
+    },
+    {
+      "tep": "SFX-076-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.21,
+      "san_dbfs": -26.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00925,
+        0.14625
+      ]
+    },
+    {
+      "tep": "SFX-076-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.57,
+      "san_dbfs": -33.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00485,
+        0.0354
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7601,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,4/−22,2 dBFS, phổ biến thể lệch 2,2 dB, tai máy hạng 1/7.",
+    "Nguồn là khoan đá và khoan tay cộng lớp dựng động cơ, mức đều; không đo được dấu hiệu riêng của băng."
+  ],
+  "loi_con_lai": [
+    "Nên thêm lớp băng vụn lạo xạo để khác SFX-071."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
+}

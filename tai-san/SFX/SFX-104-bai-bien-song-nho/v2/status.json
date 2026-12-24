@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-104",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 118999",
+      "ten": "greenkey-beach.mp3",
+      "nguoi_thu": "JoneagleX",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ddc4d1bba5ebd2c0c0e24f09709a1b949328daf12b7fa2c98561ef8fe84c1ff9"
+    },
+    {
+      "ma": "freesound 347432",
+      "ten": "waves.ogg",
+      "nguoi_thu": "kyrika84",
+      "giay_phep": "CC0 1.0",
+      "sha256": "fca40d3456544a100f4ae55d262f7be53c828b36aeffad54bb7d2b193ce02327"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "small waves lapping on a beach",
+  "tep": [
+    {
+      "tep": "SFX-104-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.71,
+      "san_dbfs": -30.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00537,
+        0.10607
+      ]
+    },
+    {
+      "tep": "SFX-104-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.22,
+      "san_dbfs": -37.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0004,
+        0.02486
+      ]
+    },
+    {
+      "tep": "SFX-104-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.89,
+      "san_dbfs": -23.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.04422,
+        0.16358
+      ]
+    },
+    {
+      "tep": "SFX-104-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.2,
+      "san_dbfs": -30.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01076,
+        0.02022
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10401,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 15,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −23,7/−19,9 dBFS, phổ biến thể lệch 10,2 dB, tai máy hạng 1/2.",
+    "Biến thể 1 có từng con sóng nhỏ tách rõ; biến thể 2 cùng bản thu với SFX-186 (khớp 0,97) và đổi âm sắc đột ngột ở giây 12,5."
+  ],
+  "loi_con_lai": [
+    "Nên làm mượt chỗ đổi ở biến thể 2 và tránh dùng chung cảnh với SFX-186."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

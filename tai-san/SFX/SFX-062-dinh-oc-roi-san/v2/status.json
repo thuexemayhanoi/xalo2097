@@ -1,66 +1,119 @@
 {
   "ma": "SFX-062",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 211447",
+      "ten": "Drop Coins 1",
+      "nguoi_thu": "FlatHill",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e1e3de5ed8fd53ef83dfa2a72b115251c63b060b72362693d335e6b887b416e0"
+    },
+    {
+      "ma": "freesound 346168",
+      "ten": "Coin Drop.wav",
+      "nguoi_thu": "VSokorelos",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0247fa01ff017ded28a0af4fc8057286ffd3edc13584e7fa0f4c5d4ce54ad710"
+    },
+    {
+      "ma": "freesound 402935",
+      "ten": "Coin Drop",
+      "nguoi_thu": "jon.k.clancy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9ed5ec34652f701eba7f4605ad08694c8e0cdfd9a334d89edfa5fcaac099c083"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a metal bolt dropping and bouncing on a concrete floor",
   "tep": [
     {
       "tep": "SFX-062-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.48,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.395,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.57,
+      "san_dbfs": -54.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-062-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.336,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.603,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -41.85,
+      "san_dbfs": -69.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-062-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.48,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.586,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.35,
+      "san_dbfs": -60.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-062-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.336,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.7,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.67,
+      "san_dbfs": -68.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-062-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.48,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.096,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.2,
+      "san_dbfs": -60.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-062-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.336,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.499,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.25,
+      "san_dbfs": -67.5,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6201,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,4/1,59/1,1 giây, rms −28,6/−26,3/−24,2 dBFS, phổ biến thể lệch 7,8/8,5/13 dB, tai máy hạng 1/1/1.",
+    "Các lần nảy gần nhau dần đúng quy luật vật rơi; nguồn là đồng xu, trọng tâm 7,5 đến 9 kHz."
+  ],
+  "loi_con_lai": [
+    "Tiếng mỏng hơn ốc thép, nên hạ cao độ khoảng 15% và thêm chút thân."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

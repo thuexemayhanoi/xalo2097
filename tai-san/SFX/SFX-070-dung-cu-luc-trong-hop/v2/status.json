@@ -1,66 +1,119 @@
 {
   "ma": "SFX-070",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 188397",
+      "ten": "cancrush6.flac",
+      "nguoi_thu": "wjoojoo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "625a38e1603118fc09d05f63d8ff2886cf033c53f7011f7f62de34c74528e9fc"
+    },
+    {
+      "ma": "freesound 265311",
+      "ten": "Fumbling around in toolbox",
+      "nguoi_thu": "GreekIrish",
+      "giay_phep": "CC0 1.0",
+      "sha256": "90ed024964c2feeb579acb2d7b9db3857ae21126c3b44f84a6b147916083c6c5"
+    },
+    {
+      "ma": "freesound 360510",
+      "ten": "Metal sound 3 (mutters and screws)",
+      "nguoi_thu": "chrillz3r",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8857e2e4e0a051f413178e23e427a82a28d75d9013e29f10b1363ed58791dcc3"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "rummaging through metal tools in a toolbox",
   "tep": [
     {
       "tep": "SFX-070-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.857,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.4,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -35.84,
+      "san_dbfs": -66.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-070-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.733,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.4,
+      "dinh_dbfs": -13.29,
+      "rms_dbfs": -40.84,
+      "san_dbfs": -69.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-070-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.271,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.118,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.41,
+      "san_dbfs": -50.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-070-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.618,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.4,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -40.36,
+      "san_dbfs": -60.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-070-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.882,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.02,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -34.45,
+      "san_dbfs": -63.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-070-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.079,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.4,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.54,
+      "san_dbfs": -67.5,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7001,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 12,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,4/3,12/3,02 giây, rms −35,8/−32,4/−34,5 dBFS, phổ biến thể lệch 5/6,3/7,3 dB, tai máy hạng 1/1/1.",
+    "Biến thể 1 chỉ có tiếng ở 0,3 giây đầu và từ giây 2,7, đoạn giữa gần như im; biến thể 2 dày với khoảng 29 va chạm."
+  ],
+  "loi_con_lai": [
+    "Khoảng im hơn 2 giây ở biến thể 1 cần cắt ngắn; hai bản thu dùng chung với SFX-065."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

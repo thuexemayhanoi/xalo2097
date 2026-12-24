@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-065",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 13,
+   "do_day": 10,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,74/2,94/3,1 giây, rms −32,6/−32,7/−34,9 dBFS, phổ biến thể lệch 14,4/13,8/4,9 dB, tai máy hạng 3/3/6.",
+   "Biến thể 1 là dây chuyền đeo cổ (trọng tâm 9,2 kHz), biến thể 2 và 3 trùng bản thu với SFX-070 (khớp 0,90 và 0,91); biến thể 3 gần như im từ giây 0,3 đến 2,4."
+  ],
+  "loi_con_lai": [
+   "Sửa: bật lớp dựng (0,6 đến 1) để có cú căng cuối, hạ cao độ xích còn khoảng 0,5, thay hai bản thu hộp đồ nghề bằng xích nặng."
+  ],
+  "nhan_xet": "Nghiêng về lục dụng cụ, chưa ra xích nặng bị kéo căng. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-087",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 245681",
+      "ten": "Pebbles On The Beach 02.aif",
+      "nguoi_thu": "TicAshfield",
+      "giay_phep": "CC0 1.0",
+      "sha256": "45324e8a94e2a8b42ee0a7736c71e33303211fc99171af431935600eb89c964a"
+    },
+    {
+      "ma": "freesound 263920",
+      "ten": "Ice 8",
+      "nguoi_thu": "JarredGibb",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5eeed8d0081b29eebe0f0a910ed55a2a4337973cd97474926b60469aa0764cfc"
+    },
+    {
+      "ma": "freesound 263931",
+      "ten": "Ice 4",
+      "nguoi_thu": "JarredGibb",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4859dfc460378b45eb7a63762384f988295470dd14df4ad2a07fe0b0760e2998"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "ice breaking and shattering close by",
+  "tep": [
+    {
+      "tep": "SFX-087-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.172,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.53,
+      "san_dbfs": -53.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-087-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.191,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.12,
+      "san_dbfs": -56.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-087-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.33,
+      "san_dbfs": -47.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-087-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.63,
+      "san_dbfs": -50.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-087-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.751,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.7,
+      "san_dbfs": -56.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-087-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.898,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.8,
+      "san_dbfs": -55.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8701,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,17/3,5/2,75 giây, rms −26,5/−25,3/−28,7 dBFS, phổ biến thể lệch 3,4/9,6/12,1 dB, tai máy hạng 2/3/6.",
+    "Biến thể 1 và 2 là băng thật; biến thể 3 là sỏi bãi biển, ít tiếng nứt và trùng bản thu với SFX-138 (khớp 0,87)."
+  ],
+  "loi_con_lai": [
+    "Nên thay nguồn biến thể 3 bằng băng thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

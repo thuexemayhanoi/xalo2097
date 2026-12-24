@@ -1,66 +1,119 @@
 {
   "ma": "SFX-079",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 208695",
+      "ten": "car door close.wav",
+      "nguoi_thu": "monotraum",
+      "giay_phep": "CC0 1.0",
+      "sha256": "85d5aa93d5cb0a78bd80375c8772a404e0cba789e2ff4a4e255cd5c882d1fc34"
+    },
+    {
+      "ma": "freesound 387983",
+      "ten": "Car Door Open and Close 01.wav",
+      "nguoi_thu": "DCPoke",
+      "giay_phep": "CC0 1.0",
+      "sha256": "cb3d31b4d5e66e8343a80ab6cebb6d4199f248fd141488cd69431a79ca3d50cf"
+    },
+    {
+      "ma": "freesound 433585",
+      "ten": "Car Door",
+      "nguoi_thu": "jacklmurr27",
+      "giay_phep": "CC0 1.0",
+      "sha256": "28be77034b5dd2a96fb4419f2d28987b141a4d1737604dea928e3b1f9a48b8d5"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "slamming a car hood shut",
   "tep": [
     {
       "tep": "SFX-079-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.199,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.059,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.98,
+      "san_dbfs": -58.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-079-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.218,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.412,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.78,
+      "san_dbfs": -67.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-079-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.199,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.36,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.08,
+      "san_dbfs": -56.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-079-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.218,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.439,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.12,
+      "san_dbfs": -64.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-079-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.199,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.041,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.9,
+      "san_dbfs": -55.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-079-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.219,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.425,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.12,
+      "san_dbfs": -66.4,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7901,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 18,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,06/1,36/1,04 giây, rms −24/−25,1/−23,9 dBFS, phổ biến thể lệch 9,3/12,1/4,6 dB, tai máy hạng 1/1/2.",
+    "Một cú sập gọn trong khoảng 0,5 giây rồi tắt, nguồn là cửa xe thật."
+  ],
+  "loi_con_lai": [
+    "Không có tiếng chốt sau cú sập, có thể thêm ở V3."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
 }

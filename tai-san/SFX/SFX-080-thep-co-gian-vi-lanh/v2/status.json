@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-080",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 323554",
+      "ten": "Creak 3 PS+4.wav",
+      "nguoi_thu": "jameswrowles",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ac2bdddbcfde019645db5be0fbfe7ff2eb29da936a725d124e2b3cb8c342f3d4"
+    },
+    {
+      "ma": "freesound 399449",
+      "ten": "cemeterygate16.aif",
+      "nguoi_thu": "celadon_noise",
+      "giay_phep": "CC0 1.0",
+      "sha256": "77704a87b6905bfe60a8b78f31c873a5cccb078f3da06d13b6fdccd8b5a5af1a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "metal structure popping and groaning in the cold",
+  "tep": [
+    {
+      "tep": "SFX-080-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.64,
+      "san_dbfs": -47.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-080-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.27,
+      "san_dbfs": -48.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-080-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.85,
+      "san_dbfs": -42.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-080-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.23,
+      "san_dbfs": -43.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-080-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.41,
+      "san_dbfs": -47.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-080-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.33,
+      "san_dbfs": -47.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8001,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 14,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,9/3,9/3,9 giây, rms −21,6/−20,8/−23,4 dBFS, phổ biến thể lệch 3,2/4/5 dB, tai máy hạng 2/6/5.",
+    "Các tiếng nổ lách tách rơi đúng cùng thời điểm ở cả ba bản (0,14, 1,49, 1,89, 2,29 và 2,89 giây)."
+  ],
+  "loi_con_lai": [
+    "Nên xê dịch thời điểm cho từng bản; biến thể 1 và 3 cùng một bản thu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
+}

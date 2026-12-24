@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-057",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −20,7/−37,8 dBFS, phổ biến thể lệch 12,7 dB, tai máy hạng 2/7.",
+   "Biến thể 2 (bản thu pháo sáng) nhỏ hơn biến thể 1 tới 17 dB vì vài tiếng tách ở giây 1,2 và 11,2 chiếm đỉnh; nội dung lặp y nguyên sau 10 giây."
+  ],
+  "loi_con_lai": [
+   "Sửa: cắt tiếng tách ở biến thể 2, chặn đỉnh, nâng cho lệch biến thể 1 dưới 3 dB, hoặc thay bằng bản xì hơi khác."
+  ],
+  "nhan_xet": "Biến thể 1 dùng được, biến thể 2 quá nhỏ nên chưa đạt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

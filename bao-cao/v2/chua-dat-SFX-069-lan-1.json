@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-069",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,2/2,14/1,18 giây, rms −28,4/−28,5/−28 dBFS, phổ biến thể lệch 9/1,9/9 dB, tai máy hạng 9/8/15.",
+   "Nguồn là ngăn kéo bếp và bàn, lớp dựng khóa cài đang tắt; biến thể 1 và 3 cùng một bản thu (khớp 0,87)."
+  ],
+  "loi_con_lai": [
+   "Sửa: bật lớp dựng khóa cài khoảng 0,6 (hai tiếng tách ở 0,08 và 0,26 giây), thay bằng bản thu nắp thùng kim loại."
+  ],
+  "nhan_xet": "Ra tiếng ngăn kéo, chưa ra hộp đồ nghề sắt có khóa. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-103",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,3/−17,6 dBFS, phổ biến thể lệch 9,4 dB, tai máy hạng 8/11.",
+   "Biến thể 1 gần như nhiễu phẳng, chỉ dao động 2,3 dB và to (−17,3 dBFS) so với cảnh yên; biến thể 2 trùng bản thu với SFX-081, máy nghe ra bão tuyết trước."
+  ],
+  "loi_con_lai": [
+   "Sửa: hạ biến thể 1 khoảng 8 dB, thêm cơn gió chậm lên xuống 6 dB và lớp cát xì nhẹ, đổi nguồn biến thể 2."
+  ],
+  "nhan_xet": "Ra gió thổi đều, chưa ra sa mạc đêm yên. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

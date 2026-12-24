@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-105",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 148155",
+      "ten": "Birdsong at Equity Road, Leicester 29.04.11.wav",
+      "nguoi_thu": "LeicesterSoundmap",
+      "giay_phep": "CC0 1.0",
+      "sha256": "20bd7dc80670f75f74f28f632e6116c927426fa96a7cf231d5ae74b474aea021"
+    },
+    {
+      "ma": "freesound 165345",
+      "ten": "light wind blowing.WAV",
+      "nguoi_thu": "TaySwiftie13",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0c28566e2e1662b28d34aca8d1e13efed9f8e10165482605f328a0156c6a0016"
+    },
+    {
+      "ma": "freesound 323395",
+      "ten": "Plitvice lakes eraly morning birds with falls in background.WAV",
+      "nguoi_thu": "freesoundjon01",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2943f6301123198f7a69fd73d4aa9dc126b38478389ab130d428e219a2bad5fe"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "calm quiet dawn, soft breeze and a few birds",
+  "tep": [
+    {
+      "tep": "SFX-105-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.96,
+      "san_dbfs": -34.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00045,
+        0.12646
+      ]
+    },
+    {
+      "tep": "SFX-105-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.6,
+      "san_dbfs": -41.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00013,
+        0.04521
+      ]
+    },
+    {
+      "tep": "SFX-105-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.59,
+      "san_dbfs": -23.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01299,
+        0.02479
+      ]
+    },
+    {
+      "tep": "SFX-105-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.44,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00136,
+        0.01282
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10501,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −26/−20,6 dBFS, phổ biến thể lệch 9,4 dB, tai máy hạng 2/9.",
+    "Biến thể 1 có chim, hai đợt giống hệt cách nhau 9,2 giây; biến thể 2 chủ yếu là tiếng thác nước, không thấy chim rõ."
+  ],
+  "loi_con_lai": [
+    "Nên hạ lớp nước và thêm chim thưa ở biến thể 2."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

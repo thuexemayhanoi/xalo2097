@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-095",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 15,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,4/−18,4 dBFS, phổ biến thể lệch 1,7 dB, tai máy hạng 3/3.",
+   "Nguồn duy nhất là đêm đồng quê có dế và chó sủa, không có tiếng xe; trùng bản thu với SFX-096 (khớp 0,79)."
+  ],
+  "loi_con_lai": [
+   "Sửa: lấy 341556 hoặc 319184 lọc trầm 600 đến 800 Hz làm lớp chính, thêm tiếng ù máy xa của năm 2097, hạ lớp đồng quê."
+  ],
+  "nhan_xet": "Ra nền đêm vắng, chưa ra thành phố. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

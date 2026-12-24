@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-086",
+  "diem": {
+   "nhan_ra": 10,
+   "thoi_luong_nhip": 11,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −23,8/−21,5/−23,1 dBFS, phổ biến thể lệch 1,2/0,6/1,6 dB, tai máy hạng 54/73/51.",
+   "Cả ba biến thể lấy từ một bản thu bước chân trên băng, phổ chỉ lệch 0,6 đến 1,6 dB; bị cắt ở 4,3 giây khi còn kêu, máy nghe ra bước chân khổng lồ."
+  ],
+  "loi_con_lai": [
+   "Sửa: dùng bản thu 406071 và 406073 cho biến thể 2 và 3, bỏ cú trầm, chỉ để vài tiếng nứt thưa ở thời điểm khác nhau, thêm vang dài và tắt dần."
+  ],
+  "nhan_xet": "Chưa ra tiếng băng nứt vọng từ xa. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-096",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 364993",
+      "ten": "Country Night Ambiance",
+      "nguoi_thu": "forfie",
+      "giay_phep": "CC0 1.0",
+      "sha256": "787f61e651ea3b42ccca266e0893a0ec360dc5f2a927b30a073199852e27954d"
+    },
+    {
+      "ma": "freesound 398885",
+      "ten": "dog.wav",
+      "nguoi_thu": "PHetish",
+      "giay_phep": "CC0 1.0",
+      "sha256": "022c88f96f2808d1dffa291ca04a53c56481424d09d4f61212232be4325c594c"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a dark quiet city during a power outage, distant voices and a dog barking",
+  "tep": [
+    {
+      "tep": "SFX-096-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.15,
+      "san_dbfs": -21.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00442,
+        0.01965
+      ]
+    },
+    {
+      "tep": "SFX-096-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.04,
+      "san_dbfs": -29.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0007,
+        0.00833
+      ]
+    },
+    {
+      "tep": "SFX-096-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.57,
+      "san_dbfs": -19.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00304,
+        0.02192
+      ]
+    },
+    {
+      "tep": "SFX-096-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.36,
+      "san_dbfs": -28.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00084,
+        0.00917
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9601,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,2/−17,6 dBFS, phổ biến thể lệch 0,9 dB, tai máy hạng 1/1.",
+    "Nền trầm vắng, có tiếng chó xa, không có tiếng xe hay máy; hai biến thể cùng bản thu, lệch 0,9 dB."
+  ],
+  "loi_con_lai": [
+    "Hai bản gần giống nhau và chung nguồn với SFX-095, cần tách khi sửa SFX-095."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

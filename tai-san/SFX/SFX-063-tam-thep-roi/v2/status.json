@@ -1,66 +1,119 @@
 {
   "ma": "SFX-063",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340566",
+      "ten": "Metallic_Smash.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f728fe6c1adcc890e77cc0aedfebd07ac0316c4bcc80b37747adbde59b9ba7ca"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 367624",
+      "ten": "Crash.wav",
+      "nguoi_thu": "FxKid2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ab600b92430efc9952cc59305f02d88ca93a76a657425c5791d01a42b2698cfd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a large sheet of metal falling on the floor, loud clang",
   "tep": [
     {
       "tep": "SFX-063-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.393,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.513,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.06,
+      "san_dbfs": -59.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-063-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.922,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.72,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.65,
+      "san_dbfs": -70.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-063-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.409,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.529,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.48,
+      "san_dbfs": -58.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-063-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.915,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.853,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.06,
+      "san_dbfs": -66.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-063-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.777,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.585,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.26,
+      "san_dbfs": -55.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-063-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.821,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.689,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.74,
+      "san_dbfs": -61.4,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6301,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 15,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,51/2,53/2,59 giây, rms −23,1/−24,5/−24,3 dBFS, phổ biến thể lệch 3,2/3,3/4,6 dB, tai máy hạng 1/1/1.",
+    "Va chính rồi nảy tắt dần trong khoảng 2,5 giây; lớp dựng của cả ba bản nảy ở cùng thời điểm 0,30, 0,46, 0,56 và 0,67 giây."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể cùng nhịp nảy, nên xê dịch thời điểm nảy cho từng bản."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

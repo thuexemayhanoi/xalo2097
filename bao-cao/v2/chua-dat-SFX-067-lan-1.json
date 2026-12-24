@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-067",
+  "diem": {
+   "nhan_ra": 10,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,23/3,3/3,3 giây, rms −21,2/−20,9/−21,1 dBFS, phổ biến thể lệch 6,3/3/8,6 dB, tai máy hạng 72/41/28.",
+   "Có 4 nhịp bơm cách nhau 0,62 giây, nhưng nguồn là máy xúc và máy nén sơn; máy xếp tiếng robot khổng lồ biến hình lên trước."
+  ],
+  "loi_con_lai": [
+   "Sửa: cắt bớt dưới 150 Hz, nâng cao độ khoảng 1,3, hạ lớp thủy lực lớn, thêm tiếng cần bơm cọt kẹt và van tách."
+  ],
+  "nhan_xet": "Nhịp đúng, nhưng tiếng quá to và nặng so với cái kích xe. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,66 +1,119 @@
 {
   "ma": "SFX-059",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 17012",
+      "ten": "hammering 2.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0a8071166d310d63e8b334052fb0440038bf2473be47073eaae2a05009919714"
+    },
+    {
+      "ma": "freesound 244985",
+      "ten": "Repair_metal.wav",
+      "nguoi_thu": "zbig77",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1a9c2a0353312832215e0c86ff3cd36a1e1e13d4a227fee3de9b3280ba3c6d8e"
+    },
+    {
+      "ma": "freesound 363833",
+      "ten": "Martillar metalico 1.wav",
+      "nguoi_thu": "mtheodp",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c8bbdd848d434540d1f42f69d7f8120cbee0e497a62ef3b6ca085fd7712fc16f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a hammer hitting metal",
   "tep": [
     {
       "tep": "SFX-059-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.721,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.066,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.57,
+      "san_dbfs": -56.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-059-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -31.796,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.521,
+      "dinh_dbfs": -12.98,
+      "rms_dbfs": -32.57,
+      "san_dbfs": -68.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-059-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.664,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 0.874,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.23,
+      "san_dbfs": -61.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-059-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.262,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.148,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.53,
+      "san_dbfs": -67.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-059-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.028,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.175,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.8,
+      "san_dbfs": -57.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-059-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -29.518,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.395,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.39,
+      "san_dbfs": -64.2,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5901,
+  "diem_qa": 87,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 18,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,07/0,87/2,18 giây, rms −27,6/−29,2/−20,8 dBFS, phổ biến thể lệch 8,4/7,9/13,1 dB, tai máy hạng 1/2/1.",
+    "Có 5, 1 và 5 nhát búa rõ, cách nhau khoảng 0,3 giây; đối chiếu sóng thấy biến thể 2 và 3 cùng bản thu với SFX-183 (khớp 0,97 và 0,98)."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể gần như trùng SFX-183, tránh dùng hai mã này trong cùng cảnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,66 +1,112 @@
 {
   "ma": "SFX-078",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 275471",
+      "ten": "creaky wooden door.ogg",
+      "nguoi_thu": "adharca",
+      "giay_phep": "CC0 1.0",
+      "sha256": "17ddbdd1b04710838799498829142f169f8619eaa450f81e92525f14a6ed316d"
+    },
+    {
+      "ma": "freesound 383816",
+      "ten": "Old Creaky Door 2",
+      "nguoi_thu": "deleted_user_7146007",
+      "giay_phep": "CC0 1.0",
+      "sha256": "011abc21cbbf3c24aff9bb15fc6fe3dbb984ce23986f92e9abdd55c42cb62785"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "opening a car hood with a creak",
   "tep": [
     {
       "tep": "SFX-078-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.702,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.255,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.33,
+      "san_dbfs": -51.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-078-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.245,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.56,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.68,
+      "san_dbfs": -64.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-078-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.698,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.6,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.78,
+      "san_dbfs": -51.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-078-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.239,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.6,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.6,
+      "san_dbfs": -44.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-078-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.701,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.213,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.63,
+      "san_dbfs": -55.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-078-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.245,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.6,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.52,
+      "san_dbfs": -64.2,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7801,
+  "diem_qa": 74,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,25/2,6/2,21 giây, rms −21,3/−21,8/−20,6 dBFS, phổ biến thể lệch 6,7/2,7/8,5 dB, tai máy hạng 2/3/6.",
+    "Tiếng kẽo kẹt lấy từ cửa, trong đó có cửa gỗ; biến thể 1 và 3 cùng bản thu (khớp 0,93), không có tiếng nhả chốt."
+  ],
+  "loi_con_lai": [
+    "Nên thêm tiếng nhả chốt và thân tôn mỏng, đổi nguồn biến thể 3."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
 }

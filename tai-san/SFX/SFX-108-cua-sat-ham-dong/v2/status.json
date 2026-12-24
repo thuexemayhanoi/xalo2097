@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-108",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 48980",
+      "ten": "Metal Door Slam_SoundSmith.wav",
+      "nguoi_thu": "Lunardrive",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6c0cc806b1b3f1192615deb6cb988f3d17b6f73fb1100276a295a6bfadf98c4c"
+    },
+    {
+      "ma": "freesound 107640",
+      "ten": "door-open.wav",
+      "nguoi_thu": "Qat",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2bbefe4c74ab3aa0a550fc84c880cb8ce26342cfd3d29c9be2aa8d5bef47f492"
+    },
+    {
+      "ma": "freesound 315935",
+      "ten": "Door Bang 1.wav",
+      "nguoi_thu": "iamslenderman",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d344a1f1f6dc704dbdb47e6e953687a1639f13903a71668dcd01bccef1bf10b8"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a heavy steel bunker door closing with a deep boom",
+  "tep": [
+    {
+      "tep": "SFX-108-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.146,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.07,
+      "san_dbfs": -54.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-108-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.302,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.53,
+      "san_dbfs": -66.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-108-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.621,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.75,
+      "san_dbfs": -60.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-108-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.854,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.97,
+      "san_dbfs": -64.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-108-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.58,
+      "san_dbfs": -56.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-108-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.15,
+      "san_dbfs": -61.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10801,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 16,
+    "do_day": 17,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,15/3,62/4,3 giây, rms −20,1/−18,8/−21,6 dBFS, phổ biến thể lệch 4,7/8,6/5,8 dB, tai máy hạng 1/2/2.",
+    "Tiếng trầm (trọng tâm 85 đến 246 Hz), đuôi vang dài; biến thể 3 có ba cú ở giây 0,05, 0,85 và 1,69."
+  ],
+  "loi_con_lai": [
+    "Biến thể 2 thiếu cú chạm sắc lúc đầu."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "117",
+  "cap_nhat": "2026-12-24"
+}

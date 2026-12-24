@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-084",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 407010",
+      "ten": "Wind_Arctic_Storm_Breeze-004.wav",
+      "nguoi_thu": "erothebest",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9233c4f4569b874f3c3539bce53dd4c2e1749573c359a103ba1bfd5377c506a2"
+    },
+    {
+      "ma": "freesound 407013",
+      "ten": "Wind_Arctic_Storm_Breeze-001.wav",
+      "nguoi_thu": "erothebest",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8f4d335b59cc2514b4d5f080ec00705817487a160d2369ab4ca47ea83ccacd78"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a blizzard, howling snow storm wind",
+  "tep": [
+    {
+      "tep": "SFX-084-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.56,
+      "san_dbfs": -24.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00488,
+        0.07007
+      ]
+    },
+    {
+      "tep": "SFX-084-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.12,
+      "san_dbfs": -31.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00075,
+        0.02352
+      ]
+    },
+    {
+      "tep": "SFX-084-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.73,
+      "san_dbfs": -24.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00491,
+        0.03508
+      ]
+    },
+    {
+      "tep": "SFX-084-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.36,
+      "san_dbfs": -31.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00292,
+        0.01344
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8401,
+  "diem_qa": 87,
+  "diem_thanh_phan": {
+    "nhan_ra": 23,
+    "thoi_luong_nhip": 16,
+    "do_day": 17,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −19,6/−18,7 dBFS, phổ biến thể lệch 12 dB, tai máy hạng 1/1.",
+    "Bản thu bão vùng cực, ảnh phổ có đường gió hú lên xuống; biến thể 1 chung bản thu với SFX-209 (khớp 0,81)."
+  ],
+  "loi_con_lai": [
+    "Nội dung lặp sau khoảng 9 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-097",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 153167",
+      "ten": "Metal fork and knife in a cafeteria.wav",
+      "nguoi_thu": "marcolo91",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b19f0ede73d4eb0f91dc35535866c522dc7a1baab0f8e2738fb1eb496c9327f7"
+    },
+    {
+      "ma": "freesound 354057",
+      "ten": "Crowd5.wav",
+      "nguoi_thu": "eeease",
+      "giay_phep": "CC0 1.0",
+      "sha256": "dc1820c0b8aba5a58f021afc5212b08cf35cc4b071cc97fabeeeb4a99cb88004"
+    },
+    {
+      "ma": "freesound 354058",
+      "ten": "Crowd4.wav",
+      "nguoi_thu": "eeease",
+      "giay_phep": "CC0 1.0",
+      "sha256": "258ff915a86ba23642e71015cc1ef3ed74d569b70eac2790d184865e94943063"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a crowded market with people talking and metal clanking",
+  "tep": [
+    {
+      "tep": "SFX-097-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.31,
+      "san_dbfs": -19.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01996,
+        0.12381
+      ]
+    },
+    {
+      "tep": "SFX-097-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.94,
+      "san_dbfs": -27.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00425,
+        0.02026
+      ]
+    },
+    {
+      "tep": "SFX-097-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.12,
+      "san_dbfs": -20.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01511,
+        0.12273
+      ]
+    },
+    {
+      "tep": "SFX-097-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.95,
+      "san_dbfs": -27.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00538,
+        0.0209
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9701,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,3/−19,1 dBFS, phổ biến thể lệch 1,2 dB, tai máy hạng 1/1.",
+    "Tiếng đám đông dày, mức đều; tiếng kim loại chỉ có 10 đến 13 cú và là dao nĩa nhà ăn; biến thể 2 chung bản thu với SFX-122 (khớp 0,88)."
+  ],
+  "loi_con_lai": [
+    "Nên thêm tiếng sắt vụn nặng, và cần người nghe xem đám đông nói tiếng gì."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

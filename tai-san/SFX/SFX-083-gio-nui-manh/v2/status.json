@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-083",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 162252",
+      "ten": "High Seas Wind Ambient Noise",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "50f4160210b57c2a6e0c0af0bf7c8f8733e3709e0a7515419a502fe89631aa36"
+    },
+    {
+      "ma": "freesound 382591",
+      "ten": "Strong wind directly on a microphone",
+      "nguoi_thu": "macdaddyno1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "df446bfe1a2a7013cd1b8284a1220c9752729156bca460e2a6f26d98d096ff47"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "strong wind howling in the mountains",
+  "tep": [
+    {
+      "tep": "SFX-083-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.42,
+      "san_dbfs": -19.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00176,
+        0.00628
+      ]
+    },
+    {
+      "tep": "SFX-083-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.66,
+      "san_dbfs": -26.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00111,
+        0.00294
+      ]
+    },
+    {
+      "tep": "SFX-083-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.71,
+      "san_dbfs": -22.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00063,
+        0.00674
+      ]
+    },
+    {
+      "tep": "SFX-083-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.87,
+      "san_dbfs": -30.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00068,
+        0.00316
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8301,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 11,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −16,4/−19,7 dBFS, phổ biến thể lệch 7,9 dB, tai máy hạng 4/3.",
+    "Năng lượng chủ yếu dưới 250 Hz: mức đo chung −16 và −20 dBFS nhưng mức theo tai người chỉ khoảng −38."
+  ],
+  "loi_con_lai": [
+    "Nên cắt dưới 80 Hz, nâng 300 đến 1500 Hz và bật lớp gió hú để nghe được trên điện thoại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

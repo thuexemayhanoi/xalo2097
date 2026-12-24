@@ -1,48 +1,104 @@
 {
   "ma": "SFX-068",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 328752",
+      "ten": "air compressor.wav",
+      "nguoi_thu": "aerror",
+      "giay_phep": "CC0 1.0",
+      "sha256": "65cbce4fa325fac9251c4b517be5610992f1a62ea8a13c3539a82b0f08ad4e16"
+    },
+    {
+      "ma": "freesound 386140",
+      "ten": "Air compressor - Start run",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ec025cd1af1edc5d1e006d949c5434dc40908e31e4722f4ae809200f816be69e"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "an air compressor running",
   "tep": [
     {
       "tep": "SFX-068-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -14.252,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.65,
+      "san_dbfs": -18.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02487,
+        0.18914
+      ]
     },
     {
       "tep": "SFX-068-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -23.74,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.82,
+      "san_dbfs": -24.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00895,
+        0.0237
+      ]
     },
     {
       "tep": "SFX-068-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -14.232,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.14,
+      "san_dbfs": -17.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00299,
+        0.06425
+      ]
     },
     {
       "tep": "SFX-068-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -24.299,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.44,
+      "san_dbfs": -25.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00629,
+        0.01462
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6801,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,6/−16,1 dBFS, phổ biến thể lệch 5,5 dB, tai máy hạng 2/2.",
+    "Bản thu máy nén khí thật, mức đều; biến thể 1 cùng bản thu với SFX-030 (khớp 0,95), biến thể 2 cùng bản thu với SFX-164 (khớp 0,97)."
+  ],
+  "loi_con_lai": [
+    "Gần trùng tiếng bơm xăng và máy phát điện, nên đổi một bản thu hoặc không dùng chung cảnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "113",
+  "cap_nhat": "2026-12-24"
 }

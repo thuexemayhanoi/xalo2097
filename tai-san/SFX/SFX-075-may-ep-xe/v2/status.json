@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-075",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 136629",
+      "ten": "crashing.wav",
+      "nguoi_thu": "smmassuda",
+      "giay_phep": "CC0 1.0",
+      "sha256": "be88ecb2f0e2535d419c10eacd196f130fbee977368a646471c070f7bb5eb076"
+    },
+    {
+      "ma": "freesound 245581",
+      "ten": "explosion and a grinding crash",
+      "nguoi_thu": "waddlesplash",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f4e5d3c14dabc5ea6c347bf2e28010f8b69d9218f212ca6b2c240332dfa4d544"
+    },
+    {
+      "ma": "freesound 340579",
+      "ten": "Scrap_Metal_Rummaging_4.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d139f98abd1c64d015980e361dfa0ac77e504d94de9ac69e0fae9d0b61c0a06d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a car being crushed in a scrapyard press, crunching metal",
+  "tep": [
+    {
+      "tep": "SFX-075-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.69,
+      "san_dbfs": -45.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-075-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.23,
+      "san_dbfs": -44.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-075-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.816,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.82,
+      "san_dbfs": -53.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-075-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -13.35,
+      "rms_dbfs": -28.82,
+      "san_dbfs": -59.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-075-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.34,
+      "san_dbfs": -50.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-075-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.57,
+      "san_dbfs": -50.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7501,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,1/3,82/4,1 giây, rms −20,7/−23,8/−20,3 dBFS, phổ biến thể lệch 2,8/4,1/4,2 dB, tai máy hạng 5/2/3.",
+    "Có 20 đến 26 tiếng bẹp vỡ kim loại nối nhau; đối chiếu sóng thấy chung bản thu với SFX-127 và SFX-128."
+  ],
+  "loi_con_lai": [
+    "Dài hơn 4 giây một chút, dễ lẫn với tiếng xe đâm; nên tăng tiếng thủy lực ép đều."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
+}

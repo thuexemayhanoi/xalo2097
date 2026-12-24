@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-074",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 213802",
+      "ten": "burning-fire-steam.wav",
+      "nguoi_thu": "laribum",
+      "giay_phep": "CC0 1.0",
+      "sha256": "46d07ffc7e99728f624593ac26220e033910a0f253c32dff82c3656b7e27c47b"
+    },
+    {
+      "ma": "freesound 249418",
+      "ten": "Fire Burning Loop",
+      "nguoi_thu": "midimagician",
+      "giay_phep": "CC0 1.0",
+      "sha256": "74b15ee035adaf2d63622fe24985adf7fbb289b626e98cd49bbf0de586633aba"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a roaring furnace burning",
+  "tep": [
+    {
+      "tep": "SFX-074-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.79,
+      "san_dbfs": -19.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.08001,
+        0.1244
+      ]
+    },
+    {
+      "tep": "SFX-074-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.97,
+      "san_dbfs": -27.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00315,
+        0.00779
+      ]
+    },
+    {
+      "tep": "SFX-074-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.82,
+      "san_dbfs": -24.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00064,
+        0.15014
+      ]
+    },
+    {
+      "tep": "SFX-074-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.44,
+      "san_dbfs": -30.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00028,
+        0.02507
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7401,
+  "diem_qa": 87,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,8/−22,8 dBFS, phổ biến thể lệch 9,5 dB, tai máy hạng 1/1.",
+    "Tiếng rền đều từ bản thu lửa thật, dày ở dải trầm, mức dao động nhỏ."
+  ],
+  "loi_con_lai": [
+    "Nội dung lặp sau 9,2 giây ở biến thể 1; phổ gần SFX-199 (lệch 2,1 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-093",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 2689",
+      "ten": "th_loud.wav",
+      "nguoi_thu": "Pingel",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7cc44ec2bbfa224923659a5704fa870bde0744b287a478e6a10ec3421686670e"
+    },
+    {
+      "ma": "freesound 128343",
+      "ten": "big thunder.wav",
+      "nguoi_thu": "sdholmes",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81667d09fe662fb2afc865cbaaf28ea0bd404443fb9a2ac63bb085fdb2903c38"
+    },
+    {
+      "ma": "freesound 264826",
+      "ten": "Thunder (close up)",
+      "nguoi_thu": "Martineerok",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2a7ecd2d117f8835c9349b6973d139fd4d4145a3dbf9351689839eb40c33acad"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a loud close thunder clap",
+  "tep": [
+    {
+      "tep": "SFX-093-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.18,
+      "san_dbfs": -38.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-093-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.76,
+      "san_dbfs": -41.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-093-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.6,
+      "san_dbfs": -51.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-093-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.91,
+      "san_dbfs": -53.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-093-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.24,
+      "san_dbfs": -24.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-093-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.4,
+      "san_dbfs": -29.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9301,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 13,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −23,2/−25,6/−16,2 dBFS, phổ biến thể lệch 11/12,5/4,5 dB, tai máy hạng 1/5/1.",
+    "Biến thể 2 có cú nổ sắc ngay 0,07 giây; biến thể 1 không có dải cao và lên đỉnh muộn ở 1,1 giây; biến thể 3 bị cắt khi còn to."
+  ],
+  "loi_con_lai": [
+    "Nên thêm tiếng xé ở đầu biến thể 1 và kéo dài đuôi biến thể 3."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "116",
+  "cap_nhat": "2026-12-24"
+}

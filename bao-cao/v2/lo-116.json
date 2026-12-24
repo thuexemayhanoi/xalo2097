@@ -1,0 +1,232 @@
+[
+ {
+  "ma": "SFX-093",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 13,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,3/4,3/4,3 giây, rms −23,2/−25,6/−16,2 dBFS, phổ biến thể lệch 11/12,5/4,5 dB, tai máy hạng 1/5/1.",
+   "Biến thể 2 có cú nổ sắc ngay 0,07 giây; biến thể 1 không có dải cao và lên đỉnh muộn ở 1,1 giây; biến thể 3 bị cắt khi còn to."
+  ],
+  "loi_con_lai": [
+   "Nên thêm tiếng xé ở đầu biến thể 1 và kéo dài đuôi biến thể 3."
+  ],
+  "nhan_xet": "Biến thể 2 đúng sấm gần nhất. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-094",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 18,
+   "do_day": 16,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21,4/−18,5 dBFS, phổ biến thể lệch 5,6 dB, tai máy hạng 1/1.",
+   "Bản thu xe cộ thật, có xe chạy qua, không thấy đoạn lặp bên trong 20 giây."
+  ],
+  "loi_con_lai": [
+   "Nguồn là phố thời nay, nên phủ thêm lớp máy bay hoặc tiếng máy năm 2097 khi phối cảnh."
+  ],
+  "nhan_xet": "Đúng phố đông ban ngày, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-096",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,2/−17,6 dBFS, phổ biến thể lệch 0,9 dB, tai máy hạng 1/1.",
+   "Nền trầm vắng, có tiếng chó xa, không có tiếng xe hay máy; hai biến thể cùng bản thu, lệch 0,9 dB."
+  ],
+  "loi_con_lai": [
+   "Hai bản gần giống nhau và chung nguồn với SFX-095, cần tách khi sửa SFX-095."
+  ],
+  "nhan_xet": "Hợp với phố tắt máy, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-097",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,3/−19,1 dBFS, phổ biến thể lệch 1,2 dB, tai máy hạng 1/1.",
+   "Tiếng đám đông dày, mức đều; tiếng kim loại chỉ có 10 đến 13 cú và là dao nĩa nhà ăn; biến thể 2 chung bản thu với SFX-122 (khớp 0,88)."
+  ],
+  "loi_con_lai": [
+   "Nên thêm tiếng sắt vụn nặng, và cần người nghe xem đám đông nói tiếng gì."
+  ],
+  "nhan_xet": "Đúng chỗ đông người, chất sắt vụn còn yếu. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-098",
+  "diem": {
+   "nhan_ra": 23,
+   "thoi_luong_nhip": 15,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21,1/−25,9 dBFS, phổ biến thể lệch 8,6 dB, tai máy hạng 1/1.",
+   "Ảnh phổ có tiếng gà gáy và chim rõ."
+  ],
+  "loi_con_lai": [
+   "Tiếng gà lặp lại sau 10 giây, mỗi vòng có hai lần."
+  ],
+  "nhan_xet": "Đúng buổi sáng ở làng, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-100",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 10,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 5,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,9/−23,2 dBFS, phổ biến thể lệch 8,5 dB, tai máy hạng 1/1.",
+   "Biến thể 1 hụt tiếng gần 1 giây ở giây 9,1 đến 10, trong đó 0,2 giây im tuyệt đối, và hụt lần nữa ở chỗ nối vòng; biến thể 2 liền mạch."
+  ],
+  "loi_con_lai": [
+   "Phải cắt đoạn mờ đầu và cuối của bản thu trước khi nối ở biến thể 1; tạm thời chỉ dùng biến thể 2."
+  ],
+  "nhan_xet": "Đúng rừng đêm, đạt nhờ biến thể 2. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-101",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −28,1/−33,1 dBFS, phổ biến thể lệch 19,6 dB, tai máy hạng 1/1.",
+   "Có giọt nước vang trong không gian kín, không thấy lặp bên trong vòng; biến thể 2 mất lớp cao từ khoảng giây 14."
+  ],
+  "loi_con_lai": [
+   "Hai biến thể khác nhau nhiều (phổ lệch 19,6 dB), không nên thay nhau trong cùng cảnh."
+  ],
+  "nhan_xet": "Đúng không gian hầm, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-102",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −26/−27,1 dBFS, phổ biến thể lệch 4,2 dB, tai máy hạng 1/3.",
+   "Nền thang nâng lọc trầm và một cú kim loại vang mỗi vòng (giây 0,2 và 1,6)."
+  ],
+  "loi_con_lai": [
+   "Cú vang lặp mỗi 20 giây dễ lộ, chỗ nối vòng biến thể 1 chênh khoảng 10 dB."
+  ],
+  "nhan_xet": "Đúng nhà máy rộng, vắng, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-104",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 15,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −23,7/−19,9 dBFS, phổ biến thể lệch 10,2 dB, tai máy hạng 1/2.",
+   "Biến thể 1 có từng con sóng nhỏ tách rõ; biến thể 2 cùng bản thu với SFX-186 (khớp 0,97) và đổi âm sắc đột ngột ở giây 12,5."
+  ],
+  "loi_con_lai": [
+   "Nên làm mượt chỗ đổi ở biến thể 2 và tránh dùng chung cảnh với SFX-186."
+  ],
+  "nhan_xet": "Đúng sóng nhỏ, ưu tiên biến thể 1. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-105",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −26/−20,6 dBFS, phổ biến thể lệch 9,4 dB, tai máy hạng 2/9.",
+   "Biến thể 1 có chim, hai đợt giống hệt cách nhau 9,2 giây; biến thể 2 chủ yếu là tiếng thác nước, không thấy chim rõ."
+  ],
+  "loi_con_lai": [
+   "Nên hạ lớp nước và thêm chim thưa ở biến thể 2."
+  ],
+  "nhan_xet": "Biến thể 1 hợp bình minh, biến thể 2 còn yếu. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

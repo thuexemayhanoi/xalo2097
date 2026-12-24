@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-088",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 97605",
+      "ten": "gravel drive.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81b6986f68fdd7600357d4dcbcdaae6553b4f287ab4501fb328f89e27051d330"
+    },
+    {
+      "ma": "freesound 382591",
+      "ten": "Strong wind directly on a microphone",
+      "nguoi_thu": "macdaddyno1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "df446bfe1a2a7013cd1b8284a1220c9752729156bca460e2a6f26d98d096ff47"
+    },
+    {
+      "ma": "freesound 407010",
+      "ten": "Wind_Arctic_Storm_Breeze-004.wav",
+      "nguoi_thu": "erothebest",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9233c4f4569b874f3c3539bce53dd4c2e1749573c359a103ba1bfd5377c506a2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a sandstorm, roaring wind with sand",
+  "tep": [
+    {
+      "tep": "SFX-088-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.99,
+      "san_dbfs": -23.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00766,
+        0.17201
+      ]
+    },
+    {
+      "tep": "SFX-088-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.31,
+      "san_dbfs": -29.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00535,
+        0.02094
+      ]
+    },
+    {
+      "tep": "SFX-088-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.66,
+      "san_dbfs": -21.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.03782,
+        0.20173
+      ]
+    },
+    {
+      "tep": "SFX-088-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.42,
+      "san_dbfs": -29.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00034,
+        0.02135
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8801,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21/−19,7 dBFS, phổ biến thể lệch 1,6 dB, tai máy hạng 2/2.",
+    "Tiếng gió dày, mức đều (dao động khoảng 3,5 dB), có lớp cát ở dải cao."
+  ],
+  "loi_con_lai": [
+    "Không có đoạn lớn dần như chữ ập đến, phải tự nâng mức khi dựng cảnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

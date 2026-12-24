@@ -1,48 +1,104 @@
 {
   "ma": "SFX-082",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 162252",
+      "ten": "High Seas Wind Ambient Noise",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "50f4160210b57c2a6e0c0af0bf7c8f8733e3709e0a7515419a502fe89631aa36"
+    },
+    {
+      "ma": "freesound 204347",
+      "ten": "Window Whoosh",
+      "nguoi_thu": "junkfood2121",
+      "giay_phep": "CC0 1.0",
+      "sha256": "052f2aa3ab853f538df14b2446d9b2cbe57693a1d86556969cf77b59defb2fb8"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "wind whistling through a gap",
   "tep": [
     {
       "tep": "SFX-082-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.236,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.88,
+      "san_dbfs": -37.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01117,
+        0.04046
+      ]
     },
     {
       "tep": "SFX-082-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.199,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.23,
+      "san_dbfs": -46.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00395,
+        0.01607
+      ]
     },
     {
       "tep": "SFX-082-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.011,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.42,
+      "san_dbfs": -19.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00048,
+        0.00784
+      ]
     },
     {
       "tep": "SFX-082-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.668,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.76,
+      "san_dbfs": -27.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00034,
+        0.00299
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8201,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 14,
+    "do_day": 12,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −21,9/−16,4 dBFS, phổ biến thể lệch 17,5 dB, tai máy hạng 2/4.",
+    "Biến thể 1 có vạch rít rõ ở 250 đến 1000 Hz; biến thể 2 không có tiếng rít, trọng tâm 82 Hz và trùng bản thu với SFX-083 (khớp 0,85)."
+  ],
+  "loi_con_lai": [
+    "Nên thêm vạch rít vào biến thể 2 hoặc đổi nguồn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
 }

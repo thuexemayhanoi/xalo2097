@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-085",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 231852",
+      "ten": "Walk Snow",
+      "nguoi_thu": "alegemaate",
+      "giay_phep": "CC0 1.0",
+      "sha256": "fa084f4fdf5136fadca007197cbb5614e6009d42660918ef046e57d2fbeb11ab"
+    },
+    {
+      "ma": "freesound 379207",
+      "ten": "Walking in the snow",
+      "nguoi_thu": "13F_Panska_Petruzelova_Anna",
+      "giay_phep": "CC0 1.0",
+      "sha256": "55bd0c797e06635d85c2a4e5ed103746904aa22222c9b7ccbc5f139123e50a35"
+    },
+    {
+      "ma": "freesound 379212",
+      "ten": "walking in the deep snow",
+      "nguoi_thu": "13F_Panska_Petruzelova_Anna",
+      "giay_phep": "CC0 1.0",
+      "sha256": "006da07a197dd28e399513aa1c1bdc87b09dc8a7382309f1bbb0baa009c16ca1"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "footsteps crunching in snow",
+  "tep": [
+    {
+      "tep": "SFX-085-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.363,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -33.68,
+      "san_dbfs": -48.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-085-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.682,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -42.64,
+      "san_dbfs": -54.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-085-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.406,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.54,
+      "san_dbfs": -43.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-085-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.636,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.31,
+      "san_dbfs": -55.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-085-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.378,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.62,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-085-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.651,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.89,
+      "san_dbfs": -60.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8501,
+  "diem_qa": 87,
+  "diem_thanh_phan": {
+    "nhan_ra": 23,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,36/3,41/3,38 giây, rms −33,7/−30,5/−26,6 dBFS, phổ biến thể lệch 2,4/7,4/8,1 dB, tai máy hạng 1/1/1.",
+    "Ba bản thu bước chân trên tuyết thật, nhịp bước đều và tách rõ."
+  ],
+  "loi_con_lai": [
+    "Biến thể 1 nhỏ hơn hai bản kia, nên cân lại mức."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "115",
+  "cap_nhat": "2026-12-24"
+}

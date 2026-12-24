@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-073",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340579",
+      "ten": "Scrap_Metal_Rummaging_4.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d139f98abd1c64d015980e361dfa0ac77e504d94de9ac69e0fae9d0b61c0a06d"
+    },
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    },
+    {
+      "ma": "freesound 391758",
+      "ten": "METAL SFX & FOLEY, Metal saw Sawing metal.wav",
+      "nguoi_thu": "Alexbuk",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4ea9ddc84a3da89f4aad89248d0af91bfe5bf6d611478528d7e2a44c1d776c9a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "scrap metal pieces clanging together, pulled by an electromagnet",
+  "tep": [
+    {
+      "tep": "SFX-073-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.66,
+      "san_dbfs": -40.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-073-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.11,
+      "san_dbfs": -43.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-073-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.21,
+      "san_dbfs": -35.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-073-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.79,
+      "san_dbfs": -37.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-073-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.47,
+      "san_dbfs": -34.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-073-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.64,
+      "san_dbfs": -37.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 7301,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,1/3,1/3,1 giây, rms −30,7/−23,2/−23,5 dBFS, phổ biến thể lệch 2,4/1,7/2,5 dB, tai máy hạng 1/1/6.",
+    "Có tiếng ù 100 Hz của nam châm và 11 đến 19 cú va kim loại; biến thể 2 lộ nhịp cưa từ bản thu gốc."
+  ],
+  "loi_con_lai": [
+    "Biến thể 1 nhỏ hơn hẳn, biến thể 2 nên bỏ đoạn có nhịp cưa."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "114",
+  "cap_nhat": "2026-12-24"
+}

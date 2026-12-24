@@ -1,0 +1,232 @@
+[
+ {
+  "ma": "SFX-055",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,7/3,7/3,7 giây, rms −21,8/−20,1/−19,8 dBFS, phổ biến thể lệch 0,9/8,7/8,7 dB, tai máy hạng 2/2/5.",
+   "Ảnh phổ có vạch cao độ hạ dần ở cả ba bản, nhưng mức giữ gần phẳng tới khoảng 3,4 giây rồi tắt nhanh."
+  ],
+  "loi_con_lai": [
+   "Biến thể 1 và 2 cùng một bản thu máy cưa tắt, chỉ lệch 0,9 dB; nên đổi nguồn cho một bản và kéo dài đoạn tắt dần."
+  ],
+  "nhan_xet": "Đúng dáng máy mất điện, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-056",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −33,7/−25,9 dBFS, phổ biến thể lệch 7,5 dB, tai máy hạng 1/1.",
+   "Ảnh phổ có vạch 100 Hz và các nhịp hồ quang bật tắt."
+  ],
+  "loi_con_lai": [
+   "Biến thể 1 nhỏ hơn biến thể 2 gần 8 dB vì vài đỉnh nhọn chiếm hết mức; nên chặn đỉnh rồi cân lại."
+  ],
+  "nhan_xet": "Đúng dáng hàn, máy nhận đúng ngay cả hai bản. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-058",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 13,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −22,3/−18,6 dBFS, phổ biến thể lệch 7,5 dB, tai máy hạng 1/1.",
+   "Biến thể 1 là một đoạn 2 giây lặp khoảng 10 lần, mức lên xuống khoảng 11 dB theo đúng nhịp đó."
+  ],
+  "loi_con_lai": [
+   "Nhịp lặp 2 giây dễ lộ ở cảnh dài; nên ghép hai ba đoạn mài khác nhau."
+  ],
+  "nhan_xet": "Đúng dáng mài thép, biến thể 2 đều hơn. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-059",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 18,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,07/0,87/2,18 giây, rms −27,6/−29,2/−20,8 dBFS, phổ biến thể lệch 8,4/7,9/13,1 dB, tai máy hạng 1/2/1.",
+   "Có 5, 1 và 5 nhát búa rõ, cách nhau khoảng 0,3 giây; đối chiếu sóng thấy biến thể 2 và 3 cùng bản thu với SFX-183 (khớp 0,97 và 0,98)."
+  ],
+  "loi_con_lai": [
+   "Hai biến thể gần như trùng SFX-183, tránh dùng hai mã này trong cùng cảnh."
+  ],
+  "nhan_xet": "Nhát gõ rõ, dứt khoát, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-061",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 13,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,1/2,16/2,18 giây, rms −36,9/−38,1/−28,4 dBFS, phổ biến thể lệch 3,7/14,4/15,8 dB, tai máy hạng 1/1/3.",
+   "Ảnh phổ có từng tiếng tách của cờ lê; biến thể 3 có trọng tâm khoảng 13 kHz, phần lớn năng lượng trên 10 kHz."
+  ],
+  "loi_con_lai": [
+   "Biến thể 3 mỏng và gắt, nên hạ dải trên 10 kHz và thêm thân kim loại."
+  ],
+  "nhan_xet": "Đúng nhịp siết tay, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-062",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,4/1,59/1,1 giây, rms −28,6/−26,3/−24,2 dBFS, phổ biến thể lệch 7,8/8,5/13 dB, tai máy hạng 1/1/1.",
+   "Các lần nảy gần nhau dần đúng quy luật vật rơi; nguồn là đồng xu, trọng tâm 7,5 đến 9 kHz."
+  ],
+  "loi_con_lai": [
+   "Tiếng mỏng hơn ốc thép, nên hạ cao độ khoảng 15% và thêm chút thân."
+  ],
+  "nhan_xet": "Đúng dáng ốc rơi rồi nảy. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-063",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 15,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,51/2,53/2,59 giây, rms −23,1/−24,5/−24,3 dBFS, phổ biến thể lệch 3,2/3,3/4,6 dB, tai máy hạng 1/1/1.",
+   "Va chính rồi nảy tắt dần trong khoảng 2,5 giây; lớp dựng của cả ba bản nảy ở cùng thời điểm 0,30, 0,46, 0,56 và 0,67 giây."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể cùng nhịp nảy, nên xê dịch thời điểm nảy cho từng bản."
+  ],
+  "nhan_xet": "Đúng dáng tấm thép rơi, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-064",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,5/3,5/3,5 giây, rms −22,9/−20,3/−21,2 dBFS, phổ biến thể lệch 4,7/5,1/1,1 dB, tai máy hạng 1/1/1.",
+   "Tiếng rê liên tục 3,5 giây, phổ rộng, không có khoảng im."
+  ],
+  "loi_con_lai": [
+   "Biến thể 2 và 3 cùng một bản thu, chỉ lệch 1,1 dB."
+  ],
+  "nhan_xet": "Đúng dáng kéo lê, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-068",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,6/−16,1 dBFS, phổ biến thể lệch 5,5 dB, tai máy hạng 2/2.",
+   "Bản thu máy nén khí thật, mức đều; biến thể 1 cùng bản thu với SFX-030 (khớp 0,95), biến thể 2 cùng bản thu với SFX-164 (khớp 0,97)."
+  ],
+  "loi_con_lai": [
+   "Gần trùng tiếng bơm xăng và máy phát điện, nên đổi một bản thu hoặc không dùng chung cảnh."
+  ],
+  "nhan_xet": "Đúng tiếng máy chạy đều, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-070",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 12,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,4/3,12/3,02 giây, rms −35,8/−32,4/−34,5 dBFS, phổ biến thể lệch 5/6,3/7,3 dB, tai máy hạng 1/1/1.",
+   "Biến thể 1 chỉ có tiếng ở 0,3 giây đầu và từ giây 2,7, đoạn giữa gần như im; biến thể 2 dày với khoảng 29 va chạm."
+  ],
+  "loi_con_lai": [
+   "Khoảng im hơn 2 giây ở biến thể 1 cần cắt ngắn; hai bản thu dùng chung với SFX-065."
+  ],
+  "nhan_xet": "Đúng dáng lục đồ, nên ưu tiên biến thể 2. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

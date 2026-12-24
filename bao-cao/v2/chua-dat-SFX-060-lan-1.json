@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-060",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 8,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 6
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,02/1,49/1,02 giây, rms −26,5/−25,5/−26,5 dBFS, phổ biến thể lệch 3,9/0,1/3,9 dB, tai máy hạng 1/1/1.",
+   "Biến thể 1 và 3 là cùng một lần thu (khớp 1,00, phổ lệch 0,1 dB), nên thực tế chỉ có 2 trong 3 biến thể."
+  ],
+  "loi_con_lai": [
+   "Sửa: thay bản thu 386245 ở biến thể 3 bằng bản súng siết khác, hoặc cắt đoạn khác, đổi độ dài và cao độ rõ rệt."
+  ],
+  "nhan_xet": "Loại tiếng đúng, trượt vì thiếu một biến thể thật. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

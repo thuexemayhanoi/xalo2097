@@ -1,0 +1,232 @@
+[
+ {
+  "ma": "SFX-071",
+  "diem": {
+   "nhan_ra": 23,
+   "thoi_luong_nhip": 13,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,8/−23,7 dBFS, phổ biến thể lệch 9,8 dB, tai máy hạng 1/1.",
+   "Biến thể 1 là một cú khoan 5 giây lặp y hệt 4 lần, giữa các cú có khoảng nghỉ 1,3 giây; biến thể 2 lặp sau 9,2 giây."
+  ],
+  "loi_con_lai": [
+   "Lặp lộ nếu dùng quá 5 giây, nên thêm cú khoan có độ dài khác."
+  ],
+  "nhan_xet": "Nhận ra rõ tiếng khoan, cắt ngắn thì dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-072",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 14,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,47/2,79/3,5 giây, rms −25/−27,1/−18,4 dBFS, phổ biến thể lệch 1,4/16,2/15,9 dB, tai máy hạng 1/1/2.",
+   "Biến thể 1 và 2 có nhịp cưa đều trên ảnh phổ; biến thể 3 là tiếng liên tục, không có nhịp, máy nghe ra máy mài trước."
+  ],
+  "loi_con_lai": [
+   "Biến thể 3 lệch loại, nên thay bằng bản cưa tay có nhịp."
+  ],
+  "nhan_xet": "Hai biến thể đầu đúng cưa sắt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-073",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,1/3,1/3,1 giây, rms −30,7/−23,2/−23,5 dBFS, phổ biến thể lệch 2,4/1,7/2,5 dB, tai máy hạng 1/1/6.",
+   "Có tiếng ù 100 Hz của nam châm và 11 đến 19 cú va kim loại; biến thể 2 lộ nhịp cưa từ bản thu gốc."
+  ],
+  "loi_con_lai": [
+   "Biến thể 1 nhỏ hơn hẳn, biến thể 2 nên bỏ đoạn có nhịp cưa."
+  ],
+  "nhan_xet": "Đúng ý hút sắt vụn, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-074",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −17,8/−22,8 dBFS, phổ biến thể lệch 9,5 dB, tai máy hạng 1/1.",
+   "Tiếng rền đều từ bản thu lửa thật, dày ở dải trầm, mức dao động nhỏ."
+  ],
+  "loi_con_lai": [
+   "Nội dung lặp sau 9,2 giây ở biến thể 1; phổ gần SFX-199 (lệch 2,1 dB)."
+  ],
+  "nhan_xet": "Đúng tiếng lò rền làm nền, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-075",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 4,1/3,82/4,1 giây, rms −20,7/−23,8/−20,3 dBFS, phổ biến thể lệch 2,8/4,1/4,2 dB, tai máy hạng 5/2/3.",
+   "Có 20 đến 26 tiếng bẹp vỡ kim loại nối nhau; đối chiếu sóng thấy chung bản thu với SFX-127 và SFX-128."
+  ],
+  "loi_con_lai": [
+   "Dài hơn 4 giây một chút, dễ lẫn với tiếng xe đâm; nên tăng tiếng thủy lực ép đều."
+  ],
+  "nhan_xet": "Đúng chất kim loại bị nghiền, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-076",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 4 tệp: 48 kHz 24 bit, không chạm trần; 2 biến thể dài 20 giây, lặp vòng, rms −18,4/−22,2 dBFS, phổ biến thể lệch 2,2 dB, tai máy hạng 1/7.",
+   "Nguồn là khoan đá và khoan tay cộng lớp dựng động cơ, mức đều; không đo được dấu hiệu riêng của băng."
+  ],
+  "loi_con_lai": [
+   "Nên thêm lớp băng vụn lạo xạo để khác SFX-071."
+  ],
+  "nhan_xet": "Đúng máy khoan nặng, chất băng còn yếu. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-077",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,13/3,17/3,17 giây, rms −29,8/−31,7/−30 dBFS, phổ biến thể lệch 15,8/3,6/16,2 dB, tai máy hạng 1/2/3.",
+   "Nguồn là tiếng rót nước hạ cao độ còn 0,6 đến 0,65; biến thể 1 và 3 cùng một bản thu (khớp 0,88)."
+  ],
+  "loi_con_lai": [
+   "Biến thể 2 còn giống nước, nên hạ dải trên 2 kHz cho đặc hơn."
+  ],
+  "nhan_xet": "Đúng dáng rót chất lỏng, độ sánh của nhớt vừa phải. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-078",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 16,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 2,25/2,6/2,21 giây, rms −21,3/−21,8/−20,6 dBFS, phổ biến thể lệch 6,7/2,7/8,5 dB, tai máy hạng 2/3/6.",
+   "Tiếng kẽo kẹt lấy từ cửa, trong đó có cửa gỗ; biến thể 1 và 3 cùng bản thu (khớp 0,93), không có tiếng nhả chốt."
+  ],
+  "loi_con_lai": [
+   "Nên thêm tiếng nhả chốt và thân tôn mỏng, đổi nguồn biến thể 3."
+  ],
+  "nhan_xet": "Ra tiếng bản lề mở, chưa rõ nắp máy. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-079",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 18,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 1,06/1,36/1,04 giây, rms −24/−25,1/−23,9 dBFS, phổ biến thể lệch 9,3/12,1/4,6 dB, tai máy hạng 1/1/2.",
+   "Một cú sập gọn trong khoảng 0,5 giây rồi tắt, nguồn là cửa xe thật."
+  ],
+  "loi_con_lai": [
+   "Không có tiếng chốt sau cú sập, có thể thêm ở V3."
+  ],
+  "nhan_xet": "Cú đóng dứt khoát, dùng tốt. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-080",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo lại 6 tệp: 48 kHz 24 bit, không chạm trần; 3 biến thể dài 3,9/3,9/3,9 giây, rms −21,6/−20,8/−23,4 dBFS, phổ biến thể lệch 3,2/4/5 dB, tai máy hạng 2/6/5.",
+   "Các tiếng nổ lách tách rơi đúng cùng thời điểm ở cả ba bản (0,14, 1,49, 1,89, 2,29 và 2,89 giây)."
+  ],
+  "loi_con_lai": [
+   "Nên xê dịch thời điểm cho từng bản; biến thể 1 và 3 cùng một bản thu."
+  ],
+  "nhan_xet": "Đúng ý thép co giãn, dùng được. Chấm từ số đo, ảnh phổ và nguồn bản thu, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]
