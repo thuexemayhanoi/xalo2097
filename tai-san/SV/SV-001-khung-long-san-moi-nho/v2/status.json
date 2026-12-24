@@ -1,0 +1,102 @@
+{
+  "ma": "SV-001",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 90280,
+  "tam_giac_tung_con": {
+    "SV-001": 90280
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    0.5,
+    3.23,
+    1.78
+  ],
+  "day_z": -0.002,
+  "xuong": {
+    "SV-001": [
+      "hip",
+      "spine",
+      "chest",
+      "neck_1",
+      "neck_2",
+      "neck_3",
+      "neck_4",
+      "head",
+      "jaw",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "tail_6",
+      "sauL_thigh",
+      "sauL_shin",
+      "sauL_foot",
+      "sauL_toe",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "sauR_thigh",
+      "sauR_shin",
+      "sauR_foot",
+      "sauR_toe",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "mi_tren_L",
+      "mi_duoi_L",
+      "mi_tren_R",
+      "mi_duoi_R"
+    ]
+  },
+  "dong_tac": [
+    "SV-001_chay",
+    "SV-001_clip"
+  ],
+  "do_chan": {
+    "con_di_quay_gam": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 82.0
+    },
+    "con_chay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 87.9
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "chay.mp4",
+    "dai-dong-tac.jpg",
+    "dai-chay.jpg",
+    "SV-001.blend"
+  ],
+  "giay_render": {
+    "preview.png": 26.7,
+    "goc-02.png": 25.4,
+    "goc-03.png": 20.7,
+    "goc-04.png": 32.9,
+    "can-canh.png": 43.9,
+    "dong-tac.mp4": 719.0,
+    "chay.mp4": 189.7
+  },
+  "ram_dinh_mb": 1580,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Lông là hệ sợi hạt của Blender, không tính vào số tam giác; cảnh bầy đông nên giảm số sợi con.",
+    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
+  ]
+}
