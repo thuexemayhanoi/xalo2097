@@ -76,6 +76,6 @@ def thap(N, cx, cy, w, d, h, rnd, quan=0, rz=0, kieu=None, z0=0.0, den=True):
         if i < bac - 1 and rnd.random() < .6: N.hop((cx, cy, z + hh * .5), (W + .3, D_ + .3, 2.2), 2, a, rz)
         z += hh; W *= rnd.uniform(.66, .84); D_ *= rnd.uniform(.66, .84)
     for _ in range(rnd.randint(2, 5)): q = rnd.uniform(1.5, max(1.8, W * .35)); N.hop((cx + rnd.uniform(-.3, .3) * W, cy + rnd.uniform(-.3, .3) * D_, z + 1 + q * .4), (q, q * rnd.uniform(.6, 1.3), q * .8), rnd.choice((1, 2)), a, rz)
-    if h > 45: ch = rnd.uniform(.10, .24) * h; N.hop((cx, cy, z + ch / 2), (.8, .8, ch), 2, a, rz); N.hop((cx, cy, z + ch * .72), (1.6, 1.6, .5), 2, a, rz); den and N.hop((cx, cy, z + ch + .5), (1.1, 1.1, 1.1), 3, a, rz)
+    if h > 45: ch = rnd.uniform(.10, .24) * h; N.hop((cx, cy, z + ch / 2), (.8, .8, ch), 2, a, rz); N.hop((cx, cy, z + ch * .72), (1.6, 1.6, .5), 2, a, rz); den and N.hop((cx, cy, z + ch + .3), (.6, .6, .6), 3, a, rz)
     if den and rnd.random() < .45: e = rnd.choice((-1, 1)); N.hop((cx + e * w * .42 * math.cos(rz) + d * .505 * math.sin(rz), cy + e * w * .42 * math.sin(rz) - d * .505 * math.cos(rz), z0 + de + (h - de) * .28), (.5, .35, (h - de) * .5), rnd.choice((3, 4, 4)), a, rz)
     return z

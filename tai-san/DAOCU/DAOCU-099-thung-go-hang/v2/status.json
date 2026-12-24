@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-099",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 12146,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 14146,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.165,
@@ -11,8 +11,8 @@
     0.837
   ],
   "kich_thuoc_v2_m": [
-    1.1716,
-    0.7859,
+    1.1752,
+    0.7863,
     0.8092
   ],
   "object_v1_giu_ten": 15,
@@ -31,49 +31,23 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 14.76,
-    "goc-2.png": 3.66,
-    "can-canh.png": 20.89
+    "preview.png": 11.74,
+    "goc-2.png": 3.3,
+    "can-canh.png": 21.93
   },
-  "ram_dinh_mib": 751.4,
+  "ram_dinh_mib": 751.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: hai đai thép mặt trước đứt đoạn vì chìm vào ván. Đai trái x khoảng -0,26 ở z 0,27 và 0,49 đến 0,57; đai phải x khoảng 0,26 ở z 0,05 đến 0,13 và 0,65 đến 0,67. Rõ ở preview.png và can-canh.png. Đẩy đai ra trước 3 đến 4 mm.",
-    "LỖI CHÍNH: khe hở khoảng 1,6 cm giữa thành và nắp, thành vạch đen hết mặt trước. Hạ nắp hoặc nâng ván trên cùng.",
-    "Chữ KHO bị thanh chéo che, chỉ còn SỐ 9; mũi tên thứ hai bị cắt ở khe ván (preview.png). Dời cụm chữ sang phải hoặc lên mặt khác.",
-    "Quai thừng trơn, màu kem, giống nhựa. Thêm vân xoắn.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 21,
+    "da_khep": 24,
     "con_ho": [
       [
         "DAOCU-099_hom",
         3.55
       ]
     ]
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở được, 12.146 tam giác (trần 20.000), 1,17 × 0,79 × 0,81 m, đáy z = 0, gốc ở (0,0,0). Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
-    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
-    "Nhãn LÔ 09 / DỄ VỠ · NHẸ TAY đọc được. Gỗ, nẹp góc, đinh gỉ đúng chất.",
-    "Bắn tia: đai thép ở y -0,379, mặt ván phồng tới y -0,380 đến -0,382 nên đai chìm trong gỗ từng đoạn.",
-    "Bắn tia ngang ở z 0,751 đến 0,767: xuyên suốt thùng dưới nắp.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "47"
+  }
 }

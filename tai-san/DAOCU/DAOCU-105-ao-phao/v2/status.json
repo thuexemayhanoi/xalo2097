@@ -1,0 +1,49 @@
+{
+  "ma": "DAOCU-105",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 14820,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.587,
+    0.581,
+    0.13
+  ],
+  "kich_thuoc_v2_m": [
+    0.5598,
+    0.5706,
+    0.0938
+  ],
+  "object_v1_giu_ten": 11,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 9,
+  "vat_lieu": [
+    "DAOCU-105_VL-008",
+    "DAOCU-105_VL-019",
+    "DAOCU-105_VL-049_vai_vien",
+    "DAOCU-105_VL-050_vai_cam",
+    "DAOCU-105_coi_vang",
+    "DAOCU-105_phan_quang"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 15.5,
+    "goc-2.png": 4.61,
+    "can-canh.png": 28.39
+  },
+  "ram_dinh_mib": 755.1,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 83,
+    "con_ho": []
+  },
+  "ghi_chu": "Hai vạt trước là lớp mới, thân V1 thành mảnh lưng"
+}

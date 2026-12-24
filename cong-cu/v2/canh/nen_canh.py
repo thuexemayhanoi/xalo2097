@@ -55,9 +55,9 @@ class Canh(May):
         if quan:
             if f'quan_{quan}' not in s.sc: s.sc[f'quan_{quan}'] = 1.0
             v = d.variables.new(); v.name = 'q'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = f'["quan_{quan}"]'; d.expression = f'q * ({d.expression})'
-    def den(s, ten, kieu, loc, gia, col=(1, .85, .65), size=.3, nhin=None, **kw):
+    def den(s, ten, kieu, loc, gia, col=(1, .85, .65), size=.3, nhin=None, quan=0, **kw):
         """Đèn có ba mức công suất. col là một màu hoặc ba màu theo mức."""
-        q = bpy.data.lights.new(f'{s.ma}_{ten}', kieu); o = bpy.data.objects.new(q.name, q); s.cl.objects.link(o); o.location = loc; gia = gia if isinstance(gia, (tuple, list)) else (gia,) * 3; q.energy = gia[0]; s.muc(q, 'energy', gia); C = col if isinstance(col[0], (tuple, list)) else (col,) * 3; q.color = C[0]; [s.muc(q, 'color', [c[i] for c in C], i) for i in range(3)]
+        q = bpy.data.lights.new(f'{s.ma}_{ten}', kieu); o = bpy.data.objects.new(q.name, q); s.cl.objects.link(o); o.location = loc; gia = gia if isinstance(gia, (tuple, list)) else (gia,) * 3; q.energy = gia[0]; s.muc(q, 'energy', gia, quan=quan); C = col if isinstance(col[0], (tuple, list)) else (col,) * 3; q.color = C[0]; [s.muc(q, 'color', [c[i] for c in C], i) for i in range(3)]
         if kieu == 'AREA': q.shape = 'RECTANGLE' if isinstance(size, tuple) else 'SQUARE'; q.size = size[0] if isinstance(size, tuple) else size; q.size_y = size[1] if isinstance(size, tuple) else size
         elif kieu == 'SUN': q.angle = R(size)
         else: q.shadow_soft_size = size
@@ -114,13 +114,16 @@ class Canh(May):
         for n in an: bpy.data.objects[n].hide_render = True
         cy = sc.cycles; sc.render.engine = 'CYCLES'; cy.device = 'CPU'; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .07; cy.adaptive_min_samples = 4; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'; cy.max_bounces = 5; cy.diffuse_bounces = 3; cy.glossy_bounces = 3; cy.transparent_max_bounces = 16; cy.sample_clamp_indirect = 3; cy.sample_clamp_direct = 20; cy.caustics_reflective = cy.caustics_refractive = False; cy.volume_bounces = 0; cy.volume_max_steps = 64; sc.render.use_persistent_data = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = phoi; sc.render.image_settings.file_format = 'PNG'; sc.render.resolution_percentage = 100; sc.render.film_transparent = False; sc.unit_settings.system = 'METRIC'
         C = [s.may(i + 1, g[0], g[1], g[2]) for i, g in enumerate(goc)]; tm = {}; E3 = phoi3 or (phoi,) * 3
-        def chup(q, muc_, f, w, h, n): sc['muc_sang'] = muc_; sc.update_tag(); sc.frame_set(sc.frame_current); sc.view_settings.exposure = E3[muc_ - 1]; sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = n; sc.render.filepath = str(f); t0 = time.monotonic(); bpy.ops.render.render(write_still=True); tm[Path(f).name] = round(time.monotonic() - t0, 1)
+        def chup(q, muc_, f, w, h, n, tat=()):   # tat: các quận tắt đèn riêng cho ảnh này
+            for k in range(1, 5):
+                if f'quan_{k}' in sc: sc[f'quan_{k}'] = 0.0 if k in tat else 1.0
+            sc['muc_sang'] = muc_; sc.update_tag(); sc.frame_set(sc.frame_current); sc.view_settings.exposure = E3[muc_ - 1]; sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = n; sc.render.filepath = str(f); t0 = time.monotonic(); bpy.ops.render.render(write_still=True); tm[Path(f).name] = round(time.monotonic() - t0, 1)
         if fast == 'xem':
             X = Path(os.environ['XEM'])
-            for i in [int(k) for k in os.environ.get('XEM_GOC', '0,1,2').split(',')]: chup(C[i], int(os.environ.get('XEM_MUC', goc[i][3])), X / f'{s.ma}-goc-{i + 1}.png', 640, 360, 6)
+            for i in [int(k) for k in os.environ.get('XEM_GOC', '0,1,2').split(',')]: chup(C[i], int(os.environ.get('XEM_MUC', goc[i][3])), X / f'{s.ma}-goc-{i + 1}.png', 640, 360, 6, goc[i][4] if len(goc[i]) > 4 else ())
             print('V2_XEM', s.ma, tr, tt, tm, 'RAM', round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), flush=True); return
         anh_ = ['preview.png'] + [f'goc-{i + 1:02d}.png' for i in range(1, len(C))]
-        for i, n in enumerate(anh_): chup(C[i], goc[i][3], out / n, 960 if i == 0 else 800, 540 if i == 0 else 450, spp)
+        for i, n in enumerate(anh_): chup(C[i], goc[i][3], out / n, 960 if i == 0 else 800, 540 if i == 0 else 450, spp, goc[i][4] if len(goc[i]) > 4 else ())
         for m, n in ((1, 'sang-1-ngay.png'), (2, 'sang-2-hoang-hon.png'), (3, 'sang-3-dem.png')): chup(C[0], m, out / n, 640, 360, max(6, spp - 3))
         clip = None
         if getattr(s, 'mqc', None):
