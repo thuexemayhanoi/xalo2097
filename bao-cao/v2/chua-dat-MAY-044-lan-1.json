@@ -1,0 +1,37 @@
+[
+ {
+  "ma": "MAY-044",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "tong": 73,
+  "dat": false,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 51.550 tam giác (giới hạn 150.000), rộng 1,53 m, cao 2,03 m, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+   "Hai cánh tay không nối với thân. Bắn tia ngang từ mặt trong MAY-044_khop_vai và khop_vai.001 vào giữa: không gặp vật nào của thân. Điểm thân gần nhất cách 6 cm.",
+   "Khe hở thấy rõ ở goc-04.png, ở can-canh.png bên trái và ở turn.mp4 giây 2 đến 3 và giây cuối; nhìn bóng đen là hai tay bay rời.",
+   "Bàn chân theo từng khung: không lún (thấp nhất -2 mm), nhấc cao nhất 46 mm; lúc chạm sàn trượt khoảng 21 cm.",
+   "Càng nâng thay bàn tay, có nâng và hạ; bánh sườn quay. Số \"04\" đọc được.",
+   "Mục 2.3: 160 px nhận ra máy công trình có tay chân (đạt); đen trắng tách nền (đạt); vàng và đen (đạt); sơn tróc, gỉ quanh lưới tản nhiệt có lý do (đạt); cùng thế giới (đạt, hợp nhất trong năm học viên). Không trùng robot phim có sẵn.",
+   "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai tay lơ lửng cạnh khung che đầu. Cách sửa: trong m044 thêm trục vai nằm ngang (trục X) bán kính 0,05 đến 0,06 m tại y 0, z 1,75, dài từ x -0,48 đến 0,48; chỗ này trống giữa MAY-044_mui_vom và ghế. Thêm hai gối đỡ từ nóc thân (z khoảng 1,60) lên trục, gắn cả vào MAY-044_than_xe_nang.",
+   "Càng nâng MAY-044_cang_tay_phim ngắn (0,33 m), có vách tam giác đen nên giống lưỡi dao hoặc móng vuốt. Cách sửa: kéo hai lưỡi dài 0,45 đến 0,55 m, dẹt, bỏ bớt vách tam giác, màu thép sáng hơn.",
+   "Tấm trượt MAY-044_ban_truot_R và ban_truot_L cắt vào cẳng tay khi cổ tay xoay (27 và 28 trong 40 khung). Cách sửa: giảm góc xoay cổ tay còn 8 độ hoặc đẩy tấm ra trước 2 cm.",
+   "Lốp MAY-044_lop_banh ăn sâu 4 cm vào hông thân, không có hốc bánh; khi quay các vấu chạy xuyên vỏ. Cách sửa: đẩy bánh ra 4 cm hoặc làm hốc bánh.",
+   "Bàn chân đang chạm sàn vẫn trượt khoảng 21 cm (khung 8 đến 12), vì ghi là bước tại chỗ mà chân đi như trên băng chuyền. Khi vào phim phải cho cả thân tiến đúng nhịp, hoặc hạ góc hông để nhấc và đặt chân tại một điểm."
+  ],
+  "nhan_xet": "Chưa đạt, 73/100. Chất sơn và ý xe nâng tốt nhất nhóm, nhưng hai tay bay rời khỏi thân, nhìn chính diện ai cũng thấy. Thêm trục vai là chấm lại được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

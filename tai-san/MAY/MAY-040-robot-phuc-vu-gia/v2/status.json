@@ -1,8 +1,8 @@
 {
   "ma": "MAY-040",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 37709,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -55,6 +55,29 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-040",
   "ghi_chu": "Clip thử: đầu gật chậm, khay run nhẹ mà cốc vẫn đứng yên trên khay.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Chữ \"XIN MỜI\" (MAY-040_chu_nguc) dùng đúng màu MAY-040_son_phu của tấm ngực và nằm sau khay, nên không ai đọc được.",
+    "Quai và miệng cốc MAY-040_coc_cu còn gãy cạnh, thấy ở can-canh.png.",
+    "Vết nứt MAY-040_kinh_nut chìa ra ngoài mép kính mặt, lơ lửng bên phải đầu.",
+    "Mảng gỉ cam trên đầu, hông và đế giống vết dán rời, chưa có vệt nước chảy."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 37.709 tam giác (giới hạn 150.000), rộng 0,88 m, cao 1,62 m, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+    "Khay còn đúng một chiếc cốc, có vòng cam, có lót khay. Hai khớp: đầu gật, khay run; cốc đi cùng khay, không trượt. Không có xuyên mới nào trong 40 khung.",
+    "Mục 2.3: 160 px nhận ra robot bưng khay (đạt); đen trắng tách nền (đạt); kem và gạch cũ, đèn vàng (đạt); gỉ ở mép và vai có lý do (đạt); cùng thế giới (tạm). Không trùng robot phim có sẵn.",
+    "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "110",
+  "cap_nhat": "2026-12-24"
 }

@@ -507,3 +507,4 @@
 - V2 lô 107 (2026-12-24): Đạt SV-002, SV-011; Lỗi không; Chờ QA không. Đạt ≥77: 308 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 390 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 109 (2026-12-24): Đạt SV-009; Lỗi không; Chờ QA không. Đạt ≥77: 309 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 389 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 108 (2026-12-24): Đạt MAY-078, MAY-080, MAY-026, MAY-027; Lỗi không; Chờ QA không. Đạt ≥77: 313 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 385 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 110 (2026-12-24): Đạt MAY-040, MAY-041, MAY-042; Lỗi không; Chờ QA không. Đạt ≥77: 316 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 382 · Tổng: 698. Kế tiếp: ?.

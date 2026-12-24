@@ -1,8 +1,8 @@
 {
   "ma": "MAY-042",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 62648,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -72,6 +72,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-042",
   "ghi_chu": "Cửa ngực mở sẵn như V1, bên trong có giá đồ nghề thật; clip thử: cửa đóng vào rồi mở ra, bước tại chỗ.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bàn chân đang chạm sàn vẫn trượt khoảng 21 cm (khung 8 đến 12), vì ghi là bước tại chỗ mà chân đi như trên băng chuyền. Khi vào phim phải cho cả thân tiến đúng nhịp, hoặc hạ góc hông để nhấc và đặt chân tại một điểm.",
+    "Lúc cửa đóng hẳn thì máy quay đang ở sau lưng, clip không cho thấy động tác chính.",
+    "Trong lưới MAY-042_cua_tu_quay còn sót một đĩa cao su 3 mm nằm trên sàn (x -0,107, y -0,675), quay theo cửa; cần xóa.",
+    "Dụng cụ treo cùng màu be với vách, ba bình trên kệ giống hệt nhau nên khó đọc.",
+    "Khi đóng cửa, bóng đen gần giống MAY-043: đều là hộp vuông có chung một kiểu chân."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 62.648 tam giác (giới hạn 150.000), rộng 1,47 m, cao 2,16 m, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+    "Cửa ngực mở rộng, trong có cờ lê, tua vít, búa, kệ, hộp đồ nghề và đèn; cánh cửa có hai khay. Cửa đóng mở quanh bản lề, không cắt vào thân. Khe vai chỉ 5 mm, nhìn liền.",
+    "Bàn chân theo từng khung: không lún (thấp nhất -2 mm), nhấc cao nhất 46 mm; lúc chạm sàn trượt khoảng 21 cm.",
+    "Dựng thử 1 ảnh thẳng mặt cửa: \"02 HỌC VIÊN\" rõ, đúng dấu.",
+    "Mục 2.3: 160 px nhận ra tủ lạnh (đạt); đen trắng tách nền (đạt); xanh nhạt và đèn vàng (đạt); đúng chất tủ cũ (đạt); cùng thế giới (tạm). Không trùng robot phim có sẵn.",
+    "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "110",
+  "cap_nhat": "2026-12-24"
 }

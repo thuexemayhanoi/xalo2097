@@ -41,17 +41,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 77,
   "giay_render": {
-    "preview.png": 19.18,
-    "goc-02.png": 27.11,
-    "goc-03.png": 37.76,
-    "goc-04.png": 16.33,
-    "can-canh.png": 32.74,
-    "turn.mp4": 241.8
+    "preview.png": 22.13,
+    "goc-02.png": 13.29,
+    "goc-03.png": 16.04,
+    "goc-04.png": 11.16,
+    "can-canh.png": 24.35,
+    "turn.mp4": 116.1
   },
-  "ram_dinh_mib": 885.8,
+  "ram_dinh_mib": 886.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-077",
-  "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1.",
-  "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+  "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1."
 }

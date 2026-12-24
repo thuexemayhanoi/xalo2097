@@ -1,8 +1,8 @@
 {
   "ma": "MAY-041",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 57832,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -72,6 +72,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-041",
   "ghi_chu": "Tay trái dài hơn tay phải như yêu cầu. Clip thử: bước tại chỗ, tay dài giơ lên vẫy, đầu quay hai phía.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bàn chân đang chạm sàn vẫn trượt khoảng 21 cm (khung 8 đến 12), vì ghi là bước tại chỗ mà chân đi như trên băng chuyền. Khi vào phim phải cho cả thân tiến đúng nhịp, hoặc hạ góc hông để nhấc và đặt chân tại một điểm.",
+    "MAY-041_chu_so và MAY-041_nap_co gắn vào gốc chung, không gắn MAY-041_khop_than, nên thùng nhún 2 cm mà chữ và nắp cổ đứng yên.",
+    "Vết tróc sơn nằm ngay trên số 1 làm \"01\" trông như có dấu; chữ H bị vết móp thùng cắt mỏng nét trái.",
+    "Lông mày và mắt tròn to hơi ngả hoạt hình; thân ít bẩn, thêm vệt dầu ở miệng thùng và bàn tay."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 57.832 tam giác (giới hạn 150.000), rộng 1,47 m, cao 2,26 m kể cả ăng ten, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+    "Tay trái dài hơn tay phải rõ, thấy cả khi chỉ còn bóng đen. Hai vai chạm thân thùng thật.",
+    "Bàn chân theo từng khung: không lún (thấp nhất -2 mm), nhấc cao nhất 46 mm; lúc chạm sàn trượt khoảng 21 cm.",
+    "Chữ \"HỌC VIÊN 01\" đúng tiếng Việt, đọc được ở ảnh tĩnh; đo trong 40 khung còn thấy 98 đến 100% mặt chữ.",
+    "Mục 2.3: 160 px nhận ra thùng phuy có tay chân (đạt); đen trắng tách nền (đạt); xanh và vàng (đạt); sơn, viền thùng đúng chất, hơi sạch (tạm); cùng thế giới (tạm). Không trùng robot phim có sẵn.",
+    "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+    "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "110",
+  "cap_nhat": "2026-12-24"
 }

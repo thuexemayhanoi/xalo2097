@@ -1,0 +1,38 @@
+[
+ {
+  "ma": "MAY-045",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 11,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "tong": 71,
+  "dat": false,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 70.778 tam giác (giới hạn 150.000), rộng 1,47 m, cao 2,31 m, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+   "Khe hở vai: mặt trong MAY-045_khop_vai cách vỏ 2,9 đến 9,5 cm (4,6 cm ở giữa trục), không có trục nối. Thấy rõ ở goc-04.png, can-canh.png và cuối turn.mp4.",
+   "Chữ \"05 bạn mới\" (MAY-045_net_ve) chìm hẳn vào vỏ khi thân nhún: còn thấy 0% ở các khung 7, 16, 25, 34. Trong turn.mp4 chữ biến mất ở giây 4,2 đến 4,5 rồi hiện lại. Vết khâu cũng mất nét đứng.",
+   "Bàn chân theo từng khung: không lún (thấp nhất -2 mm), nhấc cao nhất 46 mm; lúc chạm sàn trượt khoảng 21 cm.",
+   "Ba miếng vá đóng đinh, vết khâu, khăn buộc đúng ý \"dần có vết vá\". Chữ đúng tiếng Việt, ở ảnh tĩnh đọc được.",
+   "Mục 2.3: 160 px nhận ra robot trắng (đạt); đen trắng tách nền (đạt); trắng, xanh lạnh đúng phe, vá cam (đạt); vỏ nhẵn, khăn thì sai chất (tạm); cùng thế giới (tạm).",
+   "Về nguyên bản: không trùng hẳn robot nào, chưa loại. Nhưng thân trứng trắng, mặt kính đen, mắt xanh cộng hai tay lơ lửng dễ gợi một robot trắng trong phim hoạt hình đã có; nối vai vào thân sẽ bớt hẳn.",
+   "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai tay rời thân. Cách sửa: trong m045 đổi xv của tay() từ 0,48 xuống 0,43 và thêm trục vai bán kính 0,07 đến 0,09 m (thép hoặc cao su tối) từ x 0,30 tới khớp vai, tại z 1,86, mỗi bên một cái, gắn vào MAY-045_giap_trang_vom.",
+   "Chữ và vết khâu chìm vào vỏ. MAY-045_net_ve, MAY-045_duong_khau và MAY-045_mieng_va_pose đang gắn vào MAY-045_asset_root. Cách sửa: gắn cả ba vào MAY-045_khop_than để nhún cùng thân, rồi xem lại đủ 40 khung.",
+   "Khăn MAY-045_khan_buoc dùng vật liệu tam_va_xanh nên có gỉ sắt và tróc sơn, trông như vòng thép gỉ. Cách sửa: dùng vật liệu vải riêng, bản rộng hơn, có nút buộc.",
+   "Miếng vá ngực phải (MAY-045_mieng_va_mau.001) chạm vào cằm MAY-045_mat_nau_khoi khi đầu quay và thân nhún. Hạ miếng vá 2 đến 3 cm.",
+   "Bàn chân đang chạm sàn vẫn trượt khoảng 21 cm (khung 8 đến 12), vì ghi là bước tại chỗ mà chân đi như trên băng chuyền. Khi vào phim phải cho cả thân tiến đúng nhịp, hoặc hạ góc hông để nhấc và đặt chân tại một điểm."
+  ],
+  "nhan_xet": "Chưa đạt, 71/100. Ý robot trắng được bạn học vá víu rất hợp, nhưng tay lơ lửng và dòng chữ biến mất khi bước. Sửa cha của ba nhóm vật và nối vai là chấm lại được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

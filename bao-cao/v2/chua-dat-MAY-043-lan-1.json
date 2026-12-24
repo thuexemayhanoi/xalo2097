@@ -1,0 +1,37 @@
+[
+ {
+  "ma": "MAY-043",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "tong": 74,
+  "dat": false,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chạy kiem_ky_thuat.py, mở .blend bằng Blender -t 1, xem ảnh ghép, phóng to ảnh gốc, tách 12 khung turn.mp4. 67.900 tam giác (giới hạn 150.000), rộng 1,47 m, cao 1,91 m, hệ mét, đáy chạm sàn, đủ tên object V1 và không lệch, không vật liệu lỗi, không ảnh ngoài thiếu.",
+   "Mắt là cửa kính tròn, đứng yên thì đẹp và nhận ra ngay. Nhưng khi liếc, vòng mắt chìm vào vỏ máy, chỉ còn hình chữ C. Thấy ở turn.mp4 giây 3,9 đến 4,6 và ở ảnh dựng thử khung 12.",
+   "Bắn tia từ trước vào cửa kính: sau kính (y -0,45) gặp ngay mặt trước MAY-043_than_may_giat (y -0,327), lồng giặt MAY-043_long_giat nằm sau (y -0,14). Vỏ không khoét lỗ, nên lồng, gờ và lỗ thoát nước không bao giờ thấy.",
+   "Phần phát sáng của mắt còn thấy: 60% khi nhìn thẳng, 35 đến 43% khi liếc.",
+   "Bàn chân theo từng khung: không lún (thấp nhất -2 mm), nhấc cao nhất 46 mm; lúc chạm sàn trượt khoảng 21 cm.",
+   "Mục 2.3: 160 px nhận ra máy giặt (đạt); đen trắng tách nền (đạt); trắng kem, xanh và mắt vàng (đạt); sau kính là vách phẳng nên sai chất (chưa đạt); cùng thế giới (tạm). Số \"03\" đọc được. Không trùng robot phim có sẵn.",
+   "Clip 480x270, 5 giây, giải mã sạch, nhưng chỉ có 8 ảnh khác nhau mỗi giây (mỗi ảnh lặp 3 lần); trong .blend 40 khung đặt 24 hình/giây nên chạy thẳng nhanh gấp 3 lần clip.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa đặt cạnh Trâu Sắt hay ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mắt bị vỏ máy nuốt khi liếc. Object MAY-043_con_nguoi_trong_kinh cắt vào MAY-043_than_may_giat. Cách sửa: trong nhom_041.py hàm m043, khoét lỗ tròn bán kính khoảng 0,245 m ở mặt trước vỏ, tâm (0; -0,33; 1,42), để vòng mắt quay tự do trong lồng.",
+   "Không thấy lồng giặt dù ghi chú nói \"lồng giặt quay phía sau\". Khoét lỗ xong thì cho lồng sẫm màu hoặc thép, thêm sáng nhẹ bên trong để thấy lỗ và ba gờ MAY-043_go_long quay.",
+   "MAY-043_long_giat gắn vào gốc chung còn gờ lồng gắn vào thân: thân nhún 2 cm là gờ cắt vào lồng (36/40 khung). Cách sửa: gắn long_giat vào MAY-043_khop_than.",
+   "Lõi mắt có một ô vuông phát sáng dính mép trong, trông như vòng mắt bị mẻ (can-canh.png). Bỏ ô đó hoặc đưa hẳn lên mặt vòng.",
+   "Bàn chân đang chạm sàn vẫn trượt khoảng 21 cm (khung 8 đến 12), vì ghi là bước tại chỗ mà chân đi như trên băng chuyền. Khi vào phim phải cho cả thân tiến đúng nhịp, hoặc hạ góc hông để nhấc và đặt chân tại một điểm."
+  ],
+  "nhan_xet": "Chưa đạt, 74/100. Dáng máy giặt tốt, nhưng cả gương mặt là con mắt mà mắt lại cụt nửa mỗi khi liếc, sau kính là vách phẳng. Khoét lỗ vỏ là sửa được cả hai.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
