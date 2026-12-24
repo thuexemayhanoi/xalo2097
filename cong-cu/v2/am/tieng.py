@@ -27,7 +27,7 @@ def dung(k, j):
         def cat(v): m = np.abs(v if v.ndim == 1 else v.max(-1)); q = np.where(m > m.max() * 10 ** (-52 / 20))[0][-1] + 1; q = min(len(v), max(q, int(.5 * FS)), int(c.get('max', c['T'] + .3) * FS)); r = v[d0:q].copy(); q -= d0; f = min(int(.04 * FS), q // 4); r[-f:] *= (np.linspace(1, 0, f) ** 1.5).reshape((-1,) + (1,) * (v.ndim - 1)); r[:24] *= np.linspace(0, 1, 24).reshape((-1,) + (1,) * (v.ndim - 1)); return r
         m_ = np.abs(x).max(-1); d0 = max(0, int(np.argmax(m_ > m_.max() * 10 ** (-45 / 20))) - int(.06 * FS)); d0 = d0 if d0 > .15 * FS else 0   # bỏ khoảng im đầu bản thu
         x, z = cat(x), cat(z)
-    x = x * 10 ** (-4 / 20) / np.abs(x).max(); z = z * 10 ** (-12 / 20) / np.abs(z).max(); r_ = lambda v: np.sqrt((v ** 2).mean()); return x, z * min(1, r_(x) * 10 ** (-5 / 20) / r_(z))   # bản xa luôn nhỏ hơn bản gần ít nhất 5 dB
+    dc = c.get('dinh', -4); x = x * 10 ** (dc / 20) / np.abs(x).max(); z = z * 10 ** ((dc - 8) / 20) / np.abs(z).max(); r_ = lambda v: np.sqrt((v ** 2).mean()); return x, z * min(1, r_(x) * 10 ** (-5 / 20) / r_(z))   # bản xa luôn nhỏ hơn bản gần ít nhất 5 dB
 def mon(k):
     ma = f'SFX-{k:03d}'; d = glob.glob(f'{GOC}/tai-san/SFX/{ma}-*')
     if not d: d = [f'{GOC}/{CT.thu_muc(k)}']

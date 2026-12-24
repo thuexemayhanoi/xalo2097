@@ -1,41 +1,107 @@
 {
   "ma": "NHAC-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Giai điệu, nhịp, nhạc cụ tổng hợp và phối khí mới của Xá Lộ 2097.",
-  "giay_phep": "Bản nhạc nguyên bản của dự án, không dùng sample ngoài.",
-  "dinh_dang": "WAV PCM24 48 kHz stereo",
-  "nhip_bpm": 84,
-  "diem_cat_giay": [
-    15.0,
-    30.0,
-    45.0
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSpic",
+      "CelloEnsTrem",
+      "ContrabassSusVB",
+      "ContrabassTrem",
+      "FHornMute",
+      "FHornSus",
+      "GM-StylePerc",
+      "TubaSus",
+      "ViolaEnsSusVib",
+      "ViolaEnsTrem",
+      "ViolinEnsTrem"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      84
+    ]
   ],
-  "so_stem": 3,
-  "file": [
-    {
-      "tep": "NHAC-009-nhip.wav",
-      "peak_dbfs": -9.839,
-      "thoi_luong": 60,
-      "bytes": 17280044
-    },
-    {
-      "tep": "NHAC-009-nen.wav",
-      "peak_dbfs": -9.739,
-      "thoi_luong": 60,
-      "bytes": 17280044
-    },
-    {
-      "tep": "NHAC-009-chu_de.wav",
-      "peak_dbfs": -5.86,
-      "thoi_luong": 60,
-      "bytes": 17280044
-    },
+  "so_not": 302,
+  "diem_cat_giay": [
+    5.71,
+    11.43,
+    22.86,
+    34.29,
+    45.71,
+    57.14
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "nền ngân"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
     {
       "tep": "NHAC-009-mix.wav",
-      "peak_dbfs": -4.1,
-      "thoi_luong": 60,
-      "bytes": 17280044
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 59.76,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.9
+    },
+    {
+      "tep": "NHAC-009-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 59.76,
+      "dinh_dbfs": -5.45,
+      "rms_dbfs": -25.26
+    },
+    {
+      "tep": "NHAC-009-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 59.76,
+      "dinh_dbfs": -4.91,
+      "rms_dbfs": -20.66
+    },
+    {
+      "tep": "NHAC-009-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 59.76,
+      "dinh_dbfs": -13.82,
+      "rms_dbfs": -26.97
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 9,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Tự đo: 59,76 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −4,0, −14,8 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, nền ngân), cộng lại dư −101,3 dB so với bản tổng; 6 điểm cắt.",
+    "84 nhịp/phút, gõ thép tách nhịp ngay từ đầu (ảnh phổ thấy vạch đều); to dần −31,3 lên −16,2 dB. Dùng một câu của chủ đề Trâu Sắt.",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Nền mùa dài 60 giây, chưa có điểm lặp vòng.",
+    "status.json chưa ghi lớp điện tử tự tổng hợp bằng mã, chỉ ghi bộ mẫu VSCO."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "135",
+  "cap_nhat": "2026-12-24"
 }

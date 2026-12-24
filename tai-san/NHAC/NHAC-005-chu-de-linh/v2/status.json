@@ -1,0 +1,99 @@
+{
+  "ma": "NHAC-005",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "GM-StylePerc",
+      "Glockenspiel",
+      "Harp",
+      "SViolinVib",
+      "SViolinVib-Quiet",
+      "ViolaEnsSusVib-Quiet",
+      "ViolinEnsSusVib-Quiet"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      54
+    ]
+  ],
+  "so_not": 66,
+  "diem_cat_giay": [
+    8.89,
+    26.67,
+    44.44
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nền ngân",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-005-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 55.98,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.23
+    },
+    {
+      "tep": "NHAC-005-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 55.98,
+      "dinh_dbfs": -11.38,
+      "rms_dbfs": -25.58
+    },
+    {
+      "tep": "NHAC-005-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 55.98,
+      "dinh_dbfs": -9.79,
+      "rms_dbfs": -27.24
+    },
+    {
+      "tep": "NHAC-005-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 55.98,
+      "dinh_dbfs": -6.58,
+      "rms_dbfs": -21.47
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 5,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Tự đo: 55,98 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,8, −14,0 LUFS, không mẫu chạm trần; 3 lớp (nền ngân, hòa âm, giai điệu), cộng lại dư −100,7 dB so với bản tổng; 3 điểm cắt.",
+    "54 nhịp/phút, 66 nốt; violin độc tấu, đàn hạc; trọng tâm 1100 Hz, cao nhất trong các chủ đề; 57% năng lượng trên 600 Hz.",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "status.json chưa ghi lớp điện tử tự tổng hợp bằng mã, chỉ ghi bộ mẫu VSCO."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "135",
+  "cap_nhat": "2026-12-24"
+}

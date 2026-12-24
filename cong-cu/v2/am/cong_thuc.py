@@ -284,6 +284,7 @@ import rieng
 RIENG.update({int(t[1:]): getattr(rieng, t) for t in dir(rieng) if re.fullmatch(r'r\d{3}', t)})
 C = {}
 for k, (T, lap, n, kg, uot, mt) in T_.items(): C[k] = dict(T=T, lap=lap, n=n, kg=kg, uot=uot, mt=mt, f=RIENG.get(k) or tron(k), th=k in B_TH and (k in RIENG or TL.get(k, (R[k][3],))[0] > 0))
+C[200]['dinh'] = -36; C[205]['max'] = 5.9   # khoảng không gần như im lặng: để nhỏ thật, không đẩy lên sát trần
 def thu_muc(k):
     import openpyxl
     for r in openpyxl.load_workbook(os.path.join(DAY, '..', '..', '..', 'Kho-tai-san-55-phim.xlsx'), read_only=True)['Tài sản'].iter_rows(values_only=True):

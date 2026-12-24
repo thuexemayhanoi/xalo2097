@@ -1,0 +1,269 @@
+[
+ {
+  "ma": "NHAC-012",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 56,99 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −4,0, −14,8 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −100,8 dB so với bản tổng; 5 điểm cắt.",
+   "72 nhịp/phút; mức từng 10 giây −21,2 / −21,4 / −17,0 / −15,9 / −21,8 / −23,8 dB; lớp hòa âm phồng xẹp đều trên ảnh phổ.",
+   "4/203 nốt kèn cor bị kéo 5–7 nửa cung.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chưa có điểm lặp vòng."
+  ],
+  "nhan_xet": "Lên xuống như sóng, thấy rõ trên đường mức. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-013",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 63,73 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −15,2 LUFS, không mẫu chạm trần; 3 lớp (nền ngân, hòa âm, giai điệu), cộng lại dư −101,0 dB so với bản tổng; 4 điểm cắt.",
+   "52 nhịp/phút, 65 nốt, đàn ống và dây ngân dài; 43% năng lượng dưới 150 Hz; tương quan hai kênh 0,08.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "18 giây đầu chỉ có nền, giai điệu vào muộn.",
+   "Dải trầm rộng hai kênh, nên gộp về giữa.",
+   "status.json chưa ghi lớp điện tử tự tổng hợp bằng mã, chỉ ghi bộ mẫu VSCO."
+  ],
+  "nhan_xet": "Sâu và ngân dài theo phổ và nhịp. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện trên file V2: đàn ống và dây ngân dài đúng nền lên quỹ đạo; đỉnh −4,0 dBFS, không vỡ; mở được, có preview và status.json; nguồn CC0 và tự viết."
+  }
+ },
+ {
+  "ma": "NHAC-014",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 19,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 180,00 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −14,6 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −100,7 dB so với bản tổng; 5 điểm cắt.",
+   "Đúng 180,0 giây. Sáu đoạn 30 giây to dần −30,9 / −28,3 / −21,9 / −19,8 / −16,5 / −15,9 dB. Điểm cắt 30/60/90/120/150 lệch đầu phách tối đa 10 ms. Tự cộng lớp: phần dư −100,7 dB.",
+   "102/1882 nốt bị kéo từ 4 nửa cung (timpani, kèn cor).",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản tổng chia 2 tệp (150 + 30 giây) vì giới hạn dung lượng; chỗ nối liền mạch theo mẫu, phải ghép khi dùng.",
+   "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè."
+  ],
+  "nhan_xet": "Đúng cả ba yêu cầu: tăng dần, 3 phút, cắt được mỗi 30 giây. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-015",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 40,00 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,7, −13,4 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −103,0 dB so với bản tổng; 4 điểm cắt.",
+   "126 nhịp/phút, 1127 nốt; đầy từ giây 7,6; mức sau đó −16,6 đến −15,8 dB.",
+   "12/512 nốt bị kéo từ 4 nửa cung.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Phổ gần NHAC-017 (lệch 0,9 dB), khác giai điệu."
+  ],
+  "nhan_xet": "Nhanh và dày đều. Màu phối gần nhạc rượt đuổi nên tránh đặt hai bài cạnh nhau. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-016",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 21,96 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,4, −13,1 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −102,8 dB so với bản tổng; 3 điểm cắt.",
+   "116 nhịp/phút, bùng ở giây 2,07; hai đoạn chính −16,6 và −16,4 dB. Dùng chủ đề Trâu Sắt.",
+   "34/356 nốt bị kéo từ 4 nửa cung (timpani, kèn cor).",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Dài 21,96 giây so với yêu cầu 20: phải cắt đuôi khoảng 2 giây.",
+   "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè."
+  ],
+  "nhan_xet": "Bùng nổ sớm và giữ mức cao, đúng việc của cảnh biến hình. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-017",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 18,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 55,85 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,7, −13,6 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −102,7 dB so với bản tổng; 3 điểm cắt.",
+   "148 nhịp/phút, 2332 nốt. Ba tầng −22,1 / −17,9 / −16,0 dB, lớp hòa âm và giai điệu vào lần lượt ở giây 13 và 26.",
+   "19/1515 nốt bị kéo từ 4 nửa cung (kèn cor).",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Tầng 2 và 3 chỉ chênh 1,9 dB; đoạn cuối lùi còn −17,2 dB."
+  ],
+  "nhan_xet": "Nhịp cao, đủ ba tầng cường độ đo được. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-018",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 50,36 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −13,5 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −101,8 dB so với bản tổng; 4 điểm cắt.",
+   "144 nhịp/phút, 1975 nốt. Phần trên 3 kHz chỉ 1,6%, trọng tâm 570 Hz, gần như NHAC-017 (1,4%, 558 Hz).",
+   "21/1259 nốt bị kéo từ 4 nửa cung (kèn cor).",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chất lạnh chưa rõ trong số đo: màu tiếng gần giống bài rượt đuổi thường. Nên tăng glockenspiel và tiếng kéo dây kim loại 4–6 dB, giảm kèn đồng.",
+   "Đuôi dưới −45 dB dài 6,1 giây; phần nhạc thật chỉ khoảng 42 giây. Nên cắt đuôi."
+  ],
+  "nhan_xet": "Nhịp đạt. Yếu ở chất lạnh và cái đuôi trống. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-019",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 55,81 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −17,8 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, nền ngân), cộng lại dư −98,6 dB so với bản tổng; 4 điểm cắt.",
+   "60 nhịp/phút, 71 nốt trong 56 giây; cặp Rê và Mi giáng ngân chồng nhau hơn 16 giây, cố ý tạo căng; −17,8 LUFS, nhỏ nhất các bài dài.",
+   "16/49 nốt là timpani bị kéo 4 nửa cung.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Chỉ dâng mạnh ở 12 giây cuối.",
+   "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè.",
+   "status.json chưa ghi lớp điện tử tự tổng hợp bằng mã, chỉ ghi bộ mẫu VSCO."
+  ],
+  "nhan_xet": "Căng và ít nốt, đúng yêu cầu. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-020",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 17,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 44,00 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −4,0, −14,8 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −102,9 dB so với bản tổng; 4 điểm cắt.",
+   "92 nhịp/phút, giai điệu chỉ có tiếng 39% thời gian nên gián đoạn đúng ý. Nhưng 76% năng lượng nằm ở 60–150 Hz; lớp nhịp to hơn giai điệu 7,1 dB.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Contrabass gảy lấn hết, chưa nhẹ; loa điện thoại mất 6,4 dB. Nên hạ contrabass 6–8 dB hoặc rút ngắn độ ngân, đưa giai điệu lên."
+  ],
+  "nhan_xet": "Có gián đoạn nhưng tiếng trầm quá nặng cho cảnh lén lút. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "NHAC-024",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Tự đo: 56,18 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −14,1 LUFS, không mẫu chạm trần; 3 lớp (nền ngân, hòa âm, giai điệu), cộng lại dư −101,5 dB so với bản tổng; 3 điểm cắt.",
+   "68 nhịp/phút; mức −25,5 / −18,9 / −15,8 / −18,9 dB; 80% năng lượng dưới 600 Hz.",
+   "11/215 nốt kèn cor bị kéo 4–7 nửa cung.",
+   "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+   "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [],
+  "nhan_xet": "Ấm lên từng bước, thấy rõ ở mức và ở lớp nền vào giây 14. Chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "ma": "NHAC-005",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Đủ 4 điều kiện trên file V2: violin cao, thưa đúng chủ đề Linh; đỉnh −4,0 dBFS, không vỡ; mở được, có preview và status.json; nguồn CC0 và tự viết.",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

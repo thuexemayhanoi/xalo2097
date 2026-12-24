@@ -1,0 +1,82 @@
+{
+  "ma": "MAY-053",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 149362,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    7.2,
+    18.133,
+    8.55
+  ],
+  "kich_thuoc_v2_m": [
+    7.358,
+    18.189,
+    8.727
+  ],
+  "object_v1_giu_ten": 24,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 23,
+  "khop": [
+    "MAY-053_khop_voi",
+    "MAY-053_khop_tai_2",
+    "MAY-053_khop_tai_1",
+    "MAY-053_khop_luoi",
+    "MAY-053_khop_vo_nang_luoi",
+    "MAY-053_khop_ty_nang_luoi",
+    "MAY-053_khop_nga_2",
+    "MAY-053_khop_nga_1",
+    "MAY-053_khop_nap_1",
+    "MAY-053_khop_nap_2",
+    "MAY-053_khop_duoi",
+    "MAY-053_khop_xich_1",
+    "MAY-053_khop_xich_2",
+    "MAY-053_khop_xich_3",
+    "MAY-053_khop_xich_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-053.blend"
+  ],
+  "vat_lieu": [
+    "MAY-053_VL-001",
+    "MAY-053_VL-010",
+    "MAY-053_VL-017",
+    "MAY-053_VL-019",
+    "MAY-053_VL-021",
+    "MAY-053_VL-034.001",
+    "MAY-053_dat_trong",
+    "MAY-053_dong_nga",
+    "MAY-053_gam_xe",
+    "MAY-053_la_0",
+    "MAY-053_la_1",
+    "MAY-053_la_2",
+    "MAY-053_nen_so",
+    "MAY-053_ong_xa_chay",
+    "MAY-053_so_son_tay",
+    "MAY-053_son_luoi_cam",
+    "MAY-053_son_trang_tuong",
+    "MAY-053_son_xam_lanh"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 53,
+  "giay_render": {
+    "preview.png": 32.82,
+    "goc-02.png": 28.49,
+    "goc-03.png": 43.27,
+    "goc-04.png": 36.35,
+    "can-canh.png": 64.36,
+    "turn.mp4": 361.6
+  },
+  "ram_dinh_mib": 1042.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-053",
+  "ghi_chu": "Máy ủi tuyết 200 tấn, dài 18 m. Khớp: vòi, hai tai, lưỡi ủi có xi lanh, hai ngà, bốn cụm xích, nắp ống xả, đuôi cáp. Nhà kính lưng có cây và đèn."
+}

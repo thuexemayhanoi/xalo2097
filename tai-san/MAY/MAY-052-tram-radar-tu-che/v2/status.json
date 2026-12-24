@@ -1,0 +1,67 @@
+{
+  "ma": "MAY-052",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 81041,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.5,
+    2.3,
+    3.82
+  ],
+  "kich_thuoc_v2_m": [
+    2.552,
+    2.38,
+    3.883
+  ],
+  "object_v1_giu_ten": 30,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 11,
+  "khop": [
+    "MAY-052_khop_phuong_vi",
+    "MAY-052_khop_goc_ngang",
+    "MAY-052_khop_vo_lang_quay",
+    "MAY-052_khop_chong_gio",
+    "MAY-052_khop_tia_quet"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-052.blend"
+  ],
+  "vat_lieu": [
+    "MAY-052_VL-001",
+    "MAY-052_VL-007.001",
+    "MAY-052_VL-017",
+    "MAY-052_VL-019",
+    "MAY-052_VL-034.001",
+    "MAY-052_da_cu",
+    "MAY-052_gam_xe",
+    "MAY-052_nen_so",
+    "MAY-052_sat_gi",
+    "MAY-052_so_son_tay",
+    "MAY-052_son_dam",
+    "MAY-052_son_vo",
+    "MAY-052_vai_day"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 52,
+  "giay_render": {
+    "preview.png": 25.96,
+    "goc-02.png": 18.44,
+    "goc-03.png": 15.46,
+    "goc-04.png": 12.52,
+    "can-canh.png": 58.83,
+    "turn.mp4": 265.2
+  },
+  "ram_dinh_mib": 992.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-052",
+  "ghi_chu": "Trạm radar tự chế trên xe trượt. Khớp: phương vị xoay theo vô lăng, góc ngẩng chảo, chong chóng đo gió, tia quét màn hình. Pháo sáng chỉ là đạo cụ báo hiệu."
+}

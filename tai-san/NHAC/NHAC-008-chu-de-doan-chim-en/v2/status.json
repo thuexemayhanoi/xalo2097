@@ -1,0 +1,108 @@
+{
+  "ma": "NHAC-008",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSusVib",
+      "ContrabassSpic",
+      "ContrabassSusVB",
+      "FHornSus",
+      "GM-StylePerc",
+      "Timpani",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TrumpetSus",
+      "TubaSus",
+      "ViolaEnsSpic",
+      "ViolaEnsSusVib",
+      "ViolinEnsSusVib"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      104
+    ]
+  ],
+  "so_not": 674,
+  "diem_cat_giay": [
+    4.62,
+    11.54,
+    18.46,
+    32.31,
+    36.92
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-008-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 46.98,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.13
+    },
+    {
+      "tep": "NHAC-008-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 46.98,
+      "dinh_dbfs": -5.06,
+      "rms_dbfs": -24.77
+    },
+    {
+      "tep": "NHAC-008-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 46.98,
+      "dinh_dbfs": -5.42,
+      "rms_dbfs": -22.26
+    },
+    {
+      "tep": "NHAC-008-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 46.98,
+      "dinh_dbfs": -7.38,
+      "rms_dbfs": -22.72
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 46,98 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −13,6 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −102,3 dB so với bản tổng; 5 điểm cắt.",
+    "104 nhịp/phút, 674 nốt, kèn đồng và trống nhỏ; to dần −31,1 lên −15,9 dB.",
+    "9/338 nốt kèn cor và timpani bị kéo từ 4 nửa cung.",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Đuôi dưới −45 dB dài 4,0 giây, nên cắt bớt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "135",
+  "cap_nhat": "2026-12-24"
+}
