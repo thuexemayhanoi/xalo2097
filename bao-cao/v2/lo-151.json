@@ -1,0 +1,162 @@
+[
+ {
+  "ma": "SFX-013",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng 20 s, 2 biến thể, nối êm (bước nhảy ở mối nối bằng 0,01 và 0,08 bước lớn thường gặp trong bản). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy trung bình ba đoạn 0–10, 5–15, 10–20 s: bản 01 hạng 16 (từng đoạn 14/19/17), bản 02 hạng 29 (21/30/37). Lần 3 là 38/76.",
+   "Mô tả đứng đầu nay cùng họ xe điện: bản 01 là mô-tơ điện, bản 02 là đoàn xe tải điện tăng tốc.",
+   "Tiếng rít đã lên xuống theo vòng. Hai bản khác nguồn, khác nhau 15 dB (lần 3: 1,2 dB).",
+   "133751 và 258002: trang gốc đều CC0. 133751 do tác giả tự tổng hợp. Không thấy tiếng nói trong 258002. Chạy lại script bản 01 ra đúng tệp giao."
+  ],
+  "loi_con_lai": [
+   "Độ to lên xuống 11,6 dB (bản 01) và 10,3 dB (bản 02) mỗi 20 s, chưa thật êm; lặp nhiều vòng sẽ nhận ra. Sửa: giảm hệ số .32 xuống khoảng .15 (chưa thử).",
+   "Bản 01 có một nốt đứng yên ở 401–421 Hz, cao hơn nền 22–24 dB."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng: đã ra chất xe điện, hết giống quạt máy. Nên dùng bản 01 cho cảnh lướt đều, bản 02 cho cảnh xe tăng tốc. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ },
+ {
+  "ma": "SFX-038",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,01/2,78/3,10 s, 3 biến thể khác nhau 2,2–2,4 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 26/26/17 (0,42/0,41/0,47); lần 3 là 31/33/22. Mô tả đứng đầu là robot đứng dậy bằng thủy lực.",
+   "Thân pít-tông −28,5 đến −30 dBFS, cú chặn −16: còn chênh 12,5–13,5 dB (lần 3: 17 dB).",
+   "Khoảng hụt −55 dB trước cú chặn ở bản 01 đã hết. Cao độ dâng liền 1,5–1,9 s rồi chặn và xì."
+  ],
+  "loi_con_lai": [
+   "Cú chặn vẫn trội; khi dựng nên nâng thân thêm vài dB.",
+   "Ba bản cùng hai nguồn 340648, 340632."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng: đã cân mức khá hơn, đủ thì duỗi rồi chặn. Tai máy vẫn nghe ra robot nhiều hơn pít-tông. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ },
+ {
+  "ma": "SFX-067",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,05/2,59/2,76 s, 3 biến thể khác nhau 1,4–2,8 dB, sóng không trùng nhau (0,04). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 3/6/4 (0,32/0,30/0,34); lần 3 là 30/35/40.",
+   "Bốn, ba, bốn nhát, cách đều 0,70/0,82/0,62 s; hết chồng hai nhịp ở bản 02.",
+   "126043 và 388565: trang gốc đều CC0; 388565 xem ngày 24/12/2026, không thấy tiếng nói. Chạy lại script bản 01 ra đúng tệp giao."
+  ],
+  "loi_con_lai": [
+   "Tiếng xả hơi nhỏ, chỉ nổi ở nhát lẻ (−30 dB), chưa có tiếng dầu.",
+   "status.json hoặc bảng giấy phép nên ghi thêm trang gốc của 388565."
+  ],
+  "nhan_xet": "Đạt: đổi nguồn đúng, nhịp bơm rõ và đều. Điểm khớp tuyệt đối còn thấp, khoảng 0,3. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ },
+ {
+  "ma": "SFX-086",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,92/3,61/3,23 s, đều dưới 4 s, 3 biến thể khác nhau 2,1–2,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 6/4/1 (0,37/0,39/0,39); lần 3 là 8/38/25.",
+   "Phần trên 4 kHz còn 14–16% (lần 3: 47–70%), hết sắc và gần.",
+   "135446 trang gốc CC0 (tôi xem ngày 24/12/2026), 405634 trang gốc CC0."
+  ],
+  "loi_con_lai": [
+   "Cả ba bản mở bằng cùng một cụm nứt của 135446, chỉ đổi tốc độ 1,0/0,9/1,1; đừng dùng liền nhau.",
+   "Mức nhỏ, −26 đến −28 LUFS, cần nâng khi dựng.",
+   "Chưa có tiếng nứt trầm ngân dài của mặt hồ lớn."
+  ],
+  "nhan_xet": "Đạt: cả ba bản đã ra băng nứt, đã có cảm giác xa hơn. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ },
+ {
+  "ma": "SFX-112",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 16,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,20/2,89/3,14 s, 3 biến thể, ba bản cùng mức (−20,7 đến −21,1 dBFS). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 9/14/13 (0,35/0,31/0,32); lần 3 là 21/14/12.",
+   "Mỗi bản có 3–4 bước rõ, cách nhau 0,8–1,0 s, bước đi liền từ đầu tới cuối; hết đoạn trống ở bản 01.",
+   "Bản 02 kết trong nền, hết cắt giữa bước. Máy dò giọng không thấy tiếng nói ở cả ba bản.",
+   "244591 trang gốc CC0."
+  ],
+  "loi_con_lai": [
+   "Còn tiếng gió ù dưới 250 Hz nhô 15–25 dB ở bản 01 (0,4–0,9 s), bản 02 (1,7–2,1 s), bản 03 (0–0,2 s), nên tai máy còn thấy bước chân khổng lồ. Sửa: lọc dốc hơn dưới 250 Hz.",
+   "Còn dải côn trùng quanh 7–7,6 kHz.",
+   "Bước cuối bản 01, 03 tắt hơi nhanh, khoảng 0,1–0,15 s."
+  ],
+  "nhan_xet": "Đạt: đã là tiếng bước đi thật, đều và liền mạch. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ },
+ {
+  "ma": "SFX-130",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 13,
+   "do_day": 13,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 1,25/0,85/1,07 s (lần 3: 2,4–2,8 s), vẫn trong mức 0,5–4 s, 3 biến thể khác nhau 3,2–3,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+   "Tai máy hạng 1/3/1 (0,56/0,42/0,58); lần 3 là 1/1/1. Bản 02 bị nghe thành cột đèn đổ, bu lông rơi.",
+   "159197 đã bỏ khỏi công thức và status.json. Còn 209996, 376463, trang gốc đều CC0. Chạy lại script bản 01 ra đúng tệp giao."
+  ],
+  "loi_con_lai": [
+   "Ngắn, ít mảnh rơi lẻ; bản 02 chỉ một cú vỡ 0,3 s rồi tắt. Sửa: thêm một hai đoạn rơi của 376463 ở giây 0,8–1,8 cho cả ba bản (chưa thử).",
+   "Bản 03 to hơn hai bản kia 5–6 LU.",
+   "Ảnh phổ của 209996 có vài khe trống ngang trong 0,35 s đầu."
+  ],
+  "nhan_xet": "Đạt: hồ sơ giấy phép đã sạch, bản 01 và 03 rõ tiếng kính. Phần tiếng mỏng hơn lần 3 nên điểm giảm. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 4
+ }
+]

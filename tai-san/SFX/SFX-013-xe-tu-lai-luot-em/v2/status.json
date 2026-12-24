@@ -1,0 +1,108 @@
+{
+  "ma": "SFX-013",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 133751",
+      "ten": "electric car",
+      "nguoi_thu": "wishniak",
+      "giay_phep": "CC0 1.0",
+      "sha256": "12653640b25af82155efe6562af48f1c1d4d49a98fe39aec7cee7aa194344bc9"
+    },
+    {
+      "ma": "freesound 258002",
+      "ten": "Car drives by",
+      "nguoi_thu": "DallasBass",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b895fac83d15879d94226062ec38b3622147fd02c2fba8e0ed5816a58e079cf5"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "an electric car driving quietly, soft tire noise and electric whine",
+  "tep": [
+    {
+      "tep": "SFX-013-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.38,
+      "san_dbfs": -24.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00026,
+        0.03337
+      ]
+    },
+    {
+      "tep": "SFX-013-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.13,
+      "san_dbfs": -32.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00532,
+        0.01191
+      ]
+    },
+    {
+      "tep": "SFX-013-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.78,
+      "san_dbfs": -25.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00685,
+        0.08334
+      ]
+    },
+    {
+      "tep": "SFX-013-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.95,
+      "san_dbfs": -33.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00228,
+        0.02201
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 1301,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Vòng 20 s, 2 biến thể, nối êm (bước nhảy ở mối nối bằng 0,01 và 0,08 bước lớn thường gặp trong bản). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+    "Tai máy trung bình ba đoạn 0–10, 5–15, 10–20 s: bản 01 hạng 16 (từng đoạn 14/19/17), bản 02 hạng 29 (21/30/37). Lần 3 là 38/76.",
+    "Mô tả đứng đầu nay cùng họ xe điện: bản 01 là mô-tơ điện, bản 02 là đoàn xe tải điện tăng tốc.",
+    "Tiếng rít đã lên xuống theo vòng. Hai bản khác nguồn, khác nhau 15 dB (lần 3: 1,2 dB).",
+    "133751 và 258002: trang gốc đều CC0. 133751 do tác giả tự tổng hợp. Không thấy tiếng nói trong 258002. Chạy lại script bản 01 ra đúng tệp giao."
+  ],
+  "loi_con_lai": [
+    "Độ to lên xuống 11,6 dB (bản 01) và 10,3 dB (bản 02) mỗi 20 s, chưa thật êm; lặp nhiều vòng sẽ nhận ra. Sửa: giảm hệ số .32 xuống khoảng .15 (chưa thử).",
+    "Bản 01 có một nốt đứng yên ở 401–421 Hz, cao hơn nền 22–24 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "151",
+  "cap_nhat": "2026-12-24"
+}

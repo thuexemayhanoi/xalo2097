@@ -1,0 +1,67 @@
+{
+  "ma": "CANH-015",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 248173,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 787766,
+  "kich_thuoc_v2_m": [
+    3000.0,
+    2999.72,
+    292.79
+  ],
+  "object_v1_giu_ten": 100,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 44,
+  "dao_cu_kho": {
+    "DAOCU-004": 1,
+    "DAOCU-012": 1,
+    "DAOCU-027": 2,
+    "DAOCU-020": 2,
+    "DAOCU-086": 1,
+    "DAOCU-088": 2,
+    "DAOCU-026": 1,
+    "DAOCU-018": 1,
+    "DAOCU-040": 1,
+    "DAOCU-010": 1,
+    "DAOCU-014": 1,
+    "DAOCU-062": 1,
+    "MAY-021": 1,
+    "MAY-055": 1,
+    "MAY-035": 2
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.15,
+    1.0,
+    1.1
+  ],
+  "duong_may": "CANH-015_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-015.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 15,
+  "giay_render": {
+    "preview.png": 116.4,
+    "goc-02.png": 74.2,
+    "goc-03.png": 102.7,
+    "sang-1-ngay.png": 41.8,
+    "sang-2-hoang-hon.png": 57.2,
+    "sang-3-dem.png": 59.3
+  },
+  "ram_dinh_mib": 1616.0,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-015",
+  "ghi_chu": "Thân tàu dựng lại theo đường vỏ thật dài 32,6 m, lùi đuôi 3,5 m so với V1 để không cắm vào nhà sau. Mái đầu hồi cao thêm 3 m so với giàn V1. Ba xe hộp làm mốc tỉ lệ của V1 giữ trong file, không render"
+}

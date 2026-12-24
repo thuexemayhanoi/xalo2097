@@ -1,0 +1,116 @@
+{
+  "ma": "SFX-086",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 135446",
+      "ten": "ice1.wav",
+      "nguoi_thu": "jwb4",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4a59cf0c0e584d4a178f97cad43e65f21f7d467140df80f4d81e1b680fe879cf"
+    },
+    {
+      "ma": "freesound 405634",
+      "ten": "footsteps - ice 01.wav",
+      "nguoi_thu": "Anthousai",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f8d88ae53d6f92513d05a42a1152ade3630d4ae3ea144d7b68016a20623956e1"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "ice cracking on a frozen lake in the distance",
+  "tep": [
+    {
+      "tep": "SFX-086-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.922,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -33.17,
+      "san_dbfs": -71.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-086-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -41.11,
+      "san_dbfs": -72.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-086-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.611,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.36,
+      "san_dbfs": -72.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-086-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.893,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -40.15,
+      "san_dbfs": -70.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-086-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.227,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.76,
+      "san_dbfs": -66.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-086-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -40.97,
+      "san_dbfs": -75.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 8601,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,92/3,61/3,23 s, đều dưới 4 s, 3 biến thể khác nhau 2,1–2,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 6/4/1 (0,37/0,39/0,39); lần 3 là 8/38/25.",
+    "Phần trên 4 kHz còn 14–16% (lần 3: 47–70%), hết sắc và gần.",
+    "135446 trang gốc CC0 (tôi xem ngày 24/12/2026), 405634 trang gốc CC0."
+  ],
+  "loi_con_lai": [
+    "Cả ba bản mở bằng cùng một cụm nứt của 135446, chỉ đổi tốc độ 1,0/0,9/1,1; đừng dùng liền nhau.",
+    "Mức nhỏ, −26 đến −28 LUFS, cần nâng khi dựng.",
+    "Chưa có tiếng nứt trầm ngân dài của mặt hồ lớn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "151",
+  "cap_nhat": "2026-12-24"
+}

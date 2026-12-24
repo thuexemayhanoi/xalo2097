@@ -1,66 +1,115 @@
 {
   "ma": "SFX-067",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 126043",
+      "ten": "Hand Brake",
+      "nguoi_thu": "mhtaylor67",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2b1fe9cc8e11f0207b3f66159265885fcc1b2382b9d482bc627691c182e44e41"
+    },
+    {
+      "ma": "freesound 388565",
+      "ten": "Train Air Brake 02.wav",
+      "nguoi_thu": "totalcult",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6e38330a6ffc615ec5c7eb757c7bf33d13686d30e5e5d42ea450fd13b92ccf0f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "pumping a hydraulic floor jack",
   "tep": [
     {
       "tep": "SFX-067-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.177,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.045,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.81,
+      "san_dbfs": -57.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-067-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -29.882,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.66,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-067-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.428,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.586,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.16,
+      "san_dbfs": -58.3,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-067-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -28.55,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.078,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.36,
+      "san_dbfs": -66.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-067-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -22.149,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.756,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.12,
+      "san_dbfs": -57.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-067-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.876,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.281,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.45,
+      "san_dbfs": -67.2,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6701,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,05/2,59/2,76 s, 3 biến thể khác nhau 1,4–2,8 dB, sóng không trùng nhau (0,04). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 3/6/4 (0,32/0,30/0,34); lần 3 là 30/35/40.",
+    "Bốn, ba, bốn nhát, cách đều 0,70/0,82/0,62 s; hết chồng hai nhịp ở bản 02.",
+    "126043 và 388565: trang gốc đều CC0; 388565 xem ngày 24/12/2026, không thấy tiếng nói. Chạy lại script bản 01 ra đúng tệp giao."
+  ],
+  "loi_con_lai": [
+    "Tiếng xả hơi nhỏ, chỉ nổi ở nhát lẻ (−30 dB), chưa có tiếng dầu.",
+    "status.json hoặc bảng giấy phép nên ghi thêm trang gốc của 388565."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "151",
+  "cap_nhat": "2026-12-24"
 }

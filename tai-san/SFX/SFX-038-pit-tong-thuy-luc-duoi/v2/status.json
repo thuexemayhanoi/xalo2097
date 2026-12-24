@@ -1,0 +1,115 @@
+{
+  "ma": "SFX-038",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 340648",
+      "ten": "Laser_Machine_Move_Towards_and_Shift.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "50dd7f1deeeea93fce4bfd6c8debab6af12d3ce04e9ca7015ec89cf58c44893c"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a hydraulic piston extending",
+  "tep": [
+    {
+      "tep": "SFX-038-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.01,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.28,
+      "san_dbfs": -55.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-038-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.4,
+      "san_dbfs": -52.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-038-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.777,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.74,
+      "san_dbfs": -52.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-038-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.62,
+      "san_dbfs": -58.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-038-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.62,
+      "san_dbfs": -47.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-038-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.91,
+      "san_dbfs": -48.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 3801,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,01/2,78/3,10 s, 3 biến thể khác nhau 2,2–2,4 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json.",
+    "Tai máy hạng 26/26/17 (0,42/0,41/0,47); lần 3 là 31/33/22. Mô tả đứng đầu là robot đứng dậy bằng thủy lực.",
+    "Thân pít-tông −28,5 đến −30 dBFS, cú chặn −16: còn chênh 12,5–13,5 dB (lần 3: 17 dB).",
+    "Khoảng hụt −55 dB trước cú chặn ở bản 01 đã hết. Cao độ dâng liền 1,5–1,9 s rồi chặn và xì."
+  ],
+  "loi_con_lai": [
+    "Cú chặn vẫn trội; khi dựng nên nâng thân thêm vài dB.",
+    "Ba bản cùng hai nguồn 340648, 340632."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "151",
+  "cap_nhat": "2026-12-24"
+}

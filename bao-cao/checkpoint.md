@@ -541,7 +541,8 @@
 ### Ghi chú âm thanh, 24/12/2026
 - Chủ dự án duyệt chấm bằng máy cho giọng, tiếng động, nhạc; mọi hồ sơ ghi "chưa có người nghe".
 - Bản thu ghi CC0 trong FSD50K vẫn phải đối chiếu trang gốc và mô tả của tác giả. Không dùng các bản sau (nay cấm thương mại, đổi giấy phép, hoặc ghép từ nguồn không rõ quyền): 45659, 107640, 114049, 131385, 132929, 144321, 146205, 146206, 146209, 146234, 146249, 155790, 177556, 186925, 186945, 228610, 245581, 341199 (có giọng loa), 341264, 366086, 366090.
-- Đang thay tệp, chưa dùng cho phim bản WAV đang có trên GitHub: SFX-007, 037, 039, 075, 127, 128, 130, 132 (chờ chấm lần 3). SFX-034, 044, 047, 055, 106, 107, 108, 138, 202, 209 đã thay xong ở lô 143–145.
+- Mọi món đã thay xong nguồn và chấm lại (lô 143–151); tệp trên GitHub là bản mới. Bản thu 159197 cũng bị loại (ghép nhiều tiếng, không ghi nguồn).
+- Khi ghép phim: SFX-042 bản 02 hạ âm lượng (đỉnh thật +1,0 dB); SFX-081 quá trầm cho loa điện thoại; SFX-086 đừng dùng ba bản liền nhau; nên nghe thử trước SFX-013 và SFX-038 vì sát ngưỡng.
 - Công thức các món sửa: `cong-cu/v2/am/rieng.py`. Đo hàng loạt: `cong-cu/v2/do_am.py`.
 - V2 lô 140 (2026-12-24): Đạt MAY-054, MAY-057, MAY-058, MAY-062, MAY-065; Lỗi không; Chờ QA không. Đạt ≥70: 576 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 122 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 141 (2026-12-24): Đạt SFX-004, SFX-015, SFX-020, SFX-024, SFX-026, SFX-027, SFX-030, SFX-035, SFX-057, SFX-060; Lỗi không; Chờ QA không. Đạt ≥70: 586 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 112 · Tổng: 698. Kế tiếp: ?.
@@ -554,3 +555,4 @@
 - V2 lô 148 (2026-12-24): Đạt SFX-128, SFX-132; Lỗi không; Chờ QA không. Đạt ≥70: 611 · Lỗi: 0 · Chờ QA: 1 · Còn lại: 86 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 149 (2026-12-24): Đạt NHAC-022, NHAC-027; Lỗi không; Chờ QA không. Đạt ≥70: 613 · Lỗi: 0 · Chờ QA: 1 · Còn lại: 84 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 150 (2026-12-24): Đạt CANH-002, CANH-003, CANH-005, CANH-006, CANH-010, CANH-012, CANH-013, CANH-014; Lỗi không; Chờ QA không. Đạt ≥70: 621 · Lỗi: 0 · Chờ QA: 1 · Còn lại: 76 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 151 (2026-12-24): Đạt SFX-013, SFX-038, SFX-067, SFX-086, SFX-112, SFX-130; Lỗi không; Chờ QA không. Đạt ≥70: 627 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 71 · Tổng: 698. Kế tiếp: ?.
