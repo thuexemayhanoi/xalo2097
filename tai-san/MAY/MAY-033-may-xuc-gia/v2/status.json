@@ -1,8 +1,8 @@
 {
   "ma": "MAY-033",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 68899,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,5 +70,35 @@
   },
   "ram_dinh_mib": 1004.2,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-033",
-  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo."
+  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo.",
+  "loi_con_lai": [
+    "Xi lanh gầu (xi_lanh_gau, ty_gau) nằm kín trong lòng tay gầu và dài không đổi 1,858 m, trong khi gầu quay 34 độ. Nhìn ngoài không thấy bộ phận nào đẩy gầu (goc-04, clip khoảng khung 30 đến 60). Sửa: đưa xi lanh ra mặt trước tay gầu, nối thanh giằng xuống gầu. Hồ sơ ghi xi lanh co duỗi theo là chưa đúng với xi lanh này.",
+    "Lỗ gỉ vẫn là mảng đen phẳng hình sao, nhìn gần như miếng dán: preview (425,160), can-canh (258,515). Tránh quay sát.",
+    "Bánh xích chưa có khớp lăn, khop_can_may chưa có giới hạn góc. Chỉ dùng khi máy đứng tại chỗ.",
+    "Nhẹ: tấm hông bàn quay hở 15 đến 17 mm, thanh trước dưới mái cabin hở 14 mm; ở trung cảnh không thấy.",
+    "Hồ sơ chưa ghi các điểm trên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã xem V1, preview, goc-02, goc-03, goc-04, can-canh; tách 15 khung từ clip 90 khung (3,75 giây, 480x270).",
+    "Mở .blend: 68.899 tam giác, 2,54 x 7,00 x 3,85 m, hệ mét, đáy z 0,009; đủ tên và vị trí object V1; không vật liệu trống, không ảnh thiếu.",
+    "Lỗi chặn của lô 46 đã hết: có hai má đỡ chan_can từ sàn (z 1,09) lên quá chốt chân cần (z 1,84). Mâm răng cao tới z 0,87, bàn quay bắt đầu ở 0,83, không còn khe hở.",
+    "Núm cần gạt và lưng ghế: chạy kiem_roi.py ở khung 1, 5, 9 không còn báo rời.",
+    "Đo 30 khung: mâm quay 0 đến 26 độ, cần -5,3 đến 0,8, tay gầu 0 đến 30, gầu 0 đến 34. Gầu thấp nhất 0,064 m, không lún sàn. Tay gầu và gầu không chạm thân hay cabin.",
+    "Xi lanh nâng và xi lanh tay thẳng trục ở mọi khung (lệch 0 độ), co duỗi 1,96 đến 2,05 m và 1,46 đến 1,76 m.",
+    "Phiếu 5 câu: 160 px nhận ra ngay; đen trắng tách nền rõ; màu cam gỉ đúng; chất liệu đúng; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "73",
+  "cap_nhat": "2026-12-24"
 }

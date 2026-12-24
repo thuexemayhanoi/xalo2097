@@ -1,8 +1,8 @@
 {
   "ma": "MAY-034",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 79445,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -59,5 +59,35 @@
   },
   "ram_dinh_mib": 985.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-034",
-  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái."
+  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái.",
+  "loi_con_lai": [
+    "Rêu nhìn xa vẫn hơi phẳng, dễ đọc thành sơn rằn ri xanh nâu (clip khoảng khung 60 đến 70, nhìn thẳng mặt trước). Nên thêm độ dày và sắc vàng xanh ở viền.",
+    "Các mảnh bong hình bầu dục trên trống có viền đen, nhìn gần như vảy dán lên (can-canh quanh (590,320), (460,375)).",
+    "Rêu trên sàn sau vẫn là đốm tròn trên nền sáng, hơi giống lá súng (goc-03 (430,225), (505,198)).",
+    "Rêu trống sau cắt qua thân xe khi lăn ở khung 5, 7, 11, 13, 17, 19; khó thấy ở trung cảnh.",
+    "Nhẹ: vài cọng cỏ trên xe hở 5 đến 13 mm. Hồ sơ chưa ghi các điểm trên."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã xem V1, preview, goc-02, goc-03, goc-04, can-canh; tách 15 khung từ clip 72 khung (3 giây, 480x270).",
+    "Mở .blend: 79.445 tam giác, 2,42 x 3,92 x 2,40 m, hệ mét; đủ tên và vị trí object V1; không vật liệu trống, không ảnh thiếu.",
+    "Lỗi chính của lô 46 đã hết: đo 12 khung, nắp máy cách trống trước 31,7 đến 37,0 mm, rêu không còn chui qua đế nắp máy.",
+    "Rêu đã đổi: thành dải theo chiều ngang và mép trống, viền tan vào gỉ, có sợi và ba sắc màu. Thấy rõ trên cả hai trống ở mọi góc.",
+    "Hai trống lăn đúng trục, khung trước lái trong giới hạn 9 độ mỗi bên. Trống và rêu chạm sàn, lệch từ -4,7 đến 4,6 mm.",
+    "Bóng đèn trước không còn báo rời.",
+    "Phiếu 5 câu: 160 px nhận ra xe lu và thấy mảng xanh; đen trắng tách nền tốt nhưng rêu chìm vào màu gỉ; màu và chất liệu đúng; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "73",
+  "cap_nhat": "2026-12-24"
 }

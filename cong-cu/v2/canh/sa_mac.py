@@ -88,3 +88,25 @@ def cay_xanh(L, goc, cao, seed, kt=0, kl=1, tan=1.0, sau=5):
     for p, l in la:
         for _ in range(9): c = p + Vector((q.gauss(0, .30), q.gauss(0, .30), q.gauss(.02, .20))); t = Vector((q.gauss(0, 1), q.gauss(0, 1), q.gauss(-.2, .5))).normalized() * q.uniform(.13, .24); n = Vector((q.gauss(0, 1), q.gauss(0, 1), q.gauss(0, 1))).cross(t).normalized() * t.length * .34; L.raw([c, c + t * .5 + n, c + t, c + t * .5 - n], [(0, 1, 2, 3)], kl)
     return L
+
+def don_cat(x, y, cao=9., l1=62., seed=0., goc=28.):
+    """Đồi cát có sống nhọn: sườn đón gió thoải, sườn khuất gió dốc, chồng gợn đồi nhỏ."""
+    c, s = math.cos(R(goc)), math.sin(R(goc)); u, v = x * c + y * s, -x * s + y * c; P = lambda q, a: (min(1, q / a)) ** 1.35 if q < a else 1 - ((q - a) / (1 - a)) ** .92
+    w = 24 * _N.noise(Vector((u * .011 + seed, v * .013, 1))) + 9 * _N.noise(Vector((u * .035, v * .035 + seed, 2))); a = P(((u + w) / l1) % 1, .70); A = .30 + .95 * max(0, .5 + .9 * _N.noise(Vector((x * .010 + seed, y * .010, 5)))); w2 = 7 * _N.noise(Vector((x * .035, y * .035, seed + 8))); b = P(((u * .93 + v * .36 + w2) / 19.) % 1, .68); return cao * A * a + cao * .13 * b * (.4 + .6 * a) + .10 * _N.noise(Vector((x * .22, y * .22, 3)))
+
+def vl_muoi(D, ten='muoi', trong=0.):
+    """Vỏ muối kết tinh: trắng ngà, hạt lấp lánh, loang hồng đất ở chỗ trũng."""
+    n = Nut(D, ten); a = n.nhieu(None, .22, 5, .6); b = n.nhieu(None, 3.5, 6, .7); c = n.nhieu(None, 60, 3, .7); m = n.tron(n.buoc(n.add(n.mul(a, .6), n.mul(b, .4)), .38, .60), (.50, .40, .33), (.82, .80, .76)); m = n.tron(n.mul(n.gt(c, .62), .6), m, (.94, .94, .93)); r = n.xong(D, m, n.sub(.72, n.mul(n.gt(c, .64), .40)), noi=n.add(n.mul(b, .7), n.mul(c, .22)), cao=.03); n.p.inputs['Subsurface Weight'].default_value = .12; return r
+
+def vl_nhua_cat(D, ten='nhua_cat', phu=.0, mau=((.052, .046, .042), (.105, .090, .078))):
+    """Mặt nhựa cũ nứt, cát tràn theo mảng; phu tăng thì cát nhiều."""
+    n = Nut(D, ten); a = n.nhieu(None, .5, 6, .62); h = n.nhieu(None, 40, 2, .7); c = n.nhieu(None, .16, 5, .6); v = n.N.new('ShaderNodeTexVoronoi'); v.feature = 'DISTANCE_TO_EDGE'; v.inputs['Scale'].default_value = .42; n.K.new(n.pos, v.inputs['Vector']); nu = n.buoc(v.outputs['Distance'], .0, .018, 1, 0); m = n.tron(n.buoc(a, .35, .7), *mau); m = n.tron(nu, m, (.020, .018, .016)); k = n.buoc(n.add(n.mul(a, .5), n.mul(c, .5)), .52 - phu, .64 - phu); m = n.tron(n.mul(k, .85), m, (.42, .255, .140)); return n.xong(D, m, .86, noi=n.add(n.mul(h, .35), n.mul(nu, -.8)), cao=.02)
+
+def cot_dien(L, h=30., k=0, ks=1):
+    """Tháp điện cao thế dạng giàn, ba tầng xà."""
+    w = lambda z: 3.0 * (1 - z / h) ** .75 + .45; T_ = [h * q for q in (0, .16, .30, .43, .55, .66, .76, .85, .93, 1)]; g = lambda i, z: Vector(((-1, 1, 1, -1)[i] * w(z), (-1, -1, 1, 1)[i] * w(z), z))
+    for z0, z1 in zip(T_, T_[1:]):
+        for i in range(4): j = (i + 1) % 4; L.tube([g(i, z0), g(i, z1)], .11, 6, k); L.tube([g(i, z0), g(j, z1)], .05, 5, k); L.tube([g(j, z0), g(i, z1)], .05, 5, k); L.tube([g(i, z1), g(j, z1)], .05, 5, k)
+    for z, r in ((h * .60, 6.4), (h * .76, 5.2), (h * .91, 3.8)):
+        for s in (-1, 1): [L.tube([Vector((s * w(z), e * w(z), z)), Vector((s * r, 0, z + .5))], .07, 5, k) for e in (-1, 1)]; [L.tube([Vector((s * w(z + 1.6), e * w(z + 1.6), z + 1.6)), Vector((s * r, 0, z + .5))], .06, 5, k) for e in (-1, 1)]; [L.lathe([(0, -.05), (.16, -.02), (.05, .03)], (s * r, 0, z + .28 - .2 * q), 'Z', 10, ks) for q in range(5)]
+    return L
