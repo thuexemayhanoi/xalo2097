@@ -1,8 +1,8 @@
 {
   "ma": "MAY-061",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 79835,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -86,5 +86,43 @@
   },
   "ram_dinh_mib": 989.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-061",
-  "ghi_chu": "Khung 1 là dáng sáu chân như V1. Bánh nằm ở gối bốn chân góc; gập chân góc thì bánh chạm đất, hai chân giữa đỡ thân rồi mới gập. Khớp: 6 háng, 6 gối, 6 cổ chân, 4 bánh, lưỡi cày."
+  "ghi_chu": "Khung 1 là dáng sáu chân như V1. Bánh nằm ở gối bốn chân góc; gập chân góc thì bánh chạm đất, hai chân giữa đỡ thân rồi mới gập. Khớp: 6 háng, 6 gối, 6 cổ chân, 4 bánh, lưỡi cày.",
+  "loi_con_lai": [
+    "LỖI CHÍNH: một cục trụ đen treo giữa không trung phía sau thân, cách khung gầm 10,6 cm, không dính vào đâu. Vật MAY-061_tai_cay, tâm (0; 1,02; 1,17), dày 7 cm, ngang 10 cm. Thấy ngay ở goc-04.png (509, 234), goc-02.png (483, 214) và turn.mp4 khung 18 đến 38. Nhìn ngang hoặc từ sau là lộ. Sửa: hạ xuống z khoảng 1,03 cho nằm trên dầm sau, hoặc thêm hai tai thép nối xuống dầm và cần cày.",
+    "NÊN SỬA CÙNG LÚC: khi bước, lốp cắn vào chân giữa 4 đến 9 cm ở gần như mọi bước. Sâu nhất: khung 8 (lop_banh.002 với ong_chan.004, 9,3 cm), khung 11 (lop_banh.003, 9,1 cm), khung 12 (lop_banh với ong_chan.001, 9,1 cm). Thấy tấm chắn gối đỏ lún vào lốp ở turn.mp4 khung 21 và 33 đến 38. Sửa: giảm góc quét chân giữa từ 9 xuống khoảng 3 độ, hoặc thu tấm chắn gối đỏ và đẩy chân giữa ra ngoài.",
+    "Lúc gập và duỗi, bàn chân giữa đi xuyên lốp trước 5 đến 7,7 cm (khung 32, 33, 46, 47; de_chan.001 với lop_banh, de_chan.004 với lop_banh.002). Diễn ra nhanh nên khó thấy. Sửa: gập cổ chân sớm hơn hoặc nhích bàn chân về sau.",
+    "Cabin không đủ chỗ cho người lớn. Mặt ghế tới trần 0,54 m, tới đèn trần 0,48 m, trong khi người ngồi cần khoảng 0,9 m. Mép ghế cách bảng điều khiển 7 cm, không có chỗ để chân. Phim 27 có dân làng lái. Sửa: hạ ghế và sàn vào thân, nâng trần, hoặc phóng to cả máy khi dựng cảnh.",
+    "Hai tay vịn trên vai thân hở đầu dưới khoảng 6 cm vì vai thân dốc. Thấy ở preview.png (556-574, 140-160) và goc-03.png (312-333, 130-144). Nằm trong MAY-061_than, x ±0,55. Sửa: kéo chân tay vịn xuống z khoảng 1,75.",
+    "Khe đen hở giữa tấm khe gió đỏ và mặt mui, cạnh đèn trái: preview.png (498-506, 268-278).",
+    "Lưỡi cày không bao giờ chạm đất, thấp nhất còn cách 0,36 m. Muốn quay cảnh cày ruộng phải thêm một nấc hạ.",
+    "Vô lăng không có nan, vành treo cách trục khoảng 5 cm. Chỉ thấy khi nhìn sát kính.",
+    "Chưa có ảnh tĩnh nào chụp dạng bốn bánh, trong khi yêu cầu Excel là biến từ 4 bánh thành 6 chân. Nên đổi một góc.",
+    "Hồ sơ chưa ghi cục trụ lơ lửng và chỗ lốp cắt chân.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, 5 ảnh V2 và hơn 30 khung của turn.mp4 (180 khung, 7,5 giây). Phóng to cabin, mui, chân, bánh, lưỡi cày.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, khung 38 lúc chạy bánh, vì bộ ảnh giao không có dạng này: /tmp/claude-0/s/579598986807/scratchpad/qa/lo67/thu061.png. Dạng bốn bánh đọc ra máy cày thật.",
+    "Mở .blend: hệ mét, 2,71 × 2,43 × 2,67 m, đáy z -0,002 m. 79.835 tam giác (giới hạn 150.000). Đủ object V1, không lệch gốc, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Đo đủ 60 khung: lúc nào cũng có chân hoặc bánh chạm đất, sai lệch 2 mm. Không lơ lửng, không lún. Bánh lăn được, hai chân giữa đỡ thân rồi mới gập.",
+    "Háng, gối và lưỡi cày có giới hạn góc. Sáu cổ chân chưa có.",
+    "Đo từng mảnh rời và độ sâu chỗ cắt nhau giữa bánh với chân giữa ở khung 1 đến 21, 31 đến 35, 44 đến 48.",
+    "5 câu mục 2.3: 160 px nhận ra ngay (3/3); đen trắng tách nền (3/3); đỏ gạch và vàng cháy đúng mùa 3 (3/3); thép sơn, cao su, gỉ rõ (2/3); cùng phim với Trâu Sắt (3/3).",
+    "Không thấy logo, địa danh thật. Không thấy chép từ phim có sẵn, đánh giá bằng mắt.",
+    "Clip nội dung chỉ 8 hình mỗi giây (mỗi khung lặp 3 lần), giống các mã trước nên không trừ điểm.",
+    "Chưa kiểm: người ngồi thật trong cabin, cạnh bọ giáp SV-007 và làng CANH-023, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "67",
+  "cap_nhat": "2026-12-24"
 }

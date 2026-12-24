@@ -1,0 +1,84 @@
+[
+ {
+  "ma": "MAY-061",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh V1, 5 ảnh V2 và hơn 30 khung của turn.mp4 (180 khung, 7,5 giây). Phóng to cabin, mui, chân, bánh, lưỡi cày.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, khung 38 lúc chạy bánh, vì bộ ảnh giao không có dạng này: /tmp/claude-0/s/579598986807/scratchpad/qa/lo67/thu061.png. Dạng bốn bánh đọc ra máy cày thật.",
+   "Mở .blend: hệ mét, 2,71 × 2,43 × 2,67 m, đáy z -0,002 m. 79.835 tam giác (giới hạn 150.000). Đủ object V1, không lệch gốc, không vật liệu trống, không thiếu ảnh ngoài.",
+   "Đo đủ 60 khung: lúc nào cũng có chân hoặc bánh chạm đất, sai lệch 2 mm. Không lơ lửng, không lún. Bánh lăn được, hai chân giữa đỡ thân rồi mới gập.",
+   "Háng, gối và lưỡi cày có giới hạn góc. Sáu cổ chân chưa có.",
+   "Đo từng mảnh rời và độ sâu chỗ cắt nhau giữa bánh với chân giữa ở khung 1 đến 21, 31 đến 35, 44 đến 48.",
+   "5 câu mục 2.3: 160 px nhận ra ngay (3/3); đen trắng tách nền (3/3); đỏ gạch và vàng cháy đúng mùa 3 (3/3); thép sơn, cao su, gỉ rõ (2/3); cùng phim với Trâu Sắt (3/3).",
+   "Không thấy logo, địa danh thật. Không thấy chép từ phim có sẵn, đánh giá bằng mắt.",
+   "Clip nội dung chỉ 8 hình mỗi giây (mỗi khung lặp 3 lần), giống các mã trước nên không trừ điểm.",
+   "Chưa kiểm: người ngồi thật trong cabin, cạnh bọ giáp SV-007 và làng CANH-023, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: một cục trụ đen treo giữa không trung phía sau thân, cách khung gầm 10,6 cm, không dính vào đâu. Vật MAY-061_tai_cay, tâm (0; 1,02; 1,17), dày 7 cm, ngang 10 cm. Thấy ngay ở goc-04.png (509, 234), goc-02.png (483, 214) và turn.mp4 khung 18 đến 38. Nhìn ngang hoặc từ sau là lộ. Sửa: hạ xuống z khoảng 1,03 cho nằm trên dầm sau, hoặc thêm hai tai thép nối xuống dầm và cần cày.",
+   "NÊN SỬA CÙNG LÚC: khi bước, lốp cắn vào chân giữa 4 đến 9 cm ở gần như mọi bước. Sâu nhất: khung 8 (lop_banh.002 với ong_chan.004, 9,3 cm), khung 11 (lop_banh.003, 9,1 cm), khung 12 (lop_banh với ong_chan.001, 9,1 cm). Thấy tấm chắn gối đỏ lún vào lốp ở turn.mp4 khung 21 và 33 đến 38. Sửa: giảm góc quét chân giữa từ 9 xuống khoảng 3 độ, hoặc thu tấm chắn gối đỏ và đẩy chân giữa ra ngoài.",
+   "Lúc gập và duỗi, bàn chân giữa đi xuyên lốp trước 5 đến 7,7 cm (khung 32, 33, 46, 47; de_chan.001 với lop_banh, de_chan.004 với lop_banh.002). Diễn ra nhanh nên khó thấy. Sửa: gập cổ chân sớm hơn hoặc nhích bàn chân về sau.",
+   "Cabin không đủ chỗ cho người lớn. Mặt ghế tới trần 0,54 m, tới đèn trần 0,48 m, trong khi người ngồi cần khoảng 0,9 m. Mép ghế cách bảng điều khiển 7 cm, không có chỗ để chân. Phim 27 có dân làng lái. Sửa: hạ ghế và sàn vào thân, nâng trần, hoặc phóng to cả máy khi dựng cảnh.",
+   "Hai tay vịn trên vai thân hở đầu dưới khoảng 6 cm vì vai thân dốc. Thấy ở preview.png (556-574, 140-160) và goc-03.png (312-333, 130-144). Nằm trong MAY-061_than, x ±0,55. Sửa: kéo chân tay vịn xuống z khoảng 1,75.",
+   "Khe đen hở giữa tấm khe gió đỏ và mặt mui, cạnh đèn trái: preview.png (498-506, 268-278).",
+   "Lưỡi cày không bao giờ chạm đất, thấp nhất còn cách 0,36 m. Muốn quay cảnh cày ruộng phải thêm một nấc hạ.",
+   "Vô lăng không có nan, vành treo cách trục khoảng 5 cm. Chỉ thấy khi nhìn sát kính.",
+   "Chưa có ảnh tĩnh nào chụp dạng bốn bánh, trong khi yêu cầu Excel là biến từ 4 bánh thành 6 chân. Nên đổi một góc.",
+   "Hồ sơ chưa ghi cục trụ lơ lửng và chỗ lốp cắt chân.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Thiết kế rất có duyên, cả hai dạng đều nhận ra ngay, màu và chất liệu đúng mùa 3, chân bám đất chuẩn. Thiếu một điểm vì cục trụ đen treo lơ lửng sau thân, lộ ở mọi góc ngang và sau. Sửa cục đó và chỗ lốp cắn chân giữa là qua, không cần dựng lại khối.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-069",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh V1, 5 ảnh V2 và hơn 30 khung của turn.mp4 (288 khung, 12 giây). Phóng to đầu, tay, chân, lưng và dáng ngủ.",
+   "Mở .blend: hệ mét, 82,1 × 52,1 × 122,3 m, đáy z -0,36 m. 147.594 tam giác (giới hạn 150.000). Đủ object V1, không lệch gốc, không vật liệu trống, không thiếu ảnh ngoài.",
+   "LỖI CŨ 1, ngủ lộ khớp: ĐÃ HẾT PHẦN LỚN. Đo lại bằng tia 8 hướng: khớp thép chiếm 4 đến 7% bóng robot lúc ngủ, trước là 8 đến 16%. Vòng sáng cam tắt hẳn. Khuỷu, gối, vai đã có đá che.",
+   "LỖI CŨ 2, núi treo khi ngủ: ĐÃ HẾT. Vạt đá lún đất 0,37 m từ khung 44 đến 56. Bóng đổ liền chân núi.",
+   "LỖI CŨ 3, cây như đồ chơi: ĐÃ HẾT. Thông có tầng răng cưa, màu trầm, cỡ khác nhau. 557 thân cây đều cắm vào núi.",
+   "LỖI CŨ 4, ống pít tông cụt: ĐÃ HẾT. Không còn mảnh ống nào rời.",
+   "LỖI CŨ 5, lưng trần: ĐÃ HẾT. Rừng, đất và rễ phủ gần kín lưng, còn viền đá dưới.",
+   "LỖI CŨ 6, tay chìm đất: ĐÃ HẾT. Tay thấp nhất cách đất 0,07 m qua các khung đã đo.",
+   "Chiều cao đã đúng: 117,9 m chưa tính cây, khoảng 122 m tính cả cây.",
+   "Đo đủ 96 khung: tay chân không rời khớp, bàn chân đứng yên tuyệt đối, mí mắt khép khi ngủ.",
+   "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền, đầu hơi chìm (2/3); xanh rêu đúng mùa 4 (3/3); đá, rêu, cây rõ, khớp thép hơi lẫn màu đá (2/3); cùng phim với Trâu Sắt (3/3).",
+   "Không thấy logo, địa danh thật, không thấy chép từ phim có sẵn. Đánh giá bằng mắt.",
+   "Chưa kiểm: cảnh đêm, cạnh quái vật biển SV-009 và bối cảnh lưng robot CANH-031, cảnh đi bộ hoặc đánh nhau, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "loi_con_lai": [
+   "CÒN NHẸ: lúc ngủ vẫn lộ ống thép ở hai cổ tay và hai cổ chân khi nhìn từ trước. Thấy ở goc-04.png (322-354, 362-398), (530-556, 360-378), (342-366, 326-370), (446-464, 330-366). Sửa: thêm hai vòng đá trượt ở cổ tay, kéo giáp cẳng xuống thêm 4 đến 5 m.",
+   "Nhìn từ trước lúc ngủ vẫn ra robot ngồi gục hơn là ngọn núi: hai tay thành cột, có khe nhìn xuyên giữa tay và thân ở goc-04.png (478-510, 185-310), bàn tay dựng ngón lên trời. Nhìn từ sau và bên thì ra núi. Khi quay phim 40 nên lấy góc sau hoặc bên. Sửa thêm: úp bàn tay xuống đất, ép tay sát sườn.",
+   "CÒN: 12 khớp chính chưa có giới hạn góc, chỉ mí mắt có. Tiêu chuẩn V2 đòi khớp có giới hạn. Hồ sơ đã ghi. Sửa: thêm LIMIT_ROTATION cho vai, khuỷu, cổ tay, háng, gối, cổ.",
+   "Vài tảng đá ốp hở khỏi thân 0,2 đến 1,0 m lúc đứng: cằm (MAY-069_dau, z 102, hở 0,5 m), một phiến giap_khuyu_-1 (hở 1,0 m), một phiến giap_goi_-1 (hở 0,8 m) và giap_goi_1 (hở 0,2 m). Lúc ngủ giap_cang hở cẳng tay 1,7 đến 2,4 m. So với 120 m thì khó thấy.",
+   "Vân đá có kẻ dọc và ngang khá đều, nhìn gần như vải ca rô. Rõ ở cẳng chân preview.png (445-475, 395-440). Sửa: xô lệch và ngắt quãng vệt dọc.",
+   "Khớp thép trơn, cùng tông xám nâu với đá, ít bu lông và vết gỉ. Ở cận cảnh vai và gối còn đơn sơ.",
+   "goc-04.png cắt mất đầu ngón bàn tay trái ở mép dưới và ngọn cây chạm mép trên. Nên lùi máy quay.",
+   "Gối và đùi vẫn cắt vào đá ngực và núi khi ngủ. Đá lẫn đá nên không thấy ở trung cảnh.",
+   "Số tam giác sát trần, còn dư 2.406. Muốn thêm chi tiết phải bớt chỗ khác.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân đá và rêu (hồ sơ đã ghi)."
+  ],
+  "nhan_xet": "Ba lỗi chính lần trước đã được sửa thật: ngồi xuống chạm đất thành núi, khớp được đá che và tắt sáng, rừng trên lưng ra rừng. Dùng được ở toàn cảnh và trung cảnh. Cảnh robot ngủ nên quay từ sau hoặc bên, tránh chính diện.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
