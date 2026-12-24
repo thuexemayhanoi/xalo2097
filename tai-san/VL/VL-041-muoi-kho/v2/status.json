@@ -1,0 +1,93 @@
+{
+  "ma": "VL-041",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-041_mau_sach",
+    "VL-041_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.05,
+    "Do_xuoc": 0.1,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.65,
+    "Do_xuoc": 0.3,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 50.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 57.36,
+    "kiem-lap.png": 55.96,
+    "can-canh.png": 67.02
+  },
+  "tong_giay": 180.74,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 810.6,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Lòng ô mịn và mờ như giấy, không thấy tinh thể muối (can-canh.png, 200-480 × 60-260). Thêm hạt sáng và vảy mỏng.",
+    "Nền ngả hồng be, dễ nhầm đá lát hoặc thạch cao trên cầu và tấm phẳng (preview.png, 125-467 × 120-268; 70-468 × 267-376). Nên trắng hơn ở bản sạch.",
+    "Từ trên cao, ô đều cỡ như da sần (kiem-lap.png, toàn khung). Trộn thêm cỡ ô lớn 2 đến 3 m.",
+    "Bản sạch và bản bẩn khác nhau ít.",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,42 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép. Tự tương quan kiem-lap.png cao nhất 0,03: không có ô lặp.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cao 1,7 m nhìn dọc mặt 50 m, trời sáng. Đọc ra ngay cánh đồng muối khô, gờ muối đùn trắng, lòng ô hồng nâu.",
+    "Ô cỡ 0,8 m, gờ rộng khoảng 14 cm so với cọc tiêu 45 cm: hợp lý, hơi nhỏ so với ô muối lớn ngoài đời.",
+    "Cận cảnh: gờ xốp có khe tối giữa gờ, bụi dồn trong lòng ô, có lý do.",
+    "Ảnh 160 px và đen trắng: tấm nền đọc ra mặt muối nứt; quả cầu dễ nhầm thạch cao.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "87"
+}

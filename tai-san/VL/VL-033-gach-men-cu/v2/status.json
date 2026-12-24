@@ -1,0 +1,90 @@
+{
+  "ma": "VL-033",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-033_mau_sach",
+    "VL-033_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.12,
+    "Do_xuoc": 0.15,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.6,
+    "Do_xuoc": 0.4,
+    "Do_gi": 0.55,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 20.0,
+  "ti_le_bang": 1.0,
+  "giay_render": {
+    "preview.png": 60.79,
+    "kiem-lap.png": 32.2,
+    "can-canh.png": 42.79
+  },
+  "tong_giay": 136.67,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 828.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Hai khối cạnh nhau ra đúng một kiểu xếp ô xanh: tường trái (619,58), (592,144), (614,165), (569,185) trùng tường phải (770,58), (740,144), (762,165), (715,185) trong preview.png. Vân tính theo tọa độ từng vật. Khi ghép mô-đun phải đổi Hat_giong, tốt hơn là cộng số ngẫu nhiên của vật vào hạt giống. Cả lô đều vậy.",
+    "Chỗ mẻ một màu cam đất, phẳng, thiếu bóng ở mép dày men (can-canh.png, 520-600 × 210-350). Thêm bậc và bụi trong lòng.",
+    "Bản bẩn còn sạch: vệt ố rất nhạt, mạch chưa đen (can-canh.png, 600-650 × 240-450). Nên tăng khi dùng cho chỗ bỏ hoang.",
+    "Mạch vữa còn nguyên, chạy thẳng qua chỗ mẻ to (can-canh.png, 525-545 × 240-350).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 10.444 tam giác bảng mẫu, 0,42 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Ô gạch 10 cm, mạch 2 mm so với cọc tiêu 45 cm: đúng tỉ lệ gạch ốp thật.",
+    "Men rạn chân chim, mẻ men dọc mạch lộ xương gạch đỏ, vài ô mất gạch: đúng kiểu gạch cũ và có lý do. Có ô xanh xen kẽ, mỗi viên nghiêng nhẹ.",
+    "Mặt 20 m: ô xanh rải ngẫu nhiên, không thấy cụm lặp.",
+    "Ảnh 160 px và đen trắng: nhận ra ngay tường gạch men.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "87"
+}

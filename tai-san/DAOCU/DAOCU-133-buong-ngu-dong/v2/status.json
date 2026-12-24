@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-133",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 19979,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 21381,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.25,
@@ -11,68 +11,40 @@
     1.3525
   ],
   "kich_thuoc_v2_m": [
-    1.2273,
-    2.2573,
+    1.2513,
+    2.2572,
     1.305
   ],
   "object_v1_giu_ten": 13,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 14,
+  "object_them": 15,
   "vat_lieu": [
     "DAOCU-133_VL-002",
     "DAOCU-133_VL-006",
     "DAOCU-133_VL-017",
     "DAOCU-133_VL-019",
-    "DAOCU-133_VL-021",
-    "DAOCU-133_VL-049_dem_lot"
+    "DAOCU-133_VL-049_dem_lot",
+    "DAOCU-133_kinh_truoc"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 16.58,
-    "goc-2.png": 4.74,
-    "can-canh.png": 28.12
+    "preview.png": 28.05,
+    "goc-2.png": 10.16,
+    "can-canh.png": 37.32
   },
-  "ram_dinh_mib": 770.3,
+  "ram_dinh_mib": 823.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: vành và thành thùng không khớp ở góc trước. Góc trái hở khe đen nhìn thấy bên trong (can-canh.png, 135-265 × 350-380; preview.png, 375-420 × 225-232); góc phải thành thùng chìa ra như mẩu gỗ vàng (can-canh.png, 657-683 × 204-242; preview.png, 598-607 × 185-195; object DAOCU-133_than_buong_ngu). Cho vành và thành dùng chung một đường bao, bịt kín mép.",
-    "LỖI KÈM cũ chưa sửa: ô kính mặt trước loang xám như bê tông, chiếm nửa mặt trước (preview.png, 433-604 × 212-308; can-canh.png, 293-680 × 278-450; object DAOCU-133_cua_kinh_buong). Làm kính tối trong hoặc bỏ hẳn, để mặt sơn trắng.",
-    "Dòng nhỏ '−4 °C · NHỊP 12' vẫn không đọc được ở preview (508-546 × 323-332; object ct_hu_cau_luoi_v2). Tăng cỡ chữ gấp đôi.",
-    "Nhìn qua kính vẫn không nhận ra đệm nằm, chỉ thấy mảng xanh xám (preview.png, 225-560 × 60-170; object dem_lot, vet_kinh_nap_buong).",
-    "Phản chiếu dải đèn trên kính gãy khúc zíc zắc (preview.png, 520-585 × 150-190; can-canh.png, 540-640 × 135-220). Tăng độ mịn mặt kính.",
-    "Còn 21 tam giác là chạm giới hạn 20.000.",
-    "Hồ sơ chưa ghi các lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "21381 tam giác, vượt 20.000"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 5,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 19.979 tam giác, kích thước 1,227 × 2,323 × 1,305 m, chạm đất, đủ nguồn và giấy phép.",
-    "Lỗi chính cũ 1 đã hết: hai yên thép nay ôm đáy khoang, có tiếp xúc (chan_may_phim với than_buong_ngu gần nhất 0,1 mm).",
-    "Lỗi chính cũ 2 đã hết: sương giá tan mềm, bám chân kính.",
-    "Lỗi mới thấy: hai góc trước, thành thùng rộng hơn vành khoảng 11 mm (hướng 35 độ so với trục dọc: thành 1,002 m, vành 0,991 m). Tia can-canh.png (178,372) lọt qua khe vào tận đáy khoang, (200,375) trúng đệm bên trong.",
-    "Ô kính trước chỉ cách tấm mat_truoc trắng 18 mm, sau kính không có gì.",
-    "Ảnh 160 px và đen trắng: nhận ra khoang nằm có nắp kính.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "85"
+  }
 }

@@ -1,0 +1,140 @@
+[
+ {
+  "ma": "KX-008",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm V2 lần đầu. Xem V1, preview, bien-the-b, fx-alpha cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha; đo cả 60 khung, xem 12 khung mỗi clip và khung liền 30-35.",
+   "Lửa mái cao, có lưỡi lửa tách rời, khói đen cuộn, đổi hình liên tục, không lặp khung. Độ lệch giữa hai khung liền: a tới 3,5, b tới 1,4 mức sáng, không giật, không khung đen.",
+   "Chớp sáng cao nhất ở một vùng nhỏ: a 1,0, b 1,0, alpha 1,0 lần mỗi giây. Dưới mức 3.",
+   "Yêu cầu Excel \"mô phỏng một lần, lưu bộ nhớ đệm dùng lại\": ĐẠT. Có mo-phong-a.npz và b.npz, mỗi bản đủ 120 tệp VDB, khối gắn vào KX-008_goc.",
+   "Hai biến thể khác rõ: a cháy cả mái, b mới bén ở hai cửa sổ.",
+   "Ánh lửa hắt lên đất, thùng gỗ, tường, chập chờn chừng 12%. Nhưng độ sáng tường ở a và b bằng nhau: 121,5 và 121,5.",
+   "Lớp alpha chồng nền tối, sáng, xám ở khung 1, 20, 40, 60: bốn góc bằng 0, khói đẹp. Lửa cửa sổ trên nền tối ngả xám (131, 117, 107), trong clip là (248, 205, 178).",
+   "Kỹ thuật: .blend mở được, đơn vị mét, gốc ở (0, 0, 0), có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 2.380 tam giác.",
+   "Phiếu 5 câu: 160 px nhận ra đám cháy; đen trắng tách nền; cam nóng trên xanh đêm lạnh; ra chất lửa, gạch, vữa; hợp với Trâu Sắt.",
+   "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây). Chưa chạy lại bước đổi npz thành VDB."
+  ],
+  "loi_con_lai": [
+   "Vừa: lop-alpha.webm và fx-alpha.png bị nhà mẫu khoét. Chân lửa mái cắt thành đường răng cưa theo xà, fx-alpha.png y khoảng 235-270 (x 225-715), khung clip y 120-133 (x 112-350). Ghép sang nhà khác sẽ lộ. ghi_chu không cảnh báo, chỉ có biến thể a. Sửa: đặt D.lop_tron = True trong k008 (cong-cu/v2/kx/kx_004.py) như k017 đã làm, xuất thêm b, ghi rõ dùng tệp nào.",
+   "Vừa: ba ngọn lửa cửa sổ trong lớp alpha ngả xám như hơi nước khi ghép lên nền tối, khung 20 (115-160, 125-195), (222-265, 125-195), (300-345, 125-195). Do lửa cháy trắng mà alpha chỉ khoảng 0,5. Sửa: tăng độ đặc lửa hoặc xuất riêng lớp cộng sáng.",
+   "Vừa: ở b lửa nhỏ mà tường sáng y như a, cửa sổ phải không cháy vẫn có đèn lửa. Sửa: cho năng lượng bốn đèn anh_lua theo bien_the, tắt anh_lua_2 ở b.",
+   "Nhẹ: lửa cửa sổ là cụm tròn lơ lửng, đáy không chạm bậu, nhìn xuyên thấy nhà xa vì sau tường không có phòng: bien-the-b.png (243-303, 320-398), (443-500, 320-390). Sửa: hạ nguồn lửa xuống bậu, thêm vách tối phía sau.",
+   "Nhẹ: khói đen chìm vào trời đêm, trong clip khó thấy cột khói lớn.",
+   "Hồ sơ: KX-008.py chưa vào git lúc kiểm. status.json chỉ ghi giới hạn chung, chưa ghi các lỗi trên."
+  ],
+  "nhan_xet": "Đám cháy đẹp, chuyển động tự nhiên, có bộ nhớ đệm dùng lại đúng yêu cầu. Đạt; khi ghép sang cảnh khác nên render từ .blend vì lớp alpha còn bị nhà mẫu khoét.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-017",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 14 khung mỗi clip, có khung liền 10-15.",
+   "LỖI CHÍNH CŨ 1 (gờ ngang trồi lên ở a): ĐÃ HẾT. Đo mo-phong-a.npz ở 7 khung: bước nhảy theo chiều cao chỉ 1,10-1,21 lần xung quanh, không còn đỉnh chạy theo thời gian. Xem khung 10-44 không thấy gờ.",
+   "LỖI CHÍNH CŨ 2 (b không đạt tầm nhìn 2 m): HẾT PHẦN LỚN. Biển cách máy 2,5 m rõ. Rào cách 6,5 m giảm tương phản từ 15,2% còn 7,1%, chỉ hiện mờ từng đợt. Cây xăng 11,6 m và xe 13,7 m đã mất, còn một vệt đèn. Mật độ sương 0,95 mỗi mét, tính ra tầm nhìn khoảng 3 m trong sương.",
+   "LỖI CHÍNH CŨ 3 (alpha khoét hình xe, cây xăng, rào): ĐÃ HẾT ở tệp mới lop-alpha-khong-khoet.webm và fx-alpha-khong-khoet.png. Chồng nền tối, sáng, cảnh thật ở khung 1, 18, 35, 55 đều sạch. Tệp cũ vẫn khoét.",
+   "LỖI CŨ (b phẳng, tĩnh, xám): HẾT PHẦN LỚN. Màu giữa khung nay (177, 146, 113). Luồng cát trôi đều sang phải ở mọi cặp khung, khớp hướng gió.",
+   "LỖI CŨ (mép phải bị cắt đứng, vệt sáng dọc): mép cắt đã hết; còn một dải sáng dọc mờ ở cuối clip a.",
+   "Chớp sáng cao nhất: a 1,0, b 0, alpha 1,5 lần mỗi giây. Độ lệch giữa hai khung liền: a 2,0-3,2, b 2,9-6,0 do gió mạnh, không giật ngược, không khung đen.",
+   "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 87.284 tam giác. Cache a đủ 120 tệp VDB và npz; b dùng khối vật liệu nên không cần cache.",
+   "Phiếu 5 câu: 160 px a nhận ra ngay, b nhận ra nhờ biển nổi giữa màn cát; đen trắng tách nền; màu cát đúng mùa 3; chất bụi ở a hơi nhòe; hợp với Trâu Sắt.",
+   "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
+  ],
+  "loi_con_lai": [
+   "Vừa: ở b khối sương bắt đầu cách máy 2,1 m, biển chỉ nằm sâu 0,15 m trong sương nên sạch và sắc, trông như dán lên nền: bien-the-b.png (596-726, 252-540). Sửa: kéo hộp man_cat_b ra sau máy quay (y tới -10), giảm mật độ đoạn đầu để biển có lớp bụi mỏng phủ.",
+   "Vừa: tường cát ở a mềm và nhòe như mây ngoài nét, thiếu mép cuộn sắc: preview.png (0-560, 60-430), clip-a khung 20-44. Lưới vẫn 0,36 m. Sửa: thêm nhiễu chi tiết trong vật liệu khối hoặc lưới mịn hơn ở mặt trước.",
+   "Nhẹ: dải sáng dọc ở clip-a khung 45-60, x khoảng 70-150, y 0-150.",
+   "Nhẹ: ở b còn vệt đèn cây xăng lơ lửng không có thân, bien-the-b.png (258-282, 407-413), và chấm đèn rào (182, 486). Sửa: tắt hai đèn này ở b.",
+   "Nhẹ: ghi_chu chưa nói dùng tệp khong-khoet khi ghép; lớp alpha chỉ có biến thể a. status.json chưa ghi các lỗi trên."
+  ],
+  "nhan_xet": "Ba lỗi chính cũ đã được sửa thật. Bản a có quy mô, bản b ra màu cát và che đúng khoảng gần. Vừa đủ ngưỡng vì tường cát còn nhòe và biển báo ở b quá sạch.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-018",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 12 khung mỗi clip, phóng to bánh xe khung 20-27.",
+   "LỖI CHÍNH CŨ 1 (mâm đứng yên): ĐÃ HẾT. KX-018_mam nay là con của truc_quay. Vết sứt trên mâm đổi chỗ ở từng khung 20-27 của cả a và b.",
+   "LỖI CHÍNH CŨ 2 (quay ngược, cùng tốc độ): HẾT TRONG FILE, CHƯA HẾT TRÊN HÌNH. Trong .blend trục quay thuận, a 7,4 và b 12,6 rad/giây. Nhưng clip a mỗi khung quay 35 độ, tám bu lông cách nhau 45 độ, gai lốp cách nhau 13,8 độ, nên mắt thấy cả bu lông lẫn gai lùi lại.",
+   "Đo tương quan vùng mâm qua 59 cặp khung: clip a khớp nhất ở lùi 10 độ (0,87), góc thật tiến 35 độ chỉ 0,75. Clip b khớp nhất ở tiến 15 độ (0,84), nhìn đúng chiều.",
+   "Khi render phim ở 24 khung/giây: a quay 17,7 độ mỗi khung, nhìn đúng chiều; b quay 30 độ, bu lông sẽ nhìn như lùi 15 độ.",
+   "LỖI CŨ (hạt to như vỏ trấu): BỚT MỘT PHẦN. Đường chéo trung bình a 17-21 mm, b 25-28 mm, lớn nhất 44 và 55 mm. Màu đã theo cát nền.",
+   "LỖI CŨ (khung gầm hở, thiếu nhíp): ĐÃ HẾT. LỖI CŨ (hạt xuyên sàn, chắn bùn): không còn thấy ở các khung đã xem.",
+   "Vòi cát theo tốc độ: ĐẠT. Hạt cao nhất ở khung 30, 60, 100: a 0,26-0,50 m, b 1,08-1,32 m. Bụi mịn cuộn thành luồng, nhạt dần tự nhiên.",
+   "Lớp alpha không khoét sạch trên nền tối, sáng, cảnh thật ở khung 1, 20, 45. Bốn góc bằng 0.",
+   "Chớp sáng cao nhất ở một vùng 30 px: a 2,0, b 2,0, alpha trên nền đen 3,0 lần mỗi giây, chạm mức trần, do hạt bay qua. Độ lệch giữa hai khung liền: a 2,1-2,8, b 2,9-3,7, không giật.",
+   "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 26.790 tam giác. Cache a và b đủ 120 tệp VDB mỗi bản, kèm npz.",
+   "Phiếu 5 câu: 160 px nhận ra bánh xe hất cát; đen trắng tách nền; màu cát và mâm cam đúng, thiếu mảng lạnh; ra chất cát, cao su, gỗ; hợp với Trâu Sắt.",
+   "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: bánh xe trong clip-a nhìn như quay lùi chậm trong khi cát vẫn phun, suốt 60 khung, vùng mâm (311-377, 113-178), ảnh preview.png (622-752, 228-355). Lý do: góc quay mỗi khung trùng gần bước bu lông và gai, bánh lại sắc nét, không nhòe chuyển động. Sửa trong k018 (cong-cu/v2/kx/kx_014.py): bật nhòe chuyển động cho bánh, và chọn tốc độ sao cho mỗi khung clip quay dưới 20 độ hoặc render clip ở 24 khung/giây; b khoảng 12,6 rad/giây cũng phải tránh 30 độ mỗi khung. Kiểm: đo lại tương quan vùng mâm, đỉnh cao nhất phải nằm ở góc dương.",
+   "Vừa: hạt cát ở b vẫn là mảnh dẹt có đuôi, bay như vụn gỗ trên nền trời: bien-the-b.png (0-380, 130-215), clip-b khung 25 và 55 (0-210, 10-110). Sửa: giảm cỡ còn khoảng một nửa, tăng số hạt, thêm nhòe chuyển động.",
+   "Nhẹ (lỗi cũ còn lại): vẫn còn mép thẳng nhạt chạy chéo giữa vệt bánh và nền cát, preview.png từ (0, 446) tới (560, 385). Vân cát hai bên không khớp. Sửa: hạ mép tấm vệt lún xuống dưới mặt nền.",
+   "Nhẹ: lớp alpha chỉ có biến thể a. ghi_chu chưa nói dùng tệp khong-khoet. status.json chưa ghi các lỗi trên."
+  ],
+  "nhan_xet": "Bụi, vòi cát hai mức và lớp alpha đều tốt, mâm đã quay thật. Chưa đạt vì trong clip a bánh vẫn nhìn như quay lùi, ngay giữa khung hình; sửa nhanh bằng tốc độ quay và nhòe chuyển động.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-019",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm V2 lần đầu. Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 12 khung mỗi clip, phóng to giọt kính khung 20-36.",
+   "Đủ ba ý của Excel. Giọt rơi: vệt mảnh, nghiêng theo gió. Vệt trên kính: giọt dẫn đầu chảy xuống, kéo theo chuỗi giọt nhỏ. Mặt đường ướt: phản chiếu cọc tiêu, bánh xe, đèn đường, có vòng gợn và tia tóe.",
+   "Hai biến thể khác rõ: a 5.180 vệt dài 0,29 m, b 12.450 vệt dài 0,44 m và nghiêng hơn.",
+   "Độ sáng cả clip đều: a 71,9-72,6, b 77,8-79,0. Chớp sáng 0 lần mỗi giây ở cả bốn tệp. Không khung đen, không khung lặp.",
+   "Lớp alpha không khoét sạch, không có bóng xe hay cột đèn, ở khung 1, 30, 60.",
+   "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 164.304 tam giác. Dữ liệu từng khung nằm sẵn trong .blend nên thư mục cache trống là hợp lý.",
+   "Phiếu 5 câu: 160 px nhận ra mưa đêm; đen trắng tách nền; cặp đèn vàng và xanh lạnh rõ; ra chất nước, nhựa đường, sơn gỉ; hợp với Trâu Sắt.",
+   "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
+  ],
+  "loi_con_lai": [
+   "Vừa: giọt kính in sẵn trong lop-alpha.webm và lop-alpha-khong-khoet.webm. Ghép vào cảnh không quay qua kính sẽ thấy hạt xám lơ lửng, ví dụ khung 30 (0-260, 0-270). Sửa: xuất mưa và giọt kính thành hai lớp riêng, xuất thêm b.",
+   "Vừa: giọt kính chỉ có ở nửa trái, dừng ở giữa khung (preview.png x dưới 490), nửa phải trống trơn. a và b dùng y hệt một bộ giọt. Sửa: rải thưa thêm ở nửa phải, đổi seed và số giọt cho b.",
+   "Nhẹ: trên nền đường tối, giọt đọng ở nửa dưới nhìn như hạt cườm xám, preview.png (130-490, 310-530). Sửa: giảm phần tự phát sáng của giọt ở vùng dưới.",
+   "Nhẹ: đường chân trời cắt cứng giữa đất đen và sương sáng, preview.png y khoảng 280-285, hết bề ngang. Nhà nền là khối hộp, cửa sổ tắt hết. Sửa: thêm vệt phản chiếu và vài ô cửa sáng.",
+   "Nhẹ: mưa chưa tóe trên nóc xe, nắp ca-pô và cọc tiêu.",
+   "Hồ sơ: ghi_chu bảo tắt \"collection giọt kính\" nhưng file không có collection đó; phải ẩn object KX-019_giot_kinh_a và _b. KX-019.py chưa vào git lúc kiểm. status.json chưa ghi các lỗi trên."
+  ],
+  "nhan_xet": "Mưa, mặt đường ướt và giọt chảy trên kính đều đọc ra ngay, không khí tốt. Đạt; khi ghép cảnh nhớ tách giọt kính ra.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

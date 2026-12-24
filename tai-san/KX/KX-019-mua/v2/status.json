@@ -1,8 +1,8 @@
 {
   "ma": "KX-019",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac_boi_canh": 164304,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,8 +37,37 @@
   "giay_moi_khung": 5.43,
   "tong_giay_render": 994,
   "ram_dinh_mib": 1195.1,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Vừa: giọt kính in sẵn trong lop-alpha.webm và lop-alpha-khong-khoet.webm. Ghép vào cảnh không quay qua kính sẽ thấy hạt xám lơ lửng, ví dụ khung 30 (0-260, 0-270). Sửa: xuất mưa và giọt kính thành hai lớp riêng, xuất thêm b.",
+    "Vừa: giọt kính chỉ có ở nửa trái, dừng ở giữa khung (preview.png x dưới 490), nửa phải trống trơn. a và b dùng y hệt một bộ giọt. Sửa: rải thưa thêm ở nửa phải, đổi seed và số giọt cho b.",
+    "Nhẹ: trên nền đường tối, giọt đọng ở nửa dưới nhìn như hạt cườm xám, preview.png (130-490, 310-530). Sửa: giảm phần tự phát sáng của giọt ở vùng dưới.",
+    "Nhẹ: đường chân trời cắt cứng giữa đất đen và sương sáng, preview.png y khoảng 280-285, hết bề ngang. Nhà nền là khối hộp, cửa sổ tắt hết. Sửa: thêm vệt phản chiếu và vài ô cửa sáng.",
+    "Nhẹ: mưa chưa tóe trên nóc xe, nắp ca-pô và cọc tiêu.",
+    "Hồ sơ: ghi_chu bảo tắt \"collection giọt kính\" nhưng file không có collection đó; phải ẩn object KX-019_giot_kinh_a và _b. KX-019.py chưa vào git lúc kiểm. status.json chưa ghi các lỗi trên."
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Có tấm kính gần ống kính để thấy giọt đọng và vệt chảy; tắt collection giọt kính khi chỉ cần mưa"
+  "ghi_chu": "Có tấm kính gần ống kính để thấy giọt đọng và vệt chảy; tắt collection giọt kính khi chỉ cần mưa",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chấm V2 lần đầu. Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 12 khung mỗi clip, phóng to giọt kính khung 20-36.",
+    "Đủ ba ý của Excel. Giọt rơi: vệt mảnh, nghiêng theo gió. Vệt trên kính: giọt dẫn đầu chảy xuống, kéo theo chuỗi giọt nhỏ. Mặt đường ướt: phản chiếu cọc tiêu, bánh xe, đèn đường, có vòng gợn và tia tóe.",
+    "Hai biến thể khác rõ: a 5.180 vệt dài 0,29 m, b 12.450 vệt dài 0,44 m và nghiêng hơn.",
+    "Độ sáng cả clip đều: a 71,9-72,6, b 77,8-79,0. Chớp sáng 0 lần mỗi giây ở cả bốn tệp. Không khung đen, không khung lặp.",
+    "Lớp alpha không khoét sạch, không có bóng xe hay cột đèn, ở khung 1, 30, 60.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 164.304 tam giác. Dữ liệu từng khung nằm sẵn trong .blend nên thư mục cache trống là hợp lý.",
+    "Phiếu 5 câu: 160 px nhận ra mưa đêm; đen trắng tách nền; cặp đèn vàng và xanh lạnh rõ; ra chất nước, nhựa đường, sơn gỉ; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "86"
 }

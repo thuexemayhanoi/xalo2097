@@ -21,6 +21,13 @@ def axis_mat(ax):
     if isinstance(ax, str): return AX[ax] if ax != 'Y' else Matrix.Rotation(R(-90), 3, 'X')
     return Vector(ax).to_track_quat('Z', 'Y').to_matrix()
 
+def _trong(p, a, b, c):
+    x, y, z = (b - a).cross(p - a), (c - b).cross(p - b), (a - c).cross(p - c); return min(x, y, z) > 1e-9 or max(x, y, z) < -1e-9
+def _cong(P, it=2):
+    """Cắt góc Chaikin, giữ hai đầu."""
+    P = [Vector(p) for p in P]
+    for _ in range(it): P = [P[0]] + [q for a, b in zip(P, P[1:]) for q in (a * .75 + b * .25, a * .25 + b * .75)] + [P[-1]]
+    return P
 class Luoi:
     """Gom nhiều khối vào một lưới. Mọi tọa độ là mét trong thế giới; k = chỉ số vật liệu."""
     ct = 1.0  # mức chi tiết; món nhiều bộ phận hạ xuống để giữ trần 20.000 tam giác
@@ -109,9 +116,34 @@ class Luoi:
         vs = [fn(i / nx, j / ny) for j in range(ny + 1) for i in range(nx + (0 if closeu else 1))]; w = nx + (0 if closeu else 1); return s.raw(vs, [(j * w + i, j * w + (i + 1) % w if closeu else j * w + i + 1, (j + 1) * w + ((i + 1) % w if closeu else i + 1), (j + 1) * w + i) for j in range(ny) for i in range(nx)], k)
     THAY_CHU = {'Đ': ('D', 1), 'đ': ('d', 2), **{a: (b, 3) for a, b in zip('ƠỜỚỞỠỢƯỪỨỬỮỰ', 'OÒÓỎÕỌUÙÚỦŨỤ')}, **{a: (b, 4) for a, b in zip('ơờớởỡợưừứửữự', 'oòóỏõọuùúủũụ')}}  # phông gốc chồng nét nên bị tô đặc ruột: dựng nét gạch và râu riêng
     def text(s, t, size, loc, rot=(90, 0, 0), k=None, depth=.0006, font=None, min_=3):
-        c = bpy.data.curves.new('chu', 'FONT'); c.body = ''.join(s.THAY_CHU.get(q, (q,))[0] for q in t); c.size = 1; e = depth / size if depth >= .0005 else 0; c.extrude = e; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = max(2, min_); dac = [i for i, q in enumerate(t) if q in s.THAY_CHU]; tam = [bpy.data.materials.new('tam') for _ in range(len(dac) + 1)] if dac else []; [c.materials.append(m) for m in tam]
+        c = bpy.data.curves.new('chu', 'FONT'); c.body = ''.join(s.THAY_CHU.get(q, (q,))[0] for q in t); c.size = 1; e = depth / size if depth >= .0005 else 0; c.extrude = e; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.resolution_u = max(4 if size >= .04 and len(t) <= 16 else 2, min_); dac = [i for i, q in enumerate(t) if q in s.THAY_CHU]; ruot = [i for i, q in enumerate(t) if q in 'ẻẽẹềếểễệ'] if c.resolution_u > 2 else []; tam = [bpy.data.materials.new('tam') for _ in range(len(dac) + 2)] if dac or ruot else []; [c.materials.append(m) for m in tam]
         for n, i in enumerate(dac): c.body_format[i].material_index = n + 1
-        o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; mi = [p.material_index for p in me.polygons]; o.to_mesh_clear(); bpy.data.objects.remove(o); bpy.data.curves.remove(c); [bpy.data.materials.remove(m) for m in tam]
+        for i in ruot: c.body_format[i].material_index = len(dac) + 1
+        o = bpy.data.objects.new('chu', c); bpy.context.scene.collection.objects.link(o); bpy.context.view_layer.update(); me = o.to_mesh(); vs = [v.co.copy() for v in me.vertices]; fs = [tuple(p.vertices) for p in me.polygons]; mi = [p.material_index for p in me.polygons]; o.to_mesh_clear()
+        if ruot:   # nhóm e có dấu vỡ ruột khi chia mịn: lấy riêng các chữ này ở mức chia 2
+            c.resolution_u = 2; bpy.context.view_layer.update(); me = o.to_mesh(); g = len(vs); k_ = len(dac) + 1; giu = [j for j, m in enumerate(mi) if m != k_]; fs, mi = [fs[j] for j in giu], [mi[j] for j in giu]; them = [p for p in me.polygons if p.material_index == k_]; vs += [v.co.copy() for v in me.vertices]; fs += [tuple(g + i for i in p.vertices) for p in them]; mi += [k_] * len(them); o.to_mesh_clear(); dung = sorted({i for f in fs for i in f}); doi = {i: n for n, i in enumerate(dung)}; vs = [vs[i] for i in dung]; fs = [tuple(doi[i] for i in f) for f in fs]
+        bpy.data.objects.remove(o); bpy.data.curves.remove(c); [bpy.data.materials.remove(m) for m in tam]
+        cha = list(range(len(vs)))   # nét của cùng một chữ chồng lên nhau (A, T, t, dấu) thì nhấc mỗi nét một chút, tránh hai mặt trùng nhau thành vệt đen
+        def tim(i):
+            while cha[i] != i: cha[i] = cha[cha[i]]; i = cha[i]
+            return i
+        for f in fs:
+            for q in f[1:]: cha[tim(q)] = tim(f[0])
+        nhom = {}; [nhom.setdefault(tim(i), []).append(i) for i in range(len(vs))]; hop = []; dl = max(.0004, .00006 / size)
+        for I in nhom.values(): a = (min(vs[i].x for i in I), max(vs[i].x for i in I), min(vs[i].y for i in I), max(vs[i].y for i in I)); bac = 1 + max([h for h, b in hop if a[0] < b[1] and b[0] < a[1] and a[2] < b[3] and b[2] < a[3]], default=-1); hop.append((bac, a)); bac and [vs.__setitem__(i, vs[i] + Vector((0, 0, bac * dl))) for i in I if vs[i].z >= 0]
+        lop = {}; [lop.setdefault(tim(f[0]), []).append(j) for j, f in enumerate(fs) if len(f) == 3 and all(vs[i].z >= 0 for i in f)]
+        bo = set()
+        for J in lop.values():   # mặt chồng ngay trong một nét: tách mặt sau ra, nhấc lên
+            nhan = []
+            for j in J:
+                a, b, c_ = (vs[i].xy for i in fs[j]); dt = abs((b - a).cross(c_ - a))
+                if dt < 4e-6: bo.add(j); continue
+                diem = [a * u + b * v + c_ * (1 - u - v) for u, v in ((.34, .33), (.8, .1), (.1, .8), (.1, .1), (.45, .45), (.45, .1), (.1, .45))]; hop_ = (min(a.x, b.x, c_.x), max(a.x, b.x, c_.x), min(a.y, b.y, c_.y), max(a.y, b.y, c_.y)); bac = 0
+                for t3, d3, h3, b3 in nhan:
+                    if h3[0] < hop_[1] and hop_[0] < h3[1] and h3[2] < hop_[3] and hop_[2] < h3[3] and (any(_trong(p, *t3) for p in diem) or any(_trong(p, a, b, c_) for p in d3)): bac = max(bac, b3 + 1)
+                nhan.append(((a.copy(), b.copy(), c_.copy()), diem, hop_, bac))
+                if bac: g = len(vs); vs += [vs[i] + Vector((0, 0, bac * dl * .5)) for i in fs[j]]; fs[j] = (g, g + 1, g + 2)
+        fs, mi = [f for j, f in enumerate(fs) if j not in bo], [m for j, m in enumerate(mi) if j not in bo]
         if dac: yb = min(v.y for v in vs) if not any(q in 'gpqyjQ,;ọạẹịụợựậệộặỵ' for q in t.lower()) else None
         for n, i in enumerate(dac):
             P = [vs[v] for f, m in zip(fs, mi) if m == n + 1 for v in f]
@@ -120,7 +152,9 @@ class Luoi:
             if t[i] in 'ỢợĐđỰự' and yb is None: goc = y0 if t[i] in 'Đđ' else y1 - H
             if kieu == 1: y = goc + H * .52; D = [(x0 - .085, y - .040), (x0 + w * .50, y - .040), (x0 + w * .50, y + .040), (x0 - .085, y + .040)]
             elif kieu == 2: y = y1 - .125; D = [(x1 - w * .52, y - .034), (x1 + .065, y - .034), (x1 + .065, y + .034), (x1 - w * .52, y + .034)]
-            else: y = goc + H; r = .5 * (.60 if kieu == 4 else 1); D = [(x1 - .115 * r * 2, y - .13 * r * 2 - .02), (x1 - .005, y - .10 * r * 2), (x1 + .075, y - .045), (x1 + .110, y + .035), (x1 + .110, y + .100), (x1 + .030, y + .100), (x1 + .030, y + .045), (x1 + .005, y + .005), (x1 - .055, y - .035)]
+            else:   # râu Ơ Ư: nét cong đều nối từ thân chữ
+                y = goc + H; g_ = .76 if kieu == 4 else 1; C = [(-.038, -.10), (-.030, -.012), (.018, .030), (.060, .062), (.072, .125)] if s.THAY_CHU[t[i]][0] in 'UÙÚỦŨỤuùúủũụ' else [(-.150, -.130), (-.085, -.070), (-.020, -.015), (.035, .045), (.048, .120)]; C = _cong([Vector((x1 + a * g_, y + b_ * g_, 0)) for a, b_ in C], 2); m_ = len(C); W_ = [((C[min(m_ - 1, j + 1)] - C[max(0, j - 1)]).normalized(), (.037 - .007 * j / (m_ - 1)) * (g_ + .06)) for j in range(m_)]; D = [(c_.x + d_.y * r, c_.y - d_.x * r) for c_, (d_, r) in zip(C, W_)] + [(c_.x - d_.y * r, c_.y + d_.x * r) for c_, (d_, r) in reversed(list(zip(C, W_)))]
+            if sum(D[q - 1][0] * D[q][1] - D[q][0] * D[q - 1][1] for q in range(len(D))) < 0: D = D[::-1]   # mặt chữ luôn hướng ra ngoài
             b = len(vs); m = len(D); nh = .0003 / size; z = (-e, e + nh) if e else (nh,); vs += [Vector((x, yy, q)) for q in z for x, yy in D]; fs += [tuple(range(b, b + m))] + ([tuple(range(b + m, b + 2 * m))] + [(b + q, b + (q + 1) % m, b + m + (q + 1) % m, b + m + q) for q in range(m)] if e else [])
         return s.raw([v * size for v in vs], fs, k, s.rot(rot), loc)
     def thit(s, voxel=.003, tron=6, ti_le=1.0, day=None, k=0):

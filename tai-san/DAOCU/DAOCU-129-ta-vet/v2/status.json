@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-129",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 2235,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 3644,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     2.44,
@@ -12,8 +12,8 @@
   ],
   "kich_thuoc_v2_m": [
     2.4573,
-    0.242,
-    0.2731
+    0.2436,
+    0.2722
   ],
   "object_v1_giu_ten": 9,
   "object_v1_chua_thay_luoi": [],
@@ -27,45 +27,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 11.31,
-    "goc-2.png": 4.15,
-    "can-canh.png": 14.15
+    "preview.png": 12.7,
+    "goc-2.png": 6.13,
+    "can-canh.png": 21.49
   },
-  "ram_dinh_mib": 735.8,
+  "ram_dinh_mib": 775.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: nhìn gần, vết nứt thành các mẩu đen đặc, đầu cắt vuông, như băng dính dán lên gỗ (can-canh.png, 125-230 × 279-306; 74-89 × 312-317; 256-266 × 237-243; object DAOCU-129_vet_nut). Vuốt nhọn hai đầu, bớt bề rộng, bỏ các mẩu ngắn rời.",
-    "LỖI KÈM cũ chưa sửa: đai sắt đầu phải chìm vào gỗ ở mặt trước, chỉ còn mẩu trên và mẩu dưới (can-canh.png, 614-631 × 193-219 và 608-626 × 277-296; preview.png, 719-731 × 149-162 và 718-727 × 194-204; object DAOCU-129_dai_dau). Nới đai ra y ±0,124 hoặc cho ôm theo tiết diện gỗ.",
-    "Bản đệm rộng quá phần phẳng của gỗ, hở mép (object tai_lap_rai, tai_lap_rai.001). Thu còn khoảng 150 mm và hạ sát mặt gỗ.",
-    "Vết nứt đầu trái hở mặt gỗ (object DAOCU-129_vet_nut, x -1,221 đến -1,226). Chiếu lại xuống mặt đầu.",
-    "Còn gần 18.000 tam giác chưa dùng, mép gỗ có thể sứt mẻ thêm.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 9,
+    "da_khep": 2,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 2.235 tam giác, kích thước 2,457 × 0,242 × 0,273 m, chạm đất, đủ nguồn và giấy phép.",
-    "Lỗi chính cũ gần hết: vết nứt mặt trên và đầu phải nay cách mặt gỗ 0,3 đến 0,4 mm, không còn sợi lơ lửng ở preview.",
-    "Đầu trái (x -1,225) năm vết nứt vẫn hở mặt gỗ 1,6 đến 10,3 mm; ở preview chưa lộ.",
-    "Đai đầu phải chưa sửa: tia can-canh.png (622,205) và (618,285) trúng đai ở y -0,116, còn (620,240) trúng gỗ ở y -0,119. Đai chìm 3 mm trong gỗ.",
-    "Bản đệm trái hở mặt gỗ 2,3 đến 4,6 mm ở giữa, 24 đến 45 mm ở hai mép; vẫn rộng 200 mm.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "85"
+  }
 }

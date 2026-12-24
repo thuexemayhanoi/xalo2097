@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-141",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 3349,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 5044,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.189,
@@ -29,46 +29,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 9.67,
-    "goc-2.png": 3.1,
-    "can-canh.png": 9.41
+    "preview.png": 19.03,
+    "goc-2.png": 6.51,
+    "can-canh.png": 18.44
   },
-  "ram_dinh_mib": 757.8,
+  "ram_dinh_mib": 746.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: vết nứt trông như sợi tóc trắng vắt qua mép thẻ, chìa ra ngoài không khí và đứt ngang ở mép mặt sáng (preview.png, 527-548 × 84-103; can-canh.png, 603-640 × 93-122; object DAOCU-141_vet_nut). Cắt đúng mép thẻ, cho nứt chạy tiếp lên mặt sáng và rẽ nhánh, hoặc bỏ hẳn.",
-    "LỖI KÈM: chữ gãy cạnh khi cận, móc chữ Ừ dính lệch thành cục (can-canh.png, 372-400 × 145-180; D và G 208-295, 502-580 × 160-262; object the_hu_cau_luoi_v2). Mới dùng 3.349 trên 20.000 tam giác, tăng độ mịn chữ.",
-    "LỖI KÈM: hàng ô tiếp điểm trên nắp loang lổ, ô đậm ô nhạt như nhiễu bẩn (can-canh.png, 205-565 × 15-35; object the_dung_gia_tinh, vật liệu VL-008). Dùng một màu kim loại đều.",
-    "Thẻ ghi 'bẻ tab để kích' nhưng không thấy tab nào nhận ra được; ba mấu trắng ở mép trái quá nhỏ (preview.png, 257-268 × 173-268). Làm một tab bẻ rõ ràng.",
-    "Dòng nhỏ mờ ở preview (437-496 × 230-262). Mặt lưng đen trơn (goc-2.png, 170-280 × 60-180).",
-    "Nẹp đen ở khe đế thò hai đầu thẻ (preview.png, 262-270 × 312-322; goc-2.png, 270-280 × 142-147).",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 3.349 tam giác, kích thước 0,188 × 0,128 × 0,164 m, chạm đất, đủ nguồn và giấy phép.",
-    "Chữ DỪNG và SỐ 9 đọc rõ ở preview; ảnh 160 px vẫn đọc được chữ DỪNG.",
-    "Thẻ cắm vào khe đế sâu khoảng 13 mm, không lơ lửng. Chữ và vạch cách mặt sáng không quá khoảng 0,5 mm.",
-    "Đo vết nứt: tia preview.png (547,85) còn trúng vet_nut khi mép thẻ đã hết ở khoảng x 545, tức chìa ra ngoài cỡ 1 mm. Đoạn còn lại từ x 0,02 đến 0,06 nằm dưới tấm sáng nên không thấy.",
-    "Không logo, không địa danh thật.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "85"
+  }
 }

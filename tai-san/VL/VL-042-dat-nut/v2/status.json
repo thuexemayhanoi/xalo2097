@@ -1,0 +1,90 @@
+{
+  "ma": "VL-042",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-042_mau_sach",
+    "VL-042_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.2,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.5,
+    "Do_xuoc": 0.6,
+    "Do_gi": 0.8,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 50.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 68.5,
+    "kiem-lap.png": 29.06,
+    "can-canh.png": 51.93
+  },
+  "tong_giay": 149.8,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 817.7,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Cận cảnh lộ khe là màu tô: đáy khe phẳng một màu nâu đen, nứt nhỏ chạy vắt ngang qua đáy (can-canh.png, 80-340 × 160-306; 480-740 × 60-206). Trong v042 nhân fine với s.inv(gap), thêm đất vụn và tối dần về giữa khe.",
+    "Vài chỗ khe loang thành vết muội đen, mép nhòe (preview.png, 610-640 × 292-320; 783-822 × 285-316; 548-572 × 265-287). Làm mép gãy sắc hơn.",
+    "Từ trên cao, phiến đều cỡ (kiem-lap.png, toàn khung), không có vùng ít nứt.",
+    "Do_gi dùng làm độ rộng khe, tên thông số dễ nhầm; hồ sơ nên ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,41 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép. Tự tương quan kiem-lap.png cao nhất 0,03: không có ô lặp.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cao 1,7 m nhìn dọc mặt 50 m, trời sáng. Đọc ra ngay cánh đồng khô nứt, các phiến cong mép nhẹ.",
+    "Phiến cỡ 0,5 m, khe 3 đến 7 cm so với cọc tiêu 45 cm: đúng tỉ lệ.",
+    "Hai tầng nứt lớn và nhỏ hợp lý. Do_gi mở rộng khe rõ ở năm cầu nhỏ.",
+    "Ảnh 160 px và đen trắng: nhận ra ngay.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "87"
+}

@@ -1,0 +1,90 @@
+{
+  "ma": "VL-043",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-043_mau_sach",
+    "VL-043_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.1,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.1,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.6,
+    "Do_xuoc": 0.4,
+    "Do_gi": 0.6,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_gi",
+  "mat_rong_m": 50.0,
+  "ti_le_bang": 2.0,
+  "giay_render": {
+    "preview.png": 64.13,
+    "kiem-lap.png": 41.31,
+    "can-canh.png": 83.91
+  },
+  "tong_giay": 190.24,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 866.1,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Khe nứt đều bề rộng, mềm, đậm như nét viền trên cầu và tấm phẳng (preview.png, 125-467 × 120-268; 70-468 × 267-376; can-canh.png, 505-560 × 0-450). Cho khe chỗ rộng chỗ mất, mép gãy sắc.",
+    "Từ trên cao, mặt 50 m giống sân lát đá, khối đều cỡ (kiem-lap.png, toàn khung). Vách núi lớn nên tăng Ti_le và dựng hình khối thật.",
+    "Địa y là vết xanh nhạt nhòe, như dính màu (can-canh.png, 46-90 × 48-84; 294-342 × 344-378).",
+    "Vân mặt đá gần thì nhăn như giấy vò (can-canh.png, 560-790 × 180-450).",
+    "Cọc tiêu bị tảng đá trước che hơn nửa (preview.png, 584-602 × 255-287).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 29.004 tam giác bảng mẫu, 3,75 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép. Tự tương quan kiem-lap.png cao nhất 0,04: không có ô lặp.",
+    "Ba tảng đá mẫu rất thuyết phục: thớ nghiêng, khối nứt, ố sắt ở hốc, bụi trên mặt ngửa. Tảng lớn cao gấp mấy lần cọc tiêu, tỉ lệ hợp lý.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cao 1,7 m nhìn dọc mặt 50 m, trời sáng. Mặt nằm ngang đọc ra nền đá nứt, hơi giống đá lát.",
+    "Ảnh 160 px và đen trắng: tảng đá nhận ra ngay.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "87"
+}

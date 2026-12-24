@@ -1,8 +1,8 @@
 {
   "ma": "KX-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac_boi_canh": 87284,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,8 +38,38 @@
   "giay_moi_khung": 9.58,
   "tong_giay_render": 1754,
   "ram_dinh_mib": 1669.4,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Vừa: ở b khối sương bắt đầu cách máy 2,1 m, biển chỉ nằm sâu 0,15 m trong sương nên sạch và sắc, trông như dán lên nền: bien-the-b.png (596-726, 252-540). Sửa: kéo hộp man_cat_b ra sau máy quay (y tới -10), giảm mật độ đoạn đầu để biển có lớp bụi mỏng phủ.",
+    "Vừa: tường cát ở a mềm và nhòe như mây ngoài nét, thiếu mép cuộn sắc: preview.png (0-560, 60-430), clip-a khung 20-44. Lưới vẫn 0,36 m. Sửa: thêm nhiễu chi tiết trong vật liệu khối hoặc lưới mịn hơn ở mặt trước.",
+    "Nhẹ: dải sáng dọc ở clip-a khung 45-60, x khoảng 70-150, y 0-150.",
+    "Nhẹ: ở b còn vệt đèn cây xăng lơ lửng không có thân, bien-the-b.png (258-282, 407-413), và chấm đèn rào (182, 486). Sửa: tắt hai đèn này ở b.",
+    "Nhẹ: ghi_chu chưa nói dùng tệp khong-khoet khi ghép; lớp alpha chỉ có biến thể a. status.json chưa ghi các lỗi trên."
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-017 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a tường cát cao chừng 14 m lăn tới, b đứng trong bão"
+  "ghi_chu": "a tường cát cao chừng 14 m lăn tới, b đứng trong bão",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 14 khung mỗi clip, có khung liền 10-15.",
+    "LỖI CHÍNH CŨ 1 (gờ ngang trồi lên ở a): ĐÃ HẾT. Đo mo-phong-a.npz ở 7 khung: bước nhảy theo chiều cao chỉ 1,10-1,21 lần xung quanh, không còn đỉnh chạy theo thời gian. Xem khung 10-44 không thấy gờ.",
+    "LỖI CHÍNH CŨ 2 (b không đạt tầm nhìn 2 m): HẾT PHẦN LỚN. Biển cách máy 2,5 m rõ. Rào cách 6,5 m giảm tương phản từ 15,2% còn 7,1%, chỉ hiện mờ từng đợt. Cây xăng 11,6 m và xe 13,7 m đã mất, còn một vệt đèn. Mật độ sương 0,95 mỗi mét, tính ra tầm nhìn khoảng 3 m trong sương.",
+    "LỖI CHÍNH CŨ 3 (alpha khoét hình xe, cây xăng, rào): ĐÃ HẾT ở tệp mới lop-alpha-khong-khoet.webm và fx-alpha-khong-khoet.png. Chồng nền tối, sáng, cảnh thật ở khung 1, 18, 35, 55 đều sạch. Tệp cũ vẫn khoét.",
+    "LỖI CŨ (b phẳng, tĩnh, xám): HẾT PHẦN LỚN. Màu giữa khung nay (177, 146, 113). Luồng cát trôi đều sang phải ở mọi cặp khung, khớp hướng gió.",
+    "LỖI CŨ (mép phải bị cắt đứng, vệt sáng dọc): mép cắt đã hết; còn một dải sáng dọc mờ ở cuối clip a.",
+    "Chớp sáng cao nhất: a 1,0, b 0, alpha 1,5 lần mỗi giây. Độ lệch giữa hai khung liền: a 2,0-3,2, b 2,9-6,0 do gió mạnh, không giật ngược, không khung đen.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 87.284 tam giác. Cache a đủ 120 tệp VDB và npz; b dùng khối vật liệu nên không cần cache.",
+    "Phiếu 5 câu: 160 px a nhận ra ngay, b nhận ra nhờ biển nổi giữa màn cát; đen trắng tách nền; màu cát đúng mùa 3; chất bụi ở a hơi nhòe; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "86"
 }

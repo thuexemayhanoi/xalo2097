@@ -1,8 +1,8 @@
 {
   "ma": "KX-008",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac_boi_canh": 2380,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,8 +37,39 @@
   "giay_moi_khung": 7.16,
   "tong_giay_render": 873,
   "ram_dinh_mib": 1252.5,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Vừa: lop-alpha.webm và fx-alpha.png bị nhà mẫu khoét. Chân lửa mái cắt thành đường răng cưa theo xà, fx-alpha.png y khoảng 235-270 (x 225-715), khung clip y 120-133 (x 112-350). Ghép sang nhà khác sẽ lộ. ghi_chu không cảnh báo, chỉ có biến thể a. Sửa: đặt D.lop_tron = True trong k008 (cong-cu/v2/kx/kx_004.py) như k017 đã làm, xuất thêm b, ghi rõ dùng tệp nào.",
+    "Vừa: ba ngọn lửa cửa sổ trong lớp alpha ngả xám như hơi nước khi ghép lên nền tối, khung 20 (115-160, 125-195), (222-265, 125-195), (300-345, 125-195). Do lửa cháy trắng mà alpha chỉ khoảng 0,5. Sửa: tăng độ đặc lửa hoặc xuất riêng lớp cộng sáng.",
+    "Vừa: ở b lửa nhỏ mà tường sáng y như a, cửa sổ phải không cháy vẫn có đèn lửa. Sửa: cho năng lượng bốn đèn anh_lua theo bien_the, tắt anh_lua_2 ở b.",
+    "Nhẹ: lửa cửa sổ là cụm tròn lơ lửng, đáy không chạm bậu, nhìn xuyên thấy nhà xa vì sau tường không có phòng: bien-the-b.png (243-303, 320-398), (443-500, 320-390). Sửa: hạ nguồn lửa xuống bậu, thêm vách tối phía sau.",
+    "Nhẹ: khói đen chìm vào trời đêm, trong clip khó thấy cột khói lớn.",
+    "Hồ sơ: KX-008.py chưa vào git lúc kiểm. status.json chỉ ghi giới hạn chung, chưa ghi các lỗi trên."
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-008 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Mô phỏng một lần, lưu bộ nhớ đệm trong v2/cache để cảnh khác nạp lại; b mới bén lửa"
+  "ghi_chu": "Mô phỏng một lần, lưu bộ nhớ đệm trong v2/cache để cảnh khác nạp lại; b mới bén lửa",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Chấm V2 lần đầu. Xem V1, preview, bien-the-b, fx-alpha cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha; đo cả 60 khung, xem 12 khung mỗi clip và khung liền 30-35.",
+    "Lửa mái cao, có lưỡi lửa tách rời, khói đen cuộn, đổi hình liên tục, không lặp khung. Độ lệch giữa hai khung liền: a tới 3,5, b tới 1,4 mức sáng, không giật, không khung đen.",
+    "Chớp sáng cao nhất ở một vùng nhỏ: a 1,0, b 1,0, alpha 1,0 lần mỗi giây. Dưới mức 3.",
+    "Yêu cầu Excel \"mô phỏng một lần, lưu bộ nhớ đệm dùng lại\": ĐẠT. Có mo-phong-a.npz và b.npz, mỗi bản đủ 120 tệp VDB, khối gắn vào KX-008_goc.",
+    "Hai biến thể khác rõ: a cháy cả mái, b mới bén ở hai cửa sổ.",
+    "Ánh lửa hắt lên đất, thùng gỗ, tường, chập chờn chừng 12%. Nhưng độ sáng tường ở a và b bằng nhau: 121,5 và 121,5.",
+    "Lớp alpha chồng nền tối, sáng, xám ở khung 1, 20, 40, 60: bốn góc bằng 0, khói đẹp. Lửa cửa sổ trên nền tối ngả xám (131, 117, 107), trong clip là (248, 205, 178).",
+    "Kỹ thuật: .blend mở được, đơn vị mét, gốc ở (0, 0, 0), có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 2.380 tam giác.",
+    "Phiếu 5 câu: 160 px nhận ra đám cháy; đen trắng tách nền; cam nóng trên xanh đêm lạnh; ra chất lửa, gạch, vữa; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây). Chưa chạy lại bước đổi npz thành VDB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "86"
 }

@@ -1,0 +1,95 @@
+{
+  "ma": "VL-032",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-032_mau_sach",
+    "VL-032_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.06,
+    "Do_xuoc": 0.1,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.65,
+    "Do_xuoc": 0.2,
+    "Do_gi": 0.2,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0
+  },
+  "dai_quet": "Do_ban",
+  "mat_rong_m": 20.0,
+  "ti_le_bang": 12.0,
+  "giay_render": {
+    "preview.png": 60.01,
+    "kiem-lap.png": 27.65,
+    "can-canh.png": 52.17
+  },
+  "tong_giay": 140.8,
+  "thong_so_khong_tac_dung": [
+    "Do_gi"
+  ],
+  "ram_dinh_mib": 814.4,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: ô cửa sáng đèn là mảng be phẳng, đục, như dán bìa lên kính. Thấy ở cả ba ảnh (preview.png, 655-682 × 160-192; 623-649 × 272-301; 773-799 × 187-216; 764-792 × 331-362; can-canh.png, 403-563 × 240-405; kiem-lap.png, 628-740 × 56-124; 117-172 × 141-209). Sửa trong v032: cho sáng dần từ trần xuống, thêm rèm và bóng đồ đạc, mỗi ô khác độ sáng và màu, tăng phát sáng, giữ lớp phản chiếu phía trước.",
+    "LỖI KÈM: ảnh kiểm lặp quá tối, chưa chứng minh được yêu cầu 20 m. Render lại với nền trời để kính có gì mà phản chiếu.",
+    "Ô sáng đèn hiện cả trên mái nằm ngang (preview.png, 763-795 × 243-277). Chặn theo hướng pháp tuyến.",
+    "Năm cầu nhỏ gần như giống nhau, không thấy tác dụng của Do_ban (preview.png, 26-472 × 382-446).",
+    "Đỉnh tháp cao bị cắt khỏi khung (preview.png, 595-727 × 0-5).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 8.940 tam giác bảng mẫu, 0,42 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Ô kính 1,4 × 2,1 m, tháp mẫu 6,2 × 6,0 × 16,8 m: đúng tỉ lệ nhà thật. Nẹp nhôm, rèm, vệt nước chảy từ mép trên đều có lý do. Phản chiếu gãy theo từng ô rất giống mặt kính thật.",
+    "Ảnh 160 px và đen trắng: nhận ra tòa nhà kính.",
+    "Mã nút v032: ô sáng đèn phát sáng 0,22, một màu phẳng, không có gì phía trong.",
+    "Ảnh thử riêng dưới trời sáng: ô đèn vẫn là tấm be đục, các ô còn lại đều một màu xanh đen.",
+    "kiem-lap.png gần như đen (độ sáng trung bình 14/255). Thấy ô đèn rải không theo hàng, nhưng không soi được kính, rèm và vệt bẩn ở mặt 20 m.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "87"
+}

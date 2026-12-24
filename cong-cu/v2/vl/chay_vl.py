@@ -38,12 +38,12 @@ def run(code, fast=False):
     app = c.get('ung_dung', 'panel'); getattr(bang_mau, app, None) and getattr(bang_mau, app)(B, clean, dirty)
     if not hasattr(bang_mau, app): getattr(importlib.import_module('mau_ung_dung'), app)(B, clean, dirty)
     # mặt rộng để soi vết lặp: đặt xa bảng, máy quay thẳng góc
-    W = c.get('rong', 6.0); me = B.grid(2, 2, lambda u, v: ((u - .5) * W / S, (v - .5) * W * 9 / 16 / S, 0)); far = B.link('mat_rong', me, dirty if c.get('lap_ban', True) else clean, (0, 60 / S, 0))
+    xa = 60 if S <= 2 else 60 * S; W = c.get('rong', 6.0); me = B.grid(2, 2, lambda u, v: ((u - .5) * W / S, (v - .5) * W * 9 / 16 / S, 0)); far = B.link('mat_rong', me, dirty if c.get('lap_ban', True) else clean, (0, xa / S, 0))
     def mk(name, loc, to, lens=50, ortho=None):
         q = bpy.data.objects.new(f'{code}_v2_{name}', bpy.data.cameras.new(name)); B.col.objects.link(q); q.location = loc; q.rotation_euler = (Vector(to) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); q.data.lens = lens; q.data.clip_start = .005; q.data.clip_end = 500
         if ortho: q.data.type = 'ORTHO'; q.data.ortho_scale = ortho
         return q
-    c1 = mk('camera_lap', (0, 60, 30), (0, 60, 0), ortho=W * .985); c1.rotation_euler = (0, 0, 0)
+    c1 = mk('camera_lap', (0, xa, 30), (0, xa, 0), ortho=W * .985); c1.rotation_euler = (0, 0, 0)
     sun = bpy.data.lights.new(code + '_v2_nang', 'SUN'); sun.energy = 2.6; sun.angle = .03; so = bpy.data.objects.new(code + '_v2_nang', sun); B.col.objects.link(so); so.rotation_euler = (math.radians(58), 0, math.radians(35))
     c2 = mk('camera_can', (-.47 * S, -1.62 * S, .92 * S), (-.47 * S, -.40 * S, .18 * S), c.get('can', 85))
     if c.get('chinh'):
