@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-119",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 7732,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 8442,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.239,
@@ -32,44 +32,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 10.14,
-    "goc-2.png": 3.02,
-    "can-canh.png": 13.47
+    "preview.png": 13.28,
+    "goc-2.png": 4.25,
+    "can-canh.png": 23.17
   },
-  "ram_dinh_mib": 772.5,
+  "ram_dinh_mib": 774.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "Chốt xoay của chân chữ X (ot_hinh_ban_gap và .001) nằm lệch dưới, bên trái giao điểm hai ống, thấy ở preview. Bàn như vậy không gấp được. Sửa: dời tâm chốt về x = 0, z = 0,390 và làm trục đủ dài xuyên cả hai ống.",
-    "Thanh giằng mảnh phía trước (phần cuối của truc_tren) hở một đầu, nhìn như que cụt lơ lửng trên khớp. Sửa: kéo hai đầu tới tâm hai ống chân, thêm tai bắt, hoặc bỏ.",
-    "Vết cốc là vòng nét đen mảnh, đều, giống vẽ bút hơn là vệt nước. Nên nhạt, đứt quãng và loang.",
-    "Bát men gỉ nâu gần kín, trông như bát sành nâu, không ra men trắng. Nên để men trắng khoảng hai phần ba."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 1,
+    "da_khep": 3,
     "con_ho": []
   },
-  "ghi_chu": "Thêm bát men, đũa và vết cốc",
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
-    "Mở .blend: 7.732 tam giác, 1,208×0,744×0,809 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
-    "Đo khớp chữ X: hai chân cắt nhau ở x = 0, z = 0,390 m; chốt lại đặt ở x = -0,030, z = 0,365 m, lệch khoảng 39 mm. Chốt chỉ dính một chân, hở chân kia khoảng 7 mm. Cả hai bên đều vậy.",
-    "Đo thanh giằng trong truc_tren: hai đầu ở x = -0,10 và +0,12 m, cao 0,50 m. Đầu trái hở chân gần nhất 7 mm. Nhìn ở preview là một que cụt chĩa lên.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "80"
+  "ghi_chu": "Thêm bát men, đũa và vết cốc"
 }

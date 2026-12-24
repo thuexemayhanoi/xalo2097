@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-117",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 6370,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 6290,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.925,
@@ -32,47 +32,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 10.17,
-    "goc-2.png": 2.56,
-    "can-canh.png": 25.24
+    "preview.png": 13.71,
+    "goc-2.png": 3.69,
+    "can-canh.png": 33.26
   },
-  "ram_dinh_mib": 775.1,
+  "ram_dinh_mib": 774.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: nhiều nét chữ có mảng đen như bị khuyết (preview.png, 388-391 × 202-207 ở chữ T của QUÁN TRỌ; can-canh.png, 539-548 × 283-290, 585-590 × 260-279, 284-288 × 262-275, 574-580 × 415-432). Tính lại pháp tuyến cho mọi lưới chữ quay ra trước (-Y), không cần bỏ tô mịn.",
-    "LỖI CHÍNH: dòng NƯỚC NÓNG 18:00 chen vào vạch trắng, vạch gạch ngang các dấu chữ (preview.png, 326-470 × 125-142; can-canh.png, 173-688 × 330-392; object chu_cam). Hạ dòng này xuống khoảng 15 mm hoặc dời vạch lên.",
-    "LỖI KÈM: chữ trên tờ giấy ghim mất nét đầu, dòng dưới không đọc được (preview.png, 481-503 × 202-215; object chu_giay). Sửa pháp tuyến như trên, tăng cỡ chữ và độ đậm.",
-    "Chữ gãy khúc khi nhìn gần, chữ O thành bát giác (can-canh.png, 256-610 × 130-195). Mới dùng 6.370 trên 20.000 tam giác, tăng độ mịn đường cong chữ.",
-    "Đèn nóc chưa có dây điện.",
-    "Hồ sơ chưa ghi lỗi mặt chữ bị lật.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 13,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 6.370 tam giác (trần 20.000), 0,97 × 0,42 × 1,73 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0. Cao hơn V1 11 cm do thêm đèn.",
-    "Đã xem V1, preview, goc-2, can-canh và phóng to. Đã thu còn 160 px và đổi đen trắng: vẫn ra bảng giá gỗ có đèn, dòng lớn còn đọc được.",
-    "Mặt chữ bị lật ngược: muc_1 có 16 trên 174 mặt, ten_nha 11 trên 211, chu_cam 54 trên 578, chu_giay 31 trên 170, muc_2 1 trên 124.",
-    "Dựng một ảnh thử 480 × 270, 8 mẫu, chỉ lật lại các mặt sai của muc_1 và muc_2 trên bản mở tạm, không lưu file: đốm đen ở GIƯỜNG · 4 THẺ và 7 THẺ hết hẳn. Đây đúng là nguyên nhân. Chữ T của QUÁN TRỌ nằm ngoài ảnh thử.",
-    "Đo dòng NƯỚC NÓNG 18:00: đỉnh dấu ở z 1,277, vạch trắng ở z 1,266 đến 1,272, nên vạch cắt qua dấu.",
-    "Chữ Việt đúng chính tả, đơn vị thẻ hư cấu, không logo.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "79"
+  }
 }

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-125",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac": 13389,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 13399,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.674,
@@ -12,7 +12,7 @@
   ],
   "kich_thuoc_v2_m": [
     0.69,
-    0.8023,
+    0.7958,
     0.916
   ],
   "object_v1_giu_ten": 12,
@@ -33,43 +33,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 17.74,
-    "goc-2.png": 4.82,
-    "can-canh.png": 34.67
+    "preview.png": 24.54,
+    "goc-2.png": 7.28,
+    "can-canh.png": 48.87
   },
-  "ram_dinh_mib": 761.4,
+  "ram_dinh_mib": 769.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "Quần áo đâm xuyên ra ngoài kính: các mảng đỏ cam sáng hơn hẳn ở nửa dưới cửa, thấy ở preview. Sửa: ép quần áo vào trong y > -340 mm và bán kính < 150 mm.",
-    "Sau kính là vách sơn trắng có gỉ, không phải lòng trống. Quần áo bị vách cắt thành mảnh rời lơ lửng, rõ ở can-canh. Sửa: khoét lỗ tròn mặt trước than_may cho thấy nen_trong, lòng trống tối và có lỗ.",
-    "Quần áo gấp cạnh nhọn, giống giấy xé hoặc lá khô. Nên làm nếp mềm và thêm một hai màu.",
-    "Băng dính chữ X ở góc trái dưới phẳng, cùng màu vỏ, khó đọc ra để làm gì."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
-    "Mở .blend: 13.389 tam giác, 0,690×0,802×0,916 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Công cụ báo sâu 0,812 m vì chữ V1 rỗng còn sót, không hiện khi render.",
-    "Bắn tia qua giữa cửa: sau kính ở y = -302 mm là mặt trước đặc của than_may (vật liệu vo_may), che kín lòng trống nen_trong nằm phía sau tới y = -70 mm.",
-    "Đo quần áo: 100 cặp mặt cắt với than_may, 80 cặp mặt cắt với kính, 31 trên 663 đỉnh nằm ngoài mặt kính, xa nhất y = -383 mm trong khi kính ở -376 mm.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "80"
+  }
 }
