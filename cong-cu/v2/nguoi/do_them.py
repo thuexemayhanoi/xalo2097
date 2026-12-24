@@ -212,7 +212,7 @@ def gap_mep(s, o, toi_da=.016, ho=.0022):
     bm.to_mesh(o.data); bm.free(); o.data.update(); return o
 def B_goc(s):
     """Góc nghỉ giữa xương gốc và hai xương đùi, để bộ điều khiển chỉ đo phần gập thêm."""
-    B = s.rig.data.bones; r = B['root'].matrix_local.to_quaternion(); return [r.rotation_difference(B['upperleg01.' + k].matrix_local.to_quaternion()).angle for k in 'LR']
+    B = s.rig.data.bones; r = B['root'].matrix_local.to_quaternion(); G2 = [r.rotation_difference(B['upperleg01.' + k].matrix_local.to_quaternion()).angle for k in 'LR']; return [min(a, math.tau - a) for a in G2]   # góc luôn lấy phần nhỏ hơn 180 độ
 def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=34, cot=72, day=.003, ho=0., seed=1, chan=True, bo_tay=True, dau=None, ngoi=0.):
     """Tấm vải rủ quanh thân từ góc g0 tới g1 (độ, 0 = trước mặt, 90 = bên trái nhân vật), từ cao z0 xuống z1. Bán kính chỉ tăng khi đi xuống như vải treo."""
     bv = cay(s, True, not bo_tay); G_ = random.Random(seed); kin = abs(g1 - g0) >= 359.9; n = cot if kin else cot + 1; yc = -.01; R_ = np.zeros((hang + 1, n)); ph = [G_.uniform(0, 6.28) for _ in range(4)]
@@ -240,7 +240,7 @@ def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=
             u = max(0, min(1, (zh - v.co.z) / .16)); t = abs(v.co.x) / q_; kb.data[v.index].co = v.co + Vector((v.co.x * .10 * u * max(0, t - .6) * 2.5, ngoi * u * (math.exp(-(v.co.x / .045) ** 2) * .60 + 1.9 * max(0, t - .62) ** 1.3 / .38 ** 1.3), 0))
         d_ = kb.driver_add('value').driver; d_.type = 'SCRIPTED'
         for i, b in enumerate('LR'): w_ = d_.variables.new(); w_.name = 'g' + b; w_.type = 'ROTATION_DIFF'; w_.targets[0].id = w_.targets[1].id = s.rig; w_.targets[0].bone_target = 'root'; w_.targets[1].bone_target = 'upperleg01.' + b
-        g0_ = B_goc(s); d_.expression = f'min(1,max(0,(min(abs(gL-{g0_[0]:.4f}),abs(gR-{g0_[1]:.4f}))-.55)/.75))'
+        g0_ = B_goc(s); d_.expression = f'min(1,max(0,(min(abs(min(gL,6.28319-gL)-{g0_[0]:.4f}),abs(min(gR,6.28319-gR)-{g0_[1]:.4f}))-.5)/.5))'
     return ngoai_ao(s, o, max(.004, off * .7))
 def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=0., goc=0., ben=None):
     """Miếng phẳng ôm theo mặt áo: túi, bảng tên, miếng vá, dây phản quang. tam = (x, z); ben='L'/'R' chiếu từ bên hông."""

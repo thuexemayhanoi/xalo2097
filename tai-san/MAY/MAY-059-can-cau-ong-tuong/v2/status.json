@@ -1,0 +1,88 @@
+{
+  "ma": "MAY-059",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 138214,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    27.65,
+    28.28,
+    60.0
+  ],
+  "kich_thuoc_v2_m": [
+    27.18,
+    28.647,
+    60.009
+  ],
+  "object_v1_giu_ten": 101,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 38,
+  "khop": [
+    "MAY-059_khop_xe_con",
+    "MAY-059_khop_cap",
+    "MAY-059_khop_moc",
+    "MAY-059_khop_cum_banh_1",
+    "MAY-059_khop_banh_1_truoc_trai",
+    "MAY-059_khop_banh_1_truoc_phai",
+    "MAY-059_khop_banh_1_sau_trai",
+    "MAY-059_khop_banh_1_sau_phai",
+    "MAY-059_khop_cum_banh_2",
+    "MAY-059_khop_banh_2_truoc_trai",
+    "MAY-059_khop_banh_2_truoc_phai",
+    "MAY-059_khop_banh_2_sau_trai",
+    "MAY-059_khop_banh_2_sau_phai",
+    "MAY-059_khop_cum_banh_3",
+    "MAY-059_khop_banh_3_truoc_trai",
+    "MAY-059_khop_banh_3_truoc_phai",
+    "MAY-059_khop_banh_3_sau_trai",
+    "MAY-059_khop_banh_3_sau_phai",
+    "MAY-059_khop_cum_banh_4",
+    "MAY-059_khop_banh_4_truoc_trai",
+    "MAY-059_khop_banh_4_truoc_phai",
+    "MAY-059_khop_banh_4_sau_trai",
+    "MAY-059_khop_banh_4_sau_phai"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-059.blend"
+  ],
+  "vat_lieu": [
+    "MAY-059_VL-001",
+    "MAY-059_VL-002",
+    "MAY-059_VL-010",
+    "MAY-059_VL-017",
+    "MAY-059_VL-021",
+    "MAY-059_cau_vang_dat",
+    "MAY-059_cau_vang_sam",
+    "MAY-059_cau_xam_than",
+    "MAY-059_gam_xe",
+    "MAY-059_nha_xanh",
+    "MAY-059_quan_co_do",
+    "MAY-059_quan_co_go",
+    "MAY-059_sat_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 59,
+  "giay_render": {
+    "preview.png": 19.1,
+    "goc-02.png": 13.39,
+    "goc-03.png": 14.54,
+    "goc-04.png": 25.68,
+    "can-canh.png": 45.0,
+    "turn.mp4": 175.1
+  },
+  "ram_dinh_mib": 992.2,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-059",
+  "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

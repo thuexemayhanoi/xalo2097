@@ -59,17 +59,58 @@ def chay(manh, tinh, F=120, day_=None, buoc=10):
         for i, o in enumerate(X): m = o.evaluated_get(dg).matrix_world; P[f - 1, i] = m.translation; Q[f - 1, i] = np.array(m.to_3x3())
     bpy.ops.rigidbody.world_remove(); [bpy.data.objects.remove(o) for o in tam]; bpy.context.window.scene = cu; bpy.data.scenes.remove(sc); bpy.data.collections.remove(C); return P, Q
 
-def giu_xuong(manh, P, Q, nguong=.085):
-    """Bộ giải đôi khi hất mảnh chồng nhau bay ngược lên. Mảnh nào vọt lên quá nhanh thì cho rơi tự do từ lúc đó tới mặt đống đổ nát."""
-    P, Q = P.copy(), Q.copy(); n = 0; cuoi = P[-1].copy(); xau = [i for i in range(len(manh)) if (np.diff(P[:, i, 2]) > nguong).any() or P[:, i, 2].max() > manh[i]['c'][2] + .35]; tot = np.array([i for i in range(len(manh)) if i not in set(xau)])
-    for i in xau:
-        dz = np.diff(P[:, i, 2]); f0 = int(np.argmax(dz > nguong)) if (dz > nguong).any() else int(np.argmax(P[:, i, 2] > manh[i]['c'][2] + .35)); f0 = max(1, f0); v = P[f0, i] - P[f0 - 1, i]; v = np.clip(v, (-.10, -.12, -.25), (.10, .06, .02)); p = P[f0, i].copy(); p[2] = min(p[2], manh[i]['c'][2]); r = max(.05, float(np.abs(manh[i]['V']).max(0).min())); nam = False; n += 1; q0 = Q[f0, i].copy()
-        for f in range(f0 + 1, len(P)):
-            if not nam:
-                v[2] -= 9.81 / 576; p = p + v; k = np.hypot(cuoi[tot, 0] - p[0], cuoi[tot, 1] - p[1]) < .45; day = max(r, float(cuoi[tot][k, 2].max()) + r * .8 if k.any() else r)
-                if p[2] <= day: p[2] = day; nam = True
-            P[f, i] = p; Q[f, i] = q0
+def giu_xuong(manh, P, Q, nguong=.085, tinh=()):
+    """Bộ giải đôi khi hất mảnh chồng nhau bay ngược lên hoặc để mảnh kẹt giữa không trung. Mảnh như vậy được cho rơi tự do từ lúc đó;
+    chỗ đáp là mặt đỡ ngay bên dưới tại đúng khung đang xét, và đáp rồi thì chỉ có thể lún thêm, không nhích lên. tinh: [(tâm, kích thước, góc xoay)] vật đứng yên đỡ được mảnh."""
+    P, Q = P.copy(), Q.copy(); N = len(manh); Rn = np.array([.5 * float(np.ptp(q['V'], axis=0).max()) for q in manh]); T0 = np.array([int(q.get('t', 1)) for q in manh]); W = [np.einsum('fj,vj->fv', Q[:, i, 2], np.asarray(q['V'], float)) for i, q in enumerate(manh)]; tren, duoi_ = np.stack([w.max(1) for w in W], 1), np.stack([-w.min(1) for w in W], 1)   # đỉnh và đáy của từng mảnh so với tâm, theo khung
+    def do_(f, i, p):   # độ cao tâm khi mảnh i nằm lên mặt đỡ ngay dưới điểm p: mảnh khác ở thấp hơn, hộp đứng yên, mặt đất
+        z = 0.; k = (np.hypot(P[f, :, 0] - p[0], P[f, :, 1] - p[1]) < (Rn + Rn[i]) * .5) & (P[f, :, 2] < p[2] - .02); k[i] = False
+        if k.any(): z = max(z, float((P[f, k, 2] + tren[f, k] * .8).max()))
+        for c, kt, r in tinh:
+            a = -r[2]; dx, dy = p[0] - c[0], p[1] - c[1]; u, v = dx * math.cos(a) - dy * math.sin(a), dx * math.sin(a) + dy * math.cos(a)
+            if abs(u) < kt[0] / 2 + Rn[i] * .4 and abs(v) < kt[1] / 2 + Rn[i] * .4 and c[2] + kt[2] / 2 < p[2]: z = max(z, c[2] + kt[2] / 2)
+        return z + duoi_[f, i]
+    def roi(i, f0):
+        tren[f0 - 1:, i], duoi_[f0 - 1:, i] = tren[f0 - 1, i], duoi_[f0 - 1, i]; v = P[f0, i] - P[f0 - 1, i]; v = np.clip(v, (-.10, -.12, -.25), (.10, .06, .0)); p = P[f0 - 1, i].copy(); q0 = Q[f0 - 1, i].copy(); nam = False
+        for f in range(f0, len(P)):
+            v[2] -= 9.81 / 576; m = p + v; day = do_(f, i, p)
+            if m[2] <= day: m[2] = min(p[2], day); v[:] = 0; nam = True
+            elif nam: m[:2] = p[:2]
+            p = m; P[f, i] = p; Q[f, i] = q0
+    n = 0
+    for lan in range(3):   # xử từ thấp lên cao, ba lượt vì mảnh trên tựa vào mảnh dưới
+        dz = np.diff(P[:, :, 2], axis=0); xau = {}
+        for i in range(N):
+            if T0[i] >= len(P) - 2: continue   # chưa rời khỏi sàn thì để yên
+            k = np.where((dz[:, i] > (nguong if lan == 0 else .03)) & (np.arange(len(dz)) >= T0[i]))[0]
+            if len(k): xau[i] = int(k[0])
+            elif P[:, i, 2].max() > manh[i]['c'][2] + .35: xau[i] = int(np.argmax(P[:, i, 2] > manh[i]['c'][2] + .35))
+            else:   # đứng yên ở cuối mà dưới không có gì đỡ
+                f = len(P) - 1; w = np.abs(P[f, i] - P[f - 10, i]).max()
+                if w < .03 and P[f, i, 2] - do_(f, i, P[f, i]) > .30: tm = np.where(np.abs(P[:, i] - P[f, i]).max(1) > .05)[0]; xau[i] = max(int(T0[i]), int(tm[-1]) if len(tm) else 1)
+        for i in sorted(xau, key=lambda i: P[-1, i, 2]): roi(i, max(1, xau[i])); n += lan == 0
+        if not xau: break
+    for lan in range(3):   # soi lại bằng phép kiểm độc lập, mảnh nào còn treo thì thả từ lúc nó khựng
+        T_ = kiem_treo(manh, P, Q, tinh)['tat_ca']
+        for i, f, z in T_: d = np.where(np.abs(np.diff(P[:f, i], axis=0)).max(1) > .02)[0]; roi(i, max(1, int(T0[i]) + 1, int(d[-1]) if len(d) else 1))
+        if not T_: break
     return P, Q, n
+
+def kiem_treo(manh, P, Q, tinh, khe=.45):
+    """Đo lại kết quả cuối: mảnh đã rời sàn mà đứng yên giữa không trung, và bước nhích lên lớn nhất sau khi rời."""
+    top = np.stack([np.einsum('fj,vj->fv', Q[:, i, 2], np.asarray(q['V'], float)).max(1) for i, q in enumerate(manh)], 1); bot = np.stack([np.einsum('fj,vj->fv', Q[:, i, 2], np.asarray(q['V'], float)).min(1) for i, q in enumerate(manh)], 1); Rn = np.array([.5 * float(np.ptp(q['V'], axis=0).max()) for q in manh]); treo = []; len_ = 0.
+    for i, q in enumerate(manh):
+        t = int(q.get('t', 1))
+        if t >= len(P) - 2: continue
+        len_ = max(len_, float(np.diff(P[t:, i, 2]).max())); d = np.abs(np.diff(P[t:, i], axis=0)).max(1)
+        for f in range(t + 14, len(P), 6):
+            if d[min(len(d) - 1, f - t - 1)] > .004: continue
+            k = (np.hypot(*(P[f, :, :2] - P[f, i, :2]).T) < (Rn + Rn[i]) * .9) & (P[f, :, 2] < P[f, i, 2]); k[i] = False; z = float((P[f, k, 2] + top[f, k]).max()) if k.any() else 0.
+            for c, kt, r in tinh:
+                a = -r[2]; dx, dy = P[f, i, 0] - c[0], P[f, i, 1] - c[1]; u, v = dx * math.cos(a) - dy * math.sin(a), dx * math.sin(a) + dy * math.cos(a)
+                if abs(u) < kt[0] / 2 + Rn[i] and abs(v) < kt[1] / 2 + Rn[i]: z = max(z, c[2] + kt[2] / 2)
+            if P[f, i, 2] + bot[f, i] - z > khe: treo.append((i, f + 1, round(float(P[f, i, 2]), 2))); break
+    return dict(tat_ca=treo, treo=treo[:12], so_treo=len(treo), nhich_len_m=round(len_, 3))
 
 def va_cham(manh, P, toi_thieu=1.6):
     """Tìm lúc mảnh đang rơi bị hãm đột ngột: trả [khung, x, y, z, năng lượng J, 0], gộp các chỗ gần nhau."""

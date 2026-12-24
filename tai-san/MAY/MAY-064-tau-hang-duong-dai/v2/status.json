@@ -98,5 +98,8 @@
   },
   "ram_dinh_mib": 1044.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-064",
-  "ghi_chu": "Đầu máy và 15 toa, toa 15 đỏ sẫm, không số, có đèn riêng. Các toa cùng kiểu dùng chung lưới. Khớp: 34 trục bánh, hai thanh truyền đầu máy."
+  "ghi_chu": "Đầu máy và 15 toa, toa 15 đỏ sẫm, không số, có đèn riêng. Các toa cùng kiểu dùng chung lưới. Khớp: 34 trục bánh, hai thanh truyền đầu máy.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

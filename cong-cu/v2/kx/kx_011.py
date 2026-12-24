@@ -119,8 +119,8 @@ def k012(D):  # bê tông sập nhiều lớp: góc nhà ba sàn, sàn trên rơ
         for i in range(300):
             z = G.choice([w for w, t in zip((9, 6, 3), tt) if t < 900]); s = G.uniform(.04, .17) * (1.35 if i % 9 == 0 else 1); V = np.array([(x * s * G.uniform(.35, 1), y * s * G.uniform(.35, 1), w * s * G.uniform(.3, 1)) for x in (-.5, .5) for y in (-.5, .5) for w in (-.5, .5)]); A.append(dict(V=V, F=FB, c=np.array((G.uniform(-3.5, 3.5), G.uniform(-.25, 4.8), z - .28)), m=s ** 3 * 1200, t=tt[(9, 6, 3).index(z)] + G.randint(2, 18), v=(G.gauss(0, .9), -G.uniform(0, 2.2), G.gauss(-.5, .5)), w=tuple(G.gauss(0, 4) for _ in range(3))))
         CAN = [((0, 0, -.5), (40, 40, 1), (0, 0, 0)), ((0, 6.2, 4.5), (8, 1.5, 9), (0, 0, 0)), hop_can(*XE, (0, 0, .48), (1.95, 4.5, .82)), hop_can(*XE, (0, .25, 1.10), (1.55, 2.2, .58)), hop_can(*RAO, (0, 0, .35), (1.9, .56, .70))]
-        P, Q = vr.chay(A, CAN, buoc=8); P, Q, so = vr.giu_xuong(A, P, Q)
-        T1 = [min(q['t'] + 1, 121) for q in A]; dat_ = lambda ten, B, i0, vl, **kw: vr.dat(D, k, ten, B, P[:, i0], Q[:, i0], vl, **kw); idx = np.arange(nl)
+        P, Q = vr.chay(A, CAN, buoc=8); P, Q, so = vr.giu_xuong(A, P, Q, tinh=CAN)
+        T1 = [min(q['t'] + 1, 121) for q in A]; lo_ = vr.kiem_treo(A, P, Q, CAN); lo_.pop('tat_ca'); print('V2_KX012 kiểm treo', k, lo_, flush=True); dat_ = lambda ten, B, i0, vl, **kw: vr.dat(D, k, ten, B, P[:, i0], Q[:, i0], vl, **kw); idx = np.arange(nl)
         dat_('khoi_lon', [dict(V=q['V'], F=q['ngoai']) for q in A[:nl]], idx, be); dat_('mat_gay', [dict(V=q['V'], F=q['gay']) for q in A[:nl]], idx, gay)
         W = []; IT = []   # cốt thép mắc trong tấm sàn vỡ, thò ra hai đầu, hơi oằn
         for i, q in enumerate(A[:nl]):
