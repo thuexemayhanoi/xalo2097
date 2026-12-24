@@ -1,8 +1,8 @@
 {
   "ma": "VL-036",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -31,6 +31,10 @@
     "Hat_giong": [
       0,
       100
+    ],
+    "Vet_lop": [
+      0,
+      1
     ]
   },
   "gia_tri_sach": {
@@ -51,45 +55,18 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 54.73,
-    "kiem-lap.png": 31.3,
-    "can-canh.png": 68.04
+    "preview.png": 127.5,
+    "kiem-lap.png": 60.73,
+    "can-canh.png": 100.99
   },
-  "tong_giay": 154.51,
+  "tong_giay": 289.78,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 839.8,
+  "ram_dinh_mib": 858.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: sai yêu cầu 'không lộ vết lặp ở mặt rộng 50 m'. Cụm vệt lốp lặp mỗi 8,6 m, cả mặt thành tấm tôn sọc (kiem-lap.png, toàn khung; vệt đôi ở x ≈ 90, 232, 370, 510, 650, 790). Trong v036 bỏ PINGPONG; cho mỗi làn vị trí, bề rộng, độ mờ riêng theo số ngẫu nhiên, có làn cong, có làn cắt chéo, có khoảng trống.",
-    "LỖI KÈM: vệt lốp gắn chết vào vật liệu, không có thanh chỉnh để tắt. Sân, vách hoặc mái phủ tuyết nén đều dính vệt xe (hai cầu ở preview.png, 150-190 × 120-265 và 338-380 × 120-265). Thêm thông số Vet_xe từ 0 đến 1 và ghi vào hồ sơ.",
-    "Cận cảnh, ô gai là hình bình hành sạch, viền đều như cắt giấy (can-canh.png, 85-340 × 0-450). Làm mòn, lấp tuyết và gãy vài ô.",
-    "Phần tuyết không có vệt gần như trống, không thấy cục nén hay hạt (can-canh.png, 400-800 × 0-450).",
-    "Chỗ bóng băng nhăn như giấy bạc (preview.png, 830-900 × 290-385; 745-800 × 305-385).",
-    "Do_gi vô hiệu, hồ sơ có ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,89 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
-    "Đo vết lặp trên kiem-lap.png: cả cụm vệt lốp lặp lại đúng mỗi 140 px, bằng 8,6 m. Tương quan cột 0,93 ở 140 px, 0,88 ở 279 px, 0,98 ở 419 px. Mã nút dùng PINGPONG 4,3 trên trục x, chu kỳ 8,6 m, khớp số đo.",
-    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Một vệt lốp trông rất thật: gai chữ V, bờ tuyết hai bên, chỗ trượt bóng băng. Nhưng thấy cả dãy vệt song song cách đều tới chân trời.",
-    "Vệt lốp rộng khoảng 34 cm so với cọc tiêu 45 cm: hợp lốp xe tải.",
-    "Ảnh 160 px và đen trắng: nhận ra vết xe trên tuyết.",
-    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "90"
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
+  ]
 }

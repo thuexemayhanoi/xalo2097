@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-152",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
-  "tam_giac": 19828,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 18484,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     8.0,
@@ -12,8 +12,8 @@
   ],
   "kich_thuoc_v2_m": [
     8.0,
-    2.671,
-    2.18
+    3.3927,
+    2.3362
   ],
   "object_v1_giu_ten": 12,
   "object_v1_chua_thay_luoi": [],
@@ -25,55 +25,78 @@
     "DAOCU-152_VL-049_vai_du",
     "DAOCU-152_son_do",
     "DAOCU-152_thep_den",
-    "DAOCU-152_thep_den_2"
+    "DAOCU-152_thep_den_2",
+    "DAOCU-152_vai_du_cam"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 30.36,
-    "goc-2.png": 8.38,
-    "can-canh.png": 66.14
+    "preview.png": 28.37,
+    "goc-2.png": 12.24,
+    "can-canh.png": 58.23
   },
-  "ram_dinh_mib": 785.5,
+  "ram_dinh_mib": 789.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: 57 trên 66 sọc đỏ cảnh báo chìm trong nẹp, chỉ còn hàng vạch đỏ đứt ở mép, lẫn với vài sọc đủ (preview.png, 150-330 × 145-170, 330-700 × 130-160 và 130-700 × 268-322; object DAOCU-152_soc_do). Đẩy cả 66 sọc ra trước như 9 sọc đã đúng.",
-    "LỖI CHÍNH: dù thả là yêu cầu của Excel nhưng góc chính không thấy, chỉ có ở lưng (goc-2.png, 201-259 × 108-160 và 165-298 × 196-240; object DAOCU-152_tui_du, DAOCU-152_vai_bo_san*). Đưa túi dù về một đầu, cho vải và dây dù lộ ra từ góc chính.",
-    "LỖI KÈM: túi dù cách thân 62,5 mm, chỉ dính bằng một mấu nhỏ 14 mm (object DAOCU-152_tui_du, DAOCU-152_chan_noi_1). Áp sát hoặc thêm đai.",
-    "Lõi đèn cháy trắng hồng, chỉ quầng sáng có màu đỏ (preview.png, 77-88 × 123-138; 262-275 × 178-192; 591-604 × 160-174; 708-718 × 98-111; object DAOCU-152_den_do). Giảm sáng lõi.",
-    "Gỉ sát chữ KHÔNG MỞ (can-canh.png, 58-100 × 285-360). Vẫn đọc được.",
-    "Hồ sơ chưa ghi các lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 95,
-    "con_ho": []
+    "da_khep": 36,
+    "con_ho": [
+      [
+        "DAOCU-152_vai_bo_san.001",
+        70.02
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ],
+      [
+        "DAOCU-152_soc_do",
+        9.9
+      ]
+    ]
   },
-  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 17,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 19.828 tam giác (trần 20.000), kích thước 8,000 × 2,671 × 2,180 m, chạm đất, đủ nguồn và giấy phép.",
-    "Lỗi chính cũ 1 đã hết: xích phủ trước, nóc và lưng, cách thân 0,3 đến 29,6 mm, không còn cụt giữa không trung.",
-    "Lỗi chính cũ 2 đã hết: \"KHÔNG MỞ · KHO SỐ 9\" đọc trọn, không còn bu lông che.",
-    "Lỗi kèm cũ về sọc đỏ CHƯA hết. Đo tâm 66 sọc: 9 sọc nhô 6,0 mm, 57 sọc trùng mặt nẹp (0,0 mm) nên bị thép che, chỉ lộ vụn ở mép.",
-    "Chỉ chấm vẻ ngoài của vỏ hư cấu theo Excel, không trừ điểm vì thiếu chi tiết bên trong.",
-    "Ảnh 160 px và đen trắng: tách nền rõ, nhưng đọc ra thùng hàng niêm phong.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "91"
+  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động"
 }

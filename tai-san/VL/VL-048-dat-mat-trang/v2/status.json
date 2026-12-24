@@ -1,8 +1,8 @@
 {
   "ma": "VL-048",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,18 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.5,
   "giay_render": {
-    "preview.png": 45.76,
-    "kiem-lap.png": 53.5,
-    "can-canh.png": 81.89
+    "preview.png": 71.17,
+    "kiem-lap.png": 47.45,
+    "can-canh.png": 105.74
   },
-  "tong_giay": 182.01,
+  "tong_giay": 225.04,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 828.5,
+  "ram_dinh_mib": 836.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: đường nứt đen thẳng, gãy góc cắt ngang nền, có chỗ thành hình mái nhà quanh hố (preview.png, 672-832 × 278-380; can-canh.png, 280-575 × 70-182; 568-648 × 148-192; 195-340 × 378-390; 20-90 × 268-405; kiem-lap.png, 425-545 × 210-280; 480-560 × 138-215; 75-155 × 157-205; 645-735 × 138-146). Do vành hố chưa tắt hết khi gặp ranh ô Voronoi nên độ cao nhảy bậc. Trong v048 ép vành về 0 trước khoảng cách nửa ô, hoặc giới hạn R còn khoảng 0,22.",
-    "LỖI KÈM: hố lớn có mép gãy gắt, hai bên khác hẳn màu và độ nhám, trông như hai tấm vật liệu chồng nhau (can-canh.png, cung từ 0,225 tới 640,445; preview.png, 548-665 × 220-300; 805-900 × 340-390; mảng xanh trên đỉnh cầu 150-270 × 120-165). Làm tròn chỗ lòng hố gặp vành.",
-    "Gần thì giống xi măng hoặc đất sét, chưa ra bột mịn; có vết xước trắng của lớp xước chung (can-canh.png, 60-200 × 330-420; 745-762 × 195-235; 650-680 × 300-350). Dùng Do_xuoc cho dấu kéo trên bụi hoặc tắt.",
-    "Sỏi nhỏ thành chấm lỗ đen đều cỡ (can-canh.png, toàn khung).",
-    "Hố nhìn từ trên dễ bị đọc thành bướu nổi (kiem-lap.png, 218-275 × 48-110; 445-512 × 235-303). Mã nút đúng là lõm; do đèn chiếu từ dưới phải. Render lại với đèn từ trên trái.",
-    "Do_gi vô hiệu, hồ sơ có ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,92 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
-    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời đen, nắng thấp. Nhận ra ngay bề mặt Mặt Trăng: hố nhiều cỡ, vành nổi, bóng đen gắt, nền xám.",
-    "Lỗi V1 cũ, nền nứt vảy: HẾT dạng vảy phủ khắp. Còn các đường nứt đen thẳng rời rạc.",
-    "Hố lớn nhất khoảng 4 m, sâu khoảng 0,7 m theo mã nút: tỉ lệ sâu trên rộng hợp hố thật.",
-    "Tự tương quan kiem-lap.png cao nhất 0,12: không có ô lặp ở 50 m.",
-    "Ảnh 160 px và đen trắng: tấm nền đọc ra mặt hố; cầu giống bi đất sét.",
-    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "90"
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
+  ]
 }

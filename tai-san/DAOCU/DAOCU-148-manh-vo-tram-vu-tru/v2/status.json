@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-148",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac": 18893,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 17783,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.6002,
@@ -11,9 +11,9 @@
     0.755
   ],
   "kich_thuoc_v2_m": [
-    1.6981,
-    1.16,
-    0.5524
+    1.3886,
+    1.1576,
+    0.6517
   ],
   "object_v1_giu_ten": 11,
   "object_v1_chua_thay_luoi": [],
@@ -37,47 +37,21 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 23.61,
-    "goc-2.png": 6.96,
-    "can-canh.png": 38.41
+    "preview.png": 22.02,
+    "goc-2.png": 5.82,
+    "can-canh.png": 44.83
   },
-  "ram_dinh_mib": 788.2,
+  "ram_dinh_mib": 812.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: mảnh vỏ đứng thành vòm ngay ngắn, dây rũ thẳng và đều như rèm, nhìn ra căn lều hơn là mảnh vỡ (preview.png, 190-703 × 65-345; object DAOCU-148_manh_tram_tai_bo_cuc, DAOCU-148_day_dut). Nghiêng một đầu, cho một góc gãy hoặc cắm xuống đất, đổi độ dài và hướng dây, vài dây nằm trên nền.",
-    "LỖI CHÍNH: vỏ gần như sạch, trong khi Excel đòi xước, bám bụi (can-canh.png, 40-480 × 30-440; vật liệu DAOCU-148_vo_manh, độ xước 0,08, độ bẩn 0,24). Thêm vết cháy sém ở mép, xước dài, bụi xám ở chân.",
-    "LỖI KÈM: tấm nền mỏng, mép thẳng, hai góc hiện tam giác đen (preview.png, 86-95 × 264-271 và 703-713 × 286-294; object DAOCU-148_de_san_khau). Sửa pháp tuyến ở góc, phá mép; khi vào cảnh nên ẩn đi.",
-    "LỖI KÈM: hai dây cắm vào tấm pin bên phải, cắt nhau 82 cặp tam giác (preview.png, 555-590 × 245-280; object DAOCU-148_day_dut, DAOCU-148_manh_vo_chi_canh.006). Dời điểm chạm ra nền.",
-    "Hai khe sáng dưới mép vỏ bên phải (preview.png, 602-615 × 194-200 và 645-661 × 212-219). Đắp thêm đất.",
-    "Hồ sơ chưa ghi các lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã ghi dòng này."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 16,
+    "da_khep": 7,
     "con_ho": []
   },
-  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1",
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 18.893 tam giác (trần 20.000), kích thước 1,698 × 1,160 × 0,552 m, chạm đất, đủ nguồn và giấy phép.",
-    "Lỗi chính cũ 1 đã hết: hai đầu mảnh vỏ chạm z 0,000 ở nhiều điểm, không còn lơ lửng.",
-    "Lỗi chính cũ 2 đã hết: tấm pin trái nằm trên nền, bảy dây rũ chạm nền trong khoảng -8,8 đến 5,1 mm, không xuyên tấm pin trái.",
-    "Lỗi kèm cũ đã hết: bỏ vết nứt zíc zắc; chữ \"SỐ 9\" đọc được ở goc-2 (177-212 × 100-152).",
-    "Ảnh 160 px và đen trắng: tách nền rõ nhưng dễ đọc ra căn lều hoặc mái vòm, chưa ra mảnh vỡ.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "91"
+  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1"
 }

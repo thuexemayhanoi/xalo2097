@@ -1,8 +1,8 @@
 {
   "ma": "VL-035",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,45 +51,18 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 131.21,
-    "kiem-lap.png": 37.18,
-    "can-canh.png": 94.39
+    "preview.png": 185.92,
+    "kiem-lap.png": 88.73,
+    "can-canh.png": 279.9
   },
-  "tong_giay": 263.14,
+  "tong_giay": 554.93,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 839.8,
+  "ram_dinh_mib": 842.6,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: gần thì thành đá cẩm thạch, không ra tuyết mới. Vân xám xanh mảnh, chẻ nhánh như gân đá (can-canh.png, 375-415 × 285-450; 615-745 × 255-450; 0-60 × 85-190; preview.png, 370-468 × 318-372; 325-352 × 228-245). Bỏ các vân này hoặc đổi thành lõm mềm, rộng; nghi do lớp tr và vay trong v035, chưa tách từng lớp để thử.",
-    "LỖI KÈM: không thấy độ xốp. Mặt phẳng lì, mép tấm sắc như phiến đá (preview.png, 70-268 × 267-376), chỗ gồ trên cầu nhăn như vữa trát (preview.png, 180-245 × 205-262). Tăng cụm hạt cỡ 0,5 đến 2 cm, cho đụn tròn và bóng xanh trong hõm.",
-    "Hạt lóng lánh là chấm trắng đều cỡ, rải đều như lỗi điểm ảnh (can-canh.png, toàn khung). Cho to nhỏ khác nhau và chỉ sáng theo góc nhìn.",
-    "Mặt 50 m nhìn thẳng từ trên giống vải nỉ có vết ố, vệt ngang đều khắp (kiem-lap.png, toàn khung; độ lệch sáng chỉ 5,7/255).",
-    "Năm cầu nhỏ gần như giống nhau dù Do_ban chạy từ 0 đến 1 (preview.png, 26-472 × 382-446).",
-    "Do_gi vô hiệu, hồ sơ có ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
-    "Tự tương quan kiem-lap.png cao nhất 0,07: không có ô lặp ở mặt 50 m.",
-    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra cánh đồng tuyết hoặc băng phủ tuyết, sống gió ngang, không lộ lặp. Đây là góc tốt nhất của món.",
-    "Cận cảnh rộng khoảng 1,2 m: vân xám xanh chạy dích dắc trên nền trắng phẳng, giống đá cẩm thạch hơn tuyết.",
-    "Ảnh 160 px và đen trắng: cầu và tấm phẳng giống thạch cao hoặc đá trắng; chỉ tấm nền có cọc tiêu gợi ra tuyết.",
-    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "90"
+    "Vật liệu thủ tục, chưa nướng ra ảnh"
+  ]
 }
