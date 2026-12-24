@@ -94,7 +94,7 @@ def c008(D):  # cầu cạn đang sập (phim 8): ba nhịp giữa gãy võng, T
         x, y = o.location.x, o.location.y; hg = (90 if y < 0 else -90) + rnd.uniform(-16, 16); ma = 'MAY-022' if i % 8 == 3 and all(abs(x - a) > 11 for a, _ in XE) else 'MAY-021'
         if any(abs(x - a) < 5.6 and abs(y - b) < 2.6 for a, b in XE) or 58 < x < 74 and y < 0: continue
         XE.append((x, y)); dat_cau(ma, x, y, hg)
-    [XE.append((x, y)) or dat_cau('MAY-021', x, y, hg, 0, nem) for x, y, hg, nem in ((-37.5, -3.4, 118, (0, 0)), (-19, 3.0, 71, (0, 0)), (52, 4.4, -64, (0, 0)), (40.5, -4.6, 25, (0, 0)), (68, 5.6, -101, (0, 0)))]; D.dat('MAY-023', (63.9, -3.2, Zc + .34), rot=(-9, 0, -90)); XE += [(60 + 2 * i, -3.2) for i in range(6)]
+    [(any(abs(x - a) < 3.5 and abs(y - b) < 2.2 for a, b in XE), XE.append((x, y)))[0] or dat_cau('MAY-021', x, y, hg, 0, nem) for x, y, hg, nem in ((-37.5, -3.4, 118, (0, 0)), (-19, 3.0, 71, (0, 0)), (52, 4.4, -64, (0, 0)), (40.5, -4.6, 25, (0, 0)), (68, 5.6, -101, (0, 0)))]; D.dat('MAY-023', (63.9, -3.2, Zc + .34), rot=(-9, 0, -90)); XE += [(60 + 2 * i, -3.2) for i in range(6)]
     # ===== hơn trăm người chạy về hai đầu cầu
     DA = [nguoi_xa(300 + j, d) for j, d in enumerate(('chay', 'chay', 'chay', 'cong', 'vay', 'cui', 'dung', 'chay'))]; AO = [(.36, .10, .05), (.10, .16, .24), (.42, .40, .34), (.14, .17, .11), (.46, .28, .08), (.20, .20, .21), (.30, .16, .20), (.08, .22, .22)]; quan, da_, toc, giay = D.tron('quan', (.055, .062, .080), .9), D.tron('da_nguoi', (.38, .22, .14), .6), D.tron('toc', (.012, .010, .009), .6), D.tron('giay', (.03, .028, .026), .7); CHO = {j: [] for j in range(8)}; dem = 0; r = random.Random(88)
     for vung, n, hg in (((-134, -34), 58, 1), ((64, 134), 50, -1), ((34, 57), 12, -1), ((-27, -6), 8, 1)):
@@ -103,6 +103,7 @@ def c008(D):  # cầu cạn đang sập (phim 8): ba nhịp giữa gãy võng, T
             x, y = r.uniform(*vung), r.uniform(-7.4, 7.4)
             if (-74 < x < -57) or any(abs(x - a) < 3.1 and abs(y - b) < 1.6 for a, b in XE) or any((x - q[0][0]) ** 2 + (y - q[0][1]) ** 2 < .5 for v in CHO.values() for q in v): continue
             j = r.choice((0, 1, 2, 7, 3, 0, 1, 2, 7) if r.random() < .82 else (4, 5, 6)); p, M = tren_cau(x, y); CHO[j].append((tuple(p), (-90 if hg > 0 else 90) + r.uniform(-28, 28) + (180 if j in (4, 6) and r.random() < .5 else 0), r.uniform(.90, 1.06))); k += 1; dem += 1
+    CHO = {j: [q for q in C if all((q[0][0] - a) ** 2 + (q[0][1] - b) ** 2 > .09 for a, b in ((37.2, 5.2), (-14.7, -4.8), (44.5, -2.3)))] for j, C in CHO.items()}   # bỏ ba người đứng đúng chỗ mặt cầu gãy
     for j, C in CHO.items(): C and D.nhan(f'nguoi_chay_{j + 1}', DA[j], (D.tron(f'ao_{j + 1}', AO[j], .9), quan, da_, toc, giay, D.tron(f'ao_nho_{j + 1}', AO[(j + 3) % 8], .9)), C, 60)
     # ===== Trâu Sắt ghé vai đỡ nhịp giữa; người dưới đất dắt nhau ra
     D.dat('MAY-003', (22.6, -3.4, nen(22.6, -3.4)), 16); C = [((x, y, nen(x, y)), rz, 1) for x, y, rz in ((8, -22, 200), (9.2, -23.4, 188), (30, -26, 160), (-22, -31, 214), (36.5, -19, 150))]; D.nhan('nguoi_duoi_dat', DA[0], (D.tron('ao_9', (.50, .14, .04), .9), quan, da_, toc, giay, D.tron('ao_10', (.4, .3, .1), .9)), C[:3], 60); D.nhan('nguoi_duoi_dat_2', DA[3], (D.tron('ao_11', (.12, .18, .22), .9), quan, da_, toc, giay, D.tron('ao_12', (.5, .2, .1), .9)), C[3:], 60)
