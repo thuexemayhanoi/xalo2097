@@ -1,0 +1,79 @@
+{
+  "ma": "MAY-081",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 118448,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    21.694,
+    8.087,
+    29.855
+  ],
+  "kich_thuoc_v2_m": [
+    21.265,
+    11.211,
+    30.138
+  ],
+  "object_v1_giu_ten": 80,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3,
+  "khop": [
+    "MAY-081_khop_hong",
+    "MAY-081_khop_eo",
+    "MAY-081_khop_co",
+    "MAY-081_khop_ham",
+    "MAY-081_khop_hang_0",
+    "MAY-081_khop_goi_0",
+    "MAY-081_khop_co_chan_0",
+    "MAY-081_khop_vai_0",
+    "MAY-081_khop_khuyu_0",
+    "MAY-081_khop_co_tay_0",
+    "MAY-081_khop_ngon_0",
+    "MAY-081_khop_cai_0",
+    "MAY-081_khop_hang_.001",
+    "MAY-081_khop_goi_.001",
+    "MAY-081_khop_co_chan_.001",
+    "MAY-081_khop_vai_.001",
+    "MAY-081_khop_khuyu_.001",
+    "MAY-081_khop_co_tay_.001",
+    "MAY-081_khop_ngon_.001",
+    "MAY-081_khop_cai_.001"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-081.blend"
+  ],
+  "vat_lieu": [
+    "MAY-081_dam_thep",
+    "MAY-081_sat_gi",
+    "MAY-081_thep_xam",
+    "MAY-081_vo_xe_cam",
+    "MAY-081_vo_xe_do",
+    "MAY-081_vo_xe_kem",
+    "MAY-081_vo_xe_xanh_xam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 81,
+  "giay_render": {
+    "preview.png": 19.08,
+    "goc-02.png": 12.93,
+    "goc-03.png": 13.94,
+    "goc-04.png": 16.07,
+    "can-canh.png": 35.35,
+    "turn.mp4": 255.4
+  },
+  "ram_dinh_mib": 1184.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-081",
+  "ghi_chu": "Ba cỡ 18 m, 30 m, 45 m dùng chung lưới: collection co_18m và co_45m bật bằng một nút (goc-04 chụp cả ba); muốn cỡ khác vẫn cử động thì phóng asset_root. Thu mình, ưỡn ngực gầm, dậm chân phải; chân trái đứng yên. Một xe con đứng cạnh để thấy cỡ. Khớp: hông, eo, cổ, hàm, 2 vai, 2 khuỷu, 2 cổ tay, 2 cụm ngón, 2 ngón cái, 2 háng, 2 gối, 2 cổ chân.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-068",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 129668,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -81,6 +81,37 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-068",
   "ghi_chu": "Đầu máy mũi nhọn và 8 toa dùng chung lưới, cửa sổ sáng tối khác nhau theo toa. Khớp: 20 trục bánh, cần lấy điện hai khúc, cửa toa 1 trượt.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Còn sót 1 ô: kính trên cánh cửa toa 1 (y 1,92 đến 2,38; z 1,84 đến 2,52) vẫn nằm sau lớp sơn xanh của cánh cửa 3 đến 7 mm, chỉ thấy viền, trong ruột là màu xanh. Thấy ở can-canh.png quanh (136,262). Sửa: đẩy MAY-068_kinh_tau_xanh ra thêm 1 cm hoặc khoét dải xanh trên MAY-068_cua_toa_1.",
+    "Đầu dầm gầm còn lòi ra ngoài váy che khoảng 2 cm ở (-1,10; -7,20 đến -7,04; z 0,62 đến 0,82), bên phải cũng vậy. Thấy ở can-canh.png (578-597, 418-440), nhìn như miếng gỉ nhỏ cạnh bánh đầu. Sửa: cắt ngắn dầm từ y -7,20 về khoảng -6,90 hoặc thu x còn ±1,00.",
+    "Vách đuôi toa cuối phẳng, vân loang xám nhìn hơi giống bê tông (goc-03.png 430-552, 185-300). Thêm khe ghép tấm, bu lông, vệt nước chảy, bớt loang.",
+    "Cửa sổ sáng là mảng màu kem phẳng, không thấy bên trong. Máy lướt gần dọc toa sẽ lộ. Nên thêm bóng ghế hoặc rèm.",
+    "Cánh cửa toa 1 khi mở ăn vào viền cửa sổ kế bên (-1,60; 2,98 đến 3,36) và che nửa ô đó. Đẩy cánh ra ngoài thêm 2 đến 3 cm.",
+    "Hộp trục đứng yên cắt vào moay ơ quay ở trục 2, 3, 4 (x ±1,15, sâu vài cm). Trông như hộp che nửa bánh, ít người để ý.",
+    "Hai toa chỉ hở 0,12 m (y 11,79 và 11,91). Chạy thẳng thì ổn, vào cua sẽ xuyên nhau.",
+    "Không có ray, bánh đứng trên sàn phẳng. Khi dựng cảnh cần ghép ray.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem 5 ảnh cỡ gốc và 33 khung clip (120 khung riêng, 5 giây), phóng to cửa, cửa sổ, bánh, đuôi.",
+    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu cao tốc, tách khỏi nền. Đặt cạnh Trâu Sắt vẫn hợp một phim.",
+    "Mở .blend: 129.668 tam giác, 3,29 × 95,87 × 4,29 m, đáy z 0. Kiểm kỹ thuật PASS, đủ object V1, không lệch, không thiếu vật liệu. Đủ đầu máy và 8 toa.",
+    "Lỗi cũ 1 GẦN HẾT: bắn tia vào 128 ô cửa sổ, 127 ô trúng thẳng kính và viền, không còn dải xanh đè. Còn sót đúng 1 ô trên cánh cửa toa 1.",
+    "Lỗi cũ 2 ĐÃ HẾT: cửa toa 1 mở ra khoang có vách, trần sáng, sàn, ghế. Không còn dải sơn chắn ngang. Dựng thử 1 ảnh 480x270 ở khung 20: /tmp/claude-0/s/579598986807/scratchpad/qa/lo58/thu068.png.",
+    "Lỗi cũ ĐÃ HẾT: cửa sổ không còn đè cửa lên xuống; lò xo trục 1 đã bỏ; kính lái tối, đọc ra kính; đèn đuôi không bị che, đuôi có vách và cửa riêng; bảy sao đã thành hình cái gầu.",
+    "Bánh quay đúng tâm, 3 vòng mỗi 40 khung. Cần lấy điện gập 46 và 84 độ, có giới hạn, không cắt nóc. Cửa trượt 0,84 m, có giới hạn.",
+    "Chưa kiểm: tàu chạy trên ray, vào cua, xuất GLB, cận cảnh dưới 3 m."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "58",
+  "cap_nhat": "2026-12-24"
 }
