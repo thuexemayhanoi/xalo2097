@@ -18,12 +18,12 @@ TH = r'''
 10|L|160684_900 134898_700|~.8
 11|L|217611 134898|~1
 12|M|
-13|L|262603_2400 262603@.9_2000|~1
+13|L|133751 133751@.93|~.7
 14|L|262603@.9_1800 262603@.8_1800|~1.5
 15|S|386196@.7 59317@.6 340632@.8|~.5
 16|D|202809 153578 321073|~.25
 17|L|119455 160737@.9|+403893*.2|~.4
-18|L|370189@1.2 125169@1.25|~1
+18|L|340635 340637|+197166*.3>4|~.4
 19|D|256808 165167 321073@.62|~.4
 20|L|160679 406194|~.2
 21|L|187676 134897@.75|~.7
@@ -31,7 +31,7 @@ TH = r'''
 23|P|265992 106559 350674|~.2
 24|S|434431@1.2 434424@1.3 434429@1.2|+398077>.12*.5|~.8
 25|L|97605@.85 262603@.8|~.7
-26|L|97605 97605@.9|~.4
+26|L|319395 97605|~.3
 27|L|187676@.95 97605@.6|~.8
 28|S|383816 274085@.8 275471@.8|~.3
 29|S|32415@.85 361823@.85 387983@.8|~.3
@@ -91,7 +91,7 @@ TH = r'''
 83|L|382591 162252@.8|~.2
 84|L|407013 407010|
 85|D|231852 379212 379207|
-86|S|406071@.42 406073@.36 263931@.55|~.6
+86|S|263931@.55 406071@.42 406073@.36|~1.2
 87|S|245681@.7 263920 263931|~.6
 88|L|407010@.85 382591|+97605^1500*.3|~.5
 89|L|30936^800 167476^800|~.9
@@ -121,7 +121,7 @@ TH = r'''
 113|L|181572 45659|
 114|D|280205 173935@.8 280205#2|~.4
 115|S|132241 134965 175959|
-116|S|109355 109355@.9 398988|~.6
+116|S|109355^300 383450^200 109355@1.1^300|~.7
 117|D|414077 345984 163733|
 118|D|367754 262582 218840|~.3
 119|D|10426 173935 10420|~.4
@@ -136,7 +136,7 @@ TH = r'''
 128|D|136629#2 245581@.85 340579@.8|~.6
 129|S|159197 244238 376463|~.2
 130|D|376463 159197#2 144321|~.4
-131|S|82802@.5 140461@.6 263905@.6|~1
+131|S|164472@.5 400653@.6 417296@.6|~1
 132|D|132929 367622@.75 366086@.8|~.25
 133|S|149897@.8 319230 394099|~.8
 134|D|392055 328525@.8 340522@.7|~.6
@@ -154,7 +154,7 @@ TH = r'''
 146|S||~1
 147|S||~1
 148|S|108332 136762 242866|~.6
-149|S||~1
+149|R.52|228610@.6 242866@.5 249931@.5|~.6
 150|L|413566 153135|~.3
 151|S||~1
 152|S||~1
@@ -168,7 +168,7 @@ TH = r'''
 160|S||~1
 161|D|340711 340647 146205|~.8
 162|D|340647@1.1 340711@1.1 341328|~.8
-163|S|136767 232841 136767@1.3|~.8
+163|S|218840 187344 83695|~.8
 164|L|406110 386140@.9|
 165|S|271658@.7 146234@.5 271658@.5|~1
 166|L|400169 400169@1.1|~1
@@ -198,13 +198,13 @@ TH = r'''
 190|L|383775 394327|
 191|L|117302 382902|
 192|S|324546 425314@.8 123816@.9|
-193|L|217206@.45_900 364903@.4_900|+118999@.4_300*.6|
+193|L|190918@.6_1400 190915@.5_1200|+118999@.4_300*.5|
 194|D|37915 317386 208891|
 195|L|340657@.55 315753@.6|+351312@.5_1500*.25>4|
 196|D|187708@.9|+237974@.75*.7>2|~.5
 197|L|237974@.8 232882@.7|+360510*.3>2|~.8
-198|L|264042_2600 202606_2400|~.7
-199|L|237974@.9 407013@.8|+249418*.4|~.7
+198|L|202606_2400 21983_2600|~.4
+199|L|237974@.9 201899@.7|+249418*.4|~.6
 200|L||~1
 201|S||~1
 202|S|389706 155790 389706@.8|~1
@@ -239,24 +239,26 @@ def _bang():
         R[int(k)] = [kieu, lop, cong, w]
     return R
 R = _bang()
-p_ = os.path.join(DAY, 'ti_le.json'); TL = {int(k): v for k, v in json.load(open(p_)).items()} if os.path.exists(p_) else {}   # tỉ lệ đã chỉnh: số -> [trọng số tổng hợp, có dùng bản thu, thứ tự lớp]
+p_ = os.path.join(DAY, 'ti_le.json'); _J = json.load(open(p_)) if os.path.exists(p_) else {}; TL = {int(k): v for k, v in _J.get('ti_le', {}).items()}; LECH = _J.get('lech', {})   # ti_le: số -> [trọng số tổng hợp, có dùng bản thu, thứ tự lớp]; lech: đổi cỡ thêm để hai mã dùng chung bản thu nghe khác nhau
 def _bat_dau(x): e, n = bao_db(x); q = np.where(e > e.max() - 26)[0]; return x[max(0, q[0] * n - int(.02 * FS)):]
-def lop_thu(A, s, kieu, T):
+def lop_thu(A, s, kieu, T, le=1.):
     """Một lớp bản thu đã cắt, đổi cỡ, lọc, cân mức; trả về mảng dài tối đa T giây (hoặc đúng một vòng)."""
-    i, r, thu, tran, san, g, t0 = _tach(s); x = doi(lay(i), r)
+    i, r, thu, tran, san, g, t0 = _tach(s); x = doi(lay(i), r * le)
     if kieu == 'L' and t0 == 0: x = _bat_dau(x)[:-int(.05 * FS)] if len(x) > 3 * FS else x; x = vong(A, on_dinh(x, 34.), min(.9, len(x) / FS * .28), 0, .55 if len(x) / FS < 14 else .3)
-    elif kieu == 'S' or t0 > 0: x = su_kien(sach(x, 10.), max(.3, T - t0), thu - 1)
+    elif kieu[0] == 'R': b = float(kieu[1:]); e = su_kien(sach(x, 10.), b * 1.8, thu - 1); x = np.zeros(int(T * FS)); [A.dat(x, .12 + b * q, doi(e, 1 - .035 * q), 1 - .1 * q) for q in range(int((T - .8) / b))]
+    elif kieu == 'S' or t0 > 0: x = su_kien(sach(x, 10.), max(.3, min(T - t0, 5.5 if kieu == 'L' else 99)), thu - 1)
     elif kieu == 'P':
         e, n = bao_db(x, .05); e = np.convolve(e, np.ones(9) / 9, 'same'); m = int(np.argmax(e)) * n; a = max(0, min(m - int(T * .42 * FS), len(x) - int(T * FS))); x = mep(x[a:a + int(T * FS)], .35, .7)
     else: x = _bat_dau(sach(x, 8.)); a = min(int((thu - 1) * T * FS), max(0, len(x) - int(T * FS))); x = mep(x[a:a + int(T * FS)], .006, min(.5, T * .15))
-    if tran: x = dai_loc(x, None, tran, 1); x = dai_loc(x, None, tran * 1.6, 1)
-    if san: x = dai_loc(x, san, None, 1)
+    lq = A.loc if kieu == 'L' and t0 == 0 else dai_loc   # vòng lặp phải lọc theo vòng, nếu không chỗ nối kêu tách
+    if tran: x = lq(x, None, tran, 1); x = lq(x, None, tran * 1.6, 1)
+    if san: x = lq(x, san, None, 1)
     return nho(x, -20.) * g, t0
 def tron(k):
     kieu, lop, cong, w0 = R[k]
     def f(A, j):
         w, dung, tt = TL.get(k, (w0, True, None)); T, lap, n = T_[k][:3]; y = np.zeros(A.n)
-        if dung and lop: s = lop[tt[j % len(tt)]] if tt else lop[j % len(lop)]; x, _ = lop_thu(A, s, kieu, T); A.dat(y, 0, x, 1.) if not lap else None; y = y + x if lap else y
+        if dung and lop: q = tt[j % len(tt)] if tt else j % len(lop); s = lop[q]; lai = j // len(tt or lop); x, _ = lop_thu(A, s, kieu, T, LECH.get(f'{k}-{q}', 1.) * (1, .93, 1.07)[lai % 3]); A.dat(y, 0, x, 1.) if not lap else None; y = y + x if lap else y
         if dung:
             for c in cong:
                 x, t0 = lop_thu(A, c, kieu, T); lk = 6.7 if lap and t0 else 99

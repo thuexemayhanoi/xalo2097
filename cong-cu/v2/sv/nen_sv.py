@@ -1,6 +1,6 @@
 """Bộ dựng sinh vật V2 (≤150.000 tam giác): da liền, xương, trọng số mềm, bước chân khoá theo dấu chân, clip 5 giây.
 blender -b --factory-startup -P cong-cu/v2/sv/nen_sv.py -- SV-003 [--kiem | --xem]"""
-import bpy, os, sys, json, math, time, resource, importlib, random, subprocess, tempfile, shutil, numpy as np
+import bpy, os, sys, json, math, time, resource, importlib, random, subprocess, tempfile, shutil, hashlib, numpy as np
 from pathlib import Path
 from mathutils import Vector, Matrix, Quaternion
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -11,6 +11,9 @@ import nen, bang_mau
 from nen import Luoi
 from than_da import *
 FPS = 24; TRAN = 150000
+def ban_ma(ma):
+    """Dấu của mã nguồn món này: đổi mã thì khung cũ không dùng lại."""
+    f = [q for q in sorted(HERE.glob('loai_*.py')) if f'def m{ma[-3:]}(' in q.read_text()] + [HERE / 'than_da.py', HERE / 'do_sv.py']; return hashlib.sha1(b''.join(q.read_bytes() for q in f)).hexdigest()[:10]
 
 class Sinh:
     """Cả file: cảnh, sân, đèn, các con. Mở file V1 nếu có, giữ tên cũ bằng các gốc rỗng gắn xương."""
@@ -237,8 +240,11 @@ def xong(S_, fast, anh, clip, note=None, ten_xuong=None, nguon='', them=None):
     ld = []
     for ic, (tep, A, N, cm, *r) in enumerate(clip):
         nh_ = 1 if ic == 0 else 2   # clip chính 24 khung/giây, clip phụ 12
-        w, h = r[0] if r else (640, 360); cat_hinh(S_, w, h, 7); sc.render.use_persistent_data = True; tmp = Path(tempfile.mkdtemp(prefix=S_.ma)); t0 = time.monotonic()
-        for f in range(0, N, nh_): dat(A, f + 1, *cm(f)); them and them(tep, f + 1); sc.render.filepath = str(tmp / f'{f // nh_:04d}.png'); bpy.ops.render.render(write_still=True)
+        w, h = r[0] if r else (640, 360); cat_hinh(S_, w, h, 7); sc.render.use_persistent_data = True; tmp = Path(tempfile.gettempdir()) / f'{S_.ma}-{Path(tep).stem}-{ban_ma(S_.ma)}'; tmp.mkdir(exist_ok=True); t0 = time.monotonic()   # khung đã dựng được giữ lại, bị ngắt thì chạy tiếp
+        for f in range(0, N, nh_):
+            kh = tmp / f'{f // nh_:04d}.png'
+            if kh.exists(): continue
+            dat(A, f + 1, *cm(f)); them and them(tep, f + 1); sc.render.filepath = str(tmp / 'dang.png'); bpy.ops.render.render(write_still=True); os.replace(tmp / 'dang.png', kh)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS // nh_), '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', str(out / tep)], check=True); tm[tep] = round(time.monotonic() - t0, 1); k = [int((len(range(0, N, nh_)) - 1) * j / 3) for j in range(4)]; [shutil.copy(tmp / f'{j:04d}.png', tmp / f'b{i}.png') for i, j in enumerate(k)]; dai = S_.d / 'v2' / f'dai-{Path(tep).stem}.jpg'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp / 'b%d.png'), '-vf', 'scale=480:-1,tile=4x1', '-frames:v', '1', '-q:v', '4', str(dai)], check=True); ld.append(dai.name); shutil.rmtree(tmp)
     sc.render.use_persistent_data = False; t, A, f, p, n, l = anh[0]; dat(A, f, p, n, l); them and them(t, f); cat_hinh(S_, 1280, 720, 32); sc.render.filepath = '//preview.png'; sc.frame_start = 1; sc.frame_end = clip[0][2]; bpy.context.preferences.filepaths.save_version = 0; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{S_.ma}.blend'), compress=True)
     j = dict(ma=S_.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=sum(tr.values()), tam_giac_tung_con=tr, gioi_han_tam_giac=TRAN, kich_thuoc_m=kt, day_z=day, xuong={c.ten: list(c.B) for c in S_.con}, dong_tac=sorted(a.name for a in bpy.data.actions if a.use_fake_user), do_chan=S_.do, tep=[a[0] for a in anh] + [c[0] for c in clip] + ld + [f'{S_.ma}.blend'], giay_render=tm, ram_dinh_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), cong_cu=f'Blender {bpy.app.version_string}, Cycles CPU, OIDN', nguon=nguon or 'Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).', giay_phep='Thuộc chủ dự án', cap_nhat=time.strftime('%Y-%m-%d'), loi_con_lai=note or [])

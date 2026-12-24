@@ -1,0 +1,54 @@
+{
+  "ma": "MAY-077",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 52854,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    11.88,
+    11.88,
+    1.99
+  ],
+  "kich_thuoc_v2_m": [
+    11.788,
+    11.628,
+    2.269
+  ],
+  "object_v1_giu_ten": 20,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "khop": [
+    "MAY-077_khop_nghieng",
+    "MAY-077_khop_vanh_xoay"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-077.blend"
+  ],
+  "vat_lieu": [
+    "MAY-077_VL-006",
+    "MAY-077_VL-019",
+    "MAY-077_lot_xam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 77,
+  "giay_render": {
+    "preview.png": 19.18,
+    "goc-02.png": 27.11,
+    "goc-03.png": 37.76,
+    "goc-04.png": 16.33,
+    "can-canh.png": 32.74,
+    "turn.mp4": 241.8
+  },
+  "ram_dinh_mib": 885.8,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-077",
+  "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1."
+}
