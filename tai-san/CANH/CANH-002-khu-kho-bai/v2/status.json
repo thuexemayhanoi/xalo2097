@@ -1,8 +1,8 @@
 {
   "ma": "CANH-002",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 83461,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1296509,
   "kich_thuoc_v2_m": [
@@ -71,6 +71,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-002",
   "ghi_chu": "Hai container mở cửa, đèn trong thùng và đồ dự trữ là đạo cụ V2 của kho. Lưới rào dùng vật liệu khoét lỗ; các sợi lưới rời của V1 giữ nguyên trong file nhưng không render",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Ban đêm sáng hơn ban ngày (95 so với 63): sang-3-dem.png trông như tối sớm, sang-1-ngay.png thì cổng và biển chìm bóng. Hạ bù sáng đêm khoảng 0,6 và tăng sáng trời ban ngày.",
+    "Hai thùng gỗ DAOCU-099_43 và _44 (x 1,0 và 1,75; y -1,6) lồng vào nhau, 3.134 cặp mặt cắt; thấy ở goc-02.png quanh (430–510, 300–370). Kéo cách thêm 0,5 m.",
+    "Hai cụm can xăng DAOCU-052_36 và _37 trong container vàng cũng cắt nhau (752 cặp mặt). Kéo cách thêm 0,35 m.",
+    "Dấu hiệu 2097 yếu: chỉ có barie tự động, một vệt đèn xanh và chiếc xe trắng ở goc-03. Nhà phía sau trông như thời nay.",
+    "Cửa sổ sáng phía sau là các ô trắng có vân mây, giống nhìn xuyên qua nhà; lặp đều ở hàng dưới cùng của preview.png."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 83.461 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 44 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: 3 container, rào lưới quanh sân, cổng sắt. Chữ BÃI KHO SỐ 9, KHO SỐ 9 đúng dấu; không địa danh hay nhãn thật.",
+    "Ba mức sáng đổi thật. Độ sáng trung bình ngày 63, hoàng hôn 78, đêm 95 trên 255.",
+    "Đường máy khung 1–120 dài 13,8 m, nhanh nhất 5 m/giây, gần vật nhất 0,77 m, dò tia không xuyên vật.",
+    "RAM theo hồ sơ 1.756 MiB, dưới 5.120.",
+    "Năm câu 2.3: 160 px nhận ra; đen trắng tách được; nóng lạnh có nhưng nghiêng hẳn về nóng; chất liệu tốt; hợp Trâu Sắt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }

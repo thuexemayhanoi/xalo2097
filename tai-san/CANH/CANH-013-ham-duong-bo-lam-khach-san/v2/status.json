@@ -1,8 +1,8 @@
 {
   "ma": "CANH-013",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 181145,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 811498,
   "kich_thuoc_v2_m": [
@@ -70,6 +70,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-013",
   "ghi_chu": "Hầm cong dài đủ 400 m theo tim đường V1, 38 cửa phòng đúng vị trí cũ. Khoang phòng chỉ có mặt tiền, chưa có nội thất bên trong. Vỏ ngoài V1 giữ trong file, không render",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Máy bán hàng DAOCU-085_06 (x 5,33; y -14,8) lơ lửng 23 cm trên mặt đường, thấy ở goc-02.png (655–705, 380–400) và mép trái preview.png. Hạ thêm 0,23 m cho chạm đường, hoặc dời hẳn lên vỉa.",
+    "Thùng rác DAOCU-086_21, thùng nước DAOCU-053_13 và bao gạo DAOCU-056_14, _15 đặt nửa trên vỉa, nửa lơ lửng ngoài mép. Dời vào trong 0,3 m.",
+    "Số phòng bị đèn tuýp che nửa dưới: preview.png (895–930, 205–222) chỉ còn đỉnh chữ. Nâng số lên 0,2 m hoặc hạ đèn.",
+    "Ô cửa sổ phòng cháy trắng như tấm bảng trống ở preview.png (905–957, 257–310).",
+    "Dấu hiệu 2097 ít: chỉ xe buýt trắng và cổng dò. Khoang phòng chưa có nội thất, hồ sơ đã ghi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 181.145 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 93 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: hầm cong dài 400 m theo hồ sơ, đèn vàng treo dây, quầy lễ tân ghép ba cửa xe rất dễ nhận.",
+    "Chữ LỄ TÂN, KHÁCH SẠN ĐƯỜNG HẦM, CỔNG DÒ đúng dấu, không địa danh hay nhãn thật.",
+    "Ba mức sáng đổi thật, trung bình 49, 54, 62 trên 255; đêm ấm hơn ngày.",
+    "Đường máy dài 8,4 m, nhanh nhất 3 m/giây, gần vật nhất 1,09 m, không xuyên vật.",
+    "Đo máy bán hàng DAOCU-085: đáy z 0,23, mặt đường z 0. Dựng 1 ảnh thử 360×202 từ giữa đường: máy lơ lửng rõ.",
+    "RAM tự đo ở ảnh thử 1.807 MiB; hồ sơ ghi 2.072 MiB, dưới 5.120.",
+    "Năm câu 2.3: 160 px ra hầm có quầy; đen trắng tách được; nghiêng về nóng, ít lạnh; chất liệu tốt; hợp Trâu Sắt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }

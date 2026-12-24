@@ -1,8 +1,8 @@
 {
   "ma": "CANH-014",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 252807,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 441489,
   "kich_thuoc_v2_m": [
@@ -54,6 +54,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-014",
   "ghi_chu": "Mỗi vết nứt là một object V1 giữ tên: vạch trắng trên mặt và màng mờ ăn sâu xuống băng. Có thể bật dần từng vết để làm cảnh băng nứt",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Đường ghép thẳng giữa hai mặt băng lộ rõ: preview.png chạy chéo từ (0, 522) tới (960, 430), một bên bóng vàng, một bên xanh nhám; goc-03.png chéo từ (440, 445) tới (790, 250). Phủ dải tuyết hoặc hòa vật liệu trong khoảng 5 m quanh y -26.",
+    "Không có dấu hiệu năm 2097 ở góc chính. Thêm biển lớn ĐẬP SỐ 9 hoặc đèn hiệu trên thân đập.",
+    "Núi xa bên phải preview.png là các chóp nhọn trơn, giống hình nón.",
+    "Preview chính hầu như không thấy vết nứt, trong khi đó là điểm chính của món; goc-02.png mới thấy rõ.",
+    "Đường máy tới 10,9 m/giây, nên kéo dài khi quay."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 252.807 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 43 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: băng trong thấy vết nứt ăn sâu, đập có thác đóng băng phía sau. Có cần trục, nhà vận hành, cờ báo.",
+    "Chữ trên nhà vận hành trong mã là ĐẬP SỐ 9 và HỒ THƯỢNG SỐ 9, đúng dấu; ở ba góc ảnh gần như không đọc được.",
+    "Ba mức sáng khác nhau rõ, trung bình 109, 86, 68 trên 255.",
+    "Đường máy dài 32,8 m, nhanh nhất 10,9 m/giây, gần vật nhất 1,5 m, không xuyên vật.",
+    "Đo mặt hồ: CANH-014_ho_kinh hết ở y -26,0, CANH-014_mat_ho_noi_dai bắt đầu ở y -25,8; hai vật liệu khác hẳn nhau.",
+    "RAM theo hồ sơ 1.249 MiB, dưới 5.120.",
+    "Năm câu 2.3: 160 px ra đập nước; đen trắng tách được; xanh lạnh và đèn vàng đúng mùa 2; chất liệu băng trong tốt trừ đường ghép; hợp Trâu Sắt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }

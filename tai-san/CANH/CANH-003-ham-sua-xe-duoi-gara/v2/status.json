@@ -1,8 +1,8 @@
 {
   "ma": "CANH-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 96362,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 556733,
   "kich_thuoc_v2_m": [
@@ -65,6 +65,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-003",
   "ghi_chu": "Bốn mươi chỗ nằm trên 20 giường tầng. Trần, tường trước và tường đông trước là object thêm, tắt được khi cần lùi máy. Đèn: mức 3 chỉ còn nửa số bóng sáng yếu",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Đường máy đi xuyên tấm khăn phơi ở dây thứ hai (y khoảng 0,7–1,0; x 0,48–1,29; mép dưới z 1,59) quanh khung 94–96; ô 9 của duong-may.jpg vải che gần nửa khung. Bỏ tấm khăn đó hoặc hạ máy xuống z 1,35.",
+    "Đồ phơi toàn khăn chữ nhật, chưa có áo quần nên hơi giống cờ treo.",
+    "Hai cụm DAOCU-055_22 và đèn bão DAOCU-060_23 trên thùng gỗ cắt vào nhau (236 cặp mặt), nằm ngay tiền cảnh preview.png.",
+    "Chữ HẦM GARA 09 trên tường cuối bị máy lọc khí che gần hết, không đọc được ở góc nào.",
+    "Ba mức sáng khác nhau ít; mép khung đêm tối, 21% điểm ảnh dưới 16/255."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 96.362 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 33 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: trần thấp 3,3 m, 20 giường tầng thành 40 chỗ nằm, bốn ống gió, đèn yếu. Có bảng phấn, đồ phơi, túi ngủ, máy lọc khí kể chuyện.",
+    "Chữ trong mã: HẦM GARA 09, KHÍ CÒN ĐỦ 10 NGƯỜI, ĐANG CÓ: 40, CA THỞ MÁY: 2 GIỜ. Đúng dấu.",
+    "Ba mức sáng đổi thật nhưng gần nhau: trung bình 63, 48, 42 trên 255.",
+    "Đường máy dài 11,1 m, nhanh nhất 4,5 m/giây. Dò tia thấy xuyên CANH-003_quan_ao_phoi ở khung 94 đến 96.",
+    "Dựng 1 ảnh thử 360×202 ở khung 95: máy đã sang bên kia tấm vải. RAM tự đo ở ảnh thử 1.442 MiB; hồ sơ ghi 1.676 MiB.",
+    "Năm câu 2.3: 160 px ra hầm trú có giường tầng; đen trắng tách được; nóng lạnh rõ; chất liệu tốt; hợp Trâu Sắt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }

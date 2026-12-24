@@ -1,8 +1,8 @@
 {
   "ma": "CANH-010",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_luoi_rieng": 435229,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 785770,
   "kich_thuoc_v2_m": [
@@ -54,6 +54,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-010",
   "ghi_chu": "Đường và cánh đồng kéo dài khỏi khung 59 m của V1. Bảy khối nền xa của V1 thành bảy nhịp cầu vượt gãy, đúng tâm cũ. Dấu chân là lớp tuyết riêng, dời được theo cảnh",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Mép dấu chân trong tuyết bị răng cưa nhọn như lưới rách: goc-02.png quanh (268–335, 375–432) và (380–415, 280–305). Chia lưới mịn hơn hoặc làm mềm mép.",
+    "Từ trên cao, đụn tuyết quanh dấu chân là các đĩa tròn đều nhau: goc-03.png (300–400, 262–298).",
+    "Cột đèn đổ mảnh, khó nhận ra; chỉ một trong năm cột đổ. Nên phóng to hoặc cho đổ ngang đường.",
+    "Vân tuyết kéo sọc dài ở tiền cảnh goc-02.png.",
+    "Đêm: thân Trâu Sắt trong preview.png chìm tối, nên thêm viền sáng."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 435.229 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 35 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: mặt đường băng, bảy xe con bỏ hoang phủ tuyết, một cột đèn đổ vắt qua lan can. Có thêm cầu vượt gãy và dấu chân khổng lồ.",
+    "Biển XA LỘ 2097, CỔNG BẮC 40 KM đúng dấu. Vệt đèn xanh trên nhà cao cho thấy năm 2097.",
+    "Ba mức sáng khác nhau rõ, trung bình 114, 85, 44 trên 255.",
+    "Đường máy dài 19,1 m, nhanh nhất 6,6 m/giây, gần vật nhất 1,45 m, không xuyên vật.",
+    "RAM theo hồ sơ 1.399 MiB, dưới 5.120.",
+    "Năm câu 2.3: 160 px ra xa lộ tuyết; đen trắng phần xe hơi chìm; xanh lạnh và đèn vàng đúng mùa 2; chất liệu tốt; hợp Trâu Sắt.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }

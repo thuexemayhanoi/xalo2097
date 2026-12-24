@@ -1,8 +1,8 @@
 {
   "ma": "CANH-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 79,
   "tam_giac_luoi_rieng": 297237,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 3943440,
   "kich_thuoc_v2_m": [
@@ -57,6 +57,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-006",
   "ghi_chu": "Mô-đun 200 m nằm trong collection CANH-006_mo_dun_200m, đặt lặp mỗi 200 m theo trục Y; bốn bản lặp sẵn trước và sau. Xe trên đường là bản nhân của kho",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Đường máy xuyên Trâu Sắt khung 56–61, hình đen giữa đường; ô 6 của duong-may.jpg đã thấy vách cam lấp nửa khung. Dời CANH-006_dat_MAY-002_60 sang phải 3 m (x khoảng 9,4) hoặc giữ máy ở x dưới 3,6 tới y -72.",
+    "Đường máy chạy tới 17,8 m/giây, nhanh cho 5 giây; nên kéo dài khi quay.",
+    "Chữ bảng điện CẤM DỪNG XE QUÁ 60 GIÂY chói, nét dính nhau ở preview.png quanh (270–360, 235–257). Giảm sáng.",
+    "Ban ngày các khối nhà ven đường ở goc-03.png hơi trơn và lặp kiểu.",
+    "Hồ sơ chưa ghi lỗi đường máy."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Mở .blend: lưới riêng 297.237 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 79 driver sáng không cái nào hỏng.",
+    "Đủ yêu cầu: 20 làn, mô-đun 200 m đặt lặp, cầu vượt, cầu thang thoát hiểm có đèn. Ba lớp gần, giữa, xa rất rõ. Chữ XA LỘ 2097 trên mặt đường.",
+    "Chữ biển: TRUNG TÂM, QUẬN 1 · QUẬN 4, CỔNG NAM, CẤM DỪNG XE QUÁ 60 GIÂY. Đúng dấu, không địa danh thật.",
+    "Ba mức sáng khác nhau rõ, trung bình 130, 76, 57 trên 255.",
+    "LỖI CHÍNH: đường máy đâm xuyên Trâu Sắt. Dò tia cắt thân xe từ khung 56 đến 61; khung 52–61 cách xe dưới 0,6 m. Xe đặt ở x 4,88–7,84; y -81,7 đến -74,4; máy đi qua (5,26; -78,2).",
+    "Dựng 1 ảnh thử 360×202 ở khung 58: đen hoàn toàn vì máy nằm trong thân xe. RAM tự đo 1.330 MiB; hồ sơ ghi 1.595 MiB.",
+    "Năm câu 2.3: 160 px ra xa lộ lớn; đen trắng tách được; nóng lạnh rõ; chất liệu tốt; Trâu Sắt đứng trong cảnh hợp.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "150",
+  "cap_nhat": "2026-12-24"
 }
