@@ -1,0 +1,243 @@
+[
+ {
+  "ma": "DAOCU-110",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 19.660 tam giác (trần 20.000), 0,41 × 0,44 × 0,40 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh, phóng to ảnh gốc và đặt cạnh bản lô 81. Thu còn 160 px và đổi đen trắng: ra ngay đôi giày đinh.",
+   "Lỗi chính cũ, băng như giấy xé vênh khỏi giày: phần lớn đã hết. 18 mảng băng nay kín (0 cạnh hở), đều cắt vào giày, chỗ nhô xa nhất 7 đến 15 mm là bề dày. Ở trung cảnh đọc ra tuyết đóng dọc viền đế. Hết đường cắt đứng sát gót.",
+   "Lỗi kèm cũ, mảnh băng nhọn ở mũi giày trái: CHƯA hết. Bắn tia can-canh (588, 400) vẫn chạm vo_bang_bam.",
+   "Lỗi kèm cũ, đai mũi hở và chỉ thò ra: CHƯA hết. Tia preview (520, 247) lọt qua khe tới nền, tia (523, 252) chạm mũi chỉ. Đo mũi chỉ nổi cách mặt da tới 6 mm; đai cách giày 8 đến 15 mm.",
+   "18 object băng nằm trong DAOCU-110_bang_tat_bat, ngoài nhóm asset: tắt riêng được. Lần này không dựng ảnh tắt băng.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "LỖI 1: chiếc giày phải, ngay dưới đai mũi, có khe nhìn xuyên ra nền, các mũi chỉ trắng treo lơ lửng (can-canh.png, 724-760 × 179-207; preview.png, 514-528 × 243-256; object mat_day.001 vật liệu chi_may, dai_1). Sửa: hạ mũi chỉ còn 0,5 đến 1 mm trên mặt da, hạ đai mũi còn cách giày 2 đến 3 mm.",
+   "LỖI 2: mảnh băng trắng nhọn chìa ra ngoài mũi giày trái (can-canh.png, 580-592 × 390-421; preview.png, 430-437 × 337-351; object DAOCU-110_vo_bang_bam). Xóa đầu nhọn hoặc áp sát mũi.",
+   "Băng nhìn gần vẫn gãy góc, thắt nút, trắng phẳng một màu như bột trét (can-canh.png, 190-480 × 255-450). Làm tròn mép, thêm vài hạt vụn, ngả xanh nhẹ ở chỗ dày.",
+   "Mũi cao su vẫn có nếp gấp đen to như túi nhăn (can-canh.png, 440-600 × 350-450).",
+   "Hồ sơ chưa ghi hai lỗi trên.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Băng đã khá hơn nhiều, không còn là giấy dán. Còn hai lỗi kèm đã nêu ở lô 81 chưa sửa: khe hở có chỉ treo dưới đai giày phải và mảnh băng nhọn ở mũi giày trái. Thiếu một điểm; sửa hai chỗ này là đủ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-125",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 14.197 tam giác (trần 20.000), 0,69 × 0,81 × 0,92 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh, phóng to ảnh gốc và đặt cạnh bản lô 81. Thu còn 160 px và đổi đen trắng: ra ngay máy giặt cửa tròn.",
+   "Lỗi chính cũ, vách sơn trắng sau kính: đã hết. Bắn 673 tia thẳng qua cửa: 495 gặp quần áo, 98 tới lòng máy tối, 80 gặp gioăng, 0 gặp vách trắng.",
+   "Lỗi chính cũ, vải bị cắt thành mảnh lơ lửng: đã hết. Quần áo cắt kính, lòng máy, thân máy, mặt trước đều 0 cặp mặt; vải liền, nếp mềm.",
+   "Lỗi kèm cũ, lỗ đen tam giác dưới nắp máy: đã hết.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Quần áo chỉ một màu nâu đỏ, nếp to và tròn như ống (can-canh.png, 230-450 × 280-450; object quan_ao). Thêm một hai màu, nếp nhỏ hơn.",
+   "Lòng máy tối trơn, chưa thấy lỗ thủng hay gân của lồng giặt.",
+   "Gioăng cắt nhẹ vào vải (6 cặp mặt), không thấy ở ảnh giao.",
+   "Băng dính chữ X còn phẳng, không có nếp (preview.png, 345-398 × 325-370).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa thật: cửa kính có chiều sâu, vải mềm và liền. Vỏ, bảng nút và gỉ rất tốt. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-136",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 14.591 tam giác (trần 20.000), 0,90 × 0,73 × 2,06 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay tủ máy chủ. Trắng nhẵn, ánh xanh lạnh, không logo thật. Chữ KHO SỐ 9 đủ dấu.",
+   "Đo bốn khe ghép ngang ở hông (z 0,696 và 1,316 m): thẳng từ y -0,30 đến 0,30 trong khi góc tủ bo tròn, nên hai đầu mỗi khe cách vỏ 18 đến 21 mm. Bắn tia preview (309, 161) và (488, 165) chạm đúng các que này ngoài bóng tủ.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: khe ghép ngang thò ra khỏi tủ thành que đen treo trong không khí ở cả hai bên (preview.png, 309-313 × 161-163 và 273-275; 485-490 × 165 và 280; can-canh.png, 624-641 × 195-198; object vo_tu_dung, vật liệu khe). Sửa: rút khe về y -0,22 đến 0,22, hoặc cho khe uốn theo góc bo.",
+   "Chữ KHO SỐ 9 cháy sáng, nét dính nhau (preview.png, 405-450 × 48-65; object ma_tu_luoi_v2). Giảm độ sáng, tăng khoảng cách chữ.",
+   "Mặt sau trơn hoàn toàn, chưa có cửa, khe thoát nhiệt hay dây (goc-2.png, 240-288 × 40-230). Còn dư hơn 5.000 tam giác.",
+   "Mười ngăn giống hệt nhau về khe và tay nắm, chỉ khác đèn.",
+   "Hồ sơ chưa ghi lỗi khe thò ra.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Mặt trước đẹp, sạch, đúng chất Điều Phối. Nhưng que đen thò ra hai bên thấy ngay ở ảnh chính và cận cảnh. Sửa một chỗ là đủ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-137",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 14.200 tam giác (trần 20.000), 1,22 × 0,72 × 1,15 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay bàn điều khiển có màn hình.",
+   "Chữ ĐIỀU PHỐI đủ dấu, đọc rõ, áp sát thân (0,4 đến 1,9 mm). Không logo thật.",
+   "Hình trên màn hình ở goc-2 bị nhòe. Dựng một ảnh thử 480 × 270, 8 mẫu, phóng gần cùng góc: hình rõ và đúng. Vậy là do ảnh nhỏ và khử nhiễu, không phải lỗi lưới.",
+   "Đo khe giữa cột và mặt bàn: 0 mm ở mép trước, tăng dần tới 76 mm ở mép sau.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Mặt bàn dốc hơn đỉnh cột nên phía sau hở hình nêm tới 76 mm, nhìn từ sau như mặt bàn đặt hờ (goc-2.png, 230-328 × 42-70; object than_ban, mat_nghieng). Nâng mép sau của cột lên sát mặt bàn hoặc thêm trụ đỡ. Nhìn từ trước không thấy.",
+   "Dải sáng vien_truoc_chinh có ở V1 nay nằm chìm trong thân cột (dải ở y -0,17, mặt cột ở y -0,20), không thấy ở ảnh nào. Đưa ra ngoài 30 mm hoặc bỏ.",
+   "Góc và cạnh vát đế còn thấy gãy cạnh (preview.png, 228-560 × 320-412).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Dáng gọn, màn hình xanh trên nền đen rất rõ, đúng phe Điều Phối. Dùng tốt từ phía trước và hai bên; quay từ sau cần bịt khe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-139",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 12.452 tam giác (trần 20.000), 1,35 × 1,50 × 1,64 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: vẫn ra ăng-ten có chân và hộp nguồn, nhưng nan và dây rất mảnh.",
+   "Kiểm từng mảnh rời: chân, vòng khóa, nan, đèn, hộp nguồn đều chạm nhau hoặc cách dưới 2 mm. Ba dây chằng bắt vào vòng khóa z 1,0 m và cọc cắm tới z = 0. Dây điện nối cả đế lẫn hộp.",
+   "Trắng nhẵn, một đoạn ống thép xước, đèn xanh lạnh. Không biểu tượng thật.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Bóng đèn ngọn gãy cạnh, trắng cháy phẳng, giống viên đá (can-canh.png, 381-419 × 184-227; object den_mui, 208 tam giác). Tăng độ mịn, giảm sáng.",
+   "Dây chằng quá mảnh, đứt nét khi xem nhỏ (goc-2.png, 133-280 × 110-255; object day_chang). Tăng đường kính lên gấp rưỡi.",
+   "Dấu dùng ngoài dã chiến gần như chưa có: chân và đế sạch, chưa có bùn hay xước.",
+   "Chữ trên màn hộp nguồn nhòe, không đọc được ở ảnh giao (preview.png, 510-535 × 355-368).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Nâng cấp rõ so với V1, đủ chân, dây chằng, cọc, hộp nguồn. Kết cấu hợp lý, không có mảnh lơ lửng. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-140",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 19.648 tam giác (trần 20.000), 1,87 × 1,65 × 4,07 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay tháp giàn có đèn đỉnh.",
+   "Kiểm từng mảnh rời: chân, giằng chéo, vòng ngang, thang, chảo sóng đều gắn vào nhau. Chỉ một thanh nhỏ của chảo hở 3 mm, không thấy bằng mắt.",
+   "Có thang, cáp, chảo sóng, hộp kỹ thuật, đế bu lông. Trắng nhẵn, vòng sáng xanh lạnh, không biểu tượng thật.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Chỏm đèn nhìn gần gãy cạnh rõ, trắng cháy phẳng (can-canh.png, 335-464 × 100-155; object nut_sang_mo_hinh, 360 tam giác). Tô mượt hoặc tăng số cạnh, giảm sáng.",
+   "Phần đỉnh hơi giống hải đăng; chảo sóng nhỏ và nhạt màu nên khó thấy ở cỡ nhỏ. Tăng cỡ chảo một phần ba.",
+   "Thang quá mảnh, gần như mất khi nhìn từ sau (goc-2.png, 255-268 × 205-225; object thang).",
+   "Chữ trên hộp kỹ thuật nhòe, không đọc được ở ảnh giao (preview.png, 422-440 × 373-386).",
+   "Tháp chỉ cao 4 m, giữ đúng V1. Cảnh cần tháp lớn thì phải phóng to và kiểm lại độ mịn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Giàn thép đúng kết cấu, có đủ thang, cáp, chảo. Ba vòng sáng xanh cho nhận diện phe rất tốt. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-142",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 7.806 tam giác (trần 20.000), 0,46 × 0,43 × 0,26 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra hộp cảm biến có dải sáng, tách khỏi nền. Hơi giống mũ robot.",
+   "Đo dải sáng: nổi đều 5,6 mm trên vỏ, ở hai đầu 7 đến 10 mm. Bu lông, mắt cảm biến, gioăng, cáp đều gắn vào thân.",
+   "Đọc mã dựng và tên object: bốn vệt đen phía sau là vết lốp (vet_lop), không phải khe gió.",
+   "Chữ SỐ 9 đúng dấu, không biểu tượng thật.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Vết lốp đọc ra khe gió: bốn dải đen đặc, mép thẳng, nằm trên nóc và đè lên khe ghép góc sau (goc-2.png, 202-270 × 62-118; object vet_lop). Đổi sang vệt mờ có vân gai lốp, đứt quãng, vắt ngang nóc.",
+   "Đầu phải dải sáng nhô thành góc nhọn ra ngoài bóng vỏ (preview.png, 545-563 × 165-210; object nhan_den_xanh, vien_mat). Bo góc và cho ôm vào vỏ.",
+   "Khe ghép là gân đen nổi, dày đều như nét vẽ, đầu trên cụt giữa nóc (preview.png, 262-545 × 72-360; object khe_ghep). Làm mảnh hơn và khoét chìm.",
+   "Vỏ hơi bóng như nhựa. Tăng độ nhám một chút.",
+   "Mới dùng 7.806 trên 20.000 tam giác.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Khối gọn, đế thép và bu lông có chất thật, nhìn chính diện sạch và rõ. Vừa đủ dùng ở trung cảnh; quay từ phía sau nên sửa vết lốp.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-143",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 18.881 tam giác (trần 20.000), 2,52 × 1,62 × 1,86 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay trạm biến áp có ba sứ cách điện.",
+   "Đo ba khe ngang mặt trước (z 0,46, 1,00 và 1,165 m): dài từ x -1,00 đến 1,00 trong khi góc vỏ bo tròn, nên hai đầu cách vỏ 40 đến 43 mm.",
+   "Đo hốc tản nhiệt: ở x = ±0,98 tấm hốc đặt tại y -0,60 còn mặt vỏ đã lùi về y -0,567, hở hơn 30 mm. Cụm lá tản nhiệt ngoài cùng cách vỏ 7 đến 21 mm.",
+   "Bắn tia preview (596, 164) chạm đầu khe, (595, 230) chạm lá tản nhiệt, đều đã ra ngoài mép vỏ. Tia (595, 283) lọt ra nền.",
+   "Cáp nối từ đỉnh sứ xuống khung đế, có kẹp giữ. Chữ TRẠM 09 đủ dấu, hết bị đế che như V1. Biển tam giác tia sét là ký hiệu an toàn chung, không phải logo.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: mép phải mặt trước, ba khe đen và cụm lá tản nhiệt cuối thò ra khỏi thân máy, treo ngoài không khí (preview.png, 586-597 × 160-168, 190-194, 280-286 và 575-596 × 203-278; object vo_tram vật liệu khe, gan_tan_tinh.010, hoc_tan_nhiet). Bên trái cũng hở tương tự (gan_tan_tinh). Sửa: thu cả cụm về x -0,86 đến 0,86, hoặc làm phẳng mặt trước tới x ±1,0.",
+   "Chỏm sáng trên sứ gãy cạnh khi nhìn gần (can-canh.png, 26-100 × 122-165; 338-404 × 110-160; object nut_xanh_dac, 171 tam giác). Tăng độ mịn.",
+   "Hông và lưng trơn, chưa có cửa hay khe thoát nhiệt (goc-2.png, 145-340 × 60-235).",
+   "Hồ sơ chưa ghi lỗi chi tiết thò ra.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Dáng chắc, sứ, cáp và đế bê tông thuyết phục. Nhưng mép phải mặt trước có khe và lá tản nhiệt chìa ra khỏi vỏ, thấy ngay ở ảnh chính. Thu cụm này vào là đủ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

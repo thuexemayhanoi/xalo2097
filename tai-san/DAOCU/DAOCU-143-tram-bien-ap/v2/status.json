@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-143",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "tam_giac": 18881,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,14 +38,39 @@
   },
   "ram_dinh_mib": 756.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: mép phải mặt trước, ba khe đen và cụm lá tản nhiệt cuối thò ra khỏi thân máy, treo ngoài không khí (preview.png, 586-597 × 160-168, 190-194, 280-286 và 575-596 × 203-278; object vo_tram vật liệu khe, gan_tan_tinh.010, hoc_tan_nhiet). Bên trái cũng hở tương tự (gan_tan_tinh). Sửa: thu cả cụm về x -0,86 đến 0,86, hoặc làm phẳng mặt trước tới x ±1,0.",
+    "Chỏm sáng trên sứ gãy cạnh khi nhìn gần (can-canh.png, 26-100 × 122-165; 338-404 × 110-160; object nut_xanh_dac, 171 tam giác). Tăng độ mịn.",
+    "Hông và lưng trơn, chưa có cửa hay khe thoát nhiệt (goc-2.png, 145-340 × 60-235).",
+    "Hồ sơ chưa ghi lỗi chi tiết thò ra.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 18.881 tam giác (trần 20.000), 2,52 × 1,62 × 1,86 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay trạm biến áp có ba sứ cách điện.",
+    "Đo ba khe ngang mặt trước (z 0,46, 1,00 và 1,165 m): dài từ x -1,00 đến 1,00 trong khi góc vỏ bo tròn, nên hai đầu cách vỏ 40 đến 43 mm.",
+    "Đo hốc tản nhiệt: ở x = ±0,98 tấm hốc đặt tại y -0,60 còn mặt vỏ đã lùi về y -0,567, hở hơn 30 mm. Cụm lá tản nhiệt ngoài cùng cách vỏ 7 đến 21 mm.",
+    "Bắn tia preview (596, 164) chạm đầu khe, (595, 230) chạm lá tản nhiệt, đều đã ra ngoài mép vỏ. Tia (595, 283) lọt ra nền.",
+    "Cáp nối từ đỉnh sứ xuống khung đế, có kẹp giữ. Chữ TRẠM 09 đủ dấu, hết bị đế che như V1. Biển tam giác tia sét là ký hiệu an toàn chung, không phải logo.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }

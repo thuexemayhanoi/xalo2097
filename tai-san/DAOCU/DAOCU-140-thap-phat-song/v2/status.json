@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-140",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 19648,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,14 +35,38 @@
   },
   "ram_dinh_mib": 753.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Chỏm đèn nhìn gần gãy cạnh rõ, trắng cháy phẳng (can-canh.png, 335-464 × 100-155; object nut_sang_mo_hinh, 360 tam giác). Tô mượt hoặc tăng số cạnh, giảm sáng.",
+    "Phần đỉnh hơi giống hải đăng; chảo sóng nhỏ và nhạt màu nên khó thấy ở cỡ nhỏ. Tăng cỡ chảo một phần ba.",
+    "Thang quá mảnh, gần như mất khi nhìn từ sau (goc-2.png, 255-268 × 205-225; object thang).",
+    "Chữ trên hộp kỹ thuật nhòe, không đọc được ở ảnh giao (preview.png, 422-440 × 373-386).",
+    "Tháp chỉ cao 4 m, giữ đúng V1. Cảnh cần tháp lớn thì phải phóng to và kiểm lại độ mịn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 3,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.648 tam giác (trần 20.000), 1,87 × 1,65 × 4,07 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay tháp giàn có đèn đỉnh.",
+    "Kiểm từng mảnh rời: chân, giằng chéo, vòng ngang, thang, chảo sóng đều gắn vào nhau. Chỉ một thanh nhỏ của chảo hở 3 mm, không thấy bằng mắt.",
+    "Có thang, cáp, chảo sóng, hộp kỹ thuật, đế bu lông. Trắng nhẵn, vòng sáng xanh lạnh, không biểu tượng thật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }

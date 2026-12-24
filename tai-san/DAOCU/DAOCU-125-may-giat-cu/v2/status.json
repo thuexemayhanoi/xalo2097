@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-125",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 14197,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,14 +39,38 @@
   },
   "ram_dinh_mib": 775.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Quần áo chỉ một màu nâu đỏ, nếp to và tròn như ống (can-canh.png, 230-450 × 280-450; object quan_ao). Thêm một hai màu, nếp nhỏ hơn.",
+    "Lòng máy tối trơn, chưa thấy lỗ thủng hay gân của lồng giặt.",
+    "Gioăng cắt nhẹ vào vải (6 cặp mặt), không thấy ở ảnh giao.",
+    "Băng dính chữ X còn phẳng, không có nếp (preview.png, 345-398 × 325-370).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.197 tam giác (trần 20.000), 0,69 × 0,81 × 0,92 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh, phóng to ảnh gốc và đặt cạnh bản lô 81. Thu còn 160 px và đổi đen trắng: ra ngay máy giặt cửa tròn.",
+    "Lỗi chính cũ, vách sơn trắng sau kính: đã hết. Bắn 673 tia thẳng qua cửa: 495 gặp quần áo, 98 tới lòng máy tối, 80 gặp gioăng, 0 gặp vách trắng.",
+    "Lỗi chính cũ, vải bị cắt thành mảnh lơ lửng: đã hết. Quần áo cắt kính, lòng máy, thân máy, mặt trước đều 0 cặp mặt; vải liền, nếp mềm.",
+    "Lỗi kèm cũ, lỗ đen tam giác dưới nắp máy: đã hết.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "84"
 }

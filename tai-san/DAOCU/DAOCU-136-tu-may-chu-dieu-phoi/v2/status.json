@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-136",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 14591,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,14 +35,37 @@
   },
   "ram_dinh_mib": 760.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: khe ghép ngang thò ra khỏi tủ thành que đen treo trong không khí ở cả hai bên (preview.png, 309-313 × 161-163 và 273-275; 485-490 × 165 và 280; can-canh.png, 624-641 × 195-198; object vo_tu_dung, vật liệu khe). Sửa: rút khe về y -0,22 đến 0,22, hoặc cho khe uốn theo góc bo.",
+    "Chữ KHO SỐ 9 cháy sáng, nét dính nhau (preview.png, 405-450 × 48-65; object ma_tu_luoi_v2). Giảm độ sáng, tăng khoảng cách chữ.",
+    "Mặt sau trơn hoàn toàn, chưa có cửa, khe thoát nhiệt hay dây (goc-2.png, 240-288 × 40-230). Còn dư hơn 5.000 tam giác.",
+    "Mười ngăn giống hệt nhau về khe và tay nắm, chỉ khác đèn.",
+    "Hồ sơ chưa ghi lỗi khe thò ra.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 3,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.591 tam giác (trần 20.000), 0,90 × 0,73 × 2,06 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay tủ máy chủ. Trắng nhẵn, ánh xanh lạnh, không logo thật. Chữ KHO SỐ 9 đủ dấu.",
+    "Đo bốn khe ghép ngang ở hông (z 0,696 và 1,316 m): thẳng từ y -0,30 đến 0,30 trong khi góc tủ bo tròn, nên hai đầu mỗi khe cách vỏ 18 đến 21 mm. Bắn tia preview (309, 161) và (488, 165) chạm đúng các que này ngoài bóng tủ.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }

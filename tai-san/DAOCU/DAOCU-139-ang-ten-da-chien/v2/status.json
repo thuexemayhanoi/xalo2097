@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-139",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 12452,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,14 +37,37 @@
   },
   "ram_dinh_mib": 753.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Bóng đèn ngọn gãy cạnh, trắng cháy phẳng, giống viên đá (can-canh.png, 381-419 × 184-227; object den_mui, 208 tam giác). Tăng độ mịn, giảm sáng.",
+    "Dây chằng quá mảnh, đứt nét khi xem nhỏ (goc-2.png, 133-280 × 110-255; object day_chang). Tăng đường kính lên gấp rưỡi.",
+    "Dấu dùng ngoài dã chiến gần như chưa có: chân và đế sạch, chưa có bùn hay xước.",
+    "Chữ trên màn hộp nguồn nhòe, không đọc được ở ảnh giao (preview.png, 510-535 × 355-368).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 12.452 tam giác (trần 20.000), 1,35 × 1,50 × 1,64 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: vẫn ra ăng-ten có chân và hộp nguồn, nhưng nan và dây rất mảnh.",
+    "Kiểm từng mảnh rời: chân, vòng khóa, nan, đèn, hộp nguồn đều chạm nhau hoặc cách dưới 2 mm. Ba dây chằng bắt vào vòng khóa z 1,0 m và cọc cắm tới z = 0. Dây điện nối cả đế lẫn hộp.",
+    "Trắng nhẵn, một đoạn ống thép xước, đèn xanh lạnh. Không biểu tượng thật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }

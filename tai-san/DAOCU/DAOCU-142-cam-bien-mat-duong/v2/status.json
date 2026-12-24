@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-142",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 7806,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,14 +37,39 @@
   },
   "ram_dinh_mib": 748.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Vết lốp đọc ra khe gió: bốn dải đen đặc, mép thẳng, nằm trên nóc và đè lên khe ghép góc sau (goc-2.png, 202-270 × 62-118; object vet_lop). Đổi sang vệt mờ có vân gai lốp, đứt quãng, vắt ngang nóc.",
+    "Đầu phải dải sáng nhô thành góc nhọn ra ngoài bóng vỏ (preview.png, 545-563 × 165-210; object nhan_den_xanh, vien_mat). Bo góc và cho ôm vào vỏ.",
+    "Khe ghép là gân đen nổi, dày đều như nét vẽ, đầu trên cụt giữa nóc (preview.png, 262-545 × 72-360; object khe_ghep). Làm mảnh hơn và khoét chìm.",
+    "Vỏ hơi bóng như nhựa. Tăng độ nhám một chút.",
+    "Mới dùng 7.806 trên 20.000 tam giác.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 10,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 7.806 tam giác (trần 20.000), 0,46 × 0,43 × 0,26 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra hộp cảm biến có dải sáng, tách khỏi nền. Hơi giống mũ robot.",
+    "Đo dải sáng: nổi đều 5,6 mm trên vỏ, ở hai đầu 7 đến 10 mm. Bu lông, mắt cảm biến, gioăng, cáp đều gắn vào thân.",
+    "Đọc mã dựng và tên object: bốn vệt đen phía sau là vết lốp (vet_lop), không phải khe gió.",
+    "Chữ SỐ 9 đúng dấu, không biểu tượng thật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }

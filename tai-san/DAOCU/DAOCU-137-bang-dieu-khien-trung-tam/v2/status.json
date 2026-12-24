@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-137",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 14200,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,14 +35,37 @@
   },
   "ram_dinh_mib": 760.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Mặt bàn dốc hơn đỉnh cột nên phía sau hở hình nêm tới 76 mm, nhìn từ sau như mặt bàn đặt hờ (goc-2.png, 230-328 × 42-70; object than_ban, mat_nghieng). Nâng mép sau của cột lên sát mặt bàn hoặc thêm trụ đỡ. Nhìn từ trước không thấy.",
+    "Dải sáng vien_truoc_chinh có ở V1 nay nằm chìm trong thân cột (dải ở y -0,17, mặt cột ở y -0,20), không thấy ở ảnh nào. Đưa ra ngoài 30 mm hoặc bỏ.",
+    "Góc và cạnh vát đế còn thấy gãy cạnh (preview.png, 228-560 × 320-412).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.200 tam giác (trần 20.000), 1,22 × 0,72 × 1,15 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay bàn điều khiển có màn hình.",
+    "Chữ ĐIỀU PHỐI đủ dấu, đọc rõ, áp sát thân (0,4 đến 1,9 mm). Không logo thật.",
+    "Hình trên màn hình ở goc-2 bị nhòe. Dựng một ảnh thử 480 × 270, 8 mẫu, phóng gần cùng góc: hình rõ và đúng. Vậy là do ảnh nhỏ và khử nhiễu, không phải lỗi lưới.",
+    "Đo khe giữa cột và mặt bàn: 0 mm ở mép trước, tăng dần tới 76 mm ở mép sau.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "84"
 }
