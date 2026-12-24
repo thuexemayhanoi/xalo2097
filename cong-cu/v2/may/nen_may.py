@@ -80,7 +80,7 @@ class May(DaoCu):
         g = s.sc.objects.get(f'{s.ma}_asset_root') or next((o for o in s.v1 if o.type == 'EMPTY' and not o.parent and o.children and ('root' in o.name or 'goc' in o.name)), None)
         if not g or g.parent: return
         nha = set(); [nha.update((o, *o.children_recursive)) for o in (g,)]; I = g.matrix_world.inverted()
-        for o in list(s.v1) + s.new + [e for e, _, _ in s.khop]:
+        for o in list(s.v1) + s.new + [e for e, _, _ in s.khop if isinstance(e, bpy.types.Object)]:
             if o not in nha and o.parent is None and o is not g and o not in s.xem: o.parent = g; o.matrix_parent_inverse = I
         bpy.context.view_layer.update()
     def gioi_han(s, N=24):
