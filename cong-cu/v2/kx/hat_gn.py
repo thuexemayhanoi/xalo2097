@@ -47,6 +47,16 @@ def hat_mau():
     for r, z, d in ((.55, .06, 1), (1, -.02, 1), (.12, -1, .25)): V += [(r * math.cos(math.tau * i / c), r * math.sin(math.tau * i / c), z) for i in range(c)]; D += [d] * c
     F = [(j * c + i, j * c + (i + 1) % c, (j + 1) * c + (i + 1) % c, (j + 1) * c + i)[::-1] for j in range(2) for i in range(c)] + [tuple(range(c))]; me = bpy.data.meshes.new('XA_vet_mau'); me.from_pydata(V, [], F); a = me.attributes.new('doc', 'FLOAT', 'POINT'); a.data.foreach_set('value', D); return bpy.data.objects.new('XA_vet_mau', me)
 
+def bong_mau():
+    """Bông tuyết: cụm tinh thể tròn méo, dài 1 theo z, bán kính 1; không nhọn như vệt tia."""
+    if bpy.data.meshes.get('XA_bong_mau'): return bpy.data.objects['XA_bong_mau']
+    import bmesh; bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1); g = np.random.default_rng(14)
+    for v in bm.verts: q = v.co.normalized(); k = 1 + .20 * math.sin(q.x * 5.1 + 1) * math.sin(q.y * 4.3 + 2) + .16 * math.sin(q.z * 6.7 + q.x * 3) + float(g.uniform(-.07, .07)); v.co = (q.x * k, q.y * k * .88, q.z * k * .62)
+    me = bpy.data.meshes.new('XA_bong_mau'); bm.to_mesh(me); bm.free(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); a = me.attributes.new('doc', 'FLOAT', 'POINT'); a.data.foreach_set('value', [1.0] * len(me.vertices)); return bpy.data.objects.new('XA_bong_mau', me)
+
+def dat_bong(n, pts, huong, co):  # bông xoay riêng từng hạt quanh trục bay, chỉ kéo dài khi bay nhanh
+    mau = n.g('GeometryNodeObjectInfo', bong_mau(), ra='Geometry'); L = n.g('ShaderNodeVectorMath', huong, operation='LENGTH', ra='Value'); q = n.g('FunctionNodeAlignRotationToVector', Vector=huong, axis='Z'); r = n.g('FunctionNodeAxisAngleToRotation', Axis=(0, 0, 1), Angle=n.tach(n.at('pha', 'FLOAT_VECTOR'))['X']); q = n.g('FunctionNodeRotateRotation', q, r, rotation_space='LOCAL'); ins = n.g('GeometryNodeInstanceOnPoints', pts, Instance=mau, Rotation=q, Scale=n.xyz(co, co, n.m('MAXIMUM', co, n.m('MULTIPLY', L, .62)))); return n.g('GeometryNodeSetMaterial', ins, Material=n.i('Vật liệu'))
+
 def dat_vet(n, pts, huong, co, sang):  # đặt vệt mẫu lên điểm, quay theo hướng, kéo dài theo tốc độ
     mau = n.g('GeometryNodeObjectInfo', hat_mau(), ra='Geometry'); L = n.g('ShaderNodeVectorMath', huong, operation='LENGTH', ra='Value'); q = n.g('FunctionNodeAlignRotationToVector', Vector=huong, axis='Z'); ins = n.g('GeometryNodeInstanceOnPoints', pts, Instance=mau, Rotation=q, Scale=n.xyz(co, co, L)); ins = n.g('GeometryNodeStoreNamedAttribute', ins, data_type='FLOAT', domain='INSTANCE', Name='sang', Value=sang) if False else ins; r = n.g('GeometryNodeRealizeInstances', ins); r = n.g('GeometryNodeStoreNamedAttribute', r, data_type='FLOAT', domain='POINT', Name='sang', Value=n.m('MULTIPLY', n.at('sang'), n.at('doc'))); return n.g('GeometryNodeSetMaterial', r, Material=n.i('Vật liệu'))
 
@@ -55,14 +65,14 @@ def nhom_vet():
     if t: return t
     n = Nut('XA_hat_vet'); n.chung(); f = n.khung(); c = n.g('FunctionNodeCompare', n.at('khung'), f, data_type='FLOAT', operation='EQUAL', Epsilon=.25); p = n.g('GeometryNodeSeparateGeometry', n.i('Geometry'), c, domain='POINT'); p = n.g('GeometryNodeMeshToPoints', p, Radius=.001); return n.xong(dat_vet(n, p, n.at('huong', 'FLOAT_VECTOR'), n.at('co'), n.at('sang')))
 
-def nhom_roi():
+def nhom_roi(bong=False):
     """Hạt rơi tuần hoàn trong hộp: vị trí tính thẳng từ thời gian nên chạy bao lâu cũng được."""
-    t = bpy.data.node_groups.get('XA_hat_roi')
+    ten = 'XA_bong_roi' if bong else 'XA_hat_roi'; t = bpy.data.node_groups.get(ten)
     if t: return t
-    n = Nut('XA_hat_roi'); n.chung()
+    n = Nut(ten); n.chung()
     for a, k, md in (('Góc thấp', 'NodeSocketVector', (0, 0, 0)), ('Kích thước', 'NodeSocketVector', (1, 1, 1)), ('Vận tốc', 'NodeSocketVector', (0, 0, -1)), ('Kéo đuôi', 'NodeSocketFloat', 0.0), ('Máy quay', 'NodeSocketVector', (0, 0, 0)), ('Bỏ hạt gần', 'NodeSocketFloat', 0.0)): n.cua(a, k, md=md)
     f = n.m('SUBTRACT', n.g('GeometryNodeInputSceneTime', ra='Frame'), n.i('Khung bắt đầu')); t = n.m('DIVIDE', f, 24.0); ts = n.at('ts'); A = n.at('lac'); w = n.at('nhip', 'FLOAT_VECTOR'); ph = n.at('pha', 'FLOAT_VECTOR'); vt = n.nhan(n.i('Vận tốc'), ts); goc_ = n.v('ADD', n.nhan(w, n.m('MULTIPLY', t, 2.0)), ph); la = n.v('MULTIPLY', n.nhan(n.v('SINE', goc_), A), (1, 1, 0)); q = n.v('ADD', n.v('ADD', n.g('GeometryNodeInputPosition'), n.nhan(vt, t)), la); q = n.v('ADD', n.v('WRAP', q, n.i('Kích thước'), (0, 0, 0)), n.i('Góc thấp'))
-    vv = n.v('ADD', vt, n.v('MULTIPLY', n.nhan(n.v('MULTIPLY', n.v('COSINE', goc_), w), n.m('MULTIPLY', A, 2.0)), (1, 1, 0))); co = n.at('co'); L = n.g('ShaderNodeVectorMath', vv, operation='LENGTH', ra='Value'); d = n.nhan(n.v('NORMALIZE', vv), n.m('MAXIMUM', n.m('MULTIPLY', L, n.i('Kéo đuôi')), n.m('MULTIPLY', co, 1.2))); g = n.g('GeometryNodeSetPosition', n.i('Geometry'), Position=q); g = n.g('GeometryNodeStoreNamedAttribute', g, data_type='FLOAT_VECTOR', domain='POINT', Name='huong', Value=d); xa = n.g('ShaderNodeVectorMath', n.g('GeometryNodeInputPosition'), n.i('Máy quay'), operation='DISTANCE', ra='Value'); g = n.g('GeometryNodeSeparateGeometry', g, n.g('FunctionNodeCompare', xa, n.i('Bỏ hạt gần'), data_type='FLOAT', operation='GREATER_THAN'), domain='POINT'); g = n.g('GeometryNodeMeshToPoints', g, Radius=.001); return n.xong(dat_vet(n, g, n.at('huong', 'FLOAT_VECTOR'), co, n.at('sang')))
+    vv = n.v('ADD', vt, n.v('MULTIPLY', n.nhan(n.v('MULTIPLY', n.v('COSINE', goc_), w), n.m('MULTIPLY', A, 2.0)), (1, 1, 0))); co = n.at('co'); L = n.g('ShaderNodeVectorMath', vv, operation='LENGTH', ra='Value'); d = n.nhan(n.v('NORMALIZE', vv), n.m('MAXIMUM', n.m('MULTIPLY', L, n.i('Kéo đuôi')), n.m('MULTIPLY', co, 1.2))); g = n.g('GeometryNodeSetPosition', n.i('Geometry'), Position=q); g = n.g('GeometryNodeStoreNamedAttribute', g, data_type='FLOAT_VECTOR', domain='POINT', Name='huong', Value=d); xa = n.g('ShaderNodeVectorMath', n.g('GeometryNodeInputPosition'), n.i('Máy quay'), operation='DISTANCE', ra='Value'); g = n.g('GeometryNodeSeparateGeometry', g, n.g('FunctionNodeCompare', xa, n.i('Bỏ hạt gần'), data_type='FLOAT', operation='GREATER_THAN'), domain='POINT'); g = n.g('GeometryNodeMeshToPoints', g, Radius=.001); return n.xong(dat_bong(n, g, n.at('huong', 'FLOAT_VECTOR'), n.at('co')) if bong else dat_vet(n, g, n.at('huong', 'FLOAT_VECTOR'), co, n.at('sang')))
 
 def nhom_manh():
     """Mảnh cứng: mỗi đỉnh mang số thứ tự mảnh; vị trí, góc quay, cỡ từng khung đọc từ lưới dữ liệu."""
@@ -82,8 +92,8 @@ def tao_vet(ten, khung, F, vl):
     """Mỗi khung một nhóm điểm; nút chỉ giữ nhóm của khung hiện tại."""
     H = [khung(f) for f in range(1, F + 1)]; K = np.concatenate([np.full(len(h.P), f + 1.0) for f, h in enumerate(H)]); me = diem(ten, np.concatenate([h.P for h in H])); thuoc_tinh(me, 'huong', 'FLOAT_VECTOR', np.concatenate([h.H for h in H])); thuoc_tinh(me, 'co', 'FLOAT', np.concatenate([h.w for h in H])); thuoc_tinh(me, 'sang', 'FLOAT', np.concatenate([h.s for h in H])); thuoc_tinh(me, 'khung', 'FLOAT', K); o = bpy.data.objects.new(ten, me); gan(o, nhom_vet(), Khung__bắt__đầu=1, Số__khung=F, Lặp=False, Vật__liệu=vl); return o, len(K) * 36, [len(h.P) for h in H]
 
-def tao_roi(ten, X, lo, kich, v, ts, A, w, ph, r, sang, dai, may, gan_, vl):
-    n = len(X); me = diem(ten, X); [thuoc_tinh(me, a, 'FLOAT', b) for a, b in (('ts', ts), ('lac', A), ('co', r), ('sang', sang))]; z = np.zeros((n, 1)); thuoc_tinh(me, 'nhip', 'FLOAT_VECTOR', np.hstack([w, z])); thuoc_tinh(me, 'pha', 'FLOAT_VECTOR', np.hstack([ph, z])); o = bpy.data.objects.new(ten, me); m = gan(o, nhom_roi(), Khung__bắt__đầu=0, Vật__liệu=vl); I = {q.name: q.identifier for q in nhom_roi().interface.items_tree if q.in_out == 'INPUT'}
+def tao_roi(ten, X, lo, kich, v, ts, A, w, ph, r, sang, dai, may, gan_, vl, bong=False):
+    n = len(X); me = diem(ten, X); [thuoc_tinh(me, a, 'FLOAT', b) for a, b in (('ts', ts), ('lac', A), ('co', r), ('sang', sang))]; z = np.zeros((n, 1)); thuoc_tinh(me, 'nhip', 'FLOAT_VECTOR', np.hstack([w, z])); thuoc_tinh(me, 'pha', 'FLOAT_VECTOR', np.hstack([ph, z])); o = bpy.data.objects.new(ten, me); m = gan(o, nhom_roi(bong), Khung__bắt__đầu=0, Vật__liệu=vl); I = {q.name: q.identifier for q in nhom_roi(bong).interface.items_tree if q.in_out == 'INPUT'}
     for a, b in (('Góc thấp', lo), ('Kích thước', kich), ('Vận tốc', v), ('Máy quay', may)): m[I[a]] = [float(x) for x in b]
     m[I['Kéo đuôi']] = float(dai); m[I['Bỏ hạt gần']] = float(gan_); return o, n * 60
 

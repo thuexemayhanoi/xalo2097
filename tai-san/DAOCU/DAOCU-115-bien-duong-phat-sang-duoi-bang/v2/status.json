@@ -1,0 +1,52 @@
+{
+  "ma": "DAOCU-115",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 17418,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    1.2413,
+    0.2055,
+    1.231
+  ],
+  "kich_thuoc_v2_m": [
+    1.2428,
+    0.4272,
+    1.294
+  ],
+  "object_v1_giu_ten": 23,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-115_VL-002",
+    "DAOCU-115_VL-012",
+    "DAOCU-115_VL-017",
+    "DAOCU-115_VL-019",
+    "DAOCU-115_VL-029",
+    "DAOCU-115_VL-035",
+    "DAOCU-115_VL-058",
+    "DAOCU-115_giay_dan",
+    "DAOCU-115_son_xanh_pho"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 13.77,
+    "goc-2.png": 4.29,
+    "can-canh.png": 22.38
+  },
+  "ram_dinh_mib": 764.9,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
+  "ghi_chu": "Băng mặt biển, nhũ băng, tuyết là object riêng, bật tắt theo empty lop_bang_tach của V1"
+}

@@ -1,8 +1,8 @@
 {
   "ma": "KX-013",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "tam_giac_boi_canh": 51568,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -33,41 +33,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 13,
-  "giay_moi_khung": 17.29,
-  "tong_giay_render": 2109,
-  "ram_dinh_mib": 1016.1,
-  "loi_con_lai": [
-    "NẶNG: lop-tia-cong.mp4 là file đen, không có tia nào, trong khi hồ sơ dặn ghép tia bằng file này. Ghép theo hướng dẫn thì cảnh phim không có tia lửa ngoài tấm thép. Sửa: tìm lý do kênh AOV hat của lớp HieuUng ra rỗng. Nghi lớp Nen dựng trước không khai báo hat, lại bật persistent data, nên vật liệu không ghi kênh; thử khai báo hat và hat_che cho cả lớp Nen hoặc tắt persistent data. Dựng 1 khung, kiểm hat-*.png có điểm sáng rồi mới chạy cả clip.",
-    "NẶNG, cùng gốc: lop-alpha.webm làm tia ngoài tấm thép còn vệt xám mảnh (ghép khung clip 29, vùng bên phải và dưới khung thép). Kênh hat chạy lại thì độ đục của tia cũng đúng theo.",
-    "Vừa: tia trong clip bị khử nhiễu làm phình thành giọt (clip a khung clip 24 đến 39, clip b khung clip 46 đến 60), còn preview thì nét. Có thể cũng do kênh hat rỗng nên tia không được tách trước khi khử nhiễu.",
-    "Nhẹ: mép răng cưa cánh trái khá đều, cuối clip a tấm trái gần như phẳng nên hơi giống bìa cứng (khung clip 45 đến 60).",
-    "Nhẹ: clip b hết ngay lúc còn tóe tia, không có đoạn lắng để cắt cảnh.",
-    "Hồ sơ chưa ghi các lỗi trên. Thư mục cache rỗng; còn file thừa KX-013.blend1 trong v2/."
-  ],
+  "giay_moi_khung": 16.87,
+  "tong_giay_render": 2058,
+  "ram_dinh_mib": 1021.9,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Tấm thép là khóa hình: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược giữ nguyên chiều dài, vết tróc sơn bám theo tọa độ lúc còn phẳng; b cong lâu rồi mới rách một nửa. Ghép tia lửa bằng lop-tia-cong.mp4 (chế độ cộng sáng hoặc screen), không dùng tia trong lop-alpha.webm",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 9,
-    "ho_so": 7
-  },
-  "bang_chung_qa": [
-    "Đã xem V1, preview, bien-the-b, fx-alpha; tách đủ 60 khung clip-a, clip-b và lop-tia-cong.mp4, 15 khung lop-alpha.webm; mở .blend. Clip 480x270, 12 khung/giây, 5 giây.",
-    "Lỗi cũ đã hết: vết tróc sơn bám yên trên thép ở cả hai clip; mép cánh không còn đốm răng cưa do đảo lớp; có viền thép trần sáng; tia bắn từ đúng hai đầu vết rách; có ánh cam đi theo.",
-    "Uốn trước khi đứt: đúng. Bản a phồng tới khoảng khung clip 21 rồi tóe tia và rách hết chiều cao. Bản b phồng tới khoảng khung clip 41, chỉ rách khoảng nửa tấm. Hai biến thể khác nhau rõ.",
-    "Không chớp: độ sáng trung bình a 86 đến 101, b 93 đến 98, đổi chậm.",
-    "LỚP TIA CỘNG SÁNG RỖNG: cả 60 khung lop-tia-cong.mp4 đen hoàn toàn, điểm sáng nhất 2/255 (độ sáng Y tối đa 18, đen chuẩn là 16).",
-    "Dựng thử 1 khung (khung 57, 480x270) từ .blend, xuất ra thư mục nháp: ảnh hat-0057.png cũng rỗng (màu tối đa 1/255, alpha 0), trong khi ảnh gộp có đủ tia. Vậy lỗi nằm ở kênh hat, không phải ở bước nén video.",
-    "Lớp alpha: nền trong suốt thật, bốn góc bằng 0, tấm thép và lỗ rách khoét sạch. Nhưng tia ngoài tấm thép có alpha trung bình 14/255. Ghép lại lên đúng nền cũ: tia sáng 80, trong clip là 184, nền là 71. Tia gần như mất.",
-    "Phiếu 5 câu: 160 px nhận ra vết rách và tia; đen trắng tách nền tốt; cặp cam và xanh xám rõ; ra chất thép sơn; hợp với Trâu Sắt.",
-    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung hình với Trâu Sắt. Nguyên nhân kênh hat rỗng chưa xác minh."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "73"
+  "ghi_chu": "Tấm thép là khóa hình: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược giữ nguyên chiều dài, vết tróc sơn bám theo tọa độ lúc còn phẳng; b cong lâu rồi mới rách một nửa. Ghép tia lửa bằng lop-tia-cong.mp4 (chế độ cộng sáng hoặc screen), không dùng tia trong lop-alpha.webm"
 }

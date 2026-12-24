@@ -1,0 +1,50 @@
+{
+  "ma": "DAOCU-114",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 6480,
+  "gioi_han_tam_giac": 20000,
+  "kich_thuoc_v1_m": [
+    0.286,
+    0.3237,
+    0.1397
+  ],
+  "kich_thuoc_v2_m": [
+    0.2503,
+    0.2693,
+    0.0876
+  ],
+  "object_v1_giu_ten": 16,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "vat_lieu": [
+    "DAOCU-114_VL-019",
+    "DAOCU-114_VL-019.001",
+    "DAOCU-114_VL-035",
+    "DAOCU-114_VL-049",
+    "DAOCU-114_gong_nhua"
+  ],
+  "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 21.82,
+    "goc-2.png": 4.13,
+    "can-canh.png": 11.37
+  },
+  "ram_dinh_mib": 764.9,
+  "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ],
+  "kiem_bo_phan_roi": {
+    "cong_cu": "cong-cu/v2/kiem_roi.py",
+    "day_mm": 0.0,
+    "da_khep": 1,
+    "con_ho": []
+  },
+  "ghi_chu": "Sương mép kính và tuyết là object riêng để bật tắt"
+}

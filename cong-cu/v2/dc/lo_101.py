@@ -236,5 +236,8 @@ def d110(D):  # giày đinh: thân da có đường may, lưỡi gà, dây buộ
         H = [o for o in G['dau_dinh_gia'] if (tam(D, o)[0].x > 0) == (e > 0)]; S = [(s, t) for t in (.14, .42, .86) for s in (-1, 1)]
         for o, (s, t) in zip(H, S): p = (s * bh(t) * .98, doc(t), 0); D.thay(o.name, put(Luoi().lathe([(0, .0002), (.0016, .001), (.0072, .026), (.0088, .031), (.0088, .036), (0, .036)], p, 'Z', 10)), thep)
         B = [o for o in G['vo_bang_bam'] if (tam(D, o)[0].x > 0) == (e > 0)]
-        for j, o in enumerate(B): t = .05 + .07 * j; s = 1 if j % 2 else -1; u = .06 if s > 0 else .94; p = than(u, min(.95, t), .003); r_ = rnd.uniform(.014, .024); D.thay(o.name, put(Luoi().ell(tuple(p + Vector((0, 0, -.004 + .012 * rnd.random()))), (r_ * 1.0, r_ * 1.5, r_ * .9), (0, s * 30, 0), None, 8, 5)), bg if j % 3 == 0 else ty, goc=70)
+        for j, o in enumerate(B):   # mảng tuyết đóng ở viền đế và mũi giày: ôm theo mặt da, mép loang không đều
+            m_ = max(1, len(B) // 2); sd = j * 3.7 + n * 11; t0 = .02 + .90 * (j // 2) / m_; t1 = t0 + 1.25 * .90 / m_; ph_ = j % 2
+            def vay(a, b): w = .030 + .17 * a if ph_ else .970 - .17 * a; t = min(.97, t0 + (t1 - t0) * b); g = min(1, 3 * min(b, 1 - b) + .02) * (1 - a) ** .5 * (.45 + 1.1 * max(-.35, nz_(b * 5, a * 4, sd)) + .5 * nz_(b * 17, a * 9, sd + 2)); return than(w, t, -.0045 + .0200 * max(0, g - .12) ** .6)
+            D.thay(o.name, put(Luoi().grid(5, 7, vay)), ty, goc=70)
     return dict(goc=(-34, 18), can=((-.12, -.05, .16), .38, -34, 20), note='Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới')

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-109",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 75,
-  "tam_giac": 13784,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 15232,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.549,
@@ -32,19 +32,15 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 9.25,
-    "goc-2.png": 3.06,
-    "can-canh.png": 23.07
+    "preview.png": 8.76,
+    "goc-2.png": 3.55,
+    "can-canh.png": 29.12
   },
-  "ram_dinh_mib": 755.6,
+  "ram_dinh_mib": 771.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: tuyết bám là một hàng cục trơn như trứng xếp dọc mép xẻng (preview.png, 346-470 × 373-410; can-canh.png, 195-580 × 315-450). Thay bằng một dải tuyết nén liền, mặt sần, dày mỏng không đều, mép vỡ.",
-    "LỖI CHÍNH: tuyết trong lòng nằm nhầm mặt dưới, phía trước không thấy, phía sau thì lòi ra. Hàm lx đẩy theo hướng (+y, +z), gần song song mặt xẻng. Đổi hướng đẩy sang pháp tuyến mặt trước (0; -0,735; 0,678), rồi soát lại các chi tiết khác cùng dùng hàm này.",
-    "Lớp tuyết chưa tách đủ: đưa tuyet_trong_long vào nhóm bang_tat_bat.",
-    "Vết xước quá to và đen, dài gần nửa lòng xẻng, trông như nét bút (can-canh.png, 100-580 × 95-340). Giảm độ rộng và độ tối khoảng một nửa.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -52,26 +48,5 @@
     "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "Tuyết và băng bám là object riêng để bật tắt; xẻng đứng nghiêng như V1",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 12,
-    "phong_cach": 12,
-    "ky_thuat": 11,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 13.784 tam giác (trần 20.000), 0,56 × 0,62 × 1,22 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
-    "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn ra cái xẻng, nhưng lòng xẻng xám lẫn vào nền khi đổi đen trắng.",
-    "Bắn tia từ máy quay preview và can-canh: tuyet_trong_long bị lòng xẻng che 100%. Đo từng đỉnh: toàn bộ lớp tuyết nằm dưới mặt lòng 0 đến 8 mm.",
-    "Ở goc-2.png lớp tuyết này lòi ra mặt dưới xẻng (khoảng 185-235 × 200-232).",
-    "Đo 11 cục tuyết: bầu dục trơn, dài 46 đến 78 mm, tâm nằm đúng trên mặt xẻng.",
-    "Nhóm DAOCU-109_bang_tat_bat chỉ có 11 cục này. tuyet_trong_long nằm ở nhóm asset.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "74"
+  "ghi_chu": "Tuyết và băng bám là object riêng để bật tắt; xẻng đứng nghiêng như V1"
 }

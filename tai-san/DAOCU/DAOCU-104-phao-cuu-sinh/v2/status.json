@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-104",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 19856,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 15856,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.6843,
@@ -13,12 +13,13 @@
   "kich_thuoc_v2_m": [
     0.7638,
     0.7319,
-    0.1066
+    0.1129
   ],
   "object_v1_giu_ten": 25,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 16,
+  "object_them": 17,
   "vat_lieu": [
+    "DAOCU-104_dai_det",
     "DAOCU-104_day_bam",
     "DAOCU-104_phan_quang",
     "DAOCU-104_vai_cam",
@@ -29,46 +30,20 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 15.8,
-    "goc-2.png": 4.1,
-    "can-canh.png": 23.77
+    "preview.png": 16.31,
+    "goc-2.png": 4.13,
+    "can-canh.png": 38.67
   },
-  "ram_dinh_mib": 758.3,
+  "ram_dinh_mib": 765.4,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-23",
   "loi_con_lai": [
-    "LỖI CHÍNH: chỗ rách ở mặt trước trông như xương cá hoặc con sâu, mép là hàng khía đen đều răng cưa (preview.png, 190-252 × 244-268; can-canh.png, 60-160 × 130-167). Nguyên nhân là xóa nguyên ô lưới. Làm một khe dài 8 đến 10 cm, mép cong trơn, một vạt vải lật, xốp liền bên trong, bỏ các vạch đen.",
-    "LỖI KÈM: chỗ nối múi cam và trắng bị bậc thang, có mẩu nhọn (preview.png, 280-292 × 255-335; 570-600 × 208-235; can-canh.png, 190-212 × 190-285 và 685-705 × 118-130). Cho hai múi chung đường mép, thêm một đường may phủ lên.",
-    "Chữ THÀNH PHỐ vắt qua hai múi màu, nét mảnh.",
-    "Dây bám cứng, cong ra ngoài mà không võng.",
-    "Lưới sát trần, còn 144 tam giác. Chỗ rách và múi của nó chiếm khoảng 7.400, làm gọn lại là có chỗ.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 2,
+    "da_khep": 1,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở được, 19.856 tam giác (trần 20.000), 0,76 × 0,73 × 0,11 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
-    "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra vòng phao, tách khỏi nền.",
-    "Lỗi cũ 1 đã hết: bắn tia từ trên xuống, cả 16 mảnh chữ hiện 100%. Đọc đủ THÀNH PHỐ và SỐ 9.",
-    "Lỗi cũ 2 đã hết: băng ôm sát thân, dây buộc vào bốn nút, không còn gai chìa ra.",
-    "Chỗ rách: xem ảnh gốc phóng to 4 lần. Mép có hàng ô đen đều nhau. Bắn tia từ máy quay thấy thân phao che phần lớn các mảnh của chỗ rách.",
-    "Đo dây bám: suốt vòng ở z 34 đến 74 mm, không đoạn nào võng xuống sàn trừ đuôi dây.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "74"
+  }
 }

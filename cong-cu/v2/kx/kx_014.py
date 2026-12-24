@@ -5,18 +5,20 @@ from nen import Luoi, R, Vector, Matrix
 from kx_001 import vl_suong
 from kx_004 import ngoai, lap_loe
 
-def san_tuyet(D, r=34, song=.10, seed=2):
+def san_tuyet(D, r=34, song=.10, seed=2, ma='036'):
     """Nền tuyết có ụ gió thổi."""
     g = random.Random(seed); P = [(g.uniform(-9, 9), g.uniform(-9, 9), g.uniform(1.2, 3.4), g.uniform(-1, 1)) for _ in range(26)]
-    h = lambda x, y: song * sum(a * math.exp(-((x - px) ** 2 + ((y - py) * .6) ** 2) / s ** 2) for px, py, s, a in P); D.xa(D.them('san_tuyet', Luoi().grid(90, 90, lambda u, v: (lambda x, y: Vector((x, y, h(x, y))))(math.copysign(abs(u * 2 - 1) ** 1.8, u - .5) * r, math.copysign(abs(v * 2 - 1) ** 1.8, v - .5) * r)), D.vl('036', .25, .3, 0, 1.0), goc=180)); return h
+    h = lambda x, y: song * sum(a * math.exp(-((x - px) ** 2 + ((y - py) * .6) ** 2) / s ** 2) for px, py, s, a in P); D.xa(D.them('san_tuyet', Luoi().grid(90, 90, lambda u, v: (lambda x, y: Vector((x, y, h(x, y))))(math.copysign(abs(u * 2 - 1) ** 1.8, u - .5) * r, math.copysign(abs(v * 2 - 1) ** 1.8, v - .5) * r)), D.vl(ma, .25, .3, 0, 1.0), goc=180)); return h
 
-def hat_roi(D, k, ten, n, hop, v, bk, vl, seed, dai=0.0, lac=.12, sang=(.5, 1), may=None, gan=1.5):
+def hat_roi(D, k, ten, n, hop, v, bk, vl, seed, dai=0.0, lac=.12, sang=(.5, 1), may=None, gan=1.5, bong=False):
     """Hạt rơi tuần hoàn trong hộp (lo, hi): v vận tốc chung, lac biên độ lắc lư, bk dải bán kính."""
     g = np.random.default_rng(seed); lo, hi = np.array(hop[0], float), np.array(hop[1], float); S_ = hi - lo; X = g.random((n, 3)) * S_; ph = g.uniform(0, math.tau, (n, 2)); w = g.uniform(1.0, 2.6, (n, 2)); r = g.uniform(*bk, n); ts = g.uniform(.75, 1.25, n)[:, None]; A = g.uniform(.3, 1, (n, 1)) * lac; s0 = g.uniform(*sang, n); v = np.array(v, float)
-    return D.roi(k, ten, X, lo, S_, v, ts[:, 0], A[:, 0], w, ph, r, s0, dai, may or (0, 0, -99), gan if may is not None else 0, vl)
+    return D.roi(k, ten, X, lo, S_, v, ts[:, 0], A[:, 0], w, ph, r, s0, dai, may or (0, 0, -99), gan if may is not None else 0, vl, bong)
 
-def vl_tuyet(D, ten='bong_tuyet', col=(.86, .92, 1), em=.10):
-    m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = .7; b.inputs['Emission Color'].default_value = (*col, 1); b.inputs['Emission Strength'].default_value = em; b.inputs['Subsurface Weight'].default_value = 0; return m
+def vl_tuyet(D, ten='bong_tuyet', col=(.86, .92, 1), em=.10, che=False):
+    m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = .7; b.inputs['Emission Color'].default_value = (*col, 1); b.inputs['Emission Strength'].default_value = em; b.inputs['Subsurface Weight'].default_value = 0; q = m.node_tree.nodes.new('ShaderNodeOutputAOV') if che else None
+    if che: q.name = 'che'; q.aov_name = 'hat_che'; q.inputs['Value'].default_value = 1.0
+    return m
 
 def phu_tuyet(D, o_, day=.05, ten='tuyet_dong'):
     """Mảng tuyết đọng: danh sách (tâm, kích thước, xoay z)."""
@@ -27,11 +29,33 @@ def phu_tuyet(D, o_, day=.05, ten='tuyet_dong'):
         L.grid(nx, ny, f)
     return D.them(ten, L, D.vl('036', .2, .2, 0, 1.0), goc=180)
 
+def tuyet_dong(D, vung, z0=.25, day=.07, buoc=.055, ten='tuyet_dong_vat', cao=9.0, ma='035'):
+    """Tuyết đọng thật trên mọi mặt ngửa: thả tia thẳng xuống vật đã đặt, mép mỏng dần."""
+    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); x0, x1, y0, y1 = vung; nx, ny = int((x1 - x0) / buoc), int((y1 - y0) / buoc); Z_ = np.full((ny + 1, nx + 1), -9.0)
+    for j in range(ny + 1):
+        for i in range(nx + 1):
+            ok, p, no, *_ = D.sc.ray_cast(dg, Vector((x0 + buoc * i, y0 + buoc * j, cao)), Vector((0, 0, -1)))
+            if ok and p.z > z0 and no.z > .62: Z_[j, i] = p.z
+    m = Z_ > -5; e = np.zeros_like(Z_); k = m.copy()
+    for _ in range(5):
+        e += k; q = k.copy()
+        for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)): r = np.roll(Z_, (a, b), (0, 1)); q &= np.roll(k, (a, b), (0, 1)) & (np.abs(r - Z_) < .09)
+        k = q
+    g = random.Random(4); h = np.where(m, day * (np.clip(e - 1, 0, 4) / 4) ** .55, 0); L = Luoi(); id_ = {}
+    def v(j, i):
+        if (j, i) not in id_: id_[j, i] = len(L.v); t = h[j, i]; L.v.append(Vector((x0 + buoc * i + g.uniform(-.01, .01), y0 + buoc * j + g.uniform(-.01, .01), Z_[j, i] + (t * (1 + .35 * math.sin(i * .31 + j * .17) * math.sin(j * .23)) if t > 0 else -.004))))
+        return id_[j, i]
+    for j in range(ny):
+        for i in range(nx):
+            c = ((j, i), (j, i + 1), (j + 1, i + 1), (j + 1, i)); z = [Z_[q] for q in c]
+            if min(z) > -5 and max(z) - min(z) < .10 and max(h[q] for q in c) > 0: L.f.append(tuple(v(*q) for q in c)); L.k.append(0)
+    return D.them(ten, L, D.vl(ma, .15, .1, 0, 1.0), goc=180)
+
 def k014(D):  # tuyết rơi ba mức: a vừa, b nhẹ, c dày
-    D.phong((.30, .35, .42), (.075, .095, .135), y=33, cao=26); san_tuyet(D); g = random.Random(3); L = Luoi()
+    D.phong((.30, .35, .42), (.075, .095, .135), y=33, cao=26); san_tuyet(D, ma='035'); g = random.Random(3); L = Luoi()
     for i in range(40): a = math.tau * i / 40; q = 33 * g.uniform(.80, .93); h = g.uniform(4, 13); L.box((q * math.cos(a), q * math.sin(a), h / 2), (g.uniform(1.8, 3.6), 2.4, h), 0, 1, (0, 0, math.degrees(a)))
-    D.xa(D.them('nha_xa', L, D.tron('nha_mo', (.20, .235, .285), .95, 0, .32))); D.dat('MAY-001', (1.7, 2.2, .02), 152); D.dat('DAOCU-082', (-2.6, 1.0, 0), 0); D.dat('DAOCU-088', (-1.2, -1.4, .0), 0); q = D.den('nang_mo', 'SUN', (-4, 5, 6), 1.0, (.72, .82, 1), 30, (0, 0, 0)); D.den('den_duong', 'POINT', (-2.1, .7, 4.6), 260, (1, .66, .34), .12); D.den('phu', 'AREA', (5, -6, 5), 170, (.62, .76, 1), 5, (0, 1, 1)); vl = vl_tuyet(D, em=.16)
-    for k, n, v, bk, sd in (('b', 2600, (.12, -.05, -.85), (.0062, .0140), 2), ('a', 8000, (.45, -.15, -1.05), (.0066, .0165), 1), ('c', 21000, (1.0, -.35, -1.35), (.0066, .0180), 3)): hat_roi(D, k, 'bong_tuyet', n, ((-7, -5.2, 0), (7, 7.5, 6.5)), v, bk, vl, sd, lac=.16)
+    D.xa(D.them('nha_xa', L, D.tron('nha_mo', (.20, .235, .285), .95, 0, .32))); D.dat('MAY-001', (1.7, 2.2, .02), 152); D.dat('DAOCU-082', (-2.6, 1.0, 0), 0); D.dat('DAOCU-088', (-1.2, -1.4, .0), 0); q = D.den('nang_mo', 'SUN', (-4, 5, 6), 1.0, (.72, .82, 1), 30, (0, 0, 0)); D.den('den_duong', 'POINT', (-2.1, .7, 4.6), 260, (1, .66, .34), .12); D.den('phu', 'AREA', (5, -6, 5), 170, (.62, .76, 1), 5, (0, 1, 1)); tuyet_dong(D, (-1.9, 5.4, -1.2, 5.6)); tuyet_dong(D, (-3.1, -1.0, -1.8, 1.6), .06, .035, .022, 'tuyet_dong_nho'); D.co_che = True; vl = vl_tuyet(D, em=.16, che=True)
+    for k, n, v, bk, sd in (('b', 2600, (.12, -.05, -.85), (.0062, .0140), 2), ('a', 8000, (.45, -.15, -1.05), (.0066, .0165), 1), ('c', 21000, (1.0, -.35, -1.35), (.0066, .0180), 3)): hat_roi(D, k, 'bong_tuyet', n, ((-7, -5.2, 0), (7, 7.5, 6.5)), v, bk, vl, sd, lac=.16, may=(-2.0, -6.4, 1.65), gan=1.0, bong=True)
     for k, d in (('a', .010), ('b', .004), ('c', .034)): q = D.them(f'man_tuyet_{k}', Luoi().box((0, 4.4, 3.5), (26, 17, 7), 0, 1), vl_suong(D, f'mu_tuyet_{k}', d, (.80, .88, 1), .35, (.5, 0, -.3))); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, k)
     return dict(goc=((-2.0, -6.4, 1.65), (.35, 1.4, 1.55), 30), phoi=.10, anh=(50, 50), spp=8, buoc_tich=5, vsteps=48, note='Ba mức: b nhẹ, a vừa, c dày')
 
