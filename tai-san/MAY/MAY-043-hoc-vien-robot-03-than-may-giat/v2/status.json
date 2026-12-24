@@ -71,5 +71,8 @@
   },
   "ram_dinh_mib": 902.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-043",
-  "ghi_chu": "Mắt là cửa kính tròn; con ngươi liếc hai bên, lồng giặt quay phía sau."
+  "ghi_chu": "Mắt là cửa kính tròn; con ngươi liếc hai bên, lồng giặt quay phía sau.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

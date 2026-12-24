@@ -53,5 +53,8 @@
   },
   "ram_dinh_mib": 897.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-040",
-  "ghi_chu": "Clip thử: đầu gật chậm, khay run nhẹ mà cốc vẫn đứng yên trên khay."
+  "ghi_chu": "Clip thử: đầu gật chậm, khay run nhẹ mà cốc vẫn đứng yên trên khay.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

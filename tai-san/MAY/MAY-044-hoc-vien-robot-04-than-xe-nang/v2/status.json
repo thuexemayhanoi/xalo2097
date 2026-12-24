@@ -1,0 +1,73 @@
+{
+  "ma": "MAY-044",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 51550,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.55,
+    0.827,
+    1.98
+  ],
+  "kich_thuoc_v2_m": [
+    1.53,
+    0.793,
+    2.027
+  ],
+  "object_v1_giu_ten": 31,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 6,
+  "khop": [
+    "MAY-044_khop_hong_L",
+    "MAY-044_khop_goi_L",
+    "MAY-044_khop_co_chan_L",
+    "MAY-044_khop_hong_R",
+    "MAY-044_khop_goi_R",
+    "MAY-044_khop_co_chan_R",
+    "MAY-044_khop_than",
+    "MAY-044_khop_vai_R",
+    "MAY-044_khop_khuyu_R",
+    "MAY-044_khop_co_tay_R",
+    "MAY-044_khop_vai_L",
+    "MAY-044_khop_khuyu_L",
+    "MAY-044_khop_co_tay_L",
+    "MAY-044_khop_banh_R",
+    "MAY-044_khop_banh_L"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-044.blend"
+  ],
+  "vat_lieu": [
+    "MAY-044_VL-007",
+    "MAY-044_VL-017",
+    "MAY-044_VL-019",
+    "MAY-044_son_chinh",
+    "MAY-044_son_phu",
+    "MAY-044_thep_cang"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 44,
+  "giay_render": {
+    "preview.png": 20.48,
+    "goc-02.png": 15.65,
+    "goc-03.png": 13.59,
+    "goc-04.png": 13.57,
+    "can-canh.png": 40.78,
+    "turn.mp4": 124.1
+  },
+  "ram_dinh_mib": 901.5,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-044",
+  "ghi_chu": "Càng nâng thay bàn tay; clip thử: hai càng nâng lên hạ xuống, bánh sườn quay, bước tại chỗ.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

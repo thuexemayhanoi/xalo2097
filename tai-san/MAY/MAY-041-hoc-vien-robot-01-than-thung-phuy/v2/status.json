@@ -70,5 +70,8 @@
   },
   "ram_dinh_mib": 897.2,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-041",
-  "ghi_chu": "Tay trái dài hơn tay phải như yêu cầu. Clip thử: bước tại chỗ, tay dài giơ lên vẫy, đầu quay hai phía."
+  "ghi_chu": "Tay trái dài hơn tay phải như yêu cầu. Clip thử: bước tại chỗ, tay dài giơ lên vẫy, đầu quay hai phía.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

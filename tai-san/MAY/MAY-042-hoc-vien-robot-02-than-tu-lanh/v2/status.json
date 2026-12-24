@@ -70,5 +70,8 @@
   },
   "ram_dinh_mib": 897.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-042",
-  "ghi_chu": "Cửa ngực mở sẵn như V1, bên trong có giá đồ nghề thật; clip thử: cửa đóng vào rồi mở ra, bước tại chỗ."
+  "ghi_chu": "Cửa ngực mở sẵn như V1, bên trong có giá đồ nghề thật; clip thử: cửa đóng vào rồi mở ra, bước tại chỗ.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

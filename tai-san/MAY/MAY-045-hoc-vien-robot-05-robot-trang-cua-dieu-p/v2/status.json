@@ -1,0 +1,79 @@
+{
+  "ma": "MAY-045",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 70778,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.47,
+    0.845,
+    2.309
+  ],
+  "kich_thuoc_v2_m": [
+    1.471,
+    0.765,
+    2.312
+  ],
+  "object_v1_giu_ten": 30,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 9,
+  "khop": [
+    "MAY-045_khop_hong_L",
+    "MAY-045_khop_goi_L",
+    "MAY-045_khop_co_chan_L",
+    "MAY-045_khop_hong_R",
+    "MAY-045_khop_goi_R",
+    "MAY-045_khop_co_chan_R",
+    "MAY-045_khop_than",
+    "MAY-045_khop_vai_R",
+    "MAY-045_khop_khuyu_R",
+    "MAY-045_khop_co_tay_R",
+    "MAY-045_khop_ngon_R1",
+    "MAY-045_khop_ngon_R2",
+    "MAY-045_khop_cai_R",
+    "MAY-045_khop_vai_L",
+    "MAY-045_khop_khuyu_L",
+    "MAY-045_khop_co_tay_L",
+    "MAY-045_khop_ngon_L1",
+    "MAY-045_khop_ngon_L2",
+    "MAY-045_khop_cai_L",
+    "MAY-045_khop_dau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-045.blend"
+  ],
+  "vat_lieu": [
+    "MAY-045_VL-006",
+    "MAY-045_VL-007.001",
+    "MAY-045_VL-017.001",
+    "MAY-045_VL-019",
+    "MAY-045_lot_xam",
+    "MAY-045_tam_va_cam",
+    "MAY-045_tam_va_xanh"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 45,
+  "giay_render": {
+    "preview.png": 15.88,
+    "goc-02.png": 11.28,
+    "goc-03.png": 10.69,
+    "goc-04.png": 10.97,
+    "can-canh.png": 22.21,
+    "turn.mp4": 123.2
+  },
+  "ram_dinh_mib": 920.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-045",
+  "ghi_chu": "Vỏ trắng nhẵn của Điều Phối, đã có ba miếng vá đóng đinh, vết khâu, khăn buộc và chữ bạn học vẽ. Clip thử: đầu quay, bước tại chỗ.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

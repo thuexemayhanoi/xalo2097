@@ -106,7 +106,7 @@ class May(DaoCu):
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
         san = bpy.data.objects.new(f'{s.ma}_v2_san_xoay', None); B.col.objects.link(san); san.location = (c.x, c.y, 0); az0 = goc[0][0]
         for o in s.xem: B.col.objects.link(o)
-        for q in [q for q in B.col.objects if q not in s.xem and q is not san]: q.location.z += lo.z - (.0002 if 'phong_nen' in q.name else 0); q.parent = san
+        for q in [q for q in B.col.objects if q not in s.xem and q is not san]: q.location.z += lo.z - getattr(s, 'ha', 0) - (.0002 if 'phong_nen' in q.name else 0); q.parent = san
         pts = []
         for o in vis:
             if o.type == 'MESH': st = max(1, len(o.data.vertices) // 40); pts += [o.matrix_world @ o.data.vertices[i].co for i in range(0, len(o.data.vertices), st)] + [o.matrix_world @ Vector(q) for q in o.bound_box]
@@ -118,14 +118,18 @@ class May(DaoCu):
                 dist = max(max(abs(p.x - cx) / hx / margin + p.z, abs(p.y - cy_) / hy / margin + p.z) for p in P); u = [((p.x - cx) / (dist - p.z), (p.y - cy_) / (dist - p.z)) for p in P]; mx = (max(a for a, _ in u) + min(a for a, _ in u)) / 2; my = (max(b for _, b in u) + min(b for _, b in u)) / 2; zc = sum(p.z for p in P) / len(P); cx += mx * (dist - zc); cy_ += my * (dist - zc)
             q.location = M.transposed() @ Vector((cx, cy_, dist))
         C = []
-        for i, (az, el) in enumerate(goc[:4]): q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong); C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
+        for i, (az, el) in enumerate(goc[:4]):
+            q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong)
+            while q.location.z < lo.z - getattr(s, 'ha', 0) + .10 * rad and el < 30:   # máy quay không được chui xuống dưới sàn
+                el += 1.5; d = Vector((math.sin(R(az)) * math.cos(R(el)), -math.cos(R(az)) * math.cos(R(el)), math.sin(R(el)))); q.rotation_euler = (-d).to_track_quat('-Z', 'Y').to_euler(); fit(q, pts, .88 * phong)
+            C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
         t = can or (c, .42); t = json.loads(os.environ['XEM_MAY']) if os.environ.get('XEM_MAY') else t; q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
         dat_ = lambda q, p, d, ln: (setattr(q, 'location', Vector(p)), setattr(q, 'rotation_euler', (Vector(d) - Vector(p)).to_track_quat('-Z', 'Y').to_euler()), setattr(q.data, 'lens', ln))
         if may:   # món rất dài: đặt máy quay bằng tay để thân lùi xa theo phối cảnh thay vì thu cả đoàn thành một vạch
             for i, (q, n, az) in enumerate(C):
                 if n in may: p, d, ln = may[n]; dat_(q, p, d, ln); q.data.clip_start = .05; q.data.clip_end = 4000; C[i] = (q, n, math.degrees(math.atan2(p[0] - d[0], -(p[1] - d[1]))))
             az0 = C[0][2] - may.get('nen', 0)   # 'nen': xoay thêm phông nền (độ) khi ống kính rộng nhìn quá mép phông
-        N = khung if s.khop else 0
+        N = khung * NHIP if s.khop else 0
         if canh_nen: canh_nen(s, B, san)
         if truoc is None: truoc = lambda n, q: None
         if N: s.khoa(N)
@@ -153,10 +157,10 @@ class May(DaoCu):
             if may and 'clip' in may: q.parent = None; q.data.clip_start = .05; q.data.clip_end = 4000
             for f in range(1, N + 1):
                 if may and 'clip' in may: dat_(q, *may['clip']((f - 1) / (N - 1))); [q.keyframe_insert(k, frame=f) for k in ('location', 'rotation_euler')]
-                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai + R(clip0) + R(may.get('nen', 0) if may else 0); san.keyframe_insert('rotation_euler', index=2, frame=f)
+                else: gi_ = getattr(s, 'giu', 0); san.rotation_euler.z = R(-340 * max(0, ((f - 1) / (N - 1) - gi_) / (1 - gi_))) * trai + R(clip0) + R(may.get('nen', 0) if may else 0); san.keyframe_insert('rotation_euler', index=2, frame=f)
             sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 480, 270; cy.samples = 6; t0 = time.monotonic()
             for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '8', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(8 * NHIP), '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
             for i, f in enumerate((1, N // 3, 2 * N // 3, N)): shutil.copy(tmp / f'{f:04d}.png', out / f'khop-{i + 1}.png') if thu else None
             shutil.rmtree(tmp); sc.frame_set(1)
             if cham > 1:   # giãn khoá trong file cho đúng nhịp của clip: vật lớn cử động chậm
@@ -176,6 +180,7 @@ class May(DaoCu):
         if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
         print('V2_MAY', s.ma, tr, 'v1', j['kich_thuoc_v1_m'], 'v2', j['kich_thuoc_v2_m'], 'khớp', len(s.khop), 'chưa', len(chua), round(sum(tm.values())), 's', flush=True)
 
+NHIP = int(os.environ.get('NHIP', '1'))   # 2: clip khớp 16 hình mỗi giây, lâu gấp đôi
 BANG = {}
 def dang_ky(mod):
     for n in dir(mod):
