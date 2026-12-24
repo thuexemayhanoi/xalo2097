@@ -1,8 +1,8 @@
 {
   "ma": "VL-044",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,14 +51,44 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 54.19,
-    "kiem-lap.png": 50.57,
-    "can-canh.png": 72.9
+    "preview.png": 70.12,
+    "kiem-lap.png": 42.67,
+    "can-canh.png": 52.08
   },
-  "tong_giay": 178.04,
+  "tong_giay": 165.24,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 866.1,
+  "ram_dinh_mib": 822.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Nhìn gần từ trên khi không có trời phản chiếu, vũng nước thành mảng nâu đục như vải, gợn bùn như cành cây đặt lên (can-canh.png, 200-800 × 0-170 và toàn khung). Giảm vân hạt trong vùng nước, tối dần theo độ sâu. Không quay sát từ trên.",
+    "Vệt kéo cắt đứt gợn bùn, mép sáng xanh gọn như dao cắt (can-canh.png, 163-187 × 178-215; 515-540 × 318-412). Làm mềm lớp keo trong v044.",
+    "Cầu và tấm nghiêng bóng như đá đánh bóng, nước đọng cả trên mặt dốc (preview.png, 125-467 × 120-268; 70-468 × 267-376). Chỉ dùng cho mặt nằm ngang.",
+    "Ranh giữa bản sạch và bản bẩn lộ thẳng (preview.png, 683-745 × 228-385). Chỉ ở mẫu trưng bày; khi ghép hai bản phải pha chuyển.",
+    "Từ trên cao, gợn song song một chiều suốt 50 m (kiem-lap.png, toàn khung).",
+    "Do_gi dùng làm mực nước, tên thông số dễ nhầm; hồ sơ nên ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra ngay bãi triều: vũng nước phản chiếu trời xen gợn bùn, vỏ sò rải thưa, không lộ lặp. Rất đẹp.",
+    "Gợn cách nhau khoảng 23 cm so với cọc tiêu 45 cm: hợp gợn triều thật. Cọc tiêu phản chiếu trong vũng (preview.png, 585-605 × 255-295).",
+    "Do_gi dâng mực nước rõ giữa bản sạch và bản bẩn.",
+    "kiem-lap.png: tự tương quan cao nhất ngoài vùng sát gốc 0,29, do gợn chạy ngang đều; không có ô lặp.",
+    "Ảnh 160 px và đen trắng: tấm nền đọc ra bùn ướt; cầu và tấm phẳng dễ nhầm đá vân đánh bóng.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "90"
 }

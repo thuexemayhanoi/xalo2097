@@ -1,0 +1,341 @@
+[
+ {
+  "ma": "VL-032",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 8.940 tam giác bảng mẫu, 0,43 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Lỗi cũ 1, ô sáng đèn như tấm bìa: HẾT. Ô sáng nay có hai bóng đèn tuýp, rèm hai bên, bóng đồ đạc, sáng dần từ trần xuống, mỗi ô khác độ sáng (can-canh.png, 240-565 × 240-405; kiem-lap.png, 117-172 × 141-205).",
+   "Lỗi cũ 2, ảnh kiểm lặp gần đen: HẾT. Độ sáng trung bình từ 14 lên 98/255, soi được kính, rèm, vệt nước. Ô sáng rải ngẫu nhiên ở mặt 20 m, không thấy cụm lặp.",
+   "Lỗi cũ còn lại: ô sáng trên mái, năm cầu nhỏ giống nhau, đỉnh tháp bị cắt khung.",
+   "Ô kính 1,4 × 2,1 m, tháp mẫu cao 16,8 m: đúng tỉ lệ nhà thật. Phản chiếu gãy theo từng ô.",
+   "Ảnh 160 px và đen trắng: nhận ra tòa nhà kính, ô sáng tách rõ.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Cả ba tháp mẫu sáng đúng một cặp ô, cùng đồ đạc (preview.png, 630-682 × 160-192; 748-800 × 185-216; 735-792 × 330-360). Vân tính theo tọa độ từng vật. Cảnh phố nhiều nhà phải đổi Hat_giong từng nhà, hoặc cộng số ngẫu nhiên của vật vào hạt giống.",
+   "Ô sáng đèn vẫn hiện trên mái nằm ngang (preview.png, 735-795 × 262-277 và 750-790 × 58-68). Chặn theo hướng pháp tuyến.",
+   "Bóng đồ đạc là khối vuông cứng, dễ nhầm dãy nhà phía sau (can-canh.png, 245-395 × 345-405; 405-560 × 347-400). Không quay sát.",
+   "Lớp bẩn loang như mây trên kính (can-canh.png, 130-230 × 130-230; 620-700 × 290-420).",
+   "Đỉnh tháp cao bị cắt khung (preview.png, 595-727 × 0-5); năm cầu nhỏ không cho thấy tác dụng của Do_ban (preview.png, 26-472 × 382-446).",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Hai lỗi trả lần trước đã hết. Đọc ra ngay nhà kính có người làm đêm, dùng được ở trung cảnh. Nhớ đổi hạt giống từng tòa nhà.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-035",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Tự tương quan kiem-lap.png cao nhất 0,07: không có ô lặp ở mặt 50 m.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra cánh đồng tuyết hoặc băng phủ tuyết, sống gió ngang, không lộ lặp. Đây là góc tốt nhất của món.",
+   "Cận cảnh rộng khoảng 1,2 m: vân xám xanh chạy dích dắc trên nền trắng phẳng, giống đá cẩm thạch hơn tuyết.",
+   "Ảnh 160 px và đen trắng: cầu và tấm phẳng giống thạch cao hoặc đá trắng; chỉ tấm nền có cọc tiêu gợi ra tuyết.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: gần thì thành đá cẩm thạch, không ra tuyết mới. Vân xám xanh mảnh, chẻ nhánh như gân đá (can-canh.png, 375-415 × 285-450; 615-745 × 255-450; 0-60 × 85-190; preview.png, 370-468 × 318-372; 325-352 × 228-245). Bỏ các vân này hoặc đổi thành lõm mềm, rộng; nghi do lớp tr và vay trong v035, chưa tách từng lớp để thử.",
+   "LỖI KÈM: không thấy độ xốp. Mặt phẳng lì, mép tấm sắc như phiến đá (preview.png, 70-268 × 267-376), chỗ gồ trên cầu nhăn như vữa trát (preview.png, 180-245 × 205-262). Tăng cụm hạt cỡ 0,5 đến 2 cm, cho đụn tròn và bóng xanh trong hõm.",
+   "Hạt lóng lánh là chấm trắng đều cỡ, rải đều như lỗi điểm ảnh (can-canh.png, toàn khung). Cho to nhỏ khác nhau và chỉ sáng theo góc nhìn.",
+   "Mặt 50 m nhìn thẳng từ trên giống vải nỉ có vết ố, vệt ngang đều khắp (kiem-lap.png, toàn khung; độ lệch sáng chỉ 5,7/255).",
+   "Năm cầu nhỏ gần như giống nhau dù Do_ban chạy từ 0 đến 1 (preview.png, 26-472 × 382-446).",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Nhìn xa ngang tầm mắt là tuyết, lại gần thành đá cẩm thạch. Chưa có chất xốp của tuyết mới rơi. Bỏ gân đá và thêm hạt xốp rồi kiểm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-036",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,89 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Đo vết lặp trên kiem-lap.png: cả cụm vệt lốp lặp lại đúng mỗi 140 px, bằng 8,6 m. Tương quan cột 0,93 ở 140 px, 0,88 ở 279 px, 0,98 ở 419 px. Mã nút dùng PINGPONG 4,3 trên trục x, chu kỳ 8,6 m, khớp số đo.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Một vệt lốp trông rất thật: gai chữ V, bờ tuyết hai bên, chỗ trượt bóng băng. Nhưng thấy cả dãy vệt song song cách đều tới chân trời.",
+   "Vệt lốp rộng khoảng 34 cm so với cọc tiêu 45 cm: hợp lốp xe tải.",
+   "Ảnh 160 px và đen trắng: nhận ra vết xe trên tuyết.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: sai yêu cầu 'không lộ vết lặp ở mặt rộng 50 m'. Cụm vệt lốp lặp mỗi 8,6 m, cả mặt thành tấm tôn sọc (kiem-lap.png, toàn khung; vệt đôi ở x ≈ 90, 232, 370, 510, 650, 790). Trong v036 bỏ PINGPONG; cho mỗi làn vị trí, bề rộng, độ mờ riêng theo số ngẫu nhiên, có làn cong, có làn cắt chéo, có khoảng trống.",
+   "LỖI KÈM: vệt lốp gắn chết vào vật liệu, không có thanh chỉnh để tắt. Sân, vách hoặc mái phủ tuyết nén đều dính vệt xe (hai cầu ở preview.png, 150-190 × 120-265 và 338-380 × 120-265). Thêm thông số Vet_xe từ 0 đến 1 và ghi vào hồ sơ.",
+   "Cận cảnh, ô gai là hình bình hành sạch, viền đều như cắt giấy (can-canh.png, 85-340 × 0-450). Làm mòn, lấp tuyết và gãy vài ô.",
+   "Phần tuyết không có vệt gần như trống, không thấy cục nén hay hạt (can-canh.png, 400-800 × 0-450).",
+   "Chỗ bóng băng nhăn như giấy bạc (preview.png, 830-900 × 290-385; 745-800 × 305-385).",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Từng vệt lốp rất đạt, nhưng cả mặt 50 m lặp đều thấy ngay, sai đúng yêu cầu của món. Phá đều các làn và cho tắt vệt là đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-037",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,48 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Lỗi cũ chính, băng đục: HẾT. Có thêm thông số Do_trong; Alpha đã nối dây trong v2/VL-037.blend. Bóng con vật dưới tấm băng thấy rõ ở cả nửa sạch và nửa bẩn (preview.png, 598-803 × 268-322).",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: đặt thêm vật cam sâu 30 cm dưới mặt. Vẫn thấy vật qua bản bẩn, vết nứt trắng nằm đè lên trên. Dùng được cho bóng con vật bơi ở phim 18.",
+   "Lỗi cũ sương như mây: đỡ nhiều, nay thành vệt theo gió (can-canh.png, 200-460 × 150-450). Lỗi cũ mảng tối xếp hàng: HẾT, tự tương quan kiem-lap.png cao nhất 0,07.",
+   "Vết nứt có lớp chìm lệch theo góc nhìn, bọt khí và xước: đúng băng hồ.",
+   "Ảnh 160 px và đen trắng: nhận ra mặt băng nứt có vật bên dưới; cầu nay đọc ra khối băng.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Độ trong làm bằng Alpha: không khúc xạ, không tối dần theo độ dày. Cảnh phải có lớp nước tối bên dưới, nếu không sẽ thấy nền trời. Hồ sơ nên ghi rõ.",
+   "Vết nứt là dải trắng gần đều bề rộng, uốn mềm như vẽ sơn (can-canh.png, 468-535 × 0-450; 540-622 × 0-450; 0-400 × 0-240). Cho chỗ rộng chỗ tắt, thêm mặt vỡ nghiêng.",
+   "Bọt khí là chấm trắng phẳng, gần cùng cỡ (can-canh.png, 90-215 × 170-265; 635-740 × 65-120).",
+   "Mặt 50 m từ trên cao, nứt đều cỡ như lưới, mảng tối loang lổ (kiem-lap.png, toàn khung).",
+   "Khối cầu và tấm rời gần như thủy tinh xanh, mép không có bề dày (preview.png, 125-285 × 120-268).",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Lỗi chặn đã hết: băng trong thật, thấy vật bơi bên dưới, vẫn giữ nứt và sương. Dùng được cho phim 18 ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-038",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,43 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Lỗi cũ chính, tranh ghép kính: đỡ rõ. Khe chỗ rộng chỗ khép thành vạch trắng, có vũng nước lớn, tảng to nhỏ khác nhau (kiem-lap.png, 175-215 × 50-100; 495-540 × 265-320; 680-722 × 330-375).",
+   "Lỗi cũ nước nhăn bạc và xước trên nước: HẾT. Khe nước nay phẳng, tối (can-canh.png, 370-760 × 190-450).",
+   "Lỗi cũ mép khe nhòe: đỡ, mép nay lởm chởm có gờ vỡ. Lỗi cũ cầu nhỏ không có khe: HẾT, thấy khe rộng dần theo Do_gi.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra ngay biển băng vỡ tảng, khe nước tối, tuyết phủ loang. Rất thuyết phục.",
+   "Tự tương quan kiem-lap.png cao nhất 0,08: không có ô lặp.",
+   "Ảnh 160 px và đen trắng: nhận ra ngay, tương phản mạnh.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Giữa khe nước có một đường chỉ mảnh chạy dọc (can-canh.png, 0-650 × 165-305; 450-760 × 215-450), bắt sáng thành vạch trắng dích dắc (preview.png, 678-712 × 312-368). Do độ cao riêng từng tảng (cid[2] × 0,5 trong bump của v038) nhảy bậc ở giữa khe. Nhân nó với s.inv(gap).",
+   "Từ trên cao vẫn hơi giống mảnh ghép: phần lớn tảng cùng cỡ, viền đen bao kín (kiem-lap.png, 600-800 × 180-450). Tránh góc thẳng đứng trên cao lâu.",
+   "Tảng băng không có bề dày thấy được ở khe, mặt băng và mặt nước như cùng độ cao (preview.png, 555-860 × 290-385). Cận cảnh nên dựng khối thật.",
+   "Tấm nền có vài mép khe quét nhòe như phun sơn (preview.png, 555-610 × 298-322).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Hai lỗi nặng lần trước đã hết. Nhìn ngang tầm mắt rất giống biển băng vỡ. Còn đường chỉ giữa khe nước, sửa một nút là xong.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-039",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Lỗi cũ chính, hạt trắng như rắc muối: HẾT. Hạt sáng nay cam nhạt, nhỏ, chìm vào nền (can-canh.png, 300-700 × 150-400).",
+   "Lỗi cũ kèm, giống gỗ hoặc đất sét ở mẫu trưng bày: CÒN. Vệt sáng trên gợn đã bớt nhưng tấm phẳng và cầu vẫn mịn.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra sa mạc đỏ, gợn gió, mảng đậm nhạt xa dần, không lộ lặp.",
+   "Tự tương quan kiem-lap.png cao nhất 0,11, do gợn chạy ngang; không có ô lặp.",
+   "Ảnh 160 px: cận cảnh ra cát đỏ. Đen trắng: gợn vẫn đọc được, tương phản thấp.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Nhìn từ vài mét trong ánh sáng phòng, mẫu cát vẫn giống gỗ chạm hoặc đất sét (preview.png, 545-900 × 218-392; 70-468 × 267-376; 125-467 × 120-268). Không dùng cho khối đứng hoặc cạnh phẳng. Thêm hạt loang cỡ 1 đến 3 cm.",
+   "Từ trên cao, mặt 50 m giống da hoặc vân gỗ: gợn song song một chiều, mảng tối loang tròn (kiem-lap.png, toàn khung; rõ ở 100-160 × 220-280 và 440-520 × 90-150).",
+   "Sỏi là chấm tròn đen gần cùng cỡ như lỗ khoan (can-canh.png, 270-283 × 305-318; 263-275 × 420-431; 733-745 × 412-423).",
+   "Năm cầu nhỏ gần như giống nhau (preview.png, 26-472 × 382-446).",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Vừa đủ ngưỡng, ngang cát vàng VL-040. Hết cảnh rắc muối, gần ra cát, ngang tầm mắt ra sa mạc đỏ. Chỉ dùng trên mặt đất.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-044",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra ngay bãi triều: vũng nước phản chiếu trời xen gợn bùn, vỏ sò rải thưa, không lộ lặp. Rất đẹp.",
+   "Gợn cách nhau khoảng 23 cm so với cọc tiêu 45 cm: hợp gợn triều thật. Cọc tiêu phản chiếu trong vũng (preview.png, 585-605 × 255-295).",
+   "Do_gi dâng mực nước rõ giữa bản sạch và bản bẩn.",
+   "kiem-lap.png: tự tương quan cao nhất ngoài vùng sát gốc 0,29, do gợn chạy ngang đều; không có ô lặp.",
+   "Ảnh 160 px và đen trắng: tấm nền đọc ra bùn ướt; cầu và tấm phẳng dễ nhầm đá vân đánh bóng.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "Nhìn gần từ trên khi không có trời phản chiếu, vũng nước thành mảng nâu đục như vải, gợn bùn như cành cây đặt lên (can-canh.png, 200-800 × 0-170 và toàn khung). Giảm vân hạt trong vùng nước, tối dần theo độ sâu. Không quay sát từ trên.",
+   "Vệt kéo cắt đứt gợn bùn, mép sáng xanh gọn như dao cắt (can-canh.png, 163-187 × 178-215; 515-540 × 318-412). Làm mềm lớp keo trong v044.",
+   "Cầu và tấm nghiêng bóng như đá đánh bóng, nước đọng cả trên mặt dốc (preview.png, 125-467 × 120-268; 70-468 × 267-376). Chỉ dùng cho mặt nằm ngang.",
+   "Ranh giữa bản sạch và bản bẩn lộ thẳng (preview.png, 683-745 × 228-385). Chỉ ở mẫu trưng bày; khi ghép hai bản phải pha chuyển.",
+   "Từ trên cao, gợn song song một chiều suốt 50 m (kiem-lap.png, toàn khung).",
+   "Do_gi dùng làm mực nước, tên thông số dễ nhầm; hồ sơ nên ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Ngang tầm mắt là bãi triều rất thật, đúng nhu cầu phim 42, 44, 46. Yếu khi nhìn sát từ trên. Vừa đủ ngưỡng cho trung cảnh và toàn cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-045",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 12.484 tam giác bảng mẫu, 0,93 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Nhận ra ngay biển động: sóng nhiều hướng, đầu sóng bạc, lưng sóng xanh đậm. Tốt nhất lô.",
+   "kiem-lap.png: vệt bọt dài ngắn khác nhau, nằm trên đầu sóng. Tự tương quan cao nhất ngoài vùng sát gốc 0,21, không có ô lặp ở 50 m.",
+   "Do_gi đổi từ lặng sang bão rõ ở năm cầu nhỏ. Có thông số Thoi_gian cho sóng chạy.",
+   "Ảnh 160 px và đen trắng: nhận ra ngay.",
+   "Chưa kiểm: chuyển động khi đổi Thoi_gian (chưa dựng chuỗi khung), chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt."
+  ],
+  "loi_con_lai": [
+   "Sóng chỉ là gồ ghề giả trên mặt phẳng: đường chân trời và mép nước thẳng tắp. Cảnh có sóng cao phải dựng lưới sóng thật, hồ sơ nên ghi.",
+   "Nhìn gần, ánh phản chiếu vỡ thành chấm vụn như kim tuyến (can-canh.png, 0-240 × 110-450; 560-780 × 60-330). Giảm lớp fine khi máy quay gần.",
+   "Bọt gần nhòe như bông, thiếu bong bóng (can-canh.png, 655-800 × 0-230).",
+   "Tấm biển động mẫu có dải nước tách rời lơ lửng ở góc sau (preview.png, 770-820 × 232-275), do mép lưới mẫu nhô lên. Chỉ ở mẫu trưng bày.",
+   "Do_xuoc là lớp xước tay chung, vô nghĩa trên nước. Hai bản mẫu để 0; giá trị gốc của nhóm nút là 0,25, người dùng phải tự đặt về 0.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Biển rất thuyết phục ở cả ngang tầm mắt lẫn trên cao, đầu sóng bạc đúng chỗ. Dùng được ngay. Nên thử một đoạn chuyển động trước khi vào phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-047",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 7.812 tam giác bảng mẫu, 1,45 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Mẫu thân cây bạnh gốc và khúc gỗ đổ: nhận ra ngay thân cây phủ rêu. Rêu bám mặt ngửa và rãnh, có lý do.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cách thân cây khoảng 1,3 m. Rêu ra cụm lá nhỏ, chấp nhận được; phần vỏ mịn và nhòe như phiến gỗ bào.",
+   "kiem-lap.png là một màu xanh gần như phẳng: độ lệch sáng 1,0/255. Không có ô lặp, nhưng cũng không còn chi tiết nào để kiểm.",
+   "can-canh.png chỉ có rêu, không có vỏ cây.",
+   "Do_gi chỉnh độ phủ rêu rõ ở năm cầu nhỏ.",
+   "Ảnh 160 px và đen trắng: thân cây nhận ra ngay.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: phần vỏ cây chưa ra vỏ. Phiến to, mịn, nhòe viền như đá cuội hoặc gỗ bào; rãnh là vệt tối phun sơn, không có chiều sâu (preview.png, 585-845 × 285-362; 700-790 × 135-250; 130-280 × 130-262). Trong v047 thu hẹp dải chuyển của plate, thêm nứt nhỏ và vảy bong trên phiến, tăng độ sâu bump của rãnh.",
+   "LỖI KÈM: rêu có vết xước trắng dài chạy ngang (can-canh.png, 465-605 × 355-385; 430-600 × 390-420; 20-230 × 25-105; 140-185 × 340-410). Lớp xước chung (bu) phủ lên vì v047 không dùng Do_xuoc. Dùng Do_xuoc cho vỏ, trừ vùng rêu.",
+   "LỖI KÈM: ảnh kiểm lặp trống, một màu xanh. Thêm mảng đậm nhạt cỡ 1 đến 5 m và chỗ hở vỏ, rồi render lại.",
+   "Rêu nhìn sát thành hạt tròn bóng như da bò sát (can-canh.png, toàn khung). Cho sợi mảnh, bớt đều cỡ.",
+   "Do_gi dùng làm độ phủ rêu, tên thông số dễ nhầm; hồ sơ nên ghi.",
+   "Thân cây mẫu rỗng, đỉnh bị cắt khung (preview.png, 684-810 × 0-18). Chỉ ở mẫu trưng bày.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Rêu tốt, nhìn xa ra ngay cây rừng cổ. Nhưng vỏ cây là nửa món mà còn nhòe và phẳng, rêu lại có vết xước. Sửa hai chỗ này là qua.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-048",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,92 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+   "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời đen, nắng thấp. Nhận ra ngay bề mặt Mặt Trăng: hố nhiều cỡ, vành nổi, bóng đen gắt, nền xám.",
+   "Lỗi V1 cũ, nền nứt vảy: HẾT dạng vảy phủ khắp. Còn các đường nứt đen thẳng rời rạc.",
+   "Hố lớn nhất khoảng 4 m, sâu khoảng 0,7 m theo mã nút: tỉ lệ sâu trên rộng hợp hố thật.",
+   "Tự tương quan kiem-lap.png cao nhất 0,12: không có ô lặp ở 50 m.",
+   "Ảnh 160 px và đen trắng: tấm nền đọc ra mặt hố; cầu giống bi đất sét.",
+   "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: đường nứt đen thẳng, gãy góc cắt ngang nền, có chỗ thành hình mái nhà quanh hố (preview.png, 672-832 × 278-380; can-canh.png, 280-575 × 70-182; 568-648 × 148-192; 195-340 × 378-390; 20-90 × 268-405; kiem-lap.png, 425-545 × 210-280; 480-560 × 138-215; 75-155 × 157-205; 645-735 × 138-146). Do vành hố chưa tắt hết khi gặp ranh ô Voronoi nên độ cao nhảy bậc. Trong v048 ép vành về 0 trước khoảng cách nửa ô, hoặc giới hạn R còn khoảng 0,22.",
+   "LỖI KÈM: hố lớn có mép gãy gắt, hai bên khác hẳn màu và độ nhám, trông như hai tấm vật liệu chồng nhau (can-canh.png, cung từ 0,225 tới 640,445; preview.png, 548-665 × 220-300; 805-900 × 340-390; mảng xanh trên đỉnh cầu 150-270 × 120-165). Làm tròn chỗ lòng hố gặp vành.",
+   "Gần thì giống xi măng hoặc đất sét, chưa ra bột mịn; có vết xước trắng của lớp xước chung (can-canh.png, 60-200 × 330-420; 745-762 × 195-235; 650-680 × 300-350). Dùng Do_xuoc cho dấu kéo trên bụi hoặc tắt.",
+   "Sỏi nhỏ thành chấm lỗ đen đều cỡ (can-canh.png, toàn khung).",
+   "Hố nhìn từ trên dễ bị đọc thành bướu nổi (kiem-lap.png, 218-275 × 48-110; 445-512 × 235-303). Mã nút đúng là lõm; do đèn chiếu từ dưới phải. Render lại với đèn từ trên trái.",
+   "Do_gi vô hiệu, hồ sơ có ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "nhan_xet": "Đã ra Mặt Trăng, bỏ được nền nứt vảy của V1. Còn đường nứt thẳng và mép hố như cắt dán, người xem nhận ra. Sửa công thức vành hố là đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1: nhận ra đất Mặt Trăng (hố nhiều cỡ, nền xám), hết nền nứt vảy; hệ mét, hố và cọc tiêu đúng cỡ; file mở được, có ảnh xem thử và status.json; có nguồn, giấy phép, không logo. Còn vài đường nứt thẳng, để V2 sửa."
+  }
+ }
+]

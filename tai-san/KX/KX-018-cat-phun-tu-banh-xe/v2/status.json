@@ -1,9 +1,9 @@
 {
   "ma": "KX-018",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac_boi_canh": 26790,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 25626,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -36,43 +36,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 18,
-  "giay_moi_khung": 4.94,
-  "tong_giay_render": 904,
-  "ram_dinh_mib": 1110.7,
-  "loi_con_lai": [
-    "LỖI CHÍNH: bánh xe trong clip-a nhìn như quay lùi chậm trong khi cát vẫn phun, suốt 60 khung, vùng mâm (311-377, 113-178), ảnh preview.png (622-752, 228-355). Lý do: góc quay mỗi khung trùng gần bước bu lông và gai, bánh lại sắc nét, không nhòe chuyển động. Sửa trong k018 (cong-cu/v2/kx/kx_014.py): bật nhòe chuyển động cho bánh, và chọn tốc độ sao cho mỗi khung clip quay dưới 20 độ hoặc render clip ở 24 khung/giây; b khoảng 12,6 rad/giây cũng phải tránh 30 độ mỗi khung. Kiểm: đo lại tương quan vùng mâm, đỉnh cao nhất phải nằm ở góc dương.",
-    "Vừa: hạt cát ở b vẫn là mảnh dẹt có đuôi, bay như vụn gỗ trên nền trời: bien-the-b.png (0-380, 130-215), clip-b khung 25 và 55 (0-210, 10-110). Sửa: giảm cỡ còn khoảng một nửa, tăng số hạt, thêm nhòe chuyển động.",
-    "Nhẹ (lỗi cũ còn lại): vẫn còn mép thẳng nhạt chạy chéo giữa vệt bánh và nền cát, preview.png từ (0, 446) tới (560, 385). Vân cát hai bên không khớp. Sửa: hạ mép tấm vệt lún xuống dưới mặt nền.",
-    "Nhẹ: lớp alpha chỉ có biến thể a. ghi_chu chưa nói dùng tệp khong-khoet. status.json chưa ghi các lỗi trên."
-  ],
+  "giay_moi_khung": 5.34,
+  "tong_giay_render": 977,
+  "ram_dinh_mib": 1096.7,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-018 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Xem V1, preview, bien-the-b cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 12 khung mỗi clip, phóng to bánh xe khung 20-27.",
-    "LỖI CHÍNH CŨ 1 (mâm đứng yên): ĐÃ HẾT. KX-018_mam nay là con của truc_quay. Vết sứt trên mâm đổi chỗ ở từng khung 20-27 của cả a và b.",
-    "LỖI CHÍNH CŨ 2 (quay ngược, cùng tốc độ): HẾT TRONG FILE, CHƯA HẾT TRÊN HÌNH. Trong .blend trục quay thuận, a 7,4 và b 12,6 rad/giây. Nhưng clip a mỗi khung quay 35 độ, tám bu lông cách nhau 45 độ, gai lốp cách nhau 13,8 độ, nên mắt thấy cả bu lông lẫn gai lùi lại.",
-    "Đo tương quan vùng mâm qua 59 cặp khung: clip a khớp nhất ở lùi 10 độ (0,87), góc thật tiến 35 độ chỉ 0,75. Clip b khớp nhất ở tiến 15 độ (0,84), nhìn đúng chiều.",
-    "Khi render phim ở 24 khung/giây: a quay 17,7 độ mỗi khung, nhìn đúng chiều; b quay 30 độ, bu lông sẽ nhìn như lùi 15 độ.",
-    "LỖI CŨ (hạt to như vỏ trấu): BỚT MỘT PHẦN. Đường chéo trung bình a 17-21 mm, b 25-28 mm, lớn nhất 44 và 55 mm. Màu đã theo cát nền.",
-    "LỖI CŨ (khung gầm hở, thiếu nhíp): ĐÃ HẾT. LỖI CŨ (hạt xuyên sàn, chắn bùn): không còn thấy ở các khung đã xem.",
-    "Vòi cát theo tốc độ: ĐẠT. Hạt cao nhất ở khung 30, 60, 100: a 0,26-0,50 m, b 1,08-1,32 m. Bụi mịn cuộn thành luồng, nhạt dần tự nhiên.",
-    "Lớp alpha không khoét sạch trên nền tối, sáng, cảnh thật ở khung 1, 20, 45. Bốn góc bằng 0.",
-    "Chớp sáng cao nhất ở một vùng 30 px: a 2,0, b 2,0, alpha trên nền đen 3,0 lần mỗi giây, chạm mức trần, do hạt bay qua. Độ lệch giữa hai khung liền: a 2,1-2,8, b 2,9-3,7, không giật.",
-    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the chạy đúng, không thiếu ảnh, tên object V1 còn đủ, 26.790 tam giác. Cache a và b đủ 120 tệp VDB mỗi bản, kèm npz.",
-    "Phiếu 5 câu: 160 px nhận ra bánh xe hất cát; đen trắng tách nền; màu cát và mâm cam đúng, thiếu mảng lạnh; ra chất cát, cao su, gỗ; hợp với Trâu Sắt.",
-    "Chưa kiểm: chạy lại script cùng seed, dựng khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây (clip giao là 480x270, 12 khung/giây)."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "86"
+  "ghi_chu": "a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng"
 }

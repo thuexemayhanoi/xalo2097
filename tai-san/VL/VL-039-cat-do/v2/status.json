@@ -1,8 +1,8 @@
 {
   "ma": "VL-039",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,35 @@
   ],
   "ram_dinh_mib": 831.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Nhìn từ vài mét trong ánh sáng phòng, mẫu cát vẫn giống gỗ chạm hoặc đất sét (preview.png, 545-900 × 218-392; 70-468 × 267-376; 125-467 × 120-268). Không dùng cho khối đứng hoặc cạnh phẳng. Thêm hạt loang cỡ 1 đến 3 cm.",
+    "Từ trên cao, mặt 50 m giống da hoặc vân gỗ: gợn song song một chiều, mảng tối loang tròn (kiem-lap.png, toàn khung; rõ ở 100-160 × 220-280 và 440-520 × 90-150).",
+    "Sỏi là chấm tròn đen gần cùng cỡ như lỗ khoan (can-canh.png, 270-283 × 305-318; 263-275 × 420-431; 733-745 × 412-423).",
+    "Năm cầu nhỏ gần như giống nhau (preview.png, 26-472 × 382-446).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,88 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Lỗi cũ chính, hạt trắng như rắc muối: HẾT. Hạt sáng nay cam nhạt, nhỏ, chìm vào nền (can-canh.png, 300-700 × 150-400).",
+    "Lỗi cũ kèm, giống gỗ hoặc đất sét ở mẫu trưng bày: CÒN. Vệt sáng trên gợn đã bớt nhưng tấm phẳng và cầu vẫn mịn.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra sa mạc đỏ, gợn gió, mảng đậm nhạt xa dần, không lộ lặp.",
+    "Tự tương quan kiem-lap.png cao nhất 0,11, do gợn chạy ngang; không có ô lặp.",
+    "Ảnh 160 px: cận cảnh ra cát đỏ. Đen trắng: gợn vẫn đọc được, tương phản thấp.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "90"
 }

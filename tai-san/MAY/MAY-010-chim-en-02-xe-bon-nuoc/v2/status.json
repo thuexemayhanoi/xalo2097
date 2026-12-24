@@ -1,0 +1,67 @@
+{
+  "ma": "MAY-010",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 104364,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.184,
+    8.464,
+    3.127
+  ],
+  "kich_thuoc_v2_m": [
+    3.212,
+    8.328,
+    3.257
+  ],
+  "object_v1_giu_ten": 64,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 29,
+  "khop": [
+    "MAY-010_khop_lai_T",
+    "MAY-010_khop_banh_1",
+    "MAY-010_khop_lai_P",
+    "MAY-010_khop_banh_2",
+    "MAY-010_khop_banh_3",
+    "MAY-010_khop_banh_4",
+    "MAY-010_khop_van_nuoc"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-010.blend"
+  ],
+  "vat_lieu": [
+    "MAY-010_VL-001",
+    "MAY-010_VL-002",
+    "MAY-010_VL-005",
+    "MAY-010_VL-009",
+    "MAY-010_VL-010",
+    "MAY-010_VL-017",
+    "MAY-010_VL-019",
+    "MAY-010_VL-021",
+    "MAY-010_chu_son",
+    "MAY-010_gam_xe",
+    "MAY-010_son_dam",
+    "MAY-010_son_vo"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 10,
+  "giay_render": {
+    "preview.png": 36.85,
+    "goc-02.png": 26.73,
+    "goc-03.png": 38.7,
+    "goc-04.png": 37.2,
+    "can-canh.png": 61.16,
+    "turn.mp4": 142.9
+  },
+  "ram_dinh_mib": 972.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-010"
+}

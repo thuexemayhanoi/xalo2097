@@ -1,6 +1,6 @@
 """Bộ dựng đạo cụ V2: mở bản V1, thay lưới trong đúng object cũ (giữ tên, gốc, vị trí), thêm chi tiết, gắn vật liệu VL V2.
 blender -b --factory-startup -P cong-cu/v2/dc/nen.py -- DAOCU-001 ... [--nhanh]"""
-import bpy, bmesh, sys, json, math, time, resource, importlib, random
+import bpy, bmesh, sys, os, os as he, json, math, time, resource, importlib, random
 from pathlib import Path
 from mathutils import Vector, Matrix, Euler, noise
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -323,7 +323,7 @@ class DaoCu:
         bpy.context.view_layer.update(); s.roi = kiem_roi.ho([o for o in s.v1 + s.new if not o.hide_render])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'
         if fast == 'kiem':  # chỉ dựng lưới, đếm, không render
-            print('ROI', s.ma, 'cụm', s.roi[0], 'đáy', s.roi[2], 'đã khép', len(s.da_khep), max([q[1] for q in s.da_khep] or [0]), 'còn', [(q[0][0][10:], q[1], q[2]) for q in s.roi[1] if q[1] > .8][:6], flush=True); print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:5] if tr > 19000 else '', flush=True); return
+            print('ROI', s.ma, 'cụm', s.roi[0], 'đáy', s.roi[2], 'đã khép', len(s.da_khep), max([q[1] for q in s.da_khep] or [0]), 'lớn nhất', sorted(s.da_khep, key=lambda q: -q[1])[:4] if he.environ.get('XEM_N') else '', 'còn', [(q[0][0][10:], q[1], q[2]) for q in s.roi[1] if q[1] > .8][:6], flush=True); print('V2_KIEM', s.ma, tr, 'ct', getattr(s, 'ct', 1), 'QUA' if tr > 20000 else '', 'v1', [round(q, 3) for q in hi0 - lo0], 'v2', [round(q, 3) for q in hi - lo], 'day', round(lo.z, 4), 'chưa', [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY'][:6], sorted(((len(o.data.polygons), o.name[10:]) for o in vis if o.type == 'MESH'), reverse=True)[:int(he.environ.get("XEM_N", 5))] if tr > 19000 else '', flush=True); return
         for o in s.aux: o.hide_render = True
         for o in vis:  # đường cong có bề dày cũng tính vào khung và mặt sàn
             if o.type == 'CURVE' and o.data.bevel_depth > 0:
@@ -379,7 +379,7 @@ if __name__ == '__main__':
     for ma in [x for x in a if x.startswith('DAOCU-')]:
         n = int(ma[-3:]); mod = importlib.import_module(f'lo_{(n - 1) // 10 * 10 + 1:03d}')
         try:
-            for ct in (1.0, .8, .66, .54, .44):  # tự hạ chi tiết tới khi lọt trần tam giác
+            for ct in ((1.0, .8, .66, .54, .44) if not he.environ.get("XEM_CT") else (float(he.environ["XEM_CT"]),)):  # tự hạ chi tiết tới khi lọt trần tam giác
                 nen.Luoi.ct = ct; D = nen.DaoCu(ma); kw = getattr(mod, f'd{n:03d}')(D) or {}; bpy.context.view_layer.update()
                 if D.tri() <= 19900: break
             D.ct = nen.Luoi.ct; D.xong(fast, **kw)

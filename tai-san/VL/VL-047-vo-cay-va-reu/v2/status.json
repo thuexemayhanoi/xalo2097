@@ -1,8 +1,8 @@
 {
   "ma": "VL-047",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -59,6 +59,37 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 844.9,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: phần vỏ cây chưa ra vỏ. Phiến to, mịn, nhòe viền như đá cuội hoặc gỗ bào; rãnh là vệt tối phun sơn, không có chiều sâu (preview.png, 585-845 × 285-362; 700-790 × 135-250; 130-280 × 130-262). Trong v047 thu hẹp dải chuyển của plate, thêm nứt nhỏ và vảy bong trên phiến, tăng độ sâu bump của rãnh.",
+    "LỖI KÈM: rêu có vết xước trắng dài chạy ngang (can-canh.png, 465-605 × 355-385; 430-600 × 390-420; 20-230 × 25-105; 140-185 × 340-410). Lớp xước chung (bu) phủ lên vì v047 không dùng Do_xuoc. Dùng Do_xuoc cho vỏ, trừ vùng rêu.",
+    "LỖI KÈM: ảnh kiểm lặp trống, một màu xanh. Thêm mảng đậm nhạt cỡ 1 đến 5 m và chỗ hở vỏ, rồi render lại.",
+    "Rêu nhìn sát thành hạt tròn bóng như da bò sát (can-canh.png, toàn khung). Cho sợi mảnh, bớt đều cỡ.",
+    "Do_gi dùng làm độ phủ rêu, tên thông số dễ nhầm; hồ sơ nên ghi.",
+    "Thân cây mẫu rỗng, đỉnh bị cắt khung (preview.png, 684-810 × 0-18). Chỉ ở mẫu trưng bày.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 7.812 tam giác bảng mẫu, 1,45 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Mẫu thân cây bạnh gốc và khúc gỗ đổ: nhận ra ngay thân cây phủ rêu. Rêu bám mặt ngửa và rãnh, có lý do.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cách thân cây khoảng 1,3 m. Rêu ra cụm lá nhỏ, chấp nhận được; phần vỏ mịn và nhòe như phiến gỗ bào.",
+    "kiem-lap.png là một màu xanh gần như phẳng: độ lệch sáng 1,0/255. Không có ô lặp, nhưng cũng không còn chi tiết nào để kiểm.",
+    "can-canh.png chỉ có rêu, không có vỏ cây.",
+    "Do_gi chỉnh độ phủ rêu rõ ở năm cầu nhỏ.",
+    "Ảnh 160 px và đen trắng: thân cây nhận ra ngay.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "90"
 }

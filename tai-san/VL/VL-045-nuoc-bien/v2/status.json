@@ -1,8 +1,8 @@
 {
   "ma": "VL-045",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 90,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -55,14 +55,42 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 3.0,
   "giay_render": {
-    "preview.png": 79.8,
-    "kiem-lap.png": 47.13,
-    "can-canh.png": 97.43
+    "preview.png": 61.97,
+    "kiem-lap.png": 46.2,
+    "can-canh.png": 81.54
   },
-  "tong_giay": 224.97,
+  "tong_giay": 190.31,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 824.1,
+  "ram_dinh_mib": 833.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Sóng chỉ là gồ ghề giả trên mặt phẳng: đường chân trời và mép nước thẳng tắp. Cảnh có sóng cao phải dựng lưới sóng thật, hồ sơ nên ghi.",
+    "Nhìn gần, ánh phản chiếu vỡ thành chấm vụn như kim tuyến (can-canh.png, 0-240 × 110-450; 560-780 × 60-330). Giảm lớp fine khi máy quay gần.",
+    "Bọt gần nhòe như bông, thiếu bong bóng (can-canh.png, 655-800 × 0-230).",
+    "Tấm biển động mẫu có dải nước tách rời lơ lửng ở góc sau (preview.png, 770-820 × 232-275), do mép lưới mẫu nhô lên. Chỉ ở mẫu trưng bày.",
+    "Do_xuoc là lớp xước tay chung, vô nghĩa trên nước. Hai bản mẫu để 0; giá trị gốc của nhóm nút là 0,25, người dùng phải tự đặt về 0.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 12.484 tam giác bảng mẫu, 0,93 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Nhận ra ngay biển động: sóng nhiều hướng, đầu sóng bạc, lưng sóng xanh đậm. Tốt nhất lô.",
+    "kiem-lap.png: vệt bọt dài ngắn khác nhau, nằm trên đầu sóng. Tự tương quan cao nhất ngoài vùng sát gốc 0,21, không có ô lặp ở 50 m.",
+    "Do_gi đổi từ lặng sang bão rõ ở năm cầu nhỏ. Có thông số Thoi_gian cho sóng chạy.",
+    "Ảnh 160 px và đen trắng: nhận ra ngay.",
+    "Chưa kiểm: chuyển động khi đổi Thoi_gian (chưa dựng chuỗi khung), chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "90"
 }

@@ -487,3 +487,4 @@
 - V2 lô 87 (2026-12-24): Đạt VL-033, VL-040, VL-041, VL-042, VL-043; Lỗi VL-032, VL-037, VL-038, VL-039; Chờ QA không. Đạt ≥85: 243 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 437 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 89 (2026-12-24): Đạt không; Lỗi DAOCU-149, DAOCU-150, DAOCU-151, DAOCU-152, DAOCU-153; Chờ QA không. Đạt ≥85: 243 · Lỗi: 23 · Chờ QA: 0 · Còn lại: 432 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 88 (2026-12-24): Đạt DAOCU-126, DAOCU-129, DAOCU-141, DAOCU-147; Lỗi DAOCU-132, DAOCU-133, DAOCU-144, DAOCU-145, DAOCU-146, DAOCU-148; Chờ QA không. Đạt ≥85: 247 · Lỗi: 24 · Chờ QA: 0 · Còn lại: 427 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 90 (2026-12-24): Đạt VL-032, VL-037, VL-038, VL-039, VL-044, VL-045; Lỗi VL-035, VL-036, VL-047, VL-048; Chờ QA không. Đạt ≥85: 253 · Lỗi: 24 · Chờ QA: 0 · Còn lại: 421 · Tổng: 698. Kế tiếp: ?.

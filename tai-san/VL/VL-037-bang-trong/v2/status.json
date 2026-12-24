@@ -1,8 +1,8 @@
 {
   "ma": "VL-037",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -67,6 +67,36 @@
   ],
   "ram_dinh_mib": 821.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Độ trong làm bằng Alpha: không khúc xạ, không tối dần theo độ dày. Cảnh phải có lớp nước tối bên dưới, nếu không sẽ thấy nền trời. Hồ sơ nên ghi rõ.",
+    "Vết nứt là dải trắng gần đều bề rộng, uốn mềm như vẽ sơn (can-canh.png, 468-535 × 0-450; 540-622 × 0-450; 0-400 × 0-240). Cho chỗ rộng chỗ tắt, thêm mặt vỡ nghiêng.",
+    "Bọt khí là chấm trắng phẳng, gần cùng cỡ (can-canh.png, 90-215 × 170-265; 635-740 × 65-120).",
+    "Mặt 50 m từ trên cao, nứt đều cỡ như lưới, mảng tối loang lổ (kiem-lap.png, toàn khung).",
+    "Khối cầu và tấm rời gần như thủy tinh xanh, mép không có bề dày (preview.png, 125-285 × 120-268).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,48 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Lỗi cũ chính, băng đục: HẾT. Có thêm thông số Do_trong; Alpha đã nối dây trong v2/VL-037.blend. Bóng con vật dưới tấm băng thấy rõ ở cả nửa sạch và nửa bẩn (preview.png, 598-803 × 268-322).",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: đặt thêm vật cam sâu 30 cm dưới mặt. Vẫn thấy vật qua bản bẩn, vết nứt trắng nằm đè lên trên. Dùng được cho bóng con vật bơi ở phim 18.",
+    "Lỗi cũ sương như mây: đỡ nhiều, nay thành vệt theo gió (can-canh.png, 200-460 × 150-450). Lỗi cũ mảng tối xếp hàng: HẾT, tự tương quan kiem-lap.png cao nhất 0,07.",
+    "Vết nứt có lớp chìm lệch theo góc nhìn, bọt khí và xước: đúng băng hồ.",
+    "Ảnh 160 px và đen trắng: nhận ra mặt băng nứt có vật bên dưới; cầu nay đọc ra khối băng.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "90"
 }

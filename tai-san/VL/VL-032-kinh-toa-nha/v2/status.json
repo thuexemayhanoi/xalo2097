@@ -1,8 +1,8 @@
 {
   "ma": "VL-032",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,36 @@
   ],
   "ram_dinh_mib": 816.3,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Cả ba tháp mẫu sáng đúng một cặp ô, cùng đồ đạc (preview.png, 630-682 × 160-192; 748-800 × 185-216; 735-792 × 330-360). Vân tính theo tọa độ từng vật. Cảnh phố nhiều nhà phải đổi Hat_giong từng nhà, hoặc cộng số ngẫu nhiên của vật vào hạt giống.",
+    "Ô sáng đèn vẫn hiện trên mái nằm ngang (preview.png, 735-795 × 262-277 và 750-790 × 58-68). Chặn theo hướng pháp tuyến.",
+    "Bóng đồ đạc là khối vuông cứng, dễ nhầm dãy nhà phía sau (can-canh.png, 245-395 × 345-405; 405-560 × 347-400). Không quay sát.",
+    "Lớp bẩn loang như mây trên kính (can-canh.png, 130-230 × 130-230; 620-700 × 290-420).",
+    "Đỉnh tháp cao bị cắt khung (preview.png, 595-727 × 0-5); năm cầu nhỏ không cho thấy tác dụng của Do_ban (preview.png, 26-472 × 382-446).",
+    "Do_gi vô hiệu, hồ sơ có ghi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 8.940 tam giác bảng mẫu, 0,43 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Lỗi cũ 1, ô sáng đèn như tấm bìa: HẾT. Ô sáng nay có hai bóng đèn tuýp, rèm hai bên, bóng đồ đạc, sáng dần từ trần xuống, mỗi ô khác độ sáng (can-canh.png, 240-565 × 240-405; kiem-lap.png, 117-172 × 141-205).",
+    "Lỗi cũ 2, ảnh kiểm lặp gần đen: HẾT. Độ sáng trung bình từ 14 lên 98/255, soi được kính, rèm, vệt nước. Ô sáng rải ngẫu nhiên ở mặt 20 m, không thấy cụm lặp.",
+    "Lỗi cũ còn lại: ô sáng trên mái, năm cầu nhỏ giống nhau, đỉnh tháp bị cắt khung.",
+    "Ô kính 1,4 × 2,1 m, tháp mẫu cao 16,8 m: đúng tỉ lệ nhà thật. Phản chiếu gãy theo từng ô.",
+    "Ảnh 160 px và đen trắng: nhận ra tòa nhà kính, ô sáng tách rõ.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "90"
 }

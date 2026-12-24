@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-144",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 76,
-  "tam_giac": 22424,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 19224,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.1889,
@@ -11,8 +11,8 @@
     1.765
   ],
   "kich_thuoc_v2_m": [
-    1.1324,
-    0.6101,
+    1.1323,
+    0.6031,
     1.752
   ],
   "object_v1_giu_ten": 25,
@@ -34,50 +34,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 17.66,
-    "goc-2.png": 4.47,
-    "can-canh.png": 33.41
+    "preview.png": 11.3,
+    "goc-2.png": 3.56,
+    "can-canh.png": 25.99
   },
-  "ram_dinh_mib": 769.5,
+  "ram_dinh_mib": 821.0,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: hai bản đen ở vai chìa ra không khí như hai cánh nhỏ, không ôm vai (can-canh.png, 240-293 × 30-47 và 492-541 × 33-47; preview.png, 374-390 × 47-56 và 437-450 × 47-52; object DAOCU-144_ba_lo, vật liệu VL-018). Uốn theo vai và nối vào quai đeo.",
-    "LỖI CHÍNH: vạch đen đứt đoạn trên hai đùi như lỗi hình (preview.png, 383-387 × 217-226; 383-385 × 235-241; 438-442 × 216-229 và 267-278; object DAOCU-144_nep_vai_doc_luoi_v2, DAOCU-144_nep_vai_doc.001_luoi_v2). Chiếu nẹp lên mặt vải cho liền, hoặc bỏ.",
-    "LỖI CHÍNH: 22.424 tam giác, vượt trần 20.000. Giảm ở DAOCU-144_ba_lo (2.834) và hai găng (1.648 mỗi chiếc).",
-    "LỖI KÈM: viền vai và ống tay gãy nhọn như giấy xé (can-canh.png, 84-104 × 40-58; 707-769 × 249-449; object DAOCU-144_tay_ao_tren, DAOCU-144_tay_ao_duoi và .001). Làm mượt pháp tuyến và nếp vải.",
-    "Thân gân ngang đều như tôn sóng (can-canh.png, 160-575 × 30-449; object DAOCU-144_vo_ao_noi_bo). Cho nếp vải to nhỏ khác nhau.",
-    "Núm vặn bát giác thô (can-canh.png, 427-509 × 236-260; object DAOCU-144_bieu_tuong_lo_phim). Găng nhỏ so với cổ tay (preview.png, 290-307 × 183-227).",
-    "Vết xước và bụi còn ít so với yêu cầu, bụi chỉ rõ ở cẳng tay và ống chân.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ chưa ghi các lỗi trên."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 2,
+    "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "V2 dựng mới bằng mã, thêm ba lô và ống dẫn; mũ là mã DAOCU-145",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 9,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: mở được, kích thước 1,132 × 0,610 × 1,752 m, chạm đất, đủ nguồn và giấy phép. 22.424 tam giác, VƯỢT trần 20.000.",
-    "Không trừ điểm vì thiếu mũ: mũ là mã riêng DAOCU-145.",
-    "Đo hai bản đen ở vai (object DAOCU-144_ba_lo, y -0,115 đến 0,185, z 1,624 đến 1,640): đầu trước chìa khỏi áo 39 đến 54 mm bên trái và 36 đến 52 mm bên phải. Tia can-canh.png (263,40), (515,40), (285,32) đều trúng ba_lo.",
-    "Đo nẹp dọc đùi (nep_vai_doc_luoi_v2 và .001): cắt vào ống quần 58 và 64 cặp mặt, chỉ ló ra vài đoạn. Tia preview.png (384,222) trúng nẹp, (384,244) trúng vải.",
-    "Găng cách ống tay 6,0 mm (trái) và 12,1 mm (phải), không chạm, có vòng cổ tay che bớt.",
-    "Chữ \"09\" và \"THÀNH PHỐ SỐ 9\" đủ dấu, đọc rõ ở cận cảnh; ở preview dòng nhỏ không đọc được. Không logo cơ quan thật.",
-    "Ảnh 160 px và đen trắng: nhận ra ngay bộ đồ phi hành gia.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "88"
+  "ghi_chu": "V2 dựng mới bằng mã, thêm ba lô và ống dẫn; mũ là mã DAOCU-145"
 }

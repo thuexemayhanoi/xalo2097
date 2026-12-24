@@ -1,8 +1,8 @@
 {
   "ma": "VL-038",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -59,6 +59,35 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 811.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Giữa khe nước có một đường chỉ mảnh chạy dọc (can-canh.png, 0-650 × 165-305; 450-760 × 215-450), bắt sáng thành vạch trắng dích dắc (preview.png, 678-712 × 312-368). Do độ cao riêng từng tảng (cid[2] × 0,5 trong bump của v038) nhảy bậc ở giữa khe. Nhân nó với s.inv(gap).",
+    "Từ trên cao vẫn hơi giống mảnh ghép: phần lớn tảng cùng cỡ, viền đen bao kín (kiem-lap.png, 600-800 × 180-450). Tránh góc thẳng đứng trên cao lâu.",
+    "Tảng băng không có bề dày thấy được ở khe, mặt băng và mặt nước như cùng độ cao (preview.png, 555-860 × 290-385). Cận cảnh nên dựng khối thật.",
+    "Tấm nền có vài mép khe quét nhòe như phun sơn (preview.png, 555-610 × 298-322).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn (hồ sơ có ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,43 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
+    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng khớp từng nút, thông số và dây nối. Script ra đúng vật liệu này.",
+    "Lỗi cũ chính, tranh ghép kính: đỡ rõ. Khe chỗ rộng chỗ khép thành vạch trắng, có vũng nước lớn, tảng to nhỏ khác nhau (kiem-lap.png, 175-215 × 50-100; 495-540 × 265-320; 680-722 × 330-375).",
+    "Lỗi cũ nước nhăn bạc và xước trên nước: HẾT. Khe nước nay phẳng, tối (can-canh.png, 370-760 × 190-450).",
+    "Lỗi cũ mép khe nhòe: đỡ, mép nay lởm chởm có gờ vỡ. Lỗi cũ cầu nhỏ không có khe: HẾT, thấy khe rộng dần theo Do_gi.",
+    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng, máy quay cao 1,7 m nhìn dọc mặt 50 m: trời sáng. Đọc ra ngay biển băng vỡ tảng, khe nước tối, tuyết phủ loang. Rất thuyết phục.",
+    "Tự tương quan kiem-lap.png cao nhất 0,08: không có ô lặp.",
+    "Ảnh 160 px và đen trắng: nhận ra ngay, tương phản mạnh.",
+    "Chưa kiểm: chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "90"
 }
