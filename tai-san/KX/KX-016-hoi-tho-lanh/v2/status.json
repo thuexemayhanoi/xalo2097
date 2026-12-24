@@ -1,8 +1,8 @@
 {
   "ma": "KX-016",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac_boi_canh": 18088,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,8 +37,40 @@
   "giay_moi_khung": 5.43,
   "tong_giay_render": 663,
   "ram_dinh_mib": 900.8,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Vừa: bản b còn đặc như đám mây nhỏ: clip-b khung 22, 29-33, 40; khung 16-17 mặt trước bị cắt phẳng, có góc nhọn. Sửa: giảm lượng hơi mỗi nhịp của b khoảng một phần ba, cho nở nhanh hơn trong kx016 (cong-cu/v2/kx/mp_004.py).",
+    "Vừa: bản a khung 26-31 có cụm vuông vức ở khoảng (265-325, 130-190). Sửa: thêm nhiễu mềm ở mép nguồn hơi.",
+    "Nhẹ: hơi ở b có lúc trĩu xuống, bien-the-b.png (650-720, 370-445). Hơi ấm nên bốc nhẹ lên.",
+    "Nhẹ: người mẫu là mũ rỗng, không có mặt. ghi_chu đã nói chỉ để đo cỡ. ghi_chu chưa nói hơi phun theo trục +X tính từ gốc.",
+    "Nhẹ: lớp alpha chỉ có biến thể a.",
+    "Hồ sơ: lúc kiểm, các tệp mới của KX-016 chưa vào git; còn tệp thừa KX-016.blend1. status.json chưa ghi các lỗi trên."
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-016 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Object gốc KX-016_goc nằm đúng miệng: gắn làm con của xương hàm là hơi thở đi theo miệng. Nhịp đọc từ cong-cu/v2/kx/nhip-016.json, mỗi dòng [giây bắt đầu, dài bao nhiêu giây, mạnh 0..1]: sửa theo câu thoại rồi chạy lại. a theo 8 tiếng nói, b thở dốc. Mũ trùm chỉ để đo cỡ, không phải nhân vật"
+  "ghi_chu": "Object gốc KX-016_goc nằm đúng miệng: gắn làm con của xương hàm là hơi thở đi theo miệng. Nhịp đọc từ cong-cu/v2/kx/nhip-016.json, mỗi dòng [giây bắt đầu, dài bao nhiêu giây, mạnh 0..1]: sửa theo câu thoại rồi chạy lại. a theo 8 tiếng nói, b thở dốc. Mũ trùm chỉ để đo cỡ, không phải nhân vật",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, bien-the-b, fx-alpha cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha; đo cả 60 khung, xem hơn 30 khung mỗi clip, có khung liền 3-22. Clip 480x270, 12 khung/giây, 5 giây.",
+    "LỖI CŨ 1 (đặc và mép cứng như cục bông): HẾT Ở A, CÒN MỘT PHẦN Ở B. Bản a có lỗ hổng, mép tan, nhìn xuyên được ở khung 14, 20, 37, 40, 45. Bản b khung 29-33 vẫn là cụm dày, to gần bằng miệng mũ.",
+    "LỖI CŨ 2 (vỡ mảnh sắc bay ngang): ĐÃ HẾT. Hơi nở rộng, mỏng dần rồi mất: a khung 8 đến 22 và 35 đến 45, b khung 8 đến 17. Đuôi bốc nhẹ lên.",
+    "LỖI CŨ (hơi hiện ra ngoài viền lông): ĐÃ HẾT. Khung 4-6 hơi bắt đầu từ trong mũ, thành chùm hẹp rồi mở.",
+    "LỖI CŨ (alpha nhạt bằng nửa clip): ĐÃ HẾT PHẦN LỚN. Độ sáng ghép đều 67-70% so với clip (trước là 15-69%). Trên nền sáng vẫn thấy hơi. Bốn góc bằng 0.",
+    "LỖI CŨ (gốc sai chỗ): ĐÃ HẾT. KX-016_goc ở (0,15, 0, 1,52), đúng miệng.",
+    "LỖI CŨ (nhịp nằm cứng trong mã): ĐÃ HẾT. Nhịp đọc từ nhip-016.json, a 8 tiếng nói, b 6 hơi thở dốc cách 0,86 giây. Đổi nhịp vẫn phải mô phỏng lại.",
+    "Chớp sáng cao nhất ở một vùng: a 2,5, b 2,0, alpha 2,5 lần mỗi giây. Dưới mức 3.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the, không thiếu ảnh, tên object V1 còn đủ, 18.088 tam giác. Cache a và b đủ 120 tệp VDB mỗi bản, kèm npz.",
+    "Phiếu 5 câu: 160 px nhận ra hơi thở; đen trắng tách nền; nền xanh lạnh hợp mùa 2; a ra chất hơi nước, b hơi giống mây; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng thử khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây. Chưa gắn thử vào xương hàm nhân vật và chưa khớp thử với file thoại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "82"
 }

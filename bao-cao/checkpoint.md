@@ -479,3 +479,4 @@
 - V2 lô 80 (2026-12-24): Đạt DAOCU-118, DAOCU-121, DAOCU-123, DAOCU-124; Lỗi DAOCU-119, DAOCU-120, DAOCU-125; Chờ QA không. Đạt ≥85: 206 · Lỗi: 19 · Chờ QA: 0 · Còn lại: 473 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 79 (2026-12-24): Đạt DAOCU-108, DAOCU-109, DAOCU-111, DAOCU-112, DAOCU-114; Lỗi DAOCU-110, DAOCU-113, DAOCU-115, DAOCU-116, DAOCU-117; Chờ QA không. Đạt ≥85: 211 · Lỗi: 19 · Chờ QA: 0 · Còn lại: 468 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 81 (2026-12-24): Đạt DAOCU-113, DAOCU-115, DAOCU-116, DAOCU-117, DAOCU-119, DAOCU-120; Lỗi DAOCU-110, DAOCU-125; Chờ QA không. Đạt ≥85: 217 · Lỗi: 13 · Chờ QA: 0 · Còn lại: 468 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 82 (2026-12-24): Đạt KX-014, KX-015, KX-016; Lỗi KX-017, KX-018; Chờ QA không. Đạt ≥85: 220 · Lỗi: 12 · Chờ QA: 0 · Còn lại: 466 · Tổng: 698. Kế tiếp: ?.

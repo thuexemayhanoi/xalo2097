@@ -1,8 +1,8 @@
 {
   "ma": "KX-015",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_boi_canh": 24106,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,37 @@
   "tong_giay_render": 1988,
   "ram_dinh_mib": 1199.1,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Vừa: lop-alpha-khong-khoet.webm in sẵn quầng đèn vàng của cảnh mẫu quanh (40, 140), ở ảnh fx là (80, 275). Ghép sang cảnh không có đèn sẽ thấy quầng sáng vô cớ. Sửa: tắt đèn đó khi xuất lớp không khoét, hoặc ghi vào ghi_chu.",
+    "Vừa: lớp không khoét gần đục, alpha trung bình 243/255, nửa trên che kín cảnh ghép. Hợp cho hậu cảnh. Muốn giữ vật cách 3-5 m thì phải render từ .blend hoặc xuất thêm bản loãng.",
+    "Nhẹ: vài hạt gần máy còn như cánh hoa dẹt: preview.png (555-585, 348-360), (184-220, 500-516); bien-the-b.png (415-480, 238-250). Ở b, vệt sát đất hơi giống ánh nước.",
+    "Nhẹ: lớp alpha chỉ có biến thể a, góc dưới trái có hạt nén nhẹ.",
+    "Nhẹ: còn tệp thừa KX-015.blend1 trên máy. status.json chưa ghi các lỗi trên."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Màn tuyết che dần: vật ở 5 m còn thấy bóng, chừng 9 m chỉ còn vệt mờ và quầng đèn. Ghép lên cảnh khác thì dùng lop-alpha-khong-khoet.webm; lop-alpha.webm đã khoét theo đạo cụ của cảnh mẫu"
+  "ghi_chu": "Màn tuyết che dần: vật ở 5 m còn thấy bóng, chừng 9 m chỉ còn vệt mờ và quầng đèn. Ghép lên cảnh khác thì dùng lop-alpha-khong-khoet.webm; lop-alpha.webm đã khoét theo đạo cụ của cảnh mẫu",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, bien-the-b, fx-alpha-khong-khoet cỡ gốc. Tách đủ 60 khung của clip-a, clip-b, lop-alpha, lop-alpha-khong-khoet; đo cả 60 khung, xem 12 khung mỗi clip, có khung liền 1-6. Clip 480x270, 12 khung/giây, 5 giây.",
+    "LỖI CŨ 1 (bóng ma đạo cụ trong lớp alpha): ĐÃ HẾT ở tệp mới lop-alpha-khong-khoet.webm và fx-alpha-khong-khoet.png. Chồng lên nền tối, nền sáng và cảnh KX-014 đều không còn hình rào, bảng, xe. Tệp cũ lop-alpha.webm vẫn khoét, ghi_chu đã nói rõ dùng tệp nào.",
+    "LỖI CŨ 2 (hạt hình nòng nọc): ĐÃ HẾT. Nay là vệt mềm, thuôn hai đầu.",
+    "LỖI CŨ (tuyết không đọng, vết bánh lặp): ĐÃ HẾT. Rào có mũ tuyết (preview 85-340, 340-350), không còn luống bánh xe.",
+    "Tầm nhìn: ĐẠT, chừng 5-6 m. Tương phản bảng cách 5,5 m: a 8,7%, b 5,6%. Cột đèn cách 9,9 m: a 0,6%, b 0,2%. Xe tải phía sau không còn thấy.",
+    "Tuyết bay ngang đúng yêu cầu, có đợt dày đợt thưa. Độ lệch giữa hai khung liền: a 1,5-2,9, b 2,1-3,7, không giật.",
+    "Chớp sáng cao nhất: clip a và b là 0, lop-alpha 1,5, lop-alpha-khong-khoet 2,0 lần mỗi giây. Dưới mức 3.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the, không thiếu ảnh, tên object V1 còn đủ, 24.094 tam giác.",
+    "Phiếu 5 câu: 160 px nhận ra bão tuyết; đen trắng a còn thấy rào và bảng, b chìm gần hết nhưng hợp với bão; trắng xanh và đèn vàng đúng mùa 2; ra chất tuyết; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng thử khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "82"
 }

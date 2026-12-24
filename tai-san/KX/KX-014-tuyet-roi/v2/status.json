@@ -1,8 +1,8 @@
 {
   "ma": "KX-014",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac_boi_canh": 24714,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -39,9 +39,39 @@
   "tong_giay_render": 1521,
   "ram_dinh_mib": 1254.2,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Vừa (lỗi cũ còn lại): lop-alpha.webm và fx-alpha.png khoét sẵn hình xe tải, khung clip (190-350, 75-175), và cột đèn ở x khoảng 83. Ghép lên cảnh đêm là hiện bóng xe đen. ghi_chu không cảnh báo. Chỉ có biến thể a. Sửa: đặt D.lop_tron = True trong k014 (cong-cu/v2/kx/kx_014.py) như k015 đã làm, xuất thêm b và c, ghi rõ dùng tệp nào. Trước khi sửa, không ghép tệp này lên cảnh tối.",
+    "Vừa: mép tuyết đọng trên xe hình răng cưa: preview.png thành thùng sau (385-690, 320-333) và mép nóc cabin (520-655, 183-192). Sửa: chia lưới tuyết dày hơn hoặc làm mềm mép trong hàm phu_tuyet.",
+    "Nhẹ: cọc tiêu, đế cột đèn, cạnh trên ván thùng chưa có tuyết.",
+    "Nhẹ: nhà nền vẫn là khối hộp trơn. Chóa đèn nằm ngoài khung nên khó hiểu quầng vàng ở bien-the-c.png.",
+    "Nhẹ: hạt không có nhòe chuyển động. Mức nhẹ b khó thấy ở 160 px.",
+    "status.json chưa ghi các lỗi trên."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Ba mức: b nhẹ, a vừa, c dày"
+  "ghi_chu": "Ba mức: b nhẹ, a vừa, c dày",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, bien-the-b, bien-the-c, fx-alpha cỡ gốc. Tách đủ 60 khung của clip-a, b, c và lop-alpha; đo cả 60 khung, xem 12 khung mỗi clip, có khung liền 1-6. Clip 480x270, 12 khung/giây, 5 giây.",
+    "LỖI CŨ 1 (bông tuyết hình tam giác): ĐÃ HẾT. Nay là cụm tròn méo, mép mềm, cỡ khác nhau. Phóng 4 lần mới thấy hơi góc cạnh.",
+    "LỖI CŨ 2 (lớp alpha mất hai phần ba số hạt): ĐÃ HẾT. Đếm đốm clip-a so với alpha: khung 1 là 1482 và 1929, khung 20 là 1493 và 1894, khung 40 là 1478 và 1939.",
+    "LỖI CŨ (tuyết không đọng trên đồ vật): HẾT PHẦN LỚN. Thùng xe và nóc cabin đã có tuyết. Cọc tiêu, đế cột đèn vẫn trơn.",
+    "LỖI CŨ (vết bánh như luống cày): ĐÃ HẾT, mặt tuyết trơn.",
+    "LỖI CŨ (alpha khoét hình xe và cột đèn): CHƯA HẾT. Chồng khung 30 lên nền tối 12: xung quanh 26,7, trong lòng xe 17,3, nhìn rõ bóng xe tải đen và cột đen. Nền xám 120: 114,8 và 118,1, gần như không thấy. Nền sáng 225: 200,4 và 216,2, thấy mờ.",
+    "Ba mức nhẹ, vừa, dày khác nhau rõ, đủ yêu cầu Excel. Độ lệch giữa hai khung liền: b 0,8-1,0, a 2,9-3,1, c 6,6-7,2, đều, không giật, không đứng khung.",
+    "Chớp sáng: 0 lần mỗi giây ở cả ba clip và lớp alpha.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the, không thiếu ảnh, tên object V1 còn đủ, 24.702 tam giác. Tuyết nằm sẵn trong .blend nên thư mục cache trống là hợp lý.",
+    "Phiếu 5 câu: 160 px nhận ra tuyết rơi ở a và c, b khó thấy; đen trắng tách nền tốt; cặp trắng xanh và đèn vàng đúng mùa 2; ra chất tuyết; hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng thử khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "82"
 }

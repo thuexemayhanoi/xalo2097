@@ -1,8 +1,8 @@
 {
   "ma": "KX-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 78,
   "tam_giac_boi_canh": 87284,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,38 @@
   "tong_giay_render": 1156,
   "ram_dinh_mib": 1533.3,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "LỖI CHÍNH 1: gờ ngang thẳng cắt qua tường cát ở bản a, trồi lên như kệ hoặc lớp ảnh chồng. preview.png y khoảng 388-400 (x 0-430 và 720-830); clip-a khung 10-35, ví dụ khung 20 (75-440, 165-180). Lý do: hàm lay của kx017 (cong-cu/v2/kx/mp_017.py) lấy phần dư theo m - 1, nhưng bảng nhiễu ngẫu nhiên có hàng đầu khác hàng cuối, nên nhiễu nhảy bậc ở chỗ z*.34 - t*.8 = 0. Sửa: cho hàng cuối bằng hàng đầu ở cả ba trục của mỗi bảng T, rồi mô phỏng lại. Kiểm: đo bước nhảy theo z không còn đỉnh chạy theo 2,35 x t. Hàm nhieu_lap ở mp_028.py viết cùng kiểu, nên soát luôn.",
+    "LỖI CHÍNH 2: bản b không đạt tầm nhìn 2 m theo Excel, vật cách 6,5 đến 13,7 m vẫn thấy. bien-the-b.png rào (165-318, 490-540), cây xăng (245-285, 400-500), xe (440-720, 410-480). Sửa: tăng độ đặc cat_mu trong k017 (kx_014.py) khoảng ba lần, đặt một vật mốc cách máy 2 m, đo lại tương phản: vật 2 m còn thấy, vật 4 m gần mất.",
+    "LỖI CHÍNH 3: lop-alpha.webm và fx-alpha.png khoét sẵn hình xe tải, cây xăng, rào của cảnh mẫu, nhìn thấy trên mọi màu nền: khung 18 xe (218-362, 180-240), cây xăng (122-145, 200-245). ghi_chu không cảnh báo, chỉ có biến thể a. Sửa: đặt D.lop_tron = True trong k017, xuất thêm b.",
+    "Vừa: bản b phẳng và tĩnh, không có luồng cát dày mỏng chạy qua, giữa khung ngả xám. Hạt là vạch kim sắc rải đều. Sửa: dùng khối có mô phỏng luồng thay hộp sương, nhuộm màu cát, đổi cỡ và độ mờ của hạt theo khoảng cách.",
+    "Vừa: tường ở bản a nhòe, có vệt sáng dọc: preview.png (75-125, 40-210), clip khung 1-14 (55-85, 85-160). Mép phải bị cắt đứng ở x khoảng 430-450, khung 1-6. Sửa: lưới mịn hơn 0,38 m, nới miền rộng quá khung hình.",
+    "status.json chỉ ghi giới hạn chung, chưa ghi các lỗi trên."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-017 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a tường cát cao chừng 14 m lăn tới, b đứng trong bão"
+  "ghi_chu": "a tường cát cao chừng 14 m lăn tới, b đứng trong bão",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh so V1, preview, bien-the-b, fx-alpha. Tách đủ 60 khung của clip-a, clip-b, lop-alpha; đo cả 60 khung, xem 18 khung a (liền 1-6) và 12 khung b. Clip 480x270, 12 khung/giây, 5 giây.",
+    "Bản a khung 1-14: ra bức tường cát lớn, đỉnh cuộn, xe tải cho thấy quy mô, cặp cát nóng và trời lạnh rõ. Tường lăn tới và trùm xe ở cuối clip.",
+    "Bản a có gờ ngang thẳng chạy suốt tường, trồi dần lên: khung 10 y 205, khung 18 y 178, khung 26 y 140, khung 35 y 90. Đo trong mo-phong-a.npz: mật độ nhảy bậc ở z 2,55 m (khung mô phỏng 28), 3,69 (41), 4,83 (53), 6,35 (67), 7,49 (81), trùng với mặt phẳng z = 2,35 x t.",
+    "Tầm nhìn bản b: KHÔNG ĐẠT mức 2 m. Rào cách máy 6,5 m vẫn đọc rõ sọc, cây xăng cách 11,6 m còn thấy đèn và màn hình, xe cách 13,7 m còn thấy bóng. Tương phản độ sáng trung bình 60 khung: 4,2%, 2,2%, 3,0%.",
+    "Bản b gần như đứng yên: độ sáng cả clip 130,2-130,6, chỉ có hạt bay. Trung bình 60 khung ra tấm nền phẳng. Màu giữa khung (134, 129, 120) là xám, chưa ra màu cát.",
+    "Lớp alpha chồng nền tối, sáng, xám ở khung 1, 18, 35, 55: thấy rõ lỗ hình xe tải, cây xăng, rào. Khung 55 vẫn còn bóng xe và rào.",
+    "Chớp sáng cao nhất: a 1,0, b 0, alpha 1,5 lần mỗi giây. Độ lệch giữa hai khung liền: a 2,1-3,8, b 2,0-2,3, không giật.",
+    "Kỹ thuật: .blend mở được, đơn vị mét, có lớp Nen và HieuUng, công tắc bien_the, không thiếu ảnh, tên object V1 còn đủ, 87.284 tam giác. Cache a đủ 120 tệp VDB và npz; b chỉ có npz, sương là một khối hộp.",
+    "Phiếu 5 câu: 160 px a nhận ra bão cát, b khó nhận; đen trắng a tốt, b gần như một màu xám; màu a đúng mùa 3, b ngả xám; chất bụi ở a hơi nhòe; a hợp với Trâu Sắt.",
+    "Chưa kiểm: chạy lại script cùng seed, dựng thử khung mới từ .blend, đặt vào cảnh phim thật, xem ở 24 khung/giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "82"
 }
