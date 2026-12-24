@@ -1,0 +1,204 @@
+[
+ {
+  "ma": "DAOCU-118",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 7.995 tam giác, 0,308×0,243×0,047 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Công cụ báo cao 0,072 m vì đường cong V1 rỗng còn sót, không hiện khi render.",
+   "Đo vòng và ba đầu chìa: ở mọi chỗ cắt nhau vòng đều nằm trên chìa. Hai đầu chìa chạm xuyên vào vòng, đầu thứ ba cách 1,65 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Chìa không thật sự xỏ vào vòng: vòng chỉ nằm đè lên ba đầu chìa. Không dùng cho cảnh nhấc chùm chìa lên. Nên cho vòng chui qua lỗ đầu chìa.",
+   "Thẻ đồng: chữ \"QUÁN TRỌ HẦM\" mất chữ Q và chữ M, lại bị vành khắc tròn cắt ngang. Thấy ở can-canh. Nên đẩy chữ vào trong vành và nổi lên khỏi mặt cong.",
+   "Tấm lót lên hoa văn vảy to, sọc đen trắng gắt, giống nhựa đan hơn là nỉ; dễ nhấp nháy khi máy quay chạy. Nên giảm độ gồ và tương phản.",
+   "Đồng của chìa còn sáng như mới, chỉ có vài vết xanh gỉ. Nên xỉn hơn ở thân và kẽ."
+  ],
+  "nhan_xet": "Chìa, vòng, thẻ số và dây da đọc ra ngay, bố cục ấm. Dùng được ở trung cảnh khi chùm chìa nằm yên.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-119",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 7.732 tam giác, 1,208×0,744×0,809 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp chữ X: hai chân cắt nhau ở x = 0, z = 0,390 m; chốt lại đặt ở x = -0,030, z = 0,365 m, lệch khoảng 39 mm. Chốt chỉ dính một chân, hở chân kia khoảng 7 mm. Cả hai bên đều vậy.",
+   "Đo thanh giằng trong truc_tren: hai đầu ở x = -0,10 và +0,12 m, cao 0,50 m. Đầu trái hở chân gần nhất 7 mm. Nhìn ở preview là một que cụt chĩa lên.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Chốt xoay của chân chữ X (ot_hinh_ban_gap và .001) nằm lệch dưới, bên trái giao điểm hai ống, thấy ở preview. Bàn như vậy không gấp được. Sửa: dời tâm chốt về x = 0, z = 0,390 và làm trục đủ dài xuyên cả hai ống.",
+   "Thanh giằng mảnh phía trước (phần cuối của truc_tren) hở một đầu, nhìn như que cụt lơ lửng trên khớp. Sửa: kéo hai đầu tới tâm hai ống chân, thêm tai bắt, hoặc bỏ.",
+   "Vết cốc là vòng nét đen mảnh, đều, giống vẽ bút hơn là vệt nước. Nên nhạt, đứt quãng và loang.",
+   "Bát men gỉ nâu gần kín, trông như bát sành nâu, không ra men trắng. Nên để men trắng khoảng hai phần ba."
+  ],
+  "nhan_xet": "Mặt gỗ, nẹp nhôm, bát đũa rất hợp thế giới. Chưa đạt vì khớp gấp, phần chính của bàn gấp, đặt sai chỗ và nhìn thấy được. Sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-120",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 10.386 tam giác, 0,734×0,531×0,467 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo muôi: đáy cách sàn 19 mm, cách thân nồi 42 mm, cách nắp 91 mm. Cán đâm xuyên ống quai phải (24 cặp mặt cắt nhau). Không có chỗ nào đỡ.",
+   "Bóng của muôi tách rời khỏi muôi ở cả preview, goc-2 và can-canh.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Muôi (cai_va) lơ lửng: không chạm sàn, không móc vào quai, cán xuyên qua ống quai. Thấy ngay ở cả ba ảnh. Sửa: hạ xuống chạm sàn và tựa vào quai, hoặc uốn đầu cán thành móc treo lên quai.",
+   "Vệt nước trào (vet_trao) là dải phẳng màu mù tạt, mép sắc, bắt đầu ngang từ miệng nồi, giống băng giấy dán. Rõ ở preview và can-canh. Nên làm mỏng, trong hơn, loang mép, đậm nhạt theo vệt chảy.",
+   "Muội đáy là mảng đen phẳng viền gợn, giống sơn hoặc cao su, có vài mảnh trắng lòi ra. Nên chuyển dần lên thân bằng nhiễu.",
+   "Chữ \"BẾP CHUNG\": chữ B và Ế bị cắt thành nhiều khúc ngang do chìm vào chỗ móp; các nét cong gãy góc. Vẫn đọc được."
+  ],
+  "nhan_xet": "Thân nhôm móp, nắp và núm gỗ tốt. Chưa đạt vì muôi treo giữa không trung và vệt bẩn trông như dán lên.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-121",
+  "diem": {
+   "nhan_ra": 20,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 7.162 tam giác, 0,172×0,126×0,136 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo quai: đầu trên quai nằm sâu tới bán kính 55,4 mm, lọt qua thành cốc (57,6 mm) vào trong lòng.",
+   "Đo thìa: đầu cán ở bán kính 40,7 mm, cách viền miệng 19 mm nên không tựa vào miệng cốc.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Đầu trên của quai đâm xuyên thành, thấy một mẩu xanh trong lòng cốc ở preview và can-canh. Sửa: lùi đầu quai ra khoảng 2,5 mm.",
+   "Số 9 có hai khe trắng hình tam giác ở trên và dưới lỗ tròn, do nét chữ chìm vào thân cong. Thấy ở preview. Nên chia lưới chữ mịn hơn hoặc nâng lên 0,2 mm.",
+   "Thìa chỉ lộ ra một thanh tròn dày đầu phẳng trắng, không đọc ra thìa và đứng nghiêng không tựa vào đâu. Nên làm cán dẹt và cho tựa miệng cốc.",
+   "Vài mẻ men (cho_me) là mảnh nâu phẳng cạnh thẳng, lộ cạnh các vết tróc đẹp. Nên bỏ."
+  ],
+  "nhan_xet": "Men tróc, viền gỉ và dáng cốc rất tốt, nhận ra ngay. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-123",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 4.947 tam giác, 0,284×0,155×0,222 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Công cụ báo sâu 0,182 m vì đường cong kim V1 rỗng còn sót, không hiện khi render.",
+   "Kiểm nút tắt mà hồ sơ báo hở 3,11 mm: đế nút ở z = 204 mm, đỉnh vỏ 205,4 đến 206 mm, nên nút có chạm vỏ, không hở.",
+   "Đo góc kim từ lưới: kim phút 52 độ (gần 9 phút), kim giờ 322 độ (10,7 giờ). Đúng ra lúc 10 giờ 9 phút kim giờ phải ở khoảng 304 độ.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Viền gỗ quanh mặt trước chia thành từng khúc có vạch đen như ghép gạch, do vân gỗ đổi hướng theo mặt. Thấy ở can-canh. Nên cho vân chạy dọc theo viền.",
+   "Vỏ gỗ gần như không có xước, sứt cạnh hay vết tay; dấu dùng chỉ có ở vành kim loại và mặt số. Yêu cầu là cũ, có dấu người dùng.",
+   "Kim giờ lệch khoảng 18 độ so với kim phút. Nên xoay kim giờ về 304 độ để đọc đúng 10 giờ 9 phút.",
+   "Mặt lưng: núm dưới chạm lên tấm nhãn, ba núm và nhãn xếp nhìn như mặt người. Tấm nhãn trống. Tránh quay lưng, hoặc dời nhãn.",
+   "Kim báo thức đỏ che chữ T của \"BÁO THỨC\"."
+  ],
+  "nhan_xet": "Mặt số ố, vành thép xước, kim và chữ rõ, dáng rất dễ nhận. Dùng được ở trung cảnh, góc trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-124",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 13.696 tam giác, 0,391×0,378×0,199 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo chồng sách: các cuốn nằm sát nhau, không hở. Góc bìa cong của cuốn dưới xuyên nhẹ vào bìa cuốn trên, chỗ bị khuất.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Tên sách trên cùng: chữ T của \"MỘT\" mất thân, chỉ còn nét ngang và dấu nặng; chữ N của \"LẠNH\" vỡ. Thấy ở preview. Nên để mòn nhưng giữ thân chữ.",
+   "Ruột sách là khối kem nhẵn loang ố, không thấy đường tờ giấy. Rõ ở can-canh. Nên thêm vân mảnh chạy dọc theo tờ.",
+   "Bốn góc bìa đều cong nhọn như sừng, bìa trông mỏng như da mềm hơn là bìa cứng cũ. Nên cong lệch nhau, một hai góc thôi.",
+   "Vết mòn ở mép bìa là đốm đen viền trắng, hơi giống lỗ cháy."
+  ],
+  "nhan_xet": "Gáy, gân, chữ nhũ và ba màu bìa rất đẹp, nhận ra ngay cả ở 160 px. Dùng được ở trung cảnh, tránh quay sát ruột sách.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-125",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+   "Mở .blend: 13.389 tam giác, 0,690×0,802×0,916 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Công cụ báo sâu 0,812 m vì chữ V1 rỗng còn sót, không hiện khi render.",
+   "Bắn tia qua giữa cửa: sau kính ở y = -302 mm là mặt trước đặc của than_may (vật liệu vo_may), che kín lòng trống nen_trong nằm phía sau tới y = -70 mm.",
+   "Đo quần áo: 100 cặp mặt cắt với than_may, 80 cặp mặt cắt với kính, 31 trên 663 đỉnh nằm ngoài mặt kính, xa nhất y = -383 mm trong khi kính ở -376 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "loi_con_lai": [
+   "Quần áo đâm xuyên ra ngoài kính: các mảng đỏ cam sáng hơn hẳn ở nửa dưới cửa, thấy ở preview. Sửa: ép quần áo vào trong y > -340 mm và bán kính < 150 mm.",
+   "Sau kính là vách sơn trắng có gỉ, không phải lòng trống. Quần áo bị vách cắt thành mảnh rời lơ lửng, rõ ở can-canh. Sửa: khoét lỗ tròn mặt trước than_may cho thấy nen_trong, lòng trống tối và có lỗ.",
+   "Quần áo gấp cạnh nhọn, giống giấy xé hoặc lá khô. Nên làm nếp mềm và thêm một hai màu.",
+   "Băng dính chữ X ở góc trái dưới phẳng, cùng màu vỏ, khó đọc ra để làm gì."
+  ],
+  "nhan_xet": "Vỏ, bảng nút, vành cửa, gỉ và ống xả rất tốt. Chưa đạt vì chỗ mắt nhìn vào đầu tiên, cửa kính, có quần áo xuyên kính và không có lòng máy.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

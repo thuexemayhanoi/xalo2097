@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-120",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac": 10386,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,14 +37,37 @@
   },
   "ram_dinh_mib": 775.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Muôi (cai_va) lơ lửng: không chạm sàn, không móc vào quai, cán xuyên qua ống quai. Thấy ngay ở cả ba ảnh. Sửa: hạ xuống chạm sàn và tựa vào quai, hoặc uốn đầu cán thành móc treo lên quai.",
+    "Vệt nước trào (vet_trao) là dải phẳng màu mù tạt, mép sắc, bắt đầu ngang từ miệng nồi, giống băng giấy dán. Rõ ở preview và can-canh. Nên làm mỏng, trong hơn, loang mép, đậm nhạt theo vệt chảy.",
+    "Muội đáy là mảng đen phẳng viền gợn, giống sơn hoặc cao su, có vài mảnh trắng lòi ra. Nên chuyển dần lên thân bằng nhiễu.",
+    "Chữ \"BẾP CHUNG\": chữ B và Ế bị cắt thành nhiều khúc ngang do chìm vào chỗ móp; các nét cong gãy góc. Vẫn đọc được."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 26,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+    "Mở .blend: 10.386 tam giác, 0,734×0,531×0,467 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo muôi: đáy cách sàn 19 mm, cách thân nồi 42 mm, cách nắp 91 mm. Cán đâm xuyên ống quai phải (24 cặp mặt cắt nhau). Không có chỗ nào đỡ.",
+    "Bóng của muôi tách rời khỏi muôi ở cả preview, goc-2 và can-canh.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "80"
 }

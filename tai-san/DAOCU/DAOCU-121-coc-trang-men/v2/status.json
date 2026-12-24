@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-121",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 7162,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -36,14 +36,37 @@
   },
   "ram_dinh_mib": 772.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Đầu trên của quai đâm xuyên thành, thấy một mẩu xanh trong lòng cốc ở preview và can-canh. Sửa: lùi đầu quai ra khoảng 2,5 mm.",
+    "Số 9 có hai khe trắng hình tam giác ở trên và dưới lỗ tròn, do nét chữ chìm vào thân cong. Thấy ở preview. Nên chia lưới chữ mịn hơn hoặc nâng lên 0,2 mm.",
+    "Thìa chỉ lộ ra một thanh tròn dày đầu phẳng trắng, không đọc ra thìa và đứng nghiêng không tựa vào đâu. Nên làm cán dẹt và cho tựa miệng cốc.",
+    "Vài mẻ men (cho_me) là mảnh nâu phẳng cạnh thẳng, lộ cạnh các vết tróc đẹp. Nên bỏ."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 8,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+    "Mở .blend: 7.162 tam giác, 0,172×0,126×0,136 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo quai: đầu trên quai nằm sâu tới bán kính 55,4 mm, lọt qua thành cốc (57,6 mm) vào trong lòng.",
+    "Đo thìa: đầu cán ở bán kính 40,7 mm, cách viền miệng 19 mm nên không tựa vào miệng cốc.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "80"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-123",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 4947,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -36,9 +36,13 @@
   },
   "ram_dinh_mib": 761.4,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Viền gỗ quanh mặt trước chia thành từng khúc có vạch đen như ghép gạch, do vân gỗ đổi hướng theo mặt. Thấy ở can-canh. Nên cho vân chạy dọc theo viền.",
+    "Vỏ gỗ gần như không có xước, sứt cạnh hay vết tay; dấu dùng chỉ có ở vành kim loại và mặt số. Yêu cầu là cũ, có dấu người dùng.",
+    "Kim giờ lệch khoảng 18 độ so với kim phút. Nên xoay kim giờ về 304 độ để đọc đúng 10 giờ 9 phút.",
+    "Mặt lưng: núm dưới chạm lên tấm nhãn, ba núm và nhãn xếp nhìn như mặt người. Tấm nhãn trống. Tránh quay lưng, hoặc dời nhãn.",
+    "Kim báo thức đỏ che chữ T của \"BÁO THỨC\"."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -50,5 +54,25 @@
         3.11
       ]
     ]
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc 800×450.",
+    "Mở .blend: 4.947 tam giác, 0,284×0,155×0,222 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Công cụ báo sâu 0,182 m vì đường cong kim V1 rỗng còn sót, không hiện khi render.",
+    "Kiểm nút tắt mà hồ sơ báo hở 3,11 mm: đế nút ở z = 204 mm, đỉnh vỏ 205,4 đến 206 mm, nên nút có chạm vỏ, không hở.",
+    "Đo góc kim từ lưới: kim phút 52 độ (gần 9 phút), kim giờ 322 độ (10,7 giờ). Đúng ra lúc 10 giờ 9 phút kim giờ phải ở khoảng 304 độ.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "80"
 }
