@@ -1,9 +1,9 @@
 {
   "ma": "KX-012",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac_boi_canh": 9792,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 30739,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,8 +12,8 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "9.9 MB",
-    "b": "7.11 MB"
+    "a": "69.61 MB",
+    "b": "46.8 MB"
   },
   "goc_dat": "KX-012_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -34,43 +34,13 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 12,
-  "giay_moi_khung": 7.76,
-  "tong_giay_render": 946,
-  "ram_dinh_mib": 1107.3,
+  "giay_moi_khung": 10.44,
+  "tong_giay_render": 1274,
+  "ram_dinh_mib": 1259.4,
   "loi_con_lai": [
-    "LỖI CHÍNH: tấm bê tông ở biến thể a bắn lên cao hơn mái 6,5 m rồi rơi một mình từ trời xuống. Sửa: giới hạn lực đẩy khi hai mảnh chồng nhau, hoặc chặn vận tốc hướng lên, rồi chạy lại.",
-    "LỖI CHÍNH: bụi hiện trước khi mảnh chạm, hình thoi trắng phẳng như bông, preview.png (390–610, 370–445). Sửa: phát bụi theo thời điểm và chỗ mảnh chạm, thêm bụi ở mép gãy, màu xám đất tối hơn.",
-    "Yêu cầu ghi mảnh lớn, mảnh nhỏ, bụi tách lớp nhưng khối lớn và vụn đang chung một object. status.json lại ghi là lớp riêng. Sửa: tách hai object và cho bật tắt riêng.",
-    "210 vụn lơ lửng dưới trần trước khi sập. Sửa: ẩn vụn tới lúc sàn vỡ.",
-    "Mảnh vỡ sạch, xám nhạt, giống khối hộp, sáng hơn hẳn khung nhà rêu tối phía sau. Mặt gãy chưa thấy đá sỏi và cốt thép.",
-    "Xe và rào không làm vật cản, mảnh đâm xuyên, xe không bám bụi.",
-    "Nền xa trơ: vài tòa nhà giống nhau trên đất phẳng, đường chân trời cứng. Thư mục còn KX-012.blend1."
+    "Chỉ dùng trong Blender và clip đã dựng"
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-012 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Khối lớn, vụn, bụi, cốt thép là lớp riêng",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 3,23 MB, 9.792 tam giác khớp status.json, đủ 41 object V1. Hai clip 480×270, 12 hình/giây, 60 khung, 5,0 giây. Có nguồn, giấy phép, bộ nhớ đệm và cách dựng lại VDB.",
-    "Đã xem preview, bien-the-b, fx-alpha, tách đủ 60 khung của clip a và b, ghép thử lớp alpha.",
-    "Nhận ra ngay nhà ba sàn sập, kể cả ở 160 px và ảnh đen trắng. Biến thể a sập cả ba sàn, b sập hai đợt và sàn dưới còn đứng: khác nhau rõ.",
-    "Một tấm bê tông ở a bay ngược lên: cao nhất z 15,63 m ở khung blend 43, trong khi mái ở 9,13 m. Clip a khung 11–13 thấy tấm vọt trên mái, khung 31–39 rơi một mình từ mép trên, (248,10) ở khung 33 đến (265,128) ở khung 39. Biến thể b chỉ cao nhất 9,97 m.",
-    "Bụi bốc trước khi có mảnh chạm. a: bụi sàn một từ khung blend 22, mảnh tới nơi khung 31; bụi mặt đất từ khung 34, mảnh chạm đất khung 40. b: bụi sàn một từ khung 26, mảnh tới nơi khung 38.",
-    "210 vụn treo dưới trần từ khung 1, hở khoảng 10 cm so với đáy sàn, ở cả a và b. Thấy thành chấm trắng ở clip khung 1–6.",
-    "Khung blend 120: mảnh đâm qua gầm xe DAOCU-093 (a 41, b 39 cặp mặt ở khung gầm, chỗ (-4,20; -4,49; 0,19) và (-5,17; -1,48; 0,18)) và đâm vào rào DAOCU-080 (a 61, b 35 cặp mặt).",
-    "Khối lớn (201) và vụn (210) nằm chung một object KX-012_manh_be_tong_a, tương tự ở b. Chỉ bụi là object riêng. lop-alpha.webm gộp hết. Cốt thép chỉ gắn ở khung nhà phía sau.",
-    "Lớp alpha phủ 14 đến 19% khung, không chạm mép ở các khung 8, 14, 24, 50.",
-    "Chưa kiểm: chạy lại script cùng seed, ghép vào cảnh phim thật."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "49"
+  "ghi_chu": "a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất"
 }
