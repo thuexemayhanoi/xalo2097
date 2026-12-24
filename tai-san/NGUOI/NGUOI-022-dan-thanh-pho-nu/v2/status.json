@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-022",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
     136544,
@@ -54,5 +54,46 @@
     12759,
     12760,
     12760
-  ]
+  ],
+  "loi_con_lai": [
+    "1. LỖI CHÍNH, MỚI: tai người 2 nhọn như tai yêu tinh, thấy ngay ở trung cảnh: di-ngoi khung 1-50 và 68-86, xoay-8-goc ô 8, nhẹ hơn ở ô 4 và 6. Người 3 cũng bị nhưng nhẹ (xoay-8-goc ô 3, 6, 8). Sửa ở cong-cu/v2/nguoi/do_them.py: hàm mep_buoc (dòng 28) cắt tóc ngang đỉnh tai, và dòng bỏ qua trong nen_da_dau (dòng 53 trở đi) để trần cả da đầu sau vành tai. Chỉ chừa đúng vành tai, cho tóc và màu da đầu phủ sát phía sau và trên tai.",
+    "2. LỖI CHÍNH, MỚI: há miệng thấy một mảng xám mép thẳng đứng bên trái ảnh, chiếm khoảng một phần ba miệng người 2. Thấy ở bieu-cam-15-ban-2 ô 7, 9, 10; nhẹ hơn ở bản 1 và 3; khau-hinh ô A, AW, E, OW, KG, H; clip biểu cảm khung 66 và 156. Sửa ở cong-cu/v2/nguoi/nen_ng.py dòng 220: chỉ cho răng phát sáng, bỏ phát sáng ở phần lợi, trả lợi về màu hồng sẫm.",
+    "3. Mái tóc người 1: còn một mảng thẻ tóc đen nhọn hình tam giác ở phía phải ảnh, sát thái dương; mép trên mái lượn sóng như cắt giấy, sợi mái ngắn và thưa như vẽ bút (can-mat, mọi ô biểu cảm, cả clip 10 giây). Nhìn nghiêng khi đi, mép tóc bên má vẫn thẳng đứng, khối tóc còn trơn.",
+    "4. Cười lớn của người 1 trong clip (khung 42-60): răng xám có vạch tối giữa các răng, nhìn như niềng răng. Quát không còn thấy răng dưới.",
+    "5. Khi ngồi, góc tạp dề phía trái ảnh vẫn là tam giác nhọn cứng chìa xuống cạnh đùi (di-ngoi khung 68 đến hết). Lỗi cũ, CÒN.",
+    "6. Đốm trắng nhấp nháy trên đỉnh tóc người 2 và 3: preview (đỉnh đầu người 2), di-ngoi khung 40, 48, 80, 86, 100. Lỗi cũ, CÒN.",
+    "7. Bàn tay lún vào quần khi đi, người 3 tới 45 mm. Lỗi cũ, CÒN; trong clip nhìn không rõ.",
+    "8. Bản nhẹ: tóc người 1 vẫn như đội mũ bảo hiểm, có lỗ đen trên mái; tóc người 3 như băng đô trắng. Ở 160 px thì ổn, chỉ dùng hậu cảnh.",
+    "9. Khăn người 3 còn dày, mép trắng như giấy bìa.",
+    "10. Hồ sơ: loi_con_lai chỉ ghi chưa mô phỏng vải; chưa ghi lỗi tóc, tai, miệng, bản nhẹ. Khẩu hình và clip biểu cảm chỉ có người 1."
+  ],
+  "anh_ban_nhap_cu": [
+    "goc-ben.png"
+  ],
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong; phóng miệng, tóc, tai. Tách đủ 240 khung clip biểu cảm và 123 khung clip đi, ngồi; xem 19 khung biểu cảm và khoảng 24 khung đi, ngồi. So với bản lô 52 (commit 82a23de).",
+    "kiem_ky_thuat.py: hệ mét, 392.298 tam giác, 29,52 MB, đáy z = 0, không thiếu ảnh, không vật liệu trống, không lưới hỏng, có nguồn và CC0. Bản nhẹ khoảng 12.760 tam giác mỗi người.",
+    "ĐÃ HẾT: tạp dề gãy góc ngang hông khi đứng và đi. Khóa ngoi_ru đo được 0 ở mọi khung đứng và đi đã đo, 0,41 ở khung 343, bằng 1 từ khung 349. Bản nhẹ người 2 cũng hết gãy.",
+    "ĐÃ HẾT: clip di-ngoi lặp hình đôi. Sai khác giữa các khung liền nhau khi đi đều 2,1 đến 4,0, đúng 24 hình/giây.",
+    "VẪN HẾT: chớp mắt lệch (lệch 0 ở khung 1-391, cả 3 người), chấm đỏ khi cười, vệt đỏ khóe miệng, chân lơ lửng (đế giày -4,1 đến 3,9 mm khi chạm sàn), dây tạp dề đứt. Trong ảnh và clip không thấy đùi xuyên tạp dề.",
+    "ĐỠ RÕ: tóc. Người 1 đã có lọn, mép mềm, không còn là khối đen đặc ở trung cảnh; thẻ tóc vuông trước tai người 2 và 3 đã bỏ. Khăn người 3 đã hạ, không còn ôm cằm. Răng trên đã thấy khi cười và quát.",
+    "LỖI MỚI 1, tai nhọn: so cùng góc với bản lô 52 thì bản cũ tai bình thường. Dựng 1 ảnh thử 480x270, 8 mẫu (qa/lo63/thu2.png): tóc bị cắt ngang ngay đỉnh tai, da trần phía sau vành tai nối liền với tai thành hình tam giác.",
+    "LỖI MỚI 2, mảng xám trong miệng: bản lô 52 không có. Bắn tia ở tư thế quát: mảng này thuộc teeth_base, phần lợi (đảo lưới 1.852 đỉnh), không phải răng. Vật liệu cả lưới có Emission Strength 0,055 nên lợi sáng xám trong khoang miệng đen.",
+    "Bàn tay lún vào quần áo khi đi: người 3 tới 45 mm (khung 265), người 1 và 2 tới 32 mm (khung 265 và 293). Các khung ngồi đã đo đều dưới 20 mm.",
+    "Phiếu 2.3: 160 px nhận ra 3 người khác nhau; đen trắng tách nền; màu hợp; chất liệu đạt một phần; đặt hai ảnh 160 px cạnh Trâu Sắt thấy hợp, chưa đặt cùng khung."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "63",
+  "cap_nhat": "2026-12-24"
 }

@@ -97,9 +97,9 @@ def suong_vong(D, mua, vong, tam=(0, 0, 0), day=(1, 1, 1)):
     """Các vòng sương đồng tâm quanh cảnh: nhìn hướng nào cũng có lớp gần, giữa, xa. vong = [(bán kính, cao, đậm)]."""
     c0 = MAU[mua][3]; h0 = MAU[mua][0]
     for i, (r, h, k) in enumerate(vong): t = (i + 1) / len(vong) * .55; mau = tuple(tuple(a * (1 - t) + b * t for a, b in zip(p, q)) for p, q in zip(c0, h0)); D.man_suong(f'suong_vong_{i + 1}', tam, r, h, mau, tuple(k * d for d in day), luoi=Luoi().grid(48, 1, lambda u, v, r=r, h=h: Vector((tam[0] + r * math.cos(math.tau * u), tam[1] + r * math.sin(math.tau * u), tam[2] + h * v)), closeu=True))
-def vl_pho(D, sang=(.0, .75, 1.3), ti=(.2, .30, .38)):
+def vl_pho(D, sang=(.0, .75, 1.3), ti=(.2, .30, .38), kinh=1.0):
     """Bộ vật liệu nhà nhìn xa cho Nha/thap."""
-    return (vl_nha(D, sang, ti), D.vl('028', .7, .4, .4, 4.0, 9), D.paint((.10, .11, .12), ban=.6, xuoc=.3, gi=.5, ten='thep_mai'), D.sang('den_bao', (1, .10, .02), (.8, 2.2, 4)), D.sang('den_hieu', (.12, .62, 1), (.4, 1.6, 2.6)))
+    return (vl_nha(D, sang, ti, kinh=kinh), D.vl('028', .7, .4, .4, 4.0, 9), D.paint((.10, .11, .12), ban=.6, xuoc=.3, gi=.5, ten='thep_mai'), D.sang('den_bao', (1, .10, .02), (.8, 2.2, 4)), D.sang('den_hieu', (.12, .62, 1), (.4, 1.6, 2.6)))
 def chan_troi(D, MM, r0, r1, n, cao, goc=(0, 360), seed=1, ten='chan_troi', rong=(14, 34), tam=(0, 0), z=0.0, chua=None):
     """Cụm nhà cao tầng trên một cung quanh cảnh; chua(x, y) = True thì bỏ chỗ đó."""
     r_ = random.Random(seed); G = [Nha() for _ in range(4)]
@@ -167,11 +167,11 @@ class Nut:
 def vl_ban_do(D, ten, gia, truc='X', nhieu_=.0, seed=0., o=1.0):
     """Màn hình giao thông: lưới đường xanh, dòng xe đỏ cam mất kiểm soát, vệt nhiễu trắng quét ngang."""
     n = Nut(D, ten); u = {'X': n.x, 'Y': n.y}[truc]; u, v = n.m_('MULTIPLY', u, 1 / o), n.m_('MULTIPLY', n.z, 1 / o); b = n.fl(n.mul(v, 26)); g = n.gt(n.ran(b, seed, 2.), 1 - .10 - .7 * nhieu_); u = n.add(u, n.mul(n.mul(n.sub(n.ran(b, seed, 5.), .5), .35), g)); w = n.sub(n.nhieu(n.ghep(u, v, seed), 1.1, 2), .5); uu, vv = n.add(u, n.mul(w, .5)), n.add(v, n.mul(w, .35))
-    dg = lambda x, y, p, d: n.lt(n.ab(n.sub(n.fr(n.add(n.m_('MULTIPLY', x, 1 / p), .5)), .5)), d / p); A = n.mx(dg(uu, vv, .62, .012), dg(vv, uu, .47, .012)); B = n.mx(dg(n.add(uu, n.mul(vv, .8)), vv, 1.55, .020), dg(n.sub(uu, n.mul(vv, .6)), vv, 1.9, .020)); xe = n.gt(n.ran(n.fl(n.mul(uu, 34)), n.fl(n.mul(vv, 34)), seed), .52); nong = n.buoc(n.nhieu(n.ghep(u, v, seed + 7), .75, 2), .44, .58); L_ = n.mx(n.mul(A, .30), n.mul(B, n.add(.35, n.mul(xe, .65)))); mau = n.tron(n.mul(nong, xe), (.10, .55, .85), (1, .16, .03)); nen_ = n.add(.012, n.mul(n.nhieu(n.ghep(u, v, 3), 2.2, 3), .03)); s_ = n.add(L_, nen_)
+    dg = lambda x, y, p, d: n.lt(n.ab(n.sub(n.fr(n.add(n.m_('MULTIPLY', x, 1 / p), .5)), .5)), d / p); A = n.mx(dg(uu, vv, .31, .004), dg(vv, uu, .235, .004)); B = n.mx(dg(n.add(uu, n.mul(vv, .8)), vv, .93, .009), dg(n.sub(uu, n.mul(vv, .6)), vv, 1.27, .009)); xe = n.gt(n.ran(n.fl(n.mul(uu, 34)), n.fl(n.mul(vv, 34)), seed), .52); nong = n.buoc(n.nhieu(n.ghep(u, v, seed + 7), .75, 2), .44, .58); L_ = n.mx(n.mul(A, .30), n.mul(B, n.add(.35, n.mul(xe, .65)))); mau = n.tron(n.mul(nong, xe), (.10, .55, .85), (1, .16, .03)); nen_ = n.add(.012, n.mul(n.nhieu(n.ghep(u, v, 3), 2.2, 3), .03)); s_ = n.add(L_, nen_)
     ran = n.ran(n.fl(n.mul(u, 70)), n.fl(n.mul(v, 70)), seed + 1); s_ = n.add(n.mul(s_, n.sub(1., n.mul(g, nhieu_))), n.mul(n.mul(ran, g), .15 + 1.1 * nhieu_)); mau = n.tron(n.mul(g, .85), mau, (.80, .90, 1)); return n.xong(D, (.008, .010, .012), .16, s_, mau, gia)
 def vl_led(D, ten, gia, truc='Y', seed=0.):
     """Mặt tủ máy: hàng ổ ngang, chấm đèn trạng thái ngẫu nhiên xanh, xanh lá, vài chấm đỏ."""
-    n = Nut(D, ten); u = {'X': n.x, 'Y': n.y}[truc]; cu, cv = n.mul(u, 24), n.mul(n.z, 22); iu, iv = n.fl(cu), n.fl(cv); fu, fv = n.sub(n.fr(cu), .5), n.sub(n.fr(cv), .5); r = n.ran(iu, iv, seed); ch = n.lt(n.add(n.mul(fu, fu), n.mul(fv, fv)), .035); bat = n.mul(ch, n.gt(r, .62)); mau = n.dai(n.ran(iu, iv, seed + 3), [(0, (.10, .60, 1)), (.55, (.30, .85, 1)), (.60, (.15, 1, .35)), (.90, (.2, 1, .4)), (.93, (1, .10, .03)), (1, (1, .10, .03))]); khe = n.lt(n.ab(fv), .40); luoi = n.gt(n.fr(n.mul(u, 80)), .35); b = n.mul(khe, n.add(.5, n.mul(luoi, .5))); return n.xong(D, n.tron(b, (.006, .007, .008), (.045, .050, .054)), .38, bat, mau, gia, b, .006)
+    n = Nut(D, ten); u = {'X': n.x, 'Y': n.y}[truc]; cu, cv = n.mul(u, 24), n.mul(n.z, 22); iu, iv = n.fl(cu), n.fl(cv); fu, fv = n.sub(n.fr(cu), .5), n.sub(n.fr(cv), .5); r = n.ran(iu, iv, seed); ch = n.lt(n.add(n.mul(fu, fu), n.mul(fv, fv)), .035); bat = n.mul(ch, n.gt(r, .86)); mau = n.dai(n.ran(iu, iv, seed + 3), [(0, (.10, .60, 1)), (.72, (.30, .85, 1)), (.76, (.15, 1, .45)), (.90, (.2, 1, .5)), (.93, (1, .10, .03)), (1, (1, .10, .03))]); khe = n.lt(n.ab(fv), .40); luoi = n.gt(n.fr(n.mul(u, 80)), .35); b = n.mul(khe, n.add(.5, n.mul(luoi, .5))); return n.xong(D, n.tron(b, (.006, .007, .008), (.045, .050, .054)), .38, bat, mau, gia, b, .006)
 def ghe_xoay(c, a, r, lun=0.):
     """Ghế văn phòng xoay: đệm, lưng, trụ, đế năm chân. k: 0 vải, 1 nhựa, 2 thép."""
     P = {k: Luoi() for k in ('ghe', 'lung', 'cot', 'de')}; M = T(c) @ RZ(a); d = P['ghe']; d.grid(10, 10, lambda u, v: Vector(((u - .5) * .50, (v - .5) * .48, .475 - lun + .035 * (math.sin(math.pi * u) * math.sin(math.pi * v)) ** .3 - .02 * math.exp(-((u - .5) ** 2 + (v - .5) ** 2) / .05))), 0); d.box((0, 0, .45 - lun), (.49, .47, .05), .02, 2, None, 0); d.box((0, 0, .415 - lun), (.34, .34, .03), .01, 1, None, 1); q = P['lung']; q.grid(8, 10, lambda u, v: Vector(((u - .5) * (.46 - .06 * v), .255 + .05 * v + .03 * math.sin(math.pi * v) - .05 * (2 * u - 1) ** 2, .60 - lun + .56 * v)), 0); q.grid(8, 10, lambda u, v: Vector(((.5 - u) * (.46 - .06 * v), .285 + .05 * v + .03 * math.sin(math.pi * v) - .05 * (2 * u - 1) ** 2, .60 - lun + .56 * v)), 1); q.tube([(0, .12, .43 - lun), (0, .27, .45 - lun), (0, .315, .75 - lun)], .022, 8, 2)
@@ -179,3 +179,23 @@ def ghe_xoay(c, a, r, lun=0.):
     P['cot'].cyl((0, 0, .26), .026, .30, 'Z', 12, .003, 2); P['cot'].cyl((0, 0, .16), .038, .14, 'Z', 12, .004, 1)
     for i in range(5): t = math.tau * i / 5 + r.random(); u = Vector((math.cos(t), math.sin(t), 0)); P['de'].tube([Vector((0, 0, .10)), u * .29 + Z * .075], .017, 6, 1); P['de'].cyl(u * .30 + Z * .030, .029, .045, tuple(Vector((-u.y, u.x, 0))), 10, .006, 1)
     return {k: cong(Luoi(), q, M) for k, q in P.items()}
+def vl_duong(D, ten='nhua_duong', truc='Y', lan=3.655, lech=0.0, mau=(.050, .052, .055), nut_=.5, va=.5, uot=0.0):
+    """Mặt đường nhìn từ gần tới xa: hạt đá mịn, vệt bánh xe theo làn, miếng vá, vết nứt mảnh, dầu nhỏ giữa làn."""
+    n = Nut(D, ten); a, b = (n.x, n.y) if truc == 'Y' else (n.y, n.x); f = n.sub(n.fr(n.mul(n.sub(a, lech), 1 / lan)), .5); hat = n.nhieu(None, 55, 2, .7); lon = n.nhieu(None, .16, 5, .6); vua = n.nhieu(None, 1.3, 5, .65); keo = n.nhieu(n.ghep(n.mul(a, 1.3), n.mul(b, .035), 0), 1.0, 5, .62)
+    banh = n.buoc(n.ab(n.sub(n.ab(f), .215)), .04, .14, 1, 0); dau = n.mul(n.buoc(n.ab(f), .02, .09, 1, 0), n.buoc(keo, .42, .62)); w = n.mul(n.sub(n.nhieu(None, .35, 5, .6), .5), 5.0); v = n.N.new('ShaderNodeTexVoronoi'); v.feature = 'DISTANCE_TO_EDGE'; v.inputs['Scale'].default_value = .13; n.K.new(n.ghep(n.add(n.x, w), n.sub(n.y, w), 0), v.inputs['Vector']); ne = n.mul(n.buoc(v.outputs['Distance'], .0012, .0045, 1, 0), n.mul(n.buoc(lon, .42, .56), nut_ * 1.5))
+    ia, ib = n.fl(n.mul(n.sub(a, lech), 1 / lan)), n.fl(n.mul(b, .11)); mv = n.mul(n.lt(n.ran(ia, ib, 4.), .05 * va * 2), n.mul(n.lt(n.ab(f), n.add(.22, n.mul(n.ran(ia, ib, 6.), .2))), n.lt(n.ab(n.sub(n.fr(n.mul(b, .11)), .5)), n.add(.15, n.mul(n.ran(ia, ib, 7.), .3)))))
+    s_ = n.add(n.add(.62, n.mul(hat, .42)), n.add(n.mul(n.sub(lon, .5), .55), n.mul(n.sub(vua, .5), .30))); s_ = n.mul(s_, n.add(1., n.mul(banh, .22))); s_ = n.mul(s_, n.sub(1., n.mul(dau, .38))); s_ = n.mul(s_, n.sub(1., n.mul(mv, .34))); s_ = n.mul(s_, n.sub(1., n.mul(ne, .75))); q = n.N.new('ShaderNodeVectorMath'); q.operation = 'SCALE'; q.inputs[0].default_value = mau; n.K.new(s_, q.inputs['Scale'])
+    rg = n.sub(n.add(.80, n.mul(n.sub(hat, .5), .16)), n.add(n.mul(banh, .10), n.add(n.mul(dau, .22), uot * .45))); return n.xong(D, q.outputs[0], rg, noi=n.sub(n.mul(hat, .30), ne), cao=.010)
+def khu_pho(D, MM, ten, x0, x1, y0, y1, buoc_=52., duong_=13., cao=(7, 22), seed=1, chua=None, z=0.0, cao_diem=.12, le=None):
+    """Lưới ô phố thấp tầng có vỉa hè; chua(x, y) = True thì bỏ ô. Trả về các lưới nhà."""
+    r = random.Random(seed); G = [Nha() for _ in range(4)]; VH = Luoi()
+    for i in range(int((x1 - x0) / buoc_)):
+        for j in range(int((y1 - y0) / buoc_)):
+            x, y = x0 + (i + .5) * buoc_, y0 + (j + .5) * buoc_; w = buoc_ - duong_
+            if chua and chua(x, y): continue
+            VH.box((x, y, z + .08), (w, w, .16), .0, 1); k = r.choice((1, 2, 2, 2, 3)); c = w / k
+            for a in range(k):
+                for b in range(k):
+                    if r.random() < .10: continue
+                    h = r.uniform(*cao) * (2.6 if r.random() < cao_diem else 1); g = r.randrange(4); thap(G[g], x - w / 2 + c * (a + .5), y - w / 2 + c * (b + .5), c - r.uniform(1.6, 3.4), c - r.uniform(1.6, 3.4), h, r, g, 0, z0=z + .16)
+    D.them(f'via_he_{ten}', VH, le or D.vl('028', .7, .4, .3, 2.0, 3)); return [g.dat(D, f'{ten}_{q + 1}', MM) for q, g in enumerate(G) if g.v]

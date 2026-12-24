@@ -1,9 +1,9 @@
 {
   "ma": "MAY-063",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 105222,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 108204,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     7.388,
@@ -17,7 +17,7 @@
   ],
   "object_v1_giu_ten": 193,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 16,
+  "object_them": 18,
   "khop": [
     "MAY-063_khop_ra_da",
     "MAY-063_khop_den_pha_trai",
@@ -62,48 +62,47 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 63,
   "giay_render": {
-    "preview.png": 39.32,
-    "goc-02.png": 32.66,
-    "goc-03.png": 25.73,
-    "goc-04.png": 30.19,
-    "can-canh.png": 80.89,
-    "turn.mp4": 310.0
+    "preview.png": 49.21,
+    "goc-02.png": 26.11,
+    "goc-03.png": 21.95,
+    "goc-04.png": 43.73,
+    "can-canh.png": 65.66,
+    "turn.mp4": 336.0
   },
-  "ram_dinh_mib": 1048.1,
+  "ram_dinh_mib": 1055.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-063",
   "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái.",
   "loi_con_lai": [
-    "LỖI CHÍNH: vách cabin kem phủ đốm gỉ đều khắp, nhìn như đá mài hoặc đá granit, không ra thép sơn. Thấy ngay ở goc-03.png (432-575, 110-210), rất rõ ở ảnh thử trung cảnh /tmp/claude-0/s/579598986807/scratchpad/qa/lo56/thu063.png. Vật liệu MAY-063_dai_lai_kem. Sửa: giảm mạnh độ phủ đốm trên mặt phẳng, chỉ để gỉ ở mép, góc, quanh cửa sổ, chân lan can, cộng vệt chảy như đã làm cho container.",
-    "Chân kê và 9 container thấp chưa chạm boong: mặt boong z 5,16, chân kê bắt đầu ở z 5,26 đến 5,29. Do nhom_063.py dòng 100 lấy z_b là đáy container thấp nhất, không phải mặt boong. Sửa: đặt z_b = 5,16 và kê thêm 9 container .000-.002, .012-.014, .024-.026.",
-    "Hai đèn pha nóc lơ lửng: đế hở mái 0,04 m, hai càng đỡ (x ±0,29 so với tâm) không nối với đế (bán kính 0,11). Thấy ở goc-03.png (412, 85-95). Thêm thanh ngang nối càng với đế và hạ đế xuống z 11,42.",
-    "Vách sau cabin là mảng phẳng lớn trống trơn, không cửa, không mối hàn, càng lộ đốm.",
-    "Đốm gỉ và đốm trắng rải đều vẫn còn trên vách container xám, xanh ở sườn, thân đỏ và ống khói (can-canh.png 0-140, 210-450). Nhẹ hơn cabin.",
-    "Vệt gỉ ở mặt ngoài container .002, .012, .014, .024 nổi khỏi vách tới 0,13 m, lộ khi quay xiên gần.",
-    "Mép dưới tấm sườn cuối ở đuôi vẫn cong vênh gợn sóng (goc-03.png 430-482, 364-372).",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+    "MỚI GHI (có từ bản trước, lần trước bỏ sót): khe đen dọc ở hai bên hông cabin, rộng 0,11 m, cao 0,71 m. Do hai mặt vách của ca_bin_tau nằm trùng nhau tại x = ±2,0; y 10,44 đến 10,55; z 9,49 đến 10,20. Thấy ở goc-04.png (647, 163-178), goc-03.png (435, 136-152). Sửa: cắt khối trước còn tới y 10,44.",
+    "CÒN: đốm gỉ cam và đốm trắng nhỏ rải đều trên container xanh, xám, trên ống khói và hai nắp đuôi. Thấy ở goc-03.png (452-522, 32-105) và (502-527, 295-335), can-canh.png (0-140, 210-450). Nhẹ, không còn là lỗi chính.",
+    "MỚI: vệt gỉ trên cabin có mép trên phẳng ngang, đầu dưới nhọn như giấy xé, một số bắt đầu giữa vách. Thấy ở goc-03.png (495-505, 182-195). Sửa: làm mờ mép trên hoặc cho vệt xuất phát từ bu lông, mép cửa sổ.",
+    "CÒN: mép dưới tấm sườn xanh cuối ở đuôi vẫn gợn sóng (goc-03.png 442-480, 352-370).",
+    "CÒN: vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
   ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 12,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Xem 5 ảnh cỡ gốc và 27 khung clip (48 khung riêng, 6 giây). Dựng 1 ảnh thử 480×270 ở trung cảnh, nhìn cabin và boong.",
-    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu container, tách khỏi nền.",
-    "Mở .blend: 105.222 tam giác, 7,58 × 33,92 × 14,40 m, đáy z 0. Kiểm kỹ thuật PASS, đủ object V1. Máy kiểm in 99.144 vì bỏ sót sàn boong 6.078, hồ sơ ghi đúng.",
-    "Lỗi cũ 1 HẾT PHẦN LỚN: 21 container cao nay có dầm và chân kê, đáy container chạm dầm (hở 0,002 m). Nhìn ngang hết cảnh lơ lửng.",
-    "Đo tiếp từ chân kê xuống boong: 126 mảnh dưới cùng đều hở 0,10 đến 0,125 m. 9 container thấp hở boong 0,095 m.",
-    "Lỗi cũ về cabin sau ĐÃ HẾT: có dầm kê giữa cabin và nóc container.",
-    "Lỗi vân gỉ đứng yên ĐÃ HẾT: vân lấy theo tọa độ của chính vật.",
-    "Đo 16 khung: ra đa, móc, cần, bánh lái, đèn pha, tang tời không xuyên vật khác, chỉ chạm giá đỡ của mình. Khớp có giới hạn.",
-    "Chưa kiểm: tàu trên mặt nước, xuất GLB, cận cảnh dưới 3 m."
+    "Xem 5 ảnh ở cỡ gốc, ảnh V1 và 24 khung cách đều của turn.mp4 (144 khung, 6 giây). Phóng to cabin, đuôi, đèn pha.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, đúng góc máy của lô 56 để so trước và sau: /tmp/claude-0/s/579598986807/scratchpad/qa/lo64/thu063.png.",
+    "LỖI CHÍNH CŨ ĐÃ HẾT: vách cabin không còn đốm đá mài. Nay là sơn kem loang nhẹ, có đường hàn ghép tấm và vệt gỉ chảy.",
+    "LỖI CŨ ĐÃ HẾT: chân kê đã chạm boong, hở 0,003 m (trước 0,10 đến 0,125 m). Đáy đủ 30 container chạm dầm, hở 0,002 m.",
+    "LỖI CŨ ĐÃ HẾT: đế hai đèn pha cắm vào nóc cabin, có thanh ngang nối hai càng với đế.",
+    "LỖI CŨ ĐÃ HẾT PHẦN LỚN: vệt gỉ trên container nổi khỏi vách tối đa 0,07 m (trước 0,13 m). Vệt trên cabin nổi tối đa 0,016 m.",
+    "LỖI CŨ ĐÃ HẾT: vách sau cabin không còn trống trơn, đã có đường hàn và vệt chảy.",
+    "Mở .blend: hệ mét, 7,58 × 33,92 × 14,40 m, đáy z 0, đủ object V1. 108.204 tam giác (máy kiểm in 102.126 vì bỏ sót sàn boong 6.078).",
+    "Đo 12 khung: ra đa, móc, cần, bánh lái, đèn pha, tang tời chỉ chạm giá đỡ của mình. Riêng chân vịt chạm vỏ tàu 1 cặp mặt lưới ở khung 1 và 45, rất nhỏ.",
+    "Thu 160 px và chuyển đen trắng: vẫn nhận ra tàu container, tách khỏi nền.",
+    "Chưa kiểm: tàu trên mặt nước, xuất GLB, cận cảnh dưới 3 m, chạy lại script với cùng seed."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "56",
+  "lan_kiem": 3,
+  "lo_v2": "64",
   "cap_nhat": "2026-12-24"
 }

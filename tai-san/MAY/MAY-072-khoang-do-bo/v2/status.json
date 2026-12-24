@@ -1,0 +1,93 @@
+{
+  "ma": "MAY-072",
+  "cap": "V2",
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
+  "tam_giac": 79715,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.604,
+    4.652,
+    3.11
+  ],
+  "kich_thuoc_v2_m": [
+    5.941,
+    5.439,
+    3.201
+  ],
+  "object_v1_giu_ten": 17,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 10,
+  "khop": [
+    "MAY-072_khop_cua_tron",
+    "MAY-072_khop_ang_ten"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-072.blend"
+  ],
+  "vat_lieu": [
+    "MAY-072_VL-010",
+    "MAY-072_VL-017",
+    "MAY-072_VL-021",
+    "MAY-072_gam_xe",
+    "MAY-072_khung_titan",
+    "MAY-072_vach_canh_bao"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 72,
+  "giay_render": {
+    "preview.png": 23.47,
+    "goc-02.png": 18.08,
+    "goc-03.png": 8.92,
+    "goc-04.png": 14.29,
+    "can-canh.png": 25.67,
+    "turn.mp4": 146.1
+  },
+  "ram_dinh_mib": 960.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-072",
+  "ghi_chu": "Cửa tròn mở 112 độ thấy ghế và bảng điều khiển sáng đèn, ăng ten cứu hộ dựng rồi gập. Dù rách trùm sau lưng, nằm cả trên đất. Khớp: cửa, ăng ten.",
+  "loi_con_lai": [
+    "LỖI CHÍNH: cửa tròn đọc ra gỗ, không ra thép cháy. Nền nâu có thớ dọc, cộng 6 nan tỏa và vành đai, nhìn như nắp thùng gỗ. Thấy ngay ở preview.png (610-765, 180-385), can-canh.png (412-607, 200-420) và cuối clip. Vật liệu MAY-072_cua_chay_xem. Sửa: đổi nền sang xám thép hoặc kem như vỏ, bỏ thớ dọc, cho muội đen loang từ mép dưới và quanh vành, thêm xước lộ kim loại. Dải nâu trên thân vỏ cũng nên ngả xám đen hơn.",
+    "LỖI CHÍNH: các ô gạch bong là mảng đen phẳng, không dày, không viền gãy, nhìn như miếng dán hoặc lá cờ đen. Thấy ở preview.png (405-497, 232-288), can-canh.png (215-306, 253-316). Có 3 ô, ở z 1,42 đến 1,86, góc khoảng ±154 và -51 độ. Sửa: khoét lõm 2 đến 3 cm, thêm mép gạch vỡ, lớp lót có vân và khung bên trong.",
+    "Dây dù đâm lên xuống qua vải, lộ nhiều đoạn cụt như que cắm. Đo được mỗi dây cắt vải 62 đến 202 cặp mặt lưới. Thấy ở goc-03.png quanh (247, 212), (358, 212), (403, 183), (468, 210). Vật MAY-072_day_vai_buong đến .004. Sửa: ép dây nằm trên mặt vải, cách 1 cm.",
+    "Hai thanh đèn cạnh cửa không gắn vào đâu: thanh đỡ trên hở vỏ 0,071 m, thanh đỡ dưới hở 0,024 m, cả hai bên. Do đầu thanh dừng ở y -1,50. Thấy ở goc-04.png (120-152, 180). Sửa: kéo đầu thanh vào sát vỏ và thêm chân đế.",
+    "Đường ghép tấm chạy xuyên qua chữ KHOANG 02 và LỐI RA như gạch ngang (preview.png 437-560, 150-175). Các đường này còn cụt giữa chừng trước cửa. Sửa: dời chữ vào giữa ô gạch, kéo đường ghép tới vành cửa.",
+    "Dù cứng như giấy: có một nếp gấp thẳng ngang hết tấm ở cao độ khoảng 1,0 m (goc-03.png 237-487, 243). Mép vải ở phần nằm đất hở mặt đất từ 0,055 đến 0,29 m, một nửa hở trên 0,155 m, chỉ khoảng 1% số điểm gần chạm. Có bóng đen bên dưới. Hồ sơ ghi nằm cả trên đất là chưa đúng. Sửa: hạ mép, thêm nếp nhỏ.",
+    "Trong khoang: tủ bên trái và dây đai ghế dùng vật liệu gỉ (gam_xe) nên trông như sắt mục, không hợp khoang vừa bay. Mặt trong cửa là đĩa xám gần trơn.",
+    "Chưa có ảnh tĩnh nào chụp lúc cửa mở. Nên thêm một ảnh lệch trái để thấy ghế và bảng đèn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vết cháy, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem 5 ảnh ở cỡ gốc, ảnh V1 và 24 khung cách đều của turn.mp4, thêm 6 khung lúc cửa mở. Phóng to cửa, chữ, dù, đèn.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, khung 27 lúc cửa mở, nhìn từ trước: /tmp/claude-0/s/579598986807/scratchpad/qa/lo64/thu072.png.",
+    "Đủ yêu cầu Excel: vỏ cháy xém, cửa tròn, dù rách. Khác hẳn V1, dáng khoang rõ hơn nhiều.",
+    "Mở .blend: hệ mét, 5,94 × 5,44 × 3,20 m tính cả dù, đáy z 0,005. 79.715 tam giác. Đủ object V1, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Vân cháy bám theo vật (thuộc tính vt_goc), không trôi khi dời khoang hoặc mở cửa.",
+    "Khớp có giới hạn: cửa mở 112 độ, ăng ten dựng 90 độ. Đo 24 khung: cửa không xuyên thanh đèn, chỉ lún vào vành ở lúc đóng và đầu lúc mở, mắt thường không thấy.",
+    "Bắn tia ở khung 27: ghế thấy từ chính diện. Bảng sáng đèn chỉ thấy khi máy quay lệch trái (x từ -2 đến 0), không thấy từ bên phải.",
+    "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); màu mùa 5 (2/3); chất liệu (2/3); cùng phim với Trâu Sắt (3/3).",
+    "Không thấy logo, địa danh thật hay dáng chép từ tàu có sẵn. Đánh giá bằng mắt, chưa tra ảnh đối chiếu.",
+    "Chưa kiểm: khoang trên cát bãi biển, lúc đang rơi, cận cảnh trong khoang, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "64",
+  "cap_nhat": "2026-12-24"
+}

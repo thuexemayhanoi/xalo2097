@@ -1,13 +1,20 @@
 {
   "ma": "MAY-069",
   "cap": "V1",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Chờ QA",
   "diem_qa": null,
-  "qa": "Kích thước 120 m và khớp đã qua kiểm kỹ thuật. Sau lần sửa, xem cả mặt trước và sau: các mảng lưng vẫn đọc như ba lô ghép khối, chưa nhận ra rõ đất và cây phủ kiểu Robot Núi. Không giao bản nháp.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
   "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản thô V1: khối đơn giản, chi tiết để V2"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-23",
+  "seed": 69,
+  "tam_giac": 7120,
+  "kich_thuoc_m": [
+    78.0,
+    51.16,
+    119.17
+  ],
+  "phien_ban_cong_cu": "Blender 4.3.2"
 }

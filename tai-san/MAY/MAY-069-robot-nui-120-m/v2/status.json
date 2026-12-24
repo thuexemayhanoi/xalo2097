@@ -1,0 +1,67 @@
+{
+  "ma": "MAY-069",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 131808,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    78.0,
+    51.163,
+    119.171
+  ],
+  "kich_thuoc_v2_m": [
+    77.908,
+    50.872,
+    115.87
+  ],
+  "object_v1_giu_ten": 25,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 2,
+  "khop": [
+    "MAY-069_khop_than",
+    "MAY-069_khop_co",
+    "MAY-069_khop_mi_mat",
+    "MAY-069_khop_vai_-1",
+    "MAY-069_khop_khuyu_-1",
+    "MAY-069_khop_co_tay_-1",
+    "MAY-069_khop_hong_-1",
+    "MAY-069_khop_goi_-1",
+    "MAY-069_khop_vai_1",
+    "MAY-069_khop_khuyu_1",
+    "MAY-069_khop_co_tay_1",
+    "MAY-069_khop_hong_1",
+    "MAY-069_khop_goi_1"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-069.blend"
+  ],
+  "vat_lieu": [
+    "MAY-069_dong_khop",
+    "MAY-069_thep_co"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 69,
+  "giay_render": {
+    "preview.png": 14.92,
+    "goc-02.png": 17.69,
+    "goc-03.png": 14.22,
+    "goc-04.png": 8.64,
+    "can-canh.png": 24.83,
+    "turn.mp4": 291.6
+  },
+  "ram_dinh_mib": 965.7,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-069",
+  "ghi_chu": "Đứng dậy thì lộ khớp thép, ngồi xuống thì tay chân gập sát, vạt đá sau hông chạm đất và lưng thành một ngọn núi. Bàn chân đứng yên suốt chuyển động. Cây cao 3,4 đến 7,6 m để thấy cỡ 120 m. Khớp: thân, cổ, mí mắt, 2 vai, 2 khuỷu, 2 cổ tay, 2 háng, 2 gối.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

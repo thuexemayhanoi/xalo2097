@@ -1,8 +1,8 @@
 {
   "ma": "MAY-073",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 89,
   "tam_giac": 73770,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -65,5 +65,38 @@
   },
   "ram_dinh_mib": 981.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-073",
-  "ghi_chu": "Bốn bánh lưới đan quay và bẻ lái cả trước lẫn sau, xi nhan nháy chậm đều, chảo ăng ten, máy quay và cần lái chữ T cử động."
+  "ghi_chu": "Bốn bánh lưới đan quay và bẻ lái cả trước lẫn sau, xi nhan nháy chậm đều, chảo ăng ten, máy quay và cần lái chữ T cử động.",
+  "loi_con_lai": [
+    "CÒN: cào và xẻng sau xe hở 3,6 cm với giá đỡ, cuộn ống hở khoảng 1,9 cm. Vị trí x -0,66 đến -0,45; y 1,12; z từ 0,76. Ở trung cảnh vẫn trông như dựng tựa vào giá. Thêm hai kẹp là đủ.",
+    "CÒN: dây trên thanh khung bên x dương, hai đầu cụt chĩa khỏi khung khoảng y -0,3. Thấy như sợi ngắn ở preview.png (605-620, 107) và goc-04.png (345-360, 113).",
+    "CÒN: bốn xi nhan và đèn bảng điều khiển dùng chung một vật liệu (MAY-073_xi_nhan.001) nên nháy cùng lúc. Muốn báo rẽ một bên phải tách vật liệu trái, phải.",
+    "CÒN: vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi).",
+    "Mới, rất nhỏ: lái hết cỡ, viền bánh trước quệt dây động cơ ở khoảng (±0,67; -0,93; 0,62), khuất dưới chắn bùn.",
+    "Không thấy lỗi mới nào người xem nhận ra."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "KIỂM LẠI sau lô 58 (83 điểm). Mở ảnh ghép, xem preview và can-canh cỡ gốc, phóng to nửa trên của goc-02, goc-03, goc-04. Tách 180 khung turn.mp4, xem 12 khung cách đều. Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn từ đuôi xe: /tmp/claude-0/s/579598986807/scratchpad/qa/lo62/thu073.png.",
+    "HẾT: cờ cam lơ lửng. Cờ nay treo dưới thanh khung bên x âm bằng hai móc và hai vòng, z 1,25 đến 1,45. Đo khối rời: cờ dính liền khung.",
+    "HẾT: chảo ăng ten bay. Cột kéo lên z 1,585, cắm vào quả cầu sau chảo; lưới hai vật chạm nhau ở cả 9 khung đã đo.",
+    "HẾT phần lớn: bánh ăn vào khung gầm. Ống khung thu về ±0,62, mặt trong bánh ±0,71. Góc lái còn ±13 độ trước, ±7,8 độ sau, có giới hạn. Đo giao lưới 9 khung: bánh không còn cắt ống khung hay tấm đáy, chỉ quệt nhẹ dây động cơ ở khung 16 và 46.",
+    "HẾT: chữ MT 07 nằm giữa biển, sẫm hơn, đọc được ở goc-04 và trong clip.",
+    "HẾT: khóa dây an toàn đã nằm trên mặt ghế.",
+    "Mở .blend: 73.770 tam giác, 2,12 × 2,69 × 1,91 m, hệ mét, đáy z -0,002. Đủ object V1, không lệch, không thiếu vật liệu, không nút lỗi, không ảnh ngoài.",
+    "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); xám, cam, đèn vàng (2/3); chất liệu và bẩn có lý do (3/3); cùng phim với Trâu Sắt (3/3).",
+    "Có nguồn và giấy phép. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử xe trên đất Mặt Trăng, chưa thử người ngồi ghế, chưa xuất GLB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "62",
+  "cap_nhat": "2026-12-24"
 }
