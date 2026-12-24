@@ -1,0 +1,76 @@
+{
+  "ma": "CANH-002",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 83461,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1296509,
+  "kich_thuoc_v2_m": [
+    900.0,
+    900.0,
+    291.45
+  ],
+  "object_v1_giu_ten": 618,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 39,
+  "dao_cu_kho": {
+    "DAOCU-056": 27,
+    "DAOCU-053": 7,
+    "DAOCU-055": 2,
+    "DAOCU-099": 6,
+    "DAOCU-052": 2,
+    "DAOCU-066": 1,
+    "DAOCU-063": 1,
+    "DAOCU-047": 1,
+    "MAY-048": 1,
+    "DAOCU-098": 5,
+    "DAOCU-027": 1,
+    "DAOCU-020": 1,
+    "DAOCU-086": 1,
+    "DAOCU-012": 1,
+    "DAOCU-017": 1,
+    "DAOCU-089": 1,
+    "DAOCU-088": 2,
+    "DAOCU-082": 2,
+    "DAOCU-080": 2,
+    "MAY-021": 1,
+    "DAOCU-093": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.25,
+    1.35,
+    1.25
+  ],
+  "duong_may": "CANH-002_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-002.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 2,
+  "giay_render": {
+    "preview.png": 139.7,
+    "goc-02.png": 94.9,
+    "goc-03.png": 73.1,
+    "sang-1-ngay.png": 38.5,
+    "sang-2-hoang-hon.png": 41.4,
+    "sang-3-dem.png": 41.6
+  },
+  "ram_dinh_mib": 1756.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-002",
+  "ghi_chu": "Hai container mở cửa, đèn trong thùng và đồ dự trữ là đạo cụ V2 của kho. Lưới rào dùng vật liệu khoét lỗ; các sợi lưới rời của V1 giữ nguyên trong file nhưng không render",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
