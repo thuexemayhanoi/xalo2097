@@ -558,3 +558,13 @@
 - V2 lô 151 (2026-12-24): Đạt SFX-013, SFX-038, SFX-067, SFX-086, SFX-112, SFX-130; Lỗi không; Chờ QA không. Đạt ≥70: 627 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 71 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 152 (2026-12-24): Đạt CANH-015, CANH-016, CANH-017, CANH-018, CANH-020, CANH-021, CANH-022, CANH-023; Lỗi không; Chờ QA không. Đạt ≥70: 635 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 63 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 153 (2026-12-24): Đạt CANH-024, CANH-025, CANH-026, CANH-027, CANH-029, CANH-034, CANH-036, CANH-044; Lỗi không; Chờ QA không. Đạt ≥70: 643 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 55 · Tổng: 698. Kế tiếp: ?.
+
+### Lưu ý khi quay phim (24/12/2026)
+
+- **Bối cảnh:** `Scene["muc_sang"]` chỉ đổi đèn và trời, không tự đổi phơi sáng. Đặt tay theo `bu_sang_theo_muc` trong `status.json` của từng cảnh.
+- **CANH-029:** `Scene["quan_1"]` = 0 mở lối tây (đường máy quay đi lối này), = 1 mở lối đông.
+- **Khói, lửa (KX):** tệp VDB không nằm trong git. Tải kho về phải chạy lệnh ở `dung_lai_bo_nho_dem` trong `status.json` một lần trước khi mở `.blend`.
+- **Xe phải sửa trước cảnh chuyển động:** MAY-057 (tay đào chạm mũi khoan), 058 (cửa trái mở vào trong), 062 (cửa rơi, két nước), 065 (trục trước lệch 5 cm), 070 (bàn tay hở 13 cm).
+- **MAY-077** bay cao ít nhất 1,5 m. **MAY-043, 044, 045, 060** bước tại chỗ, phải dời theo quãng đường khi quay.
+- **Âm thanh nên nghe trước khi dùng:** SFX-013, SFX-038 (71 điểm), SFX-081 (loa điện thoại gần như không nghe được), SFX-042 biến thể 02 (giảm âm lượng), SFX-086 (không phát liền ba biến thể).
+- **Bối cảnh đang dựng lại dù đã Đạt:** CANH-005, 006, 013, 016, 018, 020, 021, 022, 025, 027, 029, 036, 044. Mã đã sửa, dựng xong phải kiểm lại nhẹ đường máy và chữ rồi mới thay bản cũ.
