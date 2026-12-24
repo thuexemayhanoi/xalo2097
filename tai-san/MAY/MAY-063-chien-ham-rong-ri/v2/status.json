@@ -71,5 +71,8 @@
   },
   "ram_dinh_mib": 1048.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-063",
-  "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái."
+  "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

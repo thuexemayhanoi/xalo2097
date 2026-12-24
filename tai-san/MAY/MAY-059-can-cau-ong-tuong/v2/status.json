@@ -81,5 +81,8 @@
   },
   "ram_dinh_mib": 996.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-059",
-  "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m."
+  "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

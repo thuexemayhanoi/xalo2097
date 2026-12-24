@@ -1,8 +1,8 @@
 {
   "ma": "KX-010",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac_boi_canh": 5636,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,43 @@
   "tong_giay_render": 1690,
   "ram_dinh_mib": 1376.5,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "LỖI CHÍNH: màng khí xóa sương chân nhà theo một vạch chéo sắc cạnh, đọc ra vòm trong suốt đang phình. Thấy ở clip a khung 6-9, clip b khung 8-18 (rõ nhất b khung 12: trái từ (71,120) lên (98,85), phải từ (364,73) xuống (404,120) của khung 480x270) và ngay trên ảnh giao bien-the-b.png: trái từ (50,245) lên (105,158), phải quanh (890,215) của ảnh 960x540. Sửa: bật visible_transmission cho KX-010_suong_chan_0 và _1 (kx_004.py dòng 15 đang tắt), rồi dựng lại clip a, clip b và hai ảnh tĩnh.",
+    "Sau khi sửa cần xem lại: sương làm hai khe nhà thành hai ô chữ nhật sáng mép thẳng, ở khoảng (193,100) và (386,100) của khung 1. Hạ độ sáng hoặc cho sương phủ cả nhà hai bên.",
+    "Méo không khí vẫn làm nóc nhà gãy khúc và có gai: a khung 7-9, b khung 11 và 14. Cho méo mềm hơn.",
+    "Bụi không đổ bóng xuống đất và xe, nên hơi nổi. Tiêu chuẩn V2 có mục tương tác ánh sáng, và status.json ghi lớp Nen nhận bóng của hiệu ứng, nay không còn đúng.",
+    "Nhà nền là khối hộp phẳng, cửa sổ đều nhau, giống phố thời nay hơn năm 2097.",
+    "lop-alpha-khong-khoet.webm đã vào git nhưng chưa ghi trong mục tep của status.json. Lớp alpha mới có cho biến thể a."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-010 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng"
+  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, tách đủ 60 khung clip a và b (bản 03:55 và 04:11 ngày 24/12), đủ 60 khung lop-alpha.webm và lop-alpha-khong-khoet.webm, mở .blend, dựng thử 1 khung nhỏ trong thư mục nháp.",
+    "Kỹ thuật: 2,29 MB, 5.636 tam giác bối cảnh, hệ mét, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Clip 480x270, 12 khung/giây, 5,0 giây. VDB 120 khung mỗi bản, đường dẫn tương đối, có npz để dựng lại.",
+    "Lỗi chính cũ 1, clip a khung 20 sang 21 bụi tụt đột ngột: HẾT. Độ sáng nửa dưới khung 19-22 là 129,1 - 125,8 - 123,1 - 120,9, giảm đều. Sai khác giữa hai khung khoảng 3 mức, trước là 10,8.",
+    "Lỗi chính cũ 2, clip a khung 14 có đường cong cắt đám bụi: HẾT. Đã xem khung 13-16, bụi liền, tan dần.",
+    "Lỗi cũ bụi b chồng hai lần: không thấy cú nhảy nào, sai khác lớn nhất giữa hai khung là 3,5 mức.",
+    "Chớp sáng: mỗi clip độ sáng chỉ lên một lần rồi xuống một lần, không có nhấp nháy.",
+    "Lớp alpha: 0 đến 255. Bản không khoét ghép thử lên nền xanh rêu và xám ở 8 khung, vành bụi liền, không hình xe, không viền vòm. Bản khoét còn hình xe và rào, đúng mục đích của nó.",
+    "Lỗi cũ nóc nhà gãy răng cưa do méo không khí: CÒN. a khung 7 (165,62), khung 8 (95,75), khung 9 (60,60); b khung 11, 14.",
+    "Lỗi cũ nhà nền khối hộp phẳng, cửa sổ đều nhau: CÒN.",
+    "LỖI MỚI, do hai màn sương chân nhà mới thêm (KX-010_suong_chan_0 và _1): trong .blend hai màn này tắt tia truyền qua (visible_transmission = False), nên nhìn qua màng khí thì mất sương. Bản kiểm lô 51 chưa có sương nên không có lỗi này.",
+    "Đo lỗi mới: chân dãy nhà trái sáng 93 ở khung 1, còn 74 từ khung 10 (a) và khung 20 (b) tới hết clip, sương không trở lại.",
+    "Dựng thử khung blend 15, 480x270, 6 mẫu, bật tia truyền qua cho hai màn sương: sương còn nguyên, vạch chéo trên nhà mất. Vậy đúng nguyên nhân.",
+    "Bụi không đổ bóng xuống đất: đất ngay trước vành ở a khung 7-9 và b khung 10, 14 không đổi so với khung 1 (lệch 0,0). Nhóm khói đang bị loại khỏi lớp Nen.",
+    "Thu 160 px và đen trắng: vành bụi đọc ra ngay, tách khỏi nền. Trâu Sắt trong cảnh cùng tông màu.",
+    "Chưa kiểm: chạy lại toàn bộ script cùng seed (fx-alpha.png mới trùng từng điểm ảnh với bản trước đó trong git), đặt hiệu ứng vào cảnh phim khác, xem phát liền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "55"
 }
