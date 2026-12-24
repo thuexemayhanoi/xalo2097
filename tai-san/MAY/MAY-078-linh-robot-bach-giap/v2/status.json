@@ -64,5 +64,8 @@
   },
   "ram_dinh_mib": 903.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-078",
-  "ghi_chu": "Clip thử: chu kỳ bước, quay đầu, giơ tay. Có sẵn bản lưới nhẹ ẩn để nhân bản hàng trăm con."
+  "ghi_chu": "Clip thử: chu kỳ bước, quay đầu, giơ tay. Có sẵn bản lưới nhẹ ẩn để nhân bản hàng trăm con.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
