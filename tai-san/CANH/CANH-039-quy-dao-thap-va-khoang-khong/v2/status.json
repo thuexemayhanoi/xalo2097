@@ -1,0 +1,62 @@
+{
+  "ma": "CANH-039",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 380047,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 823079,
+  "kich_thuoc_v2_m": [
+    3691.16,
+    3867.89,
+    2836.73
+  ],
+  "object_v1_giu_ten": 171,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 693,
+  "dao_cu_kho": {
+    "MAY-007": 1,
+    "MAY-075": 1,
+    "MAY-072": 1,
+    "DAOCU-147": 1,
+    "DAOCU-144": 2,
+    "DAOCU-145": 2
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.05,
+    0.45,
+    1.15
+  ],
+  "duong_may": "CANH-039_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-039.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 39,
+  "giay_render": {
+    "preview.png": 101.5,
+    "goc-02.png": 99.0,
+    "goc-03.png": 84.5,
+    "goc-04.png": 49.9,
+    "goc-05.png": 22.8,
+    "sang-1-ngay.png": 30.1,
+    "sang-2-hoang-hon.png": 34.6,
+    "sang-3-dem.png": 42.0
+  },
+  "ram_dinh_mib": 1525.4,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-039",
+  "ghi_chu": "Hướng nắng cố định cho cả ba mức; mức đêm là lúc Mặt Trời bị che. V1 đặt địa cầu mô hình bán kính 24 m, V2 giữ tên và gốc object nhưng dựng chỏm cầu lớn để thấy đường chân trời cong như từ quỹ đạo thấp. Trái Đất và Mặt Trời chỉ hiện với máy quay"
+}

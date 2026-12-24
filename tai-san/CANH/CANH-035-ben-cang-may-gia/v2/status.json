@@ -1,8 +1,8 @@
 {
   "ma": "CANH-035",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "tam_giac_luoi_rieng": 27980391,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 28305565,
   "kich_thuoc_v2_m": [
@@ -63,6 +63,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-035",
   "ghi_chu": "300 máy là bản nhân của 12 lưới gộp (gop_*), mỗi máy một object may_gia_001…300 nên dời, xoay, ẩn từng máy được. Ô đậu V1 vẫn còn trong tệp, đã ẩn",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: đường máy xuyên xà lan xa_lan_bun ở (1; 16). Sửa cong-cu/v2/canh/khu_035.py dòng 66: điểm 2 từ (-34; 19; 2,6) thành (-34; 18,5; 2,6), điểm 3 từ (-2; 16; 2,0) thành (-2; 12,5; 2,0). Đã dò lại 120 khung: hết xuyên, gần nhất 1,66 m",
+    "10 cặp máy chạm nhau: dời một máy trong mỗi cặp khoảng 0,7 m theo y",
+    "Dấu hiệu 2097 yếu: phần lớn là máy xúc, xe ủi thời nay; nên đưa máy có chân ra hàng đầu ở góc chính",
+    "Mặt bãi ở góc chính giống nhựa đường nứt hơn là bùn; chữ BÃI MÁY NGHỈ ở goc-04 quá tối, không đọc được"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 300 máy cũ xếp hàng bật đèn, tàu mắc cạn, xà lan, cầu gỗ, cần trục, kho mái răng cưa",
+    "Đếm đủ 300 object máy, 11 lưới dùng chung; chữ BẾN SỐ 9, 5 KHỐI, ĐỘI ĐẤT đúng dấu",
+    "Đường máy 90,6 m, tối đa 30 m/s: khung 75 đến 81 đi XUYÊN xà lan; thấy ngay ở ô 8 của duong-may.jpg, ảnh thử khung 77 chỉ còn gỉ và bóng tối",
+    "Dò lưới thật: 10 cặp máy đứng cạnh chạm nhau 0,16 đến 0,63 m (ví dụ may_gia_079 và 080, 123 và 124, 192 và 193)",
+    "Độ sáng trung bình 3 mức 118/93/60, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 2435 MiB ở ảnh thử 480x270; status.json ghi 2794,9 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,05 / 0,3 / 1,15 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

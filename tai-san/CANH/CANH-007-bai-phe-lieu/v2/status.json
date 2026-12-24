@@ -1,0 +1,74 @@
+{
+  "ma": "CANH-007",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 3111576,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 3941269,
+  "kich_thuoc_v2_m": [
+    1800.0,
+    1800.0,
+    174.42
+  ],
+  "object_v1_giu_ten": 588,
+  "object_v1_chua_thay_luoi": [
+    "CANH-007_san_xam_trung_bay"
+  ],
+  "object_them": 1929,
+  "dao_cu_kho": {
+    "MAY-051": 1,
+    "MAY-046": 1,
+    "DAOCU-093": 1,
+    "DAOCU-094": 1,
+    "DAOCU-096": 2,
+    "DAOCU-113": 1,
+    "DAOCU-087": 1,
+    "DAOCU-018": 1,
+    "DAOCU-020": 2,
+    "DAOCU-006": 1,
+    "DAOCU-033": 1,
+    "DAOCU-034": 1,
+    "DAOCU-095": 1,
+    "DAOCU-088": 2,
+    "DAOCU-028": 6,
+    "DAOCU-027": 13
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.15,
+    0.3,
+    1.0
+  ],
+  "duong_may": "CANH-007_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-007.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 7,
+  "giay_render": {
+    "preview.png": 41.7,
+    "goc-02.png": 36.0,
+    "goc-03.png": 33.5,
+    "goc-04.png": 32.5,
+    "goc-05.png": 47.3,
+    "sang-1-ngay.png": 13.7,
+    "sang-2-hoang-hon.png": 18.0,
+    "sang-3-dem.png": 18.6
+  },
+  "ram_dinh_mib": 1819.8,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-007",
+  "ghi_chu": "Nền V1 dựng bù theo Excel: núi xe ép, lò nung, đường ray cẩu. Mảnh tàu lạ và vòng sắt bò thuộc phim 7; muốn bãi trước khi tàu rơi (phim 26) thì ẩn các object manh_tau_roi, khe_sang_tau_la, sat_vun và khoi_ho"
+}

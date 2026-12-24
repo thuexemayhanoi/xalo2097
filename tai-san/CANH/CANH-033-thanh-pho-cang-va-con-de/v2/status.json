@@ -1,8 +1,8 @@
 {
   "ma": "CANH-033",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 1813153,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 7866000,
   "kich_thuoc_v2_m": [
@@ -74,6 +74,36 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-033",
   "ghi_chu": "Mực nước: object nuoc_dang giữ nguyên khóa theo mức của V1 (khung 1, 19, 47); 50 máy là bản nhân của kho. Nhà V1 còn trong tệp, đã ẩn, tháp mới dựng đúng chỗ cũ",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Nước dâng quá đỉnh đê đất từ khoảng khung 21: tấm nước nuoc_dang hết ở y 14, đứng thành vách cao 1,6 đến 2,5 m trên mặt đê (đất z khoảng 8, nước z khoảng 10). Khi quay, dừng nước ở mức +6,0 m (khung 19 là an toàn), hoặc hạ khóa cuối từ 8,7 xuống 6,0; đã đo trên lưới",
+    "Đường máy quá nhanh (84 m/s): kéo từ 120 lên khoảng 400 khung, sửa D.duong ở cong-cu/v2/canh/khu_033.py dòng 111",
+    "Cửa sổ nhà cao tầng ban đêm cháy trắng, loang thành mảng; dải đèn den_mep_de tại (218; 9; 17) cháy trắng thành vạch",
+    "Dòng CON ĐÊ CUỐI CÙNG trên bảng ở goc-04 tối, khó đọc; cột đèn che dòng CÒN HỞ",
+    "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: đê bê tông dở dang, khối chắn sóng, cọc cừ gỉ, 50 máy thi công, phố cảng sau đê",
+    "Ba lớp gần, giữa, xa rõ; cặp nóng lạnh rõ ở mức đêm. Chữ đúng dấu ở ảnh render: CON ĐÊ CUỐI CÙNG, CÒN HỞ 350 M, RADIO CŨ, NHÀ TRỌ, CƠM BỤI (cắt mép)",
+    "Đê dài khoảng 2075 m theo số đo; hai chỗ hở cộng lại khoảng 350 m, khớp với biển",
+    "Đường máy 193,7 m, tối đa 84 m/s, 120 khung không xuyên vật; gần nhất 2,64 m trên mặt nước khi nước đã dâng",
+    "Mực nước dâng theo khóa: khung 1 là 0, khung 19 là +5,6 m, khung 47 là +8,7 m",
+    "Độ sáng trung bình 3 mức 111/90/57, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 2387 MiB ở ảnh thử 480x270; status.json ghi 2699,1 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,05 / 0,3 / 1,0 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

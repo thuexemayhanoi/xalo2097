@@ -1,8 +1,8 @@
 {
   "ma": "CANH-032",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "tam_giac_luoi_rieng": 1449420,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1736021,
   "kich_thuoc_v2_m": [
@@ -75,6 +75,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-032",
   "ghi_chu": "Hai cuộn băng quay bằng driver theo khung; mái tôn, mái bê tông và tường trước là object riêng, ẩn đi để quay từ trên xuống. Lời nhắn trên tường là manh mối về người cha",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: đường máy xuyên cabin Trâu Sắt MAY-001 ở (-6,6; -14,8). Sửa cong-cu/v2/canh/khu_032.py dòng 132: điểm 2 từ (-12; -24; 3,2) thành (-10; -25; 3,2), điểm 3 từ (-4,0; -15; 2,5) thành (-1,6; -16,5; 2,5). Đã dò lại 120 khung: hết xuyên",
+    "PHẢI SỬA TRƯỚC KHI QUAY NGOÀI TRỜI: ẩn CANH-032_san_xam_trung_bay. Thêm an_(D, 'san_xam_trung_bay') cạnh dòng 120 của khu_032.py rồi dựng lại ảnh. Hiện ngọn thông mọc xuyên lên giữa một mặt xám phẳng",
+    "Khung 98 đến 103 máy đi sát tấm tia nắng nang_cua_so (0,08 m), có thể lóe sáng; ẩn tấm này nếu thấy",
+    "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: phòng máy radio rất tốt (goc-02, 03, 04), hai cuộn băng quay, tháp ăng-ten đỏ, chảo, phố chìm phía xa",
+    "Chữ đúng dấu ở ảnh render: TRẠM PHÁT SÓNG SỐ 9, BẢN GHI 2067 · ĐANG PHÁT LẠI",
+    "Đường máy 43,5 m, tối đa 18,1 m/s: khung 47 đến 51 đi XUYÊN cabin Trâu Sắt; ảnh thử khung 49 đen hoàn toàn",
+    "Tấm nền xám V1 không ẩn, che sườn đồi, rừng, biển; đã dựng ảnh thử khi ẩn tấm này: đồi, rừng và phố trong sương hiện ra đúng",
+    "Độ sáng trung bình 3 mức 118/92/46, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 2161 MiB ở ảnh thử 480x270; status.json ghi 2445,5 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,15 / 0,45 / 0,95 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

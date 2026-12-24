@@ -1,8 +1,8 @@
 {
   "ma": "CANH-042",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac_luoi_rieng": 898580,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1217366,
   "kich_thuoc_v2_m": [
@@ -62,6 +62,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-042",
   "ghi_chu": "Trái Đất chỉ hiện với máy quay, tự tính sáng tối; sao và nắng không đổi hướng giữa các cảnh cùng mức sáng. Kính vòm là object riêng, tắt đi khi cần quay sát đồ bên trong",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY MÁY CHẠY: Trái Đất quá gần, phóng to theo máy và đè lên núi. Sửa cong-cu/v2/canh/khu_042.py dòng 89: tâm từ (-28; 40; 28) ra khoảng (-838; 2755; 479), đường kính từ 9,1 lên khoảng 208 để góc chính giữ nguyên (số tính ra, chưa dựng thử). Nếu phải giữ object V1 thì ẩn nó và thêm object mới",
+    "Máy đào MAY-083 ở (92; 118) lơ lửng 1,5 m, nằm ở mép phải góc chính: hạ z từ 2,0 xuống 0,5 ở khu_042.py dòng 82",
+    "Sao dày và to đều như hạt muối, có vệt nhòe do khử nhiễu ở mức đêm",
+    "Mức ngày và hoàng hôn gần giống nhau (40 và 37)",
+    "Xe MAY-073 đứng yên nhưng bánh quay: cho xe chạy hoặc gỡ action khop_banh"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 14 vòm kính vá từ khoang mỏ, đường lát, đèn đường, ống dẫn, tháp giếng, tường mũ thợ, vườn rau trong vòm",
+    "Chữ đúng dấu ở ảnh render: XÓM MỎ SỐ 1, LẬP NĂM 2051 · CHƯA AI ĐẾN ĐÓN, 60 NGƯỜI Ở LẠI, TỔ KHOAN SỐ 1, GIẾNG 1",
+    "Đường máy 82,2 m, tối đa 28,4 m/s, 120 khung không xuyên vật, gần nhất 1,02 m",
+    "Trái Đất chỉ cách máy 120 m ở khung 1 và 50 m ở khung 120: đường kính nhìn thấy tăng từ 4,4 lên 10,5 độ, trông như quả bóng bay; ở goc-03 nó nằm trước dãy núi",
+    "Độ sáng trung bình 3 mức 40/37/23; 45 đến 51% điểm gần đen là do trời đen, đúng yêu cầu",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 1313 MiB ở ảnh thử 480x270; status.json ghi 1603,5 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,35 / 0,35 / 0,95 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

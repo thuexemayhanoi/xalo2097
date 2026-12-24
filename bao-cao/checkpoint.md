@@ -568,3 +568,4 @@
 - **MAY-077** bay cao ít nhất 1,5 m. **MAY-043, 044, 045, 060** bước tại chỗ, phải dời theo quãng đường khi quay.
 - **Âm thanh nên nghe trước khi dùng:** SFX-013, SFX-038 (71 điểm), SFX-081 (loa điện thoại gần như không nghe được), SFX-042 biến thể 02 (giảm âm lượng), SFX-086 (không phát liền ba biến thể).
 - **Bối cảnh đang dựng lại dù đã Đạt:** CANH-005, 006, 013, 016, 018, 020, 021, 022, 025, 027, 029, 036, 044. Mã đã sửa, dựng xong phải kiểm lại nhẹ đường máy và chữ rồi mới thay bản cũ.
+- V2 lô 154 (2026-12-24): Đạt CANH-030, CANH-031, CANH-032, CANH-033, CANH-035, CANH-037, CANH-040, CANH-042; Lỗi không; Chờ QA không. Đạt ≥70: 651 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 47 · Tổng: 698. Kế tiếp: ?.

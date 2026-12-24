@@ -1,8 +1,8 @@
 {
   "ma": "CANH-037",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 80,
   "tam_giac_luoi_rieng": 663375,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2600839,
   "kich_thuoc_v2_m": [
@@ -86,6 +86,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-037",
   "ghi_chu": "Cảnh trang trí hư cấu: giàn giáo, bệ thép và cột báo không có bộ phận phóng. MAY-007 và 12 xe Chim Én là bản nhân của kho nên thay, xoay, ẩn từng xe được. Ô xe V1 còn trong tệp, đã ẩn",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: tầng của tháp MAY-007 lơ lửng ở khung 6 đến 47. Sau D.dat('MAY-007'…) ở cong-cu/v2/canh/khu_037.py dòng 48, gỡ action của tang_san_khau_01, 02, 03 và can_day (giữ tư thế khung 1), hoặc quay từ khung 48",
+    "Ảnh ban ngày nhạt, nền trắng xám phẳng, mất cặp nóng lạnh; nên quay hoàng hôn hoặc đêm",
+    "Xe đỗ vẫn quay bánh, đánh lái, cần cẩu tự xoay (khop_banh, khop_lai, khop_mam_quay của MAY-009 đến MAY-020): gỡ action trước khi quay",
+    "Đồ trên bàn lều DAOCU-049 và DAOCU-060 lún mặt bàn khoảng 0,05 m"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: tháp xếp từ các vành cabin xe, giàn giáo, lều bạt, 12 xe Chim Én vây quanh, núi và trăng",
+    "Chỉ là bối cảnh trang trí: không thấy động cơ, vòi phun, bồn nhiên liệu hay sơ đồ kỹ thuật. Hồ sơ cũng ghi rõ như vậy",
+    "Chữ đúng dấu ở ảnh render: BÃI SỐ 9, HÀNG ĐẶC BIỆT, NHẸ TAY, NƯỚC SẠCH, 07:00; bảng DANH SÁCH XE quá tối ở goc-04",
+    "Đường máy 44,9 m, tối đa 15,9 m/s, 120 khung không xuyên vật, gần nhất 1,59 m",
+    "Hoạt cảnh khoe của MAY-007 vẫn chạy: khung 6 đến 47 các tầng tách rời, tầng đỉnh bay cao thêm 7,2 m rồi hạ xuống; thấy ở ô 2 đến 4 của duong-may.jpg và ảnh thử khung 24",
+    "Độ sáng trung bình 3 mức 131/78/54, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 2534 MiB ở ảnh thử 480x270; status.json ghi 2793,7 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,1 / 0,35 / 1,1 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "CANH-030",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac_luoi_rieng": 1044486,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1320641,
   "kich_thuoc_v2_m": [
@@ -67,6 +67,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-030",
   "ghi_chu": "Cảnh ngoài kính gắn vào empty CANH-030_canh_chay, lùi 400 m trong 120 khung (tàu 288 km/h), vật ngoài lặp theo chu kỳ 400 m; tắt animation của empty là tàu đứng ở ga. Ghế giữ vị trí V1 nên khách ngồi quay lưng về đầu tàu. Trần và vỏ ngoài là object riêng, ẩn đi để quay từ trên xuống",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Ba lô DAOCU-075 trên giá hành lý tại (-2,6; -3,6; 2,8) và (2,6; 9,0; 2,8) xuyên trần, cao tới z 3,47. Bỏ hai ba lô này hoặc đặt nằm ngang trên giá; mã ở cong-cu/v2/canh/khu_030.py dòng 148",
+    "DAOCU-132 tại (-2,6; -7,2; 2,8) chạm trần và đèn; DAOCU-053 tại (-2,55; -12,77) cắt vách",
+    "Ba mức sáng khó phân biệt nếu khung hình không có cửa sổ"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 2 toa khách, phòng lái, ghế da cũ, cảnh ngoài cửa sổ chạy, phố ngập và núi xa",
+    "Chữ đúng dấu ở ảnh render: GIỜ TRÊN TÀU 2097, GIỜ NGOÀI TÀU 2127, GA KẾ +10 NĂM, TỐC ĐỘ, HẠT GIỐNG; bảng nhỏ TÀU BẮC ĐẨU bị nhòe",
+    "Đường máy 23,9 m, tối đa 8,7 m/s, 120 khung không xuyên vật, gần nhất 0,49 m ở khung 55 (cửa nối toa)",
+    "Độ sáng trung bình 3 mức 61/63/54: gần nhau, khác chủ yếu ở màu ngoài cửa sổ; hợp với cảnh trong toa",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 1444 MiB ở ảnh thử 480x270; status.json ghi 1696,9 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,65 / 0,65 / 0,95 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

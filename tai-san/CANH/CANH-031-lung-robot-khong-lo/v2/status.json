@@ -1,8 +1,8 @@
 {
   "ma": "CANH-031",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 2193461,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2900146,
   "kich_thuoc_v2_m": [
@@ -73,6 +73,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-031",
   "ghi_chu": "Lưng nghiêng quanh CANH-031_goc_nghieng (khung 1–53, tới 5,4 độ); mọi thứ trên lưng là con của empty này, con dọi tự treo thẳng nhờ driver. Đầu, vai, tay robot và thang gỗ đứng yên theo mặt đất",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Tấm nền xám của V1 CANH-031_san_xam_trung_bay (rộng 1600 m, z 0) chưa ẩn khi render, che mất mặt biển ở z -1,6. Thêm an_(D, 'san_xam_trung_bay') cạnh dòng 194 của cong-cu/v2/canh/khu_031.py rồi dựng lại ảnh",
+    "Cây thông dạng nón tam giác, nhìn gần lộ mặt phẳng, rõ nhất là cây sát trái ở preview",
+    "Ảnh ban ngày xám phẳng, thiếu cặp nóng lạnh; nên quay lúc hoàng hôn hoặc đêm",
+    "Máy bay nhanh 26 m/s: kéo dài đường máy từ 120 lên khoảng 240 khung",
+    "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: robot khổng lồ ngủ như ngọn núi, mắt cam, bánh răng gỉ, làng lều sáng đèn trên lưng, cầu thang gỗ, Trâu Sắt dưới chân",
+    "Ba lớp gần, giữa, xa rõ; dấu hiệu 2097 là chính con robot. Biển LỀU 09 đúng dấu, biển LÀNG TRÊN LƯNG nhỏ",
+    "Đường máy 70,5 m, tối đa 26,4 m/s, 120 khung không xuyên vật, gần nhất 2,27 m",
+    "Độ sáng trung bình 3 mức 100/95/41; đêm có 32% điểm gần đen",
+    "Mặt đất nghiêng theo khóa của V1 (hồ sơ ghi tới 5,4 độ, chưa tự đo)",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 2153 MiB ở ảnh thử 480x270; status.json ghi 2446,7 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,15 / 0,75 / 0,95 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "154",
+  "cap_nhat": "2026-12-24"
 }

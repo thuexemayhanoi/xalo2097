@@ -1,0 +1,64 @@
+{
+  "ma": "CANH-043",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 20206792,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 20334591,
+  "kich_thuoc_v2_m": [
+    380.0,
+    460.0,
+    210.21
+  ],
+  "object_v1_giu_ten": 1067,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3274,
+  "dao_cu_kho": {
+    "DAOCU-014": 1,
+    "DAOCU-012": 1,
+    "DAOCU-099": 2,
+    "DAOCU-016": 1,
+    "DAOCU-066": 1,
+    "DAOCU-061": 1,
+    "DAOCU-109": 1,
+    "DAOCU-139": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.1,
+    0.35,
+    0.55
+  ],
+  "duong_may": "CANH-043_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-043.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 43,
+  "giay_render": {
+    "preview.png": 177.1,
+    "goc-02.png": 113.1,
+    "goc-03.png": 71.9,
+    "goc-04.png": 85.4,
+    "goc-05.png": 79.4,
+    "sang-1-ngay.png": 37.7,
+    "sang-2-hoang-hon.png": 38.6,
+    "sang-3-dem.png": 28.2
+  },
+  "ram_dinh_mib": 1592.0,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-043",
+  "ghi_chu": "104 khoang V1 nằm giữa lối đi hoặc chồng lên tám khoang gần được ẩn, giữ nguyên trong file. Năm kiểu sinh vật và khoang tắt là collection riêng, đổi bằng instance_collection"
+}

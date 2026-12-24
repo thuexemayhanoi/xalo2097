@@ -1,0 +1,277 @@
+[
+ {
+  "ma": "CANH-030",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 18,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 2 toa khách, phòng lái, ghế da cũ, cảnh ngoài cửa sổ chạy, phố ngập và núi xa",
+   "Chữ đúng dấu ở ảnh render: GIỜ TRÊN TÀU 2097, GIỜ NGOÀI TÀU 2127, GA KẾ +10 NĂM, TỐC ĐỘ, HẠT GIỐNG; bảng nhỏ TÀU BẮC ĐẨU bị nhòe",
+   "Đường máy 23,9 m, tối đa 8,7 m/s, 120 khung không xuyên vật, gần nhất 0,49 m ở khung 55 (cửa nối toa)",
+   "Độ sáng trung bình 3 mức 61/63/54: gần nhau, khác chủ yếu ở màu ngoài cửa sổ; hợp với cảnh trong toa",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 1444 MiB ở ảnh thử 480x270; status.json ghi 1696,9 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,65 / 0,65 / 0,95 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Ba lô DAOCU-075 trên giá hành lý tại (-2,6; -3,6; 2,8) và (2,6; 9,0; 2,8) xuyên trần, cao tới z 3,47. Bỏ hai ba lô này hoặc đặt nằm ngang trên giá; mã ở cong-cu/v2/canh/khu_030.py dòng 148",
+   "DAOCU-132 tại (-2,6; -7,2; 2,8) chạm trần và đèn; DAOCU-053 tại (-2,55; -12,77) cắt vách",
+   "Ba mức sáng khó phân biệt nếu khung hình không có cửa sổ"
+  ],
+  "nhan_xet": "Cảnh tốt nhất lô. Quay được ngay, tránh hướng máy lên hai ba lô xuyên trần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-031",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: robot khổng lồ ngủ như ngọn núi, mắt cam, bánh răng gỉ, làng lều sáng đèn trên lưng, cầu thang gỗ, Trâu Sắt dưới chân",
+   "Ba lớp gần, giữa, xa rõ; dấu hiệu 2097 là chính con robot. Biển LỀU 09 đúng dấu, biển LÀNG TRÊN LƯNG nhỏ",
+   "Đường máy 70,5 m, tối đa 26,4 m/s, 120 khung không xuyên vật, gần nhất 2,27 m",
+   "Độ sáng trung bình 3 mức 100/95/41; đêm có 32% điểm gần đen",
+   "Mặt đất nghiêng theo khóa của V1 (hồ sơ ghi tới 5,4 độ, chưa tự đo)",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 2153 MiB ở ảnh thử 480x270; status.json ghi 2446,7 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,15 / 0,75 / 0,95 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Tấm nền xám của V1 CANH-031_san_xam_trung_bay (rộng 1600 m, z 0) chưa ẩn khi render, che mất mặt biển ở z -1,6. Thêm an_(D, 'san_xam_trung_bay') cạnh dòng 194 của cong-cu/v2/canh/khu_031.py rồi dựng lại ảnh",
+   "Cây thông dạng nón tam giác, nhìn gần lộ mặt phẳng, rõ nhất là cây sát trái ở preview",
+   "Ảnh ban ngày xám phẳng, thiếu cặp nóng lạnh; nên quay lúc hoàng hôn hoặc đêm",
+   "Máy bay nhanh 26 m/s: kéo dài đường máy từ 120 lên khoảng 240 khung",
+   "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "nhan_xet": "Ý tưởng mạnh, dễ nhớ. Dùng được ở toàn cảnh và trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-032",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: phòng máy radio rất tốt (goc-02, 03, 04), hai cuộn băng quay, tháp ăng-ten đỏ, chảo, phố chìm phía xa",
+   "Chữ đúng dấu ở ảnh render: TRẠM PHÁT SÓNG SỐ 9, BẢN GHI 2067 · ĐANG PHÁT LẠI",
+   "Đường máy 43,5 m, tối đa 18,1 m/s: khung 47 đến 51 đi XUYÊN cabin Trâu Sắt; ảnh thử khung 49 đen hoàn toàn",
+   "Tấm nền xám V1 không ẩn, che sườn đồi, rừng, biển; đã dựng ảnh thử khi ẩn tấm này: đồi, rừng và phố trong sương hiện ra đúng",
+   "Độ sáng trung bình 3 mức 118/92/46, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 2161 MiB ở ảnh thử 480x270; status.json ghi 2445,5 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,15 / 0,45 / 0,95 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: đường máy xuyên cabin Trâu Sắt MAY-001 ở (-6,6; -14,8). Sửa cong-cu/v2/canh/khu_032.py dòng 132: điểm 2 từ (-12; -24; 3,2) thành (-10; -25; 3,2), điểm 3 từ (-4,0; -15; 2,5) thành (-1,6; -16,5; 2,5). Đã dò lại 120 khung: hết xuyên",
+   "PHẢI SỬA TRƯỚC KHI QUAY NGOÀI TRỜI: ẩn CANH-032_san_xam_trung_bay. Thêm an_(D, 'san_xam_trung_bay') cạnh dòng 120 của khu_032.py rồi dựng lại ảnh. Hiện ngọn thông mọc xuyên lên giữa một mặt xám phẳng",
+   "Khung 98 đến 103 máy đi sát tấm tia nắng nang_cua_so (0,08 m), có thể lóe sáng; ẩn tấm này nếu thấy",
+   "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "nhan_xet": "Trong nhà đẹp, ngoài trời hỏng nền vì tấm xám. Cả hai lỗi sửa được bằng ba dòng mã.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-033",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: đê bê tông dở dang, khối chắn sóng, cọc cừ gỉ, 50 máy thi công, phố cảng sau đê",
+   "Ba lớp gần, giữa, xa rõ; cặp nóng lạnh rõ ở mức đêm. Chữ đúng dấu ở ảnh render: CON ĐÊ CUỐI CÙNG, CÒN HỞ 350 M, RADIO CŨ, NHÀ TRỌ, CƠM BỤI (cắt mép)",
+   "Đê dài khoảng 2075 m theo số đo; hai chỗ hở cộng lại khoảng 350 m, khớp với biển",
+   "Đường máy 193,7 m, tối đa 84 m/s, 120 khung không xuyên vật; gần nhất 2,64 m trên mặt nước khi nước đã dâng",
+   "Mực nước dâng theo khóa: khung 1 là 0, khung 19 là +5,6 m, khung 47 là +8,7 m",
+   "Độ sáng trung bình 3 mức 111/90/57, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 2387 MiB ở ảnh thử 480x270; status.json ghi 2699,1 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,05 / 0,3 / 1,0 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Nước dâng quá đỉnh đê đất từ khoảng khung 21: tấm nước nuoc_dang hết ở y 14, đứng thành vách cao 1,6 đến 2,5 m trên mặt đê (đất z khoảng 8, nước z khoảng 10). Khi quay, dừng nước ở mức +6,0 m (khung 19 là an toàn), hoặc hạ khóa cuối từ 8,7 xuống 6,0; đã đo trên lưới",
+   "Đường máy quá nhanh (84 m/s): kéo từ 120 lên khoảng 400 khung, sửa D.duong ở cong-cu/v2/canh/khu_033.py dòng 111",
+   "Cửa sổ nhà cao tầng ban đêm cháy trắng, loang thành mảng; dải đèn den_mep_de tại (218; 9; 17) cháy trắng thành vạch",
+   "Dòng CON ĐÊ CUỐI CÙNG trên bảng ở goc-04 tối, khó đọc; cột đèn che dòng CÒN HỞ",
+   "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
+  ],
+  "nhan_xet": "Quy mô lớn, kể chuyện rõ. Phải giữ mực nước dưới đỉnh đê khi quay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-035",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 300 máy cũ xếp hàng bật đèn, tàu mắc cạn, xà lan, cầu gỗ, cần trục, kho mái răng cưa",
+   "Đếm đủ 300 object máy, 11 lưới dùng chung; chữ BẾN SỐ 9, 5 KHỐI, ĐỘI ĐẤT đúng dấu",
+   "Đường máy 90,6 m, tối đa 30 m/s: khung 75 đến 81 đi XUYÊN xà lan; thấy ngay ở ô 8 của duong-may.jpg, ảnh thử khung 77 chỉ còn gỉ và bóng tối",
+   "Dò lưới thật: 10 cặp máy đứng cạnh chạm nhau 0,16 đến 0,63 m (ví dụ may_gia_079 và 080, 123 và 124, 192 và 193)",
+   "Độ sáng trung bình 3 mức 118/93/60, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 2435 MiB ở ảnh thử 480x270; status.json ghi 2794,9 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,05 / 0,3 / 1,15 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: đường máy xuyên xà lan xa_lan_bun ở (1; 16). Sửa cong-cu/v2/canh/khu_035.py dòng 66: điểm 2 từ (-34; 19; 2,6) thành (-34; 18,5; 2,6), điểm 3 từ (-2; 16; 2,0) thành (-2; 12,5; 2,0). Đã dò lại 120 khung: hết xuyên, gần nhất 1,66 m",
+   "10 cặp máy chạm nhau: dời một máy trong mỗi cặp khoảng 0,7 m theo y",
+   "Dấu hiệu 2097 yếu: phần lớn là máy xúc, xe ủi thời nay; nên đưa máy có chân ra hàng đầu ở góc chính",
+   "Mặt bãi ở góc chính giống nhựa đường nứt hơn là bùn; chữ BÃI MÁY NGHỈ ở goc-04 quá tối, không đọc được"
+  ],
+  "nhan_xet": "Toàn cảnh 300 máy bật đèn ban đêm rất ấn tượng. Lỗi máy quay phải sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-037",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: tháp xếp từ các vành cabin xe, giàn giáo, lều bạt, 12 xe Chim Én vây quanh, núi và trăng",
+   "Chỉ là bối cảnh trang trí: không thấy động cơ, vòi phun, bồn nhiên liệu hay sơ đồ kỹ thuật. Hồ sơ cũng ghi rõ như vậy",
+   "Chữ đúng dấu ở ảnh render: BÃI SỐ 9, HÀNG ĐẶC BIỆT, NHẸ TAY, NƯỚC SẠCH, 07:00; bảng DANH SÁCH XE quá tối ở goc-04",
+   "Đường máy 44,9 m, tối đa 15,9 m/s, 120 khung không xuyên vật, gần nhất 1,59 m",
+   "Hoạt cảnh khoe của MAY-007 vẫn chạy: khung 6 đến 47 các tầng tách rời, tầng đỉnh bay cao thêm 7,2 m rồi hạ xuống; thấy ở ô 2 đến 4 của duong-may.jpg và ảnh thử khung 24",
+   "Độ sáng trung bình 3 mức 131/78/54, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 2534 MiB ở ảnh thử 480x270; status.json ghi 2793,7 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,1 / 0,35 / 1,1 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: tầng của tháp MAY-007 lơ lửng ở khung 6 đến 47. Sau D.dat('MAY-007'…) ở cong-cu/v2/canh/khu_037.py dòng 48, gỡ action của tang_san_khau_01, 02, 03 và can_day (giữ tư thế khung 1), hoặc quay từ khung 48",
+   "Ảnh ban ngày nhạt, nền trắng xám phẳng, mất cặp nóng lạnh; nên quay hoàng hôn hoặc đêm",
+   "Xe đỗ vẫn quay bánh, đánh lái, cần cẩu tự xoay (khop_banh, khop_lai, khop_mam_quay của MAY-009 đến MAY-020): gỡ action trước khi quay",
+   "Đồ trên bàn lều DAOCU-049 và DAOCU-060 lún mặt bàn khoảng 0,05 m"
+  ],
+  "nhan_xet": "Góc chính ban đêm đẹp, chủ thể rất rõ. Cần khóa hoạt cảnh của tháp.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-040",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 200 ghế đánh số, bảng đen, năm bàn thợ, tay robot, cầu trục, Trâu Sắt ngoài cửa lớn",
+   "Chữ đúng dấu ở ảnh render: XƯỞNG HỌC NGHỀ, 30 NGÀY, CÒN 1 NGÀY, KHÔNG AI LÀ PHẾ LIỆU (mờ)",
+   "Đường máy 35,9 m, tối đa 12,2 m/s, 120 khung không xuyên vật đặc; chỉ đi qua tấm tia nắng trong mờ ở khung 46 đến 65",
+   "Đo từng khối của dau_robot_ban: đầu robot kiểu 2 hở cổ 5 cm, nhìn thấy lơ lửng ở ô 10 của duong-may.jpg và ảnh thử",
+   "Độ sáng trung bình 3 mức 88/69/54",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 1564 MiB ở ảnh thử 480x270; status.json ghi 1834,7 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,45 / 0,75 / 1,35 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Đầu robot trên bàn thợ tại (0,7; 12,15; 1,05) lơ lửng, hở cổ 5 cm; kiểu này còn một cái trên kệ quanh (4,64; 18,05; 2,29). Sửa hàm dau_robot ở cong-cu/v2/canh/khu_040.py dòng 33: thêm trụ cổ từ z 0,04 đến 0,12, hoặc hạ khối đầu 0,055 m",
+   "Hai container ngoài sân lồng nhau 0,44 m: DAOCU-096 (30; 6) và DAOCU-097 (33,2; 4). Dời DAOCU-097 xuống y khoảng 3,4 ở khu_040.py dòng 114",
+   "Thanh đèn den_goc_lop (y 14,5 đến 14,9; z 4,81) che dòng chữ thứ hai trên bảng ở preview và goc-02",
+   "Góc chính bị dầm cầu trục chiếm phần trên, bảng đen nhỏ; sàn xám phẳng"
+  ],
+  "nhan_xet": "Nhận ra ngay, nhiều chi tiết kể chuyện. Quay được, tránh cận bàn thợ cho tới khi sửa đầu robot.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-042",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 14 vòm kính vá từ khoang mỏ, đường lát, đèn đường, ống dẫn, tháp giếng, tường mũ thợ, vườn rau trong vòm",
+   "Chữ đúng dấu ở ảnh render: XÓM MỎ SỐ 1, LẬP NĂM 2051 · CHƯA AI ĐẾN ĐÓN, 60 NGƯỜI Ở LẠI, TỔ KHOAN SỐ 1, GIẾNG 1",
+   "Đường máy 82,2 m, tối đa 28,4 m/s, 120 khung không xuyên vật, gần nhất 1,02 m",
+   "Trái Đất chỉ cách máy 120 m ở khung 1 và 50 m ở khung 120: đường kính nhìn thấy tăng từ 4,4 lên 10,5 độ, trông như quả bóng bay; ở goc-03 nó nằm trước dãy núi",
+   "Độ sáng trung bình 3 mức 40/37/23; 45 đến 51% điểm gần đen là do trời đen, đúng yêu cầu",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+   "RAM đỉnh tự đo 1313 MiB ở ảnh thử 480x270; status.json ghi 1603,5 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,35 / 0,35 / 0,95 (có ghi trong status.json)",
+   "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY MÁY CHẠY: Trái Đất quá gần, phóng to theo máy và đè lên núi. Sửa cong-cu/v2/canh/khu_042.py dòng 89: tâm từ (-28; 40; 28) ra khoảng (-838; 2755; 479), đường kính từ 9,1 lên khoảng 208 để góc chính giữ nguyên (số tính ra, chưa dựng thử). Nếu phải giữ object V1 thì ẩn nó và thêm object mới",
+   "Máy đào MAY-083 ở (92; 118) lơ lửng 1,5 m, nằm ở mép phải góc chính: hạ z từ 2,0 xuống 0,5 ở khu_042.py dòng 82",
+   "Sao dày và to đều như hạt muối, có vệt nhòe do khử nhiễu ở mức đêm",
+   "Mức ngày và hoàng hôn gần giống nhau (40 và 37)",
+   "Xe MAY-073 đứng yên nhưng bánh quay: cho xe chạy hoặc gỡ action khop_banh"
+  ],
+  "nhan_xet": "Bối cảnh đẹp và có chuyện để kể. Quay tĩnh được ngay từ goc-02, 04, 05; máy chạy phải sửa Trái Đất.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]
