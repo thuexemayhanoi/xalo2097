@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-132",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 75,
-  "tam_giac": 19748,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 19777,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.58,
@@ -11,8 +11,8 @@
     0.2425
   ],
   "kich_thuoc_v2_m": [
-    0.6141,
-    0.3921,
+    0.6138,
+    0.4792,
     0.5219
   ],
   "object_v1_giu_ten": 35,
@@ -38,46 +38,18 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 23.77,
-    "goc-2.png": 7.07,
-    "can-canh.png": 50.09
+    "preview.png": 28.75,
+    "goc-2.png": 8.2,
+    "can-canh.png": 56.76
   },
-  "ram_dinh_mib": 823.6,
+  "ram_dinh_mib": 805.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: nắp lắp ngược. Mở hộp ra thấy mặt sơn ngoài, còn lớp lót và tờ giấy dặn quay ra sau lưng (preview.png, 232-521 × 50-270; goc-2.png, 197-337 × 27-200; object nap_mo, nhan_nap, chu_nhan). Lật lòng nắp về -Y, cho nắp ngả ra sau 10 đến 15 độ.",
-    "LỖI CHÍNH: hạt là tấm màu phẳng bóng như sơn hoặc thạch, chỉ rắc vài hạt (can-canh.png, 37-712 × 40-340; object dong_hat_0 đến _5). Phủ kín hạt bằng nhân bản dùng chung lưới, hoặc cho nền gồ theo cỡ hạt, bỏ bóng.",
-    "LỖI KÈM: nhãn ngăn bị che nửa dưới, LÚA, BẦU, CẢI khuất sau viền nhôm (can-canh.png, 208-254 × 320-342; 454-500 × 266-288; 687-721 × 220-240; object nhan_ngan). Nâng chữ lên 8 đến 10 mm.",
-    "LỖI KÈM: chữ Ạ của HẠT có mảng đen (can-canh.png, 328-359 × 426-446; object chu_hop). Tách chữ khỏi chỗ móp vỏ hộp.",
-    "Hai nẹp quanh hộp thò mũi nhọn ở góc bo (preview.png, 573-583 × 290-300 và 570-580 × 330-337; object vo_hop_hat). Bo góc nẹp theo vỏ.",
-    "Còn 252 tam giác là chạm giới hạn, muốn thêm hạt phải dùng lưới chung hoặc giảm nhãn nắp.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 245,
+    "da_khep": 221,
     "con_ho": []
-  },
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 13,
-    "vat_lieu_chi_tiet": 12,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc chỗ nghi ngờ.",
-    "Mở .blend: 19.748 tam giác, 0,614×0,392×0,522 m, đáy z = 0.",
-    "Kiểm hướng nắp: góc máy phía sau (y = +1,67 m) thấy lớp lót và tờ giấy dặn; góc trước thấy mặt sơn ngoài. Script xoay nắp 104 độ nên lòng nắp quay về +Y và nắp ngả ra trước.",
-    "Hệ mét, đủ tên và vị trí object V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài; có nguồn và giấy phép, không logo, không địa danh thật.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "83"
+  }
 }

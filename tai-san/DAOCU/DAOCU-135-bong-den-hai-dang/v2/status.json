@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-135",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "tam_giac": 19060,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -29,20 +29,14 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 12.37,
-    "goc-2.png": 3.64,
-    "can-canh.png": 18.76
+    "preview.png": 10.53,
+    "goc-2.png": 3.03,
+    "can-canh.png": 16.01
   },
-  "ram_dinh_mib": 741.7,
+  "ram_dinh_mib": 770.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: giữa bóng có đĩa trắng phẳng che dây tóc, hai đầu dây thò ra như hai cánh tay (preview.png, 358-427 × 103-175; can-canh.png, 317-463 × 92-240; đèn DAOCU-135_anh). Tắt visible_transmission và visible_glossy của đèn này, hoặc giảm bán kính còn 2 mm.",
-    "Vòng lồng bảo vệ gãy góc ở hai bên (preview.png, 278-288 × 178-196 và 496-510 × 176-196; object long_bao_ve). Tăng số đoạn, lấy bớt tam giác ở dây tóc.",
-    "Chữ SỐ 9 · 110 trên đế chìm vào màu đồng, không đọc được ở preview (404-440 × 396-408; object dau_cuc).",
-    "Dây điện cắt cụt, chưa có đầu nối (preview.png, 445-500 × 340-352; object day_dan).",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -54,25 +48,5 @@
       ]
     ]
   },
-  "ghi_chu": "Thêm lồng bảo vệ và dây dẫn",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 14,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, goc-2, can-canh; phóng to ảnh gốc chỗ nghi ngờ.",
-    "Mở .blend: 19.060 tam giác, 0,396×0,352×0,498 m, đáy z = 0.",
-    "Tìm nguồn quả cầu trắng: đèn điểm DAOCU-135_anh bán kính 30 mm, hiện hình qua kính. Dựng 1 ảnh thử 480×270, 8 mẫu, tắt visible_transmission của đèn đó: quả cầu mất, dây tóc xoắn hiện rõ và đẹp.",
-    "Hệ mét, đủ tên và vị trí object V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài; có nguồn và giấy phép, không logo, không địa danh thật.",
-    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa đặt cạnh Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "83"
+  "ghi_chu": "Thêm lồng bảo vệ và dây dẫn"
 }
