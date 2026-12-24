@@ -1,0 +1,233 @@
+[
+ {
+  "ma": "SFX-163",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 16,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,73/1,85/2,1 giây, đỉnh −4 dBFS, không chạm trần, RMS −35,8/−34,4/−25,9 dBFS; biến thể lệch nhau 3,1/7,8/8,5 dB; máy nghe xếp hạng 18/21/67 trên 216.",
+   "Bản thu là đánh lửa bếp ga; máy cho 01 và 02 gần hàn hồ quang, 03 gần bước chân, 84% năng lượng của 03 dưới 300 Hz."
+  ],
+  "loi_con_lai": [
+   "01 và 02 quá mỏng: thêm tiếng ù điện 100 Hz và nổ lách tách dày hơn, nâng RMS lên khoảng −25 dBFS."
+  ],
+  "nhan_xet": "Đúng nhóm tiếng điện nhưng mỏng, vừa đủ dùng; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-164",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 18,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,1/−18,1 dBFS; nối vòng 0,07/0,13; biến thể lệch nhau 10,9 dB; máy nghe xếp hạng 1/2 trên 216.",
+   "Phổ có vạch nổ máy đều suốt vòng, hai biến thể khác hẳn nhau."
+  ],
+  "loi_con_lai": [
+   "01 lấy từ bản thu máy nén khí 386140, dùng chung với SFX-068: nên đổi sang bản thu máy phát."
+  ],
+  "nhan_xet": "Nhận ra máy phát, vòng lặp khít; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-165",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 3,13/3,14/3,16 giây, đỉnh −4 dBFS, không chạm trần, RMS −23,9/−23,0/−22,7 dBFS; biến thể lệch nhau 1,0/0,7/1,2 dB; máy nghe xếp hạng 1/3/3 trên 216.",
+   "Phổ có cú sập ở 0,3 giây rồi các vạch hài tụt dần, tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể gần như một: đổi tốc độ tụt và độ dài đuôi để khác nhau trên 1,5 dB."
+  ],
+  "nhan_xet": "Đúng diễn biến mất điện; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-166",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,0/−22,5 dBFS; nối vòng 0,09/0,03; biến thể lệch nhau 1,1 dB; máy nghe xếp hạng 3/3 trên 216.",
+   "Nền là bản thu bầy ong 400169 phối với lớp tổng hợp, ba mô tả máy cho là gần nhất đều là bầy bay."
+  ],
+  "loi_con_lai": [
+   "Dải cao nhảy 5,7–6,3 dB gần giây 13, hai biến thể gần giống nhau: đổi đoạn thu cho 02 và làm mượt chỗ nhảy."
+  ],
+  "nhan_xet": "Ra tiếng cánh quạt nhỏ nhưng ngả sang bầy ong; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-167",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 18,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,42/1,44/1,44 giây, đỉnh −4 dBFS, không chạm trần, RMS −13,8/−15,0/−13,6 dBFS; biến thể lệch nhau 1,4/2,6/3,8 dB; máy nghe xếp hạng 4/4/5 trên 216.",
+   "Phổ là các nốt đi lên, tổng hợp nguyên bản; các mô tả đứng trên đều là tiếng bíp robot."
+  ],
+  "loi_con_lai": [
+   "Phổ gần SFX-169 (3,9 dB): nên đổi âm sắc một chút."
+  ],
+  "nhan_xet": "Đúng tiếng robot nhỏ vui; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-168",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 18,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,91/1,95/1,91 giây, đỉnh −4 dBFS, không chạm trần, RMS −12,9/−12,9/−12,3 dBFS; biến thể lệch nhau 2,7/1,5/4,2 dB; máy nghe xếp hạng 4/3/2 trên 216.",
+   "Phổ là hai nốt đi xuống, tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+   "Máy cho 01 gần tiếng kim loại kẽo kẹt: giảm độ rung của nốt sau."
+  ],
+  "nhan_xet": "Đúng tiếng robot nhỏ buồn; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-169",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 18,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,51/1,52/1,54 giây, đỉnh −4 dBFS, không chạm trần, RMS −14,4/−14,8/−14,2 dBFS; biến thể lệch nhau 1,8/1,5/2,7 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ là nốt run nhanh, tổng hợp nguyên bản, cả ba biến thể máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03 còn gần 01 (1,5 dB)."
+  ],
+  "nhan_xet": "Rõ là tiếng robot nhỏ sợ; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-170",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 18,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 0,97/0,98/0,96 giây, đỉnh −4 dBFS, không chạm trần, RMS −13,2/−13,6/−13,6 dBFS; biến thể lệch nhau 2,8/1,1/3,6 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ là nốt vút lên như câu hỏi, tổng hợp nguyên bản, cả ba biến thể máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03 còn gần 01 (1,1 dB)."
+  ],
+  "nhan_xet": "Rõ là tiếng robot nhỏ tò mò; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-171",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 2,11/2,11/2,15 giây, đỉnh −4 dBFS, không chạm trần, RMS −28,3/−27,9/−29,7 dBFS; biến thể lệch nhau 4,6/3,3/4,9 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ có nốt rơi và cú chạm, máy nhận đúng cả ba."
+  ],
+  "loi_con_lai": [
+   "Ở 01 và 02 cú chạm mạnh nhất nằm ở 0,06–0,09 giây, trước khi nốt rơi dứt: dời cú chạm về cuối.",
+   "Mức nhỏ, RMS khoảng −29 dBFS."
+  ],
+  "nhan_xet": "Nhận ra được nhưng thứ tự rơi rồi chạm chưa đúng; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-172",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 3,9/3,79/3,9 giây, đỉnh −4 dBFS, không chạm trần, RMS −22,2/−23,7/−22,3 dBFS; biến thể lệch nhau 6,8/2,0/8,4 dB; máy nghe xếp hạng 9/12/19 trên 216.",
+   "Phổ lên đỉnh ở 1,8 giây rồi tụt cao độ như vật bay ngang; máy cho gần đĩa bay và tàu cao tốc."
+  ],
+  "loi_con_lai": [
+   "01 và 03 dùng bản thu xe máy nhỏ, bản 156677 còn dùng ở SFX-213: thêm lớp cánh quạt nhiều vạch 150–600 Hz."
+  ],
+  "nhan_xet": "Đúng dáng bay ngang, chất drone chưa rõ; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

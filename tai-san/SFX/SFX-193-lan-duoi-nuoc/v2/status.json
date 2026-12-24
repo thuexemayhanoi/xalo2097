@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-193",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 118999",
+      "ten": "greenkey-beach.mp3",
+      "nguoi_thu": "JoneagleX",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ddc4d1bba5ebd2c0c0e24f09709a1b949328daf12b7fa2c98561ef8fe84c1ff9"
+    },
+    {
+      "ma": "freesound 190915",
+      "ten": "empty_sink_fill_with_water_washbasin_faucet_hydrophone.wav",
+      "nguoi_thu": "SwampCommand",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ae164120f85824e1dbc8bdd09d755aa4c3ef387589e7b9a887933907c57764e0"
+    },
+    {
+      "ma": "freesound 190918",
+      "ten": "sink_washbasin_faucet_hydrophone05.wav",
+      "nguoi_thu": "SwampCommand",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8496d1db2ccd74b334fbab5c46b3e3af3b88ffe3d9a5651e87bf8a025d18e39a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "underwater ambience with bubbles",
+  "tep": [
+    {
+      "tep": "SFX-193-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.77,
+      "san_dbfs": -29.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00285,
+        0.02861
+      ]
+    },
+    {
+      "tep": "SFX-193-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.36,
+      "san_dbfs": -37.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00311,
+        0.01107
+      ]
+    },
+    {
+      "tep": "SFX-193-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.71,
+      "san_dbfs": -34.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00172,
+        0.03207
+      ]
+    },
+    {
+      "tep": "SFX-193-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.17,
+      "san_dbfs": -42.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0005,
+        0.01262
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19301,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −25,8/−27,7 dBFS; nối vòng 0,1/0,05; biến thể lệch nhau 3,6 dB; máy nghe xếp hạng 6/5 trên 216.",
+    "Bản thu bằng micro dưới nước, không có năng lượng trên 4 kHz; máy cho gần nồi sôi."
+  ],
+  "loi_con_lai": [
+    "Chỗ nối của 01 lệch 5,2 dB ở dải giữa: kéo dài đoạn hòa."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-198",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 21983",
+      "ten": "deepbreath.wav",
+      "nguoi_thu": "billipo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "35b4be64082e68fed4b106f36561252044dbb72adec30acf45e881f1f2bec762"
+    },
+    {
+      "ma": "freesound 202606",
+      "ten": "Male breathing",
+      "nguoi_thu": "zogmachine",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1e91ab370a2149dc732830070364e4a02f1ab5ef91ef035545ab1a7c66ad741d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "breathing inside a space helmet",
+  "tep": [
+    {
+      "tep": "SFX-198-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.61,
+      "san_dbfs": -25.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00055,
+        0.09244
+      ]
+    },
+    {
+      "tep": "SFX-198-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.19,
+      "san_dbfs": -33.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00052,
+        0.02494
+      ]
+    },
+    {
+      "tep": "SFX-198-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.81,
+      "san_dbfs": -29.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00119,
+        0.09979
+      ]
+    },
+    {
+      "tep": "SFX-198-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.13,
+      "san_dbfs": -36.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00159,
+        0.02435
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19801,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 16,
+    "do_day": 12,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,6/−20,8 dBFS; nối vòng 0,01/0,01; biến thể lệch nhau 3,5 dB; máy nghe xếp hạng 18/9 trên 216.",
+    "Phổ có 5–6 nhịp thở đều mỗi vòng, nhưng máy cho gần quái vật và máy khổng lồ."
+  ],
+  "loi_con_lai": [
+    "01 nặng trầm (58% dưới 120 Hz), chỗ nối của 02 lệch 14,6 dB ở dải trầm: cắt dưới 120 Hz, thêm tiếng van và chất hộp kín 500–2.000 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

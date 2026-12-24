@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-189",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 391974",
+      "ten": "Waves and Rocks",
+      "nguoi_thu": "brentsimpson",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9b13fb3b0138fb5d4a1dbbc5980e0e3ad24601ff4a068d323e9a5070f1342ce7"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a ship's bow cutting through water",
+  "tep": [
+    {
+      "tep": "SFX-189-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.89,
+      "san_dbfs": -27.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00291,
+        0.06502
+      ]
+    },
+    {
+      "tep": "SFX-189-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.48,
+      "san_dbfs": -34.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00832,
+        0.01554
+      ]
+    },
+    {
+      "tep": "SFX-189-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.21,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.011,
+        0.06326
+      ]
+    },
+    {
+      "tep": "SFX-189-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.71,
+      "san_dbfs": -35.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00164,
+        0.01653
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18901,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,9/−21,2 dBFS; nối vòng 0,04/0,17; biến thể lệch nhau 1,8 dB; máy nghe xếp hạng 2/2 trên 216.",
+    "Hai biến thể từ một bản thu bờ nước, máy cho sóng vỗ nhỏ đứng đầu."
+  ],
+  "loi_con_lai": [
+    "Nước đánh từng nhịp thay vì rẽ đều, dải cao tụt và bật 9–12 dB: thêm lớp nước chảy đều phía dưới."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

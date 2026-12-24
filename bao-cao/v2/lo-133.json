@@ -1,0 +1,251 @@
+[
+ {
+  "ma": "SFX-196",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 14,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 24,37 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,9 dBFS; hạng máy nghe cũ không dùng vì đã dựng lại.",
+   "Đủ một tệp gần và một tệp xa 24,77 giây, mức dâng tới đỉnh ở 9,4 giây rồi xa dần, đúng dáng phóng."
+  ],
+  "loi_con_lai": [
+   "Dải cao tụt đột ngột 9,5 dB ở 10,45 giây và 13,8 dB ở 20,24 giây: thay bằng đoạn mờ 1–2 giây."
+  ],
+  "nhan_xet": "Đúng yêu cầu 20–30 giây và có bản xa; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Bốn điều kiện đủ: đúng dáng tiếng phóng, không chạm trần, tệp mở được có preview và status.json, nguồn CC0 khớp mã băm; chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-197",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−19,2 dBFS; nối vòng 0,56/0,02; biến thể lệch nhau 1,4 dB; máy nghe xếp hạng 1/3 trên 216.",
+   "Phổ là ầm trầm có tiếng rung kim loại, 01 máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+   "Chỉ khác SFX-199 1,3 dB, hai món cùng dùng ở phim 46: thêm tiếng rung ốc vít rõ hơn."
+  ],
+  "nhan_xet": "Đúng tiếng khoang rung; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Bốn điều kiện đủ: máy nhận hạng 1 và 3, không chạm trần, đủ tệp, nguồn CC0 khớp mã băm; chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-198",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 16,
+   "do_day": 12,
+   "hop_the_gioi": 13,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,6/−20,8 dBFS; nối vòng 0,01/0,01; biến thể lệch nhau 3,5 dB; máy nghe xếp hạng 18/9 trên 216.",
+   "Phổ có 5–6 nhịp thở đều mỗi vòng, nhưng máy cho gần quái vật và máy khổng lồ."
+  ],
+  "loi_con_lai": [
+   "01 nặng trầm (58% dưới 120 Hz), chỗ nối của 02 lệch 14,6 dB ở dải trầm: cắt dưới 120 Hz, thêm tiếng van và chất hộp kín 500–2.000 Hz."
+  ],
+  "nhan_xet": "Có nhịp thở, chất trong mũ còn yếu; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Bốn điều kiện đủ ở mức thô: thấy 5–6 nhịp thở mỗi vòng, không chạm trần, đủ tệp, nguồn CC0 khớp mã băm; chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-199",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,3/−19,2 dBFS; nối vòng 0,14/0,08; biến thể lệch nhau 1,9 dB; máy nghe xếp hạng 86/87 trên 216.",
+   "Máy cho gần núi lửa, vỡ đập, khoang phóng; độ khớp chỉ 0,19–0,20."
+  ],
+  "loi_con_lai": [
+   "Khác SFX-197 1,3 dB, ít hơn cả hai biến thể của chính nó (1,9 dB): thêm lớp lửa xé gió 1–6 kHz lên dần để tách hai món."
+  ],
+  "nhan_xet": "Vừa qua ngưỡng, nên sửa trước khi dùng ở phim 46; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ ở mức thô: đúng loại tiếng ầm lửa gió, không chạm trần, đủ tệp, nguồn CC0 khớp mã băm; còn quá giống SFX-197; chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-201",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 19,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 0,79/0,8/0,82 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,4/−21,1/−21,1 dBFS; biến thể lệch nhau 2,3/4,1/4,2 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ là nốt quét xuống rất nhanh, trọng tâm 4,1–5,2 kHz, lạnh và sắc; tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+   "Trên loa nhỏ có thể gắt."
+  ],
+  "nhan_xet": "Dùng tốt trong phim; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-202",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 16,
+   "hop_the_gioi": 14,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,25/1,25/1,25 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,2/−19,9/−20,8 dBFS; biến thể lệch nhau 2,6/2,8/2,3 dB; máy nghe xếp hạng 1/2/2 trên 216.",
+   "Trọng tâm 361–661 Hz, trầm và ấm hơn hẳn laser địch."
+  ],
+  "loi_con_lai": [
+   "Dài 1,25 giây so với yêu cầu 0,3–1 giây: cắt đuôi về dưới 1 giây.",
+   "Bản thu 155790 phối từ các tiếng không ghi tên: nên thay."
+  ],
+  "nhan_xet": "Đúng tiếng laser phe ta; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-203",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 5,5/5,03/5,5 giây, đỉnh −4 dBFS, không chạm trần, RMS −19,3/−20,6/−18,9 dBFS; biến thể lệch nhau 1,4/1,6/1,7 dB; máy nghe xếp hạng 20/22/3 trên 216.",
+   "Xác nhận tổng hợp nguyên bản, không có bản thu; máy cho 01 và 02 gần tuyết lở và sóng thần, vạch giọng chỉ hơn nền 2,7–4,6 dB."
+  ],
+  "loi_con_lai": [
+   "Giống tiếng ầm hơn tiếng gầm: nâng lớp cổ họng 60–250 Hz có vạch hài thêm khoảng 8 dB, bớt nhiễu nền.",
+   "Dài 5,5 giây, quá yêu cầu 2–5 giây."
+  ],
+  "nhan_xet": "Vừa qua ngưỡng, nên sửa vì là tiếng chính của khủng long; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-204",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 1,31/2,2/2,2/1,93 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,7/−18,1/−19,0/−20,2 dBFS; biến thể lệch nhau 9,8/9,9/1,8/4,9/8,5/9,0 dB; máy nghe xếp hạng 1/1/1/4 trên 216.",
+   "Phổ là tiếng rít và khẹc ngắn, ba trong bốn biến thể máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+   "02 và 03 dài 2,2 giây, hơi quá yêu cầu 0,5–2 giây."
+  ],
+  "nhan_xet": "Rõ là thú săn mồi nhỏ; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-206",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 11,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 5,9/5,9/5,9 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,2/−18,8/−17,2 dBFS; biến thể lệch nhau 3,5/17,0/17,0 dB; máy nghe xếp hạng 1/2/4 trên 216.",
+   "Cả ba biến thể dựng từ còi tàu và còi sương, hai bản dùng chung với SFX-194; 03 không có năng lượng trên 4 kHz đúng kiểu dưới nước."
+  ],
+  "loi_con_lai": [
+   "Máy cho 03 gần còi tàu, đuôi tệp bị cắt: uốn cao độ chậm, thêm lớp cổ họng và cho tắt dần."
+  ],
+  "nhan_xet": "Trầm và lớn nhưng còn lộ chất còi; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-207",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 6,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −22,2/−22,5 dBFS; nối vòng 0,04/0,05; biến thể lệch nhau 1,9 dB; máy nghe xếp hạng 2/2 trên 216.",
+   "Hai biến thể từ một bản thu ong bắp cày, máy cho lò lửa đứng đầu."
+  ],
+  "loi_con_lai": [
+   "Dải trên 1 kHz nhảy 12,7 dB ở 2,77 giây (01) và 12,6 dB ở 2,53 giây (02): cắt bỏ đoạn đầu trước chỗ nhảy.",
+   "Chưa có lớp cánh đập: thêm nhịp 30–60 lần mỗi giây."
+  ],
+  "nhan_xet": "Đúng nhóm côn trùng bay; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

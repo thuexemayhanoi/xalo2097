@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-174",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 164486",
+      "ten": "Wasps.wav",
+      "nguoi_thu": "Adam_N",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b3270a42bf99ec15b03cb4fe469a37ff710865ee9618b260ba8df0ffdc524cda"
+    },
+    {
+      "ma": "freesound 372595",
+      "ten": "More Buzzing.aiff",
+      "nguoi_thu": "simongray",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c25e133513c9b2f664822d1b0524a48d47fc4442dfd646cda1508f9ed2b099da"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a huge close swarm of buzzing drones",
+  "tep": [
+    {
+      "tep": "SFX-174-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.72,
+      "san_dbfs": -22.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01125,
+        0.07734
+      ]
+    },
+    {
+      "tep": "SFX-174-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.41,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00144,
+        0.0138
+      ]
+    },
+    {
+      "tep": "SFX-174-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.75,
+      "san_dbfs": -25.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00777,
+        0.19605
+      ]
+    },
+    {
+      "tep": "SFX-174-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.9,
+      "san_dbfs": -34.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        5e-05,
+        0.01162
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17401,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,7/−22,8 dBFS; nối vòng 0,15/0,04; biến thể lệch nhau 5,5 dB; máy nghe xếp hạng 1/1 trên 216.",
+    "Bản thu ong và ong bắp cày thật, máy nhận đúng ngay cả hai."
+  ],
+  "loi_con_lai": [
+    "02 lặp lại trong vòng (0,46 ở 8,93 giây) và dùng chung bản 164486 với SFX-207."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

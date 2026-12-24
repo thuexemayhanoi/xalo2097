@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-192",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 14,
+   "do_day": 11,
+   "hop_the_gioi": 11,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 3,11/3,66/3,48 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,4/−19,0/−29,3 dBFS; biến thể lệch nhau 14,8/8,6/17,2 dB; máy nghe xếp hạng 2/10/7 trên 216.",
+   "01 là thổi vào micro 123816, 02 có 72% năng lượng dưới 120 Hz và máy cho gần sóng xung kích, 03 là ném đá xuống sông."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể thành ba tiếng khác nhau (lệch 8,6–17,2 dB): dựng lại 02 và 03 từ sóng lớn, sông, thác CC0 sẵn có theo thứ tự dâng, tràn qua, chảy xuống."
+  ],
+  "nhan_xet": "Chưa ra nước dâng qua đê, chưa đạt; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

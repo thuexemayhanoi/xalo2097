@@ -1,0 +1,89 @@
+{
+  "ma": "SFX-214",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "hundreds of robots marching in unison, metallic stomps",
+  "tep": [
+    {
+      "tep": "SFX-214-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.35,
+      "san_dbfs": -33.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00102,
+        0.06104
+      ]
+    },
+    {
+      "tep": "SFX-214-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.65,
+      "san_dbfs": -40.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00055,
+        0.01261
+      ]
+    },
+    {
+      "tep": "SFX-214-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.74,
+      "san_dbfs": -33.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00039,
+        0.0592
+      ]
+    },
+    {
+      "tep": "SFX-214-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.9,
+      "san_dbfs": -39.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        7e-05,
+        0.01434
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21401,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,4/−20,7 dBFS; nối vòng 0,02/0,01; biến thể lệch nhau 0,4 dB; máy nghe xếp hạng 6/4 trên 216.",
+    "Phổ có 34 và 36 bước đều trong 20 giây; máy cho gần bước chân khổng lồ."
+  ],
+  "loi_con_lai": [
+    "Mẫu bước lặp y nguyên mỗi 3,5 giây (tương quan 0,93–0,96), hai biến thể gần như một: làm lệch nhẹ mức và thời điểm từng bước, đổi nhịp cho 02."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-165",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "sudden power outage, machines shutting down",
+  "tep": [
+    {
+      "tep": "SFX-165-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.129,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.87,
+      "san_dbfs": -47.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-165-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.204,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.3,
+      "san_dbfs": -59.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-165-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.142,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.02,
+      "san_dbfs": -45.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-165-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.222,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.11,
+      "san_dbfs": -58.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-165-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.16,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.66,
+      "san_dbfs": -44.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-165-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.245,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.71,
+      "san_dbfs": -57.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16501,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 3,13/3,14/3,16 giây, đỉnh −4 dBFS, không chạm trần, RMS −23,9/−23,0/−22,7 dBFS; biến thể lệch nhau 1,0/0,7/1,2 dB; máy nghe xếp hạng 1/3/3 trên 216.",
+    "Phổ có cú sập ở 0,3 giây rồi các vạch hài tụt dần, tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể gần như một: đổi tốc độ tụt và độ dài đuôi để khác nhau trên 1,5 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

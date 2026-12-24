@@ -1,0 +1,127 @@
+{
+  "ma": "SFX-216",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 161578",
+      "ten": "sfx-car-start-1.wav",
+      "nguoi_thu": "davilca",
+      "giay_phep": "CC0 1.0",
+      "sha256": "de216b12b6bfe35946a20ed23fc1285e54d6a0cacb8bfe47559f6299b71c67d4"
+    },
+    {
+      "ma": "freesound 162523",
+      "ten": "23_StartISmall_4062.wav",
+      "nguoi_thu": "Chippy569",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0be45bc3347fd652e2a8eeac35ef24fdc73fbf6f77d5cc3072edb0c3732337ad"
+    },
+    {
+      "ma": "freesound 265311",
+      "ten": "Fumbling around in toolbox",
+      "nguoi_thu": "GreekIrish",
+      "giay_phep": "CC0 1.0",
+      "sha256": "90ed024964c2feeb579acb2d7b9db3857ae21126c3b44f84a6b147916083c6c5"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    },
+    {
+      "ma": "freesound 360510",
+      "ten": "Metal sound 3 (mutters and screws)",
+      "nguoi_thu": "chrillz3r",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8857e2e4e0a051f413178e23e427a82a28d75d9013e29f10b1363ed58791dcc3"
+    },
+    {
+      "ma": "freesound 386370",
+      "ten": "Power hammer - Billeter Klunz 50kg - Suction vent start long",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d6e8043dc2fa9a4b25cce61806a5d04424467ea38f7a02cc178724d267bbb4b2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "metal pieces flying together and assembling, then a truck engine starting",
+  "tep": [
+    {
+      "tep": "SFX-216-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 9.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.78,
+      "san_dbfs": -40.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-216-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 9.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.64,
+      "san_dbfs": -47.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-216-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 9.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.8,
+      "san_dbfs": -41.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-216-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 9.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.36,
+      "san_dbfs": -47.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21601,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 9,9/9,9 giây, đỉnh −4 dBFS, không chạm trần, RMS −22,8/−23,8 dBFS; biến thể lệch nhau 3,0 dB; máy nghe xếp hạng 3/6 trên 216.",
+    "Mảnh kim loại dày dần rồi động cơ nổ tới hết tệp, đúng yêu cầu; máy cho gần đâm xe."
+  ],
+  "loi_con_lai": [
+    "Ở 02 động cơ vào đột ngột ở 5,79 giây: cho vào dần 0,5 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}

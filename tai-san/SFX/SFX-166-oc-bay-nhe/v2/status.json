@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-166",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 400169",
+      "ten": "20170821 MS-stereo: Aspen tree bee swarm",
+      "nguoi_thu": "chromakei",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f13347fc33d2da8b31a04a5ddf169e4f85afe6016bc71fb803998819f7c50383"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a small drone hovering quietly",
+  "tep": [
+    {
+      "tep": "SFX-166-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.02,
+      "san_dbfs": -25.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00725,
+        0.08105
+      ]
+    },
+    {
+      "tep": "SFX-166-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -13.78,
+      "rms_dbfs": -29.02,
+      "san_dbfs": -31.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00183,
+        0.01164
+      ]
+    },
+    {
+      "tep": "SFX-166-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.47,
+      "san_dbfs": -24.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00349,
+        0.10354
+      ]
+    },
+    {
+      "tep": "SFX-166-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.67,
+      "rms_dbfs": -27.47,
+      "san_dbfs": -29.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00142,
+        0.0142
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16601,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,0/−22,5 dBFS; nối vòng 0,09/0,03; biến thể lệch nhau 1,1 dB; máy nghe xếp hạng 3/3 trên 216.",
+    "Nền là bản thu bầy ong 400169 phối với lớp tổng hợp, ba mô tả máy cho là gần nhất đều là bầy bay."
+  ],
+  "loi_con_lai": [
+    "Dải cao nhảy 5,7–6,3 dB gần giây 13, hai biến thể gần giống nhau: đổi đoạn thu cho 02 và làm mượt chỗ nhảy."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

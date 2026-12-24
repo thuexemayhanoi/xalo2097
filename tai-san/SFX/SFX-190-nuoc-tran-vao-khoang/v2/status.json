@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-190",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 383775",
+      "ten": "Large River Rushing",
+      "nguoi_thu": "deleted_user_7146007",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1894ae345ad7b957cac09acb2cc59722378ac7097cbbf46f8262b50c17686a9b"
+    },
+    {
+      "ma": "freesound 394327",
+      "ten": "Water Leaking.wav",
+      "nguoi_thu": "mathewmfernandez",
+      "giay_phep": "CC0 1.0",
+      "sha256": "abb2301b3f6d259175c7b858dc1f38a79ce83b9f9b1c7dab81f081247feb0bae"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "water flooding into a ship compartment",
+  "tep": [
+    {
+      "tep": "SFX-190-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.09,
+      "san_dbfs": -25.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01745,
+        0.24887
+      ]
+    },
+    {
+      "tep": "SFX-190-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.75,
+      "san_dbfs": -31.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00585,
+        0.03487
+      ]
+    },
+    {
+      "tep": "SFX-190-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.44,
+      "san_dbfs": -18.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.03032,
+        0.21301
+      ]
+    },
+    {
+      "tep": "SFX-190-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.03,
+      "san_dbfs": -25.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01524,
+        0.03417
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19001,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,1/−17,4 dBFS; nối vòng 0,07/0,14; biến thể lệch nhau 7,6 dB; máy nghe xếp hạng 1/2 trên 216.",
+    "Phổ của 01 là dòng nước đổ mạnh, 02 đều như tiếng rè và lặp ở 9,88 giây."
+  ],
+  "loi_con_lai": [
+    "02 cần tiếng ục và va vào vách để ra khoang kín."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

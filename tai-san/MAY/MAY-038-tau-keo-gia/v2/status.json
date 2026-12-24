@@ -1,0 +1,74 @@
+{
+  "ma": "MAY-038",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 147984,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    16.971,
+    33.514,
+    17.314
+  ],
+  "kich_thuoc_v2_m": [
+    17.984,
+    35.248,
+    15.736
+  ],
+  "object_v1_giu_ten": 29,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 20,
+  "khop": [
+    "MAY-038_khop_chan_vit",
+    "MAY-038_khop_banh_lai",
+    "MAY-038_khop_thanh_quet",
+    "MAY-038_khop_den_pha_mai",
+    "MAY-038_khop_cua_man"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-038.blend"
+  ],
+  "vat_lieu": [
+    "MAY-038_VL-001",
+    "MAY-038_VL-009",
+    "MAY-038_VL-010",
+    "MAY-038_VL-017",
+    "MAY-038_VL-021",
+    "MAY-038_VL-034",
+    "MAY-038_bun_uot",
+    "MAY-038_cam_phao",
+    "MAY-038_co_dai",
+    "MAY-038_da_cu",
+    "MAY-038_day_thung",
+    "MAY-038_nen_so",
+    "MAY-038_reu",
+    "MAY-038_reu_vang",
+    "MAY-038_rong_bien",
+    "MAY-038_san_tau",
+    "MAY-038_son_day_tau",
+    "MAY-038_son_kem",
+    "MAY-038_son_vo_tau",
+    "MAY-038_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 38,
+  "giay_render": {
+    "preview.png": 40.25,
+    "goc-02.png": 35.71,
+    "goc-03.png": 25.99,
+    "goc-04.png": 30.16,
+    "can-canh.png": 21.84,
+    "turn.mp4": 199.1
+  },
+  "ram_dinh_mib": 1061.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-038",
+  "ghi_chu": "Tàu kéo già nằm nghiêng trên bùn. Khớp: chân vịt, bánh lái, thanh quét, đèn pha mái, cửa mạn."
+}

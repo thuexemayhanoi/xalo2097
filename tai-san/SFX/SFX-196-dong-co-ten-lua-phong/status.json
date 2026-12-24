@@ -1,0 +1,13 @@
+{
+  "ma": "SFX-196",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Bốn điều kiện đủ: đúng dáng tiếng phóng, không chạm trần, tệp mở được có preview và status.json, nguồn CC0 khớp mã băm; chưa có người nghe.",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-167",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a cute small robot happy chirping beeps",
+  "tep": [
+    {
+      "tep": "SFX-167-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.419,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.75,
+      "san_dbfs": -47.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-167-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.698,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.04,
+      "san_dbfs": -54.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-167-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.44,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.99,
+      "san_dbfs": -48.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-167-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.626,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.44,
+      "san_dbfs": -57.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-167-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.441,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.63,
+      "san_dbfs": -47.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-167-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.691,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.25,
+      "san_dbfs": -55.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16701,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 18,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 1,42/1,44/1,44 giây, đỉnh −4 dBFS, không chạm trần, RMS −13,8/−15,0/−13,6 dBFS; biến thể lệch nhau 1,4/2,6/3,8 dB; máy nghe xếp hạng 4/4/5 trên 216.",
+    "Phổ là các nốt đi lên, tổng hợp nguyên bản; các mô tả đứng trên đều là tiếng bíp robot."
+  ],
+  "loi_con_lai": [
+    "Phổ gần SFX-169 (3,9 dB): nên đổi âm sắc một chút."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

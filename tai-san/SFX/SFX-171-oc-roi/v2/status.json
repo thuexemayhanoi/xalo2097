@@ -1,0 +1,120 @@
+{
+  "ma": "SFX-171",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 188397",
+      "ten": "cancrush6.flac",
+      "nguoi_thu": "wjoojoo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "625a38e1603118fc09d05f63d8ff2886cf033c53f7011f7f62de34c74528e9fc"
+    },
+    {
+      "ma": "freesound 346168",
+      "ten": "Coin Drop.wav",
+      "nguoi_thu": "VSokorelos",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0247fa01ff017ded28a0af4fc8057286ffd3edc13584e7fa0f4c5d4ce54ad710"
+    },
+    {
+      "ma": "freesound 383450",
+      "ten": "Crushing Aluminum Can",
+      "nguoi_thu": "deleted_user_7146007",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e4b4a5abafe69f9b09d81bb8aeda0413d1deff30e72005fa0833898a41f9be8b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a small gadget falling and clattering on the floor",
+  "tep": [
+    {
+      "tep": "SFX-171-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.114,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.27,
+      "san_dbfs": -64.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-171-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.12,
+      "san_dbfs": -58.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-171-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.107,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.89,
+      "san_dbfs": -66.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-171-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.23,
+      "san_dbfs": -62.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-171-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.15,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.67,
+      "san_dbfs": -53.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-171-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.3,
+      "dinh_dbfs": -13.87,
+      "rms_dbfs": -34.67,
+      "san_dbfs": -52.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17101,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 2,11/2,11/2,15 giây, đỉnh −4 dBFS, không chạm trần, RMS −28,3/−27,9/−29,7 dBFS; biến thể lệch nhau 4,6/3,3/4,9 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+    "Phổ có nốt rơi và cú chạm, máy nhận đúng cả ba."
+  ],
+  "loi_con_lai": [
+    "Ở 01 và 02 cú chạm mạnh nhất nằm ở 0,06–0,09 giây, trước khi nốt rơi dứt: dời cú chạm về cuối.",
+    "Mức nhỏ, RMS khoảng −29 dBFS."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

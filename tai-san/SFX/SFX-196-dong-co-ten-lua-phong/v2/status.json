@@ -1,0 +1,72 @@
+{
+  "ma": "SFX-196",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 187708",
+      "ten": "F-15 Launch.flac",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "76e60a3c64ecc1f57dc1fc1cc529b39ce3a9b3e1b5dc5b877586487cdc832e3b"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 1,
+  "mo_ta_nghe": "a rocket launch, roaring engines",
+  "tep": [
+    {
+      "tep": "SFX-196-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 24.366,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.89,
+      "san_dbfs": -43.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-196-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 24.767,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.52,
+      "san_dbfs": -56.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19601,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 14,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 24,37 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,9 dBFS; hạng máy nghe cũ không dùng vì đã dựng lại.",
+    "Đủ một tệp gần và một tệp xa 24,77 giây, mức dâng tới đỉnh ở 9,4 giây rồi xa dần, đúng dáng phóng."
+  ],
+  "loi_con_lai": [
+    "Dải cao tụt đột ngột 9,5 dB ở 10,45 giây và 13,8 dB ở 20,24 giây: thay bằng đoạn mờ 1–2 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

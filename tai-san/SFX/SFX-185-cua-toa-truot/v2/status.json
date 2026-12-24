@@ -1,0 +1,106 @@
+{
+  "ma": "SFX-185",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 406190",
+      "ten": "door heavy sliding open close hotel balcony door with rubber insulation cracking roomy roo",
+      "nguoi_thu": "kyles",
+      "giay_phep": "CC0 1.0",
+      "sha256": "be49ddeb0809af4beb2e5f98a611fb4269e1d06c58d5013cb4220dcfe7833945"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a heavy sliding train door",
+  "tep": [
+    {
+      "tep": "SFX-185-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.549,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.59,
+      "san_dbfs": -44.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-185-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.06,
+      "san_dbfs": -61.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-185-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.537,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -27.25,
+      "san_dbfs": -44.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-185-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.87,
+      "san_dbfs": -60.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-185-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.524,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.01,
+      "san_dbfs": -45.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-185-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.15,
+      "san_dbfs": -60.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18501,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 3,55/3,54/3,52 giây, đỉnh −4 dBFS, không chạm trần, RMS −27,6/−27,3/−28,0 dBFS; biến thể lệch nhau 2,1/2,8/3,4 dB; máy nghe xếp hạng 4/4/4 trên 216.",
+    "Phổ có đoạn trượt rồi cú khép; máy cho gần thanh chắn và cửa cuốn."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể từ một bản thu cửa ban công: thêm hơi khí nén và bản thu thứ hai.",
+    "Tên bản thu 406190 trong status.json bị rút ngắn, cần ghi đủ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

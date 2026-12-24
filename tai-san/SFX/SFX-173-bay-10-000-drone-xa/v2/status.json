@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-173",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 170761",
+      "ten": "bees.mp3",
+      "nguoi_thu": "esperar",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ff510cfa91ee13d0063fdc7fb3cedef6b075e32c25a6821d79a0a064b3b7a230"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a distant swarm of drones buzzing",
+  "tep": [
+    {
+      "tep": "SFX-173-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.79,
+      "san_dbfs": -19.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.03484,
+        0.08803
+      ]
+    },
+    {
+      "tep": "SFX-173-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.02,
+      "san_dbfs": -27.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00555,
+        0.00991
+      ]
+    },
+    {
+      "tep": "SFX-173-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.43,
+      "san_dbfs": -19.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00285,
+        0.07645
+      ]
+    },
+    {
+      "tep": "SFX-173-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.63,
+      "san_dbfs": -26.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00042,
+        0.01091
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17301,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,8/−17,4 dBFS; nối vòng 0,4/0,04; biến thể lệch nhau 3,1 dB; máy nghe xếp hạng 3/3 trên 216.",
+    "Bản thu duy nhất 170761 là người nhại tiếng ong bằng miệng; 90–92% năng lượng dưới 300 Hz, máy xếp lò lửa đứng đầu."
+  ],
+  "loi_con_lai": [
+    "01 lặp lại trong vòng (tương quan 0,53 ở 9,68 giây): dùng bản thu bầy ong thật của SFX-174 lọc xa để thay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

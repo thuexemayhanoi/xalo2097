@@ -1,0 +1,98 @@
+{
+  "ma": "SFX-207",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 164486",
+      "ten": "Wasps.wav",
+      "nguoi_thu": "Adam_N",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b3270a42bf99ec15b03cb4fe469a37ff710865ee9618b260ba8df0ffdc524cda"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a swarm of giant insects with flapping wings",
+  "tep": [
+    {
+      "tep": "SFX-207-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.22,
+      "san_dbfs": -28.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00643,
+        0.15687
+      ]
+    },
+    {
+      "tep": "SFX-207-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.01,
+      "san_dbfs": -36.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00066,
+        0.01394
+      ]
+    },
+    {
+      "tep": "SFX-207-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.49,
+      "san_dbfs": -29.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00648,
+        0.14317
+      ]
+    },
+    {
+      "tep": "SFX-207-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.11,
+      "san_dbfs": -38.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00056,
+        0.0142
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20701,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 6,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −22,2/−22,5 dBFS; nối vòng 0,04/0,05; biến thể lệch nhau 1,9 dB; máy nghe xếp hạng 2/2 trên 216.",
+    "Hai biến thể từ một bản thu ong bắp cày, máy cho lò lửa đứng đầu."
+  ],
+  "loi_con_lai": [
+    "Dải trên 1 kHz nhảy 12,7 dB ở 2,77 giây (01) và 12,6 dB ở 2,53 giây (02): cắt bỏ đoạn đầu trước chỗ nhảy.",
+    "Chưa có lớp cánh đập: thêm nhịp 30–60 lần mỗi giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

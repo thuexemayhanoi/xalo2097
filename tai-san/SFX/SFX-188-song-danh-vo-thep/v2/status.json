@@ -1,0 +1,120 @@
+{
+  "ma": "SFX-188",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 123816",
+      "ten": "ocean_waves.wav",
+      "nguoi_thu": "LyricMuse",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3606b1192d1a310c207578791057177efe8cd8b80a76ec1758e8e7b1b07c82d7"
+    },
+    {
+      "ma": "freesound 222468",
+      "ten": "Furious sea-waves hit coast's rocks",
+      "nguoi_thu": "theodoros_mix",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e435b18794522cd8ddc9ad183ef9118575b6dc63b5d5737af94dd63a13b68660"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "waves hitting the steel hull of a ship",
+  "tep": [
+    {
+      "tep": "SFX-188-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.29,
+      "san_dbfs": -46.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-188-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.95,
+      "san_dbfs": -44.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-188-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.048,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.98,
+      "san_dbfs": -40.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-188-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.207,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.6,
+      "san_dbfs": -53.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-188-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.82,
+      "san_dbfs": -47.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-188-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.49,
+      "san_dbfs": -46.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18801,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 4,3/4,05/4,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−21,0/−17,8 dBFS; biến thể lệch nhau 7,9/1,5/6,7 dB; máy nghe xếp hạng 7/6/7 trên 216.",
+    "Phổ là một khối nước đều, đỉnh chỉ vọt 7,6–9,2 dB; máy cho gần tuyết lở và sóng thần."
+  ],
+  "loi_con_lai": [
+    "Không thấy cú đập vào thép: thêm cú trầm và ngân vỏ tàu 80–400 Hz ngay đầu tệp.",
+    "02 dùng bản thu thổi vào micro 123816: thay bằng sóng thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

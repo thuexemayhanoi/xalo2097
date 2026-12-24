@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-206",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 37915",
+      "ten": "fog horn sample(wet).wav",
+      "nguoi_thu": "kathol",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8315c9e4dd07076eff334618242d7c9c60de5a1adf847a3be05b119fa73a6f3e"
+    },
+    {
+      "ma": "freesound 317386",
+      "ten": "Ocean Cruise Liner Ship",
+      "nguoi_thu": "TiredHippo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "bc5e311800c7f1946b2044f3f0d3e1440d86e000e7873fd7e6e6ef9e05fb7dfe"
+    },
+    {
+      "ma": "freesound 346108",
+      "ten": "Boat Horn",
+      "nguoi_thu": "limetoe",
+      "giay_phep": "CC0 1.0",
+      "sha256": "682817099da758cb64fa0173be2f8871d0ea29caa4f4f5702baf851aa818b628"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a giant sea monster bellowing deep roar",
+  "tep": [
+    {
+      "tep": "SFX-206-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.21,
+      "san_dbfs": -30.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-206-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.96,
+      "san_dbfs": -40.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-206-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.8,
+      "san_dbfs": -32.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-206-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.03,
+      "san_dbfs": -36.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-206-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.18,
+      "san_dbfs": -25.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-206-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.23,
+      "san_dbfs": -31.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20601,
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 11,
+    "ky_thuat": 7,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 5,9/5,9/5,9 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,2/−18,8/−17,2 dBFS; biến thể lệch nhau 3,5/17,0/17,0 dB; máy nghe xếp hạng 1/2/4 trên 216.",
+    "Cả ba biến thể dựng từ còi tàu và còi sương, hai bản dùng chung với SFX-194; 03 không có năng lượng trên 4 kHz đúng kiểu dưới nước."
+  ],
+  "loi_con_lai": [
+    "Máy cho 03 gần còi tàu, đuôi tệp bị cắt: uốn cao độ chậm, thêm lớp cổ họng và cho tắt dần."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

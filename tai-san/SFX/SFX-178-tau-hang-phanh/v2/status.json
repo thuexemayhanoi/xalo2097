@@ -1,0 +1,105 @@
+{
+  "ma": "SFX-178",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 420655",
+      "ten": "Train-1_Arrival_Outside_Screech_Steam.wav",
+      "nguoi_thu": "LamaMakesMusic",
+      "giay_phep": "CC0 1.0",
+      "sha256": "95d7f47841dc79b13553e8930a8597f7e18eb12be9315cbcf95b04e01544ce15"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a train braking with screeching wheels",
+  "tep": [
+    {
+      "tep": "SFX-178-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.14,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.36,
+      "san_dbfs": -33.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-178-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.275,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.63,
+      "san_dbfs": -50.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-178-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.134,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.19,
+      "san_dbfs": -33.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-178-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.276,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.23,
+      "san_dbfs": -51.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-178-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.146,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.14,
+      "san_dbfs": -34.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-178-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.21,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.38,
+      "san_dbfs": -53.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17801,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 4,14/4,13/4,15 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,4/−17,2/−18,1 dBFS; biến thể lệch nhau 2,8/3,6/6,0 dB; máy nghe xếp hạng 1/2/2 trên 216.",
+    "Phổ là tiếng rít dài, 93–94% năng lượng trên 4 kHz."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể cắt từ một bản thu, thiếu thân dưới và bản xa mất tới 13–15 dB: thêm lớp ầm bánh thép 100–500 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,98 @@
+{
+  "ma": "SFX-203",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a huge dinosaur roaring",
+  "tep": [
+    {
+      "tep": "SFX-203-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.32,
+      "san_dbfs": -55.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-203-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.0,
+      "san_dbfs": -55.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-203-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.027,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.56,
+      "san_dbfs": -60.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-203-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.09,
+      "san_dbfs": -69.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-203-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 5.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.94,
+      "san_dbfs": -45.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-203-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 5.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.22,
+      "san_dbfs": -48.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20301,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 5,5/5,03/5,5 giây, đỉnh −4 dBFS, không chạm trần, RMS −19,3/−20,6/−18,9 dBFS; biến thể lệch nhau 1,4/1,6/1,7 dB; máy nghe xếp hạng 20/22/3 trên 216.",
+    "Xác nhận tổng hợp nguyên bản, không có bản thu; máy cho 01 và 02 gần tuyết lở và sóng thần, vạch giọng chỉ hơn nền 2,7–4,6 dB."
+  ],
+  "loi_con_lai": [
+    "Giống tiếng ầm hơn tiếng gầm: nâng lớp cổ họng 60–250 Hz có vạch hài thêm khoảng 8 dB, bớt nhiễu nền.",
+    "Dài 5,5 giây, quá yêu cầu 2–5 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

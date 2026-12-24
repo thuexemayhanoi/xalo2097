@@ -1,0 +1,30 @@
+[
+ {
+  "ma": "SFX-200",
+  "diem": {
+   "nhan_ra": 11,
+   "thoi_luong_nhip": 13,
+   "do_day": 11,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,8/−16,7 dBFS; nối vòng 0,3/0,06; biến thể lệch nhau 0,6 dB; máy nghe xếp hạng 18/21 trên 216.",
+   "RMS −16,8 dBFS, to hơn cả máy phát điện SFX-164 (−17,1); 97–98% năng lượng dưới 120 Hz, máy cho gần lò lửa và máy phát."
+  ],
+  "loi_con_lai": [
+   "Không phải gần như im lặng: hạ RMS về khoảng −45 đến −40 dBFS, bớt ù 26–110 Hz, thêm tiếng vỏ tàu rất nhỏ 200–800 Hz.",
+   "Hai biến thể gần như một: làm lệch trên 1,5 dB."
+  ],
+  "nhan_xet": "Sai mức so với tên món, chưa đạt; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": false,
+   "qa": "Trượt điều kiện 1: tên là gần như im lặng nhưng RMS −16,8 dBFS, to hơn máy phát điện SFX-164; ba điều kiện còn lại đủ; chưa có người nghe."
+  }
+ }
+]

@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-164",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 386140",
+      "ten": "Air compressor - Start run",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ec025cd1af1edc5d1e006d949c5434dc40908e31e4722f4ae809200f816be69e"
+    },
+    {
+      "ma": "freesound 406110",
+      "ten": "Generator.wav",
+      "nguoi_thu": "Yin_Yang_Jake007",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7c61dac76463242ac6966152678b555812211d56aa9d3727f7b72c3b9d57a896"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a gasoline power generator running",
+  "tep": [
+    {
+      "tep": "SFX-164-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.11,
+      "san_dbfs": -18.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00346,
+        0.05253
+      ]
+    },
+    {
+      "tep": "SFX-164-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.21,
+      "san_dbfs": -26.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00613,
+        0.01262
+      ]
+    },
+    {
+      "tep": "SFX-164-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.08,
+      "san_dbfs": -19.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01695,
+        0.13478
+      ]
+    },
+    {
+      "tep": "SFX-164-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.09,
+      "san_dbfs": -28.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00334,
+        0.03408
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16401,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 18,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,1/−18,1 dBFS; nối vòng 0,07/0,13; biến thể lệch nhau 10,9 dB; máy nghe xếp hạng 1/2 trên 216.",
+    "Phổ có vạch nổ máy đều suốt vòng, hai biến thể khác hẳn nhau."
+  ],
+  "loi_con_lai": [
+    "01 lấy từ bản thu máy nén khí 386140, dùng chung với SFX-068: nên đổi sang bản thu máy phát."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-197",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 232882",
+      "ten": "cardboard_factory_machine-014.wav",
+      "nguoi_thu": "lagezon",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d90aaaa94506cce03c80c69127dbe2910a28547c1d3f5b5d9db2505e7ad1eb2d"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 360510",
+      "ten": "Metal sound 3 (mutters and screws)",
+      "nguoi_thu": "chrillz3r",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8857e2e4e0a051f413178e23e427a82a28d75d9013e29f10b1363ed58791dcc3"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "inside a violently shaking rocket cabin",
+  "tep": [
+    {
+      "tep": "SFX-197-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.33,
+      "san_dbfs": -19.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.05133,
+        0.092
+      ]
+    },
+    {
+      "tep": "SFX-197-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.37,
+      "san_dbfs": -27.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0069,
+        0.01576
+      ]
+    },
+    {
+      "tep": "SFX-197-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.22,
+      "san_dbfs": -21.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00204,
+        0.08875
+      ]
+    },
+    {
+      "tep": "SFX-197-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.26,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00146,
+        0.01659
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19701,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−19,2 dBFS; nối vòng 0,56/0,02; biến thể lệch nhau 1,4 dB; máy nghe xếp hạng 1/3 trên 216.",
+    "Phổ là ầm trầm có tiếng rung kim loại, 01 máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+    "Chỉ khác SFX-199 1,3 dB, hai món cùng dùng ở phim 46: thêm tiếng rung ốc vít rõ hơn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-181",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340522",
+      "ten": "Metallic_Scraping_Broad_Strokes.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "efe7768137c8c7655d363fa7878170531addcb9857e83313fb6fef98f2ad8348"
+    },
+    {
+      "ma": "freesound 400093",
+      "ten": "train-braking.wav",
+      "nguoi_thu": "Radio_fragola_gorizia",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f6b7e5af829ea2bafcec54829cadf054d41d8334347095273fa04212b1781fd9"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "failing train brakes grinding and screeching",
+  "tep": [
+    {
+      "tep": "SFX-181-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.196,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.58,
+      "san_dbfs": -29.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-181-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.39,
+      "san_dbfs": -49.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-181-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.185,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.87,
+      "san_dbfs": -30.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-181-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.85,
+      "san_dbfs": -48.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-181-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.184,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.81,
+      "san_dbfs": -29.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-181-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.12,
+      "san_dbfs": -49.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18101,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 4,2/4,19/4,18 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,6/−17,9/−16,8 dBFS; biến thể lệch nhau 1,5/1,2/1,6 dB; máy nghe xếp hạng 2/2/2 trên 216.",
+    "Phổ là tiếng rít kim loại kéo dài."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể từ một bản thu, đường mức phẳng (4 dB): thêm đoạn giật và nhả để ra phanh hỏng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

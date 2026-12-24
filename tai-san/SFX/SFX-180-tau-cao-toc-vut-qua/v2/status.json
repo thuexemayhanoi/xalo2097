@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-180",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 174882",
+      "ten": "Train Flies by Station.",
+      "nguoi_thu": "animationIsaac",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c097e2f3f59adebc9bc940eb2f3f34a16fb2dd7f0800aba65b4dcceb3f12b8a4"
+    },
+    {
+      "ma": "freesound 277368",
+      "ten": "Train is passing by",
+      "nguoi_thu": "jumpel",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6eee832872a3a74fe0888a05cf99106ff7a33a1507eddba98f02bbd8eb460404"
+    },
+    {
+      "ma": "freesound 380670",
+      "ten": "ICE Train 1",
+      "nguoi_thu": "simgo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9295b28021ca4ed28e4882e262d39004e7e05f8fdcf6f22fa9ba4452f7a69faa"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a high speed train passing by very fast",
+  "tep": [
+    {
+      "tep": "SFX-180-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.217,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.12,
+      "san_dbfs": -54.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-180-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.273,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.54,
+      "san_dbfs": -54.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-180-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.232,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.08,
+      "san_dbfs": -56.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-180-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.92,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-180-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.181,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.18,
+      "san_dbfs": -45.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-180-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.33,
+      "san_dbfs": -54.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18001,
+  "diem_qa": 89,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 17,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 4,22/4,23/4,18 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,1/−20,1/−18,2 dBFS; biến thể lệch nhau 6,9/7,5/4,5 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+    "Phổ phồng lên rồi tắt đúng dáng tàu vụt qua, bản thu là tàu nhanh thật."
+  ],
+  "loi_con_lai": [
+    "Hơi dài hơn 4 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

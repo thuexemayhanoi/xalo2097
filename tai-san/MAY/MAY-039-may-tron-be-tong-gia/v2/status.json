@@ -1,0 +1,73 @@
+{
+  "ma": "MAY-039",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 120712,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.637,
+    5.593,
+    2.691
+  ],
+  "kich_thuoc_v2_m": [
+    2.579,
+    5.996,
+    2.543
+  ],
+  "object_v1_giu_ten": 34,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 9,
+  "khop": [
+    "MAY-039_bon_quay_cham",
+    "MAY-039_khop_mang_do",
+    "MAY-039_khop_lai_T",
+    "MAY-039_khop_banh_1",
+    "MAY-039_khop_lai_P",
+    "MAY-039_khop_banh_2",
+    "MAY-039_khop_banh_3",
+    "MAY-039_khop_banh_4",
+    "MAY-039_khop_banh_5",
+    "MAY-039_khop_banh_6"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-039.blend"
+  ],
+  "vat_lieu": [
+    "MAY-039_VL-001",
+    "MAY-039_VL-010",
+    "MAY-039_VL-017",
+    "MAY-039_VL-021",
+    "MAY-039_be_tong_kho",
+    "MAY-039_co_dai",
+    "MAY-039_da_cu",
+    "MAY-039_gam_xe",
+    "MAY-039_nen_so",
+    "MAY-039_reu",
+    "MAY-039_reu_vang",
+    "MAY-039_son_dam",
+    "MAY-039_son_vo",
+    "MAY-039_thep_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 39,
+  "giay_render": {
+    "preview.png": 73.61,
+    "goc-02.png": 51.05,
+    "goc-03.png": 29.74,
+    "goc-04.png": 34.66,
+    "can-canh.png": 64.13,
+    "turn.mp4": 237.3
+  },
+  "ram_dinh_mib": 1022.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-039",
+  "ghi_chu": "Máy trộn bê tông già: bồn quay rất chậm, 120 độ trong cả đoạn thử. Khớp: bồn, máng đổ, sáu bánh, lái."
+}

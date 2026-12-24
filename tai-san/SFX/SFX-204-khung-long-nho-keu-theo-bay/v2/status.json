@@ -1,0 +1,139 @@
+{
+  "ma": "SFX-204",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 154636",
+      "ten": "Velociraptor_Hiss.aif",
+      "nguoi_thu": "crcavol",
+      "giay_phep": "CC0 1.0",
+      "sha256": "136d0a44f305bd6dc954a6a0ea2f75fef0a14f0f13572ddb28a6e537128607de"
+    },
+    {
+      "ma": "freesound 340940",
+      "ten": "screech.wav",
+      "nguoi_thu": "Chesshunter",
+      "giay_phep": "CC0 1.0",
+      "sha256": "93d86d1664547f18ad209b2225935e3cd30e8fa31f975ade39b559aa5e57ff34"
+    },
+    {
+      "ma": "freesound 413826",
+      "ten": "Chicken Scream - Roar",
+      "nguoi_thu": "Henlord",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6622513c09107ef8610003eabeced467f6d5cbc2387733e8a37b3aae35748b1f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 4,
+  "mo_ta_nghe": "small dinosaurs screeching in a pack",
+  "tep": [
+    {
+      "tep": "SFX-204-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.31,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.74,
+      "san_dbfs": -52.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.414,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.14,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.2,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.08,
+      "san_dbfs": -36.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.2,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.15,
+      "san_dbfs": -40.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.2,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.99,
+      "san_dbfs": -39.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.2,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.64,
+      "san_dbfs": -43.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-04-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.934,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.2,
+      "san_dbfs": -47.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-204-04-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.089,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.47,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20401,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 1,31/2,2/2,2/1,93 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,7/−18,1/−19,0/−20,2 dBFS; biến thể lệch nhau 9,8/9,9/1,8/4,9/8,5/9,0 dB; máy nghe xếp hạng 1/1/1/4 trên 216.",
+    "Phổ là tiếng rít và khẹc ngắn, ba trong bốn biến thể máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+    "02 và 03 dài 2,2 giây, hơi quá yêu cầu 0,5–2 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

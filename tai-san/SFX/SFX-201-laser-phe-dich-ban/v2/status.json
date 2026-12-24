@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-201",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a cold sharp sci-fi laser gun shot",
+  "tep": [
+    {
+      "tep": "SFX-201-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.788,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.4,
+      "san_dbfs": -51.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-201-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.85,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.69,
+      "san_dbfs": -51.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-201-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.803,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.07,
+      "san_dbfs": -56.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-201-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.85,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.97,
+      "san_dbfs": -51.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-201-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.82,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.08,
+      "san_dbfs": -56.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-201-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.85,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.74,
+      "san_dbfs": -50.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20101,
+  "diem_qa": 90,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 19,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 0,79/0,8/0,82 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,4/−21,1/−21,1 dBFS; biến thể lệch nhau 2,3/4,1/4,2 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+    "Phổ là nốt quét xuống rất nhanh, trọng tâm 4,1–5,2 kHz, lạnh và sắc; tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+    "Trên loa nhỏ có thể gắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

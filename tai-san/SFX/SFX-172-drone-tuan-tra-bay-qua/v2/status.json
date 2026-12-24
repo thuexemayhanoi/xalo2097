@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-172",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 156677",
+      "ten": "ospreyaircraftflyby.wav",
+      "nguoi_thu": "John Sipos",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3103e92cea8740853f50d83abb57f714e338b0737b4b5736af6c13927f5822c4"
+    },
+    {
+      "ma": "freesound 160737",
+      "ten": "Mopednoise.mp3",
+      "nguoi_thu": "Izkhanilov",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a6ed6dc27b17cc644bb774801a265bcdb46a88840234a29585be1cc0b1b0a8b2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a drone flying past",
+  "tep": [
+    {
+      "tep": "SFX-172-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.25,
+      "san_dbfs": -49.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-172-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.41,
+      "san_dbfs": -49.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-172-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.79,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.65,
+      "san_dbfs": -38.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-172-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.82,
+      "san_dbfs": -51.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-172-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.33,
+      "san_dbfs": -51.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-172-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.34,
+      "san_dbfs": -48.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 17201,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 3,9/3,79/3,9 giây, đỉnh −4 dBFS, không chạm trần, RMS −22,2/−23,7/−22,3 dBFS; biến thể lệch nhau 6,8/2,0/8,4 dB; máy nghe xếp hạng 9/12/19 trên 216.",
+    "Phổ lên đỉnh ở 1,8 giây rồi tụt cao độ như vật bay ngang; máy cho gần đĩa bay và tàu cao tốc."
+  ],
+  "loi_con_lai": [
+    "01 và 03 dùng bản thu xe máy nhỏ, bản 156677 còn dùng ở SFX-213: thêm lớp cánh quạt nhiều vạch 150–600 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

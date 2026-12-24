@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-183",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 17012",
+      "ten": "hammering 2.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0a8071166d310d63e8b334052fb0440038bf2473be47073eaae2a05009919714"
+    },
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    },
+    {
+      "ma": "freesound 363833",
+      "ten": "Martillar metalico 1.wav",
+      "nguoi_thu": "mtheodp",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c8bbdd848d434540d1f42f69d7f8120cbee0e497a62ef3b6ca085fd7712fc16f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "railway workers hammering steel rail spikes",
+  "tep": [
+    {
+      "tep": "SFX-183-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.514,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.83,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-183-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.574,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -41.96,
+      "san_dbfs": -66.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-183-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.995,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.28,
+      "san_dbfs": -49.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-183-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.106,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.46,
+      "san_dbfs": -61.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-183-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.756,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.4,
+      "san_dbfs": -58.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-183-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.789,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.72,
+      "san_dbfs": -62.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18301,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "thoi_luong_nhip": 14,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 3,51/1,99/0,76 giây, đỉnh −4 dBFS, không chạm trần, RMS −32,8/−20,3/−29,4 dBFS; biến thể lệch nhau 15,2/7,4/14,8 dB; máy nghe xếp hạng 7/2/2 trên 216.",
+    "Phổ là các cú gõ kim loại rời; 02 là đóng đinh vào cửa gỗ, 03 chỉ có một cú gõ 0,76 giây."
+  ],
+  "loi_con_lai": [
+    "Mức ba biến thể lệch nhau tới 12 dB RMS: cân mức, thay 02 bằng gõ thép và cho 03 thêm hai cú."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

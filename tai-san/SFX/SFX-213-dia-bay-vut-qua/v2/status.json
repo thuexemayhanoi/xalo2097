@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-213",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 156677",
+      "ten": "ospreyaircraftflyby.wav",
+      "nguoi_thu": "John Sipos",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3103e92cea8740853f50d83abb57f714e338b0737b4b5736af6c13927f5822c4"
+    },
+    {
+      "ma": "freesound 401255",
+      "ten": "Jet_Fly_By.wav",
+      "nguoi_thu": "DRFX",
+      "giay_phep": "CC0 1.0",
+      "sha256": "710485b1b93267145d1a37e78cb42c77a36997f1a47b0e7876a139885d256b34"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a flying saucer whooshing past",
+  "tep": [
+    {
+      "tep": "SFX-213-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.97,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.41,
+      "san_dbfs": -47.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-213-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.27,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-213-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.905,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.44,
+      "san_dbfs": -48.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-213-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.92,
+      "san_dbfs": -55.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-213-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.966,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.34,
+      "san_dbfs": -46.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-213-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.8,
+      "san_dbfs": -56.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21301,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 18,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 2,97/2,9/2,97 giây, đỉnh −4 dBFS, không chạm trần, RMS −21,4/−22,4/−21,3 dBFS; biến thể lệch nhau 3,8/2,8/2,3 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+    "Mức lên đỉnh ở 1,3 giây rồi xa dần, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Dùng chung bản thu 156677 với SFX-172."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}

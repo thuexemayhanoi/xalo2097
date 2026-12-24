@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-163",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 83695",
+      "ten": "Gas Stove Igniter.wav",
+      "nguoi_thu": "GallerShades",
+      "giay_phep": "CC0 1.0",
+      "sha256": "59c241ec27bde075d5c737b9b89229911486b7a1f8d5d342f9c73505e123a5e0"
+    },
+    {
+      "ma": "freesound 187344",
+      "ten": "Stove Range Igniting Clicking.wav",
+      "nguoi_thu": "baidonovan",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7f901d64551724daf7eb593f4662702fffe029519d2eea7a9f8a6f5c0f384d94"
+    },
+    {
+      "ma": "freesound 218840",
+      "ten": "ovenflameclick.mp3",
+      "nguoi_thu": "kellyconidi",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4652c9cb69b0c5f7ecb73f270755d6038cc9b8edf25a30d98567f742e0ca7958"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "electric spark short circuit zap",
+  "tep": [
+    {
+      "tep": "SFX-163-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.726,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -35.8,
+      "san_dbfs": -56.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-163-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.099,
+      "dinh_dbfs": -13.12,
+      "rms_dbfs": -40.8,
+      "san_dbfs": -65.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-163-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.853,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -34.35,
+      "san_dbfs": -54.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-163-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.1,
+      "dinh_dbfs": -14.81,
+      "rms_dbfs": -39.35,
+      "san_dbfs": -63.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-163-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.94,
+      "san_dbfs": -48.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-163-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.18,
+      "san_dbfs": -44.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 16301,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "thoi_luong_nhip": 16,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 1,73/1,85/2,1 giây, đỉnh −4 dBFS, không chạm trần, RMS −35,8/−34,4/−25,9 dBFS; biến thể lệch nhau 3,1/7,8/8,5 dB; máy nghe xếp hạng 18/21/67 trên 216.",
+    "Bản thu là đánh lửa bếp ga; máy cho 01 và 02 gần hàn hồ quang, 03 gần bước chân, 84% năng lượng của 03 dưới 300 Hz."
+  ],
+  "loi_con_lai": [
+    "01 và 02 quá mỏng: thêm tiếng ù điện 100 Hz và nổ lách tách dày hơn, nâng RMS lên khoảng −25 dBFS."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "130",
+  "cap_nhat": "2026-12-24"
+}

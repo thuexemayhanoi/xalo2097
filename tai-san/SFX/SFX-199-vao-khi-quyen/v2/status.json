@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-199",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 201899",
+      "ten": "Starship Rail Gun",
+      "nguoi_thu": "Paul368",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8d1f485ea8bebac56d3383a75b722a6f65ab804d567b14e41a4e1ad55cd8684e"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 249418",
+      "ten": "Fire Burning Loop",
+      "nguoi_thu": "midimagician",
+      "giay_phep": "CC0 1.0",
+      "sha256": "74b15ee035adaf2d63622fe24985adf7fbb289b626e98cd49bbf0de586633aba"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "roaring fiery wind, atmospheric re-entry",
+  "tep": [
+    {
+      "tep": "SFX-199-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.33,
+      "san_dbfs": -21.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01441,
+        0.10241
+      ]
+    },
+    {
+      "tep": "SFX-199-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.66,
+      "san_dbfs": -32.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00114,
+        0.01132
+      ]
+    },
+    {
+      "tep": "SFX-199-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.21,
+      "san_dbfs": -21.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00697,
+        0.09014
+      ]
+    },
+    {
+      "tep": "SFX-199-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.87,
+      "san_dbfs": -28.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00426,
+        0.01873
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19901,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 11,
+    "thoi_luong_nhip": 17,
+    "do_day": 14,
+    "hop_the_gioi": 11,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,3/−19,2 dBFS; nối vòng 0,14/0,08; biến thể lệch nhau 1,9 dB; máy nghe xếp hạng 86/87 trên 216.",
+    "Máy cho gần núi lửa, vỡ đập, khoang phóng; độ khớp chỉ 0,19–0,20."
+  ],
+  "loi_con_lai": [
+    "Khác SFX-197 1,3 dB, ít hơn cả hai biến thể của chính nó (1,9 dB): thêm lớp lửa xé gió 1–6 kHz lên dần để tách hai món."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "133",
+  "cap_nhat": "2026-12-24"
+}

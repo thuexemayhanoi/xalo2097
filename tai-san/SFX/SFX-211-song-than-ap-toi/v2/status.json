@@ -1,0 +1,99 @@
+{
+  "ma": "SFX-211",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 222468",
+      "ten": "Furious sea-waves hit coast's rocks",
+      "nguoi_thu": "theodoros_mix",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e435b18794522cd8ddc9ad183ef9118575b6dc63b5d5737af94dd63a13b68660"
+    },
+    {
+      "ma": "freesound 379905",
+      "ten": "NIAGARA WATERS ROARING.mp3",
+      "nguoi_thu": "KevinT1001",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d590a3033def6181bef5ca30a72074954d12f92c902489b97e10b253996261b8"
+    },
+    {
+      "ma": "freesound 418366",
+      "ten": "Ocean Waves Rough.mp3",
+      "nguoi_thu": "SomeoneCool14",
+      "giay_phep": "CC0 1.0",
+      "sha256": "08b4baebef85caab4ae3f131898cbe78cbf185002d10fd50a9fdb3947946ca16"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a tsunami wave crashing, massive roaring water",
+  "tep": [
+    {
+      "tep": "SFX-211-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 11.651,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.4,
+      "san_dbfs": -25.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-211-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 11.7,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.0,
+      "san_dbfs": -31.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-211-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 11.661,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.24,
+      "san_dbfs": -24.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-211-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 11.7,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.5,
+      "san_dbfs": -30.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21101,
+  "diem_qa": 89,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 17,
+    "hop_the_gioi": 14,
+    "ky_thuat": 9,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 11,65/11,66 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,4/−21,2 dBFS; biến thể lệch nhau 2,1 dB; máy nghe xếp hạng 1/1 trên 216.",
+    "Mức dâng tới đỉnh ở 5,25 giây rồi rút, máy nhận đúng ngay cả hai (độ khớp 0,79)."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể còn khá gần nhau."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}

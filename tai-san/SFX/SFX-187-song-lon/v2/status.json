@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-187",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 222468",
+      "ten": "Furious sea-waves hit coast's rocks",
+      "nguoi_thu": "theodoros_mix",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e435b18794522cd8ddc9ad183ef9118575b6dc63b5d5737af94dd63a13b68660"
+    },
+    {
+      "ma": "freesound 418366",
+      "ten": "Ocean Waves Rough.mp3",
+      "nguoi_thu": "SomeoneCool14",
+      "giay_phep": "CC0 1.0",
+      "sha256": "08b4baebef85caab4ae3f131898cbe78cbf185002d10fd50a9fdb3947946ca16"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "huge stormy ocean waves crashing",
+  "tep": [
+    {
+      "tep": "SFX-187-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.26,
+      "san_dbfs": -19.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01653,
+        0.11363
+      ]
+    },
+    {
+      "tep": "SFX-187-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.21,
+      "san_dbfs": -26.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00313,
+        0.01979
+      ]
+    },
+    {
+      "tep": "SFX-187-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.84,
+      "san_dbfs": -19.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00379,
+        0.04745
+      ]
+    },
+    {
+      "tep": "SFX-187-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.66,
+      "san_dbfs": -28.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00011,
+        0.01142
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18701,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−17,8 dBFS; nối vòng 0,15/0,08; biến thể lệch nhau 6,5 dB; máy nghe xếp hạng 3/6 trên 216.",
+    "Phổ có các đợt sóng dày; máy cho 02 gần tàu hàng."
+  ],
+  "loi_con_lai": [
+    "01 lặp lại trong vòng (0,49 ở 9,53 giây): dùng đoạn thu dài hơn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,100 @@
+{
+  "ma": "SFX-209",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 132929",
+      "ten": "Explosion and Rubble/Debris",
+      "nguoi_thu": "CkSned",
+      "giay_phep": "CC0 1.0",
+      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 407010",
+      "ten": "Wind_Arctic_Storm_Breeze-004.wav",
+      "nguoi_thu": "erothebest",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9233c4f4569b874f3c3539bce53dd4c2e1749573c359a103ba1bfd5377c506a2"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a massive snow avalanche roaring down",
+  "tep": [
+    {
+      "tep": "SFX-209-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 11.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.41,
+      "san_dbfs": -32.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-209-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 11.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.76,
+      "san_dbfs": -36.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-209-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 11.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.19,
+      "san_dbfs": -30.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-209-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 11.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.17,
+      "san_dbfs": -34.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 20901,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 11,3/11,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,4/−23,2 dBFS; biến thể lệch nhau 6,7 dB; máy nghe xếp hạng 6/5 trên 216.",
+    "Máy cho gần vỡ đập và sập đổ; tiếng to nhất của 01 là các cú va ở khoảng giây 3."
+  ],
+  "loi_con_lai": [
+    "01 gần như không dâng (5,4 dB), 02 có vạch gió hú 500–1.000 Hz trôi suốt tệp: thêm khối ầm lớn dần và lọc vạch hú.",
+    "Nguồn gốc bản thu 132929 chưa xác minh được."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,120 @@
+{
+  "ma": "SFX-194",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 37915",
+      "ten": "fog horn sample(wet).wav",
+      "nguoi_thu": "kathol",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8315c9e4dd07076eff334618242d7c9c60de5a1adf847a3be05b119fa73a6f3e"
+    },
+    {
+      "ma": "freesound 208891",
+      "ten": "P&O Arcadia Ships Horn - Evening Departure from Cozumel. Mexico.wav",
+      "nguoi_thu": "T David Pattison",
+      "giay_phep": "CC0 1.0",
+      "sha256": "85038f266296c57562a25e3492e497829e0f094f05d141ca40ad89ccc0c5969f"
+    },
+    {
+      "ma": "freesound 317386",
+      "ten": "Ocean Cruise Liner Ship",
+      "nguoi_thu": "TiredHippo",
+      "giay_phep": "CC0 1.0",
+      "sha256": "bc5e311800c7f1946b2044f3f0d3e1440d86e000e7873fd7e6e6ef9e05fb7dfe"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a deep ship horn",
+  "tep": [
+    {
+      "tep": "SFX-194-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.39,
+      "san_dbfs": -35.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-194-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -22.48,
+      "san_dbfs": -39.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-194-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.69,
+      "san_dbfs": -28.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-194-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -21.82,
+      "san_dbfs": -33.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-194-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.63,
+      "san_dbfs": -25.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-194-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.85,
+      "san_dbfs": -36.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19401,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 15,
+    "do_day": 17,
+    "hop_the_gioi": 14,
+    "ky_thuat": 7,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 4,3/4,3/4,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −15,4/−14,7/−13,6 dBFS; biến thể lệch nhau 5,8/9,7/10,3 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+    "Phổ có vạch hài thấp rất rõ, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Đuôi 02 và 03 bị cắt khi còn trong khoảng −20 dB: cho tắt dần thêm 1 giây.",
+    "01 là bản sửa từ cùng tiếng với 03."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-195",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 315753",
+      "ten": "Running Gear",
+      "nguoi_thu": "Vurca",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a5c112825ad52e51736d8e58f66cc854f884081b63a56fc9dcca37f315e90cca"
+    },
+    {
+      "ma": "freesound 340657",
+      "ten": "Pillar_Drill_Rotating.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "5848f4572bf3485d4f156197593ef004962489c15de01e4eaa218d82850b5ca4"
+    },
+    {
+      "ma": "freesound 351312",
+      "ten": "Sledgehammer Hitting Spike",
+      "nguoi_thu": "petebuchwald",
+      "giay_phep": "CC0 1.0",
+      "sha256": "51463842e78e9148ad4e563e48632854831b0e670f2842de9a96dc7f9cf67cb7"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a large rotating mechanism with gears turning slowly",
+  "tep": [
+    {
+      "tep": "SFX-195-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.55,
+      "san_dbfs": -17.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00423,
+        0.04549
+      ]
+    },
+    {
+      "tep": "SFX-195-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.36,
+      "san_dbfs": -25.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00252,
+        0.01581
+      ]
+    },
+    {
+      "tep": "SFX-195-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.89,
+      "san_dbfs": -28.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01408,
+        0.11819
+      ]
+    },
+    {
+      "tep": "SFX-195-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.46,
+      "rms_dbfs": -28.89,
+      "san_dbfs": -32.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00641,
+        0.0259
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 19501,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,6/−23,9 dBFS; nối vòng 0,09/0,12; biến thể lệch nhau 10,6 dB; máy nghe xếp hạng 1/1 trên 216.",
+    "Phổ có tiếng quay đều, máy nhận đúng ngay cả hai; 01 lấy từ máy khoan chạy đều."
+  ],
+  "loi_con_lai": [
+    "02 lặp lại trong vòng (0,50 ở 9,94 giây), chỗ nối dải cao lệch 5,2 dB."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "132",
+  "cap_nhat": "2026-12-24"
+}

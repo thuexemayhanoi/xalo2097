@@ -1,0 +1,232 @@
+[
+ {
+  "ma": "SFX-173",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,8/−17,4 dBFS; nối vòng 0,4/0,04; biến thể lệch nhau 3,1 dB; máy nghe xếp hạng 3/3 trên 216.",
+   "Bản thu duy nhất 170761 là người nhại tiếng ong bằng miệng; 90–92% năng lượng dưới 300 Hz, máy xếp lò lửa đứng đầu."
+  ],
+  "loi_con_lai": [
+   "01 lặp lại trong vòng (tương quan 0,53 ở 9,68 giây): dùng bản thu bầy ong thật của SFX-174 lọc xa để thay."
+  ],
+  "nhan_xet": "Ra tiếng ù xa, điểm chỉ hơn ngưỡng một chút; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-174",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,7/−22,8 dBFS; nối vòng 0,15/0,04; biến thể lệch nhau 5,5 dB; máy nghe xếp hạng 1/1 trên 216.",
+   "Bản thu ong và ong bắp cày thật, máy nhận đúng ngay cả hai."
+  ],
+  "loi_con_lai": [
+   "02 lặp lại trong vòng (0,46 ở 8,93 giây) và dùng chung bản 164486 với SFX-207."
+  ],
+  "nhan_xet": "Rõ là bầy bay ở gần; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-175",
+  "diem": {
+   "nhan_ra": 21,
+   "thoi_luong_nhip": 18,
+   "do_day": 14,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 2,7/2,7/2,7 giây, đỉnh −4 dBFS, không chạm trần, RMS −12,5/−12,1/−12,7 dBFS; biến thể lệch nhau 5,7/10,0/12,3 dB; máy nghe xếp hạng 2/2/3 trên 216.",
+   "Phổ là chuỗi bíp nhanh dần rồi một nốt giữ, tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+   "Âm sắc còn đơn: thêm một lớp vang ngắn."
+  ],
+  "nhan_xet": "Rõ là tiếng khóa mục tiêu; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-176",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 18,
+   "do_day": 17,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,0/−22,7 dBFS; nối vòng 0,25/0,07; biến thể lệch nhau 5,5 dB; máy nghe xếp hạng 1/1 trên 216.",
+   "Phổ có nhịp mối ray đều 0,82 và 0,72 giây một nhịp, máy nhận đúng ngay cả hai."
+  ],
+  "loi_con_lai": [
+   "02 nhỏ hơn 01 gần 5 dB RMS."
+  ],
+  "nhan_xet": "Dùng tốt trong phim; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-178",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,14/4,13/4,15 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,4/−17,2/−18,1 dBFS; biến thể lệch nhau 2,8/3,6/6,0 dB; máy nghe xếp hạng 1/2/2 trên 216.",
+   "Phổ là tiếng rít dài, 93–94% năng lượng trên 4 kHz."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể cắt từ một bản thu, thiếu thân dưới và bản xa mất tới 13–15 dB: thêm lớp ầm bánh thép 100–500 Hz."
+  ],
+  "nhan_xet": "Rõ là phanh tàu nhưng chói; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-180",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 17,
+   "hop_the_gioi": 14,
+   "ky_thuat": 9,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,22/4,23/4,18 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,1/−20,1/−18,2 dBFS; biến thể lệch nhau 6,9/7,5/4,5 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ phồng lên rồi tắt đúng dáng tàu vụt qua, bản thu là tàu nhanh thật."
+  ],
+  "loi_con_lai": [
+   "Hơi dài hơn 4 giây."
+  ],
+  "nhan_xet": "Dùng tốt trong phim; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-181",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,2/4,19/4,18 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,6/−17,9/−16,8 dBFS; biến thể lệch nhau 1,5/1,2/1,6 dB; máy nghe xếp hạng 2/2/2 trên 216.",
+   "Phổ là tiếng rít kim loại kéo dài."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể từ một bản thu, đường mức phẳng (4 dB): thêm đoạn giật và nhả để ra phanh hỏng."
+  ],
+  "nhan_xet": "Nhận ra tiếng phanh, chưa rõ là hỏng; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-182",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 6,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,2/−19,0 dBFS; nối vòng 0,19/0,13; biến thể lệch nhau 3,7 dB; máy nghe xếp hạng 1/2 trên 216.",
+   "Phổ có vạch rít của bánh trên ray; nền của 02 là bản thu động cơ hồ bơi."
+  ],
+  "loi_con_lai": [
+   "Dải 2,5–10 kHz tắt mở đột ngột: 01 tụt 20,6 dB ở 2,14 giây, bật lại 16,8 dB ở 3,53 giây, tụt 18,4 dB ở 15,81 giây: chuyển lớp rít bằng đoạn mờ ít nhất 0,3 giây."
+  ],
+  "nhan_xet": "Đúng loại tiếng nhưng lớp rít bật tắt thấy rõ trên phổ; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-183",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 14,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 3,51/1,99/0,76 giây, đỉnh −4 dBFS, không chạm trần, RMS −32,8/−20,3/−29,4 dBFS; biến thể lệch nhau 15,2/7,4/14,8 dB; máy nghe xếp hạng 7/2/2 trên 216.",
+   "Phổ là các cú gõ kim loại rời; 02 là đóng đinh vào cửa gỗ, 03 chỉ có một cú gõ 0,76 giây."
+  ],
+  "loi_con_lai": [
+   "Mức ba biến thể lệch nhau tới 12 dB RMS: cân mức, thay 02 bằng gõ thép và cho 03 thêm hai cú."
+  ],
+  "nhan_xet": "Ra tiếng gõ sắt, chưa đều tay; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-184",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,1/4,1/4,1 giây, đỉnh −4 dBFS, không chạm trần, RMS −23,3/−22,7/−22,8 dBFS; biến thể lệch nhau 6,0/2,5/6,3 dB; máy nghe xếp hạng 1/2/1 trên 216.",
+   "Phổ của 01 có vạch hài dày kéo hết tệp, đúng dáng còi."
+  ],
+  "loi_con_lai": [
+   "Ở 02 tiếng còi chỉ rõ trong khoảng 1 giây đầu rồi bị tiếng tàu che: chọn đoạn có còi kéo dài hơn."
+  ],
+  "nhan_xet": "Rõ là còi tàu ở 01 và 03; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

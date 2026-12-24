@@ -1,0 +1,235 @@
+[
+ {
+  "ma": "SFX-185",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 3,55/3,54/3,52 giây, đỉnh −4 dBFS, không chạm trần, RMS −27,6/−27,3/−28,0 dBFS; biến thể lệch nhau 2,1/2,8/3,4 dB; máy nghe xếp hạng 4/4/4 trên 216.",
+   "Phổ có đoạn trượt rồi cú khép; máy cho gần thanh chắn và cửa cuốn."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể từ một bản thu cửa ban công: thêm hơi khí nén và bản thu thứ hai.",
+   "Tên bản thu 406190 trong status.json bị rút ngắn, cần ghi đủ."
+  ],
+  "nhan_xet": "Đúng cửa trượt, chưa rõ là cửa toa; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-186",
+  "diem": {
+   "nhan_ra": 16,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −19,3/−21,3 dBFS; nối vòng 0,17/0,25; biến thể lệch nhau 6,8 dB; máy nghe xếp hạng 14/20 trên 216.",
+   "Ba mô tả gần nhất của máy đều là tiếng nước; 33% năng lượng của 01 dưới 120 Hz là gió ù."
+  ],
+  "loi_con_lai": [
+   "Mức lên xuống 10–21 dB, chưa thật êm: cắt dưới 100 Hz và nén nhẹ."
+  ],
+  "nhan_xet": "Đúng tiếng sóng, độ êm vừa phải; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-187",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−17,8 dBFS; nối vòng 0,15/0,08; biến thể lệch nhau 6,5 dB; máy nghe xếp hạng 3/6 trên 216.",
+   "Phổ có các đợt sóng dày; máy cho 02 gần tàu hàng."
+  ],
+  "loi_con_lai": [
+   "01 lặp lại trong vòng (0,49 ở 9,53 giây): dùng đoạn thu dài hơn."
+  ],
+  "nhan_xet": "Nhận ra sóng lớn; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-188",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,3/4,05/4,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,3/−21,0/−17,8 dBFS; biến thể lệch nhau 7,9/1,5/6,7 dB; máy nghe xếp hạng 7/6/7 trên 216.",
+   "Phổ là một khối nước đều, đỉnh chỉ vọt 7,6–9,2 dB; máy cho gần tuyết lở và sóng thần."
+  ],
+  "loi_con_lai": [
+   "Không thấy cú đập vào thép: thêm cú trầm và ngân vỏ tàu 80–400 Hz ngay đầu tệp.",
+   "02 dùng bản thu thổi vào micro 123816: thay bằng sóng thật."
+  ],
+  "nhan_xet": "Có sóng nhưng thiếu vỏ thép, vừa đủ dùng; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-189",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,9/−21,2 dBFS; nối vòng 0,04/0,17; biến thể lệch nhau 1,8 dB; máy nghe xếp hạng 2/2 trên 216.",
+   "Hai biến thể từ một bản thu bờ nước, máy cho sóng vỗ nhỏ đứng đầu."
+  ],
+  "loi_con_lai": [
+   "Nước đánh từng nhịp thay vì rẽ đều, dải cao tụt và bật 9–12 dB: thêm lớp nước chảy đều phía dưới."
+  ],
+  "nhan_xet": "Gần đúng tiếng nước dọc thân tàu; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-190",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −24,1/−17,4 dBFS; nối vòng 0,07/0,14; biến thể lệch nhau 7,6 dB; máy nghe xếp hạng 1/2 trên 216.",
+   "Phổ của 01 là dòng nước đổ mạnh, 02 đều như tiếng rè và lặp ở 9,88 giây."
+  ],
+  "loi_con_lai": [
+   "02 cần tiếng ục và va vào vách để ra khoang kín."
+  ],
+  "nhan_xet": "Nhận ra nước tràn; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-191",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −36,3/−23,9 dBFS; nối vòng 0,02/0,05; biến thể lệch nhau 10,6 dB; máy nghe xếp hạng 2/2 trên 216.",
+   "Phổ có tiếng nhỏ giọt và dòng rỉ; 76% năng lượng của 02 dưới 120 Hz."
+  ],
+  "loi_con_lai": [
+   "Ở 01 dòng rỉ dứt ở giây 13 (tụt 12,4 dB) và mức chung quá nhỏ: kéo dòng rỉ hết vòng, nâng khoảng 8 dB."
+  ],
+  "nhan_xet": "Đúng tiếng nước rỉ; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-193",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −25,8/−27,7 dBFS; nối vòng 0,1/0,05; biến thể lệch nhau 3,6 dB; máy nghe xếp hạng 6/5 trên 216.",
+   "Bản thu bằng micro dưới nước, không có năng lượng trên 4 kHz; máy cho gần nồi sôi."
+  ],
+  "loi_con_lai": [
+   "Chỗ nối của 01 lệch 5,2 dB ở dải giữa: kéo dài đoạn hòa."
+  ],
+  "nhan_xet": "Đúng chất dưới nước; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-194",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 15,
+   "do_day": 17,
+   "hop_the_gioi": 14,
+   "ky_thuat": 7,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 4,3/4,3/4,3 giây, đỉnh −4 dBFS, không chạm trần, RMS −15,4/−14,7/−13,6 dBFS; biến thể lệch nhau 5,8/9,7/10,3 dB; máy nghe xếp hạng 1/1/1 trên 216.",
+   "Phổ có vạch hài thấp rất rõ, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+   "Đuôi 02 và 03 bị cắt khi còn trong khoảng −20 dB: cho tắt dần thêm 1 giây.",
+   "01 là bản sửa từ cùng tiếng với 03."
+  ],
+  "nhan_xet": "Rõ là còi tàu biển; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-195",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 10
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −16,6/−23,9 dBFS; nối vòng 0,09/0,12; biến thể lệch nhau 10,6 dB; máy nghe xếp hạng 1/1 trên 216.",
+   "Phổ có tiếng quay đều, máy nhận đúng ngay cả hai; 01 lấy từ máy khoan chạy đều."
+  ],
+  "loi_con_lai": [
+   "02 lặp lại trong vòng (0,50 ở 9,94 giây), chỗ nối dải cao lệch 5,2 dB."
+  ],
+  "nhan_xet": "Nhận ra máy quay của đèn; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

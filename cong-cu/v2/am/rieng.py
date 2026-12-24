@@ -87,3 +87,33 @@ def r095(A, j): return 1. * nho(chan(nen(A, ('341556', '319184')[j], (.85, .8)[j
 def r099(A, j): return nen(A, '223127', 1., deu=.3) if j == 0 else nen(A, '427085', 1., 150, deu=.55) + .4 * nen(A, '348830', 1., 120, deu=.8)
 def r103(A, j):
     x = nen(A, ('350578', '407014')[j], (.8, .6)[j], 90, (1100, 900)[j], deu=.9) * song(A, 2 + j, 7, 2 * j); return x + .20 * cat_nhieu(A, 2500, 8000, 3) * song(A, 3, 8, 1 + j) + .3 * th(103, A, j) + .09 * nen(A, ('424871', '398004')[j], 1., 2000, deu=.8)
+# ---- thay các bản thu có giấy phép không còn chắc trên trang gốc (45659, 146205, 228610, 114049) và sửa nhóm 109–162
+def r039(A, j):
+    if j < 2: y = np.zeros(A.n); A.dat(y, .05, sk(('340647', '340711')[j], (.8, .85)[j], 2.6), 1.)
+    else: y = np.zeros(A.n); A.dat(y, .05, sk('341199', .72, 2.4), 1.)
+    A.dat(y, 1.7, sk('398077', 1., 1.), .6); return y + .8 * th(39, A, j)
+def r112(A, j):
+    i, r = (('376797', 1.), ('335181', .95), ('74924', 1.))[j]; y = np.zeros(A.n); t = .04; so = (5, 6, 4)[j]; b = (.62, .5, .78)[j]
+    for k in range(so): A.dat(y, t, sk(i, r * A.g.uniform(.94, 1.06), .5, k, 90, ra=.15), A.g.uniform(.65, 1.1)); t += b * A.g.uniform(.86, 1.14)
+    B = type(A)(A.T, False, 40 + j); return y + .22 * (.0 + th(112, B, j)) * (A.t < t)
+def r113(A, j):
+    x = nen(A, '181572', (1., .92)[j], 60, deu=.4); return x if j == 0 else .8 * x + .45 * th(113, A, j)
+def r114(A, j):
+    i, r = (('381656', 1.), ('60380', .95), ('208689', .9))[j]; x = lay(i); x = doi(dai_loc(x, 220, 12000), r); e, n = bao_db(x, .1); m = int(2.3 * FS / n); q = [np.std(e[a:a + m]) - .4 * np.mean(e[a:a + m]) for a in range(0, max(1, len(e) - m), 2)]; a = int(np.argmin(q)) * 2 * n
+    y = np.zeros(A.n); A.dat(y, .02, nho(mep(chan(x[a:a + int(2.3 * FS)], 3.5), .05, .3), -20.), 1.); return y + .25 * th(114, A, j)
+def r116(A, j):
+    y = np.zeros(A.n); A.dat(y, .06, sk('386196', (1.5, 1.4, 1.65)[j], .12, 0, 700, ra=.05), .8); h = int(.28 * FS); A.dat(y, .075, mep(nho(dai_loc(A.g.standard_normal(h), 2500, 12000) * np.exp(-np.arange(h) / FS / .07)), .002, .08), .5)
+    x = sk(('391752', '119460', '391767')[j], (1.25, .9, 1.1)[j], .95, j, 500, ra=.12); A.dat(y, .42, mep(x, .08, .1), 1.)
+    for q in range(9): A.dat(y, .45 + .095 * q + A.g.uniform(-.02, .02), dai_loc(sk('386196', 1.7 + .05 * q, .06), 1500), .22 * A.g.uniform(.4, 1.))
+    A.dat(y, 1.45 + .05 * j, A.thep(980 + 90 * j, .05, .9, 22, dai=.4), .6); A.dat(y, 1.46 + .05 * j, sk(('119461', '119462', '119460')[j], 1.1, .35, 0, 300), .6); return y
+def r149(A, j):
+    y = np.zeros(A.n); t = .1; so = (6, 5, 7)[j]; T_ = []
+    for k in range(so):
+        g = 1 - .09 * k; T_.append(t); A.dat(y, t, sk('340632', (.9, .8, 1.)[j] * (1 - .03 * k), .8), g); A.dat(y, t + .012, sk('249931', .55, .3, 0, 150), .8 * g); A.dat(y, t + .02, A.thinh(110, 50, .3, .06), .3 * g); t += A.g.uniform(.4, .78 if j != 1 else .9)
+        if t > 3.3: break
+    m = np.zeros(A.n); muc = 1.
+    for k, u in enumerate(T_): a = int(u * FS); b = int(T_[k + 1] * FS) if k + 1 < len(T_) else A.n; m[a:b] = 1 - (k + 1) / len(T_)
+    m[:int(T_[0] * FS)] = 1; w = np.hanning(int(.02 * FS)); m = np.convolve(m, w / w.sum(), 'same'); hum = sum(np.sin(TAU * 50 * q * A.t + q) / q for q in (1, 2, 3, 4, 6, 8)); return y + .45 * nho(hum) * m
+def r161(A, j):
+    y = np.zeros(A.n); A.dat(y, .05, sk(('340711', '340647', '341200')[j], (.8, .85, .8)[j], 3.), .7); return y + 1.4 * th(161, A, j)
+def r135(A, j): y = np.zeros(A.n); A.dat(y, .04, sk(('177556', '162265', '434430')[j], (.95, 1., .7)[j], 3.8), 1.); return y + (.6, .5, .6)[j] * th(135, A, j)

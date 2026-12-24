@@ -1,0 +1,13 @@
+{
+  "ma": "SFX-197",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Bốn điều kiện đủ: máy nhận hạng 1 và 3, không chạm trần, đủ tệp, nguồn CC0 khớp mã băm; chưa có người nghe.",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

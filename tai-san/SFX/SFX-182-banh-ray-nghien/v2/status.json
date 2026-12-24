@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-182",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 176338",
+      "ten": "Metro Train Arrives .wav",
+      "nguoi_thu": "sakebeats",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0f7bdd886b69048fd85a20926980539b0e55c6c7d297526916bae9f7e2f21a68"
+    },
+    {
+      "ma": "freesound 394731",
+      "ten": "Humming Electric Sound.mp3",
+      "nguoi_thu": "jasonlee3071",
+      "giay_phep": "CC0 1.0",
+      "sha256": "770017c5a45e665662a1f01878ec2ac6726b598d32694e8acdbc8b1f85d96f84"
+    },
+    {
+      "ma": "freesound 400093",
+      "ten": "train-braking.wav",
+      "nguoi_thu": "Radio_fragola_gorizia",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f6b7e5af829ea2bafcec54829cadf054d41d8334347095273fa04212b1781fd9"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "train wheels squealing and grinding on the rails",
+  "tep": [
+    {
+      "tep": "SFX-182-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.22,
+      "san_dbfs": -27.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.02615,
+        0.13841
+      ]
+    },
+    {
+      "tep": "SFX-182-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.09,
+      "san_dbfs": -35.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00084,
+        0.01308
+      ]
+    },
+    {
+      "tep": "SFX-182-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.04,
+      "san_dbfs": -22.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01625,
+        0.12678
+      ]
+    },
+    {
+      "tep": "SFX-182-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.31,
+      "san_dbfs": -32.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00157,
+        0.02558
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 18201,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 6,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,2/−19,0 dBFS; nối vòng 0,19/0,13; biến thể lệch nhau 3,7 dB; máy nghe xếp hạng 1/2 trên 216.",
+    "Phổ có vạch rít của bánh trên ray; nền của 02 là bản thu động cơ hồ bơi."
+  ],
+  "loi_con_lai": [
+    "Dải 2,5–10 kHz tắt mở đột ngột: 01 tụt 20,6 dB ở 2,14 giây, bật lại 16,8 dB ở 3,53 giây, tụt 18,4 dB ở 15,81 giây: chuyển lớp rít bằng đoạn mờ ít nhất 0,3 giây."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "131",
+  "cap_nhat": "2026-12-24"
+}

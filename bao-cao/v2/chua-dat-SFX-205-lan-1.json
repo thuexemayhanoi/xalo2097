@@ -1,0 +1,26 @@
+[
+ {
+  "ma": "SFX-205",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 14,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 0
+  },
+  "loai_ngay": true,
+  "bang_chung": [
+   "Đo bản gần: dài 6,3/6,28 giây, đỉnh −4 dBFS, không chạm trần, RMS −17,9/−18,3 dBFS; biến thể lệch nhau 0,5 dB; máy nghe xếp hạng 6/7 trên 216.",
+   "Trong 02 có bản thu 366090; trang gốc ghi nó ghép từ 218721 và 93835, cả hai đều cấm dùng thương mại (CC BY-NC)."
+  ],
+  "loi_con_lai": [
+   "Bỏ bản 366090, thay bằng lớp tự tổng hợp hoặc CC0 sạch.",
+   "Hai biến thể gần như một và dài quá yêu cầu 3–6 giây: làm 02 khác trên 1,5 dB, cắt về 6 giây."
+  ],
+  "nhan_xet": "Loại ngay vì giấy phép; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

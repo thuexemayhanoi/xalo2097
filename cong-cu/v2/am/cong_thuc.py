@@ -273,7 +273,7 @@ def coi12(A, j):
     return y + .35 * nho(np.asarray(am_1.s012(A, j)), -20.)
 def no_lon(A, j):
     z = nho(np.asarray(am_3.s215(A, j), float), -20.); t0 = 4.2 + .4 * j
-    for i, r, g, t in (('114049', .45, 1.1, 0), ('401630', .5, .8, .05), ('237974', .6, .7, .4), ('132929', .6, .4, 1.2)): x = su_kien(doi(lay(i), r), 8.4 - t, 0, ra=2.); A.dat(z, t0 + t, nho(x, -20.), g)
+    for i, r, g, t in (('258195', .6, 1.1, 0), ('401630', .5, .8, .05), ('237974', .6, .7, .4), ('132929', .6, .4, 1.2)): x = su_kien(doi(lay(i), r), 8.4 - t, 0, ra=2.); A.dat(z, t0 + t, nho(x, -20.), g)
     return z * np.interp(A.t[:len(z)], [0, t0 + 7, t0 + 8.8, 20], [1, 1, 0, 0])
 def rap_may(A, j):
     z = nho(np.asarray(am_3.s216(A, j), float), -20.) * .7

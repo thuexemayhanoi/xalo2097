@@ -1,0 +1,26 @@
+[
+ {
+  "ma": "SFX-179",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 4,
+   "ky_thuat": 6,
+   "ho_so": 8
+  },
+  "loai_ngay": true,
+  "bang_chung": [
+   "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −20,0/−17,4 dBFS; nối vòng 0,16/0,14; biến thể lệch nhau 17,5 dB; máy nghe xếp hạng 1/1 trên 216.",
+   "01 dùng bản thu tàu điện ngầm có thật 341264; ở giây 14–19 máy dò giọng lên 0,79 sau khi lọc nền, Whisper ép tiếng Anh ra câu \"The next station is…\" ở mọi lần chạy trên đoạn này của bản gần, còn giây 0–12 và biến thể 02 không có."
+  ],
+  "loi_con_lai": [
+   "Rất có thể 01 còn câu loa báo tên ga có thật (chưa chốt được tên): cắt vòng lặp mới từ đoạn giây 3–13 hoặc bỏ bản 341264, rồi cho người nghe lại.",
+   "01 có cú nhảy 9,5 dB ở 1,75 giây."
+  ],
+  "nhan_xet": "Loại cho tới khi cắt đoạn nghi có loa báo ga đời thật, hoặc có người nghe xác nhận là không có; chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

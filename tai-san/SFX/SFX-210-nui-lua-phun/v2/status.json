@@ -1,0 +1,111 @@
+{
+  "ma": "SFX-210",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 156615",
+      "ten": "Dirty explosion.mp3",
+      "nguoi_thu": "liorcali",
+      "giay_phep": "CC0 1.0",
+      "sha256": "13d3c96993ed7b7cb102755bb8d6c9fc51b71787f4d7c60ca8a83320377fe3c2"
+    },
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 434430",
+      "ten": "explosion05.wav",
+      "nguoi_thu": "V-ktor",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ffdc22e31a16b1cd47352fabfc34017abefae158394b13c9a373b9cd108dab56"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a volcano erupting, rumbling explosions",
+  "tep": [
+    {
+      "tep": "SFX-210-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.06,
+      "san_dbfs": -21.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00254,
+        0.04493
+      ]
+    },
+    {
+      "tep": "SFX-210-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.01,
+      "san_dbfs": -29.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00065,
+        0.00781
+      ]
+    },
+    {
+      "tep": "SFX-210-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.61,
+      "san_dbfs": -23.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00239,
+        0.04886
+      ]
+    },
+    {
+      "tep": "SFX-210-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.61,
+      "san_dbfs": -32.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00047,
+        0.00804
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 21001,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 10
+  },
+  "bang_chung_qa": [
+    "Đo bản gần: dài 20,0/20,0 giây, đỉnh −4 dBFS, không chạm trần, RMS −18,1/−17,6 dBFS; nối vòng 0,06/0,05; biến thể lệch nhau 1,4 dB; máy nghe xếp hạng 1/2 trên 216.",
+    "Phổ là ầm trầm có tiếng nổ rời, 01 máy nhận đúng ngay."
+  ],
+  "loi_con_lai": [
+    "84–90% năng lượng dưới 120 Hz, gần SFX-049 (1,4 dB): thêm tiếng đá rơi và phun khí."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "134",
+  "cap_nhat": "2026-12-24"
+}
