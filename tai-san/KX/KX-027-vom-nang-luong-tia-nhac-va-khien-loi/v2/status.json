@@ -37,7 +37,9 @@
   "giay_moi_khung": 5.78,
   "tong_giay_render": 1057,
   "ram_dinh_mib": 1261.9,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
   "ghi_chu": "Ba kiểu nằm ở ba sân cách nhau 400 m trong cùng tệp; bien_the 1 vòm, 2 tia nhấc, 3 khiên. Màng xanh là phe Bạch Giáp, khiên vàng cam là Trâu Sắt"
