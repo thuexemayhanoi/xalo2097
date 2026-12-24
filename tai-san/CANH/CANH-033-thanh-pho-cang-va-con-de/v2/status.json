@@ -1,0 +1,79 @@
+{
+  "ma": "CANH-033",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 1813153,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 7866000,
+  "kich_thuoc_v2_m": [
+    8400.0,
+    6689.7,
+    174.1
+  ],
+  "object_v1_giu_ten": 715,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 3829,
+  "dao_cu_kho": {
+    "MAY-046": 22,
+    "MAY-047": 14,
+    "MAY-033": 11,
+    "MAY-048": 3,
+    "MAY-001": 1,
+    "MAY-021": 7,
+    "MAY-023": 1,
+    "MAY-031": 1,
+    "DAOCU-096": 1,
+    "DAOCU-097": 1,
+    "DAOCU-094": 6,
+    "DAOCU-093": 10,
+    "DAOCU-104": 1,
+    "DAOCU-053": 1,
+    "DAOCU-057": 1,
+    "DAOCU-079": 2,
+    "DAOCU-088": 2,
+    "DAOCU-080": 2,
+    "DAOCU-099": 1,
+    "DAOCU-098": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.05,
+    0.3,
+    1.0
+  ],
+  "duong_may": "CANH-033_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-033.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 33,
+  "giay_render": {
+    "preview.png": 94.6,
+    "goc-02.png": 42.5,
+    "goc-03.png": 50.1,
+    "goc-04.png": 74.1,
+    "goc-05.png": 36.0,
+    "sang-1-ngay.png": 18.1,
+    "sang-2-hoang-hon.png": 25.1,
+    "sang-3-dem.png": 25.8
+  },
+  "ram_dinh_mib": 2699.1,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-033",
+  "ghi_chu": "Mực nước: object nuoc_dang giữ nguyên khóa theo mức của V1 (khung 1, 19, 47); 50 máy là bản nhân của kho. Nhà V1 còn trong tệp, đã ẩn, tháp mới dựng đúng chỗ cũ",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

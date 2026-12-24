@@ -1,0 +1,78 @@
+{
+  "ma": "CANH-031",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 2193461,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 2900146,
+  "kich_thuoc_v2_m": [
+    5200.0,
+    5200.0,
+    380.74
+  ],
+  "object_v1_giu_ten": 130,
+  "object_v1_chua_thay_luoi": [
+    "CANH-031_san_xam_trung_bay"
+  ],
+  "object_them": 10272,
+  "dao_cu_kho": {
+    "DAOCU-116": 5,
+    "DAOCU-119": 7,
+    "DAOCU-120": 3,
+    "DAOCU-121": 4,
+    "DAOCU-113": 2,
+    "DAOCU-053": 4,
+    "DAOCU-056": 3,
+    "DAOCU-126": 1,
+    "DAOCU-127": 4,
+    "DAOCU-064": 1,
+    "DAOCU-067": 1,
+    "DAOCU-058": 4,
+    "DAOCU-057": 1,
+    "DAOCU-099": 5,
+    "DAOCU-098": 2,
+    "MAY-001": 1,
+    "DAOCU-094": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.15,
+    0.75,
+    0.95
+  ],
+  "duong_may": "CANH-031_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-031.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 31,
+  "giay_render": {
+    "preview.png": 38.5,
+    "goc-02.png": 34.8,
+    "goc-03.png": 37.8,
+    "goc-04.png": 33.0,
+    "goc-05.png": 24.7,
+    "sang-1-ngay.png": 14.8,
+    "sang-2-hoang-hon.png": 16.8,
+    "sang-3-dem.png": 19.7
+  },
+  "ram_dinh_mib": 2446.7,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-031",
+  "ghi_chu": "Lưng nghiêng quanh CANH-031_goc_nghieng (khung 1–53, tới 5,4 độ); mọi thứ trên lưng là con của empty này, con dọi tự treo thẳng nhờ driver. Đầu, vai, tay robot và thang gỗ đứng yên theo mặt đất",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

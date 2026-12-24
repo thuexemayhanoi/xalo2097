@@ -1,0 +1,72 @@
+{
+  "ma": "CANH-030",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 1044486,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1320641,
+  "kich_thuoc_v2_m": [
+    9000.0,
+    13300.0,
+    464.33
+  ],
+  "object_v1_giu_ten": 165,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 166,
+  "dao_cu_kho": {
+    "DAOCU-075": 3,
+    "DAOCU-131": 2,
+    "DAOCU-134": 1,
+    "DAOCU-124": 2,
+    "DAOCU-121": 2,
+    "DAOCU-122": 1,
+    "DAOCU-132": 2,
+    "DAOCU-060": 1,
+    "DAOCU-123": 1,
+    "DAOCU-053": 1,
+    "DAOCU-049": 1,
+    "DAOCU-065": 1,
+    "DAOCU-062": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.65,
+    0.65,
+    0.95
+  ],
+  "duong_may": "CANH-030_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-030.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 30,
+  "giay_render": {
+    "preview.png": 191.8,
+    "goc-02.png": 104.9,
+    "goc-03.png": 81.4,
+    "goc-04.png": 100.1,
+    "goc-05.png": 80.9,
+    "sang-1-ngay.png": 48.7,
+    "sang-2-hoang-hon.png": 60.9,
+    "sang-3-dem.png": 60.5
+  },
+  "ram_dinh_mib": 1696.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-030",
+  "ghi_chu": "Cảnh ngoài kính gắn vào empty CANH-030_canh_chay, lùi 400 m trong 120 khung (tàu 288 km/h), vật ngoài lặp theo chu kỳ 400 m; tắt animation của empty là tàu đứng ở ga. Ghế giữ vị trí V1 nên khách ngồi quay lưng về đầu tàu. Trần và vỏ ngoài là object riêng, ẩn đi để quay từ trên xuống",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
