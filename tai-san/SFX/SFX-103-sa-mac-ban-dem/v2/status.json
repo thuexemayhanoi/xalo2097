@@ -1,0 +1,108 @@
+{
+  "ma": "SFX-103",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 165345",
+      "ten": "light wind blowing.WAV",
+      "nguoi_thu": "TaySwiftie13",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0c28566e2e1662b28d34aca8d1e13efed9f8e10165482605f328a0156c6a0016"
+    },
+    {
+      "ma": "freesound 320061",
+      "ten": "Crickets on a hot summer night.",
+      "nguoi_thu": "macdaddyno1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "3871b9dfdf19301deeff14c3abec63a40fbfc1ad689797e8e081a860d1c9509d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "quiet desert at night with light wind",
+  "tep": [
+    {
+      "tep": "SFX-103-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -11.0,
+      "rms_dbfs": -27.39,
+      "san_dbfs": -32.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00518,
+        0.0418
+      ]
+    },
+    {
+      "tep": "SFX-103-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -19.0,
+      "rms_dbfs": -35.29,
+      "san_dbfs": -42.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00063,
+        0.00483
+      ]
+    },
+    {
+      "tep": "SFX-103-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -11.0,
+      "rms_dbfs": -26.62,
+      "san_dbfs": -32.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00866,
+        0.03774
+      ]
+    },
+    {
+      "tep": "SFX-103-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -19.0,
+      "rms_dbfs": -34.12,
+      "san_dbfs": -39.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00154,
+        0.00544
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 10301,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Vòng 20 s, 2 biến thể, mối nối êm (bước nhảy bằng 0,12 và 0,23 bước lớn thường gặp trong bản). Đỉnh −11 dBFS, −28 LUFS: đã hạ khoảng 8 dB như yêu cầu; bản xa đỉnh −19.",
+    "Tai máy hạng 1/1 (0,58/0,57); lần 2 là 17/15.",
+    "Hết vạch hú 350–700 Hz. Gió trầm cộng tiếng dế ổn định quanh 5,2–5,6 kHz.",
+    "Máy dò giọng không thấy tiếng nói trong bản gốc 320061 thu ở công viên. status.json không còn bản thu bị cấm."
+  ],
+  "loi_con_lai": [
+    "Bản 02 lặp lại chính nó sau 6,7 s (0,57), bản 01 sau 9,4 s (0,43).",
+    "72–74% năng lượng dưới 120 Hz, trên điện thoại chủ yếu còn tiếng dế.",
+    "165345: trang gốc trả 404, chỉ có FSD50K làm bằng chứng CC0."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "147",
+  "cap_nhat": "2026-12-24"
+}

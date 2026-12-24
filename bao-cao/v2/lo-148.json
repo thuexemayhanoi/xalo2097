@@ -1,0 +1,52 @@
+[
+ {
+  "ma": "SFX-128",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 4,15/3,91/3,79 s, 3 biến thể khác nhau 1,4–2,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 3/3/6 (0,52/0,47/0,39).",
+   "Ba đến bốn cú lăn dưới 120 Hz cách nhau 0,5–0,7 s, đúng kiểu lật nhiều vòng. Nguồn 136629, 177959, 340579, trang gốc đều CC0."
+  ],
+  "loi_con_lai": [
+   "Bản 02 và 03 khá giống nhau (1,4 dB, chung thời điểm cú lăn).",
+   "Bản 01 dài 4,15 s, quá mức 4 s một chút."
+  ],
+  "nhan_xet": "Đạt: rõ nhiều cú lăn nối nhau. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-132",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 17,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 7,39/7,95/7,42 s, đúng mức 4–10 s, 3 biến thể khác nhau 1,5–3,9 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 1/1/1 (0,71/0,73/0,72).",
+   "245581 đã thay bằng 136629; bốn nguồn 136629, 164747, 164764, 401630, trang gốc đều CC0.",
+   "Nhiều cú sập trầm rồi đá vụn tắt dần tới giây 7."
+  ],
+  "loi_con_lai": [
+   "Bản 01 và 03 khá gần nhau (1,5 dB)."
+  ],
+  "nhan_xet": "Đạt: hết lỗi giấy phép, phần tiếng vẫn tốt như lần 2. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

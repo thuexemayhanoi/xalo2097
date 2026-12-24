@@ -1,66 +1,123 @@
 {
   "ma": "SFX-065",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; phối từ WAV V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 156193",
+      "ten": "bike-chain_1.wav",
+      "nguoi_thu": "Lau7",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d470d57a3e2149c3a925b58dc195fef46e798635ef2696f32c22551aaf80f81c"
+    },
+    {
+      "ma": "freesound 340534",
+      "ten": "Metallic_Chain_Dropping_Onto_Wood.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7be5a14b435cc54838b9472d49ddf1ebdcc16f769b7b1085b879ea24609c5fad"
+    },
+    {
+      "ma": "freesound 386213",
+      "ten": "Steel - Chain drop",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "81ff22c618d5ea75d3d79bbf0e70a78209a039c8c57eb273984d2a48f82dfb6a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a heavy chain rattling and pulled tight",
   "tep": [
     {
       "tep": "SFX-065-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -25.457,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.483,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.64,
+      "san_dbfs": -58.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-065-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.554,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.823,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.71,
+      "san_dbfs": -70.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-065-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -24.539,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.62,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.69,
+      "san_dbfs": -57.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-065-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.14,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.89,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.47,
+      "san_dbfs": -62.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-065-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -23.565,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.704,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.21,
+      "san_dbfs": -61.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-065-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.206,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.056,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.5,
+      "san_dbfs": -67.3,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 6501,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 2,48/2,62/2,70 s, 3 biến thể khác nhau 3,2–14,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 5/11/2 (0,47/0,41/0,50); lần 2 là 42/17/35. Mô tả đứng đầu vẫn là bước chân trên sàn thép.",
+    "Có bốn cú lắc rồi cú căng ở 1,6–1,9 s, mỗi bản một thời điểm.",
+    "Bản 02 còn 41% năng lượng dưới 120 Hz (lần 2: 47% dưới 80 Hz). Mức −26,9/−25,5/−28,5 LUFS."
+  ],
+  "loi_con_lai": [
+    "Bản 02: tiếng ầm từ 156193 vẫn còn và ngắt ở giây 1,5 (tụt 16 dB). Sửa: lọc dốc hơn từ 200 Hz hoặc bỏ lớp này.",
+    "Mức vẫn nhỏ, cần nâng khi dựng.",
+    "Bốn cú lắc cách khá đều nên dễ giống bước chân."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "147",
+  "cap_nhat": "2026-12-24"
 }

@@ -550,3 +550,6 @@
 - V2 lô 144 (2026-12-24): Đạt SFX-135, SFX-138, SFX-149, SFX-161, SFX-177, SFX-179, SFX-192, SFX-200, SFX-202, SFX-205; Lỗi không; Chờ QA không. Đạt ≥70: 601 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 97 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 145 (2026-12-24): Đạt SFX-209, SFX-215; Lỗi không; Chờ QA không. Đạt ≥70: 602 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 96 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 146 (2026-12-24): Đạt NHAC-004, NHAC-021, NHAC-023, NHAC-030, NHAC-037; Lỗi không; Chờ QA không. Đạt ≥70: 607 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 91 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 147 (2026-12-24): Đạt SFX-007, SFX-022, SFX-037, SFX-039, SFX-042, SFX-065, SFX-075, SFX-081, SFX-103, SFX-127; Lỗi không; Chờ QA không. Đạt ≥70: 609 · Lỗi: 0 · Chờ QA: 3 · Còn lại: 86 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 148 (2026-12-24): Đạt SFX-128, SFX-132; Lỗi không; Chờ QA không. Đạt ≥70: 611 · Lỗi: 0 · Chờ QA: 1 · Còn lại: 86 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 149 (2026-12-24): Đạt NHAC-022, NHAC-027; Lỗi không; Chờ QA không. Đạt ≥70: 613 · Lỗi: 0 · Chờ QA: 1 · Còn lại: 84 · Tổng: 698. Kế tiếp: ?.

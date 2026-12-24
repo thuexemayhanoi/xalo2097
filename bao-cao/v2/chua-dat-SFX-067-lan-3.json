@@ -1,0 +1,28 @@
+[
+ {
+  "ma": "SFX-067",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 13,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,18/3,21/3,19 s, 3 biến thể chỉ khác nhau 1,0–1,5 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 30/35/40 (0,31/0,34/0,32), khá hơn lần 2 (76/47/51) nhưng vẫn thấy robot và cột đèn đổ.",
+   "Thân mỗi nhát là tiếng máy kéo tăng ga 340652 cắt khối 0,42 s, trên ảnh phổ là bốn khối nhiễu phẳng.",
+   "Bản 02 vẫn chồng hai nhịp: lớp tổng hợp 0,62 s, lớp thu 0,80 s (khởi phát 0,08; 0,69; 1,11; 1,31; 1,70; 2,32)."
+  ],
+  "loi_con_lai": [
+   "Bản 02 lệch nhịp, đúng lỗi đã nêu lần 2. Sửa: cho th(67) và lớp thu chung một nhịp, hoặc bỏ th(67) ở bản này.",
+   "Nguồn là động cơ, không phải kích. Sửa: tìm bản thu cần bơm hoặc kích thật."
+  ],
+  "nhan_xet": "Chưa đạt: nghe theo máy vẫn chưa ra kích thủy lực, và lỗi nhịp bản 02 còn nguyên. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

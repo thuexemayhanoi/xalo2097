@@ -1,0 +1,136 @@
+{
+  "ma": "SFX-042",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 376195",
+      "ten": "toy ratchet.wav",
+      "nguoi_thu": "monotraum",
+      "giay_phep": "CC0 1.0",
+      "sha256": "475476262391a414464e5d679fb562bad1d01f34ff4a452ad6bf20663ad764c4"
+    },
+    {
+      "ma": "freesound 386202",
+      "ten": "Ratchet - Vlc - Tighten 4",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f930cdd730290035fbecd695991f3dd8c899fc57e28b714019d05d0881a4279b"
+    },
+    {
+      "ma": "freesound 386208",
+      "ten": "Ratchet drill - Unbranded - Tighten",
+      "nguoi_thu": "ldezem",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4e2d654cfddf4e454edbbf8e0aca6ba951563d16f7504705a6428ddcd75cc455"
+    },
+    {
+      "ma": "freesound 395041",
+      "ten": "Turn crank_Squeak_Old_Metal_Machine_Loop.wav",
+      "nguoi_thu": "AslakHostaker",
+      "giay_phep": "CC0 1.0",
+      "sha256": "01e49ed80264f5982b1ebe51080b492fec40071d6b8a533f350d90a8ebfc161f"
+    },
+    {
+      "ma": "freesound 395042",
+      "ten": "Turn crank_Old_Metal_Machine_Loop.wav",
+      "nguoi_thu": "AslakHostaker",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b950d5ce3bcf7691c3e6ab1f315205d6a427b9f85d206a6fd413bbff8fb2a066"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "metal gears turning and clicking, ratchet mechanism",
+  "tep": [
+    {
+      "tep": "SFX-042-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.44,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-042-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.39,
+      "san_dbfs": -45.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-042-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.94,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-042-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.36,
+      "san_dbfs": -48.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-042-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.07,
+      "san_dbfs": -57.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-042-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.5,
+      "san_dbfs": -52.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 4201,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 6,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,00 s cả ba, 3 biến thể khác nhau 2,4–4,7 dB, −16 đến −17 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 5/1/2 (0,55/0,60/0,59); lần 2 là 49/11/68.",
+    "Đỉnh thật giữa các mẫu: −1,0/+1,0/−0,2 dBTP, dù đỉnh mẫu là −4,0.",
+    "Bản 02 có nhịp răng đều khoảng 0,15 s; 73% năng lượng trên 4 kHz."
+  ],
+  "loi_con_lai": [
+    "Đỉnh thật bản 02 vượt 0 dB, dễ rè khi nén sang AAC. Sửa: hạ 5 dB khi đưa vào phim, hoặc chặn theo đỉnh thật −3.",
+    "Bản 01, 03 còn cụm tách dày ở 0,9–1,4 s và 0,8–1,2 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "147",
+  "cap_nhat": "2026-12-24"
+}

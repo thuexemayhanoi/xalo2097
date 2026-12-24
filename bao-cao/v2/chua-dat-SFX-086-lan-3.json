@@ -1,0 +1,29 @@
+[
+ {
+  "ma": "SFX-086",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,95/4,30/4,28 s, tiếng nghe được chỉ tới 2,0–2,5 s, 3 biến thể khác nhau 3,7–7,2 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 8/38/25 (0,31/0,17/0,18); lần 2 là 29/36/39. Chỉ bản 01 khá.",
+   "Bản gần có 47–70% năng lượng trên 4 kHz, trọng tâm phổ 4,2–7,1 kHz: tiếng lách tách sát micro, trái với chữ \"xa\". Bản xa thì hợp hơn (4–8%).",
+   "135445 và 135446 xem trang gốc ngày 24/12/2026: CC0, tác giả jwb4. Thu cảnh giẫm vỡ vũng nước đóng băng."
+  ],
+  "loi_con_lai": [
+   "Tiếng quá sắc và gần. Sửa: cắt trên 3,5 kHz cho cả ba bản gần; đã thử, hạng 8/38/25 lên 5/16/13.",
+   "Bản 02, 03 vẫn yếu, thấy xích xe và đá vụn. Sửa: lấy chỗ cắt của bản 01, đổi cao độ và thời điểm.",
+   "Rút tệp 02, 03 còn tối đa 4,0 s."
+  ],
+  "nhan_xet": "Chưa đạt: nguồn đã đúng là băng và giấy phép sạch, nhưng hai trong ba bản chưa ra băng nứt ở xa. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

@@ -6,25 +6,32 @@
   "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
   "ban_thu": [
     {
-      "ma": "freesound 132929",
-      "ten": "Explosion and Rubble/Debris",
-      "nguoi_thu": "CkSned",
+      "ma": "freesound 136629",
+      "ten": "crashing.wav",
+      "nguoi_thu": "smmassuda",
       "giay_phep": "CC0 1.0",
-      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+      "sha256": "be88ecb2f0e2535d419c10eacd196f130fbee977368a646471c070f7bb5eb076"
     },
     {
-      "ma": "freesound 366086",
-      "ten": "Huge Explosion Part 3 - Long Crash",
-      "nguoi_thu": "benjaminharveydesign",
+      "ma": "freesound 164747",
+      "ten": "stonecrushing",
+      "nguoi_thu": "rucisko",
       "giay_phep": "CC0 1.0",
-      "sha256": "9db4be13599776f0bc4dc9e0652e5a608880d9041820752730464187a09be24a"
+      "sha256": "a15ec9d4d900f1bdf4b13391c087693998a7e4d7fab59bd80b8181b415c537f9"
     },
     {
-      "ma": "freesound 367622",
-      "ten": "Explosion with Debris.wav",
-      "nguoi_thu": "FxKid2",
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
       "giay_phep": "CC0 1.0",
-      "sha256": "1dfaa0f25bd1cea6ef847d7eff96f76eecc1d69f1a6b27cf2066dbde742bc7d9"
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
+    },
+    {
+      "ma": "freesound 401630",
+      "ten": "Booms.wav",
+      "nguoi_thu": "studiomandragore",
+      "giay_phep": "CC0 1.0",
+      "sha256": "076ebcf3fecaaecd94d3ff2778755005037009973b0305f75d5bb33b45a53965"
     }
   ],
   "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
@@ -36,84 +43,86 @@
       "tep": "SFX-132-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 7.351,
+      "thoi_luong_giay": 7.39,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -21.83,
-      "san_dbfs": -54.1,
+      "rms_dbfs": -22.34,
+      "san_dbfs": -53.9,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-132-01-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 7.425,
+      "thoi_luong_giay": 7.395,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -29.48,
-      "san_dbfs": -61.1,
+      "rms_dbfs": -30.21,
+      "san_dbfs": -59.5,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-132-02-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 7.323,
+      "thoi_luong_giay": 7.953,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -24.49,
-      "san_dbfs": -52.3,
+      "rms_dbfs": -21.04,
+      "san_dbfs": -45.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-132-02-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 7.325,
+      "thoi_luong_giay": 8.1,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -33.12,
-      "san_dbfs": -59.1,
+      "rms_dbfs": -29.11,
+      "san_dbfs": -50.8,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-132-03-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 8.187,
+      "thoi_luong_giay": 7.419,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.32,
-      "san_dbfs": -31.5,
+      "rms_dbfs": -20.71,
+      "san_dbfs": -52.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-132-03-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 8.298,
+      "thoi_luong_giay": 7.462,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -29.08,
-      "san_dbfs": -41.3,
+      "rms_dbfs": -28.0,
+      "san_dbfs": -58.5,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 13201,
-  "diem_qa": 83,
+  "diem_qa": 87,
   "diem_thanh_phan": {
     "nhan_ra": 22,
     "thoi_luong_nhip": 17,
-    "do_day": 16,
-    "hop_the_gioi": 14,
-    "ky_thuat": 8,
-    "ho_so": 6
+    "do_day": 17,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "3 biến thể 7,35/7,32/8,19 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,7 dB, biến thể lệch nhau 5,8/4,0/2,8 dB, tai máy hạng 1/2/1 trong 216 (khớp 0,70/0,65/0,70).",
-    "Dài trong khoảng yêu cầu 4 đến 10 s, có đổ dồn rồi vụn rơi; 43 đến 69% năng lượng dưới 120 Hz nên có sức nặng."
+    "Dài 7,39/7,95/7,42 s, đúng mức 4–10 s, 3 biến thể khác nhau 1,5–3,9 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 1/1/1 (0,71/0,73/0,72).",
+    "245581 đã thay bằng 136629; bốn nguồn 136629, 164747, 164764, 401630, trang gốc đều CC0.",
+    "Nhiều cú sập trầm rồi đá vụn tắt dần tới giây 7."
   ],
   "loi_con_lai": [
-    "Trang Freesound của nguồn 367622 (biến thể 01) nay không còn, chỉ còn FSD50K ghi CC0; nên lưu bằng chứng hoặc thay nguồn."
+    "Bản 01 và 03 khá gần nhau (1,5 dB)."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "126",
+  "lan_kiem": 2,
+  "lo_v2": "148",
   "cap_nhat": "2026-12-24"
 }

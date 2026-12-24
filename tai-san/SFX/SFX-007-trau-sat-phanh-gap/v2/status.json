@@ -13,13 +13,6 @@
       "sha256": "fe4c01e544d2c001fae5efba211439b83eefa20e861013dc6492bdf90e9f9149"
     },
     {
-      "ma": "freesound 131385",
-      "ten": "CarStartSkidCrash.wav",
-      "nguoi_thu": "musicmasta1",
-      "giay_phep": "CC0 1.0",
-      "sha256": "56d23ec77228cd014cccd021b7fe52ff2cbf7a8db65145ca526b60c016aa3364"
-    },
-    {
       "ma": "freesound 178889",
       "ten": "car park skiding corner.wav",
       "nguoi_thu": "martian",
@@ -56,20 +49,20 @@
       "tep": "SFX-007-02-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.778,
+      "thoi_luong_giay": 1.695,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.08,
-      "san_dbfs": -39.2,
+      "rms_dbfs": -19.72,
+      "san_dbfs": -44.7,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-007-02-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 3.9,
+      "thoi_luong_giay": 1.921,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -27.94,
-      "san_dbfs": -49.1,
+      "rms_dbfs": -27.19,
+      "san_dbfs": -61.0,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -95,30 +88,26 @@
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 701,
-  "diem_qa": 84,
+  "diem_qa": 83,
   "diem_thanh_phan": {
     "nhan_ra": 22,
     "thoi_luong_nhip": 16,
-    "do_day": 15,
+    "do_day": 14,
     "hop_the_gioi": 13,
     "ky_thuat": 9,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "Một lần, dài 2,07 / 3,78 / 3,90 giây; 3 biến thể, mỗi biến thể có bản gần và bản xa. WAV 48 kHz 24 bit, đỉnh gần −4,0 dBFS, đỉnh xa −12,0 dBFS, 0 mẫu chạm trần. Bản xa nhỏ hơn bản gần 7,6–9,6 dB; biến thể khác nhau 8,1–13,9 dB. Tự đo lại, khớp bảng đo có sẵn.",
-    "Năng lượng theo dải (dưới 80 / 80–250 / 250–1000 / 1000–4000 / trên 4000 Hz, %): 01: 1/1/1/97/0; 02: 0/3/70/27/0; 03: 0/10/27/63/1.",
-    "Tai máy, hạng trong 216 mô tả: 01 hạng 1 (khớp 0,62), gần với Nắp máy mở (SFX-078), Xe đua vụt qua (SFX-023); 02 hạng 1 (khớp 0,62), gần với Xe đâm mạnh (SFX-127), Nắp máy mở (SFX-078); 03 hạng 1 (khớp 0,59), gần với Nắp máy mở (SFX-078), Cửa xe tải mở (SFX-028).",
-    "Ảnh phổ bản 02: vạch rít 830–1070 Hz kéo 2,3 giây, sau đó là một khối va đập rộng dải từ giây 2,4.",
-    "Nguồn: 104026, 131385, 178889 trên Freesound, đều CC0 1.0, tên và người thu khớp dữ liệu gốc FSD50K.",
-    "Chưa chạy lại script. Chưa có người nghe, chưa ghép vào cảnh phim."
+    "Dài 2,07/1,70/3,90 s, 3 biến thể, −17 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 1/1/1 trong 216 mô tả (0,62/0,57/0,59).",
+    "Hai nguồn 104026, 178889, trang gốc đều CC0. Bản 03 khác hẳn hai bản kia (11,8–13,9 dB)."
   ],
   "loi_con_lai": [
-    "Bản 02 có đoạn va ở cuối. Chỉ dùng khi phanh rồi đâm, hoặc cắt từ giây 2,3.",
-    "Biến thể 01 dài 2,07 giây, ngắn hơn hai bản kia (3,8–3,9)."
+    "Bản 01, 02 có 97% năng lượng ở 1–4 kHz, chỉ có tiếng lốp rít, thiếu thân nặng của xe tải."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "118",
+  "lan_kiem": 2,
+  "lo_v2": "147",
   "cap_nhat": "2026-12-24"
 }

@@ -13,18 +13,18 @@
       "sha256": "be88ecb2f0e2535d419c10eacd196f130fbee977368a646471c070f7bb5eb076"
     },
     {
-      "ma": "freesound 144321",
-      "ten": "crash.mp3",
-      "nguoi_thu": "fumiya112",
+      "ma": "freesound 177959",
+      "ten": "CrashingMetalAndGlass.wav",
+      "nguoi_thu": "Sclolex",
       "giay_phep": "CC0 1.0",
-      "sha256": "ba0de9a4f466f17c66f44a74fc3fbc14e51487701fe558d3a59b096562958487"
+      "sha256": "06f211e5a44dfb63275a0a54bfb49e6d83cb2a07385f76735a6b85aeb893f146"
     },
     {
-      "ma": "freesound 245581",
-      "ten": "explosion and a grinding crash",
-      "nguoi_thu": "waddlesplash",
+      "ma": "freesound 209996",
+      "ten": "Glass Crash",
+      "nguoi_thu": "creapersound",
       "giay_phep": "CC0 1.0",
-      "sha256": "f4e5d3c14dabc5ea6c347bf2e28010f8b69d9218f212ca6b2c240332dfa4d544"
+      "sha256": "d5e8fe53296df55e532576c6388c0e013a180f3689bc7c198cfd1e91d9231835"
     },
     {
       "ma": "freesound 367624",
@@ -43,20 +43,20 @@
       "tep": "SFX-127-01-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 2.11,
+      "thoi_luong_giay": 2.065,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -21.33,
-      "san_dbfs": -52.1,
+      "rms_dbfs": -24.25,
+      "san_dbfs": -45.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-127-01-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 2.137,
+      "thoi_luong_giay": 2.116,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -29.54,
-      "san_dbfs": -60.2,
+      "rms_dbfs": -32.33,
+      "san_dbfs": -63.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
@@ -65,62 +65,64 @@
       "kenh": 1,
       "thoi_luong_giay": 3.818,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.19,
-      "san_dbfs": -47.7,
+      "rms_dbfs": -21.36,
+      "san_dbfs": -48.8,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-127-02-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 3.9,
+      "thoi_luong_giay": 3.897,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -28.34,
-      "san_dbfs": -54.9,
+      "rms_dbfs": -30.43,
+      "san_dbfs": -51.3,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-127-03-gan.wav",
       "vi_tri": "gan",
       "kenh": 1,
-      "thoi_luong_giay": 3.837,
+      "thoi_luong_giay": 3.305,
       "dinh_dbfs": -4.0,
-      "rms_dbfs": -20.47,
-      "san_dbfs": -44.9,
+      "rms_dbfs": -23.76,
+      "san_dbfs": -60.2,
       "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-127-03-xa.wav",
       "vi_tri": "xa",
       "kenh": 1,
-      "thoi_luong_giay": 3.9,
+      "thoi_luong_giay": 3.378,
       "dinh_dbfs": -12.0,
-      "rms_dbfs": -28.67,
-      "san_dbfs": -51.2,
+      "rms_dbfs": -31.57,
+      "san_dbfs": -65.4,
       "noi_vong_chenh_va_buoc_p999": null
     }
   ],
   "cong_cu": "numpy, scipy, ffmpeg",
   "seed": 12701,
-  "diem_qa": 83,
+  "diem_qa": 84,
   "diem_thanh_phan": {
     "nhan_ra": 22,
-    "thoi_luong_nhip": 17,
-    "do_day": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
     "hop_the_gioi": 13,
-    "ky_thuat": 8,
-    "ho_so": 6
+    "ky_thuat": 9,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "3 biến thể 2,11/3,82/3,84 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,1 dB, biến thể lệch nhau 2,7/4,0/3,6 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,64/0,69/0,74).",
-    "Ảnh phổ có cú đập mạnh rồi kính và tôn rơi, máy nhận đúng ngay cả ba."
+    "Dài 2,06/3,82/3,31 s, 3 biến thể khác nhau 2,4–2,8 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 1/1/1 (0,62/0,68/0,53).",
+    "Cú va, thép và kính vỡ cùng lúc rồi mảnh rơi. Nguồn 136629, 177959, 209996 trang gốc CC0."
   ],
   "loi_con_lai": [
-    "Trang Freesound của nguồn 367624 (biến thể 01) nay không còn, chỉ còn FSD50K ghi CC0; biến thể 03 có khối va thứ hai vào đột ngột ở 2,19 s."
+    "367624: trang gốc trả 404, chỉ có FSD50K làm bằng chứng CC0.",
+    "Phổ gần SFX-075 (1,9 dB) vì chung nguồn 136629."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "126",
+  "lan_kiem": 2,
+  "lo_v2": "147",
   "cap_nhat": "2026-12-24"
 }

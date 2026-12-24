@@ -1,0 +1,123 @@
+{
+  "ma": "SFX-022",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 113180",
+      "ten": "Aston Exhaust 2.aif",
+      "nguoi_thu": "victormalloy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f092abf88566824aa4b9b51e78ce2fbbb164c16cf1aa333d68f03f71c93a8f73"
+    },
+    {
+      "ma": "freesound 127981",
+      "ten": "Big Block V8 Rev 2.mp3",
+      "nguoi_thu": "Henaway",
+      "giay_phep": "CC0 1.0",
+      "sha256": "74fd1b32055348a0c02f791937baef55bfa1e0a4ee846217aa3f41bc7c2da8a8"
+    },
+    {
+      "ma": "freesound 339137",
+      "ten": "V8 Supercar Acceleration",
+      "nguoi_thu": "FFKoenigsegg20012017",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8ff4d8e117b754005023651b61f9fc4eba2aa982453cc3353cd8254fc0b51820"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a race car engine revving loudly",
+  "tep": [
+    {
+      "tep": "SFX-022-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.739,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.94,
+      "san_dbfs": -47.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-022-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.3,
+      "san_dbfs": -56.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-022-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.729,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.86,
+      "san_dbfs": -39.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-022-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.891,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.05,
+      "san_dbfs": -51.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-022-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.475,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.86,
+      "san_dbfs": -46.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-022-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.598,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.83,
+      "san_dbfs": -54.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 2201,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 14,
+    "do_day": 13,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Dài 3,74/3,73/2,47 s, 3 biến thể, −19,5/−17,8/−12,9 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+    "Tai máy hạng 1/11/1 (0,53/0,36/0,69); lần 2 là 3/11/91.",
+    "Bản 03 nay liền một mạch 2,3 s, hết hai khối 0,2 s. Bản 01 không còn tụt sau giây 1,6.",
+    "Ba nguồn 127981, 113180, 339137, trang gốc đều CC0."
+  ],
+  "loi_con_lai": [
+    "Bản 01 lặp lại cùng một cú rú hai lần (giây 0 và 1,55), giữa chừng tụt 12–14 dB.",
+    "Bản 02 chưa sửa, tai máy vẫn thấy khủng long gầm.",
+    "Bản 03 to hơn bản 01 6,6 LU, cần cân mức khi dựng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "147",
+  "cap_nhat": "2026-12-24"
+}

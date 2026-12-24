@@ -1,0 +1,28 @@
+[
+ {
+  "ma": "SFX-013",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 15,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng 20 s, 2 biến thể, mối nối êm (bước nhảy bằng 0,34 và 0,23 bước lớn thường gặp trong bản). 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 38/76 (0,31/0,20), kém lần 2 (28/49): thấy phòng máy chủ, máy quay lớn, máy phát điện.",
+   "Đã sửa cục trầm: 60–120 Hz còn 4%. Tiếng rít mô-tơ nay là các vạch đứng yên ở 419 Hz (bản 01) và 501, 1005, 1506 Hz (bản 02).",
+   "Hai bản cùng nguồn 280204, khác nhau 1,2 dB."
+  ],
+  "loi_con_lai": [
+   "Các vạch 419–1506 Hz giữ nguyên cao độ suốt 20 s nên giống quạt máy, không giống xe đang lướt. Sửa: hạ lớp th(13) từ 0,6 còn khoảng 0,2, cho cao độ lên xuống theo tốc độ (chưa thử).",
+   "Hai bản cùng một nguồn. Sửa: đổi nguồn bản 02."
+  ],
+  "nhan_xet": "Chưa đạt: sửa được tiếng trầm nhưng nhận ra món kém hơn lần 2. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

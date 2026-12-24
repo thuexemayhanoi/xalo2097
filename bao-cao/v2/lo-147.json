@@ -1,0 +1,260 @@
+[
+ {
+  "ma": "SFX-007",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 2,07/1,70/3,90 s, 3 biến thể, −17 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 1/1/1 trong 216 mô tả (0,62/0,57/0,59).",
+   "Hai nguồn 104026, 178889, trang gốc đều CC0. Bản 03 khác hẳn hai bản kia (11,8–13,9 dB)."
+  ],
+  "loi_con_lai": [
+   "Bản 01, 02 có 97% năng lượng ở 1–4 kHz, chỉ có tiếng lốp rít, thiếu thân nặng của xe tải."
+  ],
+  "nhan_xet": "Đạt: thay bản thu xong vẫn ra đúng tiếng phanh rít. Tiếng còn mảnh so với xe tải lớn. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-022",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,74/3,73/2,47 s, 3 biến thể, −19,5/−17,8/−12,9 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 1/11/1 (0,53/0,36/0,69); lần 2 là 3/11/91.",
+   "Bản 03 nay liền một mạch 2,3 s, hết hai khối 0,2 s. Bản 01 không còn tụt sau giây 1,6.",
+   "Ba nguồn 127981, 113180, 339137, trang gốc đều CC0."
+  ],
+  "loi_con_lai": [
+   "Bản 01 lặp lại cùng một cú rú hai lần (giây 0 và 1,55), giữa chừng tụt 12–14 dB.",
+   "Bản 02 chưa sửa, tai máy vẫn thấy khủng long gầm.",
+   "Bản 03 to hơn bản 01 6,6 LU, cần cân mức khi dựng."
+  ],
+  "nhan_xet": "Đạt: hai trong ba bản ra rõ xe đua. Nên dùng bản 03 trước, bản 02 để sau. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-037",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,18/3,53/4,10 s, 3 biến thể khác nhau 2,8–3,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 2/1/4 (0,57/0,51/0,60).",
+   "Có hai cú nặng dưới 120 Hz ở giây 0,6–1,0 rồi mảnh rơi. Nguồn 136629, 177959, 340566, trang gốc đều CC0."
+  ],
+  "loi_con_lai": [
+   "Bản 03 dài 4,10 s, quá mức 4 s một chút (tiếng nghe được tới 3,94 s).",
+   "Bản 01, 02 chung nguồn, dạng sóng giống nhau 0,40."
+  ],
+  "nhan_xet": "Đạt: thay bản thu xong vẫn đúng tiếng khối thép ngã. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-039",
+  "diem": {
+   "nhan_ra": 15,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,10/3,07/3,10 s, 3 biến thể khác nhau 2,9–4,7 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 9/8/6 (0,49/0,53/0,46).",
+   "Hết giọng loa: 341199 đã bỏ; máy dò giọng không thấy tiếng nói ở bản gốc 388568 và ở biến thể 03.",
+   "388568 xem trang gốc ngày 24/12/2026: CC0, tác giả totalcult."
+  ],
+  "loi_con_lai": [
+   "Phổ gần SFX-036 (1,1 dB, chung nguồn 340711 và 398077, dạng sóng thì khác). Tránh đặt hai món cạnh nhau.",
+   "status.json chưa có trang gốc của 388568, nên ghi thêm."
+  ],
+  "nhan_xet": "Đạt: lỗi giọng người đã hết, có tiếng rút xuống rồi xả hơi. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-042",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,00 s cả ba, 3 biến thể khác nhau 2,4–4,7 dB, −16 đến −17 LUFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 5/1/2 (0,55/0,60/0,59); lần 2 là 49/11/68.",
+   "Đỉnh thật giữa các mẫu: −1,0/+1,0/−0,2 dBTP, dù đỉnh mẫu là −4,0.",
+   "Bản 02 có nhịp răng đều khoảng 0,15 s; 73% năng lượng trên 4 kHz."
+  ],
+  "loi_con_lai": [
+   "Đỉnh thật bản 02 vượt 0 dB, dễ rè khi nén sang AAC. Sửa: hạ 5 dB khi đưa vào phim, hoặc chặn theo đỉnh thật −3.",
+   "Bản 01, 03 còn cụm tách dày ở 0,9–1,4 s và 0,8–1,2 s."
+  ],
+  "nhan_xet": "Đạt: đã ra tiếng bánh răng, bản 02 rõ nhất. Phải hạ mức khi dựng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-065",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 2,48/2,62/2,70 s, 3 biến thể khác nhau 3,2–14,6 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 5/11/2 (0,47/0,41/0,50); lần 2 là 42/17/35. Mô tả đứng đầu vẫn là bước chân trên sàn thép.",
+   "Có bốn cú lắc rồi cú căng ở 1,6–1,9 s, mỗi bản một thời điểm.",
+   "Bản 02 còn 41% năng lượng dưới 120 Hz (lần 2: 47% dưới 80 Hz). Mức −26,9/−25,5/−28,5 LUFS."
+  ],
+  "loi_con_lai": [
+   "Bản 02: tiếng ầm từ 156193 vẫn còn và ngắt ở giây 1,5 (tụt 16 dB). Sửa: lọc dốc hơn từ 200 Hz hoặc bỏ lớp này.",
+   "Mức vẫn nhỏ, cần nâng khi dựng.",
+   "Bốn cú lắc cách khá đều nên dễ giống bước chân."
+  ],
+  "nhan_xet": "Đạt: đã ra tiếng xích và có cú căng riêng từng bản. Nên dùng bản 03 và 01. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-075",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,92/3,82/4,10 s, 3 biến thể khác nhau 2,3–4,2 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 2/2/3 (0,46/0,55/0,59).",
+   "Tiếng rên và gãy thép kéo suốt 3,5 s, đúng kiểu ép từ từ. Nguồn 136629, 340579, trang gốc đều CC0."
+  ],
+  "loi_con_lai": [
+   "Phổ gần SFX-127 (1,9 dB) vì chung nguồn 136629.",
+   "Bản 03 dài 4,10 s, quá mức 4 s một chút."
+  ],
+  "nhan_xet": "Đạt: thay bản thu xong vẫn đúng tiếng xe bị ép. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-081",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng 20 s, 2 biến thể, mối nối êm (bước nhảy bằng 0,11 và 0,39 bước lớn thường gặp trong bản), cùng mức −19,1 dBFS. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 6/5 (0,52/0,50); lần 2 là 20/18. Hết vạch hú 510 Hz.",
+   "77–79% năng lượng dưới 120 Hz; phần trên 250 Hz chỉ −33,5 dBFS, thấp hơn cả bản 14 dB.",
+   "Bản 01 lặp lại chính nó sau 10 s (0,48). Hai bản cùng nguồn 165345, khác nhau 1,2 dB."
+  ],
+  "loi_con_lai": [
+   "Loa điện thoại gần như không phát được phần trầm này. Sửa: nâng dải 300–1500 Hz khoảng 6–8 dB, hoặc hạ trầm dưới 120 Hz (chưa thử).",
+   "165345: trang gốc trả 404, chỉ có FSD50K làm bằng chứng CC0."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng: đã thành gió thật, hết hú. Nghe trên điện thoại sẽ rất nhỏ. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-103",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 14,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Vòng 20 s, 2 biến thể, mối nối êm (bước nhảy bằng 0,12 và 0,23 bước lớn thường gặp trong bản). Đỉnh −11 dBFS, −28 LUFS: đã hạ khoảng 8 dB như yêu cầu; bản xa đỉnh −19.",
+   "Tai máy hạng 1/1 (0,58/0,57); lần 2 là 17/15.",
+   "Hết vạch hú 350–700 Hz. Gió trầm cộng tiếng dế ổn định quanh 5,2–5,6 kHz.",
+   "Máy dò giọng không thấy tiếng nói trong bản gốc 320061 thu ở công viên. status.json không còn bản thu bị cấm."
+  ],
+  "loi_con_lai": [
+   "Bản 02 lặp lại chính nó sau 6,7 s (0,57), bản 01 sau 9,4 s (0,43).",
+   "72–74% năng lượng dưới 120 Hz, trên điện thoại chủ yếu còn tiếng dế.",
+   "165345: trang gốc trả 404, chỉ có FSD50K làm bằng chứng CC0."
+  ],
+  "nhan_xet": "Đạt: đã ra đêm yên trên sa mạc, mức nền hợp lý. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "SFX-127",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 2,06/3,82/3,31 s, 3 biến thể khác nhau 2,4–2,8 dB. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 1/1/1 (0,62/0,68/0,53).",
+   "Cú va, thép và kính vỡ cùng lúc rồi mảnh rơi. Nguồn 136629, 177959, 209996 trang gốc CC0."
+  ],
+  "loi_con_lai": [
+   "367624: trang gốc trả 404, chỉ có FSD50K làm bằng chứng CC0.",
+   "Phổ gần SFX-075 (1,9 dB) vì chung nguồn 136629."
+  ],
+  "nhan_xet": "Đạt: thay bản thu xong vẫn đúng tiếng đâm mạnh. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

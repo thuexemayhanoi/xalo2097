@@ -1,0 +1,29 @@
+[
+ {
+  "ma": "SFX-038",
+  "diem": {
+   "nhan_ra": 13,
+   "thoi_luong_nhip": 13,
+   "do_day": 12,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 3,01/2,78/3,10 s, 3 biến thể. 48 kHz 24 bit, đỉnh −4,0 dBFS, bản xa −12, tự đo khớp do-sfx.json. status.json không còn 131385, 245581, 144321, 341199.",
+   "Tai máy hạng 31/33/22 (0,37/0,34/0,42), khá hơn lần 2 (80/105/69) nhưng vẫn thấy robot đứng dậy, bước chân robot.",
+   "Phần pít-tông duỗi chỉ −33 đến −34 dBFS, cú chặn cuối −16: chênh 17 dB, cú chặn lấn hết.",
+   "Bản 01 hụt xuống −55 dB trong khoảng 0,05 s ngay trước cú chặn.",
+   "Ba bản cùng hai nguồn 340648, 340632, khác nhau 1,6–2,7 dB."
+  ],
+  "loi_con_lai": [
+   "Thân pít-tông quá nhỏ so với cú chặn. Sửa trong r038: nén lớp 340648 rồi nâng 2,5 lần (8 dB); đã thử bản 01, hạng từ 33 lên 17, khớp 0,36 lên 0,45.",
+   "Bản 01: kéo đuôi thân chờm vào cú chặn để hết khoảng hụt."
+  ],
+  "nhan_xet": "Chưa đạt: đổi nguồn đúng hướng, hai cú chặn đã gộp một. Lỗi còn lại là cân mức. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]

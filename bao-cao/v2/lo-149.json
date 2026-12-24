@@ -1,0 +1,56 @@
+[
+ {
+  "ma": "NHAC-022",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 60,71 s, −13,4 LUFS, 3 điểm cắt. 48 kHz 24 bit, đỉnh −4,0 dBFS, ba lớp cộng lại khớp bản tổng.",
+   "Đoạn kết đã khớp hòa âm: giây 48,6–51,4 đo ra La trưởng (Đô#, Mi, La), giây 51,4–60 đo ra Rê thứ (Rê, Fa, La).",
+   "Chọi còn lại chỉ dưới 1 giây mỗi chỗ: Rê trầm của đàn dưới Đô# ở 48,6–49,5 s, và Đô# của kèn, cello trên bè Rê ở 45,7–46,7 s.",
+   "Nốt cuối dứt ở 59,05 s, còn đuôi vang 1,6 s.",
+   "184 nốt, không nốt nào kéo xa quá 2 nửa cung. So câu mở với khoảng 60 bài quen: chỉ trùng 3 quãng ngắn, không thành câu."
+  ],
+  "loi_con_lai": [
+   "Mức khá phẳng (LRA 3,4), chưa có lúc lặng để thấy sự do dự.",
+   "Rút nốt đàn ở phách 48 còn 3 phách thì hết chỗ chọi 0,9 s."
+  ],
+  "nhan_xet": "Đạt: hai giai điệu violin và cello đan nhau rõ, câu kết đã hết chọi. Lỗi nặng của lần 2 đã sửa xong. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ },
+ {
+  "ma": "NHAC-027",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 17,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Dài 54,28 s, −14,2 LUFS, 4 điểm cắt. 48 kHz 24 bit, đỉnh −4,0 dBFS, ba lớp cộng lại khớp bản tổng.",
+   "Câu chủ đề viết lại: Đô Si Sol, Rê Sol Si, Mi Rê Đô La. Hết giống My Bonnie.",
+   "So với khoảng 60 bài quen: câu chính không trùng. Tôi cũng không nhận ra bài nào, nhưng đây là đối chiếu theo trí nhớ và danh sách ngắn.",
+   "Hùng rồi hạ đúng yêu cầu: −14 đến −16 dB ở phần đầu, còn −24 đến −27 dB từ giây 33; nhịp 92 xuống 66."
+  ],
+  "loi_con_lai": [
+   "Câu chậm cuối đi xuống Mi Rê Đô Si La, 5 nốt trùng cách đi xuống của Canon; đây là âm giai thường gặp, khác hòa âm và trường độ nên không tính là chép.",
+   "22/289 nốt kéo xa 4–7 nửa cung khỏi mẫu gốc (cor, violin, timpani).",
+   "Giây 34,9–36,8: Si và Đô ở hai bè violin chọi nửa cung."
+  ],
+  "nhan_xet": "Đạt: hết lỗi giống bài có thật, phần hùng rồi lắng làm đúng. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 3
+ }
+]
