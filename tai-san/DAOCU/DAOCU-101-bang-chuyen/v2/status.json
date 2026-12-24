@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-101",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 14139,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,9 +42,13 @@
   },
   "ram_dinh_mib": 789.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Chữ Ă của BĂNG có lỗ đen tam giác (can-canh.png, 277-292 × 345-357). Dựng lại dấu, tránh mặt chồng.",
+    "Con lăn ngắn hơn khung, mỗi bên hở khoảng 8 cm trục trơn (theo mã dựng: ±0,488 so với ray 0,572). Nên kéo dài con lăn.",
+    "Yêu cầu có móp nhưng khung ray gần như thẳng. Thêm một hai chỗ móp ở mép ray.",
+    "Hạ hai thùng giấy xuống 2 đến 5 mm.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -56,5 +60,24 @@
         4.77
       ]
     ]
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.139 tam giác (trần 20.000), 1,34 × 3,76 × 1,46 m, đáy z = 0, hệ mét. Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
+    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
+    "Chữ BĂNG 09 / GIỮ TAY NGOÀI CON LĂN đọc được. Con lăn, chân, hộp dừng vàng rõ.",
+    "Đo khối rời: hai thùng giấy hở con lăn 4,8 và 2,0 mm, không thấy ở trung cảnh.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim. Không dựng ảnh thử nào thêm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "72"
 }

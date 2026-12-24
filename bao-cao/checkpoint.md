@@ -470,3 +470,4 @@
 - V2 lô 70 (2026-12-24): Đạt MAY-061, CANH-009, KX-012; Lỗi không; Chờ QA không. Đạt ≥85: 185 · Lỗi: 17 · Chờ QA: 0 · Còn lại: 496 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 71 (2026-12-24): Đạt MAY-056; Lỗi CANH-004; Chờ QA không. Đạt ≥85: 186 · Lỗi: 17 · Chờ QA: 0 · Còn lại: 495 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 73 (2026-12-24): Đạt MAY-033, MAY-034; Lỗi KX-013; Chờ QA không. Đạt ≥85: 188 · Lỗi: 15 · Chờ QA: 0 · Còn lại: 495 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 72 (2026-12-24): Đạt DAOCU-095, DAOCU-096, DAOCU-097, DAOCU-098, DAOCU-099, DAOCU-101; Lỗi DAOCU-102, DAOCU-103, DAOCU-104, DAOCU-105; Chờ QA không. Đạt ≥85: 194 · Lỗi: 14 · Chờ QA: 0 · Còn lại: 490 · Tổng: 698. Kế tiếp: ?.

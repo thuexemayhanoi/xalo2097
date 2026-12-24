@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-099",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 14146,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,9 +37,12 @@
   },
   "ram_dinh_mib": 751.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Chữ VỠ và NHẸ trên nhãn bị đè nét, khó đọc (can-canh.png, khoảng 365-400,230).",
+    "Đuôi đai thép buông ở đáy, chưa ôm xuống dưới hòm.",
+    "Có khe tối giữa hai thanh viền góc trái.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -51,5 +54,24 @@
         3.55
       ]
     ]
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.146 tam giác (trần 20.000), 1,18 × 0,86 × 0,81 m, đáy z = 0, hệ mét. Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
+    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
+    "Lỗi cũ đã hết: bắn tia 11 điểm mỗi đai, đai thép luôn nằm ngoài ván, chỉ khuất sau thanh chéo.",
+    "Khe nắp đã kín: tia ở z 0,74 đến 0,775 đều chạm ván hoặc thân hòm. Chữ KHO SỐ 9 đọc đủ. Quai thừng có vân xoắn.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim. Không dựng ảnh thử nào thêm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "72"
 }

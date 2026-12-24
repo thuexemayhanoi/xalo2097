@@ -92,7 +92,7 @@ def cay_xanh(L, goc, cao, seed, kt=0, kl=1, tan=1.0, sau=5):
 def don_cat(x, y, cao=9., l1=62., seed=0., goc=28.):
     """Đồi cát có sống nhọn: sườn đón gió thoải, sườn khuất gió dốc, chồng gợn đồi nhỏ."""
     c, s = math.cos(R(goc)), math.sin(R(goc)); u, v = x * c + y * s, -x * s + y * c; P = lambda q, a: (min(1, q / a)) ** 1.35 if q < a else 1 - ((q - a) / (1 - a)) ** .92
-    w = 24 * _N.noise(Vector((u * .011 + seed, v * .013, 1))) + 9 * _N.noise(Vector((u * .035, v * .035 + seed, 2))); a = P(((u + w) / l1) % 1, .70); A = .30 + .95 * max(0, .5 + .9 * _N.noise(Vector((x * .010 + seed, y * .010, 5)))); w2 = 7 * _N.noise(Vector((x * .035, y * .035, seed + 8))); b = P(((u * .93 + v * .36 + w2) / 19.) % 1, .68); return cao * A * a + cao * .13 * b * (.4 + .6 * a) + .10 * _N.noise(Vector((x * .22, y * .22, 3)))
+    w = 24 * _N.noise(Vector((u * .011 + seed, v * .013, 1))) + 9 * _N.noise(Vector((u * .035, v * .035 + seed, 2))); a = P(((u + w) / l1) % 1, .70); A = .30 + .95 * max(0, .5 + .9 * _N.noise(Vector((x * .010 + seed, y * .010, 5)))); w2 = 7 * _N.noise(Vector((x * .035, y * .035, seed + 8))); b = P(((u * .93 + v * .36 + w2) / 19.) % 1, .68); return cao * A * a + cao * .075 * b * (.3 + .7 * a) + .05 * _N.noise(Vector((x * .22, y * .22, 3)))
 
 def vl_muoi(D, ten='muoi', trong=0.):
     """Vỏ muối kết tinh: trắng ngà, hạt lấp lánh, loang hồng đất ở chỗ trũng."""

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-103",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 83,
   "tam_giac": 19870,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -34,14 +34,38 @@
   },
   "ram_dinh_mib": 789.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: mắt dây bị đứt ở phía ngoài, lộ hai đầu tao cắt vuông, khoen thép nằm lỏng. Thấy ở preview.png (665-705 × 175-202) và can-canh.png (630-695 × 107-147). Khép kín vòng, hoặc xoay chỗ hở vào phía bọc dây.",
+    "LỖI CHÍNH: vòng ngoài phía trước treo khỏi sàn 11 đến 23 mm, dưới không có gì đỡ, bóng tách khỏi dây (can-canh.png, 250-375 × 250-300; preview.png nửa phải phía dưới). Hạ sát sàn ở đoạn không đè lên vòng khác.",
+    "Rong khô giống dải băng xanh phẳng. Cho xoắn, mép không đều, màu nâu hơn.",
+    "Còn 130 tam giác là chạm trần: giảm lưới ở vòng khuất để có chỗ khép mắt dây.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.0,
     "da_khep": 2,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.870 tam giác (trần 20.000), 0,92 × 0,63 × 0,06 m, đáy z = 0, hệ mét. Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
+    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
+    "Cuộn dây ba tao, vân xoắn và khoen gỉ đọc rõ.",
+    "Đo quanh khoen thép: hướng 260 đến 290 độ không có sợi nào, tức vòng mắt dây hở ở phía ngoài.",
+    "Đo từ sàn lên vòng ngoài: góc 250 đến 340 độ hở 11 đến 23 mm, chỗ khác chỉ 2 đến 6 mm.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim. Không dựng ảnh thử nào thêm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "72"
 }

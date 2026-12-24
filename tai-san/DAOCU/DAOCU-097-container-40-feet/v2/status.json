@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-097",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 15940,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,14 +38,36 @@
   },
   "ram_dinh_mib": 774.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Chữ KHO SỐ 9 · LÔ 40 nổi trước rãnh tôn, đổ bóng, trắng sạch, chữ O và 0 gãy góc (preview.png, 170-350 × 125-205). Cùng cách sửa với DAOCU-096.",
+    "Dọc mép nóc có hàng vạch đen nhỏ đều nhau (preview.png, trên cùng bên phải).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 23,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 15.940 tam giác (trần 20.000), 2,44 × 12,32 × 2,59 m, đáy z = 0, hệ mét. Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
+    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
+    "Lỗi cũ đã hết: đã có xà đầu trên, bắn tia ngang từ phía cửa ở z 2,40 đến 2,56 đều chạm vật. Đầu sau chưa bắn tia riêng.",
+    "Gỉ chạy liền qua các gân. Gỉ trên cửa đã khác DAOCU-096.",
+    "Đo chữ hông: cách mặt tôn tới khoảng 40 mm ở rãnh, vài đỉnh chìm 1,3 mm.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim. Không dựng ảnh thử nào thêm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "72"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-102",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 14644,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -36,9 +36,13 @@
   },
   "ram_dinh_mib": 789.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: hai gân ở hai đầu đế thò khỏi mép đế 46 mm, thành mũi nhọn treo giữa không. Thấy ở preview.png (205-220 × 270-290) và can-canh.png (550-580 × 290-325). Rút gân còn khoảng 0,06 m hoặc nới đế thêm 5 cm mỗi đầu.",
+    "LỖI CHÍNH: hai nắp vàng có mảng tróc giống hệt nhau, đứng cạnh nhau nên lộ (preview.png 320-390 × 75-105 và 450-520 × 57-90, goc-2.png). Cộng độ lệch tọa độ vật liệu cho nắp thứ hai, hoặc xoay nắp.",
+    "Dây dưới gập góc gắt khi rời cọc (preview.png, khoảng 425,215).",
+    "Sợi dây còn gãy mặt ở can-canh.png.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -46,5 +50,25 @@
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Thêm dây buộc hình số tám; mặt cầu cảng chỉ để xem thử"
+  "ghi_chu": "Thêm dây buộc hình số tám; mặt cầu cảng chỉ để xem thử",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 14.644 tam giác (trần 20.000), 1,03 × 0,62 × 0,45 (tính cả dây) m, đáy z = 0, hệ mét. Đủ object V1, tên có tiền tố mã. Có nguồn và giấy phép.",
+    "Đã xem preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng vẫn nhận ra, tách khỏi nền.",
+    "Gỉ, đai mòn sáng và dây quấn số 8 rất tốt.",
+    "Đo gân tại y = 0: mép đế dừng ở x ±0,315, gân chạy tới ±0,361, đáy gân ở z 58 mm. Vậy mỗi gân thò ra khoảng 46 mm và không có gì đỡ.",
+    "Hai đuôi dây nằm sát mặt cầu, đáy 2 đến 3 mm.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, ghép vào cảnh phim. Không dựng ảnh thử nào thêm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "72"
 }
