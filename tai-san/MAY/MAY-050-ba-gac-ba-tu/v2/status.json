@@ -69,5 +69,8 @@
   },
   "ram_dinh_mib": 1001.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-050",
-  "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau."
+  "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

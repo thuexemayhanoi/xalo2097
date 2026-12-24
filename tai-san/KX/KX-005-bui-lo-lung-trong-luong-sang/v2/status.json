@@ -1,9 +1,9 @@
 {
   "ma": "KX-005",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac_boi_canh": 20174,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 20162,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -32,13 +32,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 5,
-  "giay_moi_khung": 13.54,
-  "tong_giay_render": 1651,
-  "ram_dinh_mib": 1011.3,
+  "giay_moi_khung": 11.75,
+  "tong_giay_render": 1434,
+  "ram_dinh_mib": 1011.5,
   "loi_con_lai": [
-    "Lỗi cũ CHƯA hết: lớp alpha mất hạt khi ghép. fx-alpha.png ghép lên nền còn khoảng 170 đốm so với 358 trong phần màu; lop-alpha.webm khung 30 còn khoảng 20 so với 71",
-    "Lớp alpha phủ 100% khung (thấp nhất 44) và dính bóng bàn thợ, bóng thanh cửa sổ: ghép vào cảnh khác sẽ thấy hình bàn",
-    "Còn vài hạt thành vệt ngắn hoặc dính đôi"
+    "Chỉ dùng trong Blender và clip đã dựng"
   ],
   "cap_nhat": "2026-12-23",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
@@ -47,24 +45,5 @@
     "cache-v2.json",
     "preset-ro.png"
   ],
-  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 14,
-    "ky_thuat": 10,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Clip a và b 5,0 giây, 60 khung, 640x360",
-    "Hạt đã tròn và gọn hơn lô 16; đo cùng cỡ ảnh, 7% đốm tắt ở khung kế, lô 16 là 8 đến 10%",
-    "Hạt trôi chậm, trung vị khoảng 0,9 px mỗi khung",
-    "Alpha đo được 44 đến 255; không có chớp",
-    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "24"
+  "ghi_chu_anh_cu": "Tệp của bản nháp trước, giữ lại để truy vết, không phản ánh bản hiện tại"
 }

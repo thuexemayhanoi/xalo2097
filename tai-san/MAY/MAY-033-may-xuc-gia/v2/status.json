@@ -70,5 +70,8 @@
   },
   "ram_dinh_mib": 1002.7,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-033",
-  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo."
+  "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

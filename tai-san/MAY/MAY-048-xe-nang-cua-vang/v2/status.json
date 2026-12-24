@@ -76,5 +76,8 @@
   },
   "ram_dinh_mib": 985.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-048",
-  "ghi_chu": "Xe nâng Cua Vàng. Khớp: bàn nâng, hai càng khép mở kèm xi lanh, hai mắt đèn, đèn nóc, bốn bánh, lái cầu sau."
+  "ghi_chu": "Xe nâng Cua Vàng. Khớp: bàn nâng, hai càng khép mở kèm xi lanh, hai mắt đèn, đèn nóc, bốn bánh, lái cầu sau.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

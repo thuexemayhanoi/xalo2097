@@ -59,5 +59,8 @@
   },
   "ram_dinh_mib": 984.5,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-034",
-  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái."
+  "ghi_chu": "Xe lu già ở bến cảng: hai trống thép phủ rêu theo vệt nước, cỏ mọc trên sàn sau. Khớp: hai trống lăn, khung trước quay lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
