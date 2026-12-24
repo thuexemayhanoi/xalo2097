@@ -1,11 +1,36 @@
 {
   "ma": "NHAC-014",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Giai điệu, nhịp, nhạc cụ tổng hợp và phối khí mới của Xá Lộ 2097.",
-  "giay_phep": "Bản nhạc nguyên bản của dự án, không dùng sample ngoài.",
-  "dinh_dang": "WAV PCM24 48 kHz stereo",
-  "nhip_bpm": 92,
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSpic",
+      "CelloEnsSusVib",
+      "ContrabassSpic",
+      "FHornSus",
+      "GM-StylePerc",
+      "Timpani",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TrumpetSus",
+      "TubaSus",
+      "ViolaEnsSpic",
+      "ViolaEnsTrem",
+      "ViolinEnsTrem"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      90
+    ]
+  ],
+  "so_not": 3168,
   "diem_cat_giay": [
     30.0,
     60.0,
@@ -13,152 +38,80 @@
     120.0,
     150.0
   ],
-  "so_stem": 3,
-  "file": [
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
     {
-      "tep": "NHAC-014-nhip-01.wav",
-      "offset_giay": 0,
-      "thoi_luong": 30,
-      "bytes": 8640044
+      "tep": "NHAC-014-mix-phan1.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 150.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.45
     },
     {
-      "tep": "NHAC-014-nhip-02.wav",
-      "offset_giay": 30,
-      "thoi_luong": 30,
-      "bytes": 8640044
+      "tep": "NHAC-014-mix-phan2.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 30.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.51
     },
     {
-      "tep": "NHAC-014-nhip-03.wav",
-      "offset_giay": 60,
-      "thoi_luong": 30,
-      "bytes": 8640044
+      "tep": "NHAC-014-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 180.0,
+      "dinh_dbfs": -4.38,
+      "rms_dbfs": -24.02
     },
     {
-      "tep": "NHAC-014-nhip-04.wav",
-      "offset_giay": 90,
-      "thoi_luong": 30,
-      "bytes": 8640044
+      "tep": "NHAC-014-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 180.0,
+      "dinh_dbfs": -6.23,
+      "rms_dbfs": -24.53
     },
     {
-      "tep": "NHAC-014-nhip-05.wav",
-      "offset_giay": 120,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nhip-06.wav",
-      "offset_giay": 150,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-01.wav",
-      "offset_giay": 0,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-02.wav",
-      "offset_giay": 30,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-03.wav",
-      "offset_giay": 60,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-04.wav",
-      "offset_giay": 90,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-05.wav",
-      "offset_giay": 120,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-nen-06.wav",
-      "offset_giay": 150,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-01.wav",
-      "offset_giay": 0,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-02.wav",
-      "offset_giay": 30,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-03.wav",
-      "offset_giay": 60,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-04.wav",
-      "offset_giay": 90,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-05.wav",
-      "offset_giay": 120,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-chu_de-06.wav",
-      "offset_giay": 150,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-01.wav",
-      "offset_giay": 0,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-02.wav",
-      "offset_giay": 30,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-03.wav",
-      "offset_giay": 60,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-04.wav",
-      "offset_giay": 90,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-05.wav",
-      "offset_giay": 120,
-      "thoi_luong": 30,
-      "bytes": 8640044
-    },
-    {
-      "tep": "NHAC-014-mix-06.wav",
-      "offset_giay": 150,
-      "thoi_luong": 30,
-      "bytes": 8640044
+      "tep": "NHAC-014-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 180.0,
+      "dinh_dbfs": -5.89,
+      "rms_dbfs": -24.1
     }
   ],
-  "note_gioi_han": "Đủ 180 giây, mỗi stem và mix chia đúng biên PCM ở mốc 30 giây; ghép theo offset. WAV liền không đưa vào Git do vượt 50 MB."
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 19,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 180,00 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,9, −14,6 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −100,7 dB so với bản tổng; 5 điểm cắt.",
+    "Đúng 180,0 giây. Sáu đoạn 30 giây to dần −30,9 / −28,3 / −21,9 / −19,8 / −16,5 / −15,9 dB. Điểm cắt 30/60/90/120/150 lệch đầu phách tối đa 10 ms. Tự cộng lớp: phần dư −100,7 dB.",
+    "102/1882 nốt bị kéo từ 4 nửa cung (timpani, kèn cor).",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bản tổng chia 2 tệp (150 + 30 giây) vì giới hạn dung lượng; chỗ nối liền mạch theo mẫu, phải ghép khi dùng.",
+    "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "136",
+  "cap_nhat": "2026-12-24"
 }
