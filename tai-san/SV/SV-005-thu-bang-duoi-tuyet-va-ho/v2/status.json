@@ -1,0 +1,134 @@
+{
+  "ma": "SV-005",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
+  "tam_giac": 109424,
+  "tam_giac_tung_con": {
+    "SV-005": 109424
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    6.92,
+    25.43,
+    5.44
+  ],
+  "day_z": -0.035,
+  "xuong": {
+    "SV-005": [
+      "hip",
+      "spine",
+      "chest",
+      "neck_1",
+      "neck_2",
+      "head",
+      "jaw",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "tail_6",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "sauL_thigh",
+      "sauL_shin",
+      "sauL_foot",
+      "sauR_thigh",
+      "sauR_shin",
+      "sauR_foot",
+      "mi_tren_L",
+      "mi_duoi_L",
+      "mi_tren_R",
+      "mi_duoi_R"
+    ]
+  },
+  "dong_tac": [
+    "SV-005_boi_duoi_bang",
+    "SV-005_chay",
+    "SV-005_clip",
+    "SV-005_troi_len"
+  ],
+  "do_chan": {
+    "con_di_quay_gam": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -52.3,
+      "dui_sau_nhac_cao_nhat_do": 114.0
+    },
+    "con_chay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -87.0,
+      "dui_sau_nhac_cao_nhat_do": 124.2
+    },
+    "con_troi_len_chong_tay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "troi-len.mp4",
+    "duoi-bang.mp4",
+    "go-tuyet.mp4",
+    "dai-dong-tac.jpg",
+    "dai-troi-len.jpg",
+    "dai-duoi-bang.jpg",
+    "dai-go-tuyet.jpg",
+    "SV-005.blend"
+  ],
+  "giay_render": {
+    "preview.png": 55.8,
+    "goc-02.png": 26.8,
+    "goc-03.png": 109.8,
+    "goc-04.png": 18.2,
+    "can-canh.png": 80.9,
+    "dong-tac.mp4": 653.9,
+    "troi-len.mp4": 157.4,
+    "duoi-bang.mp4": 452.7,
+    "go-tuyet.mp4": 75.8
+  },
+  "ram_dinh_mb": 1248,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Mảnh đen nhọn thò ra khỏi tảng băng lưng: preview.png (413-437, 252-265) và (452-462, 220-237); can-canh.png (810-848, 243-256); goc-02.png (458-472, 215-219); thấy cả trong dong-tac.mp4. Đo được 13 trong 136 tảng có đỉnh vọt ra tới 4,9 lần cỡ tảng, do vát cạnh quá tay. Object SV-005_tang_da; thêm clamp_overlap=True vào bmesh.ops.bevel trong khoi_da (cong-cu/v2/sv/loai_bang.py).",
+    "Gồ tuyết trông như đá cẩm thạch hoặc nhựa đúc: mặt nhẵn, trắng hơn nền, vân đen to đều như mạng lưới, không để lại vệt phía sau (goc-04.png 210-700, 175-360; go-tuyet.mp4 nửa sau). Object SV-005_go_tuyet, vật liệu SV-005_tuyet_go. Nên bỏ vân đen, cho mặt vỡ vụn, bụi tuyết và rãnh sau lưng.",
+    "Trồi băng quá nhanh, mất cảm giác nặng: đầu vọt tới 42,7 m/giây ở khung 9, từ dưới băng lên cao 8,6 m trong khoảng nửa giây; không nước bắn, không bụi tuyết; chóp mõm bị cắt khỏi khung hình (troi-len.mp4 giây 0,75-0,95). Đống băng vỡ đã nằm sẵn trước khi con thú chui lên.",
+    "Mặt hồ băng phẳng, màu xanh đều, vết nứt như nét vẽ, tuyết như mây; người đứng không có bóng tiếp xúc; mảng tuyết che mất đầu con thú gần hết clip (goc-03.png 325-555, 235-445). Miệng đỏ tươi loang ra ngoài môi như sơn (can-canh.png 405-615, 215-420).",
+    "File .blend khi mở ra để gồ tuyết và 110 mảnh tuyết đè lên con thú; chuyển động gồ tuyết 13 m/giây chỉ nằm trong script, không có khóa khung trong .blend. Các mốc tên V1 (SV-005_goc, SV-005_go_bang…) nằm cao hơn vị trí cũ khoảng 9 m. Clip động tác 4,5 giây, thiếu nửa giây so với chuẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết; đã tự mở v2/SV-005.blend bằng Blender -t 1. Con thú 109.424 tam giác (giới hạn 150.000), dài 25,25 m, lưng cao khoảng 5,2-5,4 m, hệ mét, mặt trước về -Y, không ảnh ngoài thiếu, da và tảng băng không có cạnh hở.",
+    "Đủ ba kiểu xuất hiện theo yêu cầu: bơi dưới băng (duoi-bang), gồ tuyết chạy (go-tuyet), một lần phá băng lộ mình (troi-len). Khi bơi, điểm cao nhất nằm dưới mặt băng 0,19 m, không chọc thủng.",
+    "Bộ xương 29 xương, 4 động tác: đi kèm quay đầu và gầm, chạy, trồi lên, bơi. Tự đo đế chân: lúc bám đất trượt trung bình dưới 0,04 m/giây, chỉ nhích ở khung nhấc chân; lún tuyết 3-7 cm. Mắt thường không thấy trượt.",
+    "Đã tách 18 khung dong-tac cộng 24 khung đoạn quay đầu và gầm, 14 khung troi-len cộng 12 khung liền, 12 khung duoi-bang, 12 khung go-tuyet. Bốn clip 640×360 giải mã sạch: 4,5 giây ở 24 khung/giây; 2,3, 2 và 2 giây ở 12 khung/giây.",
+    "Động tác chạy không có clip giao; đã đo chân và dựng 1 ảnh thử 480×270 khung 20, dáng ổn.",
+    "Mục 2.3: 160 px nhận ra con thú (đạt), riêng gồ tuyết đọc như đống đá; đen trắng tách nền (đạt); màu trắng xanh mùa 2 (đạt); da và răng đúng chất, tuyết và mặt băng chưa (tạm); hợp thế giới chung (đạt). Không máu me, không mắt to, không giống rõ quái vật phim nào. Nguồn và giấy phép ghi rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed; chưa xem clip chạy; chưa ghép cảnh phim 15, 18 hoặc cùng Trâu Sắt. Thư mục v2 lúc kiểm chưa được commit."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "103"
+}

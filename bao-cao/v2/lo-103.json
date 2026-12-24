@@ -1,0 +1,65 @@
+[
+ {
+  "ma": "SV-005",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết; đã tự mở v2/SV-005.blend bằng Blender -t 1. Con thú 109.424 tam giác (giới hạn 150.000), dài 25,25 m, lưng cao khoảng 5,2-5,4 m, hệ mét, mặt trước về -Y, không ảnh ngoài thiếu, da và tảng băng không có cạnh hở.",
+   "Đủ ba kiểu xuất hiện theo yêu cầu: bơi dưới băng (duoi-bang), gồ tuyết chạy (go-tuyet), một lần phá băng lộ mình (troi-len). Khi bơi, điểm cao nhất nằm dưới mặt băng 0,19 m, không chọc thủng.",
+   "Bộ xương 29 xương, 4 động tác: đi kèm quay đầu và gầm, chạy, trồi lên, bơi. Tự đo đế chân: lúc bám đất trượt trung bình dưới 0,04 m/giây, chỉ nhích ở khung nhấc chân; lún tuyết 3-7 cm. Mắt thường không thấy trượt.",
+   "Đã tách 18 khung dong-tac cộng 24 khung đoạn quay đầu và gầm, 14 khung troi-len cộng 12 khung liền, 12 khung duoi-bang, 12 khung go-tuyet. Bốn clip 640×360 giải mã sạch: 4,5 giây ở 24 khung/giây; 2,3, 2 và 2 giây ở 12 khung/giây.",
+   "Động tác chạy không có clip giao; đã đo chân và dựng 1 ảnh thử 480×270 khung 20, dáng ổn.",
+   "Mục 2.3: 160 px nhận ra con thú (đạt), riêng gồ tuyết đọc như đống đá; đen trắng tách nền (đạt); màu trắng xanh mùa 2 (đạt); da và răng đúng chất, tuyết và mặt băng chưa (tạm); hợp thế giới chung (đạt). Không máu me, không mắt to, không giống rõ quái vật phim nào. Nguồn và giấy phép ghi rõ.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chưa xem clip chạy; chưa ghép cảnh phim 15, 18 hoặc cùng Trâu Sắt. Thư mục v2 lúc kiểm chưa được commit."
+  ],
+  "loi_con_lai": [
+   "Mảnh đen nhọn thò ra khỏi tảng băng lưng: preview.png (413-437, 252-265) và (452-462, 220-237); can-canh.png (810-848, 243-256); goc-02.png (458-472, 215-219); thấy cả trong dong-tac.mp4. Đo được 13 trong 136 tảng có đỉnh vọt ra tới 4,9 lần cỡ tảng, do vát cạnh quá tay. Object SV-005_tang_da; thêm clamp_overlap=True vào bmesh.ops.bevel trong khoi_da (cong-cu/v2/sv/loai_bang.py).",
+   "Gồ tuyết trông như đá cẩm thạch hoặc nhựa đúc: mặt nhẵn, trắng hơn nền, vân đen to đều như mạng lưới, không để lại vệt phía sau (goc-04.png 210-700, 175-360; go-tuyet.mp4 nửa sau). Object SV-005_go_tuyet, vật liệu SV-005_tuyet_go. Nên bỏ vân đen, cho mặt vỡ vụn, bụi tuyết và rãnh sau lưng.",
+   "Trồi băng quá nhanh, mất cảm giác nặng: đầu vọt tới 42,7 m/giây ở khung 9, từ dưới băng lên cao 8,6 m trong khoảng nửa giây; không nước bắn, không bụi tuyết; chóp mõm bị cắt khỏi khung hình (troi-len.mp4 giây 0,75-0,95). Đống băng vỡ đã nằm sẵn trước khi con thú chui lên.",
+   "Mặt hồ băng phẳng, màu xanh đều, vết nứt như nét vẽ, tuyết như mây; người đứng không có bóng tiếp xúc; mảng tuyết che mất đầu con thú gần hết clip (goc-03.png 325-555, 235-445). Miệng đỏ tươi loang ra ngoài môi như sơn (can-canh.png 405-615, 215-420).",
+   "File .blend khi mở ra để gồ tuyết và 110 mảnh tuyết đè lên con thú; chuyển động gồ tuyết 13 m/giây chỉ nằm trong script, không có khóa khung trong .blend. Các mốc tên V1 (SV-005_goc, SV-005_go_bang…) nằm cao hơn vị trí cũ khoảng 9 m. Clip động tác 4,5 giây, thiếu nửa giây so với chuẩn."
+  ],
+  "nhan_xet": "Đạt 78/100. Con thú tốt: da, răng, bước đi, cú gầm và bóng bơi dưới băng đều dùng được ở trung cảnh. Hai cảnh phụ gồ tuyết và phá băng còn yếu; nên xóa mảnh đen trên lưng trước khi dựng phim 15 và 18.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-025",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Lần 2 (lần 1: 74). kiem_ky_thuat.py chạy hết: 34.510 tam giác bối cảnh, hệ mét, 120 khung ở 24 khung/giây, không mất object V1. Đổi Scene[bien_the] 1 và 2 thì đúng 3 màn và 4 màn cực quang bật lên.",
+   "Lỗi 1 đã hết: trong .blend, lớp HieuUng có KX-025_nen_xa và KX-025_nen_boi_canh là holdout, không còn exclude. Xem preview.png, bien-the-b.png và 10 khung mỗi clip: cực quang nằm sau mọi tòa nhà, nóc nhà rõ. Vùng nhà trong clip-a đo được độ sáng 1/255.",
+   "Lỗi 2 đã hết: fx-alpha.png có 22,2% điểm ảnh alpha trên 10 (lần trước 0,13%); ghép lên nền xanh thấy cực quang, thành phố bị khoét đúng. lop-alpha.webm khung 30 cũng có cực quang.",
+   "lop-cong-a.mp4 và lop-cong-b.mp4 có thật, 60 khung, nền đen 0/255, đủ cực quang và hạt, không bị nhà khoét. Màu trùng clip-a trong sai số 1/255. Đã cộng thử lop-cong-b lên ảnh CANH-004: ra đúng, chỉ cần che phần nhà.",
+   "Lỗi 3 đã đỡ: độ lệch sáng trong màn hình ở clip nay 10-26/255 (trung vị 19 bên trái, 14 bên phải), lần trước dưới 5. Thấy dải ngang trôi và vệt xé khi xem gần.",
+   "Chớp sáng đo lại cả bốn clip: độ sáng trung bình cả khung đổi tối đa 0,003 mỗi khung (thang 0-1); ô 10 px tệ nhất 1 lần mỗi giây; hai màn hình 0 lần. An toàn, dưới 3 lần mỗi giây. Đo trên clip 12 khung/giây.",
+   "Chín clip và lớp của lô đều giải mã sạch; clip KX 480×270, 12 khung/giây, 5 giây. Mục 2.3: 160 px nhận ra (đạt), đen trắng tách nền (đạt), cặp nóng lạnh nhờ tủ cam (đạt), chất liệu tủ và tường đọc được, nhà là khối đen (tạm), hợp cảnh công nghiệp (đạt).",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chưa ghép vào cảnh phim 11 và 54; chưa đo chớp ở bản 24 khung/giây."
+  ],
+  "loi_con_lai": [
+   "status.json sai danh sách tệp: ghi lop-tia-cong.mp4 không có trong thư mục, thiếu lop-cong-a.mp4 và lop-cong-b.mp4, không ghi cách ghép (cộng sáng, phải che phần nhà; hạt và cực quang chung một lớp nên che nhà là mất luôn hạt bay trước nhà). Sửa dòng tep trong nen_kx.py khi cong_het bật.",
+   "Hạt sáng vẫn là chấm trắng nhỏ rải đều, đọc như sao nằm đè lên nhà đen (preview.png 0-960, 210-420; cả hai clip).",
+   "Mép dưới cực quang gọn như gấu rèm và đứng yên: lệch 1-2 px suốt 60 khung, chỉ có sọc sáng trôi (lop-cong-a.mp4 y khoảng 96-105; lop-cong-b.mp4 y 103-130). Nên cho màn lượn nhẹ và mép tan dần.",
+   "Nhiễu màn hình ở ảnh tĩnh vẫn đều như vảy cá (preview.png 327-433, 423-462); màn hình nhỏ, khoảng 5% bề ngang mỗi cái, khung xem điện thoại khó nhận ra là mất tín hiệu.",
+   "Nhà là khối đen trơn, ô cửa sổ vuông và thưa. Lớp giao chỉ 480×270, 12 khung/giây, nén H.264; làm phim phải dựng lại từ .blend ở cỡ lớn."
+  ],
+  "nhan_xet": "Đạt 80/100. Hai lỗi nặng của lần 1 đã sửa thật: cực quang nằm sau nhà, lớp ghép có đủ cực quang cho cả hai biến thể. Nhiễu màn hình đọc được hơn. Còn sai danh sách tệp trong hồ sơ và hạt sáng giống sao.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -5,6 +5,13 @@ import numpy as np
 from scipy import signal
 FS = 48000; TAU = 2 * math.pi
 def db(a): return round(20 * math.log10(max(float(a), 1e-10)), 2)
+class Song(np.ndarray):
+    """Đoạn sóng: cộng hai đoạn dài ngắn khác nhau thì tự chèn im lặng ở cuối."""
+    def __add__(a, b):
+        if isinstance(b, np.ndarray) and a.ndim == b.ndim == 1 and len(a) != len(b): n = max(len(a), len(b)); a = np.pad(np.asarray(a), (0, n - len(a))); b = np.pad(np.asarray(b), (0, n - len(b))); return (a + b).view(Song)
+        return np.ndarray.__add__(a, b)
+    __radd__ = __add__
+def _song(f): return lambda *a, **k: np.asarray(f(*a, **k)).view(Song)
 class Am:
     """Ngữ cảnh dựng một biến thể: độ dài, vòng lặp hay một lần, bộ số ngẫu nhiên."""
     def __init__(s, giay, vong=False, seed=1): s.T = giay; s.n = int(round(giay * FS)); s.vong = vong; s.g = np.random.default_rng(seed); s.t = np.arange(s.n) / FS; s.y = np.zeros(s.n)
@@ -57,10 +64,14 @@ class Am:
         return y
     def mode_tam(s, f0, n=36, ti=1.5, lech=.02):
         """Tần số riêng của tấm chữ nhật, tỉ lệ cạnh ti."""
-        F = sorted((i * i + (j * ti) ** 2) for i in range(1, 12) for j in range(1, 12))[:n]; F = np.array(F) / F[0]; return f0 * F * (1 + s.g.normal(0, lech, n))
+        F = sorted((i * i + (j * ti) ** 2) for i in range(1, 19) for j in range(1, 19))[:n]; F = np.array(F) / F[0]; return f0 * F * (1 + s.g.normal(0, lech, n))
     def thep(s, f0, tat=.35, cung=.6, n=40, ti=1.6, day=.5, dai=None):
         """Một cú va vào thép: f0 tiếng trầm nhất, tat thời gian ngân, cung 0..1 vật gõ mềm → cứng, day bớt ngân ở tần số cao."""
-        F = s.mode_tam(f0, n, ti); D = tat * (f0 / F) ** day * s.g.uniform(.5, 1.5, n); fc = 300 * 40 ** cung; A = s.g.uniform(.3, 1, n) / (1 + (F / fc) ** 2) * (F / f0) ** -.15; y = s.chuong(F, D, A, dai); m = int(.012 * FS); e = s.g.standard_normal(m) * np.exp(-np.arange(m) / (.0015 + .004 * (1 - cung)) / FS); e = signal.sosfilt(signal.butter(1, min(20000, fc * 1.6), fs=FS, output='sos'), e); y = y / (np.abs(y).max() + 1e-9); y[:m] += e * .55; k = int(.0006 * FS); y[:k] *= np.linspace(0, 1, k); return y
+        n = int(n * 2.4)
+        F = s.mode_tam(f0, n, ti); D = tat * (f0 / F) ** day * s.g.uniform(.5, 1.5, n); fc = 300 * 40 ** cung; A = s.g.uniform(.3, 1, n) / (1 + (F / fc) ** 2) * (F / f0) ** -.15; y = s.chuong(F, D, A, dai); m = int(.012 * FS); e = s.g.standard_normal(m) * np.exp(-np.arange(m) / (.0015 + .004 * (1 - cung)) / FS); e = signal.sosfilt(signal.butter(1, min(20000, fc * 1.6), fs=FS, output='sos'), e); y = y / (np.abs(y).max() + 1e-9); y[:m] += e * .55; k = int(.0006 * FS); y[:k] *= np.linspace(0, 1, k); z = y.copy(); q = 0.
+        for i in range(int(s.g.integers(2, 5))):   # vật nảy: vài lần chạm liền nhau, lệch chỗ gõ
+            q += s.g.uniform(.004, .022); r = int(q * FS); w = s.chuong(F * s.g.uniform(.996, 1.004), D * .8, A * s.g.uniform(0, 1.6, n), dai); w = w / (np.abs(w).max() + 1e-9); r < len(z) and np.add(z[r:], w[:len(z) - r] * .55 * .62 ** i, out=z[r:])
+        return z / (np.abs(z).max() + 1e-9)
     def thanh(s, f0, tat=.8, cung=.7, dai=None): F = f0 * np.array([1, 2.756, 5.404, 8.933, 13.34, 18.64]) * (1 + s.g.normal(0, .006, 6)); D = tat * np.array([1, .7, .45, .28, .18, .12]); A = np.array([1, .8, .6, .45, .3, .2]) * np.array([1, cung, cung, cung ** 2, cung ** 2, cung ** 3]); y = s.chuong(F, D, A, dai); return y / np.abs(y).max()
     def bup(s, dai, tat, lo, hi, doc=0., len_=.001):
         """Cú nhiễu tắt dần có dải tần."""
@@ -133,6 +144,7 @@ class Am:
     def bao(s, *P):
         """Đường bao tuyến tính từng đoạn: (giây, mức)…"""
         a = np.array(P, float); return np.interp(s.t, a[:, 0], a[:, 1])
+for _t in ('chuong', 'thep', 'thanh', 'bup', 'thinh', 'vun'): setattr(Am, _t, _song(getattr(Am, _t)))
 def chuan(x, dinh=1.): return x * dinh / (np.abs(x).max() + 1e-12)
 def nen(x, d=2.): return np.tanh(chuan(x) * d) / math.tanh(d)
 def ro(x, muc=.18):

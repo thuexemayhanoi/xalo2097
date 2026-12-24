@@ -9,7 +9,7 @@ def khoi_da(rd, r, det=.0, n=13, gon=.10):
     bm = bmesh.new()
     for _ in range(n): v = Vector((rd.gauss(0, 1), rd.gauss(0, 1), rd.gauss(0, 1))).normalized() * rd.uniform(.82, 1.05); bm.verts.new((v.x * r[0], v.y * r[1], v.z * r[2]))
     h = bmesh.ops.convex_hull(bm, input=bm.verts); bmesh.ops.delete(bm, geom=[g for g in h['geom_interior'] if isinstance(g, bmesh.types.BMVert)], context='VERTS'); bmesh.ops.dissolve_limit(bm, angle_limit=R(16), verts=bm.verts, edges=bm.edges)
-    if gon: bmesh.ops.bevel(bm, geom=list(bm.edges), offset=min(r) * gon, segments=1, affect='EDGES', profile=.6)
+    if gon: bmesh.ops.bevel(bm, geom=list(bm.edges), offset=min(r) * gon, segments=1, affect='EDGES', profile=.6, clamp_overlap=True)
     bmesh.ops.triangulate(bm, faces=[f for f in bm.faces if len(f.verts) > 4]); bm.verts.index_update(); vs = [v.co.copy() for v in bm.verts]; fs = [[v.index for v in f.verts] for f in bm.faces]; bm.free(); return vs, fs
 def vl_bang(D, ten, day=(.30, .50, .60), sang=(.70, .84, .90), u=1., tuyet=.8):
     """Băng đục: lõi xanh, vân nứt trắng, tuyết đọng mặt trên."""

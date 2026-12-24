@@ -1,43 +1,73 @@
 {
-  "ma": "KX-025",
-  "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac_boi_canh": 34510,
-  "lop": {
-    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
-    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
-  },
-  "bien_the": {
-    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
-  },
-  "bo_nho_dem": {
-    "a": "0.02 MB",
-    "b": "0.05 MB"
-  },
-  "goc_dat": "KX-025_goc (kéo để đặt hiệu ứng vào cảnh khác)",
-  "khung": "1–120 ở 24 khung/giây",
-  "tep": [
-    "preview.png",
-    "bien-the-b.png",
-    "fx-alpha.png",
-    "clip-a.mp4",
-    "clip-b.mp4",
-    "lop-alpha.webm",
-    "KX-025.blend",
-    "lop-tia-cong.mp4"
-  ],
-  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
-  "dao_cu_con_o_v1": [],
-  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
-  "giay_phep": "Thuộc chủ dự án",
-  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
-  "seed": 25,
-  "giay_moi_khung": 3.69,
-  "tong_giay_render": 894,
-  "ram_dinh_mib": 920.6,
-  "loi_con_lai": [],
-  "cap_nhat": "2026-12-24",
-  "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Màn cực quang là dải lưới có sọc trôi trong vật liệu; màn hình nhiễu giữ độ sáng trung bình đều nên không chớp"
+ "ma": "KX-025",
+ "cap": "V2",
+ "trang_thai": "Đạt",
+ "diem_qa": 80,
+ "tam_giac_boi_canh": 34510,
+ "lop": {
+  "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+  "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+ },
+ "bien_the": {
+  "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+ },
+ "bo_nho_dem": {
+  "a": "0.02 MB",
+  "b": "0.05 MB"
+ },
+ "goc_dat": "KX-025_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+ "khung": "1–120 ở 24 khung/giây",
+ "tep": [
+  "preview.png",
+  "bien-the-b.png",
+  "fx-alpha.png",
+  "clip-a.mp4",
+  "clip-b.mp4",
+  "lop-alpha.webm",
+  "KX-025.blend",
+  "lop-cong-a.mp4",
+  "lop-cong-b.mp4",
+  "KX-025.py"
+ ],
+ "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+ "dao_cu_con_o_v1": [],
+ "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+ "giay_phep": "Thuộc chủ dự án",
+ "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+ "seed": 25,
+ "giay_moi_khung": 3.69,
+ "tong_giay_render": 894,
+ "ram_dinh_mib": 920.6,
+ "loi_con_lai": [
+  "Hạt sáng vẫn là chấm trắng nhỏ rải đều, đọc như sao nằm đè lên nhà đen (preview.png 0-960, 210-420; cả hai clip).",
+  "Mép dưới cực quang gọn như gấu rèm và đứng yên: lệch 1-2 px suốt 60 khung, chỉ có sọc sáng trôi (lop-cong-a.mp4 y khoảng 96-105; lop-cong-b.mp4 y 103-130). Nên cho màn lượn nhẹ và mép tan dần.",
+  "Nhiễu màn hình ở ảnh tĩnh vẫn đều như vảy cá (preview.png 327-433, 423-462); màn hình nhỏ, khoảng 5% bề ngang mỗi cái, khung xem điện thoại khó nhận ra là mất tín hiệu.",
+  "Nhà là khối đen trơn, ô cửa sổ vuông và thưa. Lớp giao chỉ 480×270, 12 khung/giây, nén H.264; làm phim phải dựng lại từ .blend ở cỡ lớn."
+ ],
+ "cap_nhat": "2026-12-24",
+ "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
+ "ghi_chu": "Màn cực quang là dải lưới có sọc trôi trong vật liệu; màn hình nhiễu giữ độ sáng trung bình đều nên không chớp",
+ "diem_thanh_phan": {
+  "nhan_ra": 18,
+  "ty_le_dang_chuyen_dong": 15,
+  "vat_lieu_chi_tiet": 15,
+  "phong_cach": 13,
+  "ky_thuat": 12,
+  "ho_so": 7
+ },
+ "bang_chung_qa": [
+  "Lần 2 (lần 1: 74). kiem_ky_thuat.py chạy hết: 34.510 tam giác bối cảnh, hệ mét, 120 khung ở 24 khung/giây, không mất object V1. Đổi Scene[bien_the] 1 và 2 thì đúng 3 màn và 4 màn cực quang bật lên.",
+  "Lỗi 1 đã hết: trong .blend, lớp HieuUng có KX-025_nen_xa và KX-025_nen_boi_canh là holdout, không còn exclude. Xem preview.png, bien-the-b.png và 10 khung mỗi clip: cực quang nằm sau mọi tòa nhà, nóc nhà rõ. Vùng nhà trong clip-a đo được độ sáng 1/255.",
+  "Lỗi 2 đã hết: fx-alpha.png có 22,2% điểm ảnh alpha trên 10 (lần trước 0,13%); ghép lên nền xanh thấy cực quang, thành phố bị khoét đúng. lop-alpha.webm khung 30 cũng có cực quang.",
+  "lop-cong-a.mp4 và lop-cong-b.mp4 có thật, 60 khung, nền đen 0/255, đủ cực quang và hạt, không bị nhà khoét. Màu trùng clip-a trong sai số 1/255. Đã cộng thử lop-cong-b lên ảnh CANH-004: ra đúng, chỉ cần che phần nhà.",
+  "Lỗi 3 đã đỡ: độ lệch sáng trong màn hình ở clip nay 10-26/255 (trung vị 19 bên trái, 14 bên phải), lần trước dưới 5. Thấy dải ngang trôi và vệt xé khi xem gần.",
+  "Chớp sáng đo lại cả bốn clip: độ sáng trung bình cả khung đổi tối đa 0,003 mỗi khung (thang 0-1); ô 10 px tệ nhất 1 lần mỗi giây; hai màn hình 0 lần. An toàn, dưới 3 lần mỗi giây. Đo trên clip 12 khung/giây.",
+  "Chín clip và lớp của lô đều giải mã sạch; clip KX 480×270, 12 khung/giây, 5 giây. Mục 2.3: 160 px nhận ra (đạt), đen trắng tách nền (đạt), cặp nóng lạnh nhờ tủ cam (đạt), chất liệu tủ và tường đọc được, nhà là khối đen (tạm), hợp cảnh công nghiệp (đạt).",
+  "Chưa kiểm: chưa chạy lại script cùng seed; chưa ghép vào cảnh phim 11 và 54; chưa đo chớp ở bản 24 khung/giây."
+ ],
+ "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+ "ngay_kiem": "2026-12-24",
+ "lan_kiem": 2,
+ "lo_v2": "103",
+ "cach_ghep": "lop-cong-a.mp4, lop-cong-b.mp4 nền đen: đặt chế độ Cộng (Add) lên cảnh, che vùng nhà và núi bằng mặt nạ của cảnh đích; lop-alpha.webm chỉ dùng khi phần mềm không có chế độ Cộng"
 }

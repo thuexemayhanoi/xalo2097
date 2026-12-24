@@ -1,0 +1,86 @@
+{
+  "ma": "SV-006",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 108436,
+  "tam_giac_tung_con": {
+    "SV-006": 108436
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    11.83,
+    41.05,
+    6.7
+  ],
+  "day_z": -0.369,
+  "xuong": {
+    "SV-006": [
+      "hip",
+      "than_1",
+      "than_2",
+      "than_3",
+      "than_4",
+      "than_5",
+      "than_6",
+      "than_7",
+      "than_8",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "tail_6",
+      "tail_7",
+      "ham_L",
+      "tayL_thigh",
+      "tayL_shin",
+      "tayL_foot",
+      "ham_R",
+      "tayR_thigh",
+      "tayR_shin",
+      "tayR_foot"
+    ]
+  },
+  "dong_tac": [
+    "SV-006_clip",
+    "SV-006_truon"
+  ],
+  "do_chan": {
+    "con_do_xuong_chong_tay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "truon.mp4",
+    "dai-dong-tac.jpg",
+    "dai-truon.jpg",
+    "SV-006.blend"
+  ],
+  "giay_render": {
+    "preview.png": 29.2,
+    "goc-02.png": 23.0,
+    "goc-03.png": 32.1,
+    "goc-04.png": 25.6,
+    "can-canh.png": 81.3,
+    "dong-tac.mp4": 559.1,
+    "truon.mp4": 196.6
+  },
+  "ram_dinh_mb": 1286,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Da và đá dùng gồ bề mặt thủ tục, chưa nướng ra ảnh.",
+    "Cát chảy và bụi mù để phần kỹ xảo (nhóm KX) làm; ở đây chỉ có đá và cát văng.",
+    "Không có chân đi: di chuyển bằng trườn và hai tay xúc."
+  ]
+}
