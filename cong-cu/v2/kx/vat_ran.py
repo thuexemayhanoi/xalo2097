@@ -64,4 +64,5 @@ def dat(D, k, ten, manh, P, Q, vl, hien=1):
     import hat_gn as hg
     T = []; b = 0; V = np.concatenate([q['V'] for q in manh]); I = np.concatenate([np.full(len(q['V']), i) for i, q in enumerate(manh)]); QQ = [hg.q_mat(M) for M in Q]
     for q in manh: T += [tuple(b + i for i in f) for f in q['F']]; b += len(q['V'])
+    if not isinstance(hien, int): H_ = np.array(hien, float); return D.manh(k, ten, V, I, T, lambda f: (P[f - 1], QQ[f - 1], np.where(f >= H_, 1.0, 1e-4)), vl)   # mỗi mảnh hiện ở khung riêng
     return D.manh(k, ten, V, I, T, lambda f: (P[f - 1], QQ[f - 1], 1.0 if f >= hien else 1e-4), vl)

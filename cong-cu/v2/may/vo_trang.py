@@ -102,7 +102,7 @@ def cum_trang(D, B, ten=('lop_banh', 'mam', 'loi_mam'), **kw):
 def phuot(D, B, W, L=None):
     """Giá đỡ, giảm xóc giản lược sau mỗi bánh để không thấy khoảng trống."""
     L = L or Luoi()
-    for w in W: c = w['c']; q = c - Vector((w['s'] * (w['hw'] + .10), 0, 0)); L.cyl(q, .055, .20, 'X', 16, .008, 0); L.tube([q, q + Vector((-w['s'] * .16, 0, .05)), Vector((0, c.y, c.z + .04))], .030, 8, 0); L.cyl(q + Vector((-w['s'] * .03, .06, w['R'] * .55)), .034, w['R'] * .9, 'Z', 14, .005, 1)
+    for w in W: c = w['c']; q = c - Vector((w['s'] * (w['hw'] + .10), 0, 0)); L.cyl(q, .055, .20, 'X', 16, .008, 0); L.cyl(q + Vector((w['s'] * .06, 0, 0)), .034, .26, 'X', 16, .004, 1); L.tube([q, q + Vector((-w['s'] * .16, 0, .05)), Vector((0, c.y, c.z + .04))], .030, 8, 0); L.cyl(q + Vector((-w['s'] * .03, .06, w['R'] * .55)), .034, w['R'] * .9, 'Z', 14, .005, 1)
     return D.them('treo_banh', L, B['den'], B['thep'], goc=40)
 def lan_lai(D, W, vong=2, lai=14):
     y0 = min(w['c'].y for w in W)
