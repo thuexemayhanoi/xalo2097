@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-110",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 19660,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 19964,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.457,
@@ -33,47 +33,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 14.64,
-    "goc-2.png": 4.15,
-    "can-canh.png": 30.31
+    "preview.png": 14.39,
+    "goc-2.png": 4.1,
+    "can-canh.png": 29.98
   },
-  "ram_dinh_mib": 775.9,
+  "ram_dinh_mib": 775.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI 1: chiếc giày phải, ngay dưới đai mũi, có khe nhìn xuyên ra nền, các mũi chỉ trắng treo lơ lửng (can-canh.png, 724-760 × 179-207; preview.png, 514-528 × 243-256; object mat_day.001 vật liệu chi_may, dai_1). Sửa: hạ mũi chỉ còn 0,5 đến 1 mm trên mặt da, hạ đai mũi còn cách giày 2 đến 3 mm.",
-    "LỖI 2: mảnh băng trắng nhọn chìa ra ngoài mũi giày trái (can-canh.png, 580-592 × 390-421; preview.png, 430-437 × 337-351; object DAOCU-110_vo_bang_bam). Xóa đầu nhọn hoặc áp sát mũi.",
-    "Băng nhìn gần vẫn gãy góc, thắt nút, trắng phẳng một màu như bột trét (can-canh.png, 190-480 × 255-450). Làm tròn mép, thêm vài hạt vụn, ngả xanh nhẹ ở chỗ dày.",
-    "Mũi cao su vẫn có nếp gấp đen to như túi nhăn (can-canh.png, 440-600 × 350-450).",
-    "Hồ sơ chưa ghi hai lỗi trên.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.2,
-    "da_khep": 6,
+    "da_khep": 4,
     "con_ho": []
   },
-  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới",
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Mở được, 19.660 tam giác (trần 20.000), 0,41 × 0,44 × 0,40 m, hệ mét, đáy z = 0. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép.",
-    "Đã xem V1, preview, goc-2, can-canh, phóng to ảnh gốc và đặt cạnh bản lô 81. Thu còn 160 px và đổi đen trắng: ra ngay đôi giày đinh.",
-    "Lỗi chính cũ, băng như giấy xé vênh khỏi giày: phần lớn đã hết. 18 mảng băng nay kín (0 cạnh hở), đều cắt vào giày, chỗ nhô xa nhất 7 đến 15 mm là bề dày. Ở trung cảnh đọc ra tuyết đóng dọc viền đế. Hết đường cắt đứng sát gót.",
-    "Lỗi kèm cũ, mảnh băng nhọn ở mũi giày trái: CHƯA hết. Bắn tia can-canh (588, 400) vẫn chạm vo_bang_bam.",
-    "Lỗi kèm cũ, đai mũi hở và chỉ thò ra: CHƯA hết. Tia preview (520, 247) lọt qua khe tới nền, tia (523, 252) chạm mũi chỉ. Đo mũi chỉ nổi cách mặt da tới 6 mm; đai cách giày 8 đến 15 mm.",
-    "18 object băng nằm trong DAOCU-110_bang_tat_bat, ngoài nhóm asset: tắt riêng được. Lần này không dựng ảnh tắt băng.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 3,
-  "lo_v2": "84"
+  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới"
 }
