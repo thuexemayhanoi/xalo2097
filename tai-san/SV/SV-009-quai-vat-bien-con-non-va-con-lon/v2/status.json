@@ -3,18 +3,18 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 144122,
+  "tam_giac": 144759,
   "tam_giac_tung_con": {
-    "SV-009_lon": 93655,
-    "SV-009_non": 50467
+    "SV-009_lon": 93972,
+    "SV-009_non": 50787
   },
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_m": [
-    82.2,
-    123.53,
+    94.35,
+    123.52,
     121.41
   ],
-  "day_z": -2.817,
+  "day_z": -2.822,
   "xuong": {
     "SV-009_lon": [
       "hip",
@@ -108,16 +108,16 @@
     "SV-009.blend"
   ],
   "giay_render": {
-    "preview.png": 49.8,
-    "goc-02.png": 26.9,
-    "goc-03.png": 28.6,
-    "goc-04.png": 31.2,
-    "can-canh.png": 67.7,
-    "dong-tac.mp4": 1070.3,
-    "so-den.mp4": 660.9,
-    "boi-con-non.mp4": 412.6
+    "preview.png": 50.8,
+    "goc-02.png": 25.6,
+    "goc-03.png": 31.4,
+    "goc-04.png": 29.2,
+    "can-canh.png": 68.4,
+    "dong-tac.mp4": 849.6,
+    "so-den.mp4": 304.1,
+    "boi-con-non.mp4": 232.5
   },
-  "ram_dinh_mb": 1302,
+  "ram_dinh_mb": 1308,
   "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
   "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
   "giay_phep": "Thuộc chủ dự án",
