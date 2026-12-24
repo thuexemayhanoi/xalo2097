@@ -60,7 +60,7 @@ Các mục dưới đây giải thích thêm: 2.1 là chỉ đạo mỹ thuật,
 - **Ánh sáng điện ảnh:** key/fill/rim có động cơ, bóng tiếp xúc, chiếu sáng từ nguồn trong cảnh, sương và volumetric nhẹ khi cần, ánh đèn công nghiệp xanh lạnh đối lập vàng cam, bloom vừa đủ, tone mapping giữ chi tiết vùng tối/sáng. Hạn chế nhấp nháy và khói che hành động.
 - **Camera và dựng:** toàn cảnh định vị, trung cảnh hành động, cận cảnh phản ứng, góc thấp tôn quy mô xe/robot, dolly/tracking/orbit mượt. Chuyển cảnh theo diễn tiến câu chuyện; không rung máy hoặc lạm dụng slow motion, flare, zoom. Chữ trong cảnh và phụ đề tiếng Việt đọc được trên điện thoại. Âm thanh động cơ, kim loại, không gian và nhạc đồng bộ hành động; không lấn lời thoại.
 - **CPU-first:** tiếp tục Blender/Cycles CPU theo mục 9; dùng instancing, LOD, kitbash bằng tài sản tự dựng/CC0, texture atlas, cache và render shot có checkpoint. Đo thời gian mỗi khung, RAM đỉnh, chất lượng thật; không thêm API trả phí hoặc yêu cầu GPU. Tối ưu nghệ thuật bằng ánh sáng, bố cục và chuyển động trước khi tăng số polygon hay mẫu render.
-- **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥40 chỉ là bản thô (chủ dự án chốt ngày 22/12/2026 cho vòng nhanh); V2 ≥77 đủ dùng trong phim (chủ dự án hạ từ 85 ngày 24/12/2026); V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
+- **Thử phong cách:** khi đến bước nâng V2 phim số 1, dựng clip thử nguyên bản 30 giây có ít nhất một toàn cảnh Thành Phố Số 9, một cảnh Trâu Sắt, một cảnh chuyển động/cận chi tiết hoặc biểu cảm phù hợp kịch bản. Xem toàn clip, kiểm ảnh đầu/giữa/cuối, đo bằng FFprobe và kiểm decode; kiểm khung 16:9 và khả năng xem trên điện thoại. Chấm theo thang 100 điểm hiện hữu: V1 ≥40 chỉ là bản thô (chủ dự án chốt ngày 22/12/2026 cho vòng nhanh); V2 ≥70 đủ dùng trong phim (chủ dự án hạ từ 85 xuống 77 rồi 70 ngày 24/12/2026); V3 ≥92 cho cận cảnh theo Excel. Không tự hạ chuẩn hoặc chấm đạt khi chưa có bằng chứng. Báo thêm điểm thành phần camera/ánh sáng/diễn xuất và giới hạn hiệu suất; phiên QA V2/V3 độc lập theo mục 8.
 - **Phạm vi hiện tại:** đây là hướng dẫn mỹ thuật để dùng khi dự án đi đến checkpoint thích hợp, không phải lệnh render ngay, không thay Master Matrix 698 mã, không dựng lại tài sản đã đạt, không đổi thứ tự 7 đợt, không đăng YouTube hoặc phát sinh phí. Tiếp tục quy trình V1 → duyệt → V2 phim số 1 → V3 khi cần; chỉ nhân rộng phong cách sau khi mẫu đạt QA và chủ dự án duyệt.
 
 ### 2.2. Áp dụng cho từng loại
@@ -183,13 +183,14 @@ File trên 50 MB không đưa vào git. Giữ script và seed để dựng lại
 | Cấp | Mục đích | Điểm QA tối thiểu |
 |---|---|---|
 | V1 | Bản thô, đúng dáng và tỷ lệ, để dựng thử phim | 40 |
-| V2 | Dùng trong phim đăng YouTube | 77 |
+| V2 | Dùng trong phim đăng YouTube | 70 |
 | V3 | Cận cảnh, chỉ cho món cột V3 không ghi `Không cần` | 92 |
 
 - Thông số từng loại ở trang **Tiêu chuẩn** của file Excel.
 - **V1 không được xuất hiện trong phim đăng YouTube.**
-- **Ngưỡng V2 là 77** cho mọi loại, chủ dự án chốt ngày 24/12/2026 để làm nhanh hơn (trước đó là 85). Tài liệu cũ ghi 85 thì theo 77. Món đủ 77 ở lần chấm đầu thì ghi `Đạt`, push, làm món kế tiếp; không dựng lại chỉ để lên điểm, lỗi nhỏ ghi vào `loi_con_lai`.
+- **Ngưỡng V2 là 70** (7/10) cho mọi loại, chủ dự án chốt ngày 24/12/2026 để làm nhanh hơn (trước đó là 85, rồi 77). Tài liệu cũ ghi 85 hoặc 77 thì theo 70. Món đủ 70 ở lần chấm đầu thì ghi `Đạt`, push, làm món kế tiếp; không dựng lại chỉ để lên điểm, lỗi nhỏ ghi vào `loi_con_lai`.
 - Hạ ngưỡng không đổi thang điểm và không đổi hai điều: vẫn phải có người chấm độc lập, và lỗi loại ngay ở mục 8 vẫn loại dù đủ điểm. V1 giữ 40, V3 giữ 92.
+- **Giọng đọc** (`GIONG`): chủ dự án duyệt ngày 24/12/2026. Người chấm độc lập chấm bằng máy (Whisper kiểm chữ, đo âm lượng, đỉnh, ảnh phổ) và ghi rõ trong `status.json` là chưa có người nghe; đủ 70 thì ghi `Đạt` và push.
 - Nâng cấp bằng cách sửa script cũ. Giữ nguyên mã, tên object, gốc tọa độ và tỷ lệ để cảnh đã dựng không bị vỡ.
 - Trước khi nâng cấp, commit bản đang đạt để có thể quay lại.
 

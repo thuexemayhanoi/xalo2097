@@ -5,7 +5,7 @@ import json, sys, datetime
 from pathlib import Path
 import openpyxl
 ROOT = Path(__file__).resolve().parents[2]; XL = ROOT / 'Kho-tai-san-55-phim.xlsx'; OUT = ROOT / 'bao-cao/v2'
-NGUONG = 77   # chủ dự án hạ từ 85 xuống 77 ngày 24/12/2026, áp dụng cho mọi loại ở cấp V2
+NGUONG = 70   # chủ dự án hạ từ 85 xuống 77 rồi 70 ngày 24/12/2026, áp dụng cho mọi loại ở cấp V2
 HINH = dict(nhan_ra=20, ty_le_dang_chuyen_dong=20, vat_lieu_chi_tiet=20, phong_cach=15, ky_thuat=15, ho_so=10)
 TIENG = dict(nhan_ra=25, thoi_luong_nhip=20, do_day=20, hop_the_gioi=15, ky_thuat=10, ho_so=10)
 TEN = dict(nhan_ra='Nhận ra', ty_le_dang_chuyen_dong='Tỷ lệ, dáng, chuyển động', vat_lieu_chi_tiet='Vật liệu, chi tiết', phong_cach='Phong cách', ky_thuat='Kỹ thuật', ho_so='Hồ sơ', thoi_luong_nhip='Thời lượng, nhịp', do_day='Độ dày', hop_the_gioi='Hợp thế giới')
