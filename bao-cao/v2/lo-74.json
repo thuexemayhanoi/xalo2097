@@ -1,0 +1,250 @@
+[
+ {
+  "ma": "DAOCU-102",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 14.644 tam giác (trần 20.000), 1,03 × 0,62 × 0,45 (tính cả dây) m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Lỗi cũ 1 đã hết: đế và gân nằm trong x ±0,319, không còn mũi nhọn thò ra.",
+   "Lỗi cũ 2 đã hết: hai nắp dùng hai vật liệu khác nhau, mảng tróc khác hẳn.",
+   "Đo hai đuôi dây: nằm sát mặt cầu, hở 2 đến 6 mm.",
+   "Đo hai nắp: nắp trái tới x +0,0135, nắp phải từ x -0,0135, tức lồng vào nhau 27 mm. V1 cũng vậy.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai nắp vàng ăn vào nhau 27 mm ở giữa, thấy đường cắt ở can-canh.png (262-290 × 5-75) và preview.png (368-392 × 58-108). Thu bán kính nắp từ 0,1525 còn khoảng 0,136.",
+   "Dây dưới gập góc gắt khi rời cọc (preview.png, khoảng 425,215; can-canh.png, khoảng 345,285).",
+   "Sợi dây gãy mặt ở can-canh.png.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa xong. Gỉ, đai mòn và dây rất tốt. Đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-103",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 19.870 tam giác (trần 20.000), 0,87 × 0,60 × 0,04 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Lỗi cũ 1 đã hết: đo quanh khoen thép từng 20 độ, hướng nào cũng có sợi, mắt dây khép kín.",
+   "Lỗi cũ 2 đã hết: đo 36 hướng, vòng ngoài hở sàn 0 đến 1,2 mm. Chỉ sát mắt dây (hướng 350 độ) hở 7 mm.",
+   "Đo mắt dây: đáy cách sàn 6 đến 10 mm quanh vòng.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mắt dây nhấc khỏi sàn 6 đến 10 mm, có vệt sáng hở giữa nó và bóng (can-canh.png, 580-695 × 130-170). Hạ tâm mắt dây từ z 0,020 xuống khoảng 0,014.",
+   "Rong khô là chín dải xanh phẳng, thẳng, như băng giấy cắm vào dây (can-canh.png, 230-268 × 265-333 và 390-430 × 130-175). Làm xoắn, mép không đều, màu nâu hơn.",
+   "Tao dây gãy mặt ở vòng ngoài khi nhìn gần.",
+   "Còn 130 tam giác là chạm trần.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa xong. Cuộn dây nằm sát sàn, đọc ra ngay. Đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-104",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 19.856 tam giác (trần 20.000), 0,76 × 0,73 × 0,11 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra vòng phao, tách khỏi nền.",
+   "Lỗi cũ 1 đã hết: bắn tia từ trên xuống, cả 16 mảnh chữ hiện 100%. Đọc đủ THÀNH PHỐ và SỐ 9.",
+   "Lỗi cũ 2 đã hết: băng ôm sát thân, dây buộc vào bốn nút, không còn gai chìa ra.",
+   "Chỗ rách: xem ảnh gốc phóng to 4 lần. Mép có hàng ô đen đều nhau. Bắn tia từ máy quay thấy thân phao che phần lớn các mảnh của chỗ rách.",
+   "Đo dây bám: suốt vòng ở z 34 đến 74 mm, không đoạn nào võng xuống sàn trừ đuôi dây.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: chỗ rách ở mặt trước trông như xương cá hoặc con sâu, mép là hàng khía đen đều răng cưa (preview.png, 190-252 × 244-268; can-canh.png, 60-160 × 130-167). Nguyên nhân là xóa nguyên ô lưới. Làm một khe dài 8 đến 10 cm, mép cong trơn, một vạt vải lật, xốp liền bên trong, bỏ các vạch đen.",
+   "LỖI KÈM: chỗ nối múi cam và trắng bị bậc thang, có mẩu nhọn (preview.png, 280-292 × 255-335; 570-600 × 208-235; can-canh.png, 190-212 × 190-285 và 685-705 × 118-130). Cho hai múi chung đường mép, thêm một đường may phủ lên.",
+   "Chữ THÀNH PHỐ vắt qua hai múi màu, nét mảnh.",
+   "Dây bám cứng, cong ra ngoài mà không võng.",
+   "Lưới sát trần, còn 144 tam giác. Chỗ rách và múi của nó chiếm khoảng 7.400, làm gọn lại là có chỗ.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Chữ và đai đã sửa đúng. Còn chỗ rách lạ mắt ngay mặt trước. Sửa chỗ rách và mép múi là đủ để chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-105",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 15.792 tam giác (trần 20.000), 0,56 × 0,57 × 0,10 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Lỗi cũ 1 đã hết: bắn tia từ trên xuống dọc cả hai đai, từ x -0,28 đến +0,28 đều hiện 100%. Miếng vá nằm đúng trên đai.",
+   "Lỗi cũ 2 đã hết: răng khóa kéo nổi đều suốt chiều dài, chỉ khuất dưới hai khóa bấm.",
+   "Còi đã có miệng thổi, lỗ và dây.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Viền cổ vẫn răng cưa: vải cam ăn vào viền đen thành bốn, năm múi (goc-2.png, 265-291 × 138-152). Nâng viền ra khỏi mặt vải 2 mm.",
+   "Hai đuôi viền đen rách nham nhở ở đáy giữa, dưới khóa kéo (preview.png, 438-464 × 333-366; can-canh.png, 418-478 × 400-450). Kéo khóa tới mép dưới và che đầu viền.",
+   "Vết bẩn nâu như phun sơn, tập trung ở vạt phải (preview.png, 465-640 × 200-335). Dồn về mép và đường may.",
+   "Răng khóa nửa sáng trắng nửa đen do phản chiếu.",
+   "Dây còi ngắn, chưa nối vào áo.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Hai lỗi chính đã sửa, mặt trước nay gọn và rõ là áo phao. Đạt sát ngưỡng, tránh quay gần cổ và đáy khóa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-106",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 15.596 tam giác (trần 20.000), 1,78 × 0,92 × 1,33 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra, tách khỏi nền.",
+   "Đo tỷ lệ object: DAOCU-106_mieng_dau_neo_noi_bo có scale (5,37; 1,56; 0,28), các phần khác đều bằng 1. Vân gỉ bị kéo ngang theo tỷ lệ này.",
+   "Đo khối đế: thân khối tới x ±0,150, đỉnh hai tấm gân tới ±0,189, tức thò ra 39 mm không có gì đỡ.",
+   "Bắn tia từ cả ba máy quay: cụm hà bám (1.656 tam giác) bị khối đế che 100%.",
+   "Đo sáu mắt xích: mắt đầu nằm ngang từ x 0,080 đến 0,236 ở z 1,24, mắt thứ hai lên tới z 1,289 rồi xích mới rủ xuống.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: khối đế và hai tấm gân trông như gỗ, có vân ngang như ván, trong khi thân và tay neo là sắt gỉ. Thấy ngay ở preview.png (365-463 × 312-407). Áp scale vào lưới (hoặc dùng tọa độ thế giới cho vật liệu) rồi render lại.",
+   "LỖI CHÍNH: xích trái trọng lực. Mắt đầu chìa ngang từ hông khoen, mắt sau vồng lên cao hơn rồi mới rủ (preview.png, 436-498 × 35-167; can-canh.png, 432-577 × 50-360). Cho mắt đầu luồn vào khoen và treo thẳng xuống, hoặc vắt xích lên thanh ngang cho nằm xuống sàn.",
+   "Đỉnh hai tấm gân thò khỏi khối đế 39 mm, hở phía dưới (preview.png, 455-464 × 340-353 và 364-376 × 350-363). Rút gân từ 0,13 còn 0,08 m.",
+   "Hà bám chìm hết trong khối đế, không thấy gì. Dời ra mặt tay neo hoặc bỏ để đỡ tam giác. Hồ sơ chưa ghi.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Dáng neo, gỉ thân và lưỡi neo tốt. Khối đế giống gỗ và xích treo sai là hai lỗi nhìn ra ngay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-107",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 19.738 tam giác (trần 20.000), 1,74 × 1,43 × 0,09 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn nhận ra lưới, dây mảnh nhưng còn tách khỏi nền.",
+   "Đo đầu từng sợi tới viền: 9 trên 13 sợi ngang chạm viền phải (hở dưới 1 mm). Sợi soi_ngang.003, .004, .005, .006 hở 7,3; 8,4; 11,9; 11,1 mm.",
+   "Đầu trên của soi_doc.008 cũng hở viền 15 mm.",
+   "Dựng lại một mẩu nhỏ từ .blend (240×243, 8 mẫu): trùng với can-canh.png, lỗi có thật trong lưới.",
+   "Đo cao độ: mặt lưới nhấp nhô tới 89 mm trên sàn phẳng, dưới không có gì đỡ.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: bốn sợi ngang liền nhau cụt trước viền phải, đầu cắt phẳng lơ lửng (can-canh.png, quanh 674,153; 705,187; 737,219; 771,244; preview.png, 545-600 × 145-190). Hàm chia đều 5 cm bỏ mất đoạn cuối. Thêm điểm cuối vào sợi. Sửa luôn đầu trên soi_doc.008.",
+   "LỖI KÈM: lưới như tấm cứng lơ lửng, bóng tách khỏi dây ở hầu hết mặt lưới (preview.png). Hạ độ nhấp nhô còn 1 đến 2 cm, hoặc đặt vật phía dưới.",
+   "Năm móc thép là mẩu dây cong nhỏ nằm vắt trên sợi, không móc vào đâu (can-canh.png, 60-330 × 140-222). Làm móc chữ S hoặc khóa rõ hình, luồn qua sợi.",
+   "Sợi trơn như ống nhựa, không có vân xoắn, chỗ giao không thấy nút.",
+   "Còn 262 tam giác là chạm trần.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Nhận ra ngay, viền bện và bốn dây góc tốt. Phải nối đầu sợi và hạ lưới xuống sàn.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-108",
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 9.067 tam giác (trần 20.000), 0,23 × 0,14 × 0,64 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: còn thấy hộp có tuyết và cột đỏ, không chắc là nhiệt kế.",
+   "Bắn tia từ phía trước vào từng nét: chữ LẠNH, °C, cả chín cụm vạch và số, vạch đỏ đều bị tấm men tam_doc che 100%.",
+   "Đo: mặt trước tấm men ở y -0,0475, mực in ở y khoảng -0,045, chìm 2 đến 3 mm.",
+   "Đối chiếu V1: chữ LẠNH và chín vạch hiện rõ.",
+   "Nhóm DAOCU-108_bang_tat_bat có 9 nhũ băng và 2 mảng băng hông. tuyet_dinh và suong_bong nằm ở nhóm asset.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: mặt nhiệt kế trắng trơn, không vạch, không số, mất chữ LẠNH (preview.png, 370-451 × 72-370; can-canh.png, 258-513 × 0-435). Mực có dựng nhưng chìm sau tấm men. Đưa mực ra y khoảng -0,0480 rồi render lại. Hồ sơ chưa ghi lỗi này.",
+   "LỖI CHÍNH: mảng băng ở bầu đỏ trông như miếng băng dính trong vuông vức, lệch sang phải (can-canh.png, 372-450 × 342-444). Cho bọc tròn quanh bầu, mép dày mỏng không đều.",
+   "Lớp băng chưa tách đủ: tắt nhóm bang_tat_bat thì tuyết đỉnh và băng bầu vẫn còn. Chuyển tuyet_dinh, suong_bong vào nhóm đó.",
+   "Tuyết đỉnh trước là dải phẳng như giấy, hở khe tối với phần trên (preview.png, 352-475 × 52-76).",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Vỏ xanh, tấm men tróc và nhũ băng đẹp. Nhưng mất hết vạch số nên chưa dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-109",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở được, 13.784 tam giác (trần 20.000), 0,56 × 0,62 × 1,22 m, đáy z = 0, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi. Có nguồn và giấy phép.",
+   "Đã xem V1, preview, goc-2, can-canh. Thu còn 160 px và đổi đen trắng: vẫn ra cái xẻng, nhưng lòng xẻng xám lẫn vào nền khi đổi đen trắng.",
+   "Bắn tia từ máy quay preview và can-canh: tuyet_trong_long bị lòng xẻng che 100%. Đo từng đỉnh: toàn bộ lớp tuyết nằm dưới mặt lòng 0 đến 8 mm.",
+   "Ở goc-2.png lớp tuyết này lòi ra mặt dưới xẻng (khoảng 185-235 × 200-232).",
+   "Đo 11 cục tuyết: bầu dục trơn, dài 46 đến 78 mm, tâm nằm đúng trên mặt xẻng.",
+   "Nhóm DAOCU-109_bang_tat_bat chỉ có 11 cục này. tuyet_trong_long nằm ở nhóm asset.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: tuyết bám là một hàng cục trơn như trứng xếp dọc mép xẻng (preview.png, 346-470 × 373-410; can-canh.png, 195-580 × 315-450). Thay bằng một dải tuyết nén liền, mặt sần, dày mỏng không đều, mép vỡ.",
+   "LỖI CHÍNH: tuyết trong lòng nằm nhầm mặt dưới, phía trước không thấy, phía sau thì lòi ra. Hàm lx đẩy theo hướng (+y, +z), gần song song mặt xẻng. Đổi hướng đẩy sang pháp tuyến mặt trước (0; -0,735; 0,678), rồi soát lại các chi tiết khác cùng dùng hàm này.",
+   "Lớp tuyết chưa tách đủ: đưa tuyet_trong_long vào nhóm bang_tat_bat.",
+   "Vết xước quá to và đen, dài gần nửa lòng xẻng, trông như nét bút (can-canh.png, 100-580 × 95-340). Giảm độ rộng và độ tối khoảng một nửa.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Cán gỗ, quai chữ D và cổ thép tốt. Tuyết như trứng làm hỏng món ngay mặt trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
