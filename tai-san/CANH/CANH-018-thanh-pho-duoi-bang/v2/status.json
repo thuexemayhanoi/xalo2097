@@ -1,8 +1,8 @@
 {
   "ma": "CANH-018",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 551626,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1125808,
   "kich_thuoc_v2_m": [
@@ -66,6 +66,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-018",
   "ghi_chu": "Hang băng cao 68 m, lớp băng dày 200 m nằm phía trên trần nên không dựng khối. Sáu nhà mặt phố dựng chi tiết, còn lại là tháp nhìn xa. Lỗ khoan ở (-19,5; -27,5) để Chuột Chũi chui xuống",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "16 cột đèn DAOCU-082 ở x = -7 và 7 hở mặt đường tới 0,18 m, tuyết chỉ che một phần (rõ nhất y -28,9; -5,4; 31,1). Hạ z 0,16 hoặc dời ra vỉa hè x từ 7,6",
+    "Cùng lỗi hở 0,1 đến 0,19 m: máy bán hàng DAOCU-085 (-8,5; -17,6), ghế DAOCU-087 (8,3; -18,6), biển DAOCU-077 (-7,4; -19,4), màn hình DAOCU-090 (8,6; 14,8)",
+    "Ba mức sáng khó phân biệt: nên tắt bớt cửa sổ và giảm ánh xanh ở mức đêm",
+    "Vòm hang chỉ cao khoảng 70 m; 200 m là lớp băng phía trên, cần lời thoại nói rõ"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 9,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: phố sáng đèn dưới vòm băng, nhũ băng, NHÀ SÁCH và TIỆM BÁNH đúng dấu, tháp trắng ánh xanh",
+    "Đường máy 34,2 m, tối đa 11,5 m/s, không xuyên vật, gần nhất 0,99 m",
+    "Độ sáng trung bình 3 mức 71/68/68: nhìn gần như một",
+    "Đo chân đạo cụ, đã tính cả tuyết lề: 16 cột đèn DAOCU-082 đặt ở z 0,45 trong khi mặt đường 0,29",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh tự đo 1449 MiB ở ảnh thử nhỏ; status.json ghi 1760 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,35 / 0,75 / 1,15 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }

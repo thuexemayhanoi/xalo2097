@@ -1,8 +1,8 @@
 {
   "ma": "CANH-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 431704,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1918565,
   "kich_thuoc_v2_m": [
@@ -91,6 +91,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-017",
   "ghi_chu": "Lều 13,8 × 12 m giữ đúng khung V1, một mạn bạt cuốn xuống để cẩu thả thép. Trâu Sắt là MAY-005. Đàn thú phía chân trời chỉ là bóng xa, dưới 400 mặt mỗi con, dan_thu_* tắt được",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Biển LỐI ĐÀN THÚ tại (19,2; -9,9; 2,2): mảnh gỗ mũi tên đè lên chữ Đ. Dời chữ sang phải khoảng 0,25 m hoặc lùi mảnh gỗ ra sau",
+    "Đàn thú xa trông như gai hoặc đống đổ, khó nhận ra là thú",
+    "Khói bụi đàn thú có viền tròn cứng ở góc trên phải",
+    "Chăn DAOCU-062_33 tại (5,9; 6,6; 1,27) thò ngoài mép bàn, không rủ xuống"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 88: lều bạt vá, giàn cẩu, đèn công trường, Trâu Sắt lắp giáp",
+    "Đường máy 23,9 m, tối đa 9,1 m/s, không xuyên vật, gần nhất 0,54 m",
+    "Chân 4 cột đèn pha cắm dưới mặt nền, không lơ lửng",
+    "Độ sáng trung bình 3 mức 143/135/100",
+    "KHO THÉP, ĐỢT 3, CÒN 09:42 đọc đúng",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh tự đo 2096 MiB ở ảnh thử nhỏ; status.json ghi 2347 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,55 / 0,55 / 0,95 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }

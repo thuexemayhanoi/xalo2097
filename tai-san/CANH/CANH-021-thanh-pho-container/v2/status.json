@@ -1,8 +1,8 @@
 {
   "ma": "CANH-021",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "tam_giac_luoi_rieng": 1633875,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2131719,
   "kich_thuoc_v2_m": [
@@ -62,6 +62,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-021",
   "ghi_chu": "89 ô, mỗi ô là một cặp container 20 feet ghép cạnh nhau, vỏ gắn theo container_tach nên kéo ô nào thì cả cụm đi theo, xếp lại được. Luống cát quanh thành phố là vệt quái thú đi ngầm",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: biển ĐI NHẸ NÓI KHẼ mất chữ tại (26,4; -13,0; 2,5), (21,15; 7,72; 4,35), (-21,15; 7,72; 4,35). Trong cong-cu/v2/canh/khu_020.py dòng 190, đổi chỉ số vật liệu của hai lệnh q.text từ 0 sang 2 (chu_canh_bao)",
+    "Toàn cảnh đêm quá tối (độ sáng 36/255), khó nhận ra mũi tên",
+    "Đầu mũi tên bị bậc, nhìn nhanh giống chữ thập",
+    "Cột dây đèn mảnh cắt ngang goc-02 trước Trâu Sắt"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 9,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: container xếp hình mũi tên, vườn mái, pin mặt trời, cẩu giàn",
+    "Đường máy 20,6 m, tối đa 7,3 m/s, không xuyên vật, gần nhất 1,71 m",
+    "Ba biển bien_di_nhe: toàn bộ 1603 mặt dùng vật liệu số 0 (bạt đỏ), chữ cùng màu nền nên biển trông trống trơn; thấy rõ ở goc-02 và khung đầu đường máy",
+    "Chân cột dây đèn cắm dưới cát 0,22 m, không lơ lửng",
+    "Độ sáng trung bình 3 mức 118/86/36",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh chưa tự đo; status.json ghi 1931 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,6 / 0,35 / 1,55 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }

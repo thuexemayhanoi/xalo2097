@@ -1,8 +1,8 @@
 {
   "ma": "CANH-020",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac_luoi_rieng": 306163,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1201133,
   "kich_thuoc_v2_m": [
@@ -55,6 +55,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-020",
   "ghi_chu": "14 cổng dùng chung một mẫu, chỉ khác giờ trên bảng: mỗi cổng lùi một giờ. Đồ rơi quanh cổng lặp y hệt là chủ ý. Phía bắc là chỗ thế giới giả lập hở: khoi_vo, nen_ao, mang_nhieu_troi tắt được",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: chữ TRẠM THU PHÍ 14 mất dấu nặng ở cả 14 cổng. Nâng chữ khoảng 0,15 m (z 5,69 lên 5,84) hoặc hạ bảng giờ, trong cong-cu/v2/canh/khu_020.py, đoạn dựng chu_tram; chụp lại góc gần để kiểm",
+    "Ngày và chiều gần cùng tông cam",
+    "Nền cát và núi xa còn phẳng, ít chi tiết",
+    "Mảnh vỡ trên trời ở preview hơi rối"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: 14 cổng giống nhau, vòng khép kín, đồng hồ mỗi cổng một giờ",
+    "Đường máy 19,1 m, tối đa 6,2 m/s, không xuyên vật, gần nhất 1,05 m",
+    "Dấu nặng của TRẠM nằm ở z 5,47 đến 5,52, bị bảng giờ phía trước che: ảnh render đọc thành TRAM",
+    "Độ sáng trung bình 3 mức 113/108/77, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh chưa tự đo; status.json ghi 1300 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,7 / 0,3 / 1,1 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }

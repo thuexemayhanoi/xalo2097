@@ -1,0 +1,262 @@
+[
+ {
+  "ma": "CANH-015",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: thân tàu TÀU 07 hở sườn, giàn giáo, cửa kính vỡ, robot hàn, cầu trục, tuyết",
+   "Đường máy 13,7 m, tối đa 5,1 m/s, 120 khung không xuyên vật",
+   "Độ sáng trung bình 3 mức 95/83/46, khác nhau rõ",
+   "Chữ TÀU 07 và 10 TẤN đúng dấu",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh chưa tự đo; status.json ghi 1616 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,15 / 1,0 / 1,1 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Chăn len DAOCU-062_15 lơ lửng 0,85 m tại (-18,6; 11,2; 1,12), không có gì đỡ: dời vào mặt bàn (y khoảng 9,8) hoặc hạ xuống sàn z 0,27",
+   "Cần trục xa MAY-035_19 tại (78; -61) hở băng 1,35 m; MAY-035_18 tại (45; -56) hở tới 1,36 m: hạ z từ -0,2 xuống -1,55 hoặc đắp bệ",
+   "Tổ que chiếm nửa khung goc-02, che thân tàu",
+   "Vết loang sàn hơi giống vải ngụy trang; dấu hiệu năm 2097 chỉ có robot hàn"
+  ],
+  "nhan_xet": "Cảnh đọc ra ngay, vật liệu tốt. Lỗi nằm ở vật phụ và nền xa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-016",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 6,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: 60 nhà gỗ quanh lò, ống nổi, khe nham thạch, biển NHÀ CHUNG, LÒ SƯỞI đúng dấu",
+   "Đường máy HỎNG: chui vào nha_thi_tran.027 ở khung 86, ra ở khung 98; khung 85, 95 đến 97, 109 đến 120 bị vách nhà che 58 đến 100%. Ảnh thử khung 97 tự dựng: cả khung chỉ là vách nhà",
+   "Đỉnh lò z 6,04, đáy ống khói z 6,78: hở 0,74 m, thấy ngay ở goc-02",
+   "Độ sáng trung bình 3 mức 176/105/78, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh tự đo 1544 MiB ở ảnh thử nhỏ; status.json ghi 1822 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,1 / 0,75 / 1,2 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: đường máy chui nhà. Nhà chắn: 042 (x 7,7 đến 12,9; y -22,9 đến -17,5), 027 (x 4,2 đến 9,3; y -17,1 đến -11,7), 012 và 013; nóc cao 4,5 m. Sửa ở cong-cu/v2/canh/khu_013.py dòng 290: nâng hai điểm cuối (9,5; -21; 5,4) và (5,4; -10,2; 2,6) lên z từ 7 trở lên, rồi dò lại 120 khung. Tạm thời chỉ dùng khung 1 đến 80",
+   "PHẢI SỬA TRƯỚC KHI QUAY: ống khói treo lơ lửng tại (0; 0,55), hở 0,74 m. Kéo đáy ong_xuong xuống z khoảng 5,9 hoặc thêm cổ nối",
+   "Camera goc_2 tại (0,3; -6,7; 1,55) cách nhà 011 chỉ 0,14 m, mép nhà lọt vào khung: dời ra khoảng 0,5 m",
+   "Dấu hiệu năm 2097 yếu"
+  ],
+  "nhan_xet": "Bối cảnh đẹp và đúng yêu cầu, nhưng một phần ba đường máy bỏ đi và ống khói hở ngay giữa cảnh. Đủ điểm nhờ ba góc tĩnh và 80 khung đầu dùng được; đường máy hiện tại thì chưa dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-017",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 88: lều bạt vá, giàn cẩu, đèn công trường, Trâu Sắt lắp giáp",
+   "Đường máy 23,9 m, tối đa 9,1 m/s, không xuyên vật, gần nhất 0,54 m",
+   "Chân 4 cột đèn pha cắm dưới mặt nền, không lơ lửng",
+   "Độ sáng trung bình 3 mức 143/135/100",
+   "KHO THÉP, ĐỢT 3, CÒN 09:42 đọc đúng",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh tự đo 2096 MiB ở ảnh thử nhỏ; status.json ghi 2347 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,55 / 0,55 / 0,95 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Biển LỐI ĐÀN THÚ tại (19,2; -9,9; 2,2): mảnh gỗ mũi tên đè lên chữ Đ. Dời chữ sang phải khoảng 0,25 m hoặc lùi mảnh gỗ ra sau",
+   "Đàn thú xa trông như gai hoặc đống đổ, khó nhận ra là thú",
+   "Khói bụi đàn thú có viền tròn cứng ở góc trên phải",
+   "Chăn DAOCU-062_33 tại (5,9; 6,6; 1,27) thò ngoài mép bàn, không rủ xuống"
+  ],
+  "nhan_xet": "Cảnh nhiều chuyện để kể, hợp Trâu Sắt. Lỗi chính là lớp xa và một tấm biển.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-018",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: phố sáng đèn dưới vòm băng, nhũ băng, NHÀ SÁCH và TIỆM BÁNH đúng dấu, tháp trắng ánh xanh",
+   "Đường máy 34,2 m, tối đa 11,5 m/s, không xuyên vật, gần nhất 0,99 m",
+   "Độ sáng trung bình 3 mức 71/68/68: nhìn gần như một",
+   "Đo chân đạo cụ, đã tính cả tuyết lề: 16 cột đèn DAOCU-082 đặt ở z 0,45 trong khi mặt đường 0,29",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh tự đo 1449 MiB ở ảnh thử nhỏ; status.json ghi 1760 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,35 / 0,75 / 1,15 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "16 cột đèn DAOCU-082 ở x = -7 và 7 hở mặt đường tới 0,18 m, tuyết chỉ che một phần (rõ nhất y -28,9; -5,4; 31,1). Hạ z 0,16 hoặc dời ra vỉa hè x từ 7,6",
+   "Cùng lỗi hở 0,1 đến 0,19 m: máy bán hàng DAOCU-085 (-8,5; -17,6), ghế DAOCU-087 (8,3; -18,6), biển DAOCU-077 (-7,4; -19,4), màn hình DAOCU-090 (8,6; 14,8)",
+   "Ba mức sáng khó phân biệt: nên tắt bớt cửa sổ và giảm ánh xanh ở mức đêm",
+   "Vòm hang chỉ cao khoảng 70 m; 200 m là lớp băng phía trên, cần lời thoại nói rõ"
+  ],
+  "nhan_xet": "Không khí rất tốt, cặp nóng lạnh rõ. Điểm trừ là chân cột đèn và mức sáng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-020",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: 14 cổng giống nhau, vòng khép kín, đồng hồ mỗi cổng một giờ",
+   "Đường máy 19,1 m, tối đa 6,2 m/s, không xuyên vật, gần nhất 1,05 m",
+   "Dấu nặng của TRẠM nằm ở z 5,47 đến 5,52, bị bảng giờ phía trước che: ảnh render đọc thành TRAM",
+   "Độ sáng trung bình 3 mức 113/108/77, khác nhau rõ",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh chưa tự đo; status.json ghi 1300 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,7 / 0,3 / 1,1 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: chữ TRẠM THU PHÍ 14 mất dấu nặng ở cả 14 cổng. Nâng chữ khoảng 0,15 m (z 5,69 lên 5,84) hoặc hạ bảng giờ, trong cong-cu/v2/canh/khu_020.py, đoạn dựng chu_tram; chụp lại góc gần để kiểm",
+   "Ngày và chiều gần cùng tông cam",
+   "Nền cát và núi xa còn phẳng, ít chi tiết",
+   "Mảnh vỡ trên trời ở preview hơi rối"
+  ],
+  "nhan_xet": "Ý tưởng vòng lặp đọc ra ngay. Lỗi chữ nằm đúng giữa khung hình nên phải sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-021",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: container xếp hình mũi tên, vườn mái, pin mặt trời, cẩu giàn",
+   "Đường máy 20,6 m, tối đa 7,3 m/s, không xuyên vật, gần nhất 1,71 m",
+   "Ba biển bien_di_nhe: toàn bộ 1603 mặt dùng vật liệu số 0 (bạt đỏ), chữ cùng màu nền nên biển trông trống trơn; thấy rõ ở goc-02 và khung đầu đường máy",
+   "Chân cột dây đèn cắm dưới cát 0,22 m, không lơ lửng",
+   "Độ sáng trung bình 3 mức 118/86/36",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh chưa tự đo; status.json ghi 1931 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,6 / 0,35 / 1,55 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: biển ĐI NHẸ NÓI KHẼ mất chữ tại (26,4; -13,0; 2,5), (21,15; 7,72; 4,35), (-21,15; 7,72; 4,35). Trong cong-cu/v2/canh/khu_020.py dòng 190, đổi chỉ số vật liệu của hai lệnh q.text từ 0 sang 2 (chu_canh_bao)",
+   "Toàn cảnh đêm quá tối (độ sáng 36/255), khó nhận ra mũi tên",
+   "Đầu mũi tên bị bậc, nhìn nhanh giống chữ thập",
+   "Cột dây đèn mảnh cắt ngang goc-02 trước Trâu Sắt"
+  ],
+  "nhan_xet": "Bố cục mũi tên và đời sống trên container tốt. Tấm biển trống to hơn cả xe nên người xem thấy ngay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-022",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 90: sạp phụ tùng, mái bạt, biển ghép, cổng CHỢ SẮT VỤN đúng dấu",
+   "Đường máy 16,6 m, tối đa 6,2 m/s; tâm máy không xuyên vật nhưng lướt cách phế liệu 0,25 m ở khung 91 đến 95, khung 90 bị che gần nửa",
+   "Dấu nặng chữ SẠP chỉ cao 4 cm, nằm ngang hàng với dòng chữ phụ: ảnh render đọc thành SAP",
+   "Xe nâng MAY-048_01 cắt vào két nước DAOCU-032_15: 1393 cặp mặt giao nhau",
+   "Độ sáng trung bình 3 mức 68/82/48",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh tự đo 1554 MiB ở ảnh thử nhỏ; status.json ghi 1839 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,35 / 1,0 / 1,55 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "PHẢI SỬA TRƯỚC KHI QUAY: chữ SẠP SẮT ở 12 sạp mất dấu nặng. Hạ dòng chữ phụ thêm 8 đến 10 cm và tăng cỡ dấu, trong cong-cu/v2/canh/khu_022.py (lệnh q.text(PHU[i]...))",
+   "Đường máy sát đống phế liệu quanh (-0,6; -11,6; 1,8): nâng máy khoảng 0,5 m hoặc dời đống",
+   "Xe nâng (8,9; -13,7) lồng vào két nước (9,9; -12,9): dời két ra khoảng 1 m",
+   "Lỗ rách bạt răng cưa kiểu điểm ảnh ở khung đầu",
+   "Mức ngày tối hơn mức chiều; dấu hiệu năm 2097 yếu"
+  ],
+  "nhan_xet": "Chợ đông, giàu chất sắt vụn, cổng đẹp. Trừ điểm vì chữ sạp, vật lồng nhau và máy quá sát.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "CANH-023",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 18,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: 12 nhà đất, giếng, ruộng nứt bằng lưới thật, luống lúa, máy cày, miệng hang",
+   "Đường máy 21,3 m, tối đa 7,4 m/s, không xuyên vật, gần nhất 0,61 m trên miệng hang",
+   "Độ sáng trung bình 3 mức 134/123/62, khác nhau rõ",
+   "Tia dò goc-03 trúng tấm man_bui_0 và man_bui_1 ở chân trời",
+   "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+   "RAM đỉnh chưa tự đo; status.json ghi 1707 MiB (dưới 5120)",
+   "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,45 / 0,55 / 1,6 (có ghi trong status.json)",
+   "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "loi_con_lai": [
+   "Mép thẳng của tấm bụi man_bui lộ mờ trên trời ở goc-03: làm mờ mép hoặc nới rộng tấm",
+   "Đèn bão DAOCU-060_06 tại (-1,9; 5,9; 1,5) thò nửa ra ngoài thành giếng: dời vào khoảng 0,3 m",
+   "Hai bao gạo DAOCU-056_03 và 04 chồng hộp 8 cm tại (-20,9; 9,2)",
+   "Nền cát xa ở goc-03 trống và phẳng"
+  ],
+  "nhan_xet": "Ruộng nứt là điểm mạnh nhất của lô, ba lớp gần giữa xa rõ. Không có lỗi phải chặn quay.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

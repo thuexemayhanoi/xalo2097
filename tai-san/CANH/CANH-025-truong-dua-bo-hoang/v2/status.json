@@ -1,0 +1,66 @@
+{
+  "ma": "CANH-025",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 549118,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1227856,
+  "kich_thuoc_v2_m": [
+    2600.0,
+    2600.0,
+    111.59
+  ],
+  "object_v1_giu_ten": 93,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 532,
+  "dao_cu_kho": {
+    "MAY-032": 1,
+    "MAY-028": 1,
+    "MAY-030": 1,
+    "MAY-031": 1,
+    "MAY-029": 1,
+    "DAOCU-027": 1,
+    "DAOCU-020": 1,
+    "DAOCU-012": 1,
+    "DAOCU-014": 1,
+    "DAOCU-015": 1,
+    "DAOCU-088": 2,
+    "DAOCU-094": 1,
+    "DAOCU-093": 1,
+    "DAOCU-013": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.5,
+    0.35,
+    0.55
+  ],
+  "duong_may": "CANH-025_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-025.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 25,
+  "giay_render": {
+    "preview.png": 48.9,
+    "goc-02.png": 38.0,
+    "goc-03.png": 22.1,
+    "sang-1-ngay.png": 13.5,
+    "sang-2-hoang-hon.png": 19.0,
+    "sang-3-dem.png": 18.4
+  },
+  "ram_dinh_mib": 1755.5,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-025",
+  "ghi_chu": "Vòm đá phía tây nam là cửa hang quái thú, đường đua chui qua. Xe đua là MAY-028 đến MAY-032"
+}

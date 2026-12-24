@@ -1,0 +1,62 @@
+{
+  "ma": "CANH-024",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 837702,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1141308,
+  "kich_thuoc_v2_m": [
+    3000.0,
+    3000.0,
+    161.27
+  ],
+  "object_v1_giu_ten": 58,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 63,
+  "dao_cu_kho": {
+    "MAY-023": 1,
+    "MAY-006": 1,
+    "DAOCU-064": 1,
+    "DAOCU-053": 1,
+    "DAOCU-059": 1,
+    "DAOCU-060": 1,
+    "DAOCU-052": 1,
+    "DAOCU-020": 1,
+    "DAOCU-058": 1,
+    "DAOCU-028": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.55,
+    0.3,
+    1.7
+  ],
+  "duong_may": "CANH-024_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-024.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 24,
+  "giay_render": {
+    "preview.png": 26.1,
+    "goc-02.png": 22.8,
+    "goc-03.png": 17.8,
+    "sang-1-ngay.png": 8.5,
+    "sang-2-hoang-hon.png": 14.9,
+    "sang-3-dem.png": 13.1
+  },
+  "ram_dinh_mib": 1581.0,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-024",
+  "ghi_chu": "Ba vùng trong một cảnh: đồi cát phía bắc, lòng chảo quanh (-4, 11), vùng muối phía nam. Hố sụt phim 29 mở ở vùng muối"
+}

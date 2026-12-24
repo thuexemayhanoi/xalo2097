@@ -1,8 +1,8 @@
 {
   "ma": "CANH-015",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 248173,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 787766,
   "kich_thuoc_v2_m": [
@@ -65,6 +65,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-015",
   "ghi_chu": "Thân tàu dựng lại theo đường vỏ thật dài 32,6 m, lùi đuôi 3,5 m so với V1 để không cắm vào nhà sau. Mái đầu hồi cao thêm 3 m so với giàn V1. Ba xe hộp làm mốc tỉ lệ của V1 giữ trong file, không render",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Chăn len DAOCU-062_15 lơ lửng 0,85 m tại (-18,6; 11,2; 1,12), không có gì đỡ: dời vào mặt bàn (y khoảng 9,8) hoặc hạ xuống sàn z 0,27",
+    "Cần trục xa MAY-035_19 tại (78; -61) hở băng 1,35 m; MAY-035_18 tại (45; -56) hở tới 1,36 m: hạ z từ -0,2 xuống -1,55 hoặc đắp bệ",
+    "Tổ que chiếm nửa khung goc-02, che thân tàu",
+    "Vết loang sàn hơi giống vải ngụy trang; dấu hiệu năm 2097 chỉ có robot hàn"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: thân tàu TÀU 07 hở sườn, giàn giáo, cửa kính vỡ, robot hàn, cầu trục, tuyết",
+    "Đường máy 13,7 m, tối đa 5,1 m/s, 120 khung không xuyên vật",
+    "Độ sáng trung bình 3 mức 95/83/46, khác nhau rõ",
+    "Chữ TÀU 07 và 10 TẤN đúng dấu",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh chưa tự đo; status.json ghi 1616 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,15 / 1,0 / 1,1 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }

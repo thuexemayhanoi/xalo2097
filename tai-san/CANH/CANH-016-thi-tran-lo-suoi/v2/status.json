@@ -1,8 +1,8 @@
 {
   "ma": "CANH-016",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 72,
   "tam_giac_luoi_rieng": 550545,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1134633,
   "kich_thuoc_v2_m": [
@@ -64,6 +64,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-016",
   "ghi_chu": "60 nhà giữ đúng tâm V1 nhưng to lên thành cỡ người ở (rộng 2,75 đến 4,1 m; V1 chỉ rộng 2,4 m), cửa quay về lò. Lò giữa là MAY-056 đặt trên bệ gạch, ống khói cao 16 m",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: đường máy chui nhà. Nhà chắn: 042 (x 7,7 đến 12,9; y -22,9 đến -17,5), 027 (x 4,2 đến 9,3; y -17,1 đến -11,7), 012 và 013; nóc cao 4,5 m. Sửa ở cong-cu/v2/canh/khu_013.py dòng 290: nâng hai điểm cuối (9,5; -21; 5,4) và (5,4; -10,2; 2,6) lên z từ 7 trở lên, rồi dò lại 120 khung. Tạm thời chỉ dùng khung 1 đến 80",
+    "PHẢI SỬA TRƯỚC KHI QUAY: ống khói treo lơ lửng tại (0; 0,55), hở 0,74 m. Kéo đáy ong_xuong xuống z khoảng 5,9 hoặc thêm cổ nối",
+    "Camera goc_2 tại (0,3; -6,7; 1,55) cách nhà 011 chỉ 0,14 m, mép nhà lọt vào khung: dời ra khoảng 0,5 m",
+    "Dấu hiệu năm 2097 yếu"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 6,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: 60 nhà gỗ quanh lò, ống nổi, khe nham thạch, biển NHÀ CHUNG, LÒ SƯỞI đúng dấu",
+    "Đường máy HỎNG: chui vào nha_thi_tran.027 ở khung 86, ra ở khung 98; khung 85, 95 đến 97, 109 đến 120 bị vách nhà che 58 đến 100%. Ảnh thử khung 97 tự dựng: cả khung chỉ là vách nhà",
+    "Đỉnh lò z 6,04, đáy ống khói z 6,78: hở 0,74 m, thấy ngay ở goc-02",
+    "Độ sáng trung bình 3 mức 176/105/78, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
+    "RAM đỉnh tự đo 1544 MiB ở ảnh thử nhỏ; status.json ghi 1822 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,1 / 0,75 / 1,2 (có ghi trong status.json)",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "152",
+  "cap_nhat": "2026-12-24"
 }
