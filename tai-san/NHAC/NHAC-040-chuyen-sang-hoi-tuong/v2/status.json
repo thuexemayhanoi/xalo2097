@@ -1,0 +1,93 @@
+{
+  "ma": "NHAC-040",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "GM-StylePerc",
+      "VSUpright1",
+      "ViolaEnsSusVib-Quiet"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      60
+    ]
+  ],
+  "so_not": 7,
+  "diem_cat_giay": [
+    1.42
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "giai điệu",
+    "hòa âm",
+    "nền ngân"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-040-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 4.38,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.51
+    },
+    {
+      "tep": "NHAC-040-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 4.38,
+      "dinh_dbfs": -8.98,
+      "rms_dbfs": -25.46
+    },
+    {
+      "tep": "NHAC-040-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 4.38,
+      "dinh_dbfs": -7.11,
+      "rms_dbfs": -22.94
+    },
+    {
+      "tep": "NHAC-040-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 4.38,
+      "dinh_dbfs": -6.98,
+      "rms_dbfs": -24.69
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 40,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 4,38 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −4,0, −13,8 LUFS, không mẫu chạm trần; 3 lớp (giai điệu, hòa âm, nền ngân), cộng lại dư −100,4 dB so với bản tổng; 1 điểm cắt.",
+    "4,38 giây so với yêu cầu 4; dương cầm 4 nốt đi xuống; mã có rung cao độ chậm 0,7 Hz khoảng 0,7% làm chất méo nhẹ.",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chạy lại mã trong thư mục nháp: 4 tệp WAV giống hệt từng byte. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Dài hơn yêu cầu 0,38 giây; nốt cuối bị vuốt tắt sớm."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "138",
+  "cap_nhat": "2026-12-24"
+}

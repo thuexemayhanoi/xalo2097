@@ -1,0 +1,112 @@
+{
+  "ma": "NHAC-041",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSpic",
+      "CelloEnsSusVib",
+      "CelloEnsTrem",
+      "ContrabassSpic",
+      "ContrabassSusVB",
+      "ContrabassTrem",
+      "FHornSus",
+      "GM-StylePerc",
+      "Timpani",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TrumpetStraightMuteSus",
+      "TrumpetSus",
+      "TubaSus",
+      "ViolaEnsSusVib",
+      "ViolaEnsTrem",
+      "ViolinEnsTrem"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      72
+    ]
+  ],
+  "so_not": 519,
+  "diem_cat_giay": [
+    6.67,
+    20.0,
+    33.33,
+    46.67
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-041-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 53.81,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -17.29
+    },
+    {
+      "tep": "NHAC-041-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 53.81,
+      "dinh_dbfs": -5.11,
+      "rms_dbfs": -24.88
+    },
+    {
+      "tep": "NHAC-041-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 53.81,
+      "dinh_dbfs": -5.99,
+      "rms_dbfs": -23.03
+    },
+    {
+      "tep": "NHAC-041-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 53.81,
+      "dinh_dbfs": -7.45,
+      "rms_dbfs": -23.07
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 41,
+  "diem_qa": 82,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 53,81 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,8, −14,6 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −101,8 dB so với bản tổng; 4 điểm cắt.",
+    "72 nhịp/phút, trống có tiếng 99% thời gian, đồng trầm. Câu chính Đô Đô Rê giáng Đô La giáng Sol: máy so với 40 giai điệu có thật (Imperial March, Quốc tế ca, Marseillaise, Colonel Bogey, tang lễ Chopin, Mars) không trùng chuỗi nào từ 4 nốt.",
+    "41/277 nốt bị kéo từ 4 nửa cung (timpani Đô 2 kéo 6, 38 nốt).",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Bảng so chép từ trí nhớ, không phải kho giai điệu đầy đủ; Radetzky, Erika, Preußens Gloria, Slavianka chỉ so bằng trí nhớ.",
+    "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "138",
+  "cap_nhat": "2026-12-24"
+}

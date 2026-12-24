@@ -1,0 +1,119 @@
+{
+  "ma": "NHAC-036",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSpic",
+      "CelloEnsSusVib",
+      "CelloEnsSusVib-Quiet",
+      "CelloEnsTrem",
+      "ContrabassSpic",
+      "ContrabassSusVB",
+      "ContrabassSusVB-Quiet",
+      "ContrabassTrem",
+      "FHornSus",
+      "GM-StylePerc",
+      "Timpani",
+      "TimpaniRolls",
+      "TromboneSus",
+      "TrumpetSus",
+      "TubaStac",
+      "TubaSus",
+      "TubularBells",
+      "UprightPiano",
+      "ViolaEnsSusVib",
+      "ViolaEnsSusVib-Quiet",
+      "ViolaEnsTrem",
+      "ViolinEnsSusVib",
+      "ViolinEnsSusVib-Quiet",
+      "ViolinEnsTrem"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      76
+    ]
+  ],
+  "so_not": 936,
+  "diem_cat_giay": [
+    12.63,
+    25.26,
+    37.89,
+    50.53,
+    63.16
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "nhịp và bộ gõ",
+    "hòa âm",
+    "giai điệu"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-036-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 76.85,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.98
+    },
+    {
+      "tep": "NHAC-036-lop-trong.wav",
+      "noi_dung": "lớp nhịp và bộ gõ",
+      "kenh": 1,
+      "thoi_luong_giay": 76.85,
+      "dinh_dbfs": -5.24,
+      "rms_dbfs": -25.7
+    },
+    {
+      "tep": "NHAC-036-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 76.85,
+      "dinh_dbfs": -4.51,
+      "rms_dbfs": -21.17
+    },
+    {
+      "tep": "NHAC-036-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 76.85,
+      "dinh_dbfs": -7.32,
+      "rms_dbfs": -23.9
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 36,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 18,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 76,85 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −3,7, −13,8 LUFS, không mẫu chạm trần; 3 lớp (nhịp và bộ gõ, hòa âm, giai điệu), cộng lại dư −101,4 dB so với bản tổng; 5 điểm cắt.",
+    "76 nhịp/phút, 76,9 giây, dài hơn NHAC-001 25 giây; đủ câu chủ đề Trâu Sắt 16 nốt và thêm câu Chim Én; mức −28,5 lên −16,2 dB.",
+    "72/553 nốt bị kéo từ 4 nửa cung (tuba giật kéo 8, 24 nốt).",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Một số nốt kéo xa khỏi mẫu gốc nên màu tiếng có thể giả; nên lấy mẫu gần hơn hoặc đổi bè."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "137",
+  "cap_nhat": "2026-12-24"
+}

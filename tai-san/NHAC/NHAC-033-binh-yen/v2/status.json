@@ -1,0 +1,101 @@
+{
+  "ma": "NHAC-033",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Giai điệu và phối đều tự viết trong dự án; tiếng nhạc cụ lấy từ thư viện mẫu VSCO 2 Community Edition của Versilian Studios",
+  "giay_phep": "Bản nhạc thuộc chủ dự án; mẫu nhạc cụ CC0",
+  "bo_mau": {
+    "url": "https://s3.amazonaws.com/VersilianStudios/VSCO-2.1-XRNI-20170216.zip",
+    "sha256": "d02d87b0804194fcb43c8f56cf01a4ef938d4487ffc5e545500bbfe3d20b828f",
+    "bo": [
+      "CelloEnsSusVib-Quiet",
+      "ClarinetSus",
+      "ContrabassSusVB-Quiet",
+      "FluteSusVib",
+      "Harp",
+      "SViolinVib-Quiet",
+      "UprightPiano",
+      "ViolaEnsSusVib-Quiet",
+      "ViolinEnsSusVib-Quiet"
+    ]
+  },
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "nhip_moi_phut": [
+    [
+      0,
+      70
+    ]
+  ],
+  "so_not": 227,
+  "diem_cat_giay": [
+    13.71,
+    27.43,
+    41.14
+  ],
+  "diem_cat_ban_phu": {},
+  "lop": [
+    "hòa âm",
+    "giai điệu",
+    "nền ngân"
+  ],
+  "sai_lech_tong_cac_lop": 0.0,
+  "tep": [
+    {
+      "tep": "NHAC-033-mix.wav",
+      "noi_dung": "bản tổng",
+      "kenh": 2,
+      "thoi_luong_giay": 50.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.63
+    },
+    {
+      "tep": "NHAC-033-lop-hoa-am.wav",
+      "noi_dung": "lớp hòa âm",
+      "kenh": 1,
+      "thoi_luong_giay": 50.0,
+      "dinh_dbfs": -8.62,
+      "rms_dbfs": -22.08
+    },
+    {
+      "tep": "NHAC-033-lop-chu-de.wav",
+      "noi_dung": "lớp giai điệu",
+      "kenh": 1,
+      "thoi_luong_giay": 50.0,
+      "dinh_dbfs": -8.36,
+      "rms_dbfs": -21.05
+    },
+    {
+      "tep": "NHAC-033-lop-nen.wav",
+      "noi_dung": "lớp nền ngân",
+      "kenh": 1,
+      "thoi_luong_giay": 50.0,
+      "dinh_dbfs": -8.08,
+      "rms_dbfs": -22.51
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 33,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Tự đo: 50,00 giây, WAV 48 kHz 24 bit, đỉnh −4,0 dBFS, đỉnh thật −4,0, −13,3 LUFS, không mẫu chạm trần; 3 lớp (hòa âm, giai điệu, nền ngân), cộng lại dư −103,1 dB so với bản tổng; 3 điểm cắt.",
+    "70 nhịp/phút, 227 nốt; dương cầm, đàn hạc, sáo; 77% năng lượng ở 150–600 Hz, dải động 8,4 dB.",
+    "Hồ sơ: mẫu VSCO 2 Community Edition, trang của Versilian Studios ghi CC0; mã băm gói mẫu khớp; giai điệu tự viết.",
+    "Chưa chạy lại mã của món này. Chưa có người nghe, chưa ghép vào cảnh phim."
+  ],
+  "loi_con_lai": [
+    "Hai điểm cắt sau rơi giữa nốt ngân, cắt cần chuyển mờ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "137",
+  "cap_nhat": "2026-12-24"
+}
