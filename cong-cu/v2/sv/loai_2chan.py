@@ -58,7 +58,7 @@ def m003(S_):
     for e, i in ((1, 'L'), (-1, 'R')):
         for a, b, r, l, x in [((.63, -1.14, .15), (0, -1, -.18), .068, .30, 'sau?_toe'), ((.975, -.92, .14), (.5, -.85, -.18), .060, .25, 'sau?_toe'), ((.315, -.94, .14), (-.42, -.9, -.18), .060, .25, 'sau?_toe'), ((.42, .11, .27), (-.45, .6, -.55), .036, .15, 'sau?_foot')] + [((TY[3][0] + dx, TY[3][1] - .15, TY[3][2] - .06 + dz), (dx * 2, -.8, -.45), .026, .125, 'truoc?_foot') for dx, dz in ((.055, -.02), (-.055, -.02), (0., .05))]:
             n0 = len(L.v); d = Vector((b[0] * e, b[1], b[2])); nhon(L, Vector((a[0] * e, a[1], a[2])) - d.normalized() * l * .22, d, r, l, (0, 0, -.42), 0, .8, 8, 10); xg += [x.replace('?', i)] * (len(L.v) - n0)
-    c.gan('vuot', L, xg, mg); o = c.da(h=.027, tam=104000, nep=nep, kw=.050); o.data.materials.append(M); c.goc_chan = dict(L='sauL', R='sauR'); c.truot = {}
+    c.gan('vuot', L, xg, mg); o = c.da(h=.027, tam=104000, nep=nep, kw=.050); o.data.materials.append(M); c.dat = {i: (f'sau{i}_foot', c.B[f'sau{i}_toe'][0]) for i in 'LR'}; c.truot = {}
     def mieng(P, N): t = np.clip(-(P[:, 1] + 4.30) / .15, 0, 1) * (P[:, 1] > -5.62); zt = 4.735 - .02 * (P[:, 1] + 4.2) * 0; tr = t * bung_(-N[:, 2], .35, .75) * (np.abs(P[:, 0]) < .19) * (P[:, 2] > 4.60) * (P[:, 2] < 4.80); Q = (P - np.array(pv, F32)); a = R(-g_ham); y = Q[:, 1] * math.cos(a) - Q[:, 2] * math.sin(a); z = Q[:, 1] * math.sin(a) + Q[:, 2] * math.cos(a); nz = N[:, 1] * math.sin(a) + N[:, 2] * math.cos(a); du = (y < -.10) * (z > -.24) * (z < .10) * bung_(nz, .3, .7) * (np.abs(P[:, 0]) < .17); return np.maximum(tr, du)
     to_da(c, lung=lambda P, N: np.clip(.50 + .42 * N[:, 2] + .16 * (P[:, 2] - 3.4), 0, 1), mieng=mieng, vay_to=lambda P, N: np.clip(bung_(N[:, 2], .2, .8) * bung_(P[:, 2], 2.6, 3.4) + bung_(-P[:, 1], 4.4, 4.7) * .5 + (P[:, 2] < .9) * .7, 0, 1), seo=lambda P, N: np.max([gan_doan(P, s, .05) for s in SEO], 0), nhan=lambda P, N: np.clip(.55 + .45 * bung_(-N[:, 2], -.3, .5), 0, 1))
     c.dung_xuong(); a = dict(u=1., sx=.10, sz=.055, p0=1.5, yaw=6., roll=3.5, got=34., got2=16., duoi=4.2, ham_mo=g_ham, tay=6., khuyu=.10, gat_co=3.4, hep=.34); w0 = 1.56 / 2.55; N = 120
@@ -100,14 +100,14 @@ def m001(S_):
             n0 = len(L.v); d = Vector((b[0] * e, b[1], b[2])); nhon(L, Vector((a[0] * e, a[1], a[2])) - d.normalized() * l * .2, d, r, l, (0, 0, cg), 0, .7, 8, 10); xg += [x.replace('?', i)] * (len(L.v) - n0)
     c.gan('vuot', L, xg, mg)
     def nep(P, N): x, y, z = P.T; go = np.exp(-((y - .12) ** 2 + (z - .35) ** 2) / .006); return .0022 * np.sin(z * 210) * go + .0016 * np.sin(z * 260) * (z < .30) * (z > .06) * bung_(-N[:, 1], -.2, .5)
-    o = c.da(h=.0078, tam=78000, nep=nep, kw=.012); o.data.materials.append(M); c.goc_chan = dict(L='sauL', R='sauR'); c.truot = {}
+    o = c.da(h=.0078, tam=78000, nep=nep, kw=.012); o.data.materials.append(M); c.dat = {i: (f'sau{i}_foot', c.B[f'sau{i}_toe'][0]) for i in 'LR'}; c.truot = {}
     def mieng(P, N): t = (P[:, 1] < -.925) * 1.; tr = t * bung_(-N[:, 2], .35, .75) * (np.abs(P[:, 0]) < .030) * (P[:, 2] > 1.625) * (P[:, 2] < 1.665); Q = P - np.array(pv, F32); a = R(-g_ham); y = Q[:, 1] * math.cos(a) - Q[:, 2] * math.sin(a); z = Q[:, 1] * math.sin(a) + Q[:, 2] * math.cos(a); nz = N[:, 1] * math.sin(a) + N[:, 2] * math.cos(a); return np.maximum(tr, (y < -.02) * (z > -.045) * (z < .02) * bung_(nz, .3, .7) * (np.abs(P[:, 0]) < .028))
     to_da(c, mieng=mieng, vay_to=lambda P, N: np.clip((P[:, 2] < .33) * .9 + bung_(-P[:, 1], .98, 1.02) * .4, 0, 1), nhan=lambda P, N: np.full(len(P), .5))
     c.dung_xuong()
     # lông mao: sợi hạt mọc theo mặt da, chải về sau; mào gáy, lông tay và quạt đuôi dài hơn
     P = c.P; x, y, z = P.T; tay = gan_doan(np.abs(P * np.array((1, 0, 0), F32)) + P * np.array((0, 1, 1), F32), [TY[0], TY[1], TY[2]], .06); dau = bung_(-y, .955, .915); chan_ = np.where(np.abs(x) > .06, bung_(z, .36, .60), 1.); day = np.clip(dau * chan_ * np.clip(1 - tay * 0, 0, 1), 0, 1); dai = np.clip(.42 + .50 * bung_(y, -.80, -.45) * (1 - bung_(y, .9, 1.6)) - .22 * bung_(-N_(c), .3, .9), .12, 1.) * np.where(np.abs(x) > .10, .75, 1)
-    long_(S_, c, 'long_mao', day, dai, .060, 5200, 11, (0, .80, -.38), (.36, .345, .32), (.11, .105, .10), .00055)
-    gay = bung_(-y, .62, .70) * bung_(z, 1.45, 1.55) * bung_(N_(c), -.1, .5) * bung_(-y, .95, .90) + tay * bung_(N_(c, 1), -.4, .3) + bung_(y, 1.25, 1.75) * bung_(np.abs(c.N[:, 0]), .1, .5); long_(S_, c, 'long_vu', np.clip(gay, 0, 1), np.clip(.45 + .55 * bung_(y, 1.2, 1.8) + .15 * tay, 0, 1), .185, 620, 7, (0, .95, .06), (.30, .29, .275), (.045, .045, .050), .0013)
+    long_(S_, c, 'long_mao', day, dai, .060, 5200, 11, (0, .80, -.38), (.66, .64, .60), (.20, .19, .18), .00055)
+    gay = bung_(-y, .62, .70) * bung_(z, 1.45, 1.55) * bung_(N_(c), -.1, .5) * bung_(-y, .95, .90) + tay * bung_(N_(c, 1), -.4, .3) + bung_(y, 1.25, 1.75) * bung_(np.abs(c.N[:, 0]), .1, .5); long_(S_, c, 'long_vu', np.clip(gay, 0, 1), np.clip(.45 + .55 * bung_(y, 1.2, 1.8) + .15 * tay, 0, 1), .185, 620, 7, (0, .95, .06), (.34, .33, .32), (.035, .035, .042), .0013)
     a = dict(u=.30, sx=.06, sz=.05, p0=2., yaw=6., roll=3., got=38., got2=22., duoi=3.4, ham_mo=g_ham, tay=6., khuyu=.10, gat_co=4.2, hep=.30, tho=.55); N = 120; w0 = 2.56 / 2.35
     b1 = Buoc(N, lambda t: w0 * (1 - em((t - 2.0) / .7)), lambda t: 1.30, .60, .115 / .3, dict(L=0., R=.5)); A1 = c.dien('clip', N, lambda f: dang_2chan(c, b1, f, a, lambda t: dict(quay=52 * xung(t, 1.7, 1.95, 2.6, 2.85) - 30 * xung(t, 2.75, 3.0, 3.2, 3.45), lac=-16 * xung(t, 1.9, 2.1, 2.5, 2.7), hit=.9 * xung(t, 3.2, 3.45, 3.5, 3.7), gam=.9 * xung(t, 3.5, 3.72, 4.45, 4.8), ham=27 * xung(t, 3.5, 3.68, 4.45, 4.75), rung=1.3 * xung(t, 3.7, 3.85, 4.3, 4.5), chop=xung(t, .8, .84, .87, .95) + xung(t, 2.62, 2.66, 2.7, 2.78)))); do_truot(c, 'di_quay_gam')
     a2 = dict(a, p0=9., sz=-.10, sx=.03, yaw=9., roll=3., got=48., got2=52., khuyu=.14, gat_co=5., hep=.5, ngon=62, tay=9.); b2 = Buoc(48, lambda t: 2.5, lambda t: 2.75, .40, .24 / .3, dict(L=0., R=.5)); A2 = c.dien('chay', 48, lambda f: dang_2chan(c, b2, f, a2, lambda t: dict(ham=7 + 3 * math.sin(math.tau * 2.5 * t)))); do_truot(c, 'chay')
@@ -125,7 +125,7 @@ def m001(S_):
             for r, O, le, dy in bay:
                 r.animation_data.action = A; kk = f + le; S_.sc.frame_set(kk if kk <= 48 else kk) if False else None
             lech_bay(bay, A, f, b2 if chay else b1)
-    san_quay(S_, (.26, .25, .24), (.42, .43, .44), (.50, .54, .58), (.20, .27, .36), (30, 40, 4.2, (1, .84, .66)), .75, 40., 60, .42, moc=None); nguoi_moc(S_, (-1.7, -2.6, 0), 130)
+    san_quay(S_, (.26, .25, .24), (.42, .43, .44), (.50, .54, .58), (.20, .27, .36), (30, 40, 4.2, (1, .84, .66)), .75, 40., 60, .42, moc=None); nguoi_moc(S_, (-2.7, -3.6, 0), 130)
     y = lambda f: -float(b1.quang[min(f, N - 1)]); y2 = lambda f: -float(b2.quang[min(f, 47)])
     def cam1(f): t = f / 119; k = em((t - .40) / .32); return Vector((3.6, y(f) - 3.1, 1.05)).lerp(Vector((1.75, y(f) - 3.0, 1.45)), k), Vector((0, y(f) + .05, .98)).lerp(Vector((0, y(f) - .72, 1.42)), k), 33
     def cam2(f): return Vector((5.6, y2(f) - 1.6, .85)), Vector((0, y2(f) + 1.25, .85)), 33

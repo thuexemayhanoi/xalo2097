@@ -40,10 +40,11 @@ class Con:
         for i, n in enumerate(T): s.xuong(n, P[i], P[i + 1], cha); cha = n
         return T
     # ---- da
-    def da(s, h, tam=110000, lan=5, nep=None, kw=None, ten='than', mo=8, le=1.0):
+    def da(s, h, tam=110000, lan=5, nep=None, kw=None, ten='than', mo=8, le=1.0, san=None):
         t0 = time.monotonic(); Q = s.K.P + s.K.C; pad = s.K.k * 2 + h * 3; lo = np.min([np.minimum(q[1], q[2]) - max(q[3], q[4]) * max(1, q[5]) for q in Q], 0) - pad; hi = np.max([np.maximum(q[1], q[2]) + max(q[3], q[4]) * max(1, q[5]) for q in Q], 0) + pad
         P, Fa = luoi_net(s.K.f, lo, hi, h); P = s.K.bam(P, 2, toi=h); N = s.K.grad(P, s.K.k * .1); N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
         if nep: P = P + N * nep(P, N)[:, None].astype(F32)
+        if san is not None: P[:, 2] = np.maximum(P[:, 2], san)   # đế chân phẳng
         me = tao_me(f'{s.ten}_{ten}', P, Fa); o = s.o = s.D.lk(bpy.data.objects.new(f'{s.ten}_{ten}', me)); n0 = len(P); giam(o, tam); me = o.data; P = diem_(me); N = phap_(me); E_ = canh_(me)
         X = s.K.f(P + N * h * 3.) / (h * 3); Y = s.K.f(P + N * h * 9.) / (h * 9); tt(me, 'nghi', P); tt(me, 'hoc', lang(len(P), E_, np.clip(np.minimum(X, Y), 0, 1).astype(F32), 2)); s.P, s.N, s.E_ = P, N, E_
         # trọng số xương: gần khối cơ nào theo xương đó, rồi làm mượt qua khớp
@@ -139,15 +140,41 @@ def dang_2chan(c, bu, f, a, x):
         if f'truoc{i}_thigh' in B: e = 1 if i == 'L' else -1; q = a.get('tay', 7.) * m * s_(tau * p + (0 if i == 'L' else math.pi)); D[f'truoc{i}_thigh'] = D['chest'] @ E(q + 14 * g, 0, e * 6 * g); D[f'truoc{i}_shin'] = D[f'truoc{i}_thigh'] @ E(-.8 * abs(q) - 10 * g); D[f'truoc{i}_foot'] = D[f'truoc{i}_shin'] @ E(6 * tho - 14 * g)
     if c.tq: import do_sv; [do_sv.chop(c, D, i, max(X['chop'], .35 * g)) for i in 'LR']
     return vt, D
+def chuoi_mem(c, D, ten, cha, bien):
+    """Chuỗi xương mềm: bien(i, n) → (gật, quay, nghiêng) từng đốt, cộng dồn từ gốc."""
+    T = [b for b in c.B if b.startswith(ten + '_') and b[len(ten) + 1:].isdigit()]
+    for i, b in enumerate(T): D[b] = D[cha] @ E(*bien(i, len(T))); cha = b
+    return cha
+def dang_4chan(c, bu, f, a, x):
+    """Dáng bốn chân (hoặc nhiều hơn): c.chan = {tên: (háng, gối, cổ, chạm đất, xương mang, pha)}."""
+    t = f / FPS; p = bu.pha[f]; m = float(bu.manh[f]); X = dict(quay=0., gat=0., gam=0., hit=0., ham=0., chop=0., duoi=0., cui=0., rung=0., lac=0., nang=0.); X.update(x(t)); s_ = math.sin; co = math.cos; tau = math.tau; g, h = X['gam'], X['hit']; D = {}; tho = s_(tau * t * a.get('tho', .22)); B = c.B; u = a['u']
+    vt = B['hip'][0] + Vector((a['sx'] * u * m * co(tau * (p - a['b'] / 2)), -bu.quang[f], a['sz'] * u * m * co(2 * tau * p) - u * (a.get('khuyu', .02) * max(m, a.get('giu', 1.))) + .006 * u * tho + u * X['nang']))
+    D['hip'] = E(a.get('p0', 0) * m + a.get('gat_than', .8) * m * s_(2 * tau * p) - a.get('ngua', 0) * g, -a['yaw'] * m * co(tau * p) - .15 * X['duoi'], a['roll'] * m * co(tau * (p - a['b'] / 2))); D['spine'] = D['hip'] @ E(-.5 * g + .5 * tho, a['yaw'] * .9 * m * co(tau * p) + .05 * X['quay'], -a['roll'] * .9 * m * co(tau * (p - a['b'] / 2))); D['chest'] = D['spine'] @ E(-1.5 * g - .5 * tho, a['yaw'] * m * co(tau * (p + .25)) + .07 * X['quay'], a['roll'] * .8 * m * co(tau * (p + .25)))
+    r_ = X['rung'] * s_(tau * t * a.get('hz', 4.)) * 1.6; bob = a.get('gat_co', 1.6) * m; n_ = sum(b.startswith('neck_') for b in B); w = lambda i, n: (1. - .5 * i / max(1, n - 1)) / (.75 * n)
+    cha = chuoi_mem(c, D, 'neck', 'chest', lambda i, n: (bob * s_(2 * tau * p - i * .55) * .8 + (X['cui'] * 60 - 34 * h * 0 - 46 * g) * w(i, n) * (1 if i < n * .6 else .55) + X['gat'] * w(i, n), X['quay'] * .78 * w(i, n) + r_ * .3 + .7 * s_(tau * t * .3 - i * .5), X['quay'] * .06))
+    D['head'] = D[cha] @ E(-bob * .7 * s_(2 * tau * p - n_ * .55) - X['cui'] * 22 + a.get('gam_dau', 14) * g - 10 * h + X['gat'] * .3, X['quay'] * .2 + r_, X['lac'] + r_ * .5)
+    if 'jaw' in B: D['jaw'] = D['head'] @ E(X['ham'] + a.get('ham_nghi', .8) + .5 * tho - a['ham_mo'])
+    chuoi_mem(c, D, 'tail', 'hip', lambda i, n: (a.get('duoi_p', 0) * (i == 0) + .9 * m * s_(2 * tau * p - i * .6) + 2. * g * (i < 3) + .3 * tho, a['duoi'] * (m * s_(tau * p - .5 - i * .6) * (.5 + .22 * i) + .5 * s_(tau * t * .16 - i * .55)) + X['duoi'] * (.3 + .14 * i), 0))
+    for i, (H0, K0, A0, T0, mang, lech) in c.chan.items():
+        A, z, st, sw = bu.chan(i, f); bg = c.B[mang][0]; hh = None; P_ = [mang]
+        while B[P_[-1]][2]: P_.append(B[P_[-1]][2])
+        q = vt; pre = P_[-1]
+        for b in P_[::-1][1:]: q = q + D[pre] @ (B[b][0] - B[pre][0]); pre = b
+        ho = q + D[mang] @ (H0 - bg); ch = Vector((T0.x * (1 - a.get('hep', .12) * bu.m_), T0.y - A, T0.z + z * u)); go = a['got']
+        th = (go * em((st - .6) / .4)) if st >= 0 else (go + a.get('got2', 10.) * s_(math.pi * min(1, sw * 1.6)) * (sw < .625)) * (1 - em((sw - .3) / .6)); d1, d2, d3, A1 = giai_chan(D[mang], ho, ch, (H0, K0, A0, T0), th)
+        D[f'{i}_thigh'], D[f'{i}_shin'], D[f'{i}_foot'] = d1, d2, d3; c.truot.setdefault(i, []).append((f, st >= 0, math.floor(p + bu.lech[i])))
+        if f'{i}_toe' in B: D[f'{i}_toe'] = E(a.get('ngon', 30) * s_(math.pi * sw ** .8) if sw >= 0 else 0.)
+    if c.tq: import do_sv; [do_sv.chop(c, D, i, max(X['chop'], .25 * g)) for i in 'LR']
+    return vt, D
 def do_truot(c, ten):
     """Đo quãng trượt của gốc ngón khi bàn chân chống đất, và độ lún."""
     mx = 0.; lun = 0.
     for i, Q in c.truot.items():
         T = {}
         for f, st, n in Q:
-            if st: q = c.dau[f][0][f'{c.goc_chan[i]}_toe']; T.setdefault(n, []).append(q)
-        for P in T.values(): mx = max([mx] + [(Vector((a.x - P[0].x, a.y - P[0].y, 0))).length for a in P]); lun = max([lun] + [abs(a.z - c.B[f'{c.goc_chan[i]}_toe'][0].z) for a in P])
-    c.truot = {}; r = dict(truot_chan_mm=round(mx * 1000, 1), lech_cao_mm=round(lun * 1000, 1)); c.D.do[f'{c.ten[len(c.D.ma) + 1:] or "con"}_{ten}'] = r; return r
+            if st: b, T0 = c.dat[i]; q = c.dau[f][0][b] + c.dau[f][1][b] @ (T0 - c.B[b][0]); T.setdefault(n, []).append(q)
+        for P in T.values(): mx = max([mx] + [(Vector((a.x - P[0].x, a.y - P[0].y, 0))).length for a in P]); lun = max([lun] + [abs(a.z - c.dat[i][1].z - getattr(c, 'cao', 0.)) for a in P])
+    c.truot = {}; c.do_n = max(getattr(c, 'do_n', 0), mx); r = dict(truot_chan_mm=round(mx * 1000, 1), lech_cao_mm=round(lun * 1000, 1)); c.D.do[f'{c.ten[len(c.D.ma) + 1:] or "con"}_{ten}'] = r; return r
 
 def san_quay(S_, mau=(.12, .11, .075), mau2=(.05, .06, .035), chan=(.42, .45, .42), dinh=(.16, .22, .28), nang=(48, -38, 3.2, (1, .82, .60)), bu=.55, suong=90., da=60, co=1., seed=3, moc=None):
     """Bãi đất thử: đất loang, sỏi đá, chân trời mờ sương theo khoảng cách, nắng xiên ấm và trời lạnh."""

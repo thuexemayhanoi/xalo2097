@@ -1,8 +1,8 @@
 {
   "ma": "KX-018",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac_boi_canh": 25626,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -40,9 +40,30 @@
   "tong_giay_render": 977,
   "ram_dinh_mib": 1096.7,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Còn vệt nối thẳng nhạt màu giữa rãnh bánh và mặt cát: preview.png từ (0,446) tới (560,385), bien-the-b.png từ (0,445) tới (600,380).",
+    "Không có nhòe chuyển động, bánh và hạt cát sắc nét ở tốc độ cao.",
+    "Biến thể b có hạt cát tối lác đác trên nền trời, đọc như bụi bẩn trên hình.",
+    "Lớp alpha chỉ có biến thể a; ghi_chu chưa nói khi nào dùng bản không khoét."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-018 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng"
+  "ghi_chu": "a bốc bánh vừa, b đạp hết ga; hạt cát có bóng, bụi mịn là khối riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Lỗi chính lô 86 đã hết: tương quan góc quay mặt mâm cho +16 độ mỗi khung ở clip-a và +28 độ ở clip-b, bánh quay tới. Mâm nay đủ 5 bu lông.",
+    "Đo hạt cát trong .blend: đỉnh vòi a cao 0,26-0,50 m, b cao 1,08-1,31 m, cao theo tốc độ như yêu cầu.",
+    "Chớp cục bộ 2,0 lần mỗi giây ở a và b, lớp alpha 3,0; vùng 120 px là 0. Clip 60 khung liền, không nhảy.",
+    "Lớp alpha sạch ở 4 góc, ghép trên nền tối và nền sáng đều ổn; có thêm lop-alpha-khong-khoet. Bộ đệm 120 VDB mỗi biến thể."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "98"
 }

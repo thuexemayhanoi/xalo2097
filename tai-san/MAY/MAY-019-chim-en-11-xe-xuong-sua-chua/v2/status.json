@@ -1,8 +1,8 @@
 {
   "ma": "MAY-019",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 128300,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -73,6 +73,29 @@
   "ram_dinh_mib": 1023.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-019",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Mặt bàn thợ cao 1,51 m so với đất và chỉ 0,33 m so với sàn thùng: người đứng dưới đất hay trên thùng đều không làm được. Hạ bàn còn khoảng 0,95-1,05 m so với đất.",
+    "Ê tô và máy khoan dính vào bàn khi bàn gập đứng, chìa ngang ra ngoài (turn.mp4 khung 40-48). Cho tháo hoặc trượt vào thùng trước khi gập.",
+    "Kính lái và kính hông đục, cùng màu vàng với vỏ. Lỗi khuôn cabin chung.",
+    "Gân tôn cắt ngang dòng chữ nhỏ, 'GÌ' mất nét ở goc-02.png vùng x 190-270, y 178-205.",
+    "Giá đồ nghề treo tường bị mái và ống đèn che gần hết; dây hơi có đầu buông lơ lửng ở can-canh.png (740,285)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở MAY-019.blend: 128.300 tam giác, 3,324×8,048×3,049 m, đáy z 0,001, đủ 49 object V1, không thiếu ảnh, không hỏng node.",
+    "Khớp khung 1-24: 2 bánh lái ±22 độ có giới hạn, 4 bánh lăn 3 vòng, bàn thợ gập 86 độ, 2 chân bàn gập 88 độ có giới hạn.",
+    "turn.mp4 480×270, 72 khung, giải mã đủ. Chữ 'XƯỞNG LƯU ĐỘNG', 'HỎNG GÌ CŨNG SỬA', 'CHIM ÉN 11' đúng dấu trong lưới.",
+    "Thu 160 px và đổi đen trắng vẫn ra xe xưởng mở hông."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "98",
+  "cap_nhat": "2026-12-24"
 }
