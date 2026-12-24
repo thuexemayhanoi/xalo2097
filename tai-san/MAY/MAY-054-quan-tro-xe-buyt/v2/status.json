@@ -1,0 +1,77 @@
+{
+  "ma": "MAY-054",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 140546,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    23.347,
+    57.705,
+    3.007
+  ],
+  "kich_thuoc_v2_m": [
+    25.064,
+    57.9,
+    8.21
+  ],
+  "object_v1_giu_ten": 554,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 12,
+  "khop": [
+    "MAY-054_khop_canh_cua_1",
+    "MAY-054_khop_canh_cua_2",
+    "MAY-054_khop_den_bao",
+    "MAY-054_khop_day_phoi_1",
+    "MAY-054_khop_day_phoi_2",
+    "MAY-054_khop_chong_chong"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-054.blend"
+  ],
+  "vat_lieu": [
+    "MAY-054_VL-001",
+    "MAY-054_VL-009",
+    "MAY-054_VL-017",
+    "MAY-054_VL-034.001",
+    "MAY-054_gam_xe",
+    "MAY-054_nen_so",
+    "MAY-054_noc_xe",
+    "MAY-054_rem_0",
+    "MAY-054_rem_1",
+    "MAY-054_rem_2",
+    "MAY-054_rem_3",
+    "MAY-054_sat_gi",
+    "MAY-054_so_son_tay",
+    "MAY-054_son_dam",
+    "MAY-054_son_do",
+    "MAY-054_son_kem",
+    "MAY-054_son_vo",
+    "MAY-054_thung_nuoc",
+    "MAY-054_vai_bat"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 54,
+  "giay_render": {
+    "preview.png": 37.31,
+    "goc-02.png": 19.3,
+    "goc-03.png": 21.35,
+    "goc-04.png": 22.69,
+    "can-canh.png": 47.67,
+    "turn.mp4": 138.2
+  },
+  "ram_dinh_mib": 1056.6,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-054",
+  "ghi_chu": "Quán trọ 18 xe buýt nối toa, đặt trong hầm. Khớp: cửa gấp lối vào, đèn bão, dây phơi, chong chóng gió. Lưới các xe dùng chung ba mẫu.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

@@ -214,7 +214,7 @@ TH = r'''
 206|D|346108@.45 194 37915@.4|~1
 207|L|164486@.55 372595@.5|~1
 208|L|51105 237974@.55|~.6
-209|D|237974@.7 407010@.7|+132929@.7*.4>3|~.5
+209|D|237974@.7 407010@.7|+164764@.5*.4>3|~.5
 210|L|237974@.65 156615@.6|+434430@.5*.6>5|~.7
 211|D|222468@.6 418366@.6|+379905@.8*.7|~.5
 212|L||~1
@@ -273,7 +273,7 @@ def coi12(A, j):
     return y + .35 * nho(np.asarray(am_1.s012(A, j)), -20.)
 def no_lon(A, j):
     z = nho(np.asarray(am_3.s215(A, j), float), -20.); t0 = 4.2 + .4 * j
-    for i, r, g, t in (('258195', .6, 1.1, 0), ('401630', .5, .8, .05), ('237974', .6, .7, .4), ('132929', .6, .4, 1.2)): x = su_kien(doi(lay(i), r), 8.4 - t, 0, ra=2.); A.dat(z, t0 + t, nho(x, -20.), g)
+    for i, r, g, t in (('258195', .6, 1.1, 0), ('401630', .5, .8, .05), ('237974', .6, .7, .4), ('164764', .5, .4, 1.2)): x = su_kien(doi(lay(i), r), 8.4 - t, 0, ra=2.); A.dat(z, t0 + t, nho(x, -20.), g)
     return z * np.interp(A.t[:len(z)], [0, t0 + 7, t0 + 8.8, 20], [1, 1, 0, 0])
 def rap_may(A, j):
     z = nho(np.asarray(am_3.s216(A, j), float), -20.) * .7
@@ -284,7 +284,7 @@ import rieng
 RIENG.update({int(t[1:]): getattr(rieng, t) for t in dir(rieng) if re.fullmatch(r'r\d{3}', t)})
 C = {}
 for k, (T, lap, n, kg, uot, mt) in T_.items(): C[k] = dict(T=T, lap=lap, n=n, kg=kg, uot=uot, mt=mt, f=RIENG.get(k) or tron(k), th=k in B_TH and (k in RIENG or TL.get(k, (R[k][3],))[0] > 0))
-C[200]['dinh'] = -36; C[205]['max'] = 5.9   # khoảng không gần như im lặng: để nhỏ thật, không đẩy lên sát trần
+C[200]['dinh'] = -36; C[205]['max'] = 5.9; C[86]['uot'] = .4   # khoảng không gần như im lặng: để nhỏ thật, không đẩy lên sát trần
 def thu_muc(k):
     import openpyxl
     for r in openpyxl.load_workbook(os.path.join(DAY, '..', '..', '..', 'Kho-tai-san-55-phim.xlsx'), read_only=True)['Tài sản'].iter_rows(values_only=True):

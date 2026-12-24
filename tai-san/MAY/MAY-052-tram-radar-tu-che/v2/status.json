@@ -63,5 +63,8 @@
   },
   "ram_dinh_mib": 992.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-052",
-  "ghi_chu": "Trạm radar tự chế trên xe trượt. Khớp: phương vị xoay theo vô lăng, góc ngẩng chảo, chong chóng đo gió, tia quét màn hình. Pháo sáng chỉ là đạo cụ báo hiệu."
+  "ghi_chu": "Trạm radar tự chế trên xe trượt. Khớp: phương vị xoay theo vô lăng, góc ngẩng chảo, chong chóng đo gió, tia quét màn hình. Pháo sáng chỉ là đạo cụ báo hiệu.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

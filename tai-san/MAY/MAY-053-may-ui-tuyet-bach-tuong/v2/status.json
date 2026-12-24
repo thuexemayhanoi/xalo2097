@@ -78,5 +78,8 @@
   },
   "ram_dinh_mib": 1042.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-053",
-  "ghi_chu": "Máy ủi tuyết 200 tấn, dài 18 m. Khớp: vòi, hai tai, lưỡi ủi có xi lanh, hai ngà, bốn cụm xích, nắp ống xả, đuôi cáp. Nhà kính lưng có cây và đèn."
+  "ghi_chu": "Máy ủi tuyết 200 tấn, dài 18 m. Khớp: vòi, hai tai, lưỡi ủi có xi lanh, hai ngà, bốn cụm xích, nắp ống xả, đuôi cáp. Nhà kính lưng có cây và đèn.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

@@ -1,0 +1,80 @@
+{
+  "ma": "MAY-057",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 144884,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    5.122,
+    20.8,
+    4.425
+  ],
+  "kich_thuoc_v2_m": [
+    5.954,
+    21.017,
+    5.35
+  ],
+  "object_v1_giu_ten": 34,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 27,
+  "khop": [
+    "MAY-057_khop_mui_khoan",
+    "MAY-057_khop_dot_2",
+    "MAY-057_khop_ong_xep_1",
+    "MAY-057_khop_dot_3",
+    "MAY-057_khop_ong_xep_2",
+    "MAY-057_khop_dot_4",
+    "MAY-057_khop_ong_xep_3",
+    "MAY-057_khop_kep_1",
+    "MAY-057_khop_kep_2",
+    "MAY-057_khop_kep_3",
+    "MAY-057_khop_kep_4",
+    "MAY-057_khop_kep_5",
+    "MAY-057_khop_kep_6",
+    "MAY-057_khop_tay_2",
+    "MAY-057_khop_tay_1"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-057.blend"
+  ],
+  "vat_lieu": [
+    "MAY-057_VL-001",
+    "MAY-057_VL-001.001",
+    "MAY-057_VL-001.002",
+    "MAY-057_VL-010",
+    "MAY-057_VL-017",
+    "MAY-057_VL-019",
+    "MAY-057_VL-021",
+    "MAY-057_gam_xe",
+    "MAY-057_nen_so",
+    "MAY-057_sat_gi",
+    "MAY-057_son_dam_chui",
+    "MAY-057_son_than_chui",
+    "MAY-057_vang_canh_bao"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 57,
+  "giay_render": {
+    "preview.png": 49.9,
+    "goc-02.png": 32.08,
+    "goc-03.png": 36.39,
+    "goc-04.png": 26.1,
+    "can-canh.png": 45.26,
+    "turn.mp4": 219.2
+  },
+  "ram_dinh_mib": 1002.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-057",
+  "ghi_chu": "Máy khoan băng Chuột Chũi. Khớp: mũi khoan quay, ba khớp thân uốn, sáu má kẹp vách, hai bàn tay đào.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

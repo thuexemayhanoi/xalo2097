@@ -70,5 +70,8 @@
   },
   "ram_dinh_mib": 1061.9,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-038",
-  "ghi_chu": "Tàu kéo già nằm nghiêng trên bùn. Khớp: chân vịt, bánh lái, thanh quét, đèn pha mái, cửa mạn."
+  "ghi_chu": "Tàu kéo già nằm nghiêng trên bùn. Khớp: chân vịt, bánh lái, thanh quét, đèn pha mái, cửa mạn.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

@@ -2,7 +2,10 @@
 import numpy as np
 from thuc import *
 import am_1, am_2, am_3
-def th(k, A, j): m = next(m for m in (am_1, am_2, am_3) if hasattr(m, f's{k:03d}')); B = type(A)(A.T, A.vong, 7000 + k * 10 + j); z = np.asarray(getattr(m, f's{k:03d}')(B, j), float)[:A.n]; return nho(np.pad(z, (0, A.n - len(z))), -20.)
+def th(k, A, j):
+    m = next((m for m in (am_1, am_2, am_3) if hasattr(m, f's{k:03d}')), None)
+    if m is None: return np.zeros(A.n)   # món không có lớp tổng hợp riêng
+    B = type(A)(A.T, A.vong, 7000 + k * 10 + j); z = np.asarray(getattr(m, f's{k:03d}')(B, j), float)[:A.n]; return nho(np.pad(z, (0, A.n - len(z))), -20.)
 def chan(x, k=3.2): r = np.sqrt((x ** 2).mean()) * k; return np.tanh(x / r) * r
 def nen(A, i, r=1., lo=None, hi=None, a=0, b=None, deu=.6):
     x = lay(i)[int(a * FS):int(b * FS) if b else None]; x = doi(x, r); x = chan(x, 4.5); y = vong(A, x, min(.9, len(x) / FS * .28), 0, deu)
@@ -19,7 +22,7 @@ def r004(A, j):
         for k in range(4): A.dat(y, 5 * k + .6, sk('340635', .7 + .03 * k, 4.), .45)
     else: x = lay('331336')[:int(16.5 * FS)]; A.dat(y, 1.6, nho(mep(x, 1.2, 1.4), -20.), .7)
     return y
-def r013(A, j): return .9 * nen(A, ('280204', '425077')[j], (.75, .85)[j], 110, None, deu=.95) + .35 * nen(A, '133751', (1., .9)[j], 110, None, deu=.95) + .4 * th(13, A, j) + .22 * cat_nhieu(A, 500, 3000, 3)
+def r013(A, j): return .9 * nen(A, ('280204', '280204')[j], (.72, .9)[j], 85, None, a=(0, 4)[j], deu=.9) + .35 * nen(A, '133751', (1., .9)[j], 110, None, deu=.95) + .22 * th(13, A, j) + .13 * cat_nhieu(A, 500, 3000, 3)
 def r015(A, j):
     y = .3 * th(15, A, j)
     for q in range(3): A.dat(y, .18 + (.16, .13, .2)[j] * q, dai_loc(sk('386196', .95 + .06 * q, .2), 400), .4)
@@ -31,8 +34,9 @@ def r020(A, j):
 def r022(A, j):
     P = [(0, 3000), (.35, 8600), (.7, 4200), (1.15, 9000), (1.6, 3900), (2.1, 9300), (2.7, 4600), (3.4, 2900)]; r = np.interp(A.t, [p[0] * (1 + .10 * j) for p in P], [p[1] * (1 + .04 * j) for p in P]); w = np.hanning(int(.12 * FS)); w /= w.sum(); d = np.convolve(np.gradient(np.convolve(r, w, 'same')), w, 'same'); tai = .25 + .7 / (1 + np.exp(-d * FS / 1500))
     y = nho(np.asarray(A.dong_co(r, 8, tai, ong=(1.0, .5), go=.12, giat=.05, deu=.10, tho=1.2), float), -20.) * .3
+    if j == 2: y = y * .25
     if j < 2: A.dat(y, .02, sk(('127981', '113180')[j], (1.15, 1.2)[j], 3.4), 1.)
-    else: A.dat(y, .05, sk('339137', 1.05, 1.9), 1.); A.dat(y, 1.75, sk('339137', 1.16, 1.8), .9)
+    else: A.dat(y, .05, sk('339137', 1., 1.95), 1.2); A.dat(y, 1.72, sk('339137', 1.12, 1.8), 1.1)
     return bu(y, (1800, 4, 1.1), (60, -5, .8)) * A.bao((0, 0), (.06, 1), (3.35, 1), (3.6, 0))
 def r024(A, j):
     y = th(24, A, j) * .7; A.dat(y, .045, sk('434424', (1.5, 1.35, 1.7)[j], .6, 0, 220, ra=.4), 1.5); e = np.asarray(A.bup(.12, .012, 350, 9000, len_=.0002), float); A.dat(y, .05, e / np.abs(e).max(), .9)
@@ -80,8 +84,8 @@ def r069(A, j):
 def r081(A, j):
     x = nen(A, ('165345', '407012')[j], (1.1, .9)[j], 170, 2600, deu=1.); x = nho(bu(x, (550, 7, 1.3), (120, -8, .8))); return x * song(A, 2 + j, 5, j) + .45 * th(81, A, j) + .22 * cat_nhieu(A, 1500, 6000, 2) * song(A, 3, 6, 1 + j)
 def r086(A, j):
-    y = np.zeros(A.n); K = (((.15, '422633', .62, 1.), (1.5, '405634', .6, .4), (2.3, '422633', .8, .3)), ((.1, '405634', .5, 1.), (.8, '263931', .7, .45), (2.2, '405634', .65, .5)), ((.12, '263931', .75, .9), (1.1, '422633', .55, .8), (2.6, '405634', .7, .35)))[j]
-    for t, i, r, a in K: A.dat(y, t, sk(i, r, 1., 0, 120, 6000, ra=.5), a); A.dat(y, t, A.thanh(A.g.uniform(700, 1300), .07, .5, .6), .10 * a)
+    y = np.zeros(A.n); K = (((.15, '422633', .75, 1.), (1.5, '405634', .75, .4), (2.3, '422633', .95, .3)), ((.1, '405634', .7, 1.), (.8, '263931', .9, .45), (2.2, '405634', .85, .5)), ((.12, '263931', .95, .9), (1.1, '422633', .7, .8), (2.6, '405634', .9, .35)))[j]
+    for t, i, r, a in K: A.dat(y, t, sk(i, r, 1., 0, 150, 9000, ra=.5), a)
     return y * A.bao((0, 1), (3.2, 1), (4., .0))
 def r095(A, j): return 1. * nen(A, ('319184', '341556')[j], (.75, .95)[j], 60, (1500, 1200)[j], deu=.9) + (.6, .85)[j] * nen(A, '344573', (.75, .95)[j], 150, 6000, deu=.8) + .06 * nho(A.loc(A.on(1.2), 60, 190, 2) * song(A, 2, 3)) + .025 * nho(np.sin(TAU * np.round(A.T * (98, 87)[j]) / A.T * A.t))
 def r099(A, j): return nen(A, '223127', 1., deu=.3) if j == 0 else nen(A, '427085', 1., 150, deu=.55) + .4 * nen(A, '348830', 1., 120, deu=.8)
@@ -113,11 +117,11 @@ def r149(A, j):
     hum = sum(np.sin(TAU * 50 * q * A.t + q) / q for q in (1, 2, 3, 4, 6, 8)); return y + .5 * nho(hum) * m
 def r161(A, j):
     y = np.zeros(A.n); A.dat(y, .05, sk(('340711', '340647', '341200')[j], (.8, .85, .8)[j], 3.), .7); return y + 1.4 * th(161, A, j)
-def r135(A, j): y = np.zeros(A.n); A.dat(y, .04, sk(('177556', '162265', '434430')[j], (.95, 1., .7)[j], 3.8), 1.); return y + (.6, .5, .6)[j] * th(135, A, j)
+def r135(A, j): y = np.zeros(A.n); A.dat(y, .04, sk(('258195', '162265', '434430')[j], (.9, 1., .7)[j], 3.8), 1.); return y + (.6, .5, .6)[j] * th(135, A, j)
 def r047(A, j):
-    y = 1.2 * th(47, A, j); x = doi(lay('237974'), .75); y[:len(x[:A.n])] += nho(mep(x[:A.n], .8, 2.5), -20.); A.dat(y, 4.5 + .6 * j, sk('132929', .6, 6.), .7); A.dat(y, 12. - .5 * j, sk('132929', .72, 6.), .5); return y
+    y = 1.2 * th(47, A, j); x = doi(lay('237974'), (.75, .66)[j]); y[:len(x[:A.n])] += nho(mep(x[:A.n], .8, 2.5), -20.); [A.dat(y, t + .7 * j, sk('164764', r, 5., q), a) for q, (t, r, a) in enumerate(((3.5, .5, .5), (9.5, .42, .7), (14.8, .55, .45)))]; A.dat(y, 14.5, sk('401630', .5, 4.), .8); return y
 def r132(A, j):
-    y = (.6, .6, .8)[j] * th(132, A, j); L = ((.25, '132929', 1., 7., 1.),), ((.25, '245581', .75, 5., 1.), (2.2, '132929', .8, 5., .6)), ((.25, '136629', .6, 4., .9), (1.6, '132929', .66, 6., .8)); [A.dat(y, t, sk(i, r, d), a) for t, i, r, d, a in L[j]]; return y
+    y = (.7, .9, .8)[j] * th(132, A, j); L = ((.25, '245581', .75, 5., 1.), (1.8, '164764', .6, 5., .5)), ((.2, '401630', .8, 3., .8), (.9, '164747', .6, 4., .5), (1.6, '164764', .52, 6., .9)), ((.25, '136629', .6, 4., .9), (1.6, '164764', .7, 5., .6)); [A.dat(y, t, sk(i, r, dd), a) for t, i, r, dd, a in L[j]]; return y
 def r107(A, j):
     i, r = (('349138', .85), ('234303', 1.), ('341200', .8))[j]; y = np.zeros(A.n); A.dat(y, .05, sk(i, r, 2.6), 1.); A.dat(y, 2.6, sk('315935', (.8, .8, .72)[j], 1.2), .9); return y + .35 * th(107, A, j)
 def r177(A, j):
@@ -132,3 +136,11 @@ def r200(A, j):
 def r205(A, j):
     y = (1., .55)[j] * th(205, A, j); b = A.bao((0, 0), (1.2, .5), (2.4, 1), (4., .7), (5.7, 0)); y += .5 * nen(type(A)(A.T, False, 60 + j), '97605', (.8, .65)[j], 300)[:A.n] * b
     A.dat(y, .2, sk('237974', (.55, .7)[j], 5.), (.6, .3)[j]); A.dat(y, 1.9 + .3 * j, sk(('341178', '410343')[j], (.5, .42)[j], 3.), (.5, .9)[j]); return y * A.bao((0, 1), (5.3, 1), (5.9, 0), (6, 0))
+def r034(A, j):
+    y = .55 * th(34, A, j); i, r = (('401630', .8), ('372086', .8), ('401630', .62))[j]; A.dat(y, .08, sk(i, r, 3.4, (0, 0, 1)[j]), 1.); A.dat(y, .12, A.thinh(70, 26, 1.1, .22), .8); A.dat(y, .3, sk('164764', (.6, .7, .52)[j], 3., j), .4); return y
+def r108(A, j):
+    y = np.zeros(A.n); i, r = (('315935', .5), ('48980', .42), ('340632', .55))[j]; A.dat(y, .05, sk(i, r, 3.4), 1.); A.dat(y, .06, A.thinh(85, 38, .9, .2), .3); return y + (.0, .0, .5)[j] * th(108, A, j)
+def r138(A, j):
+    i, r = (('164764', 1.), ('245681', 1.), ('164764', .75))[j]; y = np.zeros(A.n); A.dat(y, .04, sk(i, r, 3.6, (0, 0, 1)[j]), 1.); return y + .45 * th(138, A, j)
+def r202(A, j):
+    y = np.zeros(A.n); A.dat(y, .02, sk('389706', (1., .8, 1.25)[j], .9), (.8, .9, .7)[j]); return y + 1. * th(202, A, j)

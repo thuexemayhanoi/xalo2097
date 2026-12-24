@@ -69,5 +69,8 @@
   },
   "ram_dinh_mib": 1022.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-039",
-  "ghi_chu": "Máy trộn bê tông già: bồn quay rất chậm, 120 độ trong cả đoạn thử. Khớp: bồn, máng đổ, sáu bánh, lái."
+  "ghi_chu": "Máy trộn bê tông già: bồn quay rất chậm, 120 độ trong cả đoạn thử. Khớp: bồn, máng đổ, sáu bánh, lái.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

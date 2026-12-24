@@ -1,0 +1,76 @@
+{
+  "ma": "MAY-065",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 84408,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.07,
+    19.5,
+    3.99
+  ],
+  "kich_thuoc_v2_m": [
+    3.184,
+    19.567,
+    4.45
+  ],
+  "object_v1_giu_ten": 40,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 7,
+  "khop": [
+    "MAY-065_khop_gia_chuyen_1",
+    "MAY-065_khop_truc_1_1",
+    "MAY-065_khop_truc_1_2",
+    "MAY-065_khop_ma_phanh_treo",
+    "MAY-065_khop_gia_chuyen_2",
+    "MAY-065_khop_truc_2_1",
+    "MAY-065_khop_truc_2_2",
+    "MAY-065_khop_quat_1",
+    "MAY-065_khop_quat_2",
+    "MAY-065_khop_quat_3",
+    "MAY-065_khop_ong_hoi",
+    "MAY-065_khop_tam_bung"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-065.blend"
+  ],
+  "vat_lieu": [
+    "MAY-065_VL-001",
+    "MAY-065_VL-010",
+    "MAY-065_VL-017",
+    "MAY-065_VL-021",
+    "MAY-065_do_ma_phanh",
+    "MAY-065_gam_xe",
+    "MAY-065_ong_xa_chay",
+    "MAY-065_sat_gi",
+    "MAY-065_son_dam",
+    "MAY-065_son_xanh_sam",
+    "MAY-065_trang_bung",
+    "MAY-065_vang_tia_set"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 65,
+  "giay_render": {
+    "preview.png": 37.15,
+    "goc-02.png": 39.2,
+    "goc-03.png": 25.44,
+    "goc-04.png": 29.77,
+    "can-canh.png": 74.97,
+    "turn.mp4": 215.4
+  },
+  "ram_dinh_mib": 1001.8,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-065",
+  "ghi_chu": "Đầu máy cao tốc Sấm, phanh trước bên trái vỡ: đĩa mẻ và nứt, má phanh treo dây, ống hơi đứt, tấm che bung. Khớp: hai giá chuyển hướng, bốn trục bánh, ba quạt nóc.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}
