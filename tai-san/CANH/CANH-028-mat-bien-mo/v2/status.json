@@ -1,0 +1,67 @@
+{
+  "ma": "CANH-028",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 1157556,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1385482,
+  "kich_thuoc_v2_m": [
+    18000.0,
+    18000.0,
+    429.6
+  ],
+  "object_v1_giu_ten": 11,
+  "object_v1_chua_thay_luoi": [
+    "CANH-028_san_xam_trung_bay"
+  ],
+  "object_them": 131,
+  "dao_cu_kho": {
+    "MAY-063": 1,
+    "DAOCU-097": 2,
+    "DAOCU-096": 3,
+    "DAOCU-104": 2,
+    "DAOCU-098": 1,
+    "DAOCU-099": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.15,
+    0.2,
+    1.05
+  ],
+  "duong_may": "CANH-028_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-028.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 28,
+  "giay_render": {
+    "preview.png": 20.3,
+    "goc-02.png": 17.3,
+    "goc-03.png": 17.4,
+    "goc-04.png": 17.4,
+    "goc-05.png": 18.7,
+    "sang-1-ngay.png": 8.4,
+    "sang-2-hoang-hon.png": 10.9,
+    "sang-3-dem.png": 10.7
+  },
+  "ram_dinh_mib": 1517.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-028",
+  "ghi_chu": "Nền V1 dựng bù theo Excel: biển êm phía nam, biển động phía bắc, sương, chân trời. Rồng Rỉ (MAY-063) ẩn được khi quay phim 37; vệt nước sủi đánh dấu chỗ quái vật trồi lên",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "ma": "CANH-011",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 885862,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1272734,
+  "kich_thuoc_v2_m": [
+    6800.0,
+    6800.0,
+    721.32
+  ],
+  "object_v1_giu_ten": 121,
+  "object_v1_chua_thay_luoi": [
+    "CANH-011_san_xam_trung_bay"
+  ],
+  "object_them": 37,
+  "dao_cu_kho": {
+    "DAOCU-111": 1,
+    "DAOCU-109": 1,
+    "DAOCU-108": 1,
+    "DAOCU-052": 2,
+    "DAOCU-099": 1,
+    "DAOCU-058": 1,
+    "DAOCU-017": 1,
+    "DAOCU-049": 1,
+    "DAOCU-121": 1,
+    "DAOCU-122": 1,
+    "MAY-004": 1,
+    "DAOCU-113": 1,
+    "DAOCU-062": 1,
+    "DAOCU-051": 1,
+    "DAOCU-115": 2
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.45,
+    0.15,
+    0.95
+  ],
+  "duong_may": "CANH-011_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-011.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 11,
+  "giay_render": {
+    "preview.png": 25.1,
+    "goc-02.png": 19.1,
+    "goc-03.png": 21.6,
+    "goc-04.png": 24.3,
+    "goc-05.png": 22.8,
+    "sang-1-ngay.png": 8.8,
+    "sang-2-hoang-hon.png": 11.2,
+    "sang-3-dem.png": 11.2
+  },
+  "ram_dinh_mib": 1726.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-011",
+  "ghi_chu": "Nền V1 dựng bù theo Excel: đường cua, vực, trạm gác trên đỉnh. Lò sưởi và dấu chân thuộc phim 13; phim 15 thì ẩn dau_chan_ba_ngon và MAY-004",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

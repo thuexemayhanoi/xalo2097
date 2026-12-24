@@ -1,0 +1,81 @@
+{
+  "ma": "CANH-008",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 910518,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 3088878,
+  "kich_thuoc_v2_m": [
+    2000.0,
+    2000.0,
+    179.59
+  ],
+  "object_v1_giu_ten": 185,
+  "object_v1_chua_thay_luoi": [
+    "CANH-008_san_xam_trung_bay"
+  ],
+  "object_them": 528,
+  "dao_cu_kho": {
+    "MAY-021": 26,
+    "MAY-023": 1,
+    "MAY-003": 1,
+    "DAOCU-119": 1,
+    "DAOCU-059": 1,
+    "DAOCU-121": 1,
+    "DAOCU-099": 2,
+    "DAOCU-117": 1,
+    "DAOCU-092": 2,
+    "DAOCU-086": 1,
+    "DAOCU-087": 1,
+    "DAOCU-085": 1,
+    "DAOCU-094": 2,
+    "DAOCU-093": 2,
+    "DAOCU-089": 1,
+    "DAOCU-076": 1,
+    "DAOCU-079": 4,
+    "DAOCU-088": 6,
+    "DAOCU-075": 2,
+    "DAOCU-095": 2
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.05,
+    0.3,
+    1.0
+  ],
+  "duong_may": "CANH-008_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-008.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 8,
+  "giay_render": {
+    "preview.png": 25.0,
+    "goc-02.png": 29.1,
+    "goc-03.png": 21.4,
+    "goc-04.png": 51.5,
+    "goc-05.png": 42.7,
+    "sang-1-ngay.png": 10.2,
+    "sang-2-hoang-hon.png": 14.4,
+    "sang-3-dem.png": 14.7
+  },
+  "ram_dinh_mib": 1930.0,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-008",
+  "ghi_chu": "Nền V1 dựng bù theo Excel: cầu 300 m, mười nhịp, mỗi nhịp bốn mảnh rời để mô phỏng sập tiếp. Trên cầu có 128 người. MAY-003, 021, 022, 023 lấy từ kho",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
