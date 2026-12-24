@@ -1,0 +1,69 @@
+{
+  "ma": "MAY-082",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 83412,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.134,
+    0.878,
+    2.999
+  ],
+  "kich_thuoc_v2_m": [
+    2.192,
+    0.776,
+    3.014
+  ],
+  "object_v1_giu_ten": 54,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 12,
+  "khop": [
+    "MAY-082_khop_hong_L",
+    "MAY-082_khop_goi_L",
+    "MAY-082_khop_co_chan_L",
+    "MAY-082_khop_hong_R",
+    "MAY-082_khop_goi_R",
+    "MAY-082_khop_co_chan_R",
+    "MAY-082_khop_than",
+    "MAY-082_khop_vai_R",
+    "MAY-082_khop_khuyu_R",
+    "MAY-082_khop_vai_L",
+    "MAY-082_khop_khuyu_L",
+    "MAY-082_khop_dau"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-082.blend"
+  ],
+  "vat_lieu": [
+    "MAY-082_VL-007",
+    "MAY-082_VL-017",
+    "MAY-082_VL-019",
+    "MAY-082_son_chinh",
+    "MAY-082_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 82,
+  "giay_render": {
+    "preview.png": 20.71,
+    "goc-02.png": 16.74,
+    "goc-03.png": 18.84,
+    "goc-04.png": 19.57,
+    "can-canh.png": 49.2,
+    "turn.mp4": 161.8
+  },
+  "ram_dinh_mib": 908.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-082",
+  "ghi_chu": "Clip thử: bước đều, đầu quay. Có bản lưới nhẹ ẩn (ban_nhe_nhan_ban) để nhân hàng trăm con giống hệt nhau. Dấu hiệu sáu thoi tự thiết kế.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}
