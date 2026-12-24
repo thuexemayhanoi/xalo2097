@@ -46,7 +46,7 @@ def run(code, fast=False):
         if ortho: q.data.type = 'ORTHO'; q.data.ortho_scale = ortho
         return q
     c1 = mk('camera_lap', (0, xa, 30), (0, xa, 0), ortho=W * .985); c1.rotation_euler = (0, 0, 0)
-    sun = bpy.data.lights.new(code + '_v2_nang', 'SUN'); sun.energy = 2.6; sun.angle = .03; so = bpy.data.objects.new(code + '_v2_nang', sun); B.col.objects.link(so); so.rotation_euler = (math.radians(58), 0, math.radians(35))
+    sun = bpy.data.lights.new(code + '_v2_nang', 'SUN'); sun.energy = 2.6; sun.angle = .03; so = bpy.data.objects.new(code + '_v2_nang', sun); B.col.objects.link(so); so.rotation_euler = (math.radians(58), 0, math.radians(215 if code == 'VL-048' else 35))
     c2 = mk('camera_can', (-.47 * S, -1.62 * S, .92 * S), (-.47 * S, -.40 * S, .18 * S), c.get('can', 85))
     if c.get('chinh'):
         sh_after = c['chinh']; [setattr(sc.view_settings, a, b) for a, b in sh_after.items()]

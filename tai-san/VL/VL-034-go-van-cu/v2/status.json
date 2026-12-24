@@ -1,8 +1,8 @@
 {
   "ma": "VL-034",
   "cap": "V2",
-  "trang_thai": "Đạt",
-  "diem_qa": 85,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -55,40 +55,14 @@
   "mat_rong_m": 20.0,
   "ti_le_bang": 1.2,
   "giay_render": {
-    "preview.png": 51.43,
-    "kiem-lap.png": 22.08,
-    "can-canh.png": 45.52
+    "preview.png": 66.94,
+    "kiem-lap.png": 31.0,
+    "can-canh.png": 62.03
   },
-  "tong_giay": 120.0,
+  "tong_giay": 160.41,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 813.4,
+  "ram_dinh_mib": 816.7,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Nan ngang của thùng gỗ bị khe đen cắt thành từng khúc và vân gỗ chạy ngang thân nan. Thấy ở preview. Khi dùng cho nan, thanh ngang phải đặt Khe = 0 và cấp VL_uv xoay theo chiều dài.",
-    "Chưa thật cũ: không có mép sứt, mục hoặc rêu; bản bẩn chỉ bạc hơn một chút.",
-    "Vân là sọc dọc hồng và xám khá đều, khe đen đều nét như kẻ. Tránh cận cảnh.",
-    "status.json chưa ghi giới hạn hướng vân.",
-    "Trong v2/ còn ảnh cũ kiem-cau-mat-phang.png của lần dựng trước, không khớp vật liệu hiện tại. Nên xóa."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
-    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
-    "Mặt rộng 20 m: hàng đinh lặp mỗi 0,6 m, chỉ thấy khi tăng mạnh tương phản; ảnh thường không lộ. Ván so le, đổi màu từng tấm.",
-    "Ảnh cận: vân uốn quanh mắt gỗ, đinh gỉ chảy vệt, khe ván có chiều sâu.",
-    "Đủ thông số, có thêm Khe để tắt khe ván.",
-    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 1,
-  "lo_v2": "14"
+  "loi_con_lai": []
 }

@@ -1,0 +1,68 @@
+{
+  "ma": "MAY-020",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 127582,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.671,
+    8.0,
+    2.76
+  ],
+  "kich_thuoc_v2_m": [
+    3.048,
+    8.048,
+    2.811
+  ],
+  "object_v1_giu_ten": 58,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 26,
+  "khop": [
+    "MAY-020_khop_lai_T",
+    "MAY-020_khop_banh_1",
+    "MAY-020_khop_lai_P",
+    "MAY-020_khop_banh_2",
+    "MAY-020_khop_banh_3",
+    "MAY-020_khop_banh_4",
+    "MAY-020_khop_tang_cuon"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-020.blend"
+  ],
+  "vat_lieu": [
+    "MAY-020_VL-001",
+    "MAY-020_VL-002",
+    "MAY-020_VL-005",
+    "MAY-020_VL-010",
+    "MAY-020_VL-017",
+    "MAY-020_VL-019",
+    "MAY-020_VL-021",
+    "MAY-020_cap_cam",
+    "MAY-020_chu_son",
+    "MAY-020_gam_xe",
+    "MAY-020_son_dam",
+    "MAY-020_son_vo",
+    "MAY-020_vo_pin"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 20,
+  "giay_render": {
+    "preview.png": 67.53,
+    "goc-02.png": 48.77,
+    "goc-03.png": 34.39,
+    "goc-04.png": 31.0,
+    "can-canh.png": 71.5,
+    "turn.mp4": 120.3
+  },
+  "ram_dinh_mib": 991.9,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-020"
+}

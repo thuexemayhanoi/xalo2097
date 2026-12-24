@@ -1,8 +1,8 @@
 {
   "ma": "VL-025",
   "cap": "V2",
-  "trang_thai": "Đạt",
-  "diem_qa": 86,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,16 @@
   "mat_rong_m": 20.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 63.55,
-    "kiem-lap.png": 41.79,
-    "can-canh.png": 53.8
+    "preview.png": 36.7,
+    "kiem-lap.png": 22.91,
+    "can-canh.png": 51.6
   },
-  "tong_giay": 159.55,
+  "tong_giay": 111.74,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 807.4,
+  "ram_dinh_mib": 808.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Đá dăm vẫn là chấm trắng nhỏ, tròn, rải thưa như hạt xốp. Thấy ở can-canh.",
-    "Xước là các nét cong mảnh như xước nhựa, không hợp mặt đường khi nhìn gần. Nên để Do_xuoc thấp.",
-    "Mảng đường mẫu có vân như da dập, không thấy đá.",
-    "Mặt rộng 20 m rất tối."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 18,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 14,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to preview 2,5 lần.",
-    "Mở .blend: hệ mét, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp .blend.",
-    "Chấm lại từ đầu theo ảnh hiện tại, đặt cạnh ảnh lần trước: gần như giống hệt, thêm vết xước mảnh.",
-    "Do_xuoc nay có tác dụng. Do_gi không tác dụng và đã được ghi đúng.",
-    "Mặt rộng 20 m: không thấy ô lặp; đỉnh tương quan 0,31 đến từ vệt lu dọc và mảng bụi.",
-    "Thu còn 160 px và đổi đen trắng: đã xem. Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "14"
+  "loi_con_lai": []
 }

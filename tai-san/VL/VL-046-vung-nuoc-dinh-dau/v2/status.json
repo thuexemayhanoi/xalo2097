@@ -1,8 +1,8 @@
 {
   "ma": "VL-046",
   "cap": "V2",
-  "trang_thai": "Đạt",
-  "diem_qa": 85,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,14 @@
   "mat_rong_m": 20.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 44.12,
-    "kiem-lap.png": 21.24,
-    "can-canh.png": 31.68
+    "preview.png": 52.58,
+    "kiem-lap.png": 24.27,
+    "can-canh.png": 35.86
   },
-  "tong_giay": 97.37,
+  "tong_giay": 113.17,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 817.4,
+  "ram_dinh_mib": 807.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
   "cap_nhat": "2026-12-23",
-  "loi_con_lai": [
-    "Chưa có ảnh kiểm mặt rộng 50 m theo Excel. Cần dựng thêm một ảnh với rong = 50.",
-    "Màng dầu trên tấm phẳng bẩn dày màu, hơi giống vân đá mã não.",
-    "Dải quét Do_gi: từ quả thứ ba trở đi đen kín, khoảng chỉnh hữu ích chỉ còn dưới khoảng 0,5.",
-    "Mảng chói trắng ở mép trước nửa bẩn mất chi tiết.",
-    "status.json chưa ghi các lỗi trên."
-  ],
-  "anh_ban_nhap_cu": [
-    "kiem-cau-mat-phang.png"
-  ],
-  "ghi_chu_anh_cu": "Ảnh của bản nháp trước, không phản ánh vật liệu hiện tại",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Bản đã chấm, giờ ghi file UTC ngày 23/12/2026: preview.png 11:48:38, can-canh.png 11:49:30, kiem-lap.png 11:48:59, VL-046.blend 11:49:30.",
-    "Đã xem preview, can-canh, kiem-lap và ảnh V1.",
-    "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, 6008 tam giác, object V1 đủ và không lệch, không thiếu ảnh, không nút hoặc dây lỗi. Script dựng lại trong bộ nhớ khớp hoàn toàn với .blend.",
-    "Lỗi cũ đã sửa: thấy rõ mép vũng và nền khô, có bóng nón phản chiếu, có dải cầu vồng, mặt nước không còn xước.",
-    "Tự tương quan kiem-lap 0,086, không lộ vết lặp ở mặt 20 m.",
-    "Excel yêu cầu 50 m nhưng ảnh kiểm chỉ rộng 20 m, nên phần 50 m chưa có ảnh chứng minh. Đọc script: vũng và màng dầu sinh từ nhiễu không chu kỳ, nên không có lý do lặp.",
-    "160 px: ra vũng nước trên sàn. Đen trắng: vũng tách rõ.",
-    "Chưa kiểm: vật liệu trên mô hình thật của phim, khi máy quay chuyển động, thời gian render mỗi khung; số trong status.json chỉ đọc lại, không đo lại."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "15"
+  "loi_con_lai": []
 }

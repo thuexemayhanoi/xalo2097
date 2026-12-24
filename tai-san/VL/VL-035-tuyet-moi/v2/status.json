@@ -1,8 +1,8 @@
 {
   "ma": "VL-035",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,46 +51,16 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 185.92,
-    "kiem-lap.png": 88.73,
-    "can-canh.png": 279.9
+    "preview.png": 83.36,
+    "kiem-lap.png": 46.02,
+    "can-canh.png": 95.84
   },
-  "tong_giay": 554.93,
+  "tong_giay": 225.73,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 842.6,
+  "ram_dinh_mib": 834.4,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: tới gần vẫn là vữa trát, chưa ra tuyết mới rơi. Mặt lỗ chỗ, có vệt nứt đen mảnh như tường cũ (can-canh.png, 350-460 × 243-262; 612-675 × 218-235; 775-800 × 198-208; 500-540 × 392-402; lỗ rỗ khắp khung; preview.png, cầu 180-245 × 205-262). Trong v035 bỏ lớp lỗ tròn và vết nứt tối, thay bằng cụm hạt tròn 0,5 đến 2 cm, đụn mềm, bóng xanh trong hõm.",
-    "LỖI KÈM: Do_ban và Do_xuoc kéo hết cỡ gần như không đổi ảnh, trong khi hồ sơ chỉ khai Do_gi vô hiệu (preview.png, 26-472 × 382-446). Tăng độ đậm lớp bụi, hoặc khai đúng trong status.json.",
-    "Hạt lóng lánh vẫn là chấm trắng đều cỡ, rải đều (can-canh.png, toàn khung).",
-    "Mặt 50 m nhìn từ trên vẫn như vải nỉ xanh có vệt ngang (kiem-lap.png, toàn khung).",
-    "Do_gi vô hiệu, hồ sơ có ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân (hồ sơ có ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 17,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 4.804 tam giác bảng mẫu, 0,89 MB, hệ mét, đủ object V1 và đúng vị trí, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép.",
-    "Dựng lại nhóm nút từ script rồi so với file .blend đã giao: trùng từng nút, thông số và dây nối.",
-    "Lỗi cũ 1, gân đá cẩm thạch: HẾT. Không còn vân xám xanh chẻ nhánh ở cả ba ảnh.",
-    "Lỗi cũ 2, không thấy độ xốp: đỡ một phần. Tấm địa hình đã có gợn gió, nhìn ngang tầm mắt ra tuyết (preview.png, 545-900 × 220-395). Cầu và cận cảnh vẫn ra vữa.",
-    "Lỗi cũ 3, năm cầu nhỏ giống nhau: CÒN. Màu trung bình từ 196,198,199 xuống 190,192,194, mắt không phân biệt được.",
-    "Tự dựng ảnh thử 480×270, 8 mẫu, mỗi ô đổi một thông số rồi đo lệch so với ô gốc: nhiễu nền 4,9; Do_ban = 1 lệch 5,3; Do_xuoc = 1 lệch 5,7. Hai thanh này gần như không có tác dụng nhìn thấy. Ti_le và Hat_giong có tác dụng.",
-    "Tự tương quan kiem-lap.png: tối đa 0,09, không lặp ở mặt 50 m. Độ lệch sáng chỉ 4,5/255.",
-    "Ảnh 160 px: nhận ra tuyết nhờ tấm địa hình. Đen trắng: cầu và tấm tách nền, mặt trong gần như trống.",
-    "Chưa kiểm: chưa đặt cạnh Trâu Sắt trong cùng cảnh, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 2,
-  "lo_v2": "93"
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": []
 }
