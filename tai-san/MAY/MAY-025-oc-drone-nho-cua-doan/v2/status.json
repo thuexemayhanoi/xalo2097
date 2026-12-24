@@ -1,0 +1,67 @@
+{
+  "ma": "MAY-025",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 37428,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    2.182,
+    1.28,
+    0.876
+  ],
+  "kich_thuoc_v2_m": [
+    1.714,
+    1.252,
+    1.08
+  ],
+  "object_v1_giu_ten": 12,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 15,
+  "khop": [
+    "MAY-025_khop_mi_tren",
+    "MAY-025_khop_mi_duoi",
+    "MAY-025_khop_vai_T",
+    "MAY-025_khop_khuyu_T",
+    "MAY-025_khop_ngon_T1",
+    "MAY-025_khop_ngon_T2",
+    "MAY-025_khop_vai_P",
+    "MAY-025_khop_khuyu_P",
+    "MAY-025_khop_ngon_P1",
+    "MAY-025_khop_ngon_P2"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-025.blend"
+  ],
+  "vat_lieu": [
+    "MAY-025_VL-007",
+    "MAY-025_VL-019",
+    "MAY-025_chao_den_cam",
+    "MAY-025_mi_kem",
+    "MAY-025_vien_dong"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 25,
+  "giay_render": {
+    "preview.png": 33.75,
+    "goc-02.png": 23.0,
+    "goc-03.png": 20.6,
+    "goc-04.png": 22.38,
+    "can-canh.png": 32.96,
+    "turn.mp4": 240.1
+  },
+  "ram_dinh_mib": 890.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-025",
+  "ghi_chu": "Clip thử: chớp mắt hai lần, vẫy tay phải, nheo mắt, kẹp đóng mở. Gốc và cỡ giữ như V1.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

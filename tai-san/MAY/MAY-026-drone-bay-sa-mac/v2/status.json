@@ -1,0 +1,56 @@
+{
+  "ma": "MAY-026",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 12700,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.884,
+    1.531,
+    0.554
+  ],
+  "kich_thuoc_v2_m": [
+    1.87,
+    1.532,
+    0.601
+  ],
+  "object_v1_giu_ten": 15,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 1,
+  "khop": [
+    "MAY-026_khop_nghieng"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-026.blend"
+  ],
+  "vat_lieu": [
+    "MAY-026_VL-007",
+    "MAY-026_VL-019",
+    "MAY-026_vo_cat"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 26,
+  "giay_render": {
+    "preview.png": 29.06,
+    "goc-02.png": 19.72,
+    "goc-03.png": 21.44,
+    "goc-04.png": 18.3,
+    "can-canh.png": 23.07,
+    "turn.mp4": 108.2
+  },
+  "ram_dinh_mib": 878.2,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-026",
+  "ghi_chu": "Có bản xa một lưới 268 tam giác (ban_xa_800, mặc định ẩn) để nhân 10.000 con; goc-04 thử 420 bản dùng chung lưới.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

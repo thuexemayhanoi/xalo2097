@@ -1,0 +1,60 @@
+{
+  "ma": "MAY-027",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 39864,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    4.468,
+    3.148,
+    1.142
+  ],
+  "kich_thuoc_v2_m": [
+    4.494,
+    3.174,
+    0.806
+  ],
+  "object_v1_giu_ten": 23,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 13,
+  "khop": [
+    "MAY-027_khop_ro_to_TTr",
+    "MAY-027_khop_ro_to_TS",
+    "MAY-027_khop_ro_to_PTr",
+    "MAY-027_khop_ro_to_PS",
+    "MAY-027_khop_camera_quay"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-027.blend"
+  ],
+  "vat_lieu": [
+    "MAY-027_VL-006",
+    "MAY-027_VL-019",
+    "MAY-027_lot_xam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 27,
+  "giay_render": {
+    "preview.png": 24.25,
+    "goc-02.png": 19.42,
+    "goc-03.png": 16.26,
+    "goc-04.png": 8.28,
+    "can-canh.png": 26.81,
+    "turn.mp4": 101.2
+  },
+  "ram_dinh_mib": 882.4,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-027",
+  "ghi_chu": "Clip thử: bốn cụm cánh quay, camera cầu quét hai bên.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

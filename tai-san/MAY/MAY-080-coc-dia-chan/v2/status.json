@@ -1,0 +1,63 @@
+{
+  "ma": "MAY-080",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 120382,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    110.0,
+    66.0,
+    406.0
+  ],
+  "kich_thuoc_v2_m": [
+    174.997,
+    160.619,
+    404.086
+  ],
+  "object_v1_giu_ten": 42,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 33,
+  "khop": [
+    "MAY-080_khop_vanh_tren"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-080.blend"
+  ],
+  "vat_lieu": [
+    "MAY-080_VL-019",
+    "MAY-080_bang",
+    "MAY-080_bun_bien",
+    "MAY-080_dat_nut",
+    "MAY-080_lot_xam",
+    "MAY-080_nen_bang",
+    "MAY-080_nen_bun",
+    "MAY-080_nen_dat",
+    "MAY-080_rong_reu",
+    "MAY-080_vo_su"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 80,
+  "giay_render": {
+    "preview.png": 23.39,
+    "goc-02.png": 26.12,
+    "goc-03.png": 21.38,
+    "goc-04.png": 17.71,
+    "can-canh.png": 36.59,
+    "turn.mp4": 105.3
+  },
+  "ram_dinh_mib": 1010.0,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-080",
+  "ghi_chu": "Ba bản trong một file, chung lưới thân: trên cạn (mặc định), moc_bang (trong băng), moc_duoi_nuoc (dưới nước). goc-03 là bản băng, goc-04 là bản dưới nước. Trời, đất, nhà xa chỉ thuộc cảnh chụp thử.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}

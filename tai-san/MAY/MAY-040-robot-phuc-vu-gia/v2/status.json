@@ -1,0 +1,57 @@
+{
+  "ma": "MAY-040",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 37709,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    0.947,
+    1.13,
+    1.62
+  ],
+  "kich_thuoc_v2_m": [
+    0.88,
+    1.122,
+    1.62
+  ],
+  "object_v1_giu_ten": 14,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 4,
+  "khop": [
+    "MAY-040_khop_dau",
+    "MAY-040_khop_khay_run"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-040.blend"
+  ],
+  "vat_lieu": [
+    "MAY-040_VL-007",
+    "MAY-040_VL-017",
+    "MAY-040_VL-019",
+    "MAY-040_men_coc",
+    "MAY-040_son_chinh",
+    "MAY-040_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 40,
+  "giay_render": {
+    "preview.png": 25.55,
+    "goc-02.png": 17.37,
+    "goc-03.png": 17.24,
+    "goc-04.png": 17.42,
+    "can-canh.png": 33.4,
+    "turn.mp4": 160.0
+  },
+  "ram_dinh_mib": 897.3,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-040",
+  "ghi_chu": "Clip thử: đầu gật chậm, khay run nhẹ mà cốc vẫn đứng yên trên khay."
+}
