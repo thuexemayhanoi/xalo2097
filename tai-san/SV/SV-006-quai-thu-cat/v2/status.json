@@ -1,8 +1,8 @@
 {
   "ma": "SV-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac": 108436,
   "tam_giac_tung_con": {
     "SV-006": 108436
@@ -79,8 +79,31 @@
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Da và đá dùng gồ bề mặt thủ tục, chưa nướng ra ảnh.",
-    "Cát chảy và bụi mù để phần kỹ xảo (nhóm KX) làm; ở đây chỉ có đá và cát văng.",
-    "Không có chân đi: di chuyển bằng trườn và hai tay xúc."
-  ]
+    "File .blend mở ra sai trạng thái: đang ở động tác trồi khung 47 nhưng gò cát miệng hố và cả 380 mảnh đá, cát bị tắt render, còn luống cát trườn thì bật và nằm lệch 26,6 m. Luống cát chạy theo thân 11 m/giây chỉ nằm trong script, không có khóa khung. Object SV-006_mieng_cat, SV-006_luong_cat, hàm ben trong cong-cu/v2/sv/loai_bang.py.",
+    "Clip trồi thiếu khoảnh khắc phá cát: khung đầu mõm đã nhô sẵn 3,6 m trên mặt cát phẳng lì, gò cát mọc lên sau (dong-tac.mp4 giây 0-0,4, vùng 315-375, 165-215).",
+    "Trồi quá nhanh so với con thú 40 m: mõm đạt 25,7 m/giây ở khung 19, lên cao 6 m trong khoảng nửa giây; lúc đổ xuống không có bụi hay cát tung lớn, chỉ có đá vụn. Bụi để nhóm KX làm, cần nhớ ghép khi dựng phim.",
+    "Mảnh cát văng là khối ít mặt, màu be trơn, nhìn gần như bìa cắt; có tảng đá che mất mép trên miệng (can-canh.png 340-685, 385-560 và 362-510, 0-55). Object SV-006_cat_dap_*, vật liệu SV-006_cat_van.",
+    "Cánh tay kém chi tiết hơn thân: vân dọc như thân cây, vuốt lúc chống đất tròn trơn như móng nhựa (can-canh.png 410-560, 560-615 và 940-1105, 580-640). Mắt nhỏ, bị giáp che gần hết nên khó thấy hướng nhìn. dong-tac.mp4 dài 4,5 giây, thiếu nửa giây so với chuẩn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết; đã tự mở v2/SV-006.blend bằng Blender -t 1. Con thú 108.436 tam giác (giới hạn 150.000), hệ mét, mặt trước về -Y, không ảnh ngoài thiếu, không mất object V1, da và 257 tảng giáp không có cạnh hở.",
+    "Dài đo được 41,05 m, dọc xương sống 40,4 m, đúng yêu cầu 40 m. Bề cao thân khoảng 6 m, có người đứng cạnh nên thấy rõ cỡ.",
+    "Đủ bốn yêu cầu: giáp đá, miệng xẻ dọc mở ngang tới 66 độ, trồi lên từ cát, thiết kế riêng. Có hai tay đào, sáu mắt nhỏ, hàm hai nửa trái phải nên khác hẳn giun cát miệng tròn của phim có sẵn.",
+    "dong-tac.mp4: trồi lên, gầm, quay đầu, đổ xuống chống tay, gầm lần hai. Tay chống đứng yên tuyệt đối từ khung 76 tới 106. Hai nửa hàm khép lại không cắt nhau ở 5 khung đã đo. truon.mp4: trườn 11 m/giây nửa chìm trong cát, thân uốn sóng.",
+    "Đã tách 22 khung dong-tac, cộng 32 khung ở đoạn trồi và đổ xuống, 15 khung truon. Giải mã sạch: 4,5 giây ở 24 khung/giây và 2,5 giây ở 12 khung/giây. Không chớp sáng.",
+    "Mục 2.3: 160 px nhận ra (đạt); đen trắng tách nền (đạt); màu đất cháy với trời xanh xám, đúng mùa 3 (đạt); đá, da nhăn, răng, thịt miệng đọc đúng chất (đạt); hợp thế giới chung (đạt). Không máu me. Nguồn và giấy phép ghi rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed; chưa ghép cảnh phim 23, 25, 32 hoặc cùng Trâu Sắt; đoạn trườn chỉ xem ở 12 khung/giây. SV-006.py trong v2 lúc kiểm chưa được commit."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "104"
 }

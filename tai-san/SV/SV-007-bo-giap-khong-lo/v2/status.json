@@ -1,0 +1,101 @@
+{
+  "ma": "SV-007",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 95952,
+  "tam_giac_tung_con": {
+    "SV-007": 95952
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    3.03,
+    3.36,
+    1.53
+  ],
+  "day_z": -0.0,
+  "xuong": {
+    "SV-007": [
+      "hip",
+      "spine",
+      "chest",
+      "head",
+      "canh_L",
+      "cang_L",
+      "rau_L_1",
+      "rau_L_2",
+      "rau_L_3",
+      "canh_R",
+      "cang_R",
+      "rau_R_1",
+      "rau_R_2",
+      "rau_R_3",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "giuaL_thigh",
+      "giuaL_shin",
+      "giuaL_foot",
+      "giuaR_thigh",
+      "giuaR_shin",
+      "giuaR_foot",
+      "sauL_thigh",
+      "sauL_shin",
+      "sauL_foot",
+      "sauR_thigh",
+      "sauR_shin",
+      "sauR_foot"
+    ]
+  },
+  "dong_tac": [
+    "SV-007_chay",
+    "SV-007_clip"
+  ],
+  "do_chan": {
+    "con_bo_quay_doa": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 0.0
+    },
+    "con_chay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 0.0
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "bay-chay.mp4",
+    "dai-dong-tac.jpg",
+    "dai-bay-chay.jpg",
+    "SV-007.blend"
+  ],
+  "giay_render": {
+    "preview.png": 57.4,
+    "goc-02.png": 32.4,
+    "goc-03.png": 33.1,
+    "goc-04.png": 32.9,
+    "can-canh.png": 86.1,
+    "dong-tac.mp4": 935.5,
+    "bay-chay.mp4": 240.3
+  },
+  "ram_dinh_mb": 1285,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Bản bầy 16300 tam giác mỗi con, 12 pha chạy dùng chung lưới, thử 135 con; tốc độ nhân theo cỡ nên chân không trượt.",
+    "Vỏ dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
+  ]
+}
