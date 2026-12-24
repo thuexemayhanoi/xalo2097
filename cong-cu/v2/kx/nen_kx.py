@@ -177,7 +177,7 @@ class Kx(Canh):
             K.new(tia, f.inputs[0]); K.new(at.outputs['Fac'], f.inputs[1]); x = N.new('ShaderNodeMixShader'); K.new(f.outputs[0], x.inputs[0]); K.new(b.outputs[0], x.inputs[1]); K.new(cu, x.inputs[2]); K.new(x.outputs[0], o.inputs['Surface'])
     def lop(s, spp, spn):
         s.vl_nen_ = set(); s.nhe()
-        sc = s.sc; sc.view_layers[0].name = 'Nen'; a = sc.view_layers['Nen']; b = sc.view_layers.new('HieuUng'); a.samples, b.samples = spn, spp; nen_ = {s.cs.name}
+        sc = s.sc; sc.render.engine = 'CYCLES'; sc.view_layers[0].name = 'Nen'; a = sc.view_layers['Nen']; b = sc.view_layers.new('HieuUng'); a.samples, b.samples = spn, spp; nen_ = {s.cs.name}
         for vl in (a, b):
             for lc in vl.layer_collection.children:
                 n = lc.name
