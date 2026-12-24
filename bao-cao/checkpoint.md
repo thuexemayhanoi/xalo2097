@@ -462,3 +462,4 @@
 - V2 lô 63 (2026-12-24): Đạt không; Lỗi NGUOI-022; Chờ QA không. Đạt ≥85: 175 · Lỗi: 20 · Chờ QA: 0 · Còn lại: 503 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 62 (2026-12-24): Đạt MAY-073, MAY-075; Lỗi không; Chờ QA không. Đạt ≥85: 177 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 503 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 64 (2026-12-24): Đạt MAY-063; Lỗi MAY-072; Chờ QA không. Đạt ≥85: 178 · Lỗi: 18 · Chờ QA: 0 · Còn lại: 502 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 65 (2026-12-24): Đạt không; Lỗi MAY-069; Chờ QA không. Đạt ≥85: 178 · Lỗi: 19 · Chờ QA: 0 · Còn lại: 501 · Tổng: 698. Kế tiếp: ?.

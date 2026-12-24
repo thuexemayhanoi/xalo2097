@@ -1,14 +1,14 @@
 {
   "ma": "MAY-069",
   "cap": "V1",
-  "trang_thai": "Chờ QA",
-  "diem_qa": null,
-  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Bản thô V1: khối đơn giản, chi tiết để V2"
+    "Bản thô V1"
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "seed": 69,
   "tam_giac": 7120,
   "kich_thuoc_m": [
@@ -16,5 +16,6 @@
     51.16,
     119.17
   ],
-  "phien_ban_cong_cu": "Blender 4.3.2"
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "qa": "Đạt nền V1: robot khối cõng quả đồi đất nâu phủ cỏ xanh, nhận ra ngay từ trước và sau, không còn giống ba lô ghép khối; cao 119,2 m, đáy z 0, mặt trước -Y, 7.120 tam giác, file mở được, đủ ảnh, nguồn và giấy phép; chưa có từng cây riêng nhưng V2 đã có."
 }

@@ -1,0 +1,81 @@
+{
+  "ma": "MAY-066",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 67410,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    9.75,
+    11.47,
+    10.377
+  ],
+  "kich_thuoc_v2_m": [
+    10.04,
+    13.616,
+    11.15
+  ],
+  "object_v1_giu_ten": 62,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 29,
+  "khop": [
+    "MAY-066_khop_can_cau",
+    "MAY-066_can_day",
+    "MAY-066_khop_can_khoan",
+    "MAY-066_khop_chan",
+    "MAY-066_khop_ong_long_1",
+    "MAY-066_khop_co_chan_1",
+    "MAY-066_khop_chan.001",
+    "MAY-066_khop_ong_long_2",
+    "MAY-066_khop_co_chan_2",
+    "MAY-066_khop_chan.002",
+    "MAY-066_khop_ong_long_3",
+    "MAY-066_khop_co_chan_3",
+    "MAY-066_khop_chan.003",
+    "MAY-066_khop_ong_long_4",
+    "MAY-066_khop_co_chan_4"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-066.blend"
+  ],
+  "vat_lieu": [
+    "MAY-066_VL-001",
+    "MAY-066_VL-010",
+    "MAY-066_VL-017",
+    "MAY-066_VL-021",
+    "MAY-066_chan_thep",
+    "MAY-066_chu_son",
+    "MAY-066_gam_xe",
+    "MAY-066_nha_kem",
+    "MAY-066_san_thep",
+    "MAY-066_sat_gi",
+    "MAY-066_vach_vang",
+    "MAY-066_vo_gi_sat",
+    "MAY-066_xanh_reu",
+    "MAY-066_xuong_cam"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 66,
+  "giay_render": {
+    "preview.png": 39.09,
+    "goc-02.png": 31.81,
+    "goc-03.png": 27.62,
+    "goc-04.png": 23.98,
+    "can-canh.png": 52.3,
+    "turn.mp4": 263.9
+  },
+  "ram_dinh_mib": 995.6,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-066",
+  "ghi_chu": "Ống trong rút ra để nâng sàn 0,8 m rồi bước từng chân, luôn có ít nhất ba chân chống đất. Khớp: 4 gối cầu, 4 ống lồng, 4 cổ chân, sàn, cần cẩu, cần khoan.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
+}
