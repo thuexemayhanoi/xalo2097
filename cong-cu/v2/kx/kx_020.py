@@ -221,7 +221,7 @@ def vl_mang(D, ten, col, manh, nen_, vong=8.0, toc=3.0, z0=None):
     v = Vl(D, ten); p = v.g('ShaderNodeTexCoord', ra='Object'); r = v.g('ShaderNodeSeparateXYZ', p, ra='Z'); t = v.mt('DIVIDE', v.tg_(), 24.0); s = v.mt('POWER', v.mt('MULTIPLY_ADD', v.mt('SINE', v.mt('MULTIPLY_ADD', r, math.tau / vong, v.mt('MULTIPLY', t, toc))), .5, .5), 3.0); q = v.map(v.nhieu(p, 3.2 / vong, 3, .6), .35, .70); w = v.mt('POWER', v.g('ShaderNodeLayerWeight', .5, ra='Facing'), 2.2); I = v.mt('ADD', v.mt('MULTIPLY', w, 1.0), v.mt('MULTIPLY', v.mt('ADD', s, .25), v.mt('MULTIPLY_ADD', q, nen_, nen_ * .3))); return v.xong(v.cong(v.trong(), v.sang((*col, 1), v.mt('MULTIPLY', I, manh))))
 
 def k027(D):  # màng năng lượng ba kiểu, mỗi kiểu một sân: a vòm úp thành phố, b tia nhấc từ trời, c khiên cầu quanh Trâu Sắt
-    D.phong((.075, .090, .13), (.012, .017, .034), y=900, cao=620); D.xa(D.them('mat_dat', Luoi().grid(2, 2, lambda u, v: Vector((-900 + 1800 * u, -900 + 1800 * v, 0))), D.vl('027', .5, .5, .3, .5))); g = random.Random(27); L, C2 = Luoi(), Luoi(); nha = D.vl('029', .6, .5, .2, 2.5); cua = D.tron('cua_sang', (1, .62, .28), .5, 0, 2.4)
+    D.co_hat = D.cong_het = True; D.phong((.075, .090, .13), (.012, .017, .034), y=900, cao=620); D.xa(D.them('mat_dat', Luoi().grid(2, 2, lambda u, v: Vector((-900 + 1800 * u, -900 + 1800 * v, 0))), D.vl('027', .5, .5, .3, .5))); g = random.Random(27); L, C2 = Luoi(), Luoi(); nha = D.vl('029', .6, .5, .2, 2.5); cua = D.tron('cua_sang', (1, .62, .28), .5, 0, 2.4)
     for i in range(-4, 5):
         for j in range(-4, 5):
             d = math.hypot(i, j)

@@ -10,7 +10,7 @@ def cuon(lay, p, t, tl):
     for i, (w, s, v) in enumerate(((.50, 1.0, .5), (.29, 2.3, .8), (.21, 5.1, 1.3))): r = r + w * (1 - np.abs(2 * lay(i % 3, x * s * tl + 3 * i, y * s * tl + 5, z * s * tl - t * v) - 1) ** 1.0)
     return r
 def kx028(bt):  # sóng bụi tuyết bám sườn: tường bụi cuộn cao, mặt trước dốc, đuôi thoải
-    b = bt == 'b'; s = Khi((92, 112, 52), 1.0, seed=28, goc=(-46, -24, -1.5)); x, y, z = s.X; lay = nhieu_lap(28, (18, 18, 18), (22, 22, 22), (30, 30, 30)); B = np.maximum(0, y - 6); mat = .012 * B ** 1.72; h = z - mat; D = []; V, yd = (13, 15) if b else (17, -13)
+    b = bt == 'b'; s = Khi((92, 112, 52), 1.0, seed=28, goc=(-46, -24, -1.5)); x, y, z = s.X; lay = nhieu_lap(28, (18, 18, 18), (22, 22, 22), (30, 30, 30)); B = np.maximum(0, y - 6); mat = .012 * B ** 1.72; h = z - mat; D = []; V, yd = (13, 15) if b else (26, -13)
     for f in range(120):
         t = f / 24; q0 = max(74 - V * np.maximum(0, t - .8) * .92, yd + 3 * math.exp(-max(0, t - 3.2))); y0 = q0 + 3.5 * np.sin(x * .11 + 1) + 2.0 * np.sin(x * .23 + t * .7) + .004 * x * x; tr = np.clip(t / 1.2, 0, 1); H = (21 if not b else 13) * tr * (.72 + .28 * np.sin(x * .085 + 2.1 + t * .2)); u = y - y0; c = cuon(lay, (x, y - q0 * .55, h), t * 1.6, .16) - .5; than = 1 - np.sqrt((np.where(u < 7, (u - 7) / 8.5, (u - 7) / (44 if not b else 30))) ** 2 + (np.maximum(h, 0) / np.maximum(H, .5)) ** 2); D.append((np.clip((than + c * 1.05) * 2.6, 0, 1) * np.clip(1 - np.maximum(u - 10, 0) / 60, .15, 1) * (h > -.8) * np.clip((44 - np.abs(x)) / 8, 0, 1) * np.clip((85 - y) / 8, 0, 1) * tr).astype(F))
     D = np.stack(D); return s, D, np.zeros_like(D)
