@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-131",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 164472",
+      "ten": "Crack of branch 3.wav",
+      "nguoi_thu": "Adam_N",
+      "giay_phep": "CC0 1.0",
+      "sha256": "307ae2e6993a487971edf27bddaede5802f4f666454a1aaef9efdef40fafe96c"
+    },
+    {
+      "ma": "freesound 400653",
+      "ten": "Wood panel small snap crack prise",
+      "nguoi_thu": "LampEight",
+      "giay_phep": "CC0 1.0",
+      "sha256": "79c26a27513d0e4cfb6fd1cd6d92fe0fd579ad51934edb36bcd3d8162d322d5b"
+    },
+    {
+      "ma": "freesound 417296",
+      "ten": "small crack shatter sound zzz000111 (1).wav",
+      "nguoi_thu": "ty66kill",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e420fe5445ec2caa79c4816303231d25d6e71aa0c328a22eaf2dcdd82aa539a9"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "concrete cracking",
+  "tep": [
+    {
+      "tep": "SFX-131-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.132,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.96,
+      "san_dbfs": -57.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-131-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.358,
+      "dinh_dbfs": -12.17,
+      "rms_dbfs": -34.96,
+      "san_dbfs": -57.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-131-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.774,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -26.81,
+      "san_dbfs": -63.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-131-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.921,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.76,
+      "san_dbfs": -64.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-131-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.181,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.95,
+      "san_dbfs": -50.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-131-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.201,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.89,
+      "san_dbfs": -61.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13101,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 13,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 11,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,13/1,77/2,18 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 3,5/5,1/4,8 dB, tai máy hạng 58/112/116 trong 216 (khớp 0,11/−0,02/0,02).",
+    "Ảnh phổ có loạt nứt sắc không đều kèm vụn, dáng nứt đúng; máy không nhận ra, nghe thành kim loại bật, bước chân khổng lồ, container rơi."
+  ],
+  "loi_con_lai": [
+    "Nguồn là cành cây và ván gỗ hạ tốc, dưới mỗi cú nứt có cục trầm 250 xuống 100 Hz giống hệt nhau; nên giảm lớp trầm này và thêm bản thu đá hoặc bê tông vỡ CC0."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

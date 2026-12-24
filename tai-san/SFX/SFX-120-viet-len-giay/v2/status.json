@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-120",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 134059",
+      "ten": "Signature Writing Pencil",
+      "nguoi_thu": "yzhamua",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2e0ed3ec65c16bca11e03e7648be0ff055c024b1b9f04abdb3f7e165f63d34f6"
+    },
+    {
+      "ma": "freesound 376706",
+      "ten": "Writing with pencil- energetic",
+      "nguoi_thu": "fthgurdy",
+      "giay_phep": "CC0 1.0",
+      "sha256": "aaa3eb389ca53eb35e7a698fee0cc3d2ddc8e34b7ac19470c1e0a1d19d5e317c"
+    },
+    {
+      "ma": "freesound 387926",
+      "ten": "Pencil Drawing on Paper",
+      "nguoi_thu": "rylandbrooks",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4f30df3910fcbac87d0cef75e9c80501390e6758f2000f71b012811c3b06ff9a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "writing with a pencil on paper",
+  "tep": [
+    {
+      "tep": "SFX-120-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.976,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.95,
+      "san_dbfs": -34.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-120-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.78,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-120-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.958,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.31,
+      "san_dbfs": -39.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-120-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.3,
+      "san_dbfs": -47.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-120-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.952,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.13,
+      "san_dbfs": -31.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-120-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -14.24,
+      "rms_dbfs": -29.13,
+      "san_dbfs": -51.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12001,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,98/2,96/2,95 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 16,4/8,4/11,4 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,62/0,64/0,60).",
+    "Ảnh phổ có từng nét viết rõ, nguồn đều là bản thu bút chì trên giấy."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 có 55% năng lượng dưới 60 Hz, biến thể 03 có khối ù quanh 100 Hz tắt đột ngột ở 0,95 s; nên cắt trầm ở khoảng 150 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
+}

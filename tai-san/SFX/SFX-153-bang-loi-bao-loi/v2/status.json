@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-153",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "an error buzzer sound, negative beep",
+  "tep": [
+    {
+      "tep": "SFX-153-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.108,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -11.65,
+      "san_dbfs": -34.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-153-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.4,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.09,
+      "san_dbfs": -43.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-153-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.07,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -11.2,
+      "san_dbfs": -17.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-153-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.4,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.14,
+      "san_dbfs": -46.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-153-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.14,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -11.8,
+      "san_dbfs": -33.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-153-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.4,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.1,
+      "san_dbfs": -50.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15301,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 1,11/1,07/1,14 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 11,3 dB, biến thể lệch nhau 4,2/1,9/5,6 dB, tai máy hạng 4/2/3 trong 216 (khớp 0,37/0,38/0,39).",
+    "Ảnh phổ có ba tiếng trầm 233/233/175 Hz đi xuống, dài 1,1 s, đúng ý báo lỗi."
+  ],
+  "loi_con_lai": [
+    "Phần trên 250 Hz thấp hơn 6 đến 8 dB, trên điện thoại sẽ mỏng hơn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

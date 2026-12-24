@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-147",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a cold electronic warning alarm",
+  "tep": [
+    {
+      "tep": "SFX-147-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.112,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -9.54,
+      "san_dbfs": -29.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-147-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.602,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -20.43,
+      "san_dbfs": -49.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-147-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.17,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -10.85,
+      "san_dbfs": -13.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-147-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.651,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -20.49,
+      "san_dbfs": -54.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-147-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.879,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -11.76,
+      "san_dbfs": -33.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-147-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.418,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -20.31,
+      "san_dbfs": -54.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14701,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,11/3,17/2,88 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,5 dB, biến thể lệch nhau 8,0/7,6/11,7 dB, tai máy hạng 1/2/1 trong 216 (khớp 0,53/0,42/0,55).",
+    "Ảnh phổ có 7/10/5 tiếng báo hai cao độ, tổng hợp nguyên bản."
+  ],
+  "loi_con_lai": [
+    "Mức trung bình lớn (RMS −9,5 đến −11,8 dBFS), khi phối phải hạ để không lấn lời."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

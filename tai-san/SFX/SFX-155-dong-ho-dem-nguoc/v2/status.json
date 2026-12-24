@@ -1,48 +1,104 @@
 {
   "ma": "SFX-155",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 191327",
+      "ten": "TICKTOCK.wav",
+      "nguoi_thu": "needforsuv",
+      "giay_phep": "CC0 1.0",
+      "sha256": "031db6128bd53783895ba5370a3bb69192c6724d02bc240ff81eb8d725afaed4"
+    },
+    {
+      "ma": "freesound 253692",
+      "ten": "Ticking_Clock.mp3",
+      "nguoi_thu": "sjnewton",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1fada5af65c82499bd97c735d29e19456fb0d94dd37070df44c66c93814279a0"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a countdown timer ticking and beeping",
   "tep": [
     {
       "tep": "SFX-155-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -38.271,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.57,
+      "san_dbfs": -31.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00606,
+        0.08517
+      ]
     },
     {
       "tep": "SFX-155-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -44.575,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.27,
+      "san_dbfs": -38.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00026,
+        0.02698
+      ]
     },
     {
       "tep": "SFX-155-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -38.992,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.25,
+      "san_dbfs": -50.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00143,
+        0.12784
+      ]
     },
     {
       "tep": "SFX-155-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -43.651,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.0,
+      "san_dbfs": -51.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00027,
+        0.03138
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15501,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 13,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,07, bản xa nhỏ hơn ít nhất 6,7 dB, biến thể lệch nhau 14,6 dB, tai máy hạng 1/1 trong 216 (khớp 0,53/0,49).",
+    "Ảnh phổ có tích tắc cơ khí khoảng 1 nhịp mỗi giây, máy nhận đúng ngay cả hai; không có tiếng bíp điện tử."
+  ],
+  "loi_con_lai": [
+    "Nhịp vỡ ở chỗ ghép: biến thể 01 có khoảng 0,76 s và chỗ nối vòng 1,21 s, biến thể 02 có khoảng 0,70 s và một tiếng kép 0,29 s; nên ghép đúng bội số 1 s và thêm lớp bíp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "129",
+  "cap_nhat": "2026-12-24"
 }

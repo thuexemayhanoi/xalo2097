@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-111",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 55064",
+      "ten": "wharf_starway_steps.wav",
+      "nguoi_thu": "suonidigenova",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f85cfd0553a3b01838e008cf0d561ed64f58ef09e92fd73759abc412a72920e6"
+    },
+    {
+      "ma": "freesound 258140",
+      "ten": "20141119_stairs_H2nextXY.wav",
+      "nguoi_thu": "SOUNDSCAPE_HUMFAK",
+      "giay_phep": "CC0 1.0",
+      "sha256": "15bba8d6c13096e279befaab42a4ca2c70dedd3182e342405ee670f7ad5514c8"
+    },
+    {
+      "ma": "freesound 422687",
+      "ten": "footsteps on metal floor.wav",
+      "nguoi_thu": "niamhd00145229",
+      "giay_phep": "CC0 1.0",
+      "sha256": "a8c02d7763bf0a07b7a193a259dc641c8104e47bfa907126af1f23206f102602"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "footsteps walking on a metal grate",
+  "tep": [
+    {
+      "tep": "SFX-111-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.503,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.44,
+      "san_dbfs": -58.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-111-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.6,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.48,
+      "san_dbfs": -56.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-111-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.6,
+      "san_dbfs": -57.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-111-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.346,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.54,
+      "san_dbfs": -62.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-111-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.05,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.12,
+      "san_dbfs": -56.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-111-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.23,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.69,
+      "san_dbfs": -64.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11101,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,50/3,00/2,05 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,9 dB, biến thể lệch nhau 6,0/8,5/6,0 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,61/0,67/0,59).",
+    "Ảnh phổ có bước chân kèm vệt ngân kim loại; nguồn là bước trên cầu thang thép và sàn kim loại."
+  ],
+  "loi_con_lai": [
+    "Biến thể 03 có 32% năng lượng dưới 60 Hz là tiếng ù nền, nên cắt trầm ở khoảng 80 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-159",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a radar sonar ping",
+  "tep": [
+    {
+      "tep": "SFX-159-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.94,
+      "san_dbfs": -41.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-159-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.29,
+      "san_dbfs": -45.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-159-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.938,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.23,
+      "san_dbfs": -50.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-159-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.06,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.7,
+      "san_dbfs": -60.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-159-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.8,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.43,
+      "san_dbfs": -50.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-159-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.948,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.1,
+      "san_dbfs": -57.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15901,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 12,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,10/2,94/2,80 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,4 dB, biến thể lệch nhau 0,9/4,2/4,1 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,58/0,62/0,54).",
+    "Ảnh phổ có một tiếng ping và một tiếng vọng, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Chỉ một âm đơn nên mỏng, biến thể 01 và 02 gần giống; nên thêm lớp quét nhẹ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "129",
+  "cap_nhat": "2026-12-24"
+}

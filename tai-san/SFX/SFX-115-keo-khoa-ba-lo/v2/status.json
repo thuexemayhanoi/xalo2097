@@ -1,66 +1,119 @@
 {
   "ma": "SFX-115",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 132241",
+      "ten": "zip1.mp3",
+      "nguoi_thu": "wrenshep098",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1b5b361b86d10feafe16246d1cda2cbff5602c1625aedaf09d84b8ad4023e420"
+    },
+    {
+      "ma": "freesound 134965",
+      "ten": "zipperdown.WAV",
+      "nguoi_thu": "jjastr1",
+      "giay_phep": "CC0 1.0",
+      "sha256": "63aec5f05e5269c016e364acd7be80a3aabc049c35f1d9c05dba835003da0bed"
+    },
+    {
+      "ma": "freesound 175959",
+      "ten": "zip1.wav",
+      "nguoi_thu": "Snapper4298",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a2b2308c4c53b9853a2fc9adcb5aeab34c9303796e8074d661c467c61c9bb06"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a zipper being pulled",
   "tep": [
     {
       "tep": "SFX-115-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.294,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 0.852,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.41,
+      "san_dbfs": -57.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-115-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.693,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.083,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.54,
+      "san_dbfs": -58.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-115-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.806,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.589,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.31,
+      "san_dbfs": -57.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-115-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -30.365,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.544,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.92,
+      "san_dbfs": -66.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-115-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -21.405,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.677,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.74,
+      "san_dbfs": -34.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-115-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -29.578,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.67,
+      "san_dbfs": -54.1,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11501,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 0,85/1,59/1,68 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,6 dB, biến thể lệch nhau 13,3/4,0/10,9 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,67/0,64/0,61).",
+    "Ảnh phổ có vệt kéo quét liền, đúng dáng khóa kéo; nguồn đều là bản thu khóa kéo."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 chỉ có khoảng 0,6 s là tiếng khóa, sau đó khoảng 0,9 s chỉ còn ù trầm, nên cắt đuôi."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
 }

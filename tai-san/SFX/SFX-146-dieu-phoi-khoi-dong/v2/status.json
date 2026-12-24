@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-146",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a futuristic computer system booting up",
+  "tep": [
+    {
+      "tep": "SFX-146-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.999,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.03,
+      "san_dbfs": -43.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-146-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.74,
+      "san_dbfs": -62.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-146-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.999,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -13.77,
+      "san_dbfs": -42.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-146-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.17,
+      "san_dbfs": -62.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-146-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.999,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -14.18,
+      "san_dbfs": -41.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-146-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.46,
+      "san_dbfs": -61.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14601,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 4,00/4,00/4,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 9,7 dB, biến thể lệch nhau 2,3/3,8/1,6 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,49/0,51/0,52).",
+    "Tiếng tổng hợp dâng dần rồi giữ, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Trọng tâm phổ chỉ 132 đến 163 Hz, phần trên 250 Hz thấp hơn 11 đến 13 dB nên loa điện thoại yếu; nên thêm lớp cao lạnh."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

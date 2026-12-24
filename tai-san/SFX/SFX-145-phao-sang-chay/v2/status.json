@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-145",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 140715",
+      "ten": "fuse2.wav",
+      "nguoi_thu": "j1987",
+      "giay_phep": "CC0 1.0",
+      "sha256": "2957f0a3f3f5f9e51d06a4a8feb28bbc098c2157f45688a20acc0014ff845b79"
+    },
+    {
+      "ma": "freesound 348767",
+      "ten": "road flare ignite burns.wav",
+      "nguoi_thu": "frankelmedico",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a9fb7b393af3c5c05f2e8273061508522c7f6af59af9761fe279791d6ace500"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a flare burning, hissing and sizzling",
+  "tep": [
+    {
+      "tep": "SFX-145-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.72,
+      "san_dbfs": -30.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00636,
+        0.42228
+      ]
+    },
+    {
+      "tep": "SFX-145-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.04,
+      "san_dbfs": -40.1,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00224,
+        0.05777
+      ]
+    },
+    {
+      "tep": "SFX-145-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.65,
+      "san_dbfs": -24.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0088,
+        0.18012
+      ]
+    },
+    {
+      "tep": "SFX-145-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.6,
+      "san_dbfs": -29.2,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.006,
+        0.04919
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14501,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 12,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,12, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 15,5 dB, tai máy hạng 1/2 trong 216 (khớp 0,63/0,53).",
+    "Ảnh phổ là tiếng xì cháy dày, chỗ nối khít; biến thể 02 rất đều (dao động 2,5 dB)."
+  ],
+  "loi_con_lai": [
+    "Biến thể 01 lặp y hệt mỗi 2,5 s, mỗi vòng mức tụt từ −17,5 xuống −30 dBFS nên phập phồng thấy rõ; nên chồng mép dài hơn hoặc dùng đoạn thu dài."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

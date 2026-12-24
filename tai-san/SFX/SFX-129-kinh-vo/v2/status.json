@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-129",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 244238",
+      "ten": "Glass Smash.wav",
+      "nguoi_thu": "chewiesmissus",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f57f96e602c78ad59bbac0ab9ec8a66c62780ffb991a992466ce2e557316de30"
+    },
+    {
+      "ma": "freesound 376463",
+      "ten": "throwing_out_glass.wav",
+      "nguoi_thu": "Mystikuum",
+      "giay_phep": "CC0 1.0",
+      "sha256": "05b99c08a8a2caa84b842696ae70dcee46e6dc13fdbe3a3ca2406f2952572ca5"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "glass shattering",
+  "tep": [
+    {
+      "tep": "SFX-129-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.581,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.05,
+      "san_dbfs": -62.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-129-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.524,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.23,
+      "san_dbfs": -75.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-129-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.479,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.37,
+      "san_dbfs": -71.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-129-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.508,
+      "dinh_dbfs": -13.8,
+      "rms_dbfs": -35.37,
+      "san_dbfs": -74.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-129-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.55,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.89,
+      "san_dbfs": -49.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-129-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.575,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.63,
+      "san_dbfs": -62.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12901,
+  "diem_qa": 77,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 1,58/1,48/1,55 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 7,1/0,7/7,3 dB, tai máy hạng 7/8/8 trong 216 (khớp 0,30/0,17/0,34).",
+    "Ảnh phổ có cú vỡ sắc rồi mảnh rơi; máy xếp đâm xe có kính và mảnh kính rơi lên trước, cùng họ tiếng."
+  ],
+  "loi_con_lai": [
+    "Biến thể 01 và 03 cùng bản thu (sóng khớp 0,92, lệch phổ 0,7 dB), biến thể 02 nhỏ (RMS −30 dBFS); nên thay nguồn biến thể 03."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

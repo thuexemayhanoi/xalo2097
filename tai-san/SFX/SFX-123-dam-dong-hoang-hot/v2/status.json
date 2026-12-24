@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-123",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 124022",
+      "ten": "Screaming_Crowd.wav",
+      "nguoi_thu": "magician5",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8375f1ee31f155cc04b88cbf4d643a305606cf491989d640cd49f0aae11f76a4"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a panicked crowd screaming and running",
+  "tep": [
+    {
+      "tep": "SFX-123-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.83,
+      "san_dbfs": -28.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00278,
+        0.07458
+      ]
+    },
+    {
+      "tep": "SFX-123-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.85,
+      "san_dbfs": -36.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00086,
+        0.02347
+      ]
+    },
+    {
+      "tep": "SFX-123-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.66,
+      "san_dbfs": -35.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00503,
+        0.07133
+      ]
+    },
+    {
+      "tep": "SFX-123-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.7,
+      "san_dbfs": -42.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0011,
+        0.02337
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12301,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 14,
+    "do_day": 14,
+    "hop_the_gioi": 11,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,07, bản xa nhỏ hơn ít nhất 8,0 dB, biến thể lệch nhau 6,0 dB, tai máy hạng 1/1 trong 216 (khớp 0,59/0,47).",
+    "Ảnh phổ có nhiều tiếng thét chồng nhau, chỗ nối khít."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 tụt gần 30 dB ở khoảng 9,7 s rồi bật lại đột ngột ở 10 s; hai biến thể cùng một bản thu (124022, đám đông thét vui ở hội chợ) và không có tiếng chân chạy; nên cắt đoạn tụt và chồng mép dài hơn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

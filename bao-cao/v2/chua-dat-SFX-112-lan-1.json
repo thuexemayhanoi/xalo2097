@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-112",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 14,
+   "do_day": 10,
+   "hop_the_gioi": 10,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 3,33/3,49/3,67 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,1 dB, biến thể lệch nhau 0,4/0,4/0,4 dB, tai máy hạng 3/3/4 trong 216 (khớp 0,38/0,40/0,37).",
+   "Ảnh phổ là 5 cặp khối nhiễu trắng gần bằng nhau, cách đều 0,62 đến 0,7 s, giữa các khối gần như im; ba bản thu cát CC0 có trong công thức nhưng đang bị tắt (tỉ lệ tổng hợp 1,0)."
+  ],
+  "loi_con_lai": [
+   "Ba biến thể gần như một (lệch phổ 0,4 dB), đầu tệp im 115 đến 121 ms; sửa: bật lại bản thu cát với phần tổng hợp khoảng 0,5, mỗi biến thể một bản thu, đổi khoảng cách và lực từng bước, cắt im đầu."
+  ],
+  "nhan_xet": "Chưa đạt: nhịp đều như máy, chất nhiễu tổng hợp lộ. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-144",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 83968",
+      "ten": "firework.mp3",
+      "nguoi_thu": "theredshore",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6cb3acb95f5d2de3a425919a2dba0d645055f7e1ef0b173f03ddede5d0690061"
+    },
+    {
+      "ma": "freesound 161405",
+      "ten": "Bottle Rocket.WAV",
+      "nguoi_thu": "Alvinwhatup2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4350c2ccd9735ac26af9ff546d04ceec689491806a28c14a170a6708035dce25"
+    },
+    {
+      "ma": "freesound 170824",
+      "ten": "Short Rocket Launch Station Standby for RTS Game",
+      "nguoi_thu": "qubodup",
+      "giay_phep": "CC0 1.0",
+      "sha256": "0a7562e5e4d079b341235c2cf229ec51e3143b17414b2c749717dc430175f9d6"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a flare gun firing, pop and whistling launch",
+  "tep": [
+    {
+      "tep": "SFX-144-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.51,
+      "san_dbfs": -48.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-144-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.5,
+      "san_dbfs": -48.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-144-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.25,
+      "san_dbfs": -51.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-144-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.96,
+      "san_dbfs": -51.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-144-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.4,
+      "san_dbfs": -40.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-144-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.16,
+      "san_dbfs": -42.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14401,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,50/3,50/3,50 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,7 dB, biến thể lệch nhau 11,3/4,8/8,2 dB, tai máy hạng 1/6/11 trong 216 (khớp 0,57/0,44/0,49).",
+    "Ảnh phổ có tiếng bụp, vệt rít đi xuống 1500 về 600 Hz trong 2,3 s rồi tiếng bụp thứ hai."
+  ],
+  "loi_con_lai": [
+    "Vệt rít giống nhau ở cả ba biến thể và đi xuống như vật rơi, biến thể 01 còn một phát lớn ở 2,63 s như bắn lần hai; nên đổi vệt rít thành đi lên rồi tắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

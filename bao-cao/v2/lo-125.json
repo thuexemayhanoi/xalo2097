@@ -1,0 +1,236 @@
+[
+ {
+  "ma": "SFX-109",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 17,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,60/2,70/2,70 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,5 dB, biến thể lệch nhau 4,7/2,4/4,1 dB, tai máy hạng 4/2/7 trong 216 (khớp 0,22/0,49/0,24).",
+   "Ảnh phổ có 5/7/7 nhát gõ rõ, sau mỗi nhát còn vệt ngân kim loại; nguồn là bản thu gõ cửa thép (254981) và đập cửa (412857)."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 nền ồn cao, chỉ thấp hơn đỉnh khoảng 29 dB; biến thể 01 và 03 cùng một bản thu, chỉ khác cao độ."
+  ],
+  "nhan_xet": "Đúng dáng gõ cửa thép, dùng được. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-110",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,14/3,49/3,50 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,5 dB, biến thể lệch nhau 10,1/9,5/7,9 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,54/0,61/0,49).",
+   "Ảnh phổ có 4/7/9 bước tách rõ, khoảng cách tự nhiên; nguồn đều là bản thu bước chân."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03 nhỏ (RMS −33 dBFS) và có nền đều ở 100 đến 200 Hz, nên lọc bớt."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả ba biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-111",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 3,50/3,00/2,05 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,9 dB, biến thể lệch nhau 6,0/8,5/6,0 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,61/0,67/0,59).",
+   "Ảnh phổ có bước chân kèm vệt ngân kim loại; nguồn là bước trên cầu thang thép và sàn kim loại."
+  ],
+  "loi_con_lai": [
+   "Biến thể 03 có 32% năng lượng dưới 60 Hz là tiếng ù nền, nên cắt trầm ở khoảng 80 Hz."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả ba biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-115",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 0,85/1,59/1,68 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,6 dB, biến thể lệch nhau 13,3/4,0/10,9 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,67/0,64/0,61).",
+   "Ảnh phổ có vệt kéo quét liền, đúng dáng khóa kéo; nguồn đều là bản thu khóa kéo."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 chỉ có khoảng 0,6 s là tiếng khóa, sau đó khoảng 0,9 s chỉ còn ù trầm, nên cắt đuôi."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả ba biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-117",
+  "diem": {
+   "nhan_ra": 20,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 3,17/3,14/3,18 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,9 dB, biến thể lệch nhau 8,3/13,3/15,6 dB, tai máy hạng 2/2/2 trong 216 (khớp 0,41/0,35/0,40).",
+   "Ảnh phổ là dòng nước liên tục có bọt nhỏ, nguồn đều là bản thu rót nước; máy chỉ nhầm với rót dầu đặc, cùng họ tiếng."
+  ],
+  "loi_con_lai": [
+   "Tiếng cắt khi nước còn đang rót (cuối tệp chỉ thấp hơn đỉnh khoảng 16 dB), nên thêm đuôi ngưng rót."
+  ],
+  "nhan_xet": "Dùng được, khi dựng nên tự kéo nhỏ ở cuối. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-118",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 13,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,69/1,62/2,72 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 5,2/3,2/3,5 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,74/0,71/0,70).",
+   "Ảnh phổ có loạt tách đánh lửa đều rồi phụt lửa, đúng thứ tự; nguồn đều là bản thu bếp ga."
+  ],
+  "loi_con_lai": [
+   "Mức trung bình thấp (RMS −32 đến −37 dBFS), khi phối phải nâng."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả ba biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-119",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 13,
+   "do_day": 14,
+   "hop_the_gioi": 11,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 1,79/0,82/1,78 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,7 dB, biến thể lệch nhau 3,6/1,8/4,8 dB, tai máy hạng 3/2/3 trong 216 (khớp 0,41/0,40/0,36).",
+   "Ảnh phổ là một mảng nhiễu dâng liền, không thấy từng nếp giấy bật ra; máy xếp \"viết bút chì\" lên trước, tiếng mở bản đồ đứng thứ hai hoặc ba."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 chỉ 0,82 s, biến thể 01 và 03 cùng một bản thu (sóng khớp 0,96), bản thu mở báo 173935 đang bị tắt; nên bật lại bản này cho biến thể 03."
+  ],
+  "nhan_xet": "Vừa qua ngưỡng, giống xoạt giấy hơn là lật bản đồ. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-120",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,98/2,96/2,95 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 16,4/8,4/11,4 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,62/0,64/0,60).",
+   "Ảnh phổ có từng nét viết rõ, nguồn đều là bản thu bút chì trên giấy."
+  ],
+  "loi_con_lai": [
+   "Biến thể 02 có 55% năng lượng dưới 60 Hz, biến thể 03 có khối ù quanh 100 Hz tắt đột ngột ở 0,95 s; nên cắt trầm ở khoảng 150 Hz."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả ba biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ },
+ {
+  "ma": "SFX-121",
+  "diem": {
+   "nhan_ra": 19,
+   "thoi_luong_nhip": 15,
+   "do_day": 13,
+   "hop_the_gioi": 12,
+   "ky_thuat": 7,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 3,18/2,92/3,25 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,5 dB, biến thể lệch nhau 8,2/12,7/12,5 dB, tai máy hạng 2/2/8 trong 216 (khớp 0,58/0,52/0,41).",
+   "Ảnh phổ có tiếng gõ phấn sắc và nét kéo, nguồn đều là bản thu viết phấn; biến thể 03 máy nghe gần bước chân hơn."
+  ],
+  "loi_con_lai": [
+   "Mức trung bình rất thấp (RMS −35 đến −40 dBFS) vì tiếng gõ chiếm hết đỉnh, biến thể 03 nền ù; nên nén nhẹ tiếng gõ và cắt trầm ở khoảng 120 Hz."
+  ],
+  "nhan_xet": "Đạt mức dùng được. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1,
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1 xét trên tệp V2: nhận ra viết phấn (tai máy hạng 2/2/8), đúng loại và 0 mẫu chạm trần, tệp mở được có preview.png và status.json, ba nguồn CC0 không nhãn hiệu; chưa có người nghe."
+  }
+ },
+ {
+  "ma": "SFX-122",
+  "diem": {
+   "nhan_ra": 22,
+   "thoi_luong_nhip": 17,
+   "do_day": 16,
+   "hop_the_gioi": 10,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,19, bản xa nhỏ hơn ít nhất 7,8 dB, biến thể lệch nhau 9,0 dB, tai máy hạng 1/1 trong 216 (khớp 0,58/0,62).",
+   "Mức rất đều trong 20 s (dao động 2,7 đến 2,8 dB), chỗ nối khít."
+  ],
+  "loi_con_lai": [
+   "Nguồn 266191 là người nói tiếng Anh Mỹ, 354057 là khán giả bóng chày; cần người nghe xem có chữ nào nghe rõ không, trong phim nên để nhỏ dưới lời thoại."
+  ],
+  "nhan_xet": "Máy nhận đúng ngay cả hai biến thể. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

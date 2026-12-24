@@ -1,66 +1,97 @@
 {
   "ma": "SFX-154",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "an electronic beacon signal beeping",
   "tep": [
     {
       "tep": "SFX-154-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.044,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.041,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -12.34,
+      "san_dbfs": -42.9,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-154-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.111,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.18,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.44,
+      "san_dbfs": -53.1,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-154-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.24,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.044,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -12.38,
+      "san_dbfs": -43.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-154-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.728,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.152,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.25,
+      "san_dbfs": -53.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-154-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.454,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.037,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -12.34,
+      "san_dbfs": -42.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-154-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -26.882,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.191,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -23.24,
+      "san_dbfs": -52.3,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15401,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 6,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,04/3,04/3,04 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 10,8 dB, biến thể lệch nhau 0,3/0,2/0,4 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,56/0,60/0,57).",
+    "Ảnh phổ có xung bíp đều, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể gần như cùng màu tiếng, chỉ khác cách xếp xung ngắn và dài."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
 }

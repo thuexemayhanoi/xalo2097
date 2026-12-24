@@ -1,48 +1,104 @@
 {
   "ma": "SFX-122",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 2,
-  "kiem_noi_vong": true,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 266191",
+      "ten": "chattering crowd.wav",
+      "nguoi_thu": "cognito perceptu",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1e08785f12fc93a4a26c9bd24afba70a79e106af627cb02094dc7d67b9343208"
+    },
+    {
+      "ma": "freesound 354057",
+      "ten": "Crowd5.wav",
+      "nguoi_thu": "eeease",
+      "giay_phep": "CC0 1.0",
+      "sha256": "dc1820c0b8aba5a58f021afc5212b08cf35cc4b071cc97fabeeeb4a99cb88004"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a crowd of people murmuring",
   "tep": [
     {
       "tep": "SFX-122-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -20.972,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.71,
+      "san_dbfs": -18.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00137,
+        0.03848
+      ]
     },
     {
       "tep": "SFX-122-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -24.679,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -25.52,
+      "san_dbfs": -27.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00216,
+        0.01166
+      ]
     },
     {
       "tep": "SFX-122-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.887,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.47,
+      "san_dbfs": -19.8,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01355,
+        0.11597
+      ]
     },
     {
       "tep": "SFX-122-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 20,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -25.244,
-      "noi_vong_chenh": 0.0,
-      "bytes": 5760044
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.28,
+      "san_dbfs": -27.7,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00093,
+        0.01919
+      ]
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12201,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 10,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,19, bản xa nhỏ hơn ít nhất 7,8 dB, biến thể lệch nhau 9,0 dB, tai máy hạng 1/1 trong 216 (khớp 0,58/0,62).",
+    "Mức rất đều trong 20 s (dao động 2,7 đến 2,8 dB), chỗ nối khít."
+  ],
+  "loi_con_lai": [
+    "Nguồn 266191 là người nói tiếng Anh Mỹ, 354057 là khán giả bóng chày; cần người nghe xem có chữ nào nghe rõ không, trong phim nên để nhỏ dưới lời thoại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
 }

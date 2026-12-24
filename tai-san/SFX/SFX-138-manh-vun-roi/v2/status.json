@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-138",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 132929",
+      "ten": "Explosion and Rubble/Debris",
+      "nguoi_thu": "CkSned",
+      "giay_phep": "CC0 1.0",
+      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+    },
+    {
+      "ma": "freesound 164764",
+      "ten": "rolling stones",
+      "nguoi_thu": "rucisko",
+      "giay_phep": "CC0 1.0",
+      "sha256": "7a308c15d0a15c25ce89aff228eb2574f925ae7e543aed7f820018a86aeda4f3"
+    },
+    {
+      "ma": "freesound 245681",
+      "ten": "Pebbles On The Beach 02.aif",
+      "nguoi_thu": "TicAshfield",
+      "giay_phep": "CC0 1.0",
+      "sha256": "45324e8a94e2a8b42ee0a7736c71e33303211fc99171af431935600eb89c964a"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "debris and small rocks falling on the ground",
+  "tep": [
+    {
+      "tep": "SFX-138-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.754,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -32.55,
+      "san_dbfs": -56.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-138-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.955,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.8,
+      "san_dbfs": -66.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-138-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.013,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.52,
+      "san_dbfs": -52.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-138-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.282,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -35.67,
+      "san_dbfs": -59.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-138-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.015,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.07,
+      "san_dbfs": -45.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-138-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.69,
+      "san_dbfs": -43.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13801,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,75/2,01/4,01 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,2 dB, biến thể lệch nhau 8,2/6,4/8,0 dB, tai máy hạng 1/7/3 trong 216 (khớp 0,44/0,38/0,60).",
+    "Ảnh phổ có đá vụn rơi dày rồi thưa, nguồn là gạch đá và sỏi."
+  ],
+  "loi_con_lai": [
+    "Biến thể 03 dâng mạnh từ 0,55 s giống sóng sỏi hơn mảnh rơi, biến thể 02 chỉ 2,0 s và máy xếp hạng 7."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

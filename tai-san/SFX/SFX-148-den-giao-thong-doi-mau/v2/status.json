@@ -1,0 +1,105 @@
+{
+  "ma": "SFX-148",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 242866",
+      "ten": "click.wav",
+      "nguoi_thu": "Reitanna",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1b3ea5f70da341275e5dd604e21553bdfb05ab3f19860ef00cad59622960c60f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a relay click, electric switch",
+  "tep": [
+    {
+      "tep": "SFX-148-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.61,
+      "san_dbfs": -59.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-148-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.659,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.24,
+      "san_dbfs": -62.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-148-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.4,
+      "san_dbfs": -58.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-148-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.66,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -38.96,
+      "san_dbfs": -61.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-148-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.82,
+      "san_dbfs": -58.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-148-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.653,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.71,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14801,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 12,
+    "hop_the_gioi": 11,
+    "ky_thuat": 6,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 0,50/0,50/0,50 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 9,6 dB, biến thể lệch nhau 2,2/1,7/3,2 dB, tai máy hạng 7/8/7 trong 216 (khớp 0,29/0,33/0,32).",
+    "Ảnh phổ có đúng một cú tách gọn 0,5 s, đuôi ngân quanh 1500 Hz; máy xếp càng kẹp robot và cầu dao lên trước, cùng họ tiếng tách."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể là một bản thu bật lửa (242866) đổi cao độ (sóng khớp 0,97), hai nguồn 108332 và 136762 đang bị tắt; nên bật lại để mỗi biến thể một nguồn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

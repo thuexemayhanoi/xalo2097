@@ -1,0 +1,89 @@
+{
+  "ma": "SFX-157",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "radio static noise",
+  "tep": [
+    {
+      "tep": "SFX-157-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.81,
+      "san_dbfs": -25.6,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0846,
+        0.13113
+      ]
+    },
+    {
+      "tep": "SFX-157-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.11,
+      "san_dbfs": -33.5,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00097,
+        0.0295
+      ]
+    },
+    {
+      "tep": "SFX-157-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.26,
+      "san_dbfs": -27.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01254,
+        0.11566
+      ]
+    },
+    {
+      "tep": "SFX-157-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.1,
+      "san_dbfs": -33.9,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.01311,
+        0.03145
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15701,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 15,
+    "do_day": 13,
+    "hop_the_gioi": 13,
+    "ky_thuat": 5,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,65, bản xa nhỏ hơn ít nhất 6,8 dB, biến thể lệch nhau 0,3 dB, tai máy hạng 3/9 trong 216 (khớp 0,56/0,48).",
+    "Ảnh phổ là nhiễu rộng có lách tách; máy nhầm với sóng nước và tuyết lở vì cùng là nhiễu rộng."
+  ],
+  "loi_con_lai": [
+    "Hai biến thể gần như một (lệch phổ 0,3 dB); nên lọc biến thể 02 hẹp kiểu loa nhỏ 300 đến 3400 Hz và thêm tiếng ngắt sóng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "129",
+  "cap_nhat": "2026-12-24"
+}

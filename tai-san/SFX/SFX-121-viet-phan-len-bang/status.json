@@ -1,0 +1,13 @@
+{
+  "ma": "SFX-121",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Đủ 4 điều kiện mục 4.1 xét trên tệp V2: nhận ra viết phấn (tai máy hạng 2/2/8), đúng loại và 0 mẫu chạm trần, tệp mở được có preview.png và status.json, ba nguồn CC0 không nhãn hiệu; chưa có người nghe.",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-24"
+}

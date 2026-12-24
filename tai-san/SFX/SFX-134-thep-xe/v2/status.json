@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-134",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 328525",
+      "ten": "Fork scraping metal 3",
+      "nguoi_thu": "humanoide7000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d45daa96ed9e1065223a651a5a9aeb31aa8cbd045ef7260dfb0797b8898a3032"
+    },
+    {
+      "ma": "freesound 340522",
+      "ten": "Metallic_Scraping_Broad_Strokes.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "efe7768137c8c7655d363fa7878170531addcb9857e83313fb6fef98f2ad8348"
+    },
+    {
+      "ma": "freesound 392055",
+      "ten": "METAL SFX & FOLEY, Long light Screeching metal scrapes on stone.wav",
+      "nguoi_thu": "Alexbuk",
+      "giay_phep": "CC0 1.0",
+      "sha256": "bd22bc5c913842e05d1a6172834c53a9d280c683885bfc03e54bacae6dab83b7"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "metal tearing and ripping apart, screeching steel",
+  "tep": [
+    {
+      "tep": "SFX-134-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.41,
+      "san_dbfs": -51.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-134-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -13.27,
+      "rms_dbfs": -30.41,
+      "san_dbfs": -56.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-134-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.81,
+      "san_dbfs": -49.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-134-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.48,
+      "san_dbfs": -49.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-134-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.49,
+      "san_dbfs": -48.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-134-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.5,
+      "san_dbfs": -45.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13401,
+  "diem_qa": 84,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,90/3,90/3,90 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 6,5/4,5/4,6 dB, tai máy hạng 1/2/3 trong 216 (khớp 0,58/0,57/0,58).",
+    "Ảnh phổ có vệt rít kim loại kéo dài và gằn, nguồn đều là cạo kim loại."
+  ],
+  "loi_con_lai": [
+    "Máy xếp hạng 2 và 3 cho hai biến thể sau, chưa thấy điểm thép đứt hẳn ở cuối."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

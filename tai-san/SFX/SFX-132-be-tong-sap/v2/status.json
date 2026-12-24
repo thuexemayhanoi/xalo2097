@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-132",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 132929",
+      "ten": "Explosion and Rubble/Debris",
+      "nguoi_thu": "CkSned",
+      "giay_phep": "CC0 1.0",
+      "sha256": "aa0768d2ccca674bbef359ed74fe952d338caa0f130ef650e4436eb0613dc35f"
+    },
+    {
+      "ma": "freesound 366086",
+      "ten": "Huge Explosion Part 3 - Long Crash",
+      "nguoi_thu": "benjaminharveydesign",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9db4be13599776f0bc4dc9e0652e5a608880d9041820752730464187a09be24a"
+    },
+    {
+      "ma": "freesound 367622",
+      "ten": "Explosion with Debris.wav",
+      "nguoi_thu": "FxKid2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1dfaa0f25bd1cea6ef847d7eff96f76eecc1d69f1a6b27cf2066dbde742bc7d9"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a building collapsing, concrete rubble crashing down",
+  "tep": [
+    {
+      "tep": "SFX-132-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 7.351,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.83,
+      "san_dbfs": -54.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-132-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 7.425,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.48,
+      "san_dbfs": -61.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-132-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 7.323,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.49,
+      "san_dbfs": -52.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-132-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 7.325,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.12,
+      "san_dbfs": -59.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-132-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 8.187,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.32,
+      "san_dbfs": -31.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-132-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 8.298,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.08,
+      "san_dbfs": -41.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13201,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 6
+  },
+  "bang_chung_qa": [
+    "3 biến thể 7,35/7,32/8,19 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,7 dB, biến thể lệch nhau 5,8/4,0/2,8 dB, tai máy hạng 1/2/1 trong 216 (khớp 0,70/0,65/0,70).",
+    "Dài trong khoảng yêu cầu 4 đến 10 s, có đổ dồn rồi vụn rơi; 43 đến 69% năng lượng dưới 120 Hz nên có sức nặng."
+  ],
+  "loi_con_lai": [
+    "Trang Freesound của nguồn 367622 (biến thể 01) nay không còn, chỉ còn FSD50K ghi CC0; nên lưu bằng chứng hoặc thay nguồn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

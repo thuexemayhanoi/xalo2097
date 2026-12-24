@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-114",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 14,
+   "do_day": 9,
+   "hop_the_gioi": 11,
+   "ky_thuat": 5,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,60/2,54/2,54 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,3 dB, biến thể lệch nhau 24,7/3,1/21,7 dB, tai máy hạng 1/4/7 trong 216 (khớp 0,50/0,40/0,35).",
+   "94% và 92% năng lượng của biến thể 01 và 03 nằm dưới 120 Hz, bỏ phần dưới 250 Hz thì chỉ còn RMS −39 dBFS nên loa điện thoại gần như không phát ra; biến thể 02 là bản thu giấy báo (173935), hai cụm cách nhau khoảng 1,4 s."
+  ],
+  "loi_con_lai": [
+   "Biến thể 01 còn một tiếng tách lẻ ở 2,25 s; sửa: cắt trầm ở khoảng 200 Hz rồi chuẩn mức lại, xóa tiếng tách, thay bản giấy báo bằng bản thu vải sột soạt CC0."
+  ],
+  "nhan_xet": "Chưa đạt: nặng tiếng ù gió thay vì tiếng vải. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

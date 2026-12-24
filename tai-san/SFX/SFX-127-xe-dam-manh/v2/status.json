@@ -1,0 +1,126 @@
+{
+  "ma": "SFX-127",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 136629",
+      "ten": "crashing.wav",
+      "nguoi_thu": "smmassuda",
+      "giay_phep": "CC0 1.0",
+      "sha256": "be88ecb2f0e2535d419c10eacd196f130fbee977368a646471c070f7bb5eb076"
+    },
+    {
+      "ma": "freesound 144321",
+      "ten": "crash.mp3",
+      "nguoi_thu": "fumiya112",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ba0de9a4f466f17c66f44a74fc3fbc14e51487701fe558d3a59b096562958487"
+    },
+    {
+      "ma": "freesound 245581",
+      "ten": "explosion and a grinding crash",
+      "nguoi_thu": "waddlesplash",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f4e5d3c14dabc5ea6c347bf2e28010f8b69d9218f212ca6b2c240332dfa4d544"
+    },
+    {
+      "ma": "freesound 367624",
+      "ten": "Crash.wav",
+      "nguoi_thu": "FxKid2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ab600b92430efc9952cc59305f02d88ca93a76a657425c5791d01a42b2698cfd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a violent car crash with breaking glass",
+  "tep": [
+    {
+      "tep": "SFX-127-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.11,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.33,
+      "san_dbfs": -52.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-127-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.137,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.54,
+      "san_dbfs": -60.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-127-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.818,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.19,
+      "san_dbfs": -47.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-127-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.34,
+      "san_dbfs": -54.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-127-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.837,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.47,
+      "san_dbfs": -44.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-127-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.9,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.67,
+      "san_dbfs": -51.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12701,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 17,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 6
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,11/3,82/3,84 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,1 dB, biến thể lệch nhau 2,7/4,0/3,6 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,64/0,69/0,74).",
+    "Ảnh phổ có cú đập mạnh rồi kính và tôn rơi, máy nhận đúng ngay cả ba."
+  ],
+  "loi_con_lai": [
+    "Trang Freesound của nguồn 367624 (biến thể 01) nay không còn, chỉ còn FSD50K ghi CC0; biến thể 03 có khối va thứ hai vào đột ngột ở 2,19 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

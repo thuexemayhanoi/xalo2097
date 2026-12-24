@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-143",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 48980",
+      "ten": "Metal Door Slam_SoundSmith.wav",
+      "nguoi_thu": "Lunardrive",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6c0cc806b1b3f1192615deb6cb988f3d17b6f73fb1100276a295a6bfadf98c4c"
+    },
+    {
+      "ma": "freesound 83507",
+      "ten": "Metal door in MU 1.WAV",
+      "nguoi_thu": "bsumusictech",
+      "giay_phep": "CC0 1.0",
+      "sha256": "049093a06b4df9a8e5081829a60d706c7d8392938ceee9a39179926e4d2cacad"
+    },
+    {
+      "ma": "freesound 406197",
+      "ten": "door metal big heavy close kinda slam thud echo offmic.wav",
+      "nguoi_thu": "kyles",
+      "giay_phep": "CC0 1.0",
+      "sha256": "fc5189b8520575514e9c5ef647fe38774b10250b05dfb34db9301dff33ecd8dd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a steel door being rammed, loud metal bang",
+  "tep": [
+    {
+      "tep": "SFX-143-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.585,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.18,
+      "san_dbfs": -57.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-143-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.712,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.87,
+      "san_dbfs": -67.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-143-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.22,
+      "san_dbfs": -57.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-143-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.19,
+      "san_dbfs": -64.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-143-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.295,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.34,
+      "san_dbfs": -55.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-143-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.784,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.97,
+      "san_dbfs": -68.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14301,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,58/3,30/2,30 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,7 dB, biến thể lệch nhau 7,6/5,8/7,6 dB, tai máy hạng 1/1/3 trong 216 (khớp 0,67/0,58/0,57).",
+    "Ảnh phổ có cú húc và ngân thép, nguồn đều là cửa thép sập."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 cọt kẹt trước, cú húc tới 2,1 đến 2,4 s mới có và kết thúc khi còn ngân (−23 dB); nên cắt phần đầu và thêm đuôi."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

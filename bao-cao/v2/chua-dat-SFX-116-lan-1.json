@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-116",
+  "diem": {
+   "nhan_ra": 12,
+   "thoi_luong_nhip": 13,
+   "do_day": 12,
+   "hop_the_gioi": 11,
+   "ky_thuat": 6,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 2,07/2,08/1,84 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,8 dB, biến thể lệch nhau 0,7/10,8/10,7 dB, tai máy hạng 135/128/81 trong 216 (khớp 0,08/0,09/0,12).",
+   "Ảnh phổ có bốn vạch âm đứng yên ở 1500, 2700, 4300 và 6400 Hz kéo khoảng 1,1 s rồi một tiếng \"ting\" ở 1,55 s; nguồn là mở lon bia (109355) và bóp lon nhôm (383450)."
+  ],
+  "loi_con_lai": [
+   "Máy nghe thành pháo sáng cháy, robot hỏng; biến thể 01 và 02 lệch phổ 0,7 dB; sửa: bỏ bốn vạch âm tổng hợp, dùng bản thu CC0 dụng cụ khui hộp hoặc bật nắp thiếc, mỗi biến thể một nguồn khác."
+  ],
+  "nhan_xet": "Chưa đạt: không ra tiếng khui hộp thiếc. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

@@ -1,0 +1,112 @@
+{
+  "ma": "SFX-119",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 10420",
+      "ten": "rustle.paper_Tear_11.aif",
+      "nguoi_thu": "batchku",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9f0ad848251afb3534a54c41b4c2d28e9250f5314468248ab043c08ebf01ef58"
+    },
+    {
+      "ma": "freesound 10426",
+      "ten": "rustle.paper_Tear_7.aif",
+      "nguoi_thu": "batchku",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ceb68a79815f5cf093165d06ddb5e1c931699f9cb01a00cf2c1001ed547a7c64"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "unfolding a paper map, paper rustling",
+  "tep": [
+    {
+      "tep": "SFX-119-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.79,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.89,
+      "san_dbfs": -32.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-119-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.03,
+      "san_dbfs": -52.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-119-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.819,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.91,
+      "san_dbfs": -26.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-119-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.28,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.39,
+      "san_dbfs": -58.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-119-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.783,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -24.07,
+      "san_dbfs": -32.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-119-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.1,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.82,
+      "san_dbfs": -52.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11901,
+  "diem_qa": 71,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 13,
+    "do_day": 14,
+    "hop_the_gioi": 11,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 1,79/0,82/1,78 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,7 dB, biến thể lệch nhau 3,6/1,8/4,8 dB, tai máy hạng 3/2/3 trong 216 (khớp 0,41/0,40/0,36).",
+    "Ảnh phổ là một mảng nhiễu dâng liền, không thấy từng nếp giấy bật ra; máy xếp \"viết bút chì\" lên trước, tiếng mở bản đồ đứng thứ hai hoặc ba."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 chỉ 0,82 s, biến thể 01 và 03 cùng một bản thu (sóng khớp 0,96), bản thu mở báo 173935 đang bị tắt; nên bật lại bản này cho biến thể 03."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
+}

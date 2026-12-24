@@ -1,0 +1,104 @@
+{
+  "ma": "SFX-150",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 153135",
+      "ten": "air conditioning.wav",
+      "nguoi_thu": "victoriarey91",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e2c9820f599bc9e0b249a461a5797f2eadde698353a9276b79be40f06123387b"
+    },
+    {
+      "ma": "freesound 413566",
+      "ten": "Refrigerator Hum",
+      "nguoi_thu": "p0lter",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c09a207d492c310eed47d1966ae2978b014eaaf65a9edd68a0972f07b9061b6f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": true,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "server room, computer fans humming",
+  "tep": [
+    {
+      "tep": "SFX-150-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.92,
+      "san_dbfs": -17.3,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.0035,
+        0.02351
+      ]
+    },
+    {
+      "tep": "SFX-150-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.96,
+      "san_dbfs": -26.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00094,
+        0.00733
+      ]
+    },
+    {
+      "tep": "SFX-150-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.4,
+      "san_dbfs": -17.4,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00665,
+        0.03802
+      ]
+    },
+    {
+      "tep": "SFX-150-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 20.0,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -24.12,
+      "san_dbfs": -25.0,
+      "noi_vong_chenh_va_buoc_p999": [
+        0.00318,
+        0.00976
+      ]
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15001,
+  "diem_qa": 86,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể vòng lặp 20,00/20,00 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, nối vòng tối đa 0,33, bản xa nhỏ hơn ít nhất 7,7 dB, biến thể lệch nhau 4,0 dB, tai máy hạng 1/1 trong 216 (khớp 0,62/0,63).",
+    "Mức rất đều (dao động 1,6 đến 2,0 dB), không thấy đoạn lặp, chỗ nối khít."
+  ],
+  "loi_con_lai": [
+    "Nguồn là tủ lạnh và máy lạnh, thiếu tiếng quạt cao và tiếng ổ đĩa."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

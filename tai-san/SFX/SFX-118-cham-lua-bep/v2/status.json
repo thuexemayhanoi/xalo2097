@@ -1,66 +1,119 @@
 {
   "ma": "SFX-118",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 218840",
+      "ten": "ovenflameclick.mp3",
+      "nguoi_thu": "kellyconidi",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4652c9cb69b0c5f7ecb73f270755d6038cc9b8edf25a30d98567f742e0ca7958"
+    },
+    {
+      "ma": "freesound 262582",
+      "ten": "electric-gas-stove-ignite.wav",
+      "nguoi_thu": "Squidocto",
+      "giay_phep": "CC0 1.0",
+      "sha256": "70824a7486602ca7d89911a96fa8cd6784cb6f917c317db3e7a315829b048b52"
+    },
+    {
+      "ma": "freesound 367754",
+      "ten": "Gas Stove Fire Light.MP3",
+      "nguoi_thu": "FunWithSound",
+      "giay_phep": "CC0 1.0",
+      "sha256": "c75d6abef15fb524a3cd31566fa4efea91564dc92eb7f4ed343c432a373024b0"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "lighting a gas stove, clicking igniter and flame whoosh",
   "tep": [
     {
       "tep": "SFX-118-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -27.663,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.686,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -33.94,
+      "san_dbfs": -52.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-118-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -35.748,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.923,
+      "dinh_dbfs": -12.88,
+      "rms_dbfs": -38.94,
+      "san_dbfs": -59.6,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-118-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -27.597,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.616,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -37.07,
+      "san_dbfs": -57.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-118-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -35.781,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 1.919,
+      "dinh_dbfs": -12.37,
+      "rms_dbfs": -42.07,
+      "san_dbfs": -63.4,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-118-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -27.836,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.718,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.82,
+      "san_dbfs": -48.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-118-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -35.983,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.977,
+      "dinh_dbfs": -13.51,
+      "rms_dbfs": -36.82,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11801,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,69/1,62/2,72 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 5,2/3,2/3,5 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,74/0,71/0,70).",
+    "Ảnh phổ có loạt tách đánh lửa đều rồi phụt lửa, đúng thứ tự; nguồn đều là bản thu bếp ga."
+  ],
+  "loi_con_lai": [
+    "Mức trung bình thấp (RMS −32 đến −37 dBFS), khi phối phải nâng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-151",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a computer panel turning on with beeps",
+  "tep": [
+    {
+      "tep": "SFX-151-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.25,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.48,
+      "san_dbfs": -47.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-151-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.339,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.68,
+      "san_dbfs": -55.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-151-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.25,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.57,
+      "san_dbfs": -48.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-151-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.376,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.4,
+      "san_dbfs": -56.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-151-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.25,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.5,
+      "san_dbfs": -51.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-151-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.292,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.97,
+      "san_dbfs": -54.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 15101,
+  "diem_qa": 75,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 14,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 1,25/1,25/1,25 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,2 dB, biến thể lệch nhau 7,1/4,2/6,5 dB, tai máy hạng 8/6/3 trong 216 (khớp 0,18/0,22/0,25).",
+    "Ảnh phổ có chuỗi bíp ngắn đi lên, dài 1,25 s; máy nhầm với robot nhỏ kêu bíp, cùng họ điện tử."
+  ],
+  "loi_con_lai": [
+    "Độ khớp thấp, ba biến thể chủ yếu đổi cao độ; nên thêm tiếng bật nguồn trước chuỗi bíp."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "128",
+  "cap_nhat": "2026-12-24"
+}

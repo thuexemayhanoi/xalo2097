@@ -1,66 +1,119 @@
 {
   "ma": "SFX-117",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 163733",
+      "ten": "pouring water 02.wav",
+      "nguoi_thu": "mrbriandesign",
+      "giay_phep": "CC0 1.0",
+      "sha256": "4e05c7cc654c741c460a0f263c67494765fdbc24f43ea636be7bd38a45e94198"
+    },
+    {
+      "ma": "freesound 345984",
+      "ten": "Fill Porcelain Cup With Water",
+      "nguoi_thu": "PhilllChabbb",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8bcf82b2e6e8b842882eb99ce724934f772061c7205f1b0bc61b3a14af48b71e"
+    },
+    {
+      "ma": "freesound 414077",
+      "ten": "Water To Glass",
+      "nguoi_thu": "Maxyspb",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e6164490d7570c58a28175117ed59bf5461746d08ecd37eb19ba74a3b7646747"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "pouring water into a glass",
   "tep": [
     {
       "tep": "SFX-117-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.408,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.174,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.09,
+      "san_dbfs": -40.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-117-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.062,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.12,
+      "san_dbfs": -55.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-117-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -18.493,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.143,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.84,
+      "san_dbfs": -32.2,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-117-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.576,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.67,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-117-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -19.927,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.177,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.11,
+      "san_dbfs": -36.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-117-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -27.855,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -32.2,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11701,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,17/3,14/3,18 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,9 dB, biến thể lệch nhau 8,3/13,3/15,6 dB, tai máy hạng 2/2/2 trong 216 (khớp 0,41/0,35/0,40).",
+    "Ảnh phổ là dòng nước liên tục có bọt nhỏ, nguồn đều là bản thu rót nước; máy chỉ nhầm với rót dầu đặc, cùng họ tiếng."
+  ],
+  "loi_con_lai": [
+    "Tiếng cắt khi nước còn đang rót (cuối tệp chỉ thấp hơn đỉnh khoảng 16 dB), nên thêm đuôi ngưng rót."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
 }

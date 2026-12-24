@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-130",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 144321",
+      "ten": "crash.mp3",
+      "nguoi_thu": "fumiya112",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ba0de9a4f466f17c66f44a74fc3fbc14e51487701fe558d3a59b096562958487"
+    },
+    {
+      "ma": "freesound 159197",
+      "ten": "Glass breaking.mp3",
+      "nguoi_thu": "justBrando",
+      "giay_phep": "CC0 1.0",
+      "sha256": "eaf5d0ceb0ad3eebb7b5374ba2abad29b66ce6d19675b18371325dac7a98b8ed"
+    },
+    {
+      "ma": "freesound 376463",
+      "ten": "throwing_out_glass.wav",
+      "nguoi_thu": "Mystikuum",
+      "giay_phep": "CC0 1.0",
+      "sha256": "05b99c08a8a2caa84b842696ae70dcee46e6dc13fdbe3a3ca2406f2952572ca5"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "shards of broken glass falling on the floor, tinkling",
+  "tep": [
+    {
+      "tep": "SFX-130-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.769,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.96,
+      "san_dbfs": -37.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-130-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.077,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -33.31,
+      "san_dbfs": -52.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-130-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.38,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.52,
+      "san_dbfs": -49.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-130-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.497,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.88,
+      "san_dbfs": -60.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-130-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.776,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.27,
+      "san_dbfs": -41.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-130-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.87,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.92,
+      "san_dbfs": -57.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13001,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,77/2,38/2,78 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,4 dB, biến thể lệch nhau 11,3/6,3/10,2 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,64/0,64/0,71).",
+    "Ảnh phổ có nhiều tiếng leng keng cao và thưa dần, đúng mảnh kính rơi."
+  ],
+  "loi_con_lai": [
+    "Biến thể 01 có mảng nhiễu rộng từ khoảng 1 s che bớt mảnh nhỏ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-136",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 132861",
+      "ten": "Distant Explosion.wav",
+      "nguoi_thu": "ecfike",
+      "giay_phep": "CC0 1.0",
+      "sha256": "9a23cc1f321ae289a0bf3b153da158303c6c0a15e58e5ef8599d58ef624b26bc"
+    },
+    {
+      "ma": "freesound 147584",
+      "ten": "Far_Off_Boom.wav",
+      "nguoi_thu": "CaCtUs2003",
+      "giay_phep": "CC0 1.0",
+      "sha256": "b7dad0aefdc87a6c89abf45a29c56f96753b1e72992ae8e933214a9772177c5d"
+    },
+    {
+      "ma": "freesound 372086",
+      "ten": "Distant Explosion.wav",
+      "nguoi_thu": "Mr_KeybOred",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d613d519e72b15fbec715627874b3a3c9b0e71764009dd09c11aba993eb79b2f"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a distant explosion, low boom",
+  "tep": [
+    {
+      "tep": "SFX-136-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.96,
+      "san_dbfs": -47.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-136-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -37.97,
+      "san_dbfs": -53.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-136-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -20.12,
+      "san_dbfs": -56.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-136-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.62,
+      "san_dbfs": -56.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-136-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.44,
+      "san_dbfs": -51.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-136-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.3,
+      "san_dbfs": -50.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13601,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 16,
+    "do_day": 14,
+    "hop_the_gioi": 14,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 4,30/4,30/4,30 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,9 dB, biến thể lệch nhau 16,0/18,3/13,2 dB, tai máy hạng 13/16/18 trong 216 (khớp 0,38/0,37/0,38).",
+    "Ảnh phổ là tiếng ầm trầm, đuôi dài, ít cao, đúng nổ xa; máy nhầm với bước chân khổng lồ và cửa hầm, cùng họ ầm trầm."
+  ],
+  "loi_con_lai": [
+    "Biến thể 02 phần trên 250 Hz thấp hơn 25 dB nên loa điện thoại gần như mất tiếng, biến thể 03 có cú thứ hai ở 1,58 s; nên thêm lớp 200 đến 500 Hz."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

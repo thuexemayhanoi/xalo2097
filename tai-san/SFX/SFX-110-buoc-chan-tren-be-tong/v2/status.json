@@ -1,66 +1,119 @@
 {
   "ma": "SFX-110",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "nguon": "Tổng hợp của dự án; tái kết xuất từ am_gara.py có sẵn, không thay V1",
-  "giay_phep": "Âm thanh tự tổng hợp, không chứa bản thu bên ngoài.",
-  "dinh_dang": "WAV stereo PCM24 48 kHz",
-  "so_bien_the_goc": 3,
-  "kiem_noi_vong": false,
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 166305",
+      "ten": "mco_walk_h03.wav",
+      "nguoi_thu": "Fantozzi",
+      "giay_phep": "CC0 1.0",
+      "sha256": "e3cfc072422b1b806921635a0cdb4e35cc554519ee9ab87840d7f252f727a248"
+    },
+    {
+      "ma": "freesound 351785",
+      "ten": "steps.wav",
+      "nguoi_thu": "mma_official",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8f9eaa35561ff4e3739099b3bf5b495ebf81464503af803eecde5ce8e0bc403a"
+    },
+    {
+      "ma": "freesound 365509",
+      "ten": "Outdoor footsteps.mp3",
+      "nguoi_thu": "Caitlin_100",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d550668c2e217b41a2d44fe2caae702cbbddbcf4d457ab75aeeca1c689250ff1"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "footsteps walking on concrete",
   "tep": [
     {
       "tep": "SFX-110-01-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -28.372,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.138,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -28.35,
+      "san_dbfs": -57.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-110-01-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -33.502,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 2.501,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -34.89,
+      "san_dbfs": -66.7,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-110-02-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -27.161,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.492,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -25.82,
+      "san_dbfs": -51.5,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-110-02-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -32.771,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -36.2,
+      "san_dbfs": -52.8,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-110-03-gan.wav",
       "vi_tri": "gan",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -4.0,
-      "rms_dbfs": -27.134,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -33.4,
+      "san_dbfs": -56.0,
+      "noi_vong_chenh_va_buoc_p999": null
     },
     {
       "tep": "SFX-110-03-xa.wav",
       "vi_tri": "xa",
-      "thoi_luong_giay": 2.5,
-      "peak_dbfs": -12.0,
-      "rms_dbfs": -33.366,
-      "noi_vong_chenh": null,
-      "bytes": 720044
+      "kenh": 1,
+      "thoi_luong_giay": 3.5,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -41.59,
+      "san_dbfs": -55.3,
+      "noi_vong_chenh_va_buoc_p999": null
     }
-  ]
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 11001,
+  "diem_qa": 85,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 17,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,14/3,49/3,50 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,5 dB, biến thể lệch nhau 10,1/9,5/7,9 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,54/0,61/0,49).",
+    "Ảnh phổ có 4/7/9 bước tách rõ, khoảng cách tự nhiên; nguồn đều là bản thu bước chân."
+  ],
+  "loi_con_lai": [
+    "Biến thể 03 nhỏ (RMS −33 dBFS) và có nền đều ở 100 đến 200 Hz, nên lọc bớt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "125",
+  "cap_nhat": "2026-12-24"
 }

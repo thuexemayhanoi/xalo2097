@@ -1,0 +1,25 @@
+[
+ {
+  "ma": "SFX-149",
+  "diem": {
+   "nhan_ra": 14,
+   "thoi_luong_nhip": 16,
+   "do_day": 14,
+   "hop_the_gioi": 13,
+   "ky_thuat": 7,
+   "ho_so": 4
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "3 biến thể 4,09/3,44/4,03 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 3,6/4,8/3,3 dB, tai máy hạng 55/19/44 trong 216 (khớp 0,14/0,28/0,15).",
+   "Ảnh phổ có các cú cách đều 0,52 s yếu dần và tiếng ù tụt từng nấc; máy không nhận ra, nghe thành máy khổng lồ bước đi hoặc bước chân trên sắt."
+  ],
+  "loi_con_lai": [
+   "Nguồn 228610 (biến thể 01) là gõ kim loại, FSD50K ghi CC0 1.0 nhưng trang Freesound xem ngày 24/12/2026 ghi CC BY-NC 4.0; sửa: thay bằng bản thu cầu dao lớn CC0, cho các cú cách nhau không đều (0,4 đến 0,9 s) và để tiếng ù ngắt hẳn theo từng cú."
+  ],
+  "nhan_xet": "Chưa đạt: vừa khó nhận ra vừa vướng giấy phép. Chấm bằng máy, chưa có người nghe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

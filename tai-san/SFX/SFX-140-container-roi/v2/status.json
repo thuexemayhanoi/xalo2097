@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-140",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 48980",
+      "ten": "Metal Door Slam_SoundSmith.wav",
+      "nguoi_thu": "Lunardrive",
+      "giay_phep": "CC0 1.0",
+      "sha256": "6c0cc806b1b3f1192615deb6cb988f3d17b6f73fb1100276a295a6bfadf98c4c"
+    },
+    {
+      "ma": "freesound 315935",
+      "ten": "Door Bang 1.wav",
+      "nguoi_thu": "iamslenderman",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d344a1f1f6dc704dbdb47e6e953687a1639f13903a71668dcd01bccef1bf10b8"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a shipping container dropped on the ground, huge metal boom",
+  "tep": [
+    {
+      "tep": "SFX-140-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.426,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.17,
+      "san_dbfs": -44.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-140-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.553,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.81,
+      "san_dbfs": -55.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-140-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.031,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.0,
+      "san_dbfs": -46.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-140-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.155,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.23,
+      "san_dbfs": -55.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-140-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.471,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.26,
+      "san_dbfs": -56.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-140-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.392,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.98,
+      "san_dbfs": -60.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14001,
+  "diem_qa": 83,
+  "diem_thanh_phan": {
+    "nhan_ra": 21,
+    "thoi_luong_nhip": 17,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,43/3,03/2,47 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,2 dB, biến thể lệch nhau 5,8/2,8/3,4 dB, tai máy hạng 1/5/5 trong 216 (khớp 0,61/0,58/0,55).",
+    "Ảnh phổ có cú đập trầm lớn rồi ngân thép; máy chỉ nhầm trong nhóm kim loại lớn."
+  ],
+  "loi_con_lai": [
+    "Biến thể 01 có 88% năng lượng dưới 120 Hz, phổ gần SFX-165 (1,7 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

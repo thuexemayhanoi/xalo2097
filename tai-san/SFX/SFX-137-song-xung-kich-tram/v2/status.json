@@ -1,0 +1,97 @@
+{
+  "ma": "SFX-137",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Tổng hợp nguyên bản của dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "ban_thu": [],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a deep bass shockwave boom",
+  "tep": [
+    {
+      "tep": "SFX-137-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.206,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.71,
+      "san_dbfs": -44.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-137-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.2,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -27.83,
+      "san_dbfs": -60.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-137-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.204,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -16.01,
+      "san_dbfs": -43.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-137-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.2,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.15,
+      "san_dbfs": -60.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-137-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.207,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -15.54,
+      "san_dbfs": -42.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-137-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.2,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.42,
+      "san_dbfs": -60.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13701,
+  "diem_qa": 72,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 16,
+    "do_day": 11,
+    "hop_the_gioi": 13,
+    "ky_thuat": 6,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,21/3,20/3,21 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 11,1 dB, biến thể lệch nhau 0,7/1,1/0,5 dB, tai máy hạng 7/4/5 trong 216 (khớp 0,39/0,40/0,37).",
+    "Khoảng 99% năng lượng dưới 120 Hz, phần trên 250 Hz thấp hơn toàn bộ 27 dB; tiếng tổng hợp hoàn toàn."
+  ],
+  "loi_con_lai": [
+    "Ba biến thể gần giống nhau, đầu tệp im 150 ms làm lệch hình; sửa: cắt im đầu, thêm lớp gió giật 200 đến 800 Hz để điện thoại còn nghe, đổi độ dài đuôi từng biến thể."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

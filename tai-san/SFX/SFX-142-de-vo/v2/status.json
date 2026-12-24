@@ -1,0 +1,99 @@
+{
+  "ma": "SFX-142",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 237974",
+      "ten": "Large Rocket Engine",
+      "nguoi_thu": "Zovex",
+      "giay_phep": "CC0 1.0",
+      "sha256": "8267007a5798fd1f877217c5a4c84083bd2643dd18ce0b1dab361a64af0d9ab4"
+    },
+    {
+      "ma": "freesound 379905",
+      "ten": "NIAGARA WATERS ROARING.mp3",
+      "nguoi_thu": "KevinT1001",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d590a3033def6181bef5ca30a72074954d12f92c902489b97e10b253996261b8"
+    },
+    {
+      "ma": "freesound 383775",
+      "ten": "Large River Rushing",
+      "nguoi_thu": "deleted_user_7146007",
+      "giay_phep": "CC0 1.0",
+      "sha256": "1894ae345ad7b957cac09acb2cc59722378ac7097cbbf46f8262b50c17686a9b"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 2,
+  "mo_ta_nghe": "a dam breaking, rumble and a massive flood of rushing water",
+  "tep": [
+    {
+      "tep": "SFX-142-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 15.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -18.29,
+      "san_dbfs": -22.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-142-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 15.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.84,
+      "san_dbfs": -30.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-142-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 15.3,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -19.5,
+      "san_dbfs": -23.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-142-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 15.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.13,
+      "san_dbfs": -32.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14201,
+  "diem_qa": 80,
+  "diem_thanh_phan": {
+    "nhan_ra": 22,
+    "thoi_luong_nhip": 13,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "2 biến thể 15,30/15,30 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,5 dB, biến thể lệch nhau 4,8 dB, tai máy hạng 1/1 trong 216 (khớp 0,77/0,69).",
+    "Dài 15,3 s, trong khoảng 10 đến 20 s; máy nhận đúng ngay cả hai; có ba cú trầm ở 0,3/1,4/2,3 s."
+  ],
+  "loi_con_lai": [
+    "Nước gần đủ mức ngay từ giây 0 (mức chỉ dao động khoảng 2 dB trong 11 s đầu), chưa rõ vỡ trước rồi nước tràn sau; nên cho nước bắt đầu nhỏ và dâng từ sau 2,3 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-128",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 136629",
+      "ten": "crashing.wav",
+      "nguoi_thu": "smmassuda",
+      "giay_phep": "CC0 1.0",
+      "sha256": "be88ecb2f0e2535d419c10eacd196f130fbee977368a646471c070f7bb5eb076"
+    },
+    {
+      "ma": "freesound 245581",
+      "ten": "explosion and a grinding crash",
+      "nguoi_thu": "waddlesplash",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f4e5d3c14dabc5ea6c347bf2e28010f8b69d9218f212ca6b2c240332dfa4d544"
+    },
+    {
+      "ma": "freesound 340579",
+      "ten": "Scrap_Metal_Rummaging_4.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d139f98abd1c64d015980e361dfa0ac77e504d94de9ac69e0fae9d0b61c0a06d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a car rolling over, multiple metal crashes",
+  "tep": [
+    {
+      "tep": "SFX-128-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.152,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.31,
+      "san_dbfs": -39.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-128-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.57,
+      "rms_dbfs": -28.31,
+      "san_dbfs": -50.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-128-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.91,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.39,
+      "san_dbfs": -60.9,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-128-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.077,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.64,
+      "san_dbfs": -60.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-128-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 4.276,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.75,
+      "san_dbfs": -44.2,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-128-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 4.3,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -26.94,
+      "san_dbfs": -47.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 12801,
+  "diem_qa": 81,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 16,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 4,15/3,91/4,28 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 5,0 dB, biến thể lệch nhau 2,6/2,0/3,0 dB, tai máy hạng 3/3/5 trong 216 (khớp 0,52/0,47/0,55).",
+    "Ảnh phổ có bốn cú lăn ở khoảng 0,5/1,1/1,8/2,3 s; máy nhầm với đâm xe và kim loại lớn rơi, cùng họ tiếng."
+  ],
+  "loi_con_lai": [
+    "Phổ rất gần SFX-216 (1,3 dB) và SFX-139 (1,8 dB), không nên dùng cạnh nhau; biến thể 03 dài 4,28 s, hơi quá mốc 4 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "126",
+  "cap_nhat": "2026-12-24"
+}

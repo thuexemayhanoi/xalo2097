@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-141",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 96137",
+      "ten": "Thud2.wav",
+      "nguoi_thu": "BMacZero",
+      "giay_phep": "CC0 1.0",
+      "sha256": "de9b9568643fb988f69db212df143f91594b8609fedf9c5658e82bd179866be6"
+    },
+    {
+      "ma": "freesound 104364",
+      "ten": "Metal Object Soft Hits.aif",
+      "nguoi_thu": "RutgerMuller",
+      "giay_phep": "CC0 1.0",
+      "sha256": "d1d5ebf72f0f0c6926da789207fb27189277adcabd430d9b4e1b5c2b80f7daf8"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "two shipping containers banging into each other, metal clang",
+  "tep": [
+    {
+      "tep": "SFX-141-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.029,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.31,
+      "san_dbfs": -58.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-141-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.095,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.2,
+      "san_dbfs": -65.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-141-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.158,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -22.04,
+      "san_dbfs": -53.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-141-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.29,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.96,
+      "san_dbfs": -60.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-141-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.029,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -23.86,
+      "san_dbfs": -56.1,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-141-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.157,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -31.02,
+      "san_dbfs": -61.5,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 14101,
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 2,03/2,16/2,03 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 7,1 dB, biến thể lệch nhau 5,9/2,9/6,3 dB, tai máy hạng 8/4/3 trong 216 (khớp 0,40/0,57/0,53).",
+    "Ảnh phổ có cú va và ngân thép; máy xếp hạng 8/4/3, các tiếng đứng trước đều là kim loại."
+  ],
+  "loi_con_lai": [
+    "Phổ gần SFX-203 (2,1 dB) và SFX-162 (2,3 dB), biến thể 01 nghe theo máy nhẹ hơn hai container thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-139",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp cùng tiếng tổng hợp của dự án",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 340566",
+      "ten": "Metallic_Smash.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "f728fe6c1adcc890e77cc0aedfebd07ac0316c4bcc80b37747adbde59b9ba7ca"
+    },
+    {
+      "ma": "freesound 340632",
+      "ten": "Factory_Crane_Bang.wav",
+      "nguoi_thu": "mickyman5000",
+      "giay_phep": "CC0 1.0",
+      "sha256": "75c4f3a4c4e6a857f19ab450ff0d09c2f732ae43a3f9e404c815083d7c51280d"
+    },
+    {
+      "ma": "freesound 367624",
+      "ten": "Crash.wav",
+      "nguoi_thu": "FxKid2",
+      "giay_phep": "CC0 1.0",
+      "sha256": "ab600b92430efc9952cc59305f02d88ca93a76a657425c5791d01a42b2698cfd"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a street lamp post falling over and hitting the ground with a metal crash",
+  "tep": [
+    {
+      "tep": "SFX-139-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.172,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.57,
+      "san_dbfs": -36.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-139-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.262,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -28.41,
+      "san_dbfs": -55.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-139-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.95,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.93,
+      "san_dbfs": -47.8,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-139-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.942,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -30.08,
+      "san_dbfs": -57.0,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-139-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 3.06,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -21.95,
+      "san_dbfs": -43.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-139-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 3.06,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -29.66,
+      "san_dbfs": -62.3,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13901,
+  "diem_qa": 78,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 13,
+    "ky_thuat": 8,
+    "ho_so": 6
+  },
+  "bang_chung_qa": [
+    "3 biến thể 3,17/2,95/3,06 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 6,8 dB, biến thể lệch nhau 2,5/3,1/2,0 dB, tai máy hạng 4/3/3 trong 216 (khớp 0,48/0,49/0,50).",
+    "Ảnh phổ có tiếng cọt kẹt rồi cú đập kim loại ở khoảng 1,5 s, đúng diễn biến đổ cột."
+  ],
+  "loi_con_lai": [
+    "Trang Freesound của nguồn 367624 (biến thể 02) nay không còn, chỉ còn FSD50K ghi CC0; phổ gần SFX-128 (1,8 dB) và SFX-216 (1,9 dB)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}

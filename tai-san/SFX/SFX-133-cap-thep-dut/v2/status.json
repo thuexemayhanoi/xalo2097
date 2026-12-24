@@ -1,0 +1,119 @@
+{
+  "ma": "SFX-133",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "nguon": "Bản thu thật CC0 trên Freesound (qua bộ FSD50K), cắt, ghép vòng, phối lớp",
+  "giay_phep": "CC0 1.0 cho từng bản thu; phần dựng thuộc chủ dự án",
+  "ban_thu": [
+    {
+      "ma": "freesound 149897",
+      "ten": "whip.mp3",
+      "nguoi_thu": "animationIsaac",
+      "giay_phep": "CC0 1.0",
+      "sha256": "be787b59345393c312e49663ed3e91bb7f15165410b6d8b4301cfb819228bdf1"
+    },
+    {
+      "ma": "freesound 319230",
+      "ten": "Stick Snap 2.wav",
+      "nguoi_thu": "worthahep88",
+      "giay_phep": "CC0 1.0",
+      "sha256": "55c57a094d942281e4ac31134e4842687b8c177e109844e661e05fae0daf4e48"
+    },
+    {
+      "ma": "freesound 394099",
+      "ten": "Whip Crack Swish",
+      "nguoi_thu": "deleted_user_6479820",
+      "giay_phep": "CC0 1.0",
+      "sha256": "07b48ed8e7c7f9041872c30ebb172fbc44c18750f99e28dc177be092062875a9"
+    }
+  ],
+  "dinh_dang": "WAV PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "lap_vong": false,
+  "so_bien_the": 3,
+  "mo_ta_nghe": "a steel cable snapping under tension, whip crack",
+  "tep": [
+    {
+      "tep": "SFX-133-01-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 1.689,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -31.39,
+      "san_dbfs": -62.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-133-01-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 1.692,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.97,
+      "san_dbfs": -71.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-133-02-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 0.564,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -29.51,
+      "san_dbfs": -53.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-133-02-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 0.747,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.05,
+      "san_dbfs": -62.4,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-133-03-gan.wav",
+      "vi_tri": "gan",
+      "kenh": 1,
+      "thoi_luong_giay": 2.752,
+      "dinh_dbfs": -4.0,
+      "rms_dbfs": -30.65,
+      "san_dbfs": -71.6,
+      "noi_vong_chenh_va_buoc_p999": null
+    },
+    {
+      "tep": "SFX-133-03-xa.wav",
+      "vi_tri": "xa",
+      "kenh": 1,
+      "thoi_luong_giay": 2.863,
+      "dinh_dbfs": -12.0,
+      "rms_dbfs": -39.28,
+      "san_dbfs": -79.7,
+      "noi_vong_chenh_va_buoc_p999": null
+    }
+  ],
+  "cong_cu": "numpy, scipy, ffmpeg",
+  "seed": 13301,
+  "diem_qa": 73,
+  "diem_thanh_phan": {
+    "nhan_ra": 20,
+    "thoi_luong_nhip": 13,
+    "do_day": 12,
+    "hop_the_gioi": 12,
+    "ky_thuat": 7,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "3 biến thể 1,69/0,56/2,75 s, đỉnh −4,0 dBFS, 0 mẫu chạm trần, bản xa nhỏ hơn ít nhất 8,6 dB, biến thể lệch nhau 8,8/10,6/12,7 dB, tai máy hạng 1/1/1 trong 216 (khớp 0,51/0,54/0,56).",
+    "Máy nhận đúng ngay cả ba, ảnh phổ có cú quất sắc."
+  ],
+  "loi_con_lai": [
+    "Nguồn là roi và que gãy, không có lớp kim loại; biến thể 02 chỉ 0,56 s, biến thể 03 có ba cú ở 0,03/1,16/2,41 s như ba lần đứt; nên giữ một cú và thêm đuôi ngân thép 1 đến 2 s."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "127",
+  "cap_nhat": "2026-12-24"
+}
