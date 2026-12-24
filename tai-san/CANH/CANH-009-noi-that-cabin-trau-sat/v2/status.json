@@ -1,8 +1,8 @@
 {
   "ma": "CANH-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac_luoi_rieng": 116583,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 236371,
   "kich_thuoc_v2_m": [
@@ -61,7 +61,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-009",
   "ghi_chu": "Bốn chỗ đặt máy: sau vai phụ, trước táp lô nhìn ghế, mắt tài xế, cửa phụ. Trần, cửa và kính là object riêng, tắt được khi cần lùi máy",
   "loi_con_lai": [
-    "Kim đồng hồ và màn hình Lõi đứng yên trong cảnh mẫu",
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "NÊN SỬA: khung ảnh gia đình DAOCU-122 quay lưng vào người lái. Mặt ảnh hướng ra kính nên preview (góc trái, quanh x 0-95, y 262-360), 3 ảnh sáng và đường máy chỉ thấy lưng gỗ và chân chống. Sửa: xoay 180 độ quanh trục Z.",
+    "Mức đêm còn tối: 35% điểm ảnh của preview dưới 16/255, nhất là gầm táp lô. Sửa: tăng nhẹ đèn bảng hoặc đèn hắt.",
+    "Mặt đường ngoài kính ban đêm còn loang nhẹ, bên trái trụ giữa. Chỉ rõ khi kéo sáng ảnh.",
+    "Chăn DAOCU-062 cắt vào lưng ghế phụ tới 4,4 cm. Nhìn ở goc-02 vẫn tự nhiên.",
+    "Kim đồng hồ và màn hình LÕI đứng yên (status có ghi).",
+    "Chưa kiểm: vô lăng nằm bên phải xe có khớp ngoại thất MAY-001 không, diễn viên ngồi vào, chạy lại script cùng seed."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem preview, 3 góc phụ, 3 ảnh sáng, bảng 12 khung đường máy, bản 160 px và đen trắng. Dựng 1 ảnh thử 480×270, 8 mẫu ở khung 100.",
+    "Lỗi chính cũ đã hết: hai đèn pin (DAOCU-061) nằm trên táp lô, trong kính, tiếp xúc lệch 0,2 cm. Không còn cắm vào bảng LÕI.",
+    "Sổ, bản đồ, khung ảnh, chai nước đều đã nằm trong cabin và tựa đúng mặt đỡ (lệch tối đa 0,4 cm).",
+    "Ngoài kính nay là phố có vạch đường, vỉa hè, nhà và cửa sổ sáng, thay cho mảng loang như nước.",
+    "Ba mức sáng đổi thật bằng Scene[\"muc_sang\"]: nắng 4,6 / 3,0 / 0,12; đèn trần 0,5 / 4 / 5,5. 60 driver, không cái nào hỏng. Ngày, hoàng hôn, đêm khác nhau rõ; độ sáng trung bình 56 / 44 / 37 trên 255.",
+    "Đường máy CANH-009_may_quay_chay chạy khung 1-120, mượt, nhanh nhất 0,37 m/giây, gần vật nhất 16 cm, không xuyên. Bốn máy cố định cách vật gần nhất 11 đến 31 cm.",
+    "RAM đỉnh tự đo 1.060 MiB ở ảnh thử nhỏ; status ghi 1.286 MiB. Giới hạn 5.120 MiB.",
+    "File mở được, 116.583 tam giác, đủ 19 object V1. Có nguồn, giấy phép. Chữ Việt đúng dấu, không thấy nhãn thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "70",
+  "cap_nhat": "2026-12-24"
 }

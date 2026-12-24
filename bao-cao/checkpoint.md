@@ -467,3 +467,4 @@
 - V2 lô 67 (2026-12-24): Đạt MAY-069; Lỗi MAY-061; Chờ QA không. Đạt ≥85: 180 · Lỗi: 19 · Chờ QA: 0 · Còn lại: 499 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 68 (2026-12-24): Đạt không; Lỗi KX-013; Chờ QA không. Đạt ≥85: 180 · Lỗi: 20 · Chờ QA: 0 · Còn lại: 498 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 69 (2026-12-24): Đạt MAY-055, MAY-066; Lỗi MAY-056; Chờ QA không. Đạt ≥85: 182 · Lỗi: 20 · Chờ QA: 0 · Còn lại: 496 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 70 (2026-12-24): Đạt MAY-061, CANH-009, KX-012; Lỗi không; Chờ QA không. Đạt ≥85: 185 · Lỗi: 17 · Chờ QA: 0 · Còn lại: 496 · Tổng: 698. Kế tiếp: ?.

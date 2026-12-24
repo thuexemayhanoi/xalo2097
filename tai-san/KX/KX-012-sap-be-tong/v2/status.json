@@ -1,8 +1,8 @@
 {
   "ma": "KX-012",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac_boi_canh": 30739,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,38 @@
   "tong_giay_render": 1335,
   "ram_dinh_mib": 1260.7,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Cuối biến thể a (khung 120), khi tắt bụi thấy vài tấm hở: khối 91 hở 0,49 m, khối 174 hở 0,21 m, khối 86 hở 0,10 m. Cuối b, khối 117 hở 0,18 m. Trong clip bụi che hết. Sửa: cho các khối này rơi tiếp tới khi chạm, hoặc đừng tắt bụi ở khung cuối.",
+    "Khối lớn lún vào nhau trong đống: a khung 120 có 25 cặp sâu trên 20 cm, b có 7 cặp. Lẫn trong đống nên khó thấy.",
+    "lop-alpha.webm chỉ có biến thể a, gộp mọi lớp, còn lỗ khoét hình xe. Khói chạm mép trên và mép trái từ khoảng khung 44. Ghép cảnh khác thì xuất lại từ .blend.",
+    "Clip-b hết khi 35 khối còn rơi. Cần thêm khoảng 1 giây nếu muốn thấy lắng xuống.",
+    "Nền xa là vài khối nhà giống nhau, chân trời cắt gắt. Xe và dải chắn không bám bụi.",
+    "status.json chưa ghi các giới hạn trên. Bụi VDB không nằm trong git, phải chạy lệnh dựng lại trước khi mở .blend (status có ghi).",
+    "Chưa kiểm: chạy lại mô phỏng cùng seed, đặt vào cảnh phim 8, 42, 45, đo RAM. Đã dựng 2 ảnh thử nhỏ thay vì 1 vì ảnh đầu tắt nhầm phần ghép lớp."
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-012 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất"
+  "ghi_chu": "a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, bien-the-b, fx-alpha, 20 khung mỗi clip ở cỡ thật, thêm nhiều khung clip-b phóng to; 8 khung lop-alpha.webm trên nền hồng.",
+    "Đọc quỹ đạo đủ 120 khung của 201 khối lớn và 300 mảnh vụn, cả hai biến thể. Không khối lớn nào nhích lên quá 3 cm một khung (trước đây khối 59 bật 0,64 m). Mảnh vụn nhích tối đa 4 cm.",
+    "Lỗi chính cũ đã hết: clip-b khung 28-60 không còn khối treo trước cột giữa. Đo khối đứng yên ở b khung 50, 58, 64, 70: không khối nào hở trên 4 cm.",
+    "Bụi sát đất không còn bị cắt thẳng ở hai mép. Xem khung 42, 48, 54, 60 của cả hai clip đã tăng tương phản: mép tan vụn, mềm.",
+    "Hai biến thể khác nhau rõ: a sập cả ba sàn thành đống; b sập hai đợt (khung 15 và 72), sàn dưới và cột còn đứng.",
+    "Khối lớn, mặt gãy, cốt thép, vụn, bụi là các lớp riêng, tắt được. Đã tắt bụi thử ở a khung 120: đống đổ nát đọc rõ, tâm khối cao nhất 2,3 m.",
+    "Alpha đọc được, nền trong suốt sạch, 60 khung. Hai clip 480×270, 12 khung/giây, 5 giây.",
+    "5 câu mục 2.3: 160 px và đen trắng đều đọc ra nhà sập; bụi ấm trên trời xanh xám; bê tông rõ mặt gãy; hợp thế giới Trâu Sắt.",
+    "File mở được, 30.739 tam giác. Công cụ báo 5 khối manh_da_lon lệch V1 là báo nhầm do object bị ẩn; so trực tiếp vị trí ở khung 46 thì trùng V1. Có nguồn, giấy phép."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "70"
 }

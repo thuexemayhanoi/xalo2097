@@ -1,8 +1,8 @@
 {
   "ma": "MAY-061",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 80187,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -88,6 +88,36 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-061",
   "ghi_chu": "goc-04 chụp ở dạng bốn bánh. Khung 1 là dáng sáu chân như V1. Bánh nằm ở gối bốn chân góc; gập chân góc thì bánh chạm đất, hai chân giữa đỡ thân rồi mới gập. Khớp: 6 háng, 6 gối, 6 cổ chân, 4 bánh, lưỡi cày.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Chân giữa còn cắt vào lốp tới 7 cm ở khung 3-8 và 11-17 (ong_chan.001 với lop_banh, ong_chan.004 với lop_banh.002). Sửa: dạng gối chân giữa ra ngoài thêm khoảng 8 cm.",
+    "Lúc gập và duỗi, bàn chân giữa xuyên lốp trước tới 6,8 cm (khung 32, 33, 46, 47). Nhanh nên khó thấy.",
+    "Sáu cổ chân chưa có giới hạn góc.",
+    "Vành vô lăng không có nan nối vào trục. Chỉ lộ khi quay sát cabin.",
+    "Cabin chật cho người lớn: từ mặt ghế tới xà mui khoảng 0,5 m. Đừng quay rõ người ngồi bên trong.",
+    "Lưỡi cày thấp nhất còn cách đất 0,36 m. Cảnh cày đất cần hạ thêm.",
+    "Khe tối nhỏ giữa tấm lá sách đỏ và mui cạnh đèn trái (preview quanh điểm 500, 270).",
+    "Chưa kiểm: người thật ngồi cabin, đứng cạnh SV-007 và trong CANH-023, xuất GLB, chạy lại script cùng seed."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh V1, 5 ảnh V2 và 28 khung của turn.mp4 (180 khung, 7,5 giây), phóng to chân, bánh, cabin.",
+    "Lỗi chính của lô 67 đã hết: khối tai_cay lơ lửng nay là hai tai thép và một chốt, ăn vào dầm sau. Thấy ở goc-03, goc-04; đo ở khung 1 và 38 không còn là mảnh rời.",
+    "Đã có ảnh tĩnh dạng bốn bánh (goc-04), đọc ra máy cày ngay. Tay vịn hai vai đã chạm thân.",
+    "Đo 60 khung: chân giữa cắt vào lốp sâu nhất 7,0 cm (khung 8), 6,7 cm (khung 12), 6,3 cm (khung 11). Trước đây 4 đến 9 cm ở gần như mọi bước. Ở cỡ clip chỉ thấy miếng gối đỏ chạm lốp.",
+    "Điểm thấp nhất luôn ở z -0,001 đến -0,002 m: không lơ lửng, không lún.",
+    "File mở được, hệ mét, 2,71 × 2,43 × 2,67 m, 80.187 tam giác (giới hạn 150.000). Đủ 52 object V1, không vật liệu trống, không thiếu ảnh.",
+    "5 câu mục 2.3: 160 px nhận ra ngay; đen trắng tách nền; đỏ gạch và vàng cháy đúng mùa 3; thép sơn, cao su, gỉ rõ; hợp với Trâu Sắt.",
+    "Có nguồn và giấy phép. Không thấy logo hay địa danh thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "70",
+  "cap_nhat": "2026-12-24"
 }
