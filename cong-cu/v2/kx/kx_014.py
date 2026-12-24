@@ -15,9 +15,11 @@ def hat_roi(D, k, ten, n, hop, v, bk, vl, seed, dai=0.0, lac=.12, sang=(.5, 1), 
     g = np.random.default_rng(seed); lo, hi = np.array(hop[0], float), np.array(hop[1], float); S_ = hi - lo; X = g.random((n, 3)) * S_; ph = g.uniform(0, math.tau, (n, 2)); w = g.uniform(1.0, 2.6, (n, 2)); r = g.uniform(*bk, n); ts = g.uniform(.75, 1.25, n)[:, None]; A = g.uniform(.3, 1, (n, 1)) * lac; s0 = g.uniform(*sang, n); v = np.array(v, float)
     return D.roi(k, ten, X, lo, S_, v, ts[:, 0], A[:, 0], w, ph, r, s0, dai, may or (0, 0, -99), gan if may is not None else 0, vl, bong)
 
-def vl_tuyet(D, ten='bong_tuyet', col=(.86, .92, 1), em=.10, che=False):
+def vl_tuyet(D, ten='bong_tuyet', col=(.86, .92, 1), em=.10, che=False, mem=0):
     m = bpy.data.materials.new(f'{D.ma}_{ten}'); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = .7; b.inputs['Emission Color'].default_value = (*col, 1); b.inputs['Emission Strength'].default_value = em; b.inputs['Subsurface Weight'].default_value = 0; q = m.node_tree.nodes.new('ShaderNodeOutputAOV') if che else None
     if che: q.name = 'che'; q.aov_name = 'hat_che'; q.inputs['Value'].default_value = 1.0
+    if mem:   # vệt bay nhanh: giữa đục, mép tan mềm như nhòe chuyển động
+        N, K = m.node_tree.nodes, m.node_tree.links; lw = N.new('ShaderNodeLayerWeight'); lw.inputs[0].default_value = .5; a = N.new('ShaderNodeMath'); a.operation = 'SUBTRACT'; a.inputs[0].default_value = 1; K.new(lw.outputs['Facing'], a.inputs[1]); p = N.new('ShaderNodeMath'); p.operation = 'POWER'; p.inputs[1].default_value = 1.5; K.new(a.outputs[0], p.inputs[0]); k = N.new('ShaderNodeMath'); k.operation = 'MULTIPLY'; k.inputs[1].default_value = mem; K.new(p.outputs[0], k.inputs[0]); t = N.new('ShaderNodeBsdfTransparent'); mx = N.new('ShaderNodeMixShader'); K.new(k.outputs[0], mx.inputs[0]); K.new(t.outputs[0], mx.inputs[1]); K.new(b.outputs[0], mx.inputs[2]); K.new(mx.outputs[0], N['Material Output'].inputs[0]); (K.new(k.outputs[0], q.inputs['Value']) if che else None)
     return m
 
 def phu_tuyet(D, o_, day=.05, ten='tuyet_dong'):
@@ -60,11 +62,11 @@ def k014(D):  # tuyết rơi ba mức: a vừa, b nhẹ, c dày
     return dict(goc=((-2.0, -6.4, 1.65), (.35, 1.4, 1.55), 30), phoi=.10, anh=(50, 50), spp=8, buoc_tich=5, vsteps=48, note='Ba mức: b nhẹ, a vừa, c dày')
 
 def k015(D):  # bão tuyết: tầm nhìn chừng 5 m, tuyết bay ngang; b gió giật mạnh hơn
-    D.phong((.40, .46, .54), (.24, .29, .36), y=26, cao=20); san_tuyet(D, 26, .16); D.dat('DAOCU-077', (.9, .5, 0), -14); D.dat('DAOCU-082', (3.0, 4.6, 0), 0); D.dat('MAY-001', (-2.6, 5.4, .02), 118); D.dat('DAOCU-079', (-1.5, -.2, 0), 25); D.den('troi', 'SUN', (-3, 4, 8), 1.1, (.76, .85, 1), 40, (0, 0, 0)); D.den('pha', 'SPOT', (-3.4, 2.4, 1.1), 900, (1, .74, .42), .12, (-1.2, -3.5, .9)); vl = vl_tuyet(D, em=.75)
-    for k, n, V, d in (('a', 16000, 9.0, .34), ('b', 26000, 14.0, .50)):
-        hat_roi(D, k, 'tuyet_ngang', n, ((-6, -4.4, 0), (6, 4.5, 4.6)), (V, -1.2, -1.1), (.0032, .0085), vl, 5 + ord(k), dai=.0075, lac=.45, may=(-.3, -4.6, 1.6), gan=1.7)
+    D.phong((.40, .46, .54), (.24, .29, .36), y=26, cao=20); san_tuyet(D, 26, .16, ma='035'); D.lop_tron = True; D.dat('DAOCU-077', (.9, .5, 0), -14); D.dat('DAOCU-082', (3.0, 4.6, 0), 0); D.dat('MAY-001', (-2.6, 5.4, .02), 118); D.dat('DAOCU-079', (-1.5, -.2, 0), 25); D.den('troi', 'SUN', (-3, 4, 8), 1.1, (.76, .85, 1), 40, (0, 0, 0)); D.den('pha', 'SPOT', (-3.4, 2.4, 1.1), 900, (1, .74, .42), .12, (-1.2, -3.5, .9)); tuyet_dong(D, (-4.8, .0, 3.0, 7.6), .30, .075, .055, 'tuyet_dong_xe'); tuyet_dong(D, (-2.55, -.45, -.95, .55), .12, .060, .009, 'tuyet_dong_rao'); tuyet_dong(D, (-.35, 2.15, -.05, 1.0), .12, .060, .009, 'tuyet_dong_bien'); tuyet_dong(D, (1.8, 3.6, 3.2, 5.4), .10, .05, .028, 'tuyet_dong_cot'); vl = vl_tuyet(D, em=.60)
+    for k, n, V, d in (('a', 15000, 9.0, .54), ('b', 22000, 14.0, .70)):
+        hat_roi(D, k, 'tuyet_ngang', n, ((-6, -4.4, 0), (6, 4.5, 4.6)), (V, -1.2, -1.1), (.0026, .0074), vl, 5 + ord(k), dai=.0095, lac=.45, may=(-.3, -4.6, 1.6), gan=1.5, bong=True)
         q = D.them(f'man_{k}', Luoi().box((0, 3.4, 2.6), (24, 15.4, 5.6), 0, 1), vl_suong(D, f'mu_{k}', d * .55, (.84, .90, 1), .55, (V * .8, 0, .2), tro=.26)); [c.objects.unlink(q) for c in list(q.users_collection)]; D.vao(q, k)
-    return dict(goc=((-.3, -4.6, 1.60), (.1, 1.0, 1.25), 28), phoi=.0, anh=(50, 50), spp=8, buoc_tich=4, vsteps=48, note='Màn tuyết che dần: vật ở 5 m còn thấy bóng, xa hơn mất hẳn')
+    return dict(goc=((-.3, -4.6, 1.60), (.1, 1.0, 1.25), 28), phoi=.0, anh=(50, 50), spp=8, buoc_tich=4, vsteps=48, note='Màn tuyết che dần: vật ở 5 m còn thấy bóng, chừng 9 m chỉ còn vệt mờ và quầng đèn. Ghép lên cảnh khác thì dùng lop-alpha-khong-khoet.webm; lop-alpha.webm đã khoét theo đạo cụ của cảnh mẫu')
 
 def k017(D):  # bão cát: bức tường cát cuộn tới rồi trùm qua máy quay; b đã ở trong bão, tầm nhìn 2 m
     ngoai(D, '040', 60, .3, .4, ((.62, .46, .28), (.30, .27, .24)), (3.2, (1, .78, .50), (-7, -5, 4.2)), 0, 0, cao=1.5); D.dat('MAY-001', (3.4, 3.5, 0), 100); D.dat('DAOCU-079', (-2.4, -3.4, 0), 14); D.dat('DAOCU-083', (-3.6, 1.6, 0), 20)

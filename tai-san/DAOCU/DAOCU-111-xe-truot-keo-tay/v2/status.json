@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 19084,
+  "tam_giac": 18738,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.654,
@@ -11,13 +11,13 @@
     0.947
   ],
   "kich_thuoc_v2_m": [
-    0.6456,
-    2.5359,
-    0.9256
+    0.7476,
+    2.5362,
+    0.9249
   ],
   "object_v1_giu_ten": 27,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 10,
+  "object_them": 11,
   "vat_lieu": [
     "DAOCU-111_VL-002",
     "DAOCU-111_VL-019",
@@ -32,11 +32,11 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 12.96,
-    "goc-2.png": 3.44,
-    "can-canh.png": 18.89
+    "preview.png": 11.91,
+    "goc-2.png": 2.75,
+    "can-canh.png": 14.19
   },
-  "ram_dinh_mib": 760.6,
+  "ram_dinh_mib": 770.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [],

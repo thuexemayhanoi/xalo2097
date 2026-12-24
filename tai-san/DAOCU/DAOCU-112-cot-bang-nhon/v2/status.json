@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-112",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 79,
-  "tam_giac": 11760,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 13104,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.7942,
@@ -11,8 +11,8 @@
     1.776
   ],
   "kich_thuoc_v2_m": [
-    0.9554,
-    0.9459,
+    0.9871,
+    0.9648,
     1.7755
   ],
   "object_v1_giu_ten": 11,
@@ -26,47 +26,19 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 13.77,
-    "goc-2.png": 4.65,
-    "can-canh.png": 26.48
+    "preview.png": 7.42,
+    "goc-2.png": 2.37,
+    "can-canh.png": 11.58
   },
-  "ram_dinh_mib": 772.7,
+  "ram_dinh_mib": 738.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: vết nứt trong lõi thành các mảng trắng đục như mẩu giấy dán (preview.png, 376-406 × 211-293 và 365-413 × 333-360; can-canh.png, 319-407 × 48-183; object nut_trong). Cho bot_khi truyền sáng 0,85 trở lên, thu nhỏ và xoay nghiêng tấm nứt, hoặc thay bằng đường nứt mảnh.",
-    "LỖI CHÍNH: cột trái đục màu ngà như thạch cao, lạc hẳn với các cột trong bên cạnh (preview.png, 311-358 × 223-392; can-canh.png, 139-271 × 0-442; object bang_phu). Dùng chung bang_trong hoặc giảm nhám.",
-    "LỖI KÈM: tuyết gốc là một tấm trắng phẳng, viền cong trơn như vũng sữa, mép dưới hở có vạch tối (preview.png, 292-494 × 365-414; object tuyet_goc). Cho gồ ghề, dày 3 đến 6 cm sát cột, mép vụn và chìm xuống sàn.",
-    "Lỗ hở nâu ở chân cột, nhìn thấu xuống sàn (preview.png, 365-379 × 364-373; can-canh.png, 292-315 × 396-421). Thu bán kính trong của tuyet_goc từ 0,14 còn khoảng 0,08 m.",
-    "Nhóm bật tắt chưa hợp lý: tuyết bám (tuyet_goc) không tắt được, còn cột băng phụ lại bị tắt. Đưa tuyet_goc vào nhóm bang_tat_bat và gỡ khỏi asset.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
-  ],
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": [],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": -0.49,
     "da_khep": 2,
     "con_ho": []
   },
-  "ghi_chu": "Tuyết gốc, mảnh vỡ và vết nứt là object riêng để bật tắt",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 13,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở được, 11.760 tam giác (trần 20.000), 0,96 × 0,95 × 1,78 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z -0,5 mm.",
-    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px vẫn ra cụm băng nhọn, nhưng thân xám nhạt gần màu nền, đen trắng tách yếu.",
-    "Bắn tia vào năm mảng trắng trong lõi: đều là DAOCU-112_nut_trong, vật liệu bot_khi, độ truyền sáng 0 (đục hoàn toàn). Có bảy tấm như vậy, rộng 55 đến 136 mm.",
-    "So vật liệu: bang_phu dùng bang_nut (truyền sáng 0,55, nhám 0,35), ba cột còn lại dùng bang_trong (0,80 và 0,16).",
-    "Đo tuyet_goc: vành phẳng, mép ngoài z 4 mm, lỗ giữa bán kính 0,14 m.",
-    "Thử tắt nhóm DAOCU-112_bang_tat_bat, dựng một ảnh 480×270: 8 object trong nhóm mất hết. Bốn cột băng phụ cũng mất theo, còn tuyet_goc và mam_bang ở lại.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "77"
+  "ghi_chu": "Tuyết gốc, mảnh vỡ và vết nứt là object riêng để bật tắt"
 }

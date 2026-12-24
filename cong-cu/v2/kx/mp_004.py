@@ -74,9 +74,11 @@ def kx010(bt):  # sóng xung kích: vành bụi chạy sát đất, trường gi
     return s, np.stack(D), np.zeros_like(np.stack(D))
 
 def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở dốc
-    s = Khi((64, 34, 40), .011, seed=16, goc=(-.05, -.187, -.20)); m = (0, 0, 0); NH = [(.25, .22, .9), (.60, .16, .7), (.92, .30, 1.0), (1.75, .20, .8), (2.10, .18, .7), (2.45, .42, 1.0), (3.70, .20, .8), (4.05, .30, .9)] if bt == 'a' else [(.2 + i * .86, .46, 1.0) for i in range(6)]
+    import json, pathlib; from scipy.ndimage import gaussian_filter as mo
+    s = Khi((72, 40, 48), .0105, seed=16, goc=(-.09, -.21, -.20)); m = (-.045, 0, 0); NH = json.loads((pathlib.Path(__file__).parent / 'nhip-016.json').read_text())[bt]; s.f_ = 0
     def nguon(s, t, dt):
         p = max([k * math.sin((t - a) / d * math.pi) for a, d, k in NH if a <= t < a + d] or [0])
         if p < .04: return
-        q = s.cau(m, .021, .6); s.d = np.maximum(s.d, q * p); s.h = np.maximum(s.h, q); k = q > .05; r = s.rng.standard_normal(3) * .08; s.u[0][k] = 1.05 * p + r[0]; s.u[2][k] = -.34 * p + r[1]; s.u[1][k] = r[2]
-    return s, *s.chay(120, nguon, nong=.55, xoay=.9, tan=1.35, nguoi=.7, gio=(.05, .02, .02))
+        q = s.cau((m[0], m[1] + .006 * math.sin(t * 41), m[2] + .006 * math.sin(t * 29)), .026, .95); s.d = np.minimum(np.maximum(s.d, .85), s.d + q * p * 15 * dt); s.h = np.minimum(np.maximum(s.h, 1), s.h + q * 20 * dt); k = q > .05; r = s.rng.standard_normal(3) * .10; s.u[0][k] = 1.15 * p + r[0]; s.u[2][k] = -.20 * p + r[1]; s.u[1][k] = r[2]
+    def loang(s, t): s.d = mo(s.d, .62); s.h = mo(s.h, .5); s.u = [mo(q, .35) for q in s.u]   # hơi nước khuếch tán: nở rộng và nhạt dần, không vỡ vụn
+    return s, *s.chay(120, nguon, nong=.75, xoay=.45, tan=1.7, nguoi=.8, can=.9, gio=(.05, .02, .03), sau=loang)
