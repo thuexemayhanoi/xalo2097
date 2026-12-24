@@ -3,11 +3,22 @@
   "cap": "V1",
   "trang_thai": "Lỗi",
   "diem_qa": null,
-  "qa": "Mặt êm và mặt động có khóa chuyển được, nhưng sau lần sửa lớp sóng động vẫn xuyên mặt đế khoảng 0,193 m; ở ảnh 640×360 thấy các khoảng xám cắt mặt nước. Không giao bản nháp, xét lại sau vòng đầu.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "qa": "Dựng lại nền V1, chờ người kiểm độc lập.",
+  "nguon": "Tự dựng bằng mã trong cong-cu/khuon/boi_canh_bo_sung.py. Mặt biển mở: nửa gần êm, nửa xa động có sóng lớn, dải sương sát chân trời, phao tiêu. Mực nước trung bình z = 8 m.",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản khối V1, chưa có vật liệu và đồ kể chuyện"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24",
+  "seed": 20970928,
+  "tam_giac": 80182,
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "metrics": {
+    "giay": 9.5,
+    "ram_dinh_mib": 558,
+    "min_z": 0.0,
+    "rong_m": 800.0,
+    "dai_m": 800.0,
+    "cao_m": 36.0
+  }
 }

@@ -3,11 +3,22 @@
   "cap": "V1",
   "trang_thai": "Lỗi",
   "diem_qa": null,
-  "qa": "Mặt đường đèo ghép từng tấm bị giao lớp và hiện sọc đen như bậc thang sau lần sửa bố cục. Chưa đạt hình đọc được liên tục ở 640×360.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "qa": "Dựng lại nền V1, chờ người kiểm độc lập.",
+  "nguon": "Tự dựng bằng mã trong cong-cu/khuon/boi_canh_bo_sung.py. Đèo núi tuyết: đường cua tay áo bám sườn, vực một bên, trạm gác nhỏ có chảo ra đa trên đỉnh.",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản khối V1, chưa có vật liệu và đồ kể chuyện"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24",
+  "seed": 20970911,
+  "tam_giac": 31236,
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "metrics": {
+    "giay": 9.6,
+    "ram_dinh_mib": 558,
+    "min_z": 0.0,
+    "rong_m": 420.0,
+    "dai_m": 300.0,
+    "cao_m": 104.2
+  }
 }

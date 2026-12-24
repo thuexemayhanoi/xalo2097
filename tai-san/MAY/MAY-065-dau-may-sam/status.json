@@ -1,13 +1,20 @@
 {
   "ma": "MAY-065",
   "cap": "V1",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Chờ QA",
   "diem_qa": null,
-  "qa": "Đã mở bản chỉnh tỷ lệ và làm lại lớp màu; bánh cuối vẫn nằm ngoài phần thân, còn khe nối nhìn rõ ở ảnh 640×360. Không đưa bản nháp vào kho, sẽ sửa sau vòng đầu.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
   "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản thô V1: khối đơn giản, chi tiết để V2"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-23",
+  "seed": 65,
+  "tam_giac": 4732,
+  "kich_thuoc_m": [
+    3.07,
+    19.5,
+    3.99
+  ],
+  "phien_ban_cong_cu": "Blender 4.3.2"
 }

@@ -3,11 +3,22 @@
   "cap": "V1",
   "trang_thai": "Lỗi",
   "diem_qa": null,
-  "qa": "Hình thử đã nhận diện đúng bãi phế liệu, nhưng mảnh xe ép cắt xuống dưới mặt sàn tới khoảng 0,50 m sau một lượt sửa.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097; chưa giao file nháp.",
-  "giay_phep": "Nguồn nội bộ dự án.",
+  "qa": "Dựng lại nền V1, chờ người kiểm độc lập.",
+  "nguon": "Tự dựng bằng mã trong cong-cu/khuon/boi_canh_bo_sung.py. Bãi phế liệu: ba núi xe ép, lò nung có ống khói, cầu trục nam châm chạy trên hai đường ray, cổng và nhà cân, một mảnh vỏ tàu lạ vừa rơi.",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Làm sạch giao nhau với sàn khi quay lại lỗi sau vòng đầu."
+    "Bản khối V1, chưa có vật liệu và đồ kể chuyện"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24",
+  "seed": 20970907,
+  "tam_giac": 7464,
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "metrics": {
+    "giay": 9.0,
+    "ram_dinh_mib": 558,
+    "min_z": 0.0,
+    "rong_m": 170.0,
+    "dai_m": 150.0,
+    "cao_m": 36.8
+  }
 }

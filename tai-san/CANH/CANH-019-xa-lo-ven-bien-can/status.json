@@ -3,11 +3,22 @@
   "cap": "V1",
   "trang_thai": "Lỗi",
   "diem_qa": null,
-  "qa": "Xa lộ và địa hình đều đọc được, nhưng xác tàu vẫn giống khối hộp, không đọc rõ mũi và xương tàu sau một lần sửa. Chưa giao bản dựng thử.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "qa": "Dựng lại nền V1, chờ người kiểm độc lập.",
+  "nguon": "Tự dựng bằng mã trong cong-cu/khuon/boi_canh_bo_sung.py. Xa lộ đắp cao chạy dọc đáy biển khô, vách bờ cũ một bên, ba xác tàu mắc cạn, hải đăng xa.",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản khối V1, chưa có vật liệu và đồ kể chuyện"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-24",
+  "seed": 20970919,
+  "tam_giac": 37716,
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "metrics": {
+    "giay": 12.7,
+    "ram_dinh_mib": 532,
+    "min_z": 0.101,
+    "rong_m": 460.0,
+    "dai_m": 605.0,
+    "cao_m": 50.3
+  }
 }

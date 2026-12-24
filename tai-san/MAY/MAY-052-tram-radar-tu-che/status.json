@@ -1,13 +1,20 @@
 {
   "ma": "MAY-052",
   "cap": "V1",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Chờ QA",
   "diem_qa": null,
-  "qa": "Sau lần căn lại khung, lưới mẫu vẫn cắt mặt sàn khoảng 0,115 m; không giao bản dựng thử.",
-  "nguon": "Tạo hình nguyên bản của Xá Lộ 2097 và nguồn nội bộ theo bảng sản xuất. Không giao bản nháp.",
+  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
   "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
   "loi_con_lai": [
-    "Kiểm lại sau vòng làm đủ mã theo AGENTS.md §4.1."
+    "Bản thô V1: khối đơn giản, chi tiết để V2"
   ],
-  "cap_nhat": "2026-12-23"
+  "cap_nhat": "2026-12-23",
+  "seed": 52,
+  "tam_giac": 4208,
+  "kich_thuoc_m": [
+    2.5,
+    2.3,
+    3.78
+  ],
+  "phien_ban_cong_cu": "Blender 4.3.2"
 }
