@@ -37,7 +37,9 @@
   "giay_moi_khung": 10.94,
   "tong_giay_render": 1335,
   "ram_dinh_mib": 1260.7,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-012 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất"

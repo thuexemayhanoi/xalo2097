@@ -86,5 +86,8 @@
   },
   "ram_dinh_mib": 992.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-061",
-  "ghi_chu": "goc-04 chụp ở dạng bốn bánh. Khung 1 là dáng sáu chân như V1. Bánh nằm ở gối bốn chân góc; gập chân góc thì bánh chạm đất, hai chân giữa đỡ thân rồi mới gập. Khớp: 6 háng, 6 gối, 6 cổ chân, 4 bánh, lưỡi cày."
+  "ghi_chu": "goc-04 chụp ở dạng bốn bánh. Khung 1 là dáng sáu chân như V1. Bánh nằm ở gối bốn chân góc; gập chân góc thì bánh chạm đất, hai chân giữa đỡ thân rồi mới gập. Khớp: 6 háng, 6 gối, 6 cổ chân, 4 bánh, lưỡi cày.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
