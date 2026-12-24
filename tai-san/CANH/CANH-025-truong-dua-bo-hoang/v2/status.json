@@ -1,8 +1,8 @@
 {
   "ma": "CANH-025",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 79,
   "tam_giac_luoi_rieng": 549118,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1227856,
   "kich_thuoc_v2_m": [
@@ -64,6 +64,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-025",
   "ghi_chu": "Vòm đá phía tây nam là cửa hang quái thú, đường đua chui qua. Xe đua là MAY-028 đến MAY-032",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: xe đua lồng vào nhau ở vạch xuất phát. MAY-030 tại (-7,2; 23,2) cắt MAY-029 (-11,2; 21,4), MAY-032 (-3,6; 25,2) và MAY-028 (-3,6; 21,6). Sửa ở cong-cu/v2/canh/khu_024.py dòng 115: MAY-030 x khoảng -8,6; MAY-029 x khoảng -14,9; MAY-031 x khoảng -13,2 (đã thử bằng lưới: cả 5 xe hết cắt nhau)",
+    "Xe cũ DAOCU-093 tại (-21; -6) cắt đá và lún khoảng 0,3 m",
+    "Đạo cụ quanh (-14 đến -18; 14 đến 15) lún khoảng 0,15 m",
+    "Camera goc_2 cách khung_mai 0,54 m"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: khán đài gãy, đường đua phủ cát, cổng xuất phát, vòm đá",
+    "Chữ đúng dấu ở ảnh render: XUẤT PHÁT, VÒNG 01/20, XE TRẮNG 05, XE BỌ CÁT 03, TRÂU SẮT, DẦU NHỚT SỐ 9",
+    "Dò lưới thật: xe MAY-030 cắt MAY-029 (2557 cặp mặt), MAY-032 (1383), MAY-028 (779); thấy ở goc-02 và preview",
+    "Đường máy 19,7 m, tối đa 7,0 m/s, 120 khung không xuyên vật, gần nhất 0,95 m",
+    "Độ sáng trung bình 3 mức 115/105/64; ngày và chiều gần nhau về độ sáng, khác nhau về màu",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh chưa tự đo; status.json ghi 1756 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,5 / 0,35 / 0,55 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

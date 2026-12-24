@@ -1,8 +1,8 @@
 {
   "ma": "CANH-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 74,
   "tam_giac_luoi_rieng": 2210102,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2615752,
   "kich_thuoc_v2_m": [
@@ -66,6 +66,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-027",
   "ghi_chu": "Khoảng sập từ x = 8 đến 25: ray còn treo. Tàu MAY-064 đặt rời, đuôi nằm trong hầm Mũi Sóng. Tuyến thép phía đông chạy vào thành phố ngập",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: đường máy xuyên thân dừa. Sửa ở cong-cu/v2/canh/khu_027.py dòng 85: dời cây (28,4; -11,8) sang y khoảng -14,5; cây (39,4; -13,8) sang y khoảng -11,2; cây (30,0; -13,2) sang y khoảng -14,8. Đã thử bằng lưới: ba cây cách đường máy từ 2,2 m trở lên. Hoặc đổi đường máy ở dòng 95. Sửa xong dò lại 120 khung",
+    "Đồi mui_da và dat_xa cắt vào tàu ở miệng hầm (x -74 đến -64; y -1 đến 2,3; z 6 đến 9), lộ chỏm tam giác xanh nhọn cạnh hầm ở goc-03",
+    "Đường nối thẳng trên cỏ bên trái goc-03 (mép bai_cat và dat_xa, y khoảng -46)",
+    "Dấu hiệu năm 2097 yếu: tàu hơi nước, xe cũ; tháp chìm ở xa không lọt vào ba góc"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: cầu vòm, ray treo qua đoạn sập, tàu MAY-064, ga, hầm, cây dừa, thuyền",
+    "Đường máy HỎNG ở hai chỗ: khung 36 xuyên thân dừa cay_dua_3_001 tại (39,3; -13,7); khung 81 đến 83 xuyên cay_dua_1_001 tại (28,4; -11,95). Ảnh thử khung 81 tự dựng: đen kín cả khung",
+    "Đường máy 19,9 m, tối đa 7,3 m/s",
+    "Độ sáng trung bình 3 mức 125/111/57, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 1579 MiB ở ảnh thử nhỏ; status.json ghi 1842 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,45 / 0,38 / 1,15 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

@@ -8,7 +8,7 @@ class Do(dict):
     def __init__(s, N): super().__init__(); s.N = N
     def __missing__(s, k):
         N = s.N; V = lambda ten, mau, **kw: T.vai_moi(N, ten, mau, **kw); P = lambda ten, mau, nh, kim=0.: _giu(G.vl(N, ten, mau, nh, kim))
-        s[k] = dict(da_nau=lambda: V('da_nau', (.115, .058, .030), det=500, ban=.35, bac=.10, nhau=.4, nham=.55), da_den=lambda: V('da_den', (.026, .024, .023), det=460, ban=.22, bac=.06, nhau=.5, nham=.46), den=lambda: V('vai_den', (.040, .042, .045), ban=.2), thep=lambda: P('thep_xuoc', (.52, .52, .50), .34, 1.), dong=lambda: kim_cu(N, 'dong_thau', (.40, .255, .105), (.10, .115, .070), .40), toi=lambda: P('thep_toi', (.075, .078, .082), .48, .8), cao_su=lambda: V('cao_su', (.030, .031, .033), ban=.35, bac=.15, nhau=.25, nham=.62, det=260), trang=lambda: P('trang_nga', (.66, .64, .58), .55), kinh=lambda: _kinh(N))[k](); return s[k]
+        s[k] = dict(da_nau=lambda: V('da_nau', (.115, .058, .030), det=500, ban=.35, bac=.10, nhau=.4, nham=.55), da_den=lambda: V('da_den', (.026, .024, .023), det=460, ban=.22, bac=.06, nhau=.5, nham=.46), den=lambda: V('vai_den', (.040, .042, .045), ban=.2, bac=.0), thep=lambda: P('thep_xuoc', (.52, .52, .50), .34, 1.), dong=lambda: kim_cu(N, 'dong_thau', (.40, .255, .105), (.10, .115, .070), .40), toi=lambda: P('thep_toi', (.075, .078, .082), .48, .8), cao_su=lambda: V('cao_su', (.030, .031, .033), ban=.35, bac=.15, nhau=.25, nham=.62, det=260), trang=lambda: P('trang_nga', (.66, .64, .58), .55), kinh=lambda: _kinh(N))[k](); return s[k]
 def _giu(m): m.use_fake_user = True; return m
 def kim_cu(N, ten, mau, ten_xin, nham=.42):
     """Kim loại cũ: nhám không đều, xỉn và bẩn ở chỗ lõm, sáng ở gờ hay chạm."""

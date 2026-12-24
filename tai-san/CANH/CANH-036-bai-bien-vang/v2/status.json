@@ -1,8 +1,8 @@
 {
   "ma": "CANH-036",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 1484552,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1675483,
   "kich_thuoc_v2_m": [
@@ -61,6 +61,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-036",
   "ghi_chu": "Hai đốm đèn xe tải ở xa chỉ sáng ở mức chiều và đêm. Dù, dấu giày, dấu chân khổng lồ là object riêng để bật tắt theo phân cảnh",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: vải ô quét ngang ống kính ở khung 40 đến 42, ô nằm tại (-26,7 đến -24,6; -16,8 đến -14,6; z 2,3 đến 3,2). Sửa ở cong-cu/v2/canh/khu_036.py dòng 112: đổi điểm (-20; -15,5; 2,8) thành y khoảng -13,2 (đã thử bằng nội suy gần đúng: cách ô 1,25 m); hoặc dòng 88 lùi hàng ô từ -16,6 xuống khoảng -18,5; rồi dò lại 120 khung",
+    "Đường máy nhanh: 25,5 m/s ở giữa đoạn, dễ giật khi dựng 24 khung/giây; nên kéo dài lên khoảng 200 khung",
+    "Mạn xác tàu ở mức chiều và đêm là một mảng nâu phẳng, ít chi tiết"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem 5 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 41: bãi cát xám, sóng nhỏ, vệt kéo dài tới khoang, dù đổ bộ, dấu giày, dấu chân khổng lồ, xác tàu",
+    "Dấu hiệu 2097: khoang đổ bộ có đèn, dấu chân khổng lồ, phố đổ phía xa",
+    "Chữ đúng dấu ở ảnh render: BÃI TẮM SỐ 9, LỐI RA; dòng nhỏ dưới biển không đọc được ở cỡ ảnh giao",
+    "Đường máy 66,4 m, tối đa 25,5 m/s, tâm máy không xuyên vật; nhưng khung 40 và 41 chui dưới ô ghế rách, vải ô che 24% và 34% khung, gọng ô cách máy 0,17 m ở khung 42",
+    "Độ sáng trung bình 3 mức 142/103/75, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 1290 MiB ở ảnh thử nhỏ; status.json ghi 1565 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0 / 0,4 / 1,25 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

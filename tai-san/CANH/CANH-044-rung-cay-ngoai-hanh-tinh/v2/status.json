@@ -1,8 +1,8 @@
 {
   "ma": "CANH-044",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 6106434,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 6611693,
   "kich_thuoc_v2_m": [
@@ -61,6 +61,35 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-044",
   "ghi_chu": "Thế đất, cột và cây ở rìa tây bắc (x -57…-47, y 20…40) dùng chung bộ dựng với CANH-029 nên ghép liền được",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Đầu xe cẩu MAY-016 lồng vào gốc cây tại (11,9 đến 14,6; -21,7 đến -19,2; z 1,3 đến 2,8), thấy ở 4 ô đầu đường máy: lùi riêng xe này 1 m, y từ -23,6 về -24,6, ở cong-cu/v2/canh/khu_029.py dòng 215 đến 217 (đã thử bằng lưới: hết cắt cây)",
+    "Xe MAY-010 chạm rễ cây tại (-20; -19,6; 1,3), nhẹ",
+    "Đèn bão DAOCU-060 lún khoảng 0,16 m vào thùng DAOCU-099 tại (-3,0; -18,1): nâng z thêm khoảng 0,16 ở dòng 218",
+    "Bào tử sát máy quanh ô 9 của đường máy lộ hình lục giác trắng; nấm trên thân cây ở đoạn cuối cháy trắng",
+    "Hàng xe ở góc chính ban đêm chìm tối, Trâu Sắt khó nhận ra"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử cận xe cẩu: cây thân trắng xám, tán xanh phát sáng, bào tử bay, hàng xe bỏ trên quốc lộ vỡ, tháp đổ phía xa",
+    "Cây lớn nhất đo được khoảng 38 m; rìa tây bắc (x -57 đến -47; y 20 đến 40) có cột thép quấn cây cùng bộ dựng với CANH-029",
+    "Đường máy 39,8 m, tối đa 12,8 m/s, 120 khung không xuyên vật (đã tính cả thân và tán cây), gần nhất 0,93 m tới lá",
+    "Độ sáng trung bình 3 mức 70/90/76; khác nhau rõ về màu, ban ngày tối hơn chiều",
+    "Chữ CHỖ CHO 40 NGƯỜI trên xe khách đúng dấu trong mã, mờ ở ảnh",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu; riêng 5 cụm bào tử đổi chỗ, không ảnh hưởng",
+    "RAM đỉnh tự đo 2078 MiB ở ảnh thử nhỏ; status.json ghi 2291 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,25 / 0,75 / 0,7 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "CANH-029",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 70,
   "tam_giac_luoi_rieng": 4413438,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 4555989,
   "kich_thuoc_v2_m": [
@@ -63,6 +63,37 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-029",
   "ghi_chu": "Lối đi thay đổi: Scene[\"quan_1\"] = 1 thì lối đông mở, lối tây bị rễ chặn; = 0 thì ngược lại; đặt khóa chuyển động cho thuộc tính này để rễ trồi, lặn. Robot Kiểm Lâm (MAY-067) đặt thêm khi dựng phim",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "PHẢI SỬA TRƯỚC KHI QUAY: cổng rễ chặn góc chính và đường máy. Lưu tệp với Scene[\"quan_1\"] = 0 (cong-cu/v2/canh/nen_canh.py dòng 123 đặt giá trị theo từng góc, cần đặt lại về trạng thái của goc_1 trước khi dựng ảnh sang-*, duong-may và lưu .blend), rồi dựng lại ba ảnh sang-* và duong-may",
+    "PHẢI SỬA TRƯỚC KHI QUAY: góc chính quá tối. Nâng phơi sáng ban ngày hoặc thêm đèn phụ mềm về phía đầu Trâu Sắt (-4,5; -28,6) và hai cột gần trong cong-cu/v2/canh/khu_029.py dòng 158; dời hoặc cắt bớt tấm sàn tối phía trên khung",
+    "Biển DAOCU-077 tại (-0,2; -26,4) đâm vào cột dau_khung_thep.004 và cây than_cay_moc.004: dời ra ở khu_029.py dòng 153",
+    "Camera goc_4 và goc_5 tại (-4,4; -25,4; 1,7) chỉ cách một chi tiết của Trâu Sắt 0,04 m",
+    "DAOCU-094 tại (15,5; -20,8) và DAOCU-096 tại (19,7; -5,6) lún khoảng 0,25 m; DAOCU-093 tại (-22,5; -18,4) hở khoảng 0,35 m so với mặt đất"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 8,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử góc chính ban ngày: cột thép gỉ quấn cây trắng, tán xanh sáng, nấm, đèn mốc, Trâu Sắt",
+    "Lối đi thay đổi có thật: goc-04 và goc-05 cho thấy cổng rễ mở và đóng",
+    "Tệp lưu ở quan_1 = 1 (lối tây bị rễ chặn). Ở trạng thái đó góc chính bị cong_re_tay che, Trâu Sắt gần như mất trong cả ba ảnh sang-*; preview.png lại dựng ở quan_1 = 0",
+    "Đường máy ở trạng thái lưu HỎNG: khung 67 đến 70 đi vào cổng rễ, xuyên ở khung 69 tại (-11,6; -20,1; 2,1). Ở quan_1 = 0 thì 120 khung không xuyên, gần nhất 0,35 m tới thân Trâu Sắt (khung 30 đến 35)",
+    "Đường máy 27,2 m, tối đa 8,8 m/s",
+    "Góc chính quá tối ở cả ba mức: độ sáng trung bình 32/39/28; ảnh ngày có 53% điểm ảnh gần đen. Ba mức khác nhau chủ yếu ở màu nền",
+    "Ảnh thử ban ngày với quan_1 = 0: Trâu Sắt đọc được nhờ đèn pha, nhưng cột, sàn và nền vẫn tối",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh tự đo 1468 MiB ở ảnh thử nhỏ; status.json ghi 1841 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,25 / 0,75 / 0,75 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

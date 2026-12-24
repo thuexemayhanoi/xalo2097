@@ -1,8 +1,8 @@
 {
   "ma": "CANH-034",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 721614,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 844150,
   "kich_thuoc_v2_m": [
@@ -62,6 +62,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-034",
   "ghi_chu": "Đèn quay nửa vòng mỗi 120 khung quanh CANH-034_truc_quay_den (hai chùm nên lặp liền). Bàn cờ bu lông giữa hai chỗ ngồi đỏ, xanh dành cho hai cỗ máy MAY-069, MAY-070",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Bụi sóng là chấm trắng tròn rời, nhìn như tuyết hoặc xốp ở preview và cả ba mức sáng: giảm cỡ hạt, thêm vệt nhòe hoặc màn sương (cong-cu/v2/canh/khu_034.py dòng 75)",
+    "Chim là mảnh hình thoi phẳng, con gần máy trông như diều (khu_034.py dòng 71)",
+    "Dấu hiệu năm 2097 yếu: hải đăng, nhà gác, thuyền đều kiểu cổ điển; không có chữ trong cảnh",
+    "DAOCU-104 cắm vào cầu tàu tại (-11,9; -10,6); DAOCU-098 cắt bậc nhà gác tại (5,4; 9,6), lỗi nhỏ, không thấy ở các góc giao"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem 5 góc, 3 mức sáng, 12 ô đường máy: hải đăng sọc đỏ trắng, cầu thang xoắn, phòng đèn có thấu kính, bãi đá, nhà gác, cầu tàu, xác tàu",
+    "Đường máy 50,2 m, tối đa 17,2 m/s, 120 khung không xuyên vật, gần nhất 3,9 m; đèn quay đúng trong 12 ô",
+    "Độ sáng trung bình 3 mức 139/120/65, khác nhau rõ; chùm đèn chỉ bật chiều và đêm",
+    "Nhỏ 160 px và đen trắng vẫn nhận ra ngay",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh chưa tự đo; status.json ghi 1354 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,35 / 0,45 / 1,15 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

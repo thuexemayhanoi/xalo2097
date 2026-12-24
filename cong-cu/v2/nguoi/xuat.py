@@ -37,10 +37,12 @@ def nhe_anh(tran=2048, q=94):
     for i, im in enumerate(list(bpy.data.images)):
         if im.source != 'FILE' or not im.users or not im.size[0]: continue
         cs = im.colorspace_settings.name; a = im.channels == 4 and im.depth in (32, 64); w, h = im.size
-        if a and any(x in im.name.lower() for x in ('hair', 'short', 'bob', 'long', 'brow', 'lash', 'pony', 'braid', 'eye')): continue
+        if a and any(x in im.name.lower() for x in ('hair', 'short', 'bob', 'long', 'brow', 'lash', 'pony', 'braid', 'eye')):
+            if not im.packed_file: im.pack()   # ảnh có độ trong suốt: giữ PNG, vẫn phải gói để mở được ở máy khác
+            continue
         if max(w, h) > tran: im.scale(w * tran // max(w, h), h * tran // max(w, h))
         f = t / f'{i}.jpg'; im.file_format = 'JPEG'; im.save(filepath=str(f), quality=q); im.filepath = str(f); im.source = 'FILE'; im.reload(); im.colorspace_settings.name = cs; im.pack(); im.filepath = '//' + im.name.split('.')[0] + '.jpg'
-    shutil.rmtree(t)
+    shutil.rmtree(t); ho = [im.name for im in bpy.data.images if im.source == 'FILE' and im.users and im.size[0] and not im.packed_file]; assert not ho, ('ảnh chưa gói', ho)
 
 THOAI = 'Trâu Sắt ơi, mình về nhà thôi. Còn xăng, còn đường, thì còn đi được.'
 def ghe(P):

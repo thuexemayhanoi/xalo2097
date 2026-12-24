@@ -36,7 +36,7 @@ class Nguoi:
             else: assert 'l-' + k in tat, k; D['l-' + k] = w * (1 + G.uniform(-.12, .12)); D['r-' + k] = w * (1 + G.uniform(-.12, .12))
         for k in ('asym-brown-1', 'asym-eye-4', 'asym-eye-7', 'asym-jaw-1', 'asym-mouth-1', 'asym-nose-1', 'asym-cheek-1'):   # lệch nhẹ hai nửa mặt
             for q in [x for x in tat if x.startswith(k)][:2]:
-                if G.random() < .5: D[q] = lech * G.uniform(.25, .7)
+                if G.random() < .5: D[q] = lech * G.uniform(.25, .7) * (.45 if 'eye' in k else 1)   # mắt lệch ít để không híp một bên
         for k, w in D.items(): TS.load_target(b, str(tat[k]), weight=w, name=k)
         s.thong_so = dict(gioi=gioi, tuoi=tuoi, nang=nang, cao=cao, co=co, chau_a=chau_a, target={k: round(w, 3) for k, w in D.items()}, da=da); HS.set_character_skin(tim('skins', da, 'mhmat'), b, skin_type='MAKESKIN'); s.rig = HS.add_builtin_rig(b, 'default'); s.body = b; s.rig.name = ten_rig or s.ma + '_rig'
         for sub, k, l in (('eyes', 'high-poly', 'Eyes'), ('eyebrows', 'eyebrow001', 'Eyebrows'), ('eyelashes', 'eyelashes01', 'Eyelashes'), ('teeth', 'teeth_base', 'Teeth'), ('tongue', 'tongue01', 'Tongue')): s.them_do(sub, k, l)
@@ -221,8 +221,8 @@ def mat_uot(s, mau=(.10, .052, .028)):
     return s
 def rang_loi(N, K, b, c):
     """Tách răng và lợi theo độ đậm màu của ảnh: răng sáng nhẹ bù khoang miệng tối, lợi hồng sẫm và không phát sáng."""
-    if isinstance(c, tuple): b.inputs['Emission Strength'].default_value = .055; return
-    q = N.new('ShaderNodeSeparateColor'); q.mode = 'HSV'; K.new(c, q.inputs[0]); r = _map(N, K, q.outputs[1], .24, .42, 1, 0); cu = b.inputs['Base Color'].links[0].from_socket; K.new(_tron(N, K, r, (.30, .085, .075), cu), b.inputs['Base Color']); K.new(_mt(N, K, 'MULTIPLY', r, .055), b.inputs['Emission Strength'])
+    if isinstance(c, tuple): b.inputs['Emission Strength'].default_value = .09; return
+    q = N.new('ShaderNodeSeparateColor'); q.mode = 'HSV'; K.new(c, q.inputs[0]); r = _map(N, K, q.outputs[1], .24, .42, 1, 0); cu = b.inputs['Base Color'].links[0].from_socket; K.new(_tron(N, K, r, (.30, .085, .075), cu), b.inputs['Base Color']); K.new(_mt(N, K, 'MULTIPLY', r, .09), b.inputs['Emission Strength'])
 def vl_toc(ten, mau=(.022, .014, .010), nham=.40):
     """Sợi tóc sẫm: Principled đủ giống và nhanh trên CPU; mỗi sợi lệch sáng nhẹ."""
     m = bpy.data.materials.new(ten); m.use_nodes = True; N, K, b = _nut(m); h = N.new('ShaderNodeHairInfo'); bac_ = max(mau) > .12; g = _map(N, K, h.outputs['Random'], 0, 1, .34 if bac_ else .45, 1.75 if bac_ else 2.5); g = _mt(N, K, 'MULTIPLY', g, _map(N, K, h.outputs['Intercept'], 0, .55, .62, 1.12)); c = N.new('ShaderNodeCombineXYZ'); K.new(g, c.inputs[0]); [K.new(_mt(N, K, 'POWER', g, e_), c.inputs[i + 1]) for i, e_ in enumerate((.92, .82))]; K.new(_tron(N, K, 1.0, mau, c.outputs[0], 'MULTIPLY'), b.inputs['Base Color']); b.inputs['Roughness'].default_value = nham; b.inputs['Specular IOR Level'].default_value = .45; b.inputs['Anisotropic'].default_value = .5; m.diffuse_color = (*mau, 1); return m
@@ -240,7 +240,7 @@ def lam_mem(Q, X, v, r):
     k = np.arange(len(X)) if len(X) < 9000 else np.random.default_rng(3).choice(len(X), 9000, replace=False); t = KDTree(len(k)); [t.insert(Vector(X[i]), j) for j, i in enumerate(k)]; t.balance(); w = np.asarray(v)[k]; ra = np.zeros(len(Q))
     for i, q in enumerate(Q): h = [j for _, j, _ in t.find_range(Vector(q), r)]; ra[i] = w[h].mean() if h else 0.
     return ra
-def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True):
+def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True, ben=.0028, kin=False):
     """Tóc ngắn từng sợi: mọc trên da đầu nơi kiểu tóc CC0 phủ, chải theo hướng, chụm lọn ở ngọn. kieu: vuot (vuốt sau), re (rẽ ngôi), dung (húi cua)."""
     G = np.random.default_rng(seed); o = s.phu[key]; P = hinh_goc(s); H = hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .085, L.z + .02)); gi = s.body.vertex_groups['body'].index if 'body' in s.body.vertex_groups else None
     me = s.body.data; tai = dinh_tai(); F = [q for q in me.polygons if P[q.vertices[0]][2] > L.z - .10 and q.vertices[0] < 13380 and not all(v in tai for v in q.vertices)]; T = []
@@ -253,7 +253,7 @@ def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lec
     elif kieu == 're': d = np.stack([np.where(X[:, 0] < -.028, -1.0, 1.0), np.full(n, .35), np.zeros(n)], 1)
     else: d = np.stack([G.normal(0, .5, n), G.normal(.3, .5, n), np.zeros(n)], 1)
     d2 = np.stack([np.sign(X[:, 0]) * .05, np.full(n, .55), np.full(n, -1.0)], 1); d = d * tren[:, None] + d2 * (1 - tren)[:, None]; d += G.normal(0, .13, (n, 3)); d -= (d * Z).sum(1)[:, None] * Z; d /= np.linalg.norm(d, axis=1)[:, None] + 1e-9
-    Ln = (dai[0] * tren + dai[1] * (1 - tren) * (1 - gay) + dai[2] * gay) * G.uniform(.62, 1.18, n); al = anh_alpha(o); mep = np.array([1.0 if sau(p) else (lambda h: al(h[0], h[2]))(th.find_nearest(Vector(p))) for p in X]); mep = np.clip((lam_mem(X, X, mep, .011) - .24) * 3.2, 0, 1) if kieu == 'dung' else mep; giu_ = G.random(n) * .55 + .12 < mep; Up = nang * tren + .0028 * (1 - tren)
+    Ln = (dai[0] * tren + dai[1] * (1 - tren) * (1 - gay) + dai[2] * gay) * G.uniform(.62, 1.18, n); al = anh_alpha(o); mep = np.array([1.0 if sau(p) else (lambda h: al(h[0], h[2]))(th.find_nearest(Vector(p))) for p in X]); mep = np.clip((lam_mem(X, X, mep, .011) - .24) * 3.2, 0, 1) if kieu == 'dung' or kin else mep; giu_ = G.random(n) * .55 + .12 < mep; Up = nang * tren + ben * (1 - tren)
     da_ = BVHTree.FromPolygons([Vector(p) for p in P], [tuple(q.vertices) for q in F]); Q = np.zeros((n, pt, 3)); Q[:, 0] = X - Z * .001; D = d.copy(); pos = X.copy(); st = Ln / (pt - 1)
     for j in range(1, pt):
         t = j / (pt - 1); pos = pos + D * st[:, None]; h_ = Up * np.sin(np.pi * min(1, t * .86 + .06)) ** .8 * G.uniform(.75, 1.2, n)

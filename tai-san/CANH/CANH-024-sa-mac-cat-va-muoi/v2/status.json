@@ -1,8 +1,8 @@
 {
   "ma": "CANH-024",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac_luoi_rieng": 837702,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1141308,
   "kich_thuoc_v2_m": [
@@ -60,6 +60,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-024",
   "ghi_chu": "Ba vùng trong một cảnh: đồi cát phía bắc, lòng chảo quanh (-4, 11), vùng muối phía nam. Hố sụt phim 29 mở ở vùng muối",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Hạt muối là khối vuông đều nhau, nhìn gần giống sỏi đúc",
+    "Chữ biển đường (HẾT ĐƯỜNG NHỰA, NƯỚC: 214 KM) có trong mã nhưng không đọc được ở ảnh giao"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: mảng muối trắng nứt, hồ nước mặn phản chiếu, đồi cát, đá đỏ, cột điện, xe tự hành trắng vùi cát, trại của Trâu Sắt",
+    "Ba lớp gần, giữa, xa rõ; dấu hiệu 2097 là xe tự hành trắng bị vùi",
+    "Đường máy 22,7 m, tối đa 7,9 m/s, 120 khung không xuyên vật, gần nhất 1,05 m",
+    "Độ sáng trung bình 3 mức 154/114/81, khác nhau rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh chưa tự đo; status.json ghi 1581 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,55 / 0,3 / 1,7 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

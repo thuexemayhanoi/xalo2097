@@ -1,8 +1,8 @@
 {
   "ma": "CANH-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac_luoi_rieng": 1084963,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1994853,
   "kich_thuoc_v2_m": [
@@ -83,6 +83,34 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-026",
   "ghi_chu": "Rồng Rỉ là MAY-063 đặt rời, tắt đi khi quay lúc chưa ghép tàu. Tháp thành phố ngập đứng ngoài khơi phía bắc",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
-  ]
+    "Nên sửa trước khi quay gần tàu: tấm thép treo tam_thep_treo (11 đến 13,7; 3,5; z 4 đến 6,6) và cáp cap_gara.002 (6,2 đến 13,5; 0,1 đến 5; z 5,3 đến 10,7) xuyên thân tàu MAY-063. Dời tấm treo và cáp ra ngoài mạn tàu trong cong-cu/v2/canh/khu_026.py dòng 88 hoặc dời tàu",
+    "Xe cũ DAOCU-093 tại (34,4; -20,4; 1,3) lồng vào container xanh và vách xưởng: dời ra bãi trống",
+    "Kệ DAOCU-100 tại (31,2; -21,2) cắt vách xưởng thứ tư",
+    "Phao DAOCU-104 tại (24,2; 15,4; 1,7) và (38; 22,6; 2,6) hở dưới 0,5 đến 0,6 m; chưa rõ có treo vào lan can không",
+    "Đường máy: một phần ba đầu bị mạn tàu tối che nửa khung, đoạn cuối quay vào vách container tối"
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: cầu cảng, cần trục, xưởng hàn ngoài trời, tàu Rồng Rỉ, tháp chìm phía xa",
+    "Chữ đúng dấu ở ảnh render: RỒNG RỈ, XÍCH NEO; ĐƯỜNG XA 12 mờ",
+    "Đường máy 22,8 m, tối đa 7,4 m/s, 120 khung không xuyên vật, gần nhất 1,01 m",
+    "Độ sáng trung bình 3 mức 93/82/83; đêm sáng bằng chiều nhưng màu khác rõ",
+    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
+    "RAM đỉnh chưa tự đo; status.json ghi 2387 MiB (dưới 5120)",
+    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,45 / 0,25 / 1,25 (có ghi trong status.json)",
+    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
+    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "153",
+  "cap_nhat": "2026-12-24"
 }

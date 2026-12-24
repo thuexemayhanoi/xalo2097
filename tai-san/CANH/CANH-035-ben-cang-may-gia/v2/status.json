@@ -1,0 +1,65 @@
+{
+  "ma": "CANH-035",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 27980391,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 28305565,
+  "kich_thuoc_v2_m": [
+    5200.0,
+    5200.0,
+    102.2
+  ],
+  "object_v1_giu_ten": 325,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 780,
+  "dao_cu_kho": {
+    "MAY-001": 1,
+    "MAY-035": 2,
+    "DAOCU-106": 1,
+    "DAOCU-107": 1,
+    "DAOCU-102": 1,
+    "DAOCU-099": 1,
+    "DAOCU-098": 1,
+    "DAOCU-060": 1,
+    "DAOCU-104": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.05,
+    0.3,
+    1.15
+  ],
+  "duong_may": "CANH-035_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-035.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 35,
+  "giay_render": {
+    "preview.png": 57.0,
+    "goc-02.png": 46.0,
+    "goc-03.png": 72.0,
+    "goc-04.png": 56.0,
+    "goc-05.png": 62.5,
+    "sang-1-ngay.png": 26.7,
+    "sang-2-hoang-hon.png": 32.2,
+    "sang-3-dem.png": 34.0
+  },
+  "ram_dinh_mib": 2794.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-035",
+  "ghi_chu": "300 máy là bản nhân của 12 lưới gộp (gop_*), mỗi máy một object may_gia_001…300 nên dời, xoay, ẩn từng máy được. Ô đậu V1 vẫn còn trong tệp, đã ẩn"
+}

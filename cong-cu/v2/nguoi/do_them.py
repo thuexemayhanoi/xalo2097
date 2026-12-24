@@ -42,13 +42,21 @@ def mep_buoc(s, key):
         if y < .058: return abs(p[0]) > .030 and p[2] - L.z < float(np.interp(y, X0, Y0)) + k
         return abs(p[0]) > xo[e] - .004 and T2[e].find((0, p[1], p[2]))[2] < .0030 + k * .35
     s.xau_toc = xau; return (0., L.y + .158, L.z + .026)
-def ha_rang(s, tren=.0036, duoi=.0030):
+def ha_rang(s, tren=.0036, duoi=.0030, luoi_=.0045):
     """Hạ hai hàm răng vài mm để há miệng thấy cả răng trên; lúc ngậm miệng môi vẫn che kín."""
     o = s.phu.get('teeth_base')
     if o is None: return
     g = phan(o); P = G.hinh_goc(s, o); tb = {i: P[g == i][:, 2].mean() for i in np.unique(g)}; giua = np.median(P[:, 2]); d = np.array([-(tren if tb[i] > giua else duoi) for i in g]); kb = o.data.shape_keys.key_blocks if o.data.shape_keys else None
     for D in ([k.data for k in kb] if kb else [o.data.vertices]):
         for i, v in enumerate(D): v.co = v.co + Vector((0, 0, d[i]))
+    l = s.phu.get('tongue01')
+    if l is not None and s.ma != 'NGUOI-001':   # nâng lưỡi để há miệng thấy lưỡi hồng, không phải hố đen
+        kb = l.data.shape_keys.key_blocks if l.data.shape_keys else None
+        for D in ([k.data for k in kb] if kb else [l.data.vertices]):
+            for v in D: v.co = v.co + Vector((0, 0, luoi_))
+        for sl in l.material_slots: b = G._nut(sl.material)[2]; b.inputs['Emission Color'].default_value = (.62, .20, .17, 1); b.inputs['Emission Strength'].default_value = .035
+        m = bpy.data.materials.new(s.ma + '_khoang_mieng'); m.use_nodes = True; b = G._nut(m)[2]; b.inputs['Base Color'].default_value = (.20, .035, .03, 1); b.inputs['Roughness'].default_value = .6; b.inputs['Emission Color'].default_value = (.30, .05, .04, 1); b.inputs['Emission Strength'].default_value = .10
+        y0 = P[:, 1].min(); L = Luoi(); V = [Vector((.021 * math.cos(i / 24 * math.tau), y0 + .024 - .006 * abs(math.cos(i / 24 * math.tau)), giua - .006 + .021 * math.sin(i / 24 * math.tau))) for i in range(24)]; L.raw(V + [Vector((0, y0 + .032, giua - .006))], [(i, (i + 1) % 24, 24) for i in range(24)], 0); bo_xuong(s, luoi(s, 'khoang_mieng', L, m), 'head')   # vòm miệng đỏ sẫm thay hố đen
 def ep_toc(s, key, k=.22, tu=.009):
     """Ép khối tóc CC0 sát đầu và cổ hơn, bớt phồng kiểu mũ bảo hiểm."""
     o = s.phu[key]; H = G.hinh_goc(s, o); bv = cay(s, False); n = len(H); D = np.zeros((n, 3))
@@ -92,9 +100,20 @@ def mac(s, key, giu=None, VL=None, luat=None, day=0., nep=1.):
     if VL:
         o.data.materials.clear(); [o.data.materials.append(m) for m in VL]; bang = {q: min(i, len(VL) - 1) for i, q in enumerate(giu)}; me = o.data
         for f in me.polygons: f.material_index = luat(f) if luat else bang[g[f.vertices[0]]]
+    if key == 'male_casualsuit05' and VL and len(VL) > 2 and 2 in giu: lot_nguc(s, o, VL[2])
     if day: d = o.modifiers.new('phong', 'DISPLACE'); d.strength = day; d.mid_level = 0
     if nep: nep_vai(s, o, nep, sum(map(ord, s.ma + key)))
     s.mon = getattr(s, 'mon', []) + [o]; return o
+def lot_nguc(s, o, mt, rong=.075):
+    """Áo casualsuit05 hở giữa ngực và ẩn thân bên dưới: hiện lại dải thân giữa ngực, phủ vải áo trong làm áo lót."""
+    P = G.hinh_goc(s); me = s.body.data; z1, z0 = z_(s, .90), z_(s, .30); C = {i for i in range(13380) if abs(P[i][0]) < rong and z0 < P[i][2] < z1 and P[i][1] < .02}; ten = [m.vertex_group for m in s.body.modifiers if m.type == 'MASK']; n = 0
+    for g in [s.body.vertex_groups[t] for t in ten if t in s.body.vertex_groups]:
+        if g.name == 'body' or 'helper' in g.name.lower(): continue
+        g.remove(sorted(C)); n += 1
+    me.materials.append(mt); k = len(me.materials) - 1
+    for f in me.polygons:
+        if all(v in C for v in f.vertices): f.material_index = k
+    print('LOT_NGUC', s.ma, len(C), ten, n, flush=True)
 def vai_moi(s, ten, mau, **kw): m = G.vai(G.vl(s, ten, mau, .85), mau=mau, bo_anh=True, **kw); m.use_fake_user = True; return m   # MPFB dọn vật liệu chưa gán, phải giữ tới lúc mặc
 def _nguon(s, ao=True, tay=True):
     """Đỉnh dáng gốc, mặt và trọng số của thân cùng áo; tay=False bỏ cánh tay."""
