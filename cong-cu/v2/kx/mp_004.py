@@ -77,8 +77,8 @@ def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở d
     import json, pathlib; from scipy.ndimage import gaussian_filter as mo, map_coordinates as mc
     s = Khi((76, 44, 52), .0100, seed=16, goc=(-.09, -.22, -.21)); NH = json.loads((pathlib.Path(__file__).parent / 'nhip-016.json').read_text())[bt]; r = s.rng; X, Y, Z = s.X; CUM = []
     for a, d, k in NH:   # hướng cả hơi hơi khác nhau; cụm giữa hơi mạnh nhất
-        n = int(70 * d) + 10; hx = r.normal(0, .05), -.16 + r.normal(0, .05)
-        for i in range(n): q = (i + .5) / n; p = math.sin(math.pi * q) ** .6; CUM.append((a + d * q, k * p, 1.0 + .75 * p * k + r.normal(0, .12), hx[0] + r.normal(0, .15), hx[1] + r.normal(0, .15), r.uniform(.8, 1.25)))
+        n = int(150 * d) + 20; hx = r.normal(0, .05), -.16 + r.normal(0, .05)
+        for i in range(n): q = (i + .5) / n; p = math.sin(math.pi * q) ** .6; CUM.append((a + d * q, k * p, max(.30, .70 + .42 * p * k + r.normal(0, .24)), hx[0] + r.normal(0, .20), hx[1] + r.normal(0, .19), r.uniform(.55, 1.25)))
     def on(co, n=(150, 60, 68)): q = mo(r.standard_normal(n), co, mode='wrap'); return q / q.std()
     N1, N2, W = on(4.2), on(1.7), [on(5.0) for _ in range(3)]; D = []
     for f in range(120):
@@ -86,8 +86,8 @@ def kx016(bt):  # hơi thở trong giá lạnh: a nói từng tiếng, b thở d
         for a, k, v, hy, hz, b in CUM:
             u = t - a
             if not 0 < u < 1.9: continue
-            c = 4.6; x = v / c * (1 - math.exp(-c * u)); y = x * hy; z = x * hz + .10 * u * u + .035 * u; x += .05 * u; rr = (.0085 + .145 * x + .022 * math.sqrt(u)) * b; lo = [max(0, int((q - rr * 2.4 - g) / s.dx)) for q, g in zip((x - .055, y, z), s.goc)]; hi = [int((q + rr * 2.4 - g) / s.dx) + 2 for q, g in zip((x - .055, y, z), s.goc)]
+            c = 3.5; x = v / c * (1 - math.exp(-c * u)); y = x * hy; z = x * hz + .10 * u * u + .035 * u; x += .05 * u; rr = (.0075 + .120 * x + .020 * math.sqrt(u)) * b; lo = [max(0, int((q - rr * 2.4 - g) / s.dx)) for q, g in zip((x - .055, y, z), s.goc)]; hi = [int((q + rr * 2.4 - g) / s.dx) + 2 for q, g in zip((x - .055, y, z), s.goc)]
             if any(h <= l for h, l in zip(hi, lo)): continue
-            o = tuple(slice(l, h) for l, h in zip(lo, hi)); d[o] += k * (.012 / rr) ** 1.75 * math.exp(-u / .31) * np.exp(-((X[o] - x + .055) ** 2 + (Y[o] - y) ** 2 + (Z[o] - z) ** 2) / (rr * rr) * 1.5)
-        j = lambda q, vx, vz=0: q[np.ix_((np.arange(s.n[0]) - int(vx * t / s.dx)) % q.shape[0], np.arange(s.n[1]) % q.shape[1], (np.arange(s.n[2]) - int(vz * t / s.dx)) % q.shape[2])]; xa = np.clip((X + .03) / .22, 0, 1.6); P = [s.I[i] + j(W[i], .16, .05) * 2.0 * xa for i in range(3)]; d = mc(d, P, order=1).astype(F); d *= np.clip(1 + (.75 * j(N1, .20, .06) + .50 * j(N2, .24, .07)) * np.clip(.25 + xa, 0, 1.1), 0, 2.6); D.append((d * s.mep).astype(F))
+            o = tuple(slice(l, h) for l, h in zip(lo, hi)); d[o] += k * .50 * (1 - math.exp(-(u / .055) ** 2)) * (.012 / rr) ** 1.6 * math.exp(-u / .34) * np.exp(-((X[o] - x + .055) ** 2 + (Y[o] - y) ** 2 + (Z[o] - z) ** 2) / (rr * rr) * 1.5)
+        j = lambda q, vx, vz=0: q[np.ix_((np.arange(s.n[0]) - int(vx * t / s.dx)) % q.shape[0], np.arange(s.n[1]) % q.shape[1], (np.arange(s.n[2]) - int(vz * t / s.dx)) % q.shape[2])]; xa = np.clip((X + .03) / .22, 0, 1.6); P = [s.I[i] + j(W[i], .16, .05) * 2.0 * xa for i in range(3)]; d = mc(d, P, order=1).astype(F); d *= np.clip(1 + (.80 * j(N1, .20, .06) + .62 * j(N2, .24, .07)) * np.clip(.55 + xa, 0, 1.15), 0, 2.6); d = 1.15 * (1 - np.exp(-d / 1.15)); D.append((d * s.mep).astype(F))
     D = np.stack(D); return s, D, np.zeros_like(D)

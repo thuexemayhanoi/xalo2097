@@ -160,10 +160,13 @@ def ba_lat(D, seed, xs=None, hong=None):
         y = tam(D, o)[0].y
         for x in (-.718, .718): L.box((x, y, .2200), (.300, .170, .012), .002, 1, None, 0); [L.box((x + s * .078, y + s * .045, .2400), (.022, .022, .042), 0, 1, None, 0) for s in (-1, 1)]; [L.box((x + s * .068, y + s * .045, .2520), (.044, .030, .012), .003, 1, (0, 0, 0), 0) for s in (-1, 1)]
     D.them('de_va_dinh', L, gi); return gi
-def da(D, seed, w=1.75, h=.10):
-    m = D.vl('043', .5, .3, 0, 2.2); L = Luoi(); rnd = random.Random(seed); L.grid(26, 40, lambda u, v: Vector(((u - .5) * 2 * w, (v - .5) * 5.9, .110 * max(0, 1 - max(0, abs(2 * u - 1) - .70) / .30) ** .8 + .030 * nz_(u * 17, v * 40) + .014 * nz_(u * 44, v * 96, 3) - .012)), k=0)
-    for _ in range(230): x, y = rnd.uniform(-w * .95, w * .95), rnd.uniform(-2.85, 2.85); s = rnd.uniform(.022, .045); V = [Vector((rnd.uniform(.7, 1.2) * a, rnd.uniform(.7, 1.2) * b_, rnd.uniform(.6, 1) * c_)) * s for a in (-1, 1) for b_ in (-1, 1) for c_ in (-1, 1)]; g = rnd.uniform(0, 3); V = [Matrix.Rotation(g, 3, 'Z') @ v for v in V]; z = .105 * max(0, 1 - max(0, abs(x) / w - .70) / .30) ** .8 + .008; L.raw([v + Vector((x, y, z)) for v in V], [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], 0)
-    D.xemthu('da_ba_lat', L, m, goc=50)
+def da(D, seed, w=1.75, h=.168):
+    """Đá ba lát rải thật từng viên lên lõi đá tối, thoải dần ra mép. Chỉ để chụp, không thuộc lưới của món."""
+    M = [D.paint(c0, c1, ban=.5, xuoc=0, gi=0, rough=.95, coat=0, tl=2.0, ten=t, seed=q) for q, (t, c0, c1) in enumerate((('da_xam', (.16, .155, .15), (.25, .24, .225)), ('da_nau', (.17, .14, .115), (.26, .215, .175)), ('da_toi', (.075, .075, .080), (.13, .128, .125))))]; rnd = random.Random(seed); cao = lambda x, y: h * max(0, min(1, (1.0 - abs(x) / w) / .30)) ** .85 * max(0, min(1, (3.0 - abs(y)) / .20)) ** .6 + .016 * nz_(x * 5, y * 5, 7) * max(0, 1 - abs(x) / w)
+    L = Luoi().grid(40, 90, lambda u, v: Vector(((u - .5) * 2 * w, (v - .5) * 5.62, cao((u - .5) * 2 * w, (v - .5) * 5.62) - .018 if 0 < v < 1 else -.02)), k=2); F6 = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+    for i in range(7600):
+        ra = i % 14 == 0; x = rnd.uniform(-w, w) * (1.10 if ra else 1.0); y = rnd.uniform(-2.99, 2.99); s = rnd.uniform(.016, .034) * (.7 if ra else 1); z = max(0, cao(x, y)); Q = (Matrix.Rotation(rnd.uniform(0, 6.3), 3, 'Z') @ Matrix.Rotation(rnd.uniform(-.6, .6), 3, 'X')); L.raw([Q @ (Vector((rnd.uniform(.55, 1.2) * a, rnd.uniform(.5, 1.05) * b_, rnd.uniform(.45, .9) * c_)) * s) + Vector((x, y, z + s * .32)) for a in (-1, 1) for b_ in (-1, 1) for c_ in (-1, 1)], F6, rnd.choice((0, 0, 0, 1, 1, 2)))
+    D.xemthu('da_ba_lat', L, *M, goc=25)
 
 def d128(D):  # đoạn đường ray: ray chữ I mòn sáng mặt lăn, lập lách và bulông ở mối nối, đế tôn, đinh ray, tà vẹt nứt, cỏ mọc, đá ba lát để xem thử
     gi = ba_lat(D, 128); thep = D.vl('003', .55, .45, .58, 1.2, 4); mon = D.vl('002', .25, .7, .08, 1, 3); [ray3(D, x, thep, mon) for x in (-.718, .718)]; L = Luoi()
@@ -173,7 +176,7 @@ def d128(D):  # đoạn đường ray: ray chữ I mòn sáng mặt lăn, lập 
     D.them('lap_lach', L, gi, D.tron('khe_ray', (.006, .006, .006), .95)); co = D.tron('co', (.10, .14, .035), .85); ck = D.tron('co_kho', (.30, .23, .09), .9); rnd = random.Random(1281); L = Luoi()
     for _ in range(16):
         x, y = rnd.uniform(-1.3, 1.3), rnd.uniform(-2.7, 2.7)
-        for _ in range(6): a = rnd.uniform(0, 6.28); h = rnd.uniform(.10, .26); d = Vector((math.cos(a), math.sin(a), 0)); s = Vector((-d.y, d.x, 0)) * .006; p = Vector((x, y, .09)); m = p + d * h * .22 + Vector((0, 0, h * .7)); L.raw([p - s, p + s, m + s * .7, m - s * .7, p + d * h * .55 + Vector((0, 0, h))], [(0, 1, 2, 3), (3, 2, 4)], 0 if rnd.random() < .5 else 1)
+        for _ in range(6): a = rnd.uniform(0, 6.28); h = rnd.uniform(.10, .26); d = Vector((math.cos(a), math.sin(a), 0)); s = Vector((-d.y, d.x, 0)) * .006; p = Vector((x, y, .15)); m = p + d * h * .22 + Vector((0, 0, h * .7)); L.raw([p - s, p + s, m + s * .7, m - s * .7, p + d * h * .55 + Vector((0, 0, h))], [(0, 1, 2, 3), (3, 2, 4)], 0 if rnd.random() < .5 else 1)
     D.them('co_moc', L, co, ck, goc=180); da(D, 128); return dict(goc=(-34, 18), can=((.55, -.35, .28), .20, -38, 18), phong=1.02, note='Ray đúng khổ và nối tiếp được theo trục Y (dài 5,66 m); đá ba lát chỉ để xem thử')
 
 def d129(D):  # tà vẹt gỗ: nứt dọc đầu, đai chống nứt, hai đế tôn có gờ, đinh ray vuông, lỗ đinh cũ, số khắc, dầu creosote chảy
