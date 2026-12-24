@@ -53,8 +53,9 @@ class Canh(May):
         if gia[0] == gia[1] == gia[2] and not quan: return
         d = (idb.driver_add(path, i) if i >= 0 else idb.driver_add(path)).driver; d.type = 'SCRIPTED'; v = d.variables.new(); v.name = 'm'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = '["muc_sang"]'; d.expression = f'{gia[0]:.5g} if m < 1.5 else ({gia[1]:.5g} if m < 2.5 else {gia[2]:.5g})'
         if quan:
+            nguoc, quan = quan < 0, abs(quan)   # quan âm: chỉ sáng khi quận đó tắt
             if f'quan_{quan}' not in s.sc: s.sc[f'quan_{quan}'] = 1.0
-            v = d.variables.new(); v.name = 'q'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = f'["quan_{quan}"]'; d.expression = f'q * ({d.expression})'
+            v = d.variables.new(); v.name = 'q'; v.targets[0].id_type = 'SCENE'; v.targets[0].id = s.sc; v.targets[0].data_path = f'["quan_{quan}"]'; d.expression = f'{"(1 - q)" if nguoc else "q"} * ({d.expression})'
     def den(s, ten, kieu, loc, gia, col=(1, .85, .65), size=.3, nhin=None, quan=0, **kw):
         """Đèn có ba mức công suất. col là một màu hoặc ba màu theo mức."""
         q = bpy.data.lights.new(f'{s.ma}_{ten}', kieu); o = bpy.data.objects.new(q.name, q); s.cl.objects.link(o); o.location = loc; gia = gia if isinstance(gia, (tuple, list)) else (gia,) * 3; q.energy = gia[0]; s.muc(q, 'energy', gia, quan=quan); C = col if isinstance(col[0], (tuple, list)) else (col,) * 3; q.color = C[0]; [s.muc(q, 'color', [c[i] for c in C], i) for i in range(3)]
