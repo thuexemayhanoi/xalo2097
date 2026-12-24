@@ -1,0 +1,59 @@
+{
+  "ma": "CANH-010",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 435229,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 785770,
+  "kich_thuoc_v2_m": [
+    3800.0,
+    3799.65,
+    358.85
+  ],
+  "object_v1_giu_ten": 69,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 32,
+  "dao_cu_kho": {
+    "DAOCU-093": 4,
+    "DAOCU-094": 3,
+    "MAY-022": 1,
+    "MAY-004": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.55,
+    0.55,
+    1.1
+  ],
+  "duong_may": "CANH-010_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-010.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 10,
+  "giay_render": {
+    "preview.png": 77.9,
+    "goc-02.png": 48.2,
+    "goc-03.png": 32.6,
+    "sang-1-ngay.png": 14.2,
+    "sang-2-hoang-hon.png": 21.7,
+    "sang-3-dem.png": 38.7
+  },
+  "ram_dinh_mib": 1398.7,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-010",
+  "ghi_chu": "Đường và cánh đồng kéo dài khỏi khung 59 m của V1. Bảy khối nền xa của V1 thành bảy nhịp cầu vượt gãy, đúng tâm cũ. Dấu chân là lớp tuyết riêng, dời được theo cảnh",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

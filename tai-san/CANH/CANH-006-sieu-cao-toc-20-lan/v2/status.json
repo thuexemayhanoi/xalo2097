@@ -1,0 +1,62 @@
+{
+  "ma": "CANH-006",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 297237,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 3943440,
+  "kich_thuoc_v2_m": [
+    4000.0,
+    3000.0,
+    418.61
+  ],
+  "object_v1_giu_ten": 603,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 32,
+  "dao_cu_kho": {
+    "DAOCU-093": 2,
+    "DAOCU-094": 2,
+    "DAOCU-088": 3,
+    "MAY-021": 31,
+    "MAY-022": 11,
+    "MAY-023": 10,
+    "MAY-002": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.35,
+    0.75,
+    0.85
+  ],
+  "duong_may": "CANH-006_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-006.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 6,
+  "giay_render": {
+    "preview.png": 66.8,
+    "goc-02.png": 49.0,
+    "goc-03.png": 56.4,
+    "sang-1-ngay.png": 16.5,
+    "sang-2-hoang-hon.png": 18.7,
+    "sang-3-dem.png": 20.9
+  },
+  "ram_dinh_mib": 1594.5,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-006",
+  "ghi_chu": "Mô-đun 200 m nằm trong collection CANH-006_mo_dun_200m, đặt lặp mỗi 200 m theo trục Y; bốn bản lặp sẵn trước và sau. Xe trên đường là bản nhân của kho",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

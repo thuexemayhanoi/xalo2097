@@ -153,3 +153,43 @@ def r106(A, j):
     y = np.zeros(A.n); i, r = (('383828', 1.), ('154725', 1.), ('383828', .84))[j]; A.dat(y, .02, sk(i, r, 3.8, (0, 0, 1)[j]), 1.)
     if j == 2: [A.dat(y, .3 + .19 * q, dai_loc(sk('386196', 1.1 + .05 * (q % 4), .12), 500), .16 * A.g.uniform(.5, 1.)) for q in range(16)]
     return y + (.25, .25, .4)[j] * th(106, A, j)
+# ---- sửa lần cuối theo người kiểm lần 2: bớt lớp tổng hợp che tiếng thật, bỏ 131385, 245581, 144321 (ghép từ bản có giấy phép khác) và 341199 (có giọng loa)
+def nguyen(i, r=1., a=0, b=None, lo=None, hi=None, vao=.02, ra=.15):   # lấy liền một đoạn, không cắt theo sự kiện
+    x = lay(i)[int(a * FS):int(b * FS) if b else None]; x = doi(x, r); x = dai_loc(x, lo, hi) if lo or hi else x; return mep(nho(x, -20.), vao, ra)
+def r013(A, j): return bu(nen(A, '280204', (.72, .76)[j], 130, None, a=(0, 5)[j], deu=.9), (2000, 4, .7)) + .6 * th(13, A, j)
+_r022 = r022
+def r022(A, j):
+    if j == 1: return _r022(A, j)
+    y = np.zeros(A.n)
+    if j == 0: A.dat(y, .02, mep(sk('127981', 1.15, 1.85), .01, .3), 1.); A.dat(y, 1.55, mep(sk('127981', 1.04, 2.), .18, .3), 1.)
+    else: A.dat(y, .02, nguyen('339137', 1., vao=.02, ra=.2), 1.)
+    return bu(y, (1800, 3, 1.1), (60, -5, .8)) * A.bao((0, 0), (.04, 1), (3.35, 1), (3.6, 0))
+def r038(A, j):
+    y = .12 * th(38, A, j); d = (1.7, 1.5, 1.9)[j]; x = nguyen('340648', (1., 1.12, .9)[j], 0, None, 110, None, .1, .1); n = int(d * FS); x = x[:n] if len(x) >= n else vong(type(A)(d, False, j), x); A.dat(y, .1, mep(x * np.linspace(.6, 1, len(x)), .12, .06), 1.)
+    A.dat(y, d + .1, sk('340632', 1.15 + .1 * j, .6), .75); A.dat(y, d + .16, mep(nho(dai_loc(A.g.standard_normal(int(.4 * FS)), 1500, 9000) * np.exp(-np.arange(int(.4 * FS)) / FS / .1)), .01, .1), .22); return y
+def r039(A, j):
+    y = np.zeros(A.n); A.dat(y, .05, sk(('340647', '340711', '340647')[j], (.8, .85, .7)[j], 2.6), 1.); A.dat(y, (1.7, 1.7, 1.5)[j], sk(('398077', '398077', '388568')[j], (1., 1., .95)[j], 1.2), (.6, .6, .9)[j]); return y + (.8, .8, .3)[j] * th(39, A, j)
+def r042(A, j):
+    b = A.bao((0, 0), (.12, 1), (2.25, 1), (2.45, 0)); m = nen(A, ('395042', '395041', '395042')[j], (.8, .9, 1.1)[j], 200, 2200, a=(0, 0, 3)[j], b=(4, 5, 6.7)[j], deu=.8); md = (13, 9, 17)[j]; y = .42 * m * (.55 + .45 * np.clip(np.sin(TAU * md * A.t), 0, 1)) * b
+    x = lay(('386208', '376195', '386202')[j]); x = nho(vong(type(A)(2.3, True, j + 1), chan(x), min(.05, len(x) / FS * .2)), -20.); A.dat(y, .1, mep(x, .02, .1), 1.); return chan(y, 3.5)
+def r065(A, j):
+    y = np.zeros(A.n); r0 = (.6, .66, .54)[j]
+    for q, (t, a) in enumerate(((.05, .7), (.5, .55), (.95, .6), (1.3, .5))): A.dat(y, t + .05 * j * (q % 2), sk('340534', r0 * (1. + .07 * (q % 3)), 1.2), a)
+    if j == 1: A.dat(y, .05, mep(sk('156193', .8, 1.6, 0, 120), .05, .2), .9)
+    t = 1.6 + .12 * j; A.dat(y, t, sk('340534', r0 * .9, 1.4), 1.15); A.dat(y, t, sk('386213', .55, 1.1, 0, 70), .7); return y
+def r067(A, j):
+    y = .3 * th(67, A, j); n = 3 if j == 1 else 4; b = (.62, .8, .58)[j]; x = nguyen('340652', (.8, .7, .9)[j], 0, None, 110, None)
+    for k in range(n):
+        t = .05 + b * k; o = int((.35 * k * FS)) % max(1, len(x) - int(.45 * FS)); A.dat(y, t, mep(x[o:o + int(.42 * FS)], .05, .08), 1.); A.dat(y, t + .4, sk('386196', .8, .18, 0, 250), .4)
+    return dai_loc(y, 110)
+def r081(A, j): x = nen(A, '165345', (.95, .8)[j], 90, None, a=(0, 6)[j], deu=.9); return x * song(A, 2 + j, 5, j) + .12 * cat_nhieu(A, 1500, 6000, 2) * song(A, 3, 6, 1 + j)
+def r086(A, j):
+    y = np.zeros(A.n); K = (((.05, '135446', 1., 1.), (1.9, '405634', .8, .25)), ((.05, '135446', .85, 1.), (2.1, '135445', .8, .3)), ((.05, '135445', .8, 1.), (1.6, '405634', .8, .35)))[j]
+    for t, i, r, a in K: A.dat(y, t, sk(i, r, 1.6, 0, 90, None, ra=.3), a)
+    return y * A.bao((0, 1), (3.2, 1), (3.75, .0))
+def r103(A, j): return nen(A, '165345', (.8, .68)[j], 80, 2500, a=(0, 6)[j], deu=.95) * song(A, 2 + j, 6, 2 * j) + (.42, .36)[j] * nen(A, '320061', (1., .92)[j], 1500, None, a=(0, 4)[j], deu=.95) * song(A, 3, 4, 1 + j)
+def r112(A, j): r, a = ((1., .5), (.95, 2.6), (1.05, 8.))[j]; y = np.zeros(A.n); A.dat(y, .02, nguyen('244591', r, a, a + 3.2 * r, 150, None, .04, .35), 1.); return chan(y, 3.6)
+_r132 = r132
+def r132(A, j):
+    if j: return _r132(A, j)
+    y = .7 * th(132, A, 0); [A.dat(y, t, sk(i, r, dd, q), a) for t, i, r, dd, q, a in ((.25, '136629', .5, 4., 0, .9), (.8, '164747', .75, 5., 1, .7), (1.8, '164764', .6, 5., 0, .6))]; return y

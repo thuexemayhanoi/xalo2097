@@ -1,0 +1,54 @@
+{
+  "ma": "CANH-005",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 126366,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 126366,
+  "kich_thuoc_v2_m": [
+    900.0,
+    1400.0,
+    230.0
+  ],
+  "object_v1_giu_ten": 287,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 88,
+  "dao_cu_kho": {},
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    0.8,
+    1.0,
+    1.15
+  ],
+  "duong_may": "CANH-005_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-005.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 5,
+  "giay_render": {
+    "preview.png": 128.6,
+    "goc-02.png": 93.3,
+    "goc-03.png": 74.1,
+    "sang-1-ngay.png": 46.0,
+    "sang-2-hoang-hon.png": 37.2,
+    "sang-3-dem.png": 53.0
+  },
+  "ram_dinh_mib": 1006.3,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-005",
+  "ghi_chu": "Nhiễu trên màn hình là dấu vết của Bóng Trắng, dựng bằng vật liệu thủ tục. Trần, tường phải, tường trước là object thêm, tắt được khi lùi máy. Tủ cuối bên phải dựng thấp để nằm dưới phòng lõi",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
