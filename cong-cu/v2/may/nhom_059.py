@@ -20,7 +20,7 @@ def lan_can(L, P, k, cao=1.1, r=.035, k2=None):
     P = [Vector(p) for p in P]; [L.tube([p, p + Z * cao], r, 5, k) for p in P]; [L.tube([p + Z * h for p in P], r * (1 if h == cao else .7), 4, k if k2 is None else k2, cap=False) for h in (cao, cao * .52)]
 
 def m059(D):  # cẩu cổng Ông Tướng: bốn chân giàn đứng trên cụm bánh lái được, dầm hộp giàn 26 m, xe con chạy ngang, quân cờ TƯỚNG làm biển hiệu, nhà container treo dưới móc
-    _dem_mat(D); rnd = random.Random(59); B = bo_xuong(D, ((.090, .105, .115), (.17, .185, .19)), 59.0, gi=.42, ban=.55); pc = lambda c, s, t, **k: D.paint(c, tuple(min(1, q * 1.4 + .03) for q in c), **{**dict(lot=(.17, .075, .040), rough=.60, ban=.55, xuoc=.55, gi=.45, tl=.10, seed=59 + s, ten=t, coat=0, chip=-.03), **k})
+    _dem_mat(D); rnd = random.Random(59); B = bo_xuong(D, ((.090, .105, .115), (.17, .185, .19)), 59.0, gi=.42, ban=.55); pc = lambda c, s, t, **k: D.paint(c, tuple(min(1, q * 1.4 + .03) for q in c), **{**dict(lot=(.17, .075, .040), rough=.60, ban=.68, xuoc=.65, gi=.68, tl=.07, seed=59 + s, ten=t, coat=0, chip=.008), **k})
     VA = pc((.430, .235, .035), .1, 'cau_vang_dat'); VS = pc((.300, .165, .030), .2, 'cau_vang_sam'); XT = pc((.075, .110, .125), .3, 'cau_xam_than'); GO = pc((.400, .240, .100), .4, 'quan_co_go', lot=(.12, .06, .03), gi=0, tl=.3); DO = pc((.330, .030, .018), .5, 'quan_co_do', gi=.1, tl=.3); NH = pc((.045, .200, .190), .6, 'nha_xanh', tl=.35); am = D.tron('cua_am', (1, .62, .28), .4, 0, 3.2); pha = D.tron('den_pha', (1, .90, .72), .3, 0, 9.0); den_do = D.tron('den_canh_bao', (1, .05, .02), .35, 0, 7.0); den_ = B['toi']
     # ===== cụm bánh: 16 bánh lốp gai to, mâm lõm, moay ơ bu lông; mỗi cụm lái được
     src = {}
@@ -120,4 +120,4 @@ def m059(D):  # cẩu cổng Ông Tướng: bốn chân giàn đứng trên cụ
                 nh_ = [w for w in con if abs(D.bb(w)[0].y - y) < .3 and (D.bb(w)[0].x - c.x) * sx > 0]
                 if nh_: D.xoay(f'banh_{i + 1}_{"truoc" if y < c.y else "sau"}_{"trai" if sx < 0 else "phai"}', (c.x + sx * 1.1, D.bb(nh_[0])[0].y, 1.89), 'X', nh_, lambda t: 360 * t, e)
     D.chung_goc(*[m for m in {id(m): m for m in [VA, VS, B['gam'], XT]}.values() if 'THONG_SO' in m.node_tree.nodes])
-    return dict(goc=((-32, 6), (34, 3), (148, 9), (90, 4)), can=((-3.2, -2.2, 53.0), .17, -34, -4), lens=30, khung=48, note='Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.')
+    return dict(may={'nen': -24, 'preview.png': ((-39, -67, 3.0), (1.0, 0, 28.6), 23.5), 'goc-02.png': ((50, -58, 5), (0, 0, 28.6), 23.5), 'goc-03.png': ((37, 68, 7), (0, 0, 28.6), 23.5), 'goc-04.png': ((-12, -27, 8.5), (1.5, 0, 10.5), 26), 'can-canh.png': ((-16, -27, 41), (-2.2, 0, 52.2), 34)}, lens=30, khung=48, note='Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.')

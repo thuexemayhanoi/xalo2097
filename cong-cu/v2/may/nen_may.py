@@ -106,7 +106,7 @@ class May(DaoCu):
         if may:   # món rất dài: đặt máy quay bằng tay để thân lùi xa theo phối cảnh thay vì thu cả đoàn thành một vạch
             for i, (q, n, az) in enumerate(C):
                 if n in may: p, d, ln = may[n]; dat_(q, p, d, ln); q.data.clip_start = .05; q.data.clip_end = 4000; C[i] = (q, n, math.degrees(math.atan2(p[0] - d[0], -(p[1] - d[1]))))
-            az0 = C[0][2]
+            az0 = C[0][2] - may.get('nen', 0)   # 'nen': xoay thêm phông nền (độ) khi ống kính rộng nhìn quá mép phông
         N = khung if s.khop else 0
         if canh_nen: canh_nen(s, B, san)
         if truoc is None: truoc = lambda n, q: None
@@ -135,7 +135,7 @@ class May(DaoCu):
             if may and 'clip' in may: q.parent = None; q.data.clip_start = .05; q.data.clip_end = 4000
             for f in range(1, N + 1):
                 if may and 'clip' in may: dat_(q, *may['clip']((f - 1) / (N - 1))); [q.keyframe_insert(k, frame=f) for k in ('location', 'rotation_euler')]
-                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai; san.keyframe_insert('rotation_euler', index=2, frame=f)
+                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai + R(may.get('nen', 0) if may else 0); san.keyframe_insert('rotation_euler', index=2, frame=f)
             sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 480, 270; cy.samples = 6; t0 = time.monotonic()
             for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '8', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'

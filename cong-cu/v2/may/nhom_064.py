@@ -5,6 +5,8 @@ X, Y, Z = Vector((1, 0, 0)), Vector((0, 1, 0)), Vector((0, 0, 1))
 
 def dung_chung(D, o, src):
     """Vật V1 cùng cỡ dùng chung một lưới; vị trí riêng vẫn giữ."""
+    if o.type != 'MESH':   # đường cong V1: giữ làm khung gốc, lưới mới là con của nó
+        o2 = bpy.data.objects.new(o.name + '_luoi_v2', src.data); D.col.objects.link(o2); o2.parent = o; o2.matrix_parent_inverse = Matrix.Identity(4); o.data = o.data.copy(); o.data.bevel_depth = 0; o.data.extrude = 0; D.done.add(o.name); D.new.append(o2); return o2
     a, b = o.matrix_world, src.matrix_world; assert max(abs(a[i][j] - b[i][j]) for i in range(3) for j in range(3)) < 1e-4, o.name; o.data = src.data; [o.modifiers.remove(q) for q in list(o.modifiers)]; D.done.add(o.name); return o
 def doi_mau(o, thay):
     """Đổi vật liệu riêng cho một vật trong khi vẫn dùng chung lưới: thay = {ô: vật liệu}."""

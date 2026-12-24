@@ -1,0 +1,75 @@
+{
+  "ma": "MAY-063",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 100250,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    7.388,
+    34.0,
+    14.435
+  ],
+  "kich_thuoc_v2_m": [
+    7.575,
+    33.923,
+    14.4
+  ],
+  "object_v1_giu_ten": 193,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 14,
+  "khop": [
+    "MAY-063_khop_ra_da",
+    "MAY-063_khop_den_pha_trai",
+    "MAY-063_khop_den_pha_phai",
+    "MAY-063_khop_gian_moc",
+    "MAY-063_khop_moc_keo",
+    "MAY-063_khop_tang_toi",
+    "MAY-063_khop_chan_vit",
+    "MAY-063_khop_banh_lai_nuoc"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-063.blend"
+  ],
+  "vat_lieu": [
+    "MAY-063_VL-001",
+    "MAY-063_VL-002",
+    "MAY-063_VL-007.001",
+    "MAY-063_VL-017",
+    "MAY-063_VL-021",
+    "MAY-063_chu_son",
+    "MAY-063_dai_lai_kem",
+    "MAY-063_gam_xe",
+    "MAY-063_san_tau",
+    "MAY-063_sat_gi",
+    "MAY-063_son_dam",
+    "MAY-063_vo_do_gach",
+    "MAY-063_vo_tau_do_ri",
+    "MAY-063_vo_tau_nau",
+    "MAY-063_vo_vang_dat",
+    "MAY-063_vo_xam",
+    "MAY-063_vo_xanh_bien",
+    "MAY-063_vo_xanh_ket"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 63,
+  "giay_render": {
+    "preview.png": 29.9,
+    "goc-02.png": 25.06,
+    "goc-03.png": 24.32,
+    "goc-04.png": 30.46,
+    "can-canh.png": 114.15,
+    "turn.mp4": 246.5
+  },
+  "ram_dinh_mib": 1044.1,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-063",
+  "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái."
+}

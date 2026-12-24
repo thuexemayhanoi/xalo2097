@@ -1,0 +1,83 @@
+{
+  "ma": "MAY-068",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 132098,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    3.311,
+    95.818,
+    3.925
+  ],
+  "kich_thuoc_v2_m": [
+    3.287,
+    96.101,
+    4.286
+  ],
+  "object_v1_giu_ten": 283,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 7,
+  "khop": [
+    "MAY-068_khop_truc_01",
+    "MAY-068_khop_truc_02",
+    "MAY-068_khop_truc_03",
+    "MAY-068_khop_truc_04",
+    "MAY-068_khop_truc_05",
+    "MAY-068_khop_truc_06",
+    "MAY-068_khop_truc_07",
+    "MAY-068_khop_truc_08",
+    "MAY-068_khop_truc_09",
+    "MAY-068_khop_truc_10",
+    "MAY-068_khop_truc_11",
+    "MAY-068_khop_truc_12",
+    "MAY-068_khop_truc_13",
+    "MAY-068_khop_truc_14",
+    "MAY-068_khop_truc_15",
+    "MAY-068_khop_truc_16",
+    "MAY-068_khop_truc_17",
+    "MAY-068_khop_truc_18",
+    "MAY-068_khop_truc_19",
+    "MAY-068_khop_truc_20",
+    "MAY-068_khop_can_dien_duoi",
+    "MAY-068_khop_can_dien_tren",
+    "MAY-068_khop_cua_toa_1"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-068.blend"
+  ],
+  "vat_lieu": [
+    "MAY-068_VL-001",
+    "MAY-068_VL-007.001",
+    "MAY-068_VL-007.002",
+    "MAY-068_VL-017",
+    "MAY-068_VL-017.001",
+    "MAY-068_VL-021.001",
+    "MAY-068_VL-033",
+    "MAY-068_chi_cam",
+    "MAY-068_dai_xanh_dem",
+    "MAY-068_gam_xe",
+    "MAY-068_sat_gi"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 68,
+  "giay_render": {
+    "preview.png": 20.62,
+    "goc-02.png": 13.5,
+    "goc-03.png": 11.42,
+    "goc-04.png": 12.15,
+    "can-canh.png": 35.52,
+    "turn.mp4": 238.9
+  },
+  "ram_dinh_mib": 979.6,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-068",
+  "ghi_chu": "Đầu máy mũi nhọn và 8 toa dùng chung lưới, cửa sổ sáng tối khác nhau theo toa. Khớp: 20 trục bánh, cần lấy điện hai khúc, cửa toa 1 trượt."
+}
