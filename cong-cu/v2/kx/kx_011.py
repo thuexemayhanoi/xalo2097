@@ -138,29 +138,77 @@ def k012(D):  # bê tông sập nhiều lớp: góc nhà ba sàn, sàn trên rơ
     vl = D.vl_khoi('bui_be_tong', (.43, .40, .355), 1.05, hap=(.32, .295, .26), di=.35, hat=1.5, mon=.42, troi=(.2, -.6, .5), tro=.42); [D.khoi(k, vl, nang=((-6, -5, 5), 1.5)) for k in 'ab']; D.dat('DAOCU-093', *XE); D.dat('DAOCU-080', *RAO)
     return dict(goc=((-7.4, -13.2, 1.8), (.1, 1.6, 4.1), 26), phoi=.05, anh=(38, 44), spp=9, buoc_tich=2, note='a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất')
 
+def buoc_goc(m, k):
+    """Bản sao vật liệu đọc tọa độ và pháp tuyến lúc tấm còn phẳng (vt0, pt0), nên vân sơn, gỉ bám theo thép khi thép cong."""
+    m = m.copy(); m.name = f'{m.name.split(".")[0]}_bam_{k}'
+    def sua(nt):
+        N, K = nt.nodes, nt.links; A = {}
+        def at(t):
+            if t not in A: A[t] = N.new('ShaderNodeAttribute'); A[t].attribute_name = t
+            return A[t].outputs['Vector']
+        for l in list(K):
+            a, b = l.from_node, l.to_node; t = 'vt0' if (a.type == 'TEX_COORD' and l.from_socket.name == 'Object') or (a.type == 'NEW_GEOMETRY' and l.from_socket.name == 'Position') else 'pt0' if a.type == 'NEW_GEOMETRY' and l.from_socket.name == 'Normal' and b.type in ('VECT_TRANSFORM', 'SEPXYZ') else None
+            if t: d = l.to_socket; K.remove(l); K.new(at(t), d)
+        for q in N:
+            if q.type == 'GROUP' and q.node_tree: q.node_tree = q.node_tree.copy(); sua(q.node_tree)
+    sua(m.node_tree); return m
+
+def vien_tran(m, tran, tien):
+    """Viền thép trần dọc mép rách, chỉ lộ ra khi vết rách đã chạy tới (tien: danh sách khung, độ rách)."""
+    nt = m.node_tree; N, K = nt.nodes, nt.links; o = next(q for q in N if q.type == 'OUTPUT_MATERIAL'); cu = o.inputs[0].links[0].from_socket; b = N.new('ShaderNodeBsdfPrincipled'); g = next(q for q in tran.node_tree.nodes if q.type == 'BSDF_PRINCIPLED'); [setattr(b.inputs[t], 'default_value', g.inputs[t].default_value) for t in ('Base Color', 'Roughness', 'Metallic')]
+    def at(t): q = N.new('ShaderNodeAttribute'); q.attribute_name = t; return q
+    def tinh(op, x, y, kep=False):
+        q = N.new('ShaderNodeMath'); q.operation = op; q.use_clamp = kep
+        for i, v in enumerate((x, y)): (K.new(v, q.inputs[i]) if isinstance(v, bpy.types.NodeSocket) else setattr(q.inputs[i], 'default_value', v))
+        return q.outputs[0]
+    ng = N.new('ShaderNodeTexNoise'); ng.inputs['Scale'].default_value = 26; ng.inputs['Detail'].default_value = 5; K.new(at('vt0').outputs['Vector'], ng.inputs['Vector']); r = tinh('ADD', tinh('MULTIPLY', tinh('SUBTRACT', ng.outputs[0], .38), .17), .012); f1 = tinh('MULTIPLY', tinh('SUBTRACT', r, at('mep').outputs['Fac']), 260, True); v = N.new('ShaderNodeValue'); v.name = 'do_rach'
+    for f, x in tien: v.outputs[0].default_value = x; v.outputs[0].keyframe_insert('default_value', frame=f)
+    f2 = tinh('MULTIPLY', tinh('SUBTRACT', v.outputs[0], at('ra').outputs['Fac']), 30, True); x = N.new('ShaderNodeMixShader'); K.new(tinh('MULTIPLY', f1, f2), x.inputs[0]); K.new(cu, x.inputs[1]); K.new(b.outputs[0], x.inputs[2]); K.new(x.outputs[0], o.inputs[0])
+
 def k013(D):  # thép bị bẻ cong rồi rách: tấm thép tường tàu bị đẩy phồng, rách theo mép răng cưa rồi bung hai cánh
     san(D, '031', 12, .6, .5, y0=-6, y1=6); D.phong((.050, .060, .075), (.010, .013, .019), y=5.6, cao=7); thep = D.vl('002', .6, .6, .5, 1.0, 2); son = D.vl('004', .6, .6, .45, 1.0, 4); trong = D.vl('014', .5, .5, .4); W, H, z0 = 2.2, 1.7, .35; L = Luoi(); [L.box((e * (W / 2 + .09), .02, z0 + H / 2), (.20, .20, H + .5), .012, 2) for e in (-1, 1)]; [L.box((0, .02, z0 + H / 2 + e * (H / 2 + .09)), (W + .12, .185, .20), .012, 2) for e in (-1, 1)]
     for i in range(9): [L.hexb((-W / 2 + .02 + (W - .04) * i / 8, -.082, z0 + H / 2 + e * (H / 2 + .09)), .020, .016, '-Y') for e in (-1, 1)]
-    [L.hexb((e * (W / 2 + .09), -.082, z0 + .12 + (H - .24) * i / 6), .020, .016, '-Y') for i in range(7) for e in (-1, 1)]; D.them('khung', L, thep); L = Luoi().box((0, 1.0, 1.4), (4.6, .1, 3.4), 0, 1); D.them('vach_sau', L, trong); G = np.random.default_rng(13); nx, nz = 40, 60; zz = np.linspace(0, H, nz + 1); rang = .035 * np.sin(zz * 9 + 1) + .020 * np.sin(zz * 31) + G.normal(0, .010, nz + 1); rang[[0, -1]] *= .3; u = np.linspace(0, 1, nx + 1) ** 1.5; tau = lambda f, a, b: float(np.clip((f - a) / (b - a), 0, 1)); mem = lambda q: q * q * (3 - 2 * q)
-    def tam(f, e, mat, k):
-        """e=-1 cánh trái, +1 cánh phải; mat dày hai mặt. Trả đỉnh lưới (nz+1)×(nx+1)."""
-        cong = mem(tau(f, 8, 46)) if k == 'a' else mem(tau(f, 6, 80)); Z = zz[:, None] * np.ones(nx + 1); mep = rang[:, None]; X = np.where(e < 0, mep + (-W / 2 - mep) * u, mep + (W / 2 - mep) * u); c = H * (.52 if k == 'a' else .60); bien = np.clip(np.abs(X) / (W / 2), 0, 1); B = (1 - bien ** 2) ** 1.3 * np.sin(np.pi * np.clip(Z / H, 0, 1)) ** .8; Y = -.30 * cong * B - .018 * np.sin(X * 13 + 1) * np.sin(Z * 11) * cong * B; mo = np.clip((mem(tau(f, 40, 78)) if k == 'a' else mem(tau(f, 84, 118)) * .45) * 1.55 - np.abs(Z - c) / (H * .52), 0, 1); mo = mo ** .75; s = np.abs(X - mep); Lw = .62; q = np.clip(1 - s / Lw, 0, 1); goc_ = mo * 1.9 * q ** 1.0; th = goc_; d = Lw * q; lech = mo * d; X2 = X + e * lech * (1 - np.cos(th * .9)) * 1.0; Y2 = Y - lech * np.sin(th * .75 + .25) * 1.02 - .02 * mo * np.sin(Z * 23) * q; Zr = Z + .05 * mo * q * np.sin(Z * 7); return np.stack([X2, Y2 + mat, Zr + z0], 2)
-    def tao(ten, e, mat, vl, k):
-        L = Luoi().grid(nx, nz, lambda a, b: Vector(((mm := tam(1, e, mat, k))[round(b * nz), round(a * nx)]))) if False else None; V = tam(1, e, mat, k).reshape(-1, 3); F = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(nz) for i in range(nx)]; F = F if (e > 0) == (mat <= 0) else [f[::-1] for f in F]; me = bpy.data.meshes.new(f'{D.ma}_{ten}'); me.from_pydata(V.tolist(), [], F); uv = me.uv_layers.new(name='UVMap'); vi = np.zeros(len(me.loops), int); me.loops.foreach_get('vertex_index', vi); uv.data.foreach_set('uv', np.stack([V[vi, 0], V[vi, 2]], 1).ravel()); me.polygons.foreach_set('use_smooth', [True] * len(F)); me.materials.append(vl); o = bpy.data.objects.new(me.name, me); D.vao(o, k); o.shape_key_add(name='goc'); KF = [1, 8, 16, 24, 32, 40, 45, 50, 56, 62, 70, 78] if k == 'a' else [1, 6, 20, 34, 48, 62, 80, 88, 96, 104, 112, 118]; K_ = []
-        for f in KF[1:]: s = o.shape_key_add(name=f'k{f}'); s.data.foreach_set('co', tam(f, e, mat, k).ravel().astype(np.float32)); K_.append(s)
+    [L.hexb((e * (W / 2 + .09), -.082, z0 + .12 + (H - .24) * i / 6), .020, .016, '-Y') for i in range(7) for e in (-1, 1)]; D.them('khung', L, thep); L = Luoi().box((0, 1.0, 1.4), (4.6, .1, 3.4), 0, 1); D.them('vach_sau', L, trong); G = np.random.default_rng(13); nx, nz = 44, 96; zz = np.linspace(0, H, nz + 1)
+    # đường rách gãy khúc: các đoạn thẳng dài ngắn khác nhau, thêm răng nhỏ
+    kz = np.concatenate([[0], np.cumsum(G.uniform(.035, .13, 40))]); kz = kz[kz < H - .04]; kz = np.append(kz, H); kx = G.uniform(.018, .055, len(kz)) * np.where(np.arange(len(kz)) % 2, 1, -1) + .03 * np.sin(kz * 3 + 1); kx[[0, -1]] *= .3; rang = np.interp(zz, kz, kx) + G.normal(0, .0035, nz + 1); u = np.linspace(0, 1, nx + 1) ** 1.6; rs = np.convolve(np.pad(rang, 14, 'edge'), np.hanning(29) / np.hanning(29).sum(), 'valid')   # bản lề cuộn theo đường rách đã làm trơn, răng cưa không hằn thành nếp
+    nep = {e: np.interp(zz, np.linspace(0, H, 10), G.normal(0, 1, 10)) for e in (-1, 1)}; tau = lambda f, a, b: float(np.clip((f - a) / (b - a), 0, 1)); mem = lambda q: q * q * (3 - 2 * q); C_ = dict(a=H * .52, b=H * .60); RA = dict(a=(40, 92, 1.0), b=(80, 118, .47)); mo_ = lambda f, k: mem(tau(f, RA[k][0], RA[k][1])) * RA[k][2]; cong_ = lambda f, k: mem(tau(f, 8, 46)) if k == 'a' else mem(tau(f, 6, 84)); DR = H * .52 * 1.55
+    def phong_(f, k, X, Z): c = cong_(f, k); B = (1 - np.clip(np.abs(X) / (W / 2), 0, 1) ** 2) ** 1.3 * np.sin(np.pi * np.clip(Z / H, 0, 1)) ** .8; return -.30 * c * B - .010 * np.sin(X * 11 + Z * 5 + 1) * np.sin(Z * 7.3 - X * 3) * c * B
+    def tam(f, e, k):
+        """e=-1 cánh trái, +1 cánh phải. Trả (mặt sơn, mặt lưng): cánh cuộn giữ nguyên chiều dài cung, mặt lưng dời theo pháp tuyến đã uốn."""
+        Z = zz[:, None] * np.ones(nx + 1); mep = rang[:, None]; X = mep + (e * W / 2 - mep) * u; Y = phong_(f, k, X, Z); mo = np.clip(mo_(f, k) * 1.55 - np.abs(zz - C_[k]) / (H * .52), 0, 1) ** .75; rung = 1 + .05 * math.exp(-max(0, f - 92) / 11) * math.sin((f - 92) * .52) * (f > 92); X2, Y2 = X.copy(), Y.copy(); s_ = (X - rs[:, None]) * e
+        for j in range(nz + 1):
+            if mo[j] <= 0: continue
+            Lz = .10 + .50 * mo[j]; th = mo[j] * (2.15 if e > 0 else 1.65) * (1 + .07 * nep[e][j]) * rung; v = np.linspace(0, 1.6, 48); a_ = th * np.minimum(v, 1.0) ** 1.15; tich = lambda h: np.concatenate([[0], np.cumsum((h[1:] + h[:-1]) / 2)]) / 47 * 1.6 * Lz; Cx, Cy = tich(np.cos(a_)), tich(np.sin(a_)); I = s_[j] < Lz; t = (Lz - s_[j][I]) / Lz; xb = rs[j] + e * Lz; yb = float(phong_(f, k, np.array(xb), np.array(zz[j]))); X2[j, I] = xb - e * np.interp(t, v, Cx); Y2[j, I] = yb + (Y[j, I] - yb) * (1 - mo[j]) - np.interp(t, v, Cy)
+        P = np.stack([X2, Y2, Z + z0], 2); n = np.cross(np.gradient(P, axis=1) * e, np.gradient(P, axis=0)); n /= np.linalg.norm(n, axis=2, keepdims=True) + 1e-12; return P, P - n * .010
+    KF = dict(a=[1, 8, 14, 20, 26, 32, 40, *range(43, 93, 3), 92, *range(95, 120, 3)], b=[1, 6, 18, 30, 42, 54, 66, 76, 80, *range(83, 119, 3), 118])
+    def tao(ten, e, lung, vl, k):
+        KH = [(lambda P, Q: np.concatenate([Q.reshape(-1, 3), P[:, 0], Q[:, 0]]) if lung else P.reshape(-1, 3))(*tam(f, e, k)) for f in KF[k]]; V = KH[0]; M_ = nx + 1; F = [(j * M_ + i, j * M_ + i + 1, (j + 1) * M_ + i + 1, (j + 1) * M_ + i) for j in range(nz) for i in range(nx)]; F = F if (e > 0) != lung else [f[::-1] for f in F]; nF = len(F)
+        if lung: o0 = M_ * (nz + 1); o1 = o0 + nz + 1; F += [(o0 + j, o0 + j + 1, o1 + j + 1, o1 + j)[::e] for j in range(nz)]   # bề dày thép trần ở mép rách
+        me = bpy.data.meshes.new(f'{D.ma}_{ten}'); me.from_pydata(V.tolist(), [], F); [me.materials.append(m) for m in vl]; me.polygons.foreach_set('material_index', [0] * nF + [1] * (len(F) - nF)); me.polygons.foreach_set('use_smooth', [True] * nF + [False] * (len(F) - nF)); zq = V[:, 2] - z0; mep = np.abs(V[:, 0] - np.interp(zq, zz, rang)); vt = V.copy(); vt[:, 1] = 0
+        for t, kieu, d in (('vt0', 'FLOAT_VECTOR', vt), ('pt0', 'FLOAT_VECTOR', np.tile((0, 1.0 if lung else -1.0, 0), (len(V), 1))), ('mep', 'FLOAT', mep), ('ra', 'FLOAT', np.abs(zq - C_[k]) / DR)): a = me.attributes.new(t, kieu, 'POINT'); a.data.foreach_set('vector' if kieu != 'FLOAT' else 'value', np.asarray(d, np.float32).ravel())
+        o = bpy.data.objects.new(me.name, me); D.vao(o, k); o.shape_key_add(name='goc'); K_ = []
+        for f, v in zip(KF[k][1:], KH[1:]): s = o.shape_key_add(name=f'k{f}'); s.data.foreach_set('co', v.ravel().astype(np.float32)); K_.append(s)
         for i, s in enumerate(K_):
-            f = KF[i + 1]; s.value = 0; s.keyframe_insert('value', frame=KF[i]); s.value = 1; s.keyframe_insert('value', frame=f)
-            if i + 2 < len(KF): s.value = 0; s.keyframe_insert('value', frame=KF[i + 2])
+            f = KF[k][i + 1]; s.value = 0; s.keyframe_insert('value', frame=KF[k][i]); s.value = 1; s.keyframe_insert('value', frame=f)
+            if i + 2 < len(KF[k]): s.value = 0; s.keyframe_insert('value', frame=KF[k][i + 2])
         for q in o.data.shape_keys.animation_data.action.fcurves: [setattr(p, 'interpolation', 'LINEAR') for p in q.keyframe_points]
+    tran = D.tron('thep_moi_rach', (.80, .78, .74), .48, .75)
     for k in 'ab':
-        for e in (-1, 1): n = 't' if e < 0 else 'p'; tao(f'tam_{n}_{k}', e, 0.0, son, k); tao(f'lung_{n}_{k}', e, .006, thep, k)
+        sk, lk = buoc_goc(son, k), buoc_goc(thep, k); vien_tran(sk, tran, [(f, mo_(f, k)) for f in KF[k]])
+        for e in (-1, 1): n = 't' if e < 0 else 'p'; tao(f'tam_{n}_{k}', e, False, [sk], k); tao(f'lung_{n}_{k}', e, True, [lk, tran], k)
     tia = D.vl_sang('tia_lua', [(0, (1, .16, .02)), (.5, (1, .48, .12)), (1, (1, .86, .55))], 40)
-    for k, n, t0, t1, c in (('a', 900, 41, 72, .52), ('b', 260, 85, 112, .60)):  # tia lửa và vảy sơn bật ra ở đầu vết rách
-        g = np.random.default_rng(ord(k)); T = np.sort(g.uniform(t0, t1, n)) / 24; q = (T * 24 - t0) / (t1 - t0); zc = z0 + H * c + g.choice([-1, 1], n) * H * .42 * q; P0 = np.stack([g.normal(0, .02, n), np.full(n, -.28), zc], 1); V = np.stack([g.normal(0, .9, n), -np.abs(g.normal(1.5, .8, n)), g.normal(.8, .9, n)], 1); doi = g.uniform(.25, .8, n)
+    def dau_rach(f, k, h): z = np.clip(C_[k] + h * DR * mo_(f, k), .03, H - .03); x = float(np.interp(z, zz, rang)); return np.array((x, float(phong_(f, k, np.array(x), np.array(z))) - .012, z + z0))
+    for k, n in (('a', 900), ('b', 420)):  # tia lửa bắn ra đúng ở hai đầu vết đang rách, tắt khi đầu rách dừng
+        g = np.random.default_rng(ord(k)); t0 = RA[k][0] + (1 if k == 'a' else 2); fs = np.linspace(t0, RA[k][1], 200); hs = g.choice([-1, 1], n); T = np.zeros(n); P0 = np.zeros((n, 3))
+        for h in (-1, 1): Zt = np.array([dau_rach(f, k, h)[2] for f in fs]); d = np.abs(np.diff(Zt)); w = np.concatenate([[0], np.cumsum(d + (d > 1e-6) * .002)]); I = hs == h; T[I] = np.interp(g.uniform(0, 1, I.sum()), w / w[-1], fs) / 24; P0[I] = [dau_rach(t * 24, k, h) for t in T[I]]
+        t1 = T.max() * 24; P0 += g.normal(0, .006, (n, 3)); V = np.stack([g.normal(0, .9, n), -np.abs(g.normal(1.5, .8, n)), g.normal(.5, .8, n) + hs * .7], 1); doi = g.uniform(.25, .8, n)
         def khung(f, T=T, P0=P0, V=V, doi=doi): t = f / 24 - T; I = (t > 0) & (t < doi); t = t[I, None]; p = P0[I] + V[I] * t; p[:, 2] -= 4.905 * t[:, 0] ** 2; u = V[I].copy(); u[:, 2] -= 9.81 * t[:, 0]; H_ = p[:, 2] > .005; return D.vet(p[H_], u[H_], np.full(H_.sum(), .0011), .020, (1 - t[:, 0] / doi[I])[H_])
-        D.hat(k, 'tia_lua', khung, tia); m = 420; P1 = np.stack([g.uniform(-.5, .5, m), np.full(m, -.22), g.uniform(z0 + .3, z0 + H - .2, m)], 1); T2 = g.uniform(t0 - 24, t1, m) / 24; V2 = np.stack([g.normal(0, .35, m), -g.uniform(.1, .9, m), g.normal(.2, .4, m)], 1); S2 = g.uniform(.004, .014, m); ax = g.normal(size=(m, 3)); ax /= np.linalg.norm(ax, axis=1, keepdims=True); om = g.uniform(4, 14, m)
+        D.hat(k, 'tia_lua', khung, tia)
+        for h in (-1, 1):   # ánh cam đi theo đầu rách, sáng tắt đều, không chớp
+            o = D.den(f'anh_tia_{k}_{"tren" if h > 0 else "duoi"}', 'POINT', (0, 0, 0), 1, (1, .50, .16), .05); D.chon(o, k); [D.dong(o, 'location', lambda f, i=i, h=h, k=k: float(dau_rach(f, k, h)[i]) - (.14 if i == 1 else 0), i) for i in range(3)]; D.dong(o.data, 'energy', lambda f, t0=t0, t1=t1, m=(7.5 if k == 'a' else 5.5): m * mem(tau(f, t0, t0 + 6)) * (1 - mem(tau(f, t1 + 2, t1 + 14))))
+        m = 420; X1, Z1 = g.uniform(-.5, .5, m), g.uniform(.3, H - .2, m); T2 = g.uniform(t0 - 26, t1 + 18, m) / 24; P1 = np.stack([X1, np.array([float(phong_(t * 24, k, np.array(x), np.array(z))) for t, x, z in zip(T2, X1, Z1)]) - .012, Z1 + z0], 1); V2 = np.stack([g.normal(0, .35, m), -g.uniform(.1, .9, m), g.normal(.2, .4, m)], 1); S2 = g.uniform(.004, .014, m); ax = g.normal(size=(m, 3)); ax /= np.linalg.norm(ax, axis=1, keepdims=True); om = g.uniform(4, 14, m)
         a_ = np.cross(ax, (0, 0, 1.0)); a_ /= np.linalg.norm(a_, axis=1, keepdims=True) + 1e-9; dang = np.array([(1, 0, 0), (0, .7, 0), (-.8, 0, 0), (0, -.6, 0)]); V_ = (dang[None] * S2[:, None, None]).reshape(-1, 3)
         def vay(f, P1=P1, T2=T2, V2=V2, ax=ax, om=om, a_=a_):
             t = np.maximum(0, f / 24 - T2); tb = (V2[:, 2] + np.sqrt(V2[:, 2] ** 2 + 2 * 9.81 * (P1[:, 2] - .003))) / 9.81; q = np.minimum(t, tb); p = P1 + V2 * q[:, None]; p[:, 2] -= 4.905 * q * q; nam = t >= tb; Q = hg.q_truc(ax, om * q); Q[nam] = (1, 0, 0, 0); return p, Q, np.where(t > 0, 1.0, 1e-4)
         D.manh(k, 'vay_son', V_, np.repeat(np.arange(m), 4), np.arange(m * 4).reshape(-1, 4), vay, son)
-    D.den('chinh', 'AREA', (-2.4, -2.6, 2.8), 210, (1, .78, .52), .9, (0, 0, 1.2)); D.den('ven', 'AREA', (2.6, -.9, 2.3), 130, (.50, .68, 1), 1.0, (0, -.2, 1.2)); D.den('sau', 'AREA', (0, .85, 1.3), 60, (1, .42, .16), 1.2, (0, -2, 1.2)); D.den('phu', 'AREA', (1.5, -4, 1.2), 40, (.55, .70, 1), 2.0, (0, 0, 1.2)); return dict(goc=((-1.75, -3.1, 1.45), (.02, -.1, 1.15), 34), phoi=.30, anh=(62, 104), spp=12, note='Tấm thép là khóa hình 12 mốc: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược; b cong lâu rồi mới rách một nửa')
+    D.den('chinh', 'AREA', (-2.7, -1.25, 2.6), 230, (1, .86, .66), .6, (0, 0, 1.1)); D.den('ven', 'AREA', (2.6, -.9, 2.3), 130, (.50, .68, 1), 1.0, (0, -.2, 1.2)); D.den('sau', 'AREA', (0, .85, 1.3), 60, (1, .42, .16), 1.2, (0, -2, 1.2)); D.den('phu', 'AREA', (1.5, -4, 1.2), 40, (.55, .70, 1), 2.0, (0, 0, 1.2)); return dict(goc=((-1.75, -3.1, 1.45), (.02, -.1, 1.15), 34), phoi=.30, anh=(68, 106), spp=12, note='Tấm thép là khóa hình: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược giữ nguyên chiều dài, vết tróc sơn bám theo tọa độ lúc còn phẳng; b cong lâu rồi mới rách một nửa. Ghép tia lửa bằng lop-tia-cong.mp4 (chế độ cộng sáng hoặc screen), không dùng tia trong lop-alpha.webm')

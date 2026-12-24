@@ -1,9 +1,9 @@
 {
   "ma": "MAY-066",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 67410,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
+  "tam_giac": 69554,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     9.75,
@@ -12,7 +12,7 @@
   ],
   "kich_thuoc_v2_m": [
     10.04,
-    13.616,
+    13.675,
     11.15
   ],
   "object_v1_giu_ten": 62,
@@ -65,17 +65,49 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 66,
   "giay_render": {
-    "preview.png": 39.09,
-    "goc-02.png": 31.81,
-    "goc-03.png": 27.62,
-    "goc-04.png": 23.98,
-    "can-canh.png": 52.3,
-    "turn.mp4": 263.9
+    "preview.png": 25.89,
+    "goc-02.png": 18.4,
+    "goc-03.png": 18.32,
+    "goc-04.png": 19.31,
+    "can-canh.png": 44.88,
+    "turn.mp4": 296.8
   },
-  "ram_dinh_mib": 995.6,
+  "ram_dinh_mib": 997.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-066",
   "ghi_chu": "Ống trong rút ra để nâng sàn 0,8 m rồi bước từng chân, luôn có ít nhất ba chân chống đất. Khớp: 4 gối cầu, 4 ống lồng, 4 cổ chân, sàn, cần cẩu, cần khoan.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Tường nhà ở phẳng trơn, không đường ghép tấm, nhìn như vữa trát. Thấy ở can-canh.png (305-515, 65-345), rõ nhất mảng tường trống tầng hai. Sửa ở cong-cu/v2/may/nhom_066.py: thêm nẹp hoặc đường hàn chia tấm, vệt gỉ chảy từ mép cửa sổ.",
+    "Vỏ đỏ và vành gối còn đốm trắng rải đều như vụn giấy. Thấy ở can-canh.png (245-385, 400-465) và (365-715, 340-455). Cột cẩu xanh có đốm cam tương tự. Sửa: dồn đốm về mép và gân.",
+    "Lúc bắt đầu và kết thúc bước, các đế đang chống trượt lệch nhau 0,1 đến 0,45 m (khung hoạt hình 11 đến 15 và 47 đến 51). Khi dựng phim nên cắt bỏ hai đoạn này, hoặc sửa cho chân chỉ dời khi đã nhấc.",
+    "Giàn bước tại chỗ. Khi vào cảnh phải cho gốc tiến về -Y khoảng 1,23 m mỗi chu kỳ. Hồ sơ vẫn chưa ghi số này.",
+    "Lồng thang tháp khoan vẫn là khung dây mảnh chìa ra. Thấy ở goc-02.png và goc-04.png, bên phải tháp. Sửa: thêm vòng cách nhau 0,7 đến 0,9 m.",
+    "Cửa sổ sáng vẫn là mảng kem phẳng, không nan, không chiều sâu.",
+    "Ba đèn sàn .007, .012, .013 còn chạm phuy và máy phát. Khó thấy ở trung cảnh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Kiểm lại sau lô 66 (79 điểm). Xem 5 ảnh mới, 12 khung cách đều của turn.mp4 (7,5 giây) và phóng to 9 khung. Phóng to nhà ở, chân, bó ống, biển chữ, tháp khoan. Không dựng ảnh thử.",
+    "LỖI CŨ ĐÃ HẾT: giàn không còn bay. Đo đủ 60 khung: đế chống ở đúng z 0,000, sàn nâng 0,80 m, chân nhấc cao nhất 0,46 m, lúc nào cũng còn ít nhất ba chân chống. Trong clip chân và bóng dính liền.",
+    "LỖI CŨ ĐÃ HẾT: ống ngoài không còn trồi qua vành gối và nuốt đèn đỏ.",
+    "LỖI CŨ ĐÃ HẾT: BC 04 và BỐN CHÂN nằm trên biển nổi, đọc rõ ở goc-02, goc-03, goc-04 và trong clip. Đèn tròn còn bốn cái mỗi hông, không bị gân cắt. Cả 16 đèn sàn nằm trọn trên sàn.",
+    "Bó ống khoan nay sẫm màu, đầu rỗng viền vàng, đọc ra ống. Tường nhà ở hết lỗ rỗ.",
+    "Mở .blend: hệ mét, tỷ lệ 1, đáy z 0. 69.554 tam giác, 10,04 × 13,68 × 11,15 m, 1,45 MB. Đủ object V1, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Cần cẩu, cần khoan: không va nhà ở hay đồ trên sàn ở 6 khung đã đo.",
+    "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); màu mùa 4 rêu và gỉ (3/3); chất liệu (2/3); cùng phim với Trâu Sắt (3/3).",
+    "Không thấy logo, địa danh thật hay dáng chép từ máy có sẵn. Đánh giá bằng mắt, chưa tra ảnh đối chiếu.",
+    "Chưa kiểm: giàn đi trên bùn hoặc nước, cảnh đêm khi đèn sàn sáng, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "69",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-055",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 62734,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -71,5 +71,38 @@
   },
   "ram_dinh_mib": 990.7,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-055",
-  "ghi_chu": "Robot hàn Bác Hai trên ray. Khớp: xe con trượt ray, đế xoay, vai, khuỷu, cổ tay, mỏ hàn, cuộn dây."
+  "ghi_chu": "Robot hàn Bác Hai trên ray. Khớp: xe con trượt ray, đế xoay, vai, khuỷu, cổ tay, mỏ hàn, cuộn dây.",
+  "loi_con_lai": [
+    "Ảnh cận chưa khoe được đầu hàn mòn, dù mô hình có làm. Mỏ chỉ cỡ 30×35 px ở can-canh.png (525-555, 340-375), quanh nó là nền trống. Sửa: đưa máy quay cận tới gần mỏ, nhìn từ phía +X, -Y.",
+    "Đèn soi quay lưng ở mọi ảnh đã giao, nhìn như cục vàng dính vào tay. Thấy ở can-canh.png (357-398, 121-160). Đổi góc cận như trên là hết.",
+    "Chữ BÁC HAI trên đế mòn quá: chữ B mất nét đứng, có gân chen giữa. Ở preview.png (420-445, 318-332) chỉ đọc được BÁC. Sửa: giảm mòn chữ, dời khỏi gân.",
+    "Sơn vàng có vân sọc mờ như gỗ hoặc thạch cao. Nắp khớp đỏ phẳng và sạch, hơi giống đồ chơi. Sửa: bỏ vân sọc, thêm vệt mỡ và xước quanh bu lông.",
+    "Cuộn dây nhìn từ mặt bên có ba lỗ vuông, giống khuôn mặt hoặc ổ cắm. Thấy ở preview.png (293-338, 34-77). Sửa: đổi thành 5 hoặc 6 lỗ tròn đều.",
+    "Đầu ống khí gắn trên xe con cắm nhẹ vào đế xoay khi đế quay (9 đến 75 cặp mặt). Khó thấy ở trung cảnh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem 5 ảnh ở cỡ gốc, ảnh V1, 12 khung cách đều của turn.mp4 (6 giây). Phóng to mỏ hàn, đèn soi, đế, tủ điện, cuộn dây.",
+    "Đủ yêu cầu Excel: một cánh tay công nghiệp gắn trên ray, đầu hàn mòn. Hơn hẳn V1.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn từ phía trước mỏ: miệng mỏ sứt, cháy nâu, bám xỉ, đọc ra ngay. Đèn soi có chóa và bóng thật.",
+    "Mở .blend: hệ mét, tỷ lệ 1, đáy z 0. 62.734 tam giác, 2,29 × 3,43 × 2,33 m, 1,59 MB. Đủ object V1, không vật liệu trống, không thiếu ảnh ngoài.",
+    "Đo khớp ở 12 khung: xe trượt ±0,62 m, không ra khỏi ray. Đế xoay ±34 độ. Vai, khuỷu, cổ tay, mỏ, cuộn dây, bánh xe đều chạy.",
+    "Tay không đụng bình khí, tủ điện hay xe con ở 12 khung đã đo. Dây cáp đi theo khớp, không đứt.",
+    "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); màu mùa 2, vàng và xanh ngọc (3/3); chất liệu (2/3); cùng phim với Trâu Sắt (2/3).",
+    "Không thấy logo, địa danh thật hay dáng chép từ máy có sẵn. Đánh giá bằng mắt, chưa tra ảnh đối chiếu.",
+    "Chưa kiểm: cảnh hàn có tia lửa, cảnh đêm khi bật đèn soi, xuất GLB, chạy lại script với cùng seed."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "69",
+  "cap_nhat": "2026-12-24"
 }
