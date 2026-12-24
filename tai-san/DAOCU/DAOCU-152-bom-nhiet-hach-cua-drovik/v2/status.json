@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-152",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 19600,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
+  "tam_giac": 19884,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     8.0,
@@ -32,14 +32,23 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 39.44,
-    "goc-2.png": 9.14,
-    "can-canh.png": 47.46
+    "preview.png": 27.94,
+    "goc-2.png": 11.07,
+    "can-canh.png": 49.77
   },
-  "ram_dinh_mib": 777.1,
+  "ram_dinh_mib": 784.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: xích lơ lửng trên nóc rồi cụt giữa không trung (preview.png, 158-185 × 125-133 và 629-665 × 107-113; goc-2.png, 126-168 × 69-84 và 339-374 × 27-37; object DAOCU-152_xich). Hạ xích sát thân, vòng qua mặt sau hoặc bắt vào móc.",
+    "LỖI CHÍNH: bu lông giữa biển che chữ MỞ, gỉ đè thêm, dòng KHÔNG MỞ · KHO SỐ 9 đọc không trọn (can-canh.png, 98-123 × 322-347; preview.png, 432-446 × 236-245; object DAOCU-152_bien_bao_do_hoa đè DAOCU-152_chu_chi_canh_luoi_v2). Bỏ bu lông giữa hoặc dời dòng chữ, chừa gỉ khỏi chữ.",
+    "LỖI KÈM: sọc đỏ cảnh báo chìm trong nẹp, chỉ lộ vụn đỏ ở mép (preview.png, 150-330 × 148-161, 400-699 × 133-150, 146-418 × 294-320, 400-699 × 270-297; object DAOCU-152_soc_do). Đẩy ra trước 3 đến 5 mm.",
+    "LỖI KÈM: cả khối đọc ra thùng hàng niêm phong. Dù thả là túi nhỏ ở lưng, vải như giẻ trên sàn, góc chính không thấy (goc-2.png, 201-259 × 108-160 và 161-299 × 196-240; object DAOCU-152_tui_du, DAOCU-152_vai_bo_san*). Đưa túi dù về một đầu, thêm nếp vải và dây dù thấy được từ góc chính.",
+    "Bóng đèn cháy trắng hồng, chưa ra màu đỏ (preview.png, 77-88 × 123-138 và 264-275 × 179-192; object DAOCU-152_den_do). Giảm độ sáng lõi.",
+    "Vệt gỉ chen giữa N và I của NIÊM (preview.png, 364-376 × 199-216). Vẫn đọc được.",
+    "Hồ sơ chưa ghi các lỗi trên và khe 42,8 mm ở chan_noi_11, 13, 14, 15 mà kiem_roi đã đo.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -63,5 +72,26 @@
       ]
     ]
   },
-  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động"
+  "ghi_chu": "Đạo cụ hình ảnh: chỉ có vỏ ngoài hư cấu, bên trong rỗng, không có chi tiết hoạt động",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.884 tam giác, kích thước 8,000 × 2,710 × 2,180 m, chạm đất, đủ nguồn và giấy phép. Dài đúng 8 m.",
+    "Kiểm trên bản dựng lại lúc 11:16, không phải bản trong commit 4684b58.",
+    "Thép đen, gỉ, xước, ánh đỏ rất tốt, hợp Trâu Sắt. NIÊM PHONG đủ dấu, đọc được cả ở ảnh 160 px. Chỉ là vỏ ngoài, không lộ chi tiết bên trong.",
+    "Đo xích: đỉnh thân ở z 2,00 m, xích trên nóc ở z 2,069 trở lên, hở khoảng 70 mm suốt chiều ngang. Xích dừng ở y 0,369, mặt sau không có xích. Xích mặt trước hở tấm thân, phần lớn 50 đến 147 mm.",
+    "Đo sọc đỏ: 62 trên 66 sọc nằm sau mặt nẹp 1 mm (y -0,367 so với -0,368), chỉ 4 sọc ở y -0,371 là thấy trọn.",
+    "Tia can-canh.png (110,334) trúng bu lông của biển, che chữ Ở.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "89"
 }

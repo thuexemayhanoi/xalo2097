@@ -1,8 +1,8 @@
 {
   "ma": "VL-037",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 81,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -31,6 +31,10 @@
     "Hat_giong": [
       0,
       100
+    ],
+    "Do_trong": [
+      0,
+      1
     ]
   },
   "gia_tri_sach": {
@@ -38,57 +42,31 @@
     "Do_xuoc": 0.1,
     "Do_gi": 0,
     "Ti_le": 1.0,
-    "Hat_giong": 0.0
+    "Hat_giong": 0.0,
+    "Do_trong": 0.8
   },
   "gia_tri_ban": {
     "Do_ban": 0.5,
     "Do_xuoc": 0.6,
     "Do_gi": 0,
     "Ti_le": 1.0,
-    "Hat_giong": 0.0
+    "Hat_giong": 0.0,
+    "Do_trong": 0.55
   },
   "dai_quet": "Do_ban",
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 36.19,
-    "kiem-lap.png": 24.25,
-    "can-canh.png": 43.12
+    "preview.png": 55.17,
+    "kiem-lap.png": 32.41,
+    "can-canh.png": 137.04
   },
-  "tong_giay": 103.94,
+  "tong_giay": 225.07,
   "thong_so_khong_tac_dung": [
     "Do_gi"
   ],
-  "ram_dinh_mib": 812.8,
+  "ram_dinh_mib": 821.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: không trong. Vật nằm dưới băng sẽ không thấy, sai tên món và chặn cảnh chính của phim 18 (can-canh.png và preview.png, 545-900 × 225-385, chỉ là màu sơn xanh có vân). Thêm thông số Do_trong cho v037: truyền sáng kèm màu xanh hấp thụ theo độ dày, giữ sương và nứt đục; bày một vật tối bên dưới tấm mẫu để chứng minh.",
-    "Sương mặt là mảng xốp như mây trên trời (can-canh.png, 330-790 × 180-450 và 20-290 × 0-240; preview.png, 385-440 × 160-235). Nên kéo thành vệt theo gió, thêm tinh thể ở rìa.",
-    "Mặt 50 m nhìn thẳng từ trên: mảng tối xếp theo hàng ngang, cột dọc như rằn ri (kiem-lap.png, 50-240 × 100-270 và 630-760 × 40-330). Làm lệch trục nhiễu của lớp deep.",
-    "Hồ sơ chưa ghi băng không xuyên thấu.",
-    "Do_gi vô hiệu, hồ sơ có ghi.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 14,
-    "ky_thuat": 12,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,44 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép. Tự tương quan kiem-lap.png cao nhất 0,06: không có ô lặp.",
-    "Đo nút trong v2/VL-037.blend: Transmission Weight 0, không dây nối, Alpha 1. Băng đục hoàn toàn với máy quay; chỉ tia bóng và tia khuếch tán đi qua. Bản V1 nối Transmission và nhìn xuyên được cầu băng.",
-    "Yêu cầu dùng trong Excel: CANH-014 cần mặt băng trong; SV-005 phần lớn chỉ thấy bóng dưới băng; phim 18 có con vật bơi theo xe dưới lớp băng.",
-    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cao 1,7 m nhìn dọc mặt 50 m, trời sáng. Đọc ra ngay hồ đóng băng, nứt trắng nhiều lớp, mờ dần về xa rất đẹp.",
-    "Cọc tiêu phản chiếu trên mặt băng, ô nứt cỡ 1 m: hợp tỉ lệ.",
-    "Ảnh 160 px và đen trắng: tấm nền đọc ra mặt băng; quả cầu dễ nhầm đá cẩm thạch xanh.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "87"
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": []
 }

@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-148",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 19333,
+  "trang_thai": "Lỗi",
+  "diem_qa": 75,
+  "tam_giac": 19582,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     1.6002,
@@ -29,6 +29,7 @@
     "DAOCU-148_la_cach_nhiet",
     "DAOCU-148_pin_mat_troi",
     "DAOCU-148_son_cam",
+    "DAOCU-148_vo_manh",
     "DAOCU-148_vo_vu_tru"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -36,19 +37,48 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 17.13,
-    "goc-2.png": 5.87,
-    "can-canh.png": 34.88
+    "preview.png": 21.61,
+    "goc-2.png": 4.87,
+    "can-canh.png": 28.47
   },
-  "ram_dinh_mib": 786.6,
+  "ram_dinh_mib": 780.5,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: mảnh vỏ lớn lơ lửng trên không 22 cm, hai đầu không chạm gì (preview.png, đầu phải 515-653 × 103-200, đầu trái 235-332 × 186-238; object DAOCU-148_manh_tram_tai_bo_cuc, DAOCU-148_xuong_suon, DAOCU-148_la_cach_nhiet). Hạ và nghiêng để cắm vào đất, đắp đất quanh chỗ cắm.",
+    "LỖI CHÍNH: tấm pin bên trái lơ lửng 30 mm và bị dây cắm xuyên (preview.png, 210-257 × 279-320; object DAOCU-148_manh_vo_chi_canh.003, DAOCU-148_day_dut). Đặt nằm trên nền, cho dây rũ xuống đất.",
+    "LỖI KÈM: vết nứt trên vỏ là nét zíc zắc đều như bút vẽ (preview.png, 313-416 × 94-141; object DAOCU-148_manh_tram_tai_bo_cuc). Đổi độ rộng, thêm nhánh và mép lệch.",
+    "LỖI KÈM: chữ cam vỡ vụn thành đốm, không đọc ra chữ gì (goc-2.png, 174-210 × 99-138; object DAOCU-148_chu_vo). Giữ lại vài chữ đọc được, ví dụ \"SỐ 9\".",
+    "Tấm nền mỏng phẳng, mép thẳng như tấm bìa (preview.png, 131-662 × 215-417; object DAOCU-148_de_san_khau). Khi vào cảnh nên ẩn đi.",
+    "Vỏ khá sạch, chưa có vết cháy khi rơi qua khí quyển.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ chưa ghi các lỗi trên."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
-    "da_khep": 22,
+    "da_khep": 23,
     "con_ho": []
   },
-  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1"
+  "ghi_chu": "V2 dựng mới bằng mã; đế là mảng đất Mặt Trăng như V1",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.582 tam giác, còn 418 là chạm trần, kích thước 1,685 × 1,160 × 0,757 m, đủ nguồn và giấy phép. Phần chạm đất chỉ là tấm nền.",
+    "Đo mảnh vỏ lớn: điểm thấp nhất z 0,223 m, khung sườn 0,223 m, lá cách nhiệt 0,252 m. Không có gì đỡ bên dưới. Đầu phải ra tới x 0,985 trong khi tấm nền hết ở 0,700.",
+    "Đo bảy sợi dây đứt: đầu dưới cách mặt đất 17 đến 36 mm, nên cũng không chống được mảnh vỏ.",
+    "Đo mảnh vụn: tấm pin manh_vo_chi_canh.003 hở nền ít nhất 30 mm ở mọi điểm. Sáu mảnh còn lại có điểm chạm nền. Hai sợi dây cắt xuyên tấm pin này (45 và 48 cặp mặt).",
+    "Lòng vỏ có sườn thép, lá cách nhiệt vàng, cửa sổ tròn đều tốt. Không logo cơ quan thật.",
+    "Ảnh 160 px: đọc ra mảnh vòm vỡ trên mặt đất, và thấy luôn nó đang lơ lửng.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "88"
 }

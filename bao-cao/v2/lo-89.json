@@ -1,0 +1,176 @@
+[
+ {
+  "ma": "DAOCU-149",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 12.162 tam giác, kích thước 0,520 × 1,037 × 3,016 m, chạm đất, đủ nguồn và giấy phép.",
+   "Nhận ra cột đèn đường ngay, kể cả ảnh 160 px và đen trắng. Mặt đèn vàng ấm, lá tản nhiệt và tấm pin rõ. Không logo.",
+   "Đo chữ ML-09: tấm phẳng áp lên cột tròn. Số 9 hở cột 9,0 đến 22,2 mm, số 0 hở 1,5 đến 10,9 mm, chữ M hở 1,2 đến 19,2 mm. Tia preview.png (397,298) trúng chữ, (398,297) đã ra nền: số 9 thò khỏi mép cột.",
+   "Đo tấm pin: 88 cặp tam giác cắt nhau với cột (tam_pin và cot_den_mo).",
+   "Thanh chống đèn chạm vỏ đầu đèn (0,0 mm), không rơi.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: chữ ML-09 phẳng, số 9 lơ lửng ngoài mép cột (preview.png, 385-399 × 296-301; goc-2.png, 244-246 × 173-176 thành chấm nổi; object DAOCU-149_so_cot). Uốn chữ theo mặt trụ hoặc thu nhỏ còn khoảng nửa bề ngang.",
+   "LỖI CHÍNH: tấm pin đâm xuyên thân cột (goc-2.png, 240-258 × 54-72; object DAOCU-149_tam_pin cắt DAOCU-149_cot_den_mo). Đẩy pin ra ngoài trên giá DAOCU-149_gia_pin.",
+   "LỖI KÈM: miếng cam trên cột cũng phẳng, hở 3,6 đến 13,1 mm, mép nổi khi nhìn nghiêng (preview.png, 388-397 × 326-355; goc-2.png, 244-246 × 189-205; object DAOCU-149_cot_den_mo, vật liệu son_cam). Uốn theo cột.",
+   "LỖI KÈM: Excel đòi xước và bám bụi, nhưng thân cột gần như sạch. Thêm bụi xám dày ở chân và mặt trên, xước ở tầm tay.",
+   "Đĩa bụi chân cột chỉ để xem thử, trông như tấm xám phẳng có chấm đen và khe tối quanh đế (preview.png, 314-461 × 406-434; object DAOCU-149_xemthu_dat). Bỏ hoặc làm gồ ghề.",
+   "Gân đế nhọn như gai (preview.png, 360-371 và 404-415 × 398-411; object DAOCU-149_de_cot_mo).",
+   "Hồ sơ chưa ghi các lỗi trên.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Dáng tốt, đọc ra ngay. Dưới ngưỡng vì chữ số trôi khỏi cột và pin xuyên cột, đều sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-150",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 18.759 tam giác, kích thước 1,548 × 0,380 × 1,482 m, chạm đất, đủ nguồn và giấy phép.",
+   "Ảnh 160 px và đen trắng thấy tấm kính khung bát giác có vạch sáng, đọc được là tấm chắn. Không logo.",
+   "Đèn diện DAOCU-150_anh_soi (1,0 × 0,8 m) tắt visible_camera nhưng còn bật visible_transmission và visible_glossy, nên hiện qua kính.",
+   "Đo cuộn từ: 2.484 cặp tam giác cắt hai lớp kính, 816 cặp cắt khung.",
+   "Chữ CHẮN TỪ · SỐ 9 đủ dấu trong lưới. Thân chữ cách mặt 0,5 đến 4 mm, dấu của Ắ và Ố nổi 6 đến 10,5 mm.",
+   "Đèn báo pin ở đế: bắn 8 tia vào hai ô, chỉ 1 tia trúng phần phát sáng, còn lại trúng vỏ.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ô chữ nhật nhạt hiện giữa kính khi nhìn từ sau (goc-2.png, 204-289 × 103-187; đèn DAOCU-150_anh_soi). Tắt visible_transmission và visible_glossy của đèn.",
+   "LỖI CHÍNH: cuộn từ xuyên kính và khung, trông như răng gãy (preview.png, 253-259 × 120-316 và 532-548 × 108-289; can-canh.png, 538-578 × 175-440; object DAOCU-150_cuon_tu). Thu bán kính cuộn dưới 17 mm hoặc nới khe hai lớp kính.",
+   "LỖI CHÍNH: chữ đè lên ranh sọc cam và nền trắng, nét đen mảnh nên khó đọc (preview.png, 380-444 × 39-50; object DAOCU-150_chu). Ngắt sọc cam ở chỗ chữ, thu chữ để dấu Ắ, Ố nằm trọn trên mặt khung.",
+   "LỖI KÈM: đèn báo pin ở đế nghiêng sai chiều, chỉ lộ mảnh sáng răng cưa (preview.png, 328-366 × 392-401 và 464-498 × 376-384; object DAOCU-150_de_chan_tinh). Xoay theo mặt vát đế.",
+   "LỖI KÈM: tay cầm hở đầu ống, không có đế bắt; vòng cao su lòi thành gai (can-canh.png, 606-621 × 351-366 và 646-653 × 400-443; preview.png, 240-246 × 188-194, 241-245 × 254-259, 558-566 × 167-173, 557-562 × 227-233; object DAOCU-150_tay_cam).",
+   "LỖI KÈM: góc khung không khít, hở khía (preview.png, 235-242 × 88-94; can-canh.png, 606-618 × 104-118; object DAOCU-150_khung_chan_luoi_v2).",
+   "Sợi sáng không nối với khung hay cuộn từ, đầu để hở trong kính.",
+   "Excel đòi xước và bám bụi, nhưng kính rất sạch, chỉ có hai vết nứt hình sao. Mặt sau khung trơn.",
+   "Hồ sơ chưa ghi các lỗi trên.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Ý tưởng rõ nhưng ba lỗi chính lộ ngay ở ảnh giao. Phải sửa mới dùng được.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-151",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 13,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 19.020 (cả ba bản trứng) tam giác, kích thước 3,999 × 4,441 × 3,939 m, chạm đất, đủ nguồn và giấy phép.",
+   "Nhận ra trứng khổng lồ trên xe trượt, kể cả ảnh 160 px và đen trắng. Cỡ đúng, gỗ và ray gỉ tốt.",
+   "Đo dây chằng với vỏ bản nứt: chỗ hở tới 142 và 149 mm, chỗ chìm vào vỏ 42 và 53 mm, 87 và 96 cặp tam giác cắt nhau. Với bản nguyên chỉ chìm 3 và 12 mm nhưng vẫn hở tới 143 mm.",
+   "Vết nứt DAOCU-151_vo_ran_nut_luoi_v2 và mảnh vỡ DAOCU-151_vo_ran_no_luoi_v2 nằm ở DAOCU-151_asset luôn hiện. Ở V1 chúng thuộc dang_nut và dang_no.",
+   "Ảnh thử 480×270, 8 mẫu, bật bản nở (lo89/t151no.png): dây chằng cong vồng giữa không trung trên miệng trứng, vết nứt còn nguyên. Vết nứt cách vỏ bản nở tới 448 mm.",
+   "Tia can-canh.png (430,160), (445,175), (475,205), (63,132) đi qua đường nứt ra nền phía sau.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ba bản không tách được. Đổi sang bản nguyên vẫn còn vết nứt và mảnh vỡ; đổi sang bản nở thì vết nứt lơ lửng (object DAOCU-151_vo_ran_nut_luoi_v2, DAOCU-151_vo_ran_no_luoi_v2). Đưa về collection dang_nut và dang_no như V1.",
+   "LỖI CHÍNH: dây chằng lúc hở lúc chìm vào vỏ, nhìn như bị đứt (preview.png, 283-319 × 25-140 và 427-501 × 36-183; goc-2.png, 200-205 × 68-72, 233-238 × 68-108, 291-296 × 80-94; object DAOCU-151_dai_chang_luoi_v2 và .001_luoi_v2). Ép sát từng bản trứng; bản nở cần dây riêng, đã tuột hoặc đứt.",
+   "LỖI CHÍNH: đường nứt nhìn xuyên ra nền sau trứng (can-canh.png, 413-463 × 135-185, 469-479 × 202-212, 62-67 × 130-136; preview.png, 292-298 × 143-146, 448-454 × 135-140, 468-483 × 148-159; object DAOCU-151_trung_nut). Kéo dài dải tối bên trong hoặc thêm lõi tối.",
+   "LỖI KÈM: Excel đòi vỏ xù có vân, nhưng vỏ nhẵn như xi măng, viền gãy cạnh. Thêm sần nổi, đốm màu, vân theo mảng.",
+   "LỖI KÈM: rơm trông như tấm vải phủ, ít cọng (preview.png, 291-477 × 299-343; object DAOCU-151_rom). Thêm cọng, phá mép.",
+   "Vết nứt nhỏ đứt thành từng gạch rời (can-canh.png, 135-162 × 314-446). Mảnh vỡ dày như gạch lát và đã rơi khi trứng chưa mất miếng nào.",
+   "Dây chằng chỉ chạm thanh gỗ, không có móc (preview.png, 340-344 × 340-343).",
+   "Hồ sơ không ghi các lỗi trên, hướng dẫn đổi bản bằng hide_render trên 3 object không đúng cách file đang tách. Không có ảnh giao của bản nguyên và bản nở.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Bản nứt nhìn xa ổn, nhưng bản nguyên và bản nở chưa dùng được, dây chằng sai rõ. Phim 18 cần cả ba bản.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-152",
+  "diem": {
+   "nhan_ra": 15,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 19.884 tam giác, kích thước 8,000 × 2,710 × 2,180 m, chạm đất, đủ nguồn và giấy phép. Dài đúng 8 m.",
+   "Kiểm trên bản dựng lại lúc 11:16, không phải bản trong commit 4684b58.",
+   "Thép đen, gỉ, xước, ánh đỏ rất tốt, hợp Trâu Sắt. NIÊM PHONG đủ dấu, đọc được cả ở ảnh 160 px. Chỉ là vỏ ngoài, không lộ chi tiết bên trong.",
+   "Đo xích: đỉnh thân ở z 2,00 m, xích trên nóc ở z 2,069 trở lên, hở khoảng 70 mm suốt chiều ngang. Xích dừng ở y 0,369, mặt sau không có xích. Xích mặt trước hở tấm thân, phần lớn 50 đến 147 mm.",
+   "Đo sọc đỏ: 62 trên 66 sọc nằm sau mặt nẹp 1 mm (y -0,367 so với -0,368), chỉ 4 sọc ở y -0,371 là thấy trọn.",
+   "Tia can-canh.png (110,334) trúng bu lông của biển, che chữ Ở.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: xích lơ lửng trên nóc rồi cụt giữa không trung (preview.png, 158-185 × 125-133 và 629-665 × 107-113; goc-2.png, 126-168 × 69-84 và 339-374 × 27-37; object DAOCU-152_xich). Hạ xích sát thân, vòng qua mặt sau hoặc bắt vào móc.",
+   "LỖI CHÍNH: bu lông giữa biển che chữ MỞ, gỉ đè thêm, dòng KHÔNG MỞ · KHO SỐ 9 đọc không trọn (can-canh.png, 98-123 × 322-347; preview.png, 432-446 × 236-245; object DAOCU-152_bien_bao_do_hoa đè DAOCU-152_chu_chi_canh_luoi_v2). Bỏ bu lông giữa hoặc dời dòng chữ, chừa gỉ khỏi chữ.",
+   "LỖI KÈM: sọc đỏ cảnh báo chìm trong nẹp, chỉ lộ vụn đỏ ở mép (preview.png, 150-330 × 148-161, 400-699 × 133-150, 146-418 × 294-320, 400-699 × 270-297; object DAOCU-152_soc_do). Đẩy ra trước 3 đến 5 mm.",
+   "LỖI KÈM: cả khối đọc ra thùng hàng niêm phong. Dù thả là túi nhỏ ở lưng, vải như giẻ trên sàn, góc chính không thấy (goc-2.png, 201-259 × 108-160 và 161-299 × 196-240; object DAOCU-152_tui_du, DAOCU-152_vai_bo_san*). Đưa túi dù về một đầu, thêm nếp vải và dây dù thấy được từ góc chính.",
+   "Bóng đèn cháy trắng hồng, chưa ra màu đỏ (preview.png, 77-88 × 123-138 và 264-275 × 179-192; object DAOCU-152_den_do). Giảm độ sáng lõi.",
+   "Vệt gỉ chen giữa N và I của NIÊM (preview.png, 364-376 × 199-216). Vẫn đọc được.",
+   "Hồ sơ chưa ghi các lỗi trên và khe 42,8 mm ở chan_noi_11, 13, 14, 15 mà kiem_roi đã đo.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Vật liệu tốt nhất lô. Dưới ngưỡng vì xích lơ lửng, bu lông che chữ và chưa đọc ra bom có dù thả.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-153",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py: đạt. 15.330 tam giác, kích thước 1,363 × 1,120 × 1,990 m, chạm đất, đủ nguồn và giấy phép.",
+   "Bình trắng cao gần 2 m, đốm sáng trong kính, đế cam: đọc ra bình chứa ở ảnh 160 px và đen trắng. Không logo.",
+   "Hai que sáng DAOCU-153_chan_noi_2 (nối đốm sáng với vòng, z 1,345 đến 1,521) và DAOCU-153_chan_noi_1 (nối vòng với cột, x 0,231 đến 0,332) là chi tiết thêm để hết báo rời.",
+   "Đo 4 thanh giằng: đầu trên cách thân bình 54,1 đến 54,9 mm, không chạm gì.",
+   "Chữ HIỆN VẬT đủ dấu, đọc được. Chữ cách mặt gốm 1,2 đến 1,6 mm.",
+   "Đầu trên dây cáp cách đế gốm 14,3 mm, không cắt vào đế.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: hai que sáng làm đốm sáng thành kim đồng hồ, trái yêu cầu đốm sáng treo giữa vòng từ (preview.png, 385-395 × 112-136 và 438-453 × 143-148; can-canh.png, 372-404 × 131-221 và 528-573 × 229-242; object DAOCU-153_chan_noi_2, DAOCU-153_chan_noi_1). Xóa cả hai, ghi hồ sơ là treo có chủ ý.",
+   "LỖI CHÍNH: bốn thanh giằng chìa đầu trên ra không khí, không giữ bình (preview.png, đầu tại (336,281), (369,294), (456,289); goc-2.png, (212,166), (259,170), (273,158); object DAOCU-153_de_gan_san_xe). Kéo dài thêm khoảng 55 mm và thêm tai bắt trên thân.",
+   "LỖI KÈM: dòng SỐ 9 · KHÔNG CHẠM nhỏ và nhạt, không đọc được (preview.png, 397-442 × 369-375; object DAOCU-153_bang_trung_bay_luoi_v2). Phóng to khoảng gấp đôi, tô đậm. Chữ HIỆN VẬT cũng mảnh và nhạt.",
+   "LỖI KÈM: vòng từ to nhỏ không đều, chồng chéo như nét vẽ nguệch (can-canh.png, 276-532 × 124-358; object DAOCU-153_cung_quang_vat_the_luoi_v2 và .001_luoi_v2). Làm vòng tròn đều, tách rõ từng vòng, có giá đỡ kim loại.",
+   "Màn mờ hình vuông quanh đốm sáng trong kính (can-canh.png, 312-475 × 88-313). Kiểm đèn diện hoặc phản chiếu trong kính.",
+   "Dây cáp hở đế 14 mm, đầu kia cắt cụt trên sàn, không có giắc (goc-2.png, 246-270 × 187-250; preview.png, 464-491 × 358-366; object DAOCU-153_cap).",
+   "Thân gốm gần như sạch, dấu dùng ít. Thêm vết tay, xước quanh đế và chỗ giằng.",
+   "Hai đường cong V1 không có bề dày còn nằm trong DAOCU-153_asset, không hiện ảnh nhưng làm khung bao phình ngang tới ±0,61 m (object DAOCU-153_cung_quang_vat_the, DAOCU-153_cung_quang_vat_the.001). Ẩn khỏi collection giao.",
+   "Hồ sơ chưa ghi các lỗi trên.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Dáng và màu đúng, nhưng que sáng phá ý chính của món và thanh giằng không giữ gì. Cả hai sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

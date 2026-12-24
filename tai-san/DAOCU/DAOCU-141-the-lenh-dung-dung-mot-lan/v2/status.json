@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-141",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 5044,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,12 +35,37 @@
   },
   "ram_dinh_mib": 746.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Chân móc chữ Ừ còn khấc nhỏ (can-canh.png, 374-398 × 141-166; object DAOCU-141_the_hu_cau_luoi_v2).",
+    "Nẹp đen khe đế hơi thò ở đầu trái (preview.png, 264-272 × 312-326; object DAOCU-141_de_trung_bay_tam_the, vật liệu khe).",
+    "Mặt lưng đen trơn (goc-2.png, 170-280 × 60-180). Dòng nhỏ hơi mờ ở preview.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 5.044 tam giác, kích thước 0,188 × 0,128 × 0,164 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ đã hết: tia preview.png (547,85) nay ra nền, (546,87) và (545,88) trúng vet_nut nằm trong mép thẻ. Nứt chạy tiếp lên mặt sáng và rẽ nhánh, cách mặt 0,4 mm.",
+    "Hai lỗi kèm cũ đã hết: chữ mịn, tiếp điểm vàng đều màu. Có tab bẻ rõ kèm mũi tên.",
+    "DỪNG và SỐ 9 đủ dấu; ảnh 160 px vẫn đọc được DỪNG. Trắng nhẵn, ánh xanh lạnh, không biểu tượng thật.",
+    "Không vật nổi, không vật xuyên nhau thấy được.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "88"
 }

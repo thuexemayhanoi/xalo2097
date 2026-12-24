@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-129",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 3644,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -33,12 +33,40 @@
   },
   "ram_dinh_mib": 775.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Góc đai sắt chìa ra không khí, không ôm góc vát (can-canh.png, 559-570 × 155-175; preview.png, 71-101 × 225-316 và 688-733 × 131-206; goc-2.png, 67-111 × 175-241; object DAOCU-129_dai_dau). Cho đai gập theo tiết diện gỗ.",
+    "Bản đệm rộng 200 mm trên mặt phẳng khoảng 150 mm nên hở mép (object DAOCU-129_tai_lap_rai, DAOCU-129_tai_lap_rai.001; can-canh.png, 478-484 × 227-231). Thu hẹp lại.",
+    "Năm vết nứt đầu trái hở mặt gỗ (object DAOCU-129_vet_nut, x -1,221 đến -1,226). Chiếu lại xuống mặt đầu.",
+    "Ba lỗ đinh là ô vuông đen phẳng, không có chiều sâu (can-canh.png, 255-266 × 238-243; object DAOCU-129_vet_nut). Bo tròn hoặc khoét lõm.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 2,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 3.644 tam giác, kích thước 2,457 × 0,244 × 0,272 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ đã hết: vết nứt mặt trên nay mảnh, vuốt nhọn, cách mặt gỗ 0,3 đến 0,4 mm, không còn mẩu băng dính.",
+    "Lỗi kèm cũ đã hết: đai đầu phải nổi ra trước gỗ. Tia can-canh.png (565,165), (565,170), (620,290) đều trúng dai_dau; mặt đai ở y -0,122.",
+    "Mẩu đen vuông ở can-canh.png (255-266 × 238-243) là ô 18 × 18 mm có chủ ý trong vet_nut (tia trúng vật liệu nut_go), đọc như lỗ đinh, không phải lỗi lưới.",
+    "Chưa sửa: bản đệm trái hở mép 24 đến 41 mm (y ±0,099), bản đệm phải 30 đến 35 mm. Vết nứt đầu trái còn hở mặt gỗ 1,6 đến 10,3 mm, ở preview không lộ.",
+    "Mới thấy: đai là khung vuông, bốn góc cách mặt gỗ vát 29 đến 52 mm.",
+    "Số 9 khắc trên gỗ đọc được; ảnh 160 px vẫn nhận ra dầm gỗ cũ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "88"
 }

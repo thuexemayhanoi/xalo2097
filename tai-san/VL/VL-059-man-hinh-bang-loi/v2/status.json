@@ -1,0 +1,74 @@
+{
+  "ma": "VL-059",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "seed": 11,
+  "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
+  "giay_phep": "Thuộc chủ dự án",
+  "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
+  "vat_lieu": [
+    "VL-059_mau_sach",
+    "VL-059_mau_ban"
+  ],
+  "tham_so": {
+    "Do_ban": [
+      0,
+      1
+    ],
+    "Do_xuoc": [
+      0,
+      1
+    ],
+    "Do_gi": [
+      0,
+      1
+    ],
+    "Ti_le": [
+      0.1,
+      10
+    ],
+    "Hat_giong": [
+      0,
+      100
+    ],
+    "Cuong_do": [
+      0,
+      20
+    ],
+    "Thoi_gian": [
+      0,
+      1000
+    ]
+  },
+  "gia_tri_sach": {
+    "Do_ban": 0.05,
+    "Do_xuoc": 0.05,
+    "Do_gi": 0,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0,
+    "Cuong_do": 1.0
+  },
+  "gia_tri_ban": {
+    "Do_ban": 0.6,
+    "Do_xuoc": 0.5,
+    "Do_gi": 0.5,
+    "Ti_le": 1.0,
+    "Hat_giong": 0.0,
+    "Cuong_do": 1.0
+  },
+  "dai_quet": "Cuong_do",
+  "mat_rong_m": 6.0,
+  "ti_le_bang": 0.36,
+  "giay_render": {
+    "preview.png": 37.16,
+    "kiem-lap.png": 12.37,
+    "can-canh.png": 24.48
+  },
+  "tong_giay": 74.75,
+  "thong_so_khong_tac_dung": [],
+  "ram_dinh_mib": 816.8,
+  "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": []
+}

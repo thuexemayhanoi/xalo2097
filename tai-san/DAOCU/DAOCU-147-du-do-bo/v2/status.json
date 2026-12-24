@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-147",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 11288,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -42,12 +42,38 @@
   },
   "ram_dinh_mib": 786.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Miếng vá trắng nằm vắt qua đường ghép cam trắng, trông như mép vải bị răng cưa (goc-2.png, 249-254 × 69-83 và 182-195 × 37-46; object DAOCU-147_mieng_va). Đổi màu miếng vá hoặc thêm đường chỉ quanh mép.",
+    "Miếng vá phía trước trùng màu vải, chỉ còn vệt cong đen của mép (preview.png, 420-448 × 91-101; object DAOCU-147_mieng_va).",
+    "Còn khá sạch so với \"xước, bám bụi\". Thêm bụi đất ở mép tán và đáy thùng.",
+    "Tán căng tròn khi thùng đã chạm đất: chỉ hợp cảnh đang rơi, cảnh nằm trên bãi biển cần dạng xẹp.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 11.288 tam giác, kích thước 2,339 × 2,324 × 2,485 m, chạm đất, đủ nguồn và giấy phép.",
+    "Chữ \"TIẾP TẾ SỐ 9\" đủ dấu, đọc rõ ở preview và cận cảnh.",
+    "Dây dù nối đủ từ mép tán tới vòng gom, bốn đai nối xuống thùng, không đầu dây nào rời.",
+    "Miếng vá cách mặt vải 3 đến 8 mm, nhìn không thấy hở.",
+    "Ảnh 160 px và đen trắng nhận ra ngay dù và thùng hàng. Không logo cơ quan thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "88"
 }

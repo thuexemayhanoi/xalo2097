@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-150",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 71,
   "tam_giac": 18759,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,12 +39,44 @@
   },
   "ram_dinh_mib": 777.1,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: ô chữ nhật nhạt hiện giữa kính khi nhìn từ sau (goc-2.png, 204-289 × 103-187; đèn DAOCU-150_anh_soi). Tắt visible_transmission và visible_glossy của đèn.",
+    "LỖI CHÍNH: cuộn từ xuyên kính và khung, trông như răng gãy (preview.png, 253-259 × 120-316 và 532-548 × 108-289; can-canh.png, 538-578 × 175-440; object DAOCU-150_cuon_tu). Thu bán kính cuộn dưới 17 mm hoặc nới khe hai lớp kính.",
+    "LỖI CHÍNH: chữ đè lên ranh sọc cam và nền trắng, nét đen mảnh nên khó đọc (preview.png, 380-444 × 39-50; object DAOCU-150_chu). Ngắt sọc cam ở chỗ chữ, thu chữ để dấu Ắ, Ố nằm trọn trên mặt khung.",
+    "LỖI KÈM: đèn báo pin ở đế nghiêng sai chiều, chỉ lộ mảnh sáng răng cưa (preview.png, 328-366 × 392-401 và 464-498 × 376-384; object DAOCU-150_de_chan_tinh). Xoay theo mặt vát đế.",
+    "LỖI KÈM: tay cầm hở đầu ống, không có đế bắt; vòng cao su lòi thành gai (can-canh.png, 606-621 × 351-366 và 646-653 × 400-443; preview.png, 240-246 × 188-194, 241-245 × 254-259, 558-566 × 167-173, 557-562 × 227-233; object DAOCU-150_tay_cam).",
+    "LỖI KÈM: góc khung không khít, hở khía (preview.png, 235-242 × 88-94; can-canh.png, 606-618 × 104-118; object DAOCU-150_khung_chan_luoi_v2).",
+    "Sợi sáng không nối với khung hay cuộn từ, đầu để hở trong kính.",
+    "Excel đòi xước và bám bụi, nhưng kính rất sạch, chỉ có hai vết nứt hình sao. Mặt sau khung trơn.",
+    "Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 15,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 12,
+    "phong_cach": 12,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 18.759 tam giác, kích thước 1,548 × 0,380 × 1,482 m, chạm đất, đủ nguồn và giấy phép.",
+    "Ảnh 160 px và đen trắng thấy tấm kính khung bát giác có vạch sáng, đọc được là tấm chắn. Không logo.",
+    "Đèn diện DAOCU-150_anh_soi (1,0 × 0,8 m) tắt visible_camera nhưng còn bật visible_transmission và visible_glossy, nên hiện qua kính.",
+    "Đo cuộn từ: 2.484 cặp tam giác cắt hai lớp kính, 816 cặp cắt khung.",
+    "Chữ CHẮN TỪ · SỐ 9 đủ dấu trong lưới. Thân chữ cách mặt 0,5 đến 4 mm, dấu của Ắ và Ố nổi 6 đến 10,5 mm.",
+    "Đèn báo pin ở đế: bắn 8 tia vào hai ô, chỉ 1 tia trúng phần phát sáng, còn lại trúng vỏ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "89"
 }

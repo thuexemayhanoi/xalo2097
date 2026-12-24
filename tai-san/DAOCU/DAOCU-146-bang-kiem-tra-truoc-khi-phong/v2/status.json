@@ -1,9 +1,9 @@
 {
   "ma": "DAOCU-146",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
-  "tam_giac": 9843,
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
+  "tam_giac": 10010,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
     0.55,
@@ -33,14 +33,20 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 13.75,
-    "goc-2.png": 3.24,
-    "can-canh.png": 28.9
+    "preview.png": 26.04,
+    "goc-2.png": 6.97,
+    "can-canh.png": 38.5
   },
-  "ram_dinh_mib": 766.9,
+  "ram_dinh_mib": 774.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: nội dung là việc của đoàn quay phim, người xem đọc thấy ngay (preview.png, 317-460 × 78-298; can-canh.png, 52-485 × 0-405; object DAOCU-146_tieu_de_kich_luoi_v2, DAOCU-146_chu_kiem_phim_luoi_v2 đến .004_luoi_v2). Bỏ \"CẢNH 46\", đổi thành mục trong truyện, ví dụ KÍN KHÍ, NGUỒN ĐIỆN, LIÊN LẠC, DÂY CHẰNG, ĐỒ BẢO HỘ.",
+    "LỖI KÈM: tấm bảng lơ lửng, không gắn vào chân đế (preview.png, 336-458 × 372-386; goc-2.png, 229-232 × 171-228 và 251-255 × 156-206; object DAOCU-146_bang_dao_cu_tam_tinh, DAOCU-146_chan_bang_tinh). Kéo hai gân sát lưng bảng, thêm tai bắt vít.",
+    "Chữ C, G, O gãy cạnh khi cận (can-canh.png, 90-192 × 250-297; object DAOCU-146_chu_kiem_phim.001_luoi_v2). Còn gần 10.000 tam giác.",
+    "Dòng \"Người kiểm:\" mờ ở preview (321-360 × 320-332). Mặt sau trơn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ chưa ghi hai lỗi đầu."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
@@ -51,5 +57,26 @@
         16.0
       ]
     ]
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 10.010 tam giác, kích thước 0,550 × 0,300 × 0,813 m, chạm đất, đủ nguồn và giấy phép.",
+    "Chữ đủ dấu, không mảng đen, đọc rõ: CẢNH 46, KIỂM TRA TRƯỚC KHI PHÓNG, ĐÈN, GÓC MÁY, ÂM THANH, ĐẠO CỤ, TRANG PHỤC.",
+    "Nội dung sai vai trò: Excel ghi món dùng ở phim 47, tại bãi phóng. Trên bảng lại là \"CẢNH 46\" và danh mục của đoàn quay phim. Nội dung này theo từ bản V1.",
+    "Đo tấm bảng với chân đế: cách mặt đế 16 mm, cách hai gân tam giác 18 mm, không chỗ nào chạm. Công cụ kiem_roi.py cũng ghi con_ho 16,0 mm trong status.json nhưng không đưa vào lỗi còn lại.",
+    "Bút treo bằng dây, dây cách nẹp 0,5 mm. Kẹp cách giấy 1 mm.",
+    "Không logo cơ quan thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "88"
 }

@@ -47,6 +47,14 @@ def _patch(B, m, name, x0, x1, y0, y1, amp, sc, nx=120, ny=90, seed=0, lift=0.0,
     for i, (a, b, n) in enumerate((((x0, y0), (x1, y0), nx), ((x1, y0), (x1, y1), ny), ((x0, y0), (x0, y1), ny))): B.link(f'{name}_thanh_{i}', B.grid(n, 1, lambda u, v: (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, z(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u) * v)), sk)
     return z
 def flat(B, c, d): z = _patch(B, c, 'nen_sach', .28, .955, -.80, .85, 0, 1, 2, 2); _patch(B, d, 'nen_ban', .955, 1.63, -.80, .85, 0, 1, 2, 2); cone(B, .52, .52, z=.07)
+def bang_ho(B, c, d):
+    """Mặt hồ đóng băng: bể nước tối, bóng con vật bơi dưới tấm băng để thấy độ trong."""
+    toi = simple(B.code + '_v2_day_ho', (.14, .40, .44), .9); ca = simple(B.code + '_v2_bong_vat', (.004, .008, .010), .8); th = simple(B.code + '_v2_thanh_be', (.05, .055, .06), .6)
+    B.box('day_ho', (.955, .02, .006), (1.36, 1.66, .010), toi, 0); [B.box(f'thanh_{i}', q, k, th, .004) for i, (q, k) in enumerate((((.265, .02, .055), (.03, 1.70, .11)), ((1.645, .02, .055), (.03, 1.70, .11)), ((.955, -.825, .055), (1.41, .03, .11)), ((.955, .865, .055), (1.41, .03, .11))))]
+    def than(u, v): a = u * math.tau; r = .100 * math.sin(math.pi * v) ** .75 * (1 - .62 * v) + .004; t = (v - .5) * 1.02; return (.955 + t * .90 + .30 * r * math.cos(a) * 0, .06 + .10 * math.sin(v * 4.4) + r * math.cos(a) * 1.0, .040 + r * .22 * math.sin(a))
+    B.link('bong_con_vat', B.grid(28, 40, than, close_u=True), ca, smooth=True); [B.link(f'vay_{i}', B.grid(10, 6, lambda u, v, a=a, s_=s_, g=g: (.955 + (a - .5) * .92 + .16 * v * g + .10 * (u - .5) * (1 - v), .06 + .10 * math.sin(a * 4.4) + s_ * (.05 + .20 * v), .036)), ca) for i, (a, s_, g) in enumerate(((.30, 1, .9), (.30, -1, .9), (.66, 1, .8), (.66, -1, .8)))]
+    for n, m, x0, x1 in (('nen_sach', c, .28, .955), ('nen_ban', d, .955, 1.63)): B.link(n, B.grid(2, 2, lambda u, v: (x0 + (x1 - x0) * u, -.81 + 1.66 * v, .100)), m)
+    cone(B, .52, .60, z=.100)
 def rough(B, c, d, amp=.05, sc=.8): z = _patch(B, c, 'nen_sach', .28, .955, -.80, .85, amp, sc); _patch(B, d, 'nen_ban', .955, 1.63, -.80, .85, amp, sc); cone(B, .52, .52, z=z(.52, .52) - .01 / B.S)
 def drift(B, c, d): rough(B, c, d, .16, .45)
 def dune(B, c, d): rough(B, c, d, .20, .38)

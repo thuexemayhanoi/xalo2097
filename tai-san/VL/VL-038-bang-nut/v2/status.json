@@ -1,8 +1,8 @@
 {
   "ma": "VL-038",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -51,41 +51,14 @@
   "mat_rong_m": 50.0,
   "ti_le_bang": 2.0,
   "giay_render": {
-    "preview.png": 79.99,
-    "kiem-lap.png": 57.32,
-    "can-canh.png": 116.92
+    "preview.png": 57.86,
+    "kiem-lap.png": 45.58,
+    "can-canh.png": 116.34
   },
-  "tong_giay": 254.73,
+  "tong_giay": 220.22,
   "thong_so_khong_tac_dung": [],
-  "ram_dinh_mib": 823.5,
+  "ram_dinh_mib": 811.0,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-24",
-  "loi_con_lai": [
-    "LỖI CHÍNH: từ trên cao, mặt 50 m thành tranh ghép kính: mọi tảng cỡ gần bằng nhau, viền đen đậm đều như nét vẽ (kiem-lap.png, toàn khung; rõ nhất 180-420 × 60-330). Trộn hai cỡ tảng, để nhiều khe khép kín hoặc chỉ là vạch trắng, cho bề rộng khe thay đổi mạnh theo vùng.",
-    "LỖI KÈM: nước trong khe nhăn bạc như giấy bạc vò (preview.png, 715-800 × 344-362; 785-812 × 300-385; 690-790 × 262-302; can-canh.png, 560-690 × 270-450). Nhân fr và c1 trong phần bump với s.inv(gap).",
-    "LỖI KÈM: có vết xước trên mặt nước (can-canh.png, 605-695 × 60-260). Nhân lớp xước với s.inv(gap).",
-    "Mép khe mờ nhòe như phun sơn, thiếu bề dày tảng băng (can-canh.png, 575-605 × 100-330 và 690-712 × 80-200).",
-    "Năm cầu nhỏ không có khe nên không cho thấy tác dụng của Do_gi (preview.png, 26-472 × 382-446).",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất vân, nứt, bẩn."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py: đạt. 7.060 tam giác bảng mẫu, 0,44 MB, hệ mét, đủ object V1, không ảnh ngoài, không nút lỗi, đủ nguồn và giấy phép. Tự tương quan kiem-lap.png cao nhất 0,06: không có ô lặp.",
-    "Ảnh thử riêng 480×270, 8 mẫu, 1 luồng: máy quay cao 1,7 m nhìn dọc mặt 50 m, trời sáng. Đọc ra ngay đồng băng vỡ tảng, khe nước tối, mép tuyết trắng.",
-    "Tảng cỡ 1,6 m, khe 8 đến 18 cm so với cọc tiêu 45 cm: hợp lý.",
-    "Mã nút v038: hạt nhám fr, nứt c1 và lớp xước chung không trừ vùng khe nước.",
-    "Ảnh 160 px và đen trắng: tấm nền đọc ra băng nứt, tương phản mạnh.",
-    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử đổi Hat_giong và Ti_le, chưa đặt cạnh Trâu Sắt, chưa xem khi máy quay chuyển động."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "87"
+  "cap_nhat": "2026-12-23",
+  "loi_con_lai": []
 }

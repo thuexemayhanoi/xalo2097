@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-133",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 82,
   "tam_giac": 21381,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,14 +37,39 @@
   },
   "ram_dinh_mib": 823.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "21381 tam giác, vượt 20.000"
+    "LỖI CHÍNH: 21.381 tam giác, vượt trần 20.000 của trang Tiêu chuẩn. Giảm ở DAOCU-133_vet_kinh_nap_buong, DAOCU-133_nep_sang_buong*_luoi_v2 (996 mỗi thanh) hoặc phần thân khuất của DAOCU-133_than_buong_ngu.",
+    "LỖI KÈM cũ chưa sửa: dòng \"−4 °C · NHỊP 12\" vón nét, chữ NHỊP không đọc được (preview.png, 501-550 × 319-335; object DAOCU-133_ct_hu_cau_luoi_v2). Giảm độ phát sáng và tăng cỡ chữ.",
+    "Đồ thị nhịp dính thành một cục (preview.png, 469-490 × 327-342; object DAOCU-133_man_hinh_buong).",
+    "Phản chiếu gãy khúc trên kính nắp (can-canh.png, 547-644 × 138-213; object DAOCU-133_vet_kinh_nap_buong).",
+    "Góc vành sau nhọn như mỏ (goc-2.png, 362-368 × 102-109) và góc trước phải phình (can-canh.png, 693-702 × 213-242; object DAOCU-133_than_buong_ngu).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ đã bỏ dòng này, cần ghi lại."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 5,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: mở được, kích thước 1,251 × 2,323 × 1,305 m, chạm đất, đủ nguồn và giấy phép. 21.381 tam giác, VƯỢT trần 20.000; bản trước là 19.979.",
+    "Lỗi chính cũ đã hết, đo 15 hướng quanh thùng: vành chìa ra ngoài thành ở mọi hướng, chỗ rộng nhất 24 đến 38 mm, không còn chỗ thành rộng hơn vành.",
+    "Tia cũ can-canh.png (178,372), (200,375), (676,215) nay đều trúng vành than_buong_ngu, không lọt vào ruột khoang.",
+    "Lỗi kèm cũ đã hết: ô kính trước nay là màn tối gọn, có viền sáng xanh, không còn loang như bê tông.",
+    "BUỒNG NGỦ đủ dấu, đọc được ở preview. Dòng nhỏ thì không.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "88"
 }
