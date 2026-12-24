@@ -100,7 +100,9 @@ class May(DaoCu):
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
         if fast == 'kiem':
-            print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True); return
+            print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True)
+            if os.environ.get('RA'): import ra_roi; ra_roi.ra(s)
+            return
         import van_bam; s.ghi_cho_dung() if getattr(s, 'bam_vat', False) else None; s.tho_go(); van_bam.bam(s.v1 + s.new)
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
