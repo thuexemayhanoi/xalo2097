@@ -123,6 +123,17 @@ def giai_chan(Dg, hong, chan_dat, X0, goc_ban, L=None):
         if d < (a + b) * .995: break
     d = min(d, (a + b) * .9995); d = max(d, abs(a - b) * 1.02); u = (A - hong).normalized(); pl = Dg @ pol0; pl = (pl - u * pl.dot(u)).normalized(); x = (a * a - b * b + d * d) / (2 * d); y = math.sqrt(max(0, a * a - x * x)); K = hong + u * x + pl * y; n0 = (K0 - H0).cross(A0 - H0).normalized(); n1 = (K - hong).cross(A - hong).normalized()
     return xoay_theo(K0 - H0, n0, K - hong, n1), xoay_theo(A0 - K0, n0, A - K, n1), Db, A
+def goc_dui(d1, X0): v = d1 @ (X0[1] - X0[0]); return math.degrees(math.atan2(-v.y, -v.z))
+def giai_gioi_han(Dg, ho, ch, X0, th, tran):
+    """Như giai_chan nhưng bớt nhón gót khi đùi nhấc quá trần (tìm nhị phân nên góc vẫn liền giữa các khung)."""
+    r = giai_chan(Dg, ho, ch, X0, th)
+    if goc_dui(r[0], X0) <= tran: return r
+    lo, hi = -34., th
+    for _ in range(14):
+        g = (lo + hi) / 2; r = giai_chan(Dg, ho, ch, X0, g)
+        if goc_dui(r[0], X0) <= tran: lo = g
+        else: hi = g
+    return giai_chan(Dg, ho, ch, X0, lo)
 def dang_2chan(c, bu, f, a, x):
     """Dáng hai chân mỗi khung. a: biên độ; x(t): lớp diễn {quay, gat, gam, hit, ham, chop, duoi, cui}."""
     t = f / FPS; p = bu.pha[f]; m = float(bu.manh[f]); X = dict(quay=0., gat=0., gam=0., hit=0., ham=0., chop=0., duoi=0., cui=0., rung=0., lac=0.); X.update(x(t)); s_ = math.sin; co = math.cos; tau = math.tau; g, h = X['gam'], X['hit']; D = {}; mid = p - bu.b / 2; tho = s_(tau * t * a.get('tho', .28)); B = c.B; u = a['u']
@@ -136,7 +147,9 @@ def dang_2chan(c, bu, f, a, x):
     for i, b in (('L', 0.), ('R', .5)):
         H0, K0, A0, T0 = (B[f'sau{i}_{q}'][0] for q in ('thigh', 'shin', 'foot', 'toe')); A, z, st, sw = bu.chan(i, f); ho = vt + D['hip'] @ (H0 - B['hip'][0]); hep = 1 - a.get('hep', .25) * bu.m_; ch = Vector((T0.x * hep, T0.y - A, T0.z + z * u))
         th = (a['got'] * em((st - .5) / .5) - 7 * m * (1 - em(st / .15))) if st >= 0 else (a['got'] + a['got2'] * s_(math.pi * min(1, sw * 1.6)) * (1 if sw < .625 else 0)) * (1 - em((sw - .25) / .65)) - 7 * m * em((sw - .5) / .5)
-        d1, d2, d3, A1 = giai_chan(D['hip'], ho, ch, (H0, K0, A0, T0), th * (m > .02 or st < 0 or 1)); D[f'sau{i}_thigh'], D[f'sau{i}_shin'], D[f'sau{i}_foot'] = d1, d2, d3; D[f'sau{i}_toe'] = E(a.get('ngon', 46) * s_(math.pi * sw ** .8) if sw >= 0 else 0.); c.truot.setdefault(i, []).append((f, st >= 0, math.floor(p + bu.lech[i])))
+        gn = a.get('ngon', 46) * s_(math.pi * sw ** .8) if sw >= 0 else 0.; tb = B[f'sau{i}_toe'][1] - T0
+        if sw >= 0: ch.z += a.get('mui', 1.45) * tb.length * (max(0, s_(R(gn))) + .10 * s_(math.pi * sw))   # ngón cụp khi vung: nâng cả bàn để mũi vuốt không cày đất
+        d1, d2, d3, A1 = giai_gioi_han(D['hip'], ho, ch, (H0, K0, A0, T0), th, a.get('dui', 82.) if sw >= 0 else 999.); D[f'sau{i}_thigh'], D[f'sau{i}_shin'], D[f'sau{i}_foot'] = d1, d2, d3; D[f'sau{i}_toe'] = E(gn); c.truot.setdefault(i, []).append((f, st >= 0, math.floor(p + bu.lech[i])))
         if f'truoc{i}_thigh' in B: e = 1 if i == 'L' else -1; q = a.get('tay', 7.) * m * s_(tau * p + (0 if i == 'L' else math.pi)); D[f'truoc{i}_thigh'] = D['chest'] @ E(q + 14 * g, 0, e * 6 * g); D[f'truoc{i}_shin'] = D[f'truoc{i}_thigh'] @ E(-.8 * abs(q) - 10 * g); D[f'truoc{i}_foot'] = D[f'truoc{i}_shin'] @ E(6 * tho - 14 * g)
     if c.tq: import do_sv; [do_sv.chop(c, D, i, max(X['chop'], .35 * g)) for i in 'LR']
     return vt, D
@@ -160,13 +173,15 @@ def dang_4chan(c, bu, f, a, x):
         while B[P_[-1]][2]: P_.append(B[P_[-1]][2])
         q = vt; pre = P_[-1]
         for b in P_[::-1][1:]: q = q + D[pre] @ (B[b][0] - B[pre][0]); pre = b
-        ho = q + D[mang] @ (H0 - bg); ch = Vector((T0.x * (1 - a.get('hep', .12) * bu.m_), T0.y - A, T0.z + z * u)); go = a['got']
-        th = (go * em((st - .6) / .4)) if st >= 0 else (go + a.get('got2', 10.) * s_(math.pi * min(1, sw * 1.6)) * (sw < .625)) * (1 - em((sw - .3) / .6)); d1, d2, d3, A1 = giai_chan(D[mang], ho, ch, (H0, K0, A0, T0), th)
+        ho = q + D[mang] @ (H0 - bg); ch = Vector((T0.x * (1 - a.get('hep', .12) * bu.m_), T0.y - A, T0.z + z * u)); go = a['got']; mu = getattr(c, 'mui', 0.)
+        th = (go * em((st - .6) / .4)) if st >= 0 else (go + a.get('got2', 10.) * s_(math.pi * min(1, sw * 1.6)) * (sw < .625)) * (1 - em((sw - .3) / .6))
+        if sw >= 0: ch.z += mu * max(0, s_(R(th)))
+        d1, d2, d3, A1 = giai_chan(D[mang], ho, ch, (H0, K0, A0, T0), th)
         D[f'{i}_thigh'], D[f'{i}_shin'], D[f'{i}_foot'] = d1, d2, d3; c.truot.setdefault(i, []).append((f, st >= 0, math.floor(p + bu.lech[i])))
         if f'{i}_toe' in B: D[f'{i}_toe'] = E(a.get('ngon', 30) * s_(math.pi * sw ** .8) if sw >= 0 else 0.)
     if c.tq: import do_sv; [do_sv.chop(c, D, i, max(X['chop'], .25 * g)) for i in 'LR']
     return vt, D
-def do_truot(c, ten):
+def do_truot(c, ten, vung=True):
     """Đo quãng trượt của gốc ngón khi bàn chân chống đất, và độ lún."""
     mx = 0.; lun = 0.
     for i, Q in c.truot.items():
@@ -174,7 +189,13 @@ def do_truot(c, ten):
         for f, st, n in Q:
             if st: b, T0 = c.dat[i]; q = c.dau[f][0][b] + c.dau[f][1][b] @ (T0 - c.B[b][0]); T.setdefault(n, []).append(q)
         for P in T.values(): mx = max([mx] + [(Vector((a.x - P[0].x, a.y - P[0].y, 0))).length for a in P]); lun = max([lun] + [abs(a.z - c.dat[i][1].z - getattr(c, 'cao', 0.)) for a in P])
-    c.truot = {}; c.do_n = max(getattr(c, 'do_n', 0), mx); r = dict(truot_chan_mm=round(mx * 1000, 1), lech_cao_mm=round(lun * 1000, 1)); c.D.do[f'{c.ten[len(c.D.ma) + 1:] or "con"}_{ten}'] = r; return r
+    thap = 0.; dui = 0.
+    for b in [q for q in c.B if q.endswith('_thigh') and q[:3] in ('sau', 'tru', 'giu')] if vung and not hasattr(c, 'cao') else []:
+        k = b[:-6]; kn = c.B[k + '_shin'][0] - c.B[b][0]; mu = k + '_toe' if k + '_toe' in c.B else k + '_foot' if k in c.dat else None
+        for H, D in c.dau.values():
+            v = D[b] @ kn; dui = max(dui, math.degrees(math.atan2(-v.y, -v.z))) if k[:3] == 'sau' else dui
+            if mu: t0 = c.B[mu][1] + (Vector((0, -getattr(c, 'mui', 0.), 0)) if mu.endswith('foot') else Vector()); thap = min(thap, (H[mu] + D[mu] @ (t0 - c.B[mu][0])).z - t0.z)
+    c.truot = {}; c.do_n = max(getattr(c, 'do_n', 0), mx); r = dict(truot_chan_mm=round(mx * 1000, 1), lech_cao_mm=round(lun * 1000, 1), **(dict(mui_ban_chan_thap_nhat_mm=round(thap * 1000, 1), dui_sau_nhac_cao_nhat_do=round(dui, 1)) if vung else {})); c.D.do[f'{c.ten[len(c.D.ma) + 1:] or "con"}_{ten}'] = r; return r
 
 def san_quay(S_, mau=(.12, .11, .075), mau2=(.05, .06, .035), chan=(.42, .45, .42), dinh=(.16, .22, .28), nang=(48, -38, 3.2, (1, .82, .60)), bu=.55, suong=90., da=60, co=1., seed=3, moc=None):
     """Bãi đất thử: đất loang, sỏi đá, chân trời mờ sương theo khoảng cách, nắng xiên ấm và trời lạnh."""
@@ -213,12 +234,13 @@ def xong(S_, fast, anh, clip, note=None, ten_xuong=None, nguon='', them=None):
         print('V2_XEM', S_.ma, tm, flush=True); return
     for t, A, f, p, n, l in anh: cat_hinh(S_, *((1280, 720) if t in ('preview.png', 'can-canh.png') else (960, 540)), 18); dat(A, f, p, n, l); them and them(t, f); t0 = time.monotonic(); sc.render.filepath = str(out / t); bpy.ops.render.render(write_still=True); tm[t] = round(time.monotonic() - t0, 1)
     ld = []
-    for tep, A, N, cm, *r in clip:
+    for ic, (tep, A, N, cm, *r) in enumerate(clip):
+        nh_ = 1 if ic == 0 else 2   # clip chính 24 khung/giây, clip phụ 12
         w, h = r[0] if r else (640, 360); cat_hinh(S_, w, h, 7); sc.render.use_persistent_data = True; tmp = Path(tempfile.mkdtemp(prefix=S_.ma)); t0 = time.monotonic()
-        for f in range(N): dat(A, f + 1, *cm(f)); them and them(tep, f + 1); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', str(out / tep)], check=True); tm[tep] = round(time.monotonic() - t0, 1); k = [int((N - 1) * j / 3) for j in range(4)]; [shutil.copy(tmp / f'{j:04d}.png', tmp / f'b{i}.png') for i, j in enumerate(k)]; dai = S_.d / 'v2' / f'dai-{Path(tep).stem}.jpg'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp / 'b%d.png'), '-vf', 'scale=480:-1,tile=4x1', '-frames:v', '1', '-q:v', '4', str(dai)], check=True); ld.append(dai.name); shutil.rmtree(tmp)
+        for f in range(0, N, nh_): dat(A, f + 1, *cm(f)); them and them(tep, f + 1); sc.render.filepath = str(tmp / f'{f // nh_:04d}.png'); bpy.ops.render.render(write_still=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS // nh_), '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', str(out / tep)], check=True); tm[tep] = round(time.monotonic() - t0, 1); k = [int((len(range(0, N, nh_)) - 1) * j / 3) for j in range(4)]; [shutil.copy(tmp / f'{j:04d}.png', tmp / f'b{i}.png') for i, j in enumerate(k)]; dai = S_.d / 'v2' / f'dai-{Path(tep).stem}.jpg'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp / 'b%d.png'), '-vf', 'scale=480:-1,tile=4x1', '-frames:v', '1', '-q:v', '4', str(dai)], check=True); ld.append(dai.name); shutil.rmtree(tmp)
     sc.render.use_persistent_data = False; t, A, f, p, n, l = anh[0]; dat(A, f, p, n, l); cat_hinh(S_, 1280, 720, 32); sc.render.filepath = '//preview.png'; sc.frame_start = 1; sc.frame_end = clip[0][2]; bpy.context.preferences.filepaths.save_version = 0; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{S_.ma}.blend'), compress=True)
-    j = dict(ma=S_.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=sum(tr.values()), tam_giac_tung_con=tr, gioi_han_tam_giac=TRAN, kich_thuoc_m=kt, day_z=day, xuong={c.ten: list(c.B) for c in S_.con}, dong_tac=sorted(a.name for a in bpy.data.actions if a.use_fake_user), do_chan=S_.do, tep=[a[0] for a in anh] + [c[0] for c in clip] + ld + [f'{S_.ma}.blend'], giay_render=tm, ram_dinh_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), cong_cu=f'Blender {bpy.app.version_string}, Cycles CPU, OIDN', nguon=nguon or 'Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài.', giay_phep='Thuộc chủ dự án', cap_nhat=time.strftime('%Y-%m-%d'), loi_con_lai=note or [])
+    j = dict(ma=S_.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=sum(tr.values()), tam_giac_tung_con=tr, gioi_han_tam_giac=TRAN, kich_thuoc_m=kt, day_z=day, xuong={c.ten: list(c.B) for c in S_.con}, dong_tac=sorted(a.name for a in bpy.data.actions if a.use_fake_user), do_chan=S_.do, tep=[a[0] for a in anh] + [c[0] for c in clip] + ld + [f'{S_.ma}.blend'], giay_render=tm, ram_dinh_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), cong_cu=f'Blender {bpy.app.version_string}, Cycles CPU, OIDN', nguon=nguon or 'Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).', giay_phep='Thuộc chủ dự án', cap_nhat=time.strftime('%Y-%m-%d'), loi_con_lai=note or [])
     (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n'); print('V2_SV', S_.ma, sum(tr.values()), kt, round(sum(tm.values())), 's RAM', j['ram_dinh_mb'], flush=True)
 
 if __name__ == '__main__':

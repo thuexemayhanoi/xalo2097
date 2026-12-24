@@ -1,0 +1,104 @@
+{
+  "ma": "SV-003",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 117036,
+  "tam_giac_tung_con": {
+    "SV-003": 117036
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    2.17,
+    12.84,
+    5.56
+  ],
+  "day_z": -0.013,
+  "xuong": {
+    "SV-003": [
+      "hip",
+      "spine",
+      "chest",
+      "neck_1",
+      "neck_2",
+      "neck_3",
+      "head",
+      "jaw",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "tail_6",
+      "sauL_thigh",
+      "sauL_shin",
+      "sauL_foot",
+      "sauL_toe",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "sauR_thigh",
+      "sauR_shin",
+      "sauR_foot",
+      "sauR_toe",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "mi_tren_L",
+      "mi_duoi_L",
+      "mi_tren_R",
+      "mi_duoi_R"
+    ]
+  },
+  "dong_tac": [
+    "SV-003_chay",
+    "SV-003_clip",
+    "SV-003_huc_quay_duoi"
+  ],
+  "do_chan": {
+    "con_di_quay_gam": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0
+    },
+    "con_chay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0
+    },
+    "con_huc_quay_duoi": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "chay.mp4",
+    "huc-quay-duoi.mp4",
+    "dai-dong-tac.jpg",
+    "dai-chay.jpg",
+    "dai-huc-quay-duoi.jpg",
+    "SV-003.blend"
+  ],
+  "giay_render": {
+    "preview.png": 46.2,
+    "goc-02.png": 28.5,
+    "goc-03.png": 28.0,
+    "goc-04.png": 21.8,
+    "can-canh.png": 45.4,
+    "dong-tac.mp4": 592.5,
+    "chay.mp4": 255.3,
+    "huc-quay-duoi.mp4": 414.3
+  },
+  "ram_dinh_mb": 1229,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh; chưa mô phỏng cơ rung khi chạm đất."
+  ]
+}
