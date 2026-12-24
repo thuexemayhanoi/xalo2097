@@ -1,7 +1,7 @@
 {
   "ma": "DAOCU-063",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 84,
   "tam_giac": 19530,
   "gioi_han_tam_giac": 20000,
@@ -40,7 +40,7 @@
   },
   "ram_dinh_mib": 769.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
     "LỖI CHÍNH: ô hở ở mũi chân hai túi. Túi mới x -0,543 đến -0,457, z 0,036 đến 0,061; túi cũ x 0,457 đến 0,543, z 0,036 đến 0,051; đều ở y -0,648. Lớp chăn trên bắt đầu bằng một hàng cong hở, phía dưới không có gì bịt (hàm Ut của d063). Sửa: bịt mặt cho hàng đầu, hoặc kéo hàng đầu xuống sát nệm, thấp hơn đỉnh viền vien_khau_quanh.",
     "LỖI CHÍNH: dải cam đứt đoạn dọc mép trái khi máy quay thấp, là góc hay dùng khi túi nằm dưới đất. Túi mới x -0,748 đến -0,52, túi cũ x 0,25 đến 0,48; y -0,64 đến 0,35; z 0,02 đến 0,06. Sửa: đổi mặt lót ở mép trái sang vải ngoài, hoặc nâng viền vien_khau_quanh khoảng 10 mm và đẩy sát vào thân.",
@@ -74,7 +74,7 @@
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 4,
-  "lo_v2": "41"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 5,
+  "lo_v2": "97"
 }

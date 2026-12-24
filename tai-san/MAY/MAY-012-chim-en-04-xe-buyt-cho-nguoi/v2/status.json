@@ -1,8 +1,8 @@
 {
   "ma": "MAY-012",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 75,
   "tam_giac": 131132,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -67,5 +67,35 @@
     "turn.mp4": 222.6
   },
   "ram_dinh_mib": 1000.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-012"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-012",
+  "loi_con_lai": [
+    "LỖI CHÍNH: thiếu mảng tôn hông sau bánh thứ ba, thành nêm đen chạy tới đuôi, cả hai bên (preview.png, 760-815 × 255-278; goc-03.png, 375-490 × 310-395; goc-04.png, 575-730 × 275-308; object MAY-012_vo_xe_buyt, mặt 47 cạnh tự cắt ở y 2,45-2,49, z 0,72-0,74 nên chia tam giác sai).",
+    "LỖI CHÍNH: cửa mở ra là vách tôn kín. Bắn tia ở sáu vị trí và sáu độ cao đều chạm vỏ tại x 1,19 (clip khung 45-63; object MAY-012_cua_gap_1, _cua_gap_2 trước MAY-012_vo_xe_buyt).",
+    "LỖI CHÍNH: biển trước \"CHIM ÉN 04\" mất nửa trên chữ, chìm vào hộp biển (preview.png, 202-322 × 148-175; goc-02.png, 552-645 × 122-142; object MAY-012_mat_truoc).",
+    "Nan thép chỉ che nửa mỗi ô kính; nan ô đầu bên phải xuyên cánh cửa ở mọi khung (preview.png, 418-456 × 193-254; can-canh.png, 460-545 × 38-160; object MAY-012_tam_che.001 với MAY-012_cua_gap_2).",
+    "Dây chằng hành lý lơ lửng trên kiện hàng (object MAY-012_day_rang). Xe chỉ có số, không có hình chim én như chín xe kia.",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-012_kinh_lai, _o_kinh_buyt …; vỏ MAY-012_vo_xe_buyt; vật liệu VL-021). Lỗi chung cả lô.",
+    "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-012_chan_bun … với MAY-012_lop_banh …). Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 131.132 tam giác, 2,961 × 9,807 × 3,828 m, 1,65 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, hai cánh cửa mở 78 độ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Đúng dáng xe buýt, có nan che cửa sổ và hành lý nóc. Chữ \"CHỖ CHO 40 NGƯỜI\" đủ dấu nhưng nhỏ.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

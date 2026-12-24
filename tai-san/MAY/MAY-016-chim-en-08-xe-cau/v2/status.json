@@ -1,8 +1,8 @@
 {
   "ma": "MAY-016",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 138136,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -78,5 +78,35 @@
     "turn.mp4": 144.4
   },
   "ram_dinh_mib": 981.1,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-016"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-016",
+  "loi_con_lai": [
+    "Nẹp cần đè lên chữ \"CHIM ÉN 08\": chữ C và số 0 mất nét (can-canh.png, 245-475 × 72-193, nẹp ở x khoảng 267-282 và 447-460; preview.png, 365-428 × 88-112; goc-04.png, 375-460 × 115-130; object MAY-016_can_cau_gap đè MAY-016_chu_can). Dời chữ vào giữa hai nẹp.",
+    "Vỏ xi lanh nâng ăn vào bệ cẩu khi cần lên cao (object MAY-016_xi_lanh_nang với MAY-016_vo_cau_ha, khung 7-19). Khó thấy.",
+    "Đèn sau và biển treo rời, cách sàn xe 11 cm, không có giá đỡ (object MAY-016_den_hau với MAY-016_sau_xe_cau).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-016_kinh_truoc, _o_kinh_ben và _kinh_buong_cau; vỏ MAY-016_khoi_cabin, _buong_lai_cau; vật liệu VL-021). Lỗi chung cả lô. Xe này lộ rõ nhất vì kính lái vàng.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-016_bac_len, _bac_len.001 với MAY-016_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-016_chan_bun … với MAY-016_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 14,2 cm (object MAY-016_truc_banh_tach.002 với MAY-016_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 138.136 tam giác, 3,332 × 9,403 × 3,435 m, 1,68 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, mâm quay 59 độ, cần nâng 34 độ, hai đoạn thụt 1,35 m và 0,95 m, móc luôn thẳng đứng. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Bốn chân chống ra 0,62 m rồi hạ tới z 0,002, chạm đất thật. Ty và vỏ xi lanh luôn còn lồng nhau. Cần quét ngang không cắt cabin.",
+    "Cơ cấu chạy tốt nhất lô, khác hẳn chín xe kia.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

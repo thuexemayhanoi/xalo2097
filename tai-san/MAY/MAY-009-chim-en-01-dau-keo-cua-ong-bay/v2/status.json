@@ -1,8 +1,8 @@
 {
   "ma": "MAY-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 135670,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -66,5 +66,33 @@
     "turn.mp4": 139.8
   },
   "ram_dinh_mib": 996.3,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-009"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-009",
+  "loi_con_lai": [
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-009_kinh_truoc, _o_kinh_ben; vỏ MAY-009_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Ba ống hơi xoắn rối ở đầu dưới, lòng xoắn hở 4 cm với đoạn nối (goc-03.png, 330-400 × 155-225; object MAY-009_day_hoi).",
+    "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-009_chan_bun … với MAY-009_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 11,6 cm (object MAY-009_truc_banh_tach.001 với MAY-009_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 135.670 tam giác, 3,188 × 7,973 × 3,364 m, 1,84 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, không chạm chắn bùn trước hay vỏ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Đủ ba yêu cầu: mũi dài, cụm còi hơi mạ crom trên nóc, chim én sơn tay. Chữ \"ÔNG BẢY / CHIM ÉN 01\" đủ dấu.",
+    "Khác hẳn chín xe kia: đầu kéo trần có mâm kéo, hai ống xả crom, ba ống hơi xoắn.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

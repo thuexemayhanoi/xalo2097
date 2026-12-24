@@ -21,12 +21,12 @@ Sáu tiêu chí, chấm riêng từng mã theo thực tế, không làm tròn l�
 - Hình: `nhan_ra` 20, `ty_le_dang_chuyen_dong` 20, `vat_lieu_chi_tiet` 20, `phong_cach` 15, `ky_thuat` 15, `ho_so` 10.
 - Tiếng: `nhan_ra` 25, `thoi_luong_nhip` 20, `do_day` 20, `hop_the_gioi` 15, `ky_thuat` 10, `ho_so` 10.
 
-Mốc: 85 là dùng được trong phim đăng YouTube ở trung cảnh. Có lỗi người xem phổ thông nhận ra ngay thì dưới 85.
+Thang điểm giữ nguyên: 85 là dùng tốt trong phim đăng YouTube ở trung cảnh; có lỗi người xem phổ thông nhận ra ngay thì dưới 85. Ngưỡng Đạt là 77, chủ dự án chốt ngày 24/12/2026. Chấm đúng như thấy, không nâng hay hạ điểm cho vừa ngưỡng.
 Loại ngay: thiếu giấy phép, giống tác phẩm có sẵn, logo thật, địa danh thật, file không mở được.
 
 ## Trả kết quả
 Ghi một file JSON tại đường dẫn được giao: danh sách
 `{"ma","diem":{6 tiêu chí},"loai_ngay":false,"bang_chung":["đã mở gì, đo được gì"],"loi_con_lai":["..."],"nhan_xet":"1-2 câu","cho_qa":false,"nguoi_kiem":"Người kiểm độc lập, không tham gia dựng"}`.
-Tiếng Việt, câu ngắn. Mã dưới 85 phải nêu lỗi cụ thể và cách nhận ra. Nếu được giao kiểm lại nền V1 của một mã, thêm `"v1":{"dat":true,"qa":"..."}` theo 4 điều kiện ở mục 4.1.
+Tiếng Việt, câu ngắn. Mã dưới 77 phải nêu lỗi cụ thể và cách nhận ra. Nếu được giao kiểm lại nền V1 của một mã, thêm `"v1":{"dat":true,"qa":"..."}` theo 4 điều kiện ở mục 4.1.
 
 - **Không tự dựng ảnh thử hàng loạt.** Chấm theo ảnh trong `v2/` và số đo. Chỉ dựng tối đa 1 ảnh nhỏ (≤480×270, ≤8 mẫu) cho mã mà ảnh đã giao không đủ để kết luận; điều chưa kiểm được thì ghi rõ trong bằng chứng.

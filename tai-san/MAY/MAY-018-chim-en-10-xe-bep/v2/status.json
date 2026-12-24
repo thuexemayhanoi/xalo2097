@@ -1,8 +1,8 @@
 {
   "ma": "MAY-018",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 132098,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,5 +70,37 @@
     "turn.mp4": 162.6
   },
   "ram_dinh_mib": 1020.4,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-018"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-018",
+  "loi_con_lai": [
+    "Chữ \"BẾP CHIM ÉN\" hông trái kem trên nền kem, bị gân tôn cắt, gần như không đọc được (goc-02.png, 208-295 × 150-190; object MAY-018_chu_xe trên MAY-018_vach_trai). Đổi sang màu cam hoặc nâu.",
+    "Nồi treo bị mái hiên che, chỉ thấy ở goc-04.png, 350-470 × 195-215 (object MAY-018_noi_treo …).",
+    "Vệt đen chéo ở góc dưới cửa cabin (preview.png, 375-475 × 360-372; goc-04.png, 205-245 × 295-308; object MAY-018_gioang_khe trên MAY-018_cabin, mặt 28 cạnh tô mịn).",
+    "Ô đen nhỏ ở góc trên khung cửa bán hàng (can-canh.png, 893-907 × 82-92; object MAY-018_vach_duoi).",
+    "Bậc lên cabin ăn vào lốp trước (preview.png, 460-482 × 368-408; object MAY-018_tay_nam_bac với MAY-018_Mesh_4, _Mesh_4.003).",
+    "Đèn sau và biển rời khung 5 cm (object MAY-018_den_hau với MAY-018_Mesh_0).",
+    "Mái hiên chỉ hạ được 9 độ nên không khép được cửa hàng (object MAY-018_khop_mai).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-018_kinh_truoc, _kinh_hong; vỏ MAY-018_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Cầu sau và nhíp không gắn vào khung, hở 4,0 cm (object MAY-018_cau_1 với MAY-018_Mesh_0). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 132.098 tam giác, 3,758 × 8,346 × 4,234 m, 2,06 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, mái hiên hạ 9 độ, không cắt nồi hay quầy. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Đủ ống khói, cửa bán hàng, nồi treo, thêm bảng thực đơn, đèn bếp và quầy. Chữ hông phải \"BẾP CHIM ÉN\" đủ dấu, đọc tốt.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

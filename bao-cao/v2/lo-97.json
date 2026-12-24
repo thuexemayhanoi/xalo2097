@@ -1,0 +1,283 @@
+[
+ {
+  "ma": "VL-024",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, can-canh, kiem-lap; phóng to từng phần; thu còn 160 px và đổi đen trắng.",
+   "Mở .blend: mở được, hệ mét, object V1 còn đủ và không lệch chỗ, không vật liệu trống, không nút lỗi, không ảnh hay thư viện ngoài. Có nguồn và giấy phép.",
+   "Dựng lại nhóm nút từ script hiện tại trong bộ nhớ: khớp hoàn toàn với .blend. Do_ban, Do_xuoc, Ti_le, Hat_giong đều có nối dây.",
+   "Lỗi cũ (hoa văn giống lá cọ) đã hết: hoa băng nhỏ, mọc từ mép vào.",
+   "Ảnh thử riêng 480×270, 8 mẫu: 1 tấm sạch và 2 tấm bẩn 1,3 m, nhìn từ khoảng 4 m: hai tấm bẩn trắng đục như bảng trắng, giữa có lỗ mờ hình chữ nhật.",
+   "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
+  ],
+  "loi_con_lai": [
+   "Bản bẩn (Do_gi 0,8): vành ngoài trắng đục gần kín, giữa thủng một ô mờ. Thấy ở tấm phẳng bẩn, khung kính sau của preview và ảnh thử. Người xem dễ tưởng bảng trắng.",
+   "Cách sửa: trong v024, giảm phần cộng theo mép (don × 0,34 ở biến g và ở biến suong), hạ mức đục tối đa 0,95 xuống khoảng 0,75, thêm nhiễu lớn vào khoảng cách mép để lỗ giữa không theo hình chữ nhật.",
+   "Vết cào ở tấm bẩn là nét thẳng, sẫm, mảnh như sợi tóc; nên to hơn và trong hơn.",
+   "Mặt 6 m: chỉ có một viền băng quanh mép, giữa là đám loang đều, vì hoa băng tính theo khung bao của vật."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 82 lấy nguyên từ lần chấm độc lập ở lô 19, không chấm lại, file không đổi. Bản sạch và cận cảnh giống băng thật. Bản bẩn còn giống bảng trắng nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-021",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng biểu cảm, khau-hinh, ban-nhe-dam-dong; xem 9 khung đi, 12 khung ngồi và phóng 8 khung; 15 khung clip biểu cảm.",
+   "Người 3 đứt tay phải khi ngồi, lỗi chính lô 29: ĐÃ HẾT, clip và ảnh khối khung 346 đến 391 thấy tay liền từ vai tới bàn tay.",
+   "Người 2 ghi lê đè khuỷu phải, tay áo trái đứt: ĐÃ HẾT. Người 1 cẳng tay trái chìm vào áo: ĐÃ HẾT, đo 0 mm; tay trái đã đặt lên đùi.",
+   "Đi bộ: gối gập đúng chiều (6 đến 52 độ), không thấy trượt. Ngồi: mông chạm hộp, đế giày cách sàn 0 đến 4 mm, tay cách đùi 7 đến 11 mm.",
+   "Ba người khác nhau rõ: áo thun xanh vá túi, sơ mi gạch với ghi lê, áo len xanh lá đội mũ; khác cả chiều cao và kiểu tóc.",
+   "Bản nhẹ 12.760, 12.760, 12.759 tam giác, đủ tóc, đáy chạm sàn 0 mm.",
+   "kiem_ky_thuat.py ĐẠT, 26,0 MB, có nguồn và CC0. Phiếu 2.3: 160 px và đen trắng đều đọc được; chất vải còn yếu."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: áo ghi lê người 2, hai cầu vai vẫn vểnh lên khỏi vai và lộ mặt trong đen, nặng nhất vai phải. Thấy ngay ở preview, can-mat, xoay-8-goc, suốt di-ngoi và cả bản nhẹ (lỗi cũ, CÒN). Ép sát vai sơ mi hoặc cho mặt trong cùng màu vải.",
+   "LỖI CHÍNH: tóc người 1 trong di-ngoi là khối đen đặc viền gọn, nhìn như đội mũ len (CÒN); ở can-mat thì đỡ. Làm sáng và chia lọn, phá đường viền trán và thái dương. Mảng đen góc cạnh trước tai trái vẫn thấy ở khau-hinh.",
+   "Áo thun người 1 vai và tay áo phồng như bơm hơi; áo người 1, người 3 và cả ba quần gần như trơn, thiếu nếp ở khuỷu, nách, gối (CÒN).",
+   "Tóc người 2 nhìn từ trước như nắp úp (CÒN nhẹ).",
+   "Chớp mắt lệch hai bên (MỚI THẤY, chung cả 3 mã): mắt trái nhắm hẳn khi mắt phải còn mở, rồi đổi bên, nhìn như nháy từng mắt. Rõ nhất ở khung clip 80 đến 83 của bieu-cam-10s; khung .blend 27 và 81 mắt trái khép 0,86 đến 1,0 còn mắt phải 0,07 đến 0,33. Nguyên nhân: chuyen_dong.py hàm dien_mat cho mắt phải trễ 1/24 giây nhưng chỉ đặt khóa mỗi 2 khung. Cho hai mắt cùng thời điểm hoặc đặt khóa từng khung.",
+   "Clip di-ngoi vẫn lặp mỗi hình hai lần, thực khoảng 12 hình/giây, xem bị giật (lỗi cũ, CÒN). Đây là lỗi của clip xem thử; .blend chạy đủ 24.",
+   "Bàn tay sượt vào mép quần khi đi: người 1 tay phải 33 mm (khung 268, 294), người 3 tay trái 32 mm (khung 294), người 2 khoảng 23 mm (CÒN).",
+   "Bản nhẹ: tóc là khối trơn bóng như nhựa, tóc người 2 xám nhạt trong khi bản đủ gần đen (CÒN). Chỉ dùng ở hậu cảnh.",
+   "Khi cúi ngồi, khuỷu của người đứng cạnh nhau chạm nhau quanh khung clip 74; do ba người đặt cách 0,76 m, khi dựng cảnh nhớ giãn ra.",
+   "Hồ sơ ghi trang_phuc 3 nhưng mỗi người chỉ có một bộ; lỗi ghi lê chỉ ghi là mép cắt gợn khi nhìn gần, thực ra trung cảnh đã thấy.",
+   "Khẩu hình và clip biểu cảm chỉ có người 1; người 2 và 3 chưa kiểm được khẩu hình.",
+   "Chưa kiểm được: khớp miệng với tiếng thật vì clip câm; chạy lại script cùng seed; đứng cạnh Trâu Sắt trong cùng khung; ánh sáng cảnh phim. Con số trượt chân trong hồ sơ chưa đo lại được, chỉ xem clip và không thấy trượt."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 82 lấy nguyên từ lần chấm độc lập ở lô 38, không chấm lại, file không đổi. Ba lỗi tay khi ngồi đã hết, chuyển động dùng được. Chưa đạt vì cầu vai ghi lê người 2 vẫn vểnh lộ mặt đen, tóc người 1 như mũ len và vải còn trơn, vai phồng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-022",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong; phóng miệng, tóc, tai. Tách đủ 240 khung clip biểu cảm và 123 khung clip đi, ngồi; xem 19 khung biểu cảm và khoảng 24 khung đi, ngồi. So với bản lô 52 (commit 82a23de).",
+   "kiem_ky_thuat.py: hệ mét, 392.298 tam giác, 29,52 MB, đáy z = 0, không thiếu ảnh, không vật liệu trống, không lưới hỏng, có nguồn và CC0. Bản nhẹ khoảng 12.760 tam giác mỗi người.",
+   "ĐÃ HẾT: tạp dề gãy góc ngang hông khi đứng và đi. Khóa ngoi_ru đo được 0 ở mọi khung đứng và đi đã đo, 0,41 ở khung 343, bằng 1 từ khung 349. Bản nhẹ người 2 cũng hết gãy.",
+   "ĐÃ HẾT: clip di-ngoi lặp hình đôi. Sai khác giữa các khung liền nhau khi đi đều 2,1 đến 4,0, đúng 24 hình/giây.",
+   "VẪN HẾT: chớp mắt lệch (lệch 0 ở khung 1-391, cả 3 người), chấm đỏ khi cười, vệt đỏ khóe miệng, chân lơ lửng (đế giày -4,1 đến 3,9 mm khi chạm sàn), dây tạp dề đứt. Trong ảnh và clip không thấy đùi xuyên tạp dề.",
+   "ĐỠ RÕ: tóc. Người 1 đã có lọn, mép mềm, không còn là khối đen đặc ở trung cảnh; thẻ tóc vuông trước tai người 2 và 3 đã bỏ. Khăn người 3 đã hạ, không còn ôm cằm. Răng trên đã thấy khi cười và quát.",
+   "LỖI MỚI 1, tai nhọn: so cùng góc với bản lô 52 thì bản cũ tai bình thường. Dựng 1 ảnh thử 480x270, 8 mẫu (qa/lo63/thu2.png): tóc bị cắt ngang ngay đỉnh tai, da trần phía sau vành tai nối liền với tai thành hình tam giác.",
+   "LỖI MỚI 2, mảng xám trong miệng: bản lô 52 không có. Bắn tia ở tư thế quát: mảng này thuộc teeth_base, phần lợi (đảo lưới 1.852 đỉnh), không phải răng. Vật liệu cả lưới có Emission Strength 0,055 nên lợi sáng xám trong khoang miệng đen.",
+   "Bàn tay lún vào quần áo khi đi: người 3 tới 45 mm (khung 265), người 1 và 2 tới 32 mm (khung 265 và 293). Các khung ngồi đã đo đều dưới 20 mm.",
+   "Phiếu 2.3: 160 px nhận ra 3 người khác nhau; đen trắng tách nền; màu hợp; chất liệu đạt một phần; đặt hai ảnh 160 px cạnh Trâu Sắt thấy hợp, chưa đặt cùng khung."
+  ],
+  "loi_con_lai": [
+   "1. LỖI CHÍNH, MỚI: tai người 2 nhọn như tai yêu tinh, thấy ngay ở trung cảnh: di-ngoi khung 1-50 và 68-86, xoay-8-goc ô 8, nhẹ hơn ở ô 4 và 6. Người 3 cũng bị nhưng nhẹ (xoay-8-goc ô 3, 6, 8). Sửa ở cong-cu/v2/nguoi/do_them.py: hàm mep_buoc (dòng 28) cắt tóc ngang đỉnh tai, và dòng bỏ qua trong nen_da_dau (dòng 53 trở đi) để trần cả da đầu sau vành tai. Chỉ chừa đúng vành tai, cho tóc và màu da đầu phủ sát phía sau và trên tai.",
+   "2. LỖI CHÍNH, MỚI: há miệng thấy một mảng xám mép thẳng đứng bên trái ảnh, chiếm khoảng một phần ba miệng người 2. Thấy ở bieu-cam-15-ban-2 ô 7, 9, 10; nhẹ hơn ở bản 1 và 3; khau-hinh ô A, AW, E, OW, KG, H; clip biểu cảm khung 66 và 156. Sửa ở cong-cu/v2/nguoi/nen_ng.py dòng 220: chỉ cho răng phát sáng, bỏ phát sáng ở phần lợi, trả lợi về màu hồng sẫm.",
+   "3. Mái tóc người 1: còn một mảng thẻ tóc đen nhọn hình tam giác ở phía phải ảnh, sát thái dương; mép trên mái lượn sóng như cắt giấy, sợi mái ngắn và thưa như vẽ bút (can-mat, mọi ô biểu cảm, cả clip 10 giây). Nhìn nghiêng khi đi, mép tóc bên má vẫn thẳng đứng, khối tóc còn trơn.",
+   "4. Cười lớn của người 1 trong clip (khung 42-60): răng xám có vạch tối giữa các răng, nhìn như niềng răng. Quát không còn thấy răng dưới.",
+   "5. Khi ngồi, góc tạp dề phía trái ảnh vẫn là tam giác nhọn cứng chìa xuống cạnh đùi (di-ngoi khung 68 đến hết). Lỗi cũ, CÒN.",
+   "6. Đốm trắng nhấp nháy trên đỉnh tóc người 2 và 3: preview (đỉnh đầu người 2), di-ngoi khung 40, 48, 80, 86, 100. Lỗi cũ, CÒN.",
+   "7. Bàn tay lún vào quần khi đi, người 3 tới 45 mm. Lỗi cũ, CÒN; trong clip nhìn không rõ.",
+   "8. Bản nhẹ: tóc người 1 vẫn như đội mũ bảo hiểm, có lỗ đen trên mái; tóc người 3 như băng đô trắng. Ở 160 px thì ổn, chỉ dùng hậu cảnh.",
+   "9. Khăn người 3 còn dày, mép trắng như giấy bìa.",
+   "10. Hồ sơ: loi_con_lai chỉ ghi chưa mô phỏng vải; chưa ghi lỗi tóc, tai, miệng, bản nhẹ. Khẩu hình và clip biểu cảm chỉ có người 1."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 83 lấy nguyên từ lần chấm độc lập ở lô 63, không chấm lại, file không đổi. Tốt hơn lô 52 (81 điểm): tạp dề hết gãy, clip mượt, tóc đỡ rõ. Chưa tới 85 vì lần sửa này tạo hai lỗi mới dễ thấy: tai người 2 nhọn như yêu tinh khi đi và mảng xám trong miệng khi há. CHƯA KIỂM ĐƯỢC: khớp miệng với tiếng thật (clip câm), khẩu hình người 2 và 3, đứng cạnh Trâu Sắt cùng khung, ánh sáng cảnh phim, chạy lại script cùng seed, số trượt chân 2,74 mm trong hồ sơ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-055",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở: preview.png, can-canh.png, kiem-lap.png, so với bản chấm lô 31 (commit 4efdfc8); đọc shader v055; đo lưới và UV trong VL-055.blend; một ảnh thử 480x270, 8 mẫu, hai khối hình đầu có mũ tóc. kiem-cau-mat-phang.png là nháp cũ, không chấm.",
+   "Kỹ thuật: .blend 1,74 MB, 9.504 tam giác, hệ mét, object V1 19/19 không lệch, không vật liệu trống, không nút lỗi.",
+   "Lỗi cũ 1, trên mặt lưới trông như gỗ: ĐỠ. Dải màu rộng kiểu gỗ óc chó đã hết, có rãnh lọn nổi. Trên khối hình đầu ở trung cảnh đọc ra tóc chải. Nhưng cầu và tấm phẳng ở preview.png vẫn đọc ra gỗ chạm.",
+   "Lỗi cũ 2, mép nối ngang trên cầu: ĐỠ. Không còn lệch sáng, nhưng vân vẫn đổi hướng theo một đường ngang ở cả hai cầu, y quanh 164.",
+   "Lỗi cũ 3, hai vệt sáng ở kiem-lap.png: CÒN, đổi dạng. Nay là mảng sáng lớn có mép cứng từ (0,440) lên (370,245), độ sáng tụt 34,6 xuống 23,2 ở x = 250; bên phải bị cắt thẳng ở x = 400, y 360-450 (22,9 và 34,3).",
+   "Đã tìm nguyên nhân lỗi 3: mép sáng trùng đường chéo và đường giữa của tấm lưới 2x2 mat_rong. Tấm này, hai cầu và hai tấm phẳng đều không có lớp UV, trong khi shader lấy hướng bóng từ UV. Mũ tóc thử có UV thì không thấy mép cứng.",
+   "Nguyên nhân lỗi 2 theo mã: lưới không có thuộc tính VL_uv thì shader chiếu hộp theo pháp tuyến, nên đổi hướng vân ở chỗ mặt nghiêng.",
+   "Lỗi cũ 4, người ở gần máy phải dùng tóc sợi thật: vẫn là giới hạn, status.json đã ghi rõ.",
+   "Điểm tốt: hai mẫu tóc sợi thật ở preview.png đọc ra tóc ngay, có lọn và ngọn thưa; can-canh.png sợi mảnh, đúng cỡ.",
+   "Thu 160 px đen trắng: hai mẫu sợi thật đọc ra tóc; cầu và tấm phẳng không đọc ra tóc.",
+   "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hay cảnh phim thật, đo lại thời gian render."
+  ],
+  "loi_con_lai": [
+   "Mảng sáng mép cứng ở kiem-lap.png: chéo từ (0,440) tới (370,245) và cắt đứng ở x = 400. Thêm lớp UV thật cho tấm và cầu mẫu, chỉ rõ tên UV ở nút Tangent; lưới không có UV thì lấy hướng bóng từ trục cố định.",
+   "Cầu và tấm phẳng ở preview.png còn giống gỗ chạm: x 67-467, y 120-378. Rãnh quá đều và quá sâu, thiếu vệt bóng ngang của tóc. Giảm độ nổi, thêm sợi lẻ, và trưng trên khối hình đầu thay cho tấm phẳng.",
+   "Vân đổi hướng theo đường ngang trên cầu: preview.png x 140-250 và 330-440, y quanh 164. Gán VL_uv theo kinh tuyến cho cầu, dồn mép nối ra sau.",
+   "Chỉ dùng bản mặt lưới cho tóc ở trung cảnh và xa; người gần máy phải dùng tóc sợi thật."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 84 lấy nguyên từ lần chấm độc lập ở lô 45, không chấm lại, file không đổi. Tiến bộ rõ, trên khối hình đầu đã ra tóc chải. Nhưng ảnh mẫu vẫn giống gỗ và mảng sáng mép cứng còn đó, nên chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-063",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 19.530 tam giác, khớp hồ sơ; 1,534×1,437 m, dày thật 0,176 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ đã hết: sọc tối kiểu ván gỗ trên lót cam; gối quá nhỏ (nay 0,268×0,150 m); sọc chần xuyên gối. Hồ sơ đã ghi giới hạn xuất GLB.",
+   "Lỗi cũ khe ở mũi chân: đỡ nhiều, chưa hết. Viền phồng che phần dưới, còn một ô hở hình vòm ở cả hai túi, viền nâu cam, có vạch đen bên trong. Phóng to preview là thấy.",
+   "Lỗi cũ dải cam mép trái: ở góc máy cao của preview gần như hết. Bắn tia từ bên trái, máy cao 10 đến 40 độ: túi mới còn lộ cam trên 81% đến 52% chiều dài mép, rộng nhất 15 mm; túi cũ 77% đến 19%, rộng nhất 9 mm.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, máy thấp từ phía chân: thấy rõ cả ô hở lẫn dải cam.",
+   "Thu còn 160 px và đổi đen trắng: ra túi ngủ, tách khỏi nền.",
+   "Đường khoa_keo của V1 còn nằm ở z 0,307 đến 0,335 nhưng không có bề dày nên không hiện khi render. Kích thước giữ theo V1, không trừ điểm.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ô hở ở mũi chân hai túi. Túi mới x -0,543 đến -0,457, z 0,036 đến 0,061; túi cũ x 0,457 đến 0,543, z 0,036 đến 0,051; đều ở y -0,648. Lớp chăn trên bắt đầu bằng một hàng cong hở, phía dưới không có gì bịt (hàm Ut của d063). Sửa: bịt mặt cho hàng đầu, hoặc kéo hàng đầu xuống sát nệm, thấp hơn đỉnh viền vien_khau_quanh.",
+   "LỖI CHÍNH: dải cam đứt đoạn dọc mép trái khi máy quay thấp, là góc hay dùng khi túi nằm dưới đất. Túi mới x -0,748 đến -0,52, túi cũ x 0,25 đến 0,48; y -0,64 đến 0,35; z 0,02 đến 0,06. Sửa: đổi mặt lót ở mép trái sang vải ngoài, hoặc nâng viền vien_khau_quanh khoảng 10 mm và đẩy sát vào thân.",
+   "Vải ngoài bóng mịn như da hoặc cao su, ít nếp nhăn nhỏ.",
+   "Đầu phải viền mũ (x -0,24; y 0,37) còn cắt cụt, lộ mặt phẳng ở preview và can-canh.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 84 lấy nguyên từ lần chấm độc lập ở lô 41, không chấm lại, file không đổi. Nhìn từ trên xuống là túi ngủ rõ và đẹp, gối và mũ đã đúng. Máy hạ thấp thì ô hở ở mũi chân và dải cam bên trái lộ ra, sửa hai chỗ này là đủ sức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-069",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 16.926 tam giác, khớp hồ sơ; 0,377×0,103×0,388 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ ngọn lửa là khối hồng đặc: trong ảnh giao đã hết. Nay có lõi sáng trắng, thân cam trong dần, ngọn đỏ, 16 tia lửa. Ảnh thử cảnh tối ra đúng lửa pháo sáng.",
+   "Lỗi mới, đo trong vật liệu: ngon_lua và loi_lua lấy màu và độ trong theo độ cao z của thế giới (Geometry, cổng Position), mốc 0,292 đến 0,372 m và 0,290 đến 0,345 m, có chặn hai đầu.",
+   "Thử nâng cả cảnh lên 1 m, giữ nguyên góc máy và đèn, dựng 2 ảnh nhỏ. Cảnh sáng: thân lửa nhạt còn lớp đỏ mờ, lộ một quả cầu trắng như bóng đèn. Cảnh tối: lửa đỏ mỏng hơn, vẫn đọc ra lửa.",
+   "Chữ SOS 09 / TÍN HIỆU CỨU HỘ đọc được, không ngược. Hồ sơ đã ghi giới hạn xuất GLB.",
+   "Thu còn 160 px và đổi đen trắng: ra ống pháo có lửa, tách khỏi nền.",
+   "Là vỏ đạo cụ, không trừ điểm vì thiếu cơ cấu.",
+   "Đã dựng 3 ảnh thử nhỏ, vượt mức 1 ảnh, vì lỗi độ cao quyết định đạt hay không.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ngọn lửa chỉ đúng khi pháo đứng trên sàn ở z = 0. Cầm tay, đặt lên bàn hoặc nâng quá vài cm là lửa nhạt đi và lộ đầu sáng loi_sang tròn trắng. Đây là pháo cầm tay nên cảnh phim nào cũng gặp. Sửa ở hàm lua_ của d069 (cong-cu/v2/dc/lo_061.py): thay Geometry Position bằng tọa độ của vật (Texture Coordinate, cổng Object) hoặc chiều dọc của lưỡi lửa, chỉnh lại hai mốc. Thử lại: nâng 1 m và nghiêng 45 độ, lửa phải giữ nguyên.",
+   "Đầu sáng loi_sang là khối tròn trắng cháy, nên hạ sáng hoặc làm gồ ghề để không thành bóng đèn khi lửa mỏng.",
+   "Chữ O vẫn là đa giác 8 cạnh, thấy ở can-canh.",
+   "Vài hạt tro ở bản cũ (the_dau_tin_hieu.001) vẫn lơ lửng khoảng 2 mm; chỉ thấy khi quay sát.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 84 lấy nguyên từ lần chấm độc lập ở lô 41, không chấm lại, file không đổi. Ngọn lửa trong ảnh giao đã đẹp, lỗi cũ coi như xong. Nhưng nhấc pháo khỏi sàn là lửa hỏng, nên chưa dùng được cho cảnh cầm tay; sửa xong lỗi này là đủ sức đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-010",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, tách đủ 60 khung clip a và b (bản 03:55 và 04:11 ngày 24/12), đủ 60 khung lop-alpha.webm và lop-alpha-khong-khoet.webm, mở .blend, dựng thử 1 khung nhỏ trong thư mục nháp.",
+   "Kỹ thuật: 2,29 MB, 5.636 tam giác bối cảnh, hệ mét, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Clip 480x270, 12 khung/giây, 5,0 giây. VDB 120 khung mỗi bản, đường dẫn tương đối, có npz để dựng lại.",
+   "Lỗi chính cũ 1, clip a khung 20 sang 21 bụi tụt đột ngột: HẾT. Độ sáng nửa dưới khung 19-22 là 129,1 - 125,8 - 123,1 - 120,9, giảm đều. Sai khác giữa hai khung khoảng 3 mức, trước là 10,8.",
+   "Lỗi chính cũ 2, clip a khung 14 có đường cong cắt đám bụi: HẾT. Đã xem khung 13-16, bụi liền, tan dần.",
+   "Lỗi cũ bụi b chồng hai lần: không thấy cú nhảy nào, sai khác lớn nhất giữa hai khung là 3,5 mức.",
+   "Chớp sáng: mỗi clip độ sáng chỉ lên một lần rồi xuống một lần, không có nhấp nháy.",
+   "Lớp alpha: 0 đến 255. Bản không khoét ghép thử lên nền xanh rêu và xám ở 8 khung, vành bụi liền, không hình xe, không viền vòm. Bản khoét còn hình xe và rào, đúng mục đích của nó.",
+   "Lỗi cũ nóc nhà gãy răng cưa do méo không khí: CÒN. a khung 7 (165,62), khung 8 (95,75), khung 9 (60,60); b khung 11, 14.",
+   "Lỗi cũ nhà nền khối hộp phẳng, cửa sổ đều nhau: CÒN.",
+   "LỖI MỚI, do hai màn sương chân nhà mới thêm (KX-010_suong_chan_0 và _1): trong .blend hai màn này tắt tia truyền qua (visible_transmission = False), nên nhìn qua màng khí thì mất sương. Bản kiểm lô 51 chưa có sương nên không có lỗi này.",
+   "Đo lỗi mới: chân dãy nhà trái sáng 93 ở khung 1, còn 74 từ khung 10 (a) và khung 20 (b) tới hết clip, sương không trở lại.",
+   "Dựng thử khung blend 15, 480x270, 6 mẫu, bật tia truyền qua cho hai màn sương: sương còn nguyên, vạch chéo trên nhà mất. Vậy đúng nguyên nhân.",
+   "Bụi không đổ bóng xuống đất: đất ngay trước vành ở a khung 7-9 và b khung 10, 14 không đổi so với khung 1 (lệch 0,0). Nhóm khói đang bị loại khỏi lớp Nen.",
+   "Thu 160 px và đen trắng: vành bụi đọc ra ngay, tách khỏi nền. Trâu Sắt trong cảnh cùng tông màu.",
+   "Chưa kiểm: chạy lại toàn bộ script cùng seed (fx-alpha.png mới trùng từng điểm ảnh với bản trước đó trong git), đặt hiệu ứng vào cảnh phim khác, xem phát liền."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: màng khí xóa sương chân nhà theo một vạch chéo sắc cạnh, đọc ra vòm trong suốt đang phình. Thấy ở clip a khung 6-9, clip b khung 8-18 (rõ nhất b khung 12: trái từ (71,120) lên (98,85), phải từ (364,73) xuống (404,120) của khung 480x270) và ngay trên ảnh giao bien-the-b.png: trái từ (50,245) lên (105,158), phải quanh (890,215) của ảnh 960x540. Sửa: bật visible_transmission cho KX-010_suong_chan_0 và _1 (kx_004.py dòng 15 đang tắt), rồi dựng lại clip a, clip b và hai ảnh tĩnh.",
+   "Sau khi sửa cần xem lại: sương làm hai khe nhà thành hai ô chữ nhật sáng mép thẳng, ở khoảng (193,100) và (386,100) của khung 1. Hạ độ sáng hoặc cho sương phủ cả nhà hai bên.",
+   "Méo không khí vẫn làm nóc nhà gãy khúc và có gai: a khung 7-9, b khung 11 và 14. Cho méo mềm hơn.",
+   "Bụi không đổ bóng xuống đất và xe, nên hơi nổi. Tiêu chuẩn V2 có mục tương tác ánh sáng, và status.json ghi lớp Nen nhận bóng của hiệu ứng, nay không còn đúng.",
+   "Nhà nền là khối hộp phẳng, cửa sổ đều nhau, giống phố thời nay hơn năm 2097.",
+   "lop-alpha-khong-khoet.webm đã vào git nhưng chưa ghi trong mục tep của status.json. Lớp alpha mới có cho biến thể a."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 84 lấy nguyên từ lần chấm độc lập ở lô 55, không chấm lại, file không đổi. Hai lỗi bụi của lô 51 đã hết hẳn, bụi cả hai bản nay chạy mượt. Nhưng màn sương mới thêm bị màng khí xóa theo vạch sắc, làm vòm hiện lại trên nền nhà, thấy cả ở ảnh giao bản b, nên còn thiếu một chút. Nguyên nhân đã rõ, chỉ cần đổi một thiết lập rồi dựng lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "DAOCU-074",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, goc-2, can-canh và ảnh gốc phóng to.",
+   "Mở .blend: 19.468 tam giác, khớp hồ sơ; 1,680×0,418×0,060 m; hệ mét, đáy chạm z = 0, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Lỗi cũ đai phình rỗng: đỡ nhiều, chưa hết. Mặt đai cách dây trung bình khoảng 4 mm, chỗ xa nhất 11 đến 12 mm (trước 24 đến 25 mm).",
+   "Lỗi cũ đầu dây cụt lộ trong đai: đã hết. Hai đầu dây nay ra khỏi đai và có chỉ quấn.",
+   "Đo góc gãy từng tao: lớn nhất 46 đến 52 độ, ngay chỗ buộc đai (lô 36 là 24 đến 26 độ). Mỗi tao chia đoạn dài 32 đến 61 mm nên thấy khúc thẳng.",
+   "Dây đâm qua đai: 6 đến 8 cặp mặt cắt nhau ở mỗi đai.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, gần đai phải cuộn mới: thấy mép đai răng cưa, khe hở nhìn xuyên qua và ống chỉ rỗng.",
+   "Thu còn 160 px và đổi đen trắng: ra cuộn dây, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: mép đai răng cưa vì tao dây đâm qua, rõ ở can-canh. Đai phải cuộn mới x -0,336 đến -0,254 và cuộn cũ x 0,756 đến 0,838; y -0,014 đến 0,034; z 0,001 đến 0,054. Sửa: tính đường bao riêng cho từng hàng của đai theo mặt cắt dây ở đúng y đó, tăng số hàng ngang, rồi ép đai nằm ngoài dây 1 đến 2 mm. Đuôi đai thò ngang cứng như tấm nhựa, nên cho rủ ôm theo bó.",
+   "LỖI CHÍNH: ống chỉ quấn ở đầu dây phía trước rỗng như cái cốc sâu khoảng 2,8 cm, chùm xơ mọc từ một điểm lơ lửng giữa miệng ống. Cuộn mới (-0,32; -0,11; 0,016), cuộn cũ (0,81; -0,11; 0,016). Thấy ở preview và can-canh. Sửa: kéo ba tao dây chạy hết ống và ló ra 1 đến 2 cm, xơ mọc từ đầu tao.",
+   "Tao dây gập góc tại đai: (-0,263; 0,01; 0,017), (-0,816; 0,01; 0,013), (0,829; 0,01; 0,017), (0,276; 0,01; 0,013). Trải chỗ ép ra dài hơn (hệ số .62 trong hàm duong của d074) và thêm điểm chia quanh đai.",
+   "Tao dây vẫn trơn như bột nặn hoặc sợi mây, không thấy thớ. Lỗi này đã ghi ở lô 34 và 36. Thêm vân sợi chạy chéo theo tao bằng bump, không tốn tam giác.",
+   "Hai cuộn gần như cùng một dáng, chỉ khác màu và xơ.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất vân và vết bẩn, đúng như hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Xét lại theo ngưỡng 77 chủ dự án chốt ngày 24/12/2026. Điểm 83 lấy nguyên từ lần chấm độc lập ở lô 41, không chấm lại, file không đổi. Từ xa ra cuộn dây rõ, đai và đầu dây đã tiến bộ. Ở ảnh cận vẫn thấy đai răng cưa, ống chỉ rỗng và dây trơn không thớ, chưa đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

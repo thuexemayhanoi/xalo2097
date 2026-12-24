@@ -1,8 +1,8 @@
 {
   "ma": "MAY-010",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 104364,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -63,5 +63,35 @@
     "turn.mp4": 142.9
   },
   "ram_dinh_mib": 972.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-010"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-010",
+  "loi_con_lai": [
+    "LỖI CHÍNH: đai trước và đai sau bay quanh đầu bồn bo tròn. Đai bán kính trong 1,06 m, bồn tại đó chỉ 0,48-0,85 m, hở 0,2-0,5 m (preview.png, 143-215 × 45-220; can-canh.png, 700-765 × 0-200; goc-04.png, 705-720 × 95-255; object MAY-010_dai_chan_bon_luoi_v2 ở y -1,02 và MAY-010_dai_chan_bon.002_luoi_v2 ở y 3,55). Dời đai vào phần trụ thẳng.",
+    "LỖI CHÍNH: đai giữa đè lên chữ, \"KHÔNG\" thành \"KHÔ G\", chữ C của \"NƯỚC\" mất một phần (preview.png, 190-305 × 120-210; can-canh.png, 50-225 × 60-205; goc-04.png, 415-625 × 155-210; object MAY-010_dai_chan_bon.001_luoi_v2 đè MAY-010_chu_bon).",
+    "Yêu cầu sơn xanh bong nhưng mảng bong gần như không thấy, bồn trông mới (preview.png, 190-420 × 50-240; object MAY-010_bon_nuoc).",
+    "Khớp van rỗng: gắn tay vặn của MAY-010_voi_dong_tao_hinh_luoi_v2 vào MAY-010_khop_van_nuoc.",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-010_kinh_truoc, _o_kinh_ben; vỏ MAY-010_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-010_bac_len, _bac_len.001 với MAY-010_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-010_chan_bun … với MAY-010_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 11,6 cm (object MAY-010_truc_banh_tach.001 với MAY-010_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 104.364 tam giác, 3,212 × 8,328 × 3,257 m, 1,59 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh. Khớp van nước có giới hạn nhưng không có hoạt hình và không gắn vật con nào, tay vặn không xoay theo. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Có đủ bồn trụ, vòi đồng, thang sau, cuộn ống. Khác hẳn xe khác nhờ bồn tròn.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

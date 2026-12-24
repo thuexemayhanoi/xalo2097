@@ -1,0 +1,324 @@
+[
+ {
+  "ma": "MAY-009",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 135.670 tam giác, 3,188 × 7,973 × 3,364 m, 1,84 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, không chạm chắn bùn trước hay vỏ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Đủ ba yêu cầu: mũi dài, cụm còi hơi mạ crom trên nóc, chim én sơn tay. Chữ \"ÔNG BẢY / CHIM ÉN 01\" đủ dấu.",
+   "Khác hẳn chín xe kia: đầu kéo trần có mâm kéo, hai ống xả crom, ba ống hơi xoắn.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-009_kinh_truoc, _o_kinh_ben; vỏ MAY-009_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Ba ống hơi xoắn rối ở đầu dưới, lòng xoắn hở 4 cm với đoạn nối (goc-03.png, 330-400 × 155-225; object MAY-009_day_hoi).",
+   "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-009_chan_bun … với MAY-009_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 11,6 cm (object MAY-009_truc_banh_tach.001 với MAY-009_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Xe đẹp nhất lô, có cá tính, đúng chất công nghiệp cũ. Dùng được ở trung cảnh; tránh quay cận kính lái và gầm.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-010",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 104.364 tam giác, 3,212 × 8,328 × 3,257 m, 1,59 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh. Khớp van nước có giới hạn nhưng không có hoạt hình và không gắn vật con nào, tay vặn không xoay theo. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Có đủ bồn trụ, vòi đồng, thang sau, cuộn ống. Khác hẳn xe khác nhờ bồn tròn.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: đai trước và đai sau bay quanh đầu bồn bo tròn. Đai bán kính trong 1,06 m, bồn tại đó chỉ 0,48-0,85 m, hở 0,2-0,5 m (preview.png, 143-215 × 45-220; can-canh.png, 700-765 × 0-200; goc-04.png, 705-720 × 95-255; object MAY-010_dai_chan_bon_luoi_v2 ở y -1,02 và MAY-010_dai_chan_bon.002_luoi_v2 ở y 3,55). Dời đai vào phần trụ thẳng.",
+   "LỖI CHÍNH: đai giữa đè lên chữ, \"KHÔNG\" thành \"KHÔ G\", chữ C của \"NƯỚC\" mất một phần (preview.png, 190-305 × 120-210; can-canh.png, 50-225 × 60-205; goc-04.png, 415-625 × 155-210; object MAY-010_dai_chan_bon.001_luoi_v2 đè MAY-010_chu_bon).",
+   "Yêu cầu sơn xanh bong nhưng mảng bong gần như không thấy, bồn trông mới (preview.png, 190-420 × 50-240; object MAY-010_bon_nuoc).",
+   "Khớp van rỗng: gắn tay vặn của MAY-010_voi_dong_tao_hinh_luoi_v2 vào MAY-010_khop_van_nuoc.",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-010_kinh_truoc, _o_kinh_ben; vỏ MAY-010_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-010_bac_len, _bac_len.001 với MAY-010_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-010_chan_bun … với MAY-010_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 11,6 cm (object MAY-010_truc_banh_tach.001 với MAY-010_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Nhận ra ngay xe bồn, vòi đồng đẹp. Chưa đạt vì hai đai lơ lửng và chữ bị đai che, thấy ngay ở ảnh chính.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-011",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 94.772 tam giác, 3,176 × 8,165 × 3,109 m, 1,54 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, thang trên nâng 38 độ quanh đầu sau, hai đèn quay 2 vòng. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Màu đỏ bạc, cửa cuốn, bảng bơm và hai đèn nóc đọc ra xe cứu hỏa ngay.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: cả hai tầng thang cắm vào vách sau cabin 0,48 m. Đầu thang ở y -1,99, vách cabin ở y -1,51, thang z 2,56-2,84 thấp hơn nóc cabin z 2,88. Khi nâng, thang chui ra qua nóc cabin (goc-03.png, khoảng 268-300 × 45-75; clip khung 0-9; object MAY-011_thanh_thang_gap … _luoi_v2, MAY-011_bac_thang.000-001 và .015-.016 với MAY-011_khoi_cabin). Rút ngắn thang hoặc nâng cao hơn nóc.",
+   "LỖI CHÍNH: cuộn vòi, một trong ba yêu cầu, chìm nửa vào nóc thùng nên chỉ còn nửa đĩa gỉ (goc-02.png, 530-588 × 50-88; goc-03.png, 330-390 × 93-135; can-canh.png, 125-250 × 0-65; object MAY-011_cuon_voi_trang_tri: z 2,28-2,90, nóc thùng z 2,51).",
+   "Chữ \"CỨU HỎA · THÀNH PHỐ SỐ 9\" nhỏ và mờ, không đọc được ở trung cảnh (goc-04.png, 440-545 × 147-155; object MAY-011_chu_thung).",
+   "Bốn đồng hồ sau trắng trơn, không vạch, không kim (can-canh.png, 390-566 × 233-267; object MAY-011_bang_bom).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-011_kinh_truoc, _o_kinh_ben; vỏ MAY-011_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-011_bac_len, _bac_len.001 với MAY-011_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-011_chan_bun … với MAY-011_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 12,5 cm (object MAY-011_truc_banh_tach.001 với MAY-011_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Dáng và màu tốt. Chưa đạt vì thang, bộ phận chính, cắm xuyên cabin và cuộn vòi không ra cuộn vòi.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-012",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 131.132 tam giác, 2,961 × 9,807 × 3,828 m, 1,65 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, hai cánh cửa mở 78 độ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Đúng dáng xe buýt, có nan che cửa sổ và hành lý nóc. Chữ \"CHỖ CHO 40 NGƯỜI\" đủ dấu nhưng nhỏ.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: thiếu mảng tôn hông sau bánh thứ ba, thành nêm đen chạy tới đuôi, cả hai bên (preview.png, 760-815 × 255-278; goc-03.png, 375-490 × 310-395; goc-04.png, 575-730 × 275-308; object MAY-012_vo_xe_buyt, mặt 47 cạnh tự cắt ở y 2,45-2,49, z 0,72-0,74 nên chia tam giác sai).",
+   "LỖI CHÍNH: cửa mở ra là vách tôn kín. Bắn tia ở sáu vị trí và sáu độ cao đều chạm vỏ tại x 1,19 (clip khung 45-63; object MAY-012_cua_gap_1, _cua_gap_2 trước MAY-012_vo_xe_buyt).",
+   "LỖI CHÍNH: biển trước \"CHIM ÉN 04\" mất nửa trên chữ, chìm vào hộp biển (preview.png, 202-322 × 148-175; goc-02.png, 552-645 × 122-142; object MAY-012_mat_truoc).",
+   "Nan thép chỉ che nửa mỗi ô kính; nan ô đầu bên phải xuyên cánh cửa ở mọi khung (preview.png, 418-456 × 193-254; can-canh.png, 460-545 × 38-160; object MAY-012_tam_che.001 với MAY-012_cua_gap_2).",
+   "Dây chằng hành lý lơ lửng trên kiện hàng (object MAY-012_day_rang). Xe chỉ có số, không có hình chim én như chín xe kia.",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-012_kinh_lai, _o_kinh_buyt …; vỏ MAY-012_vo_xe_buyt; vật liệu VL-021). Lỗi chung cả lô.",
+   "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-012_chan_bun … với MAY-012_lop_banh …). Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Yếu nhất lô. Bốn lỗi thấy ngay ở ảnh chính và trong clip. Sửa vỏ xe, khoét ô cửa, làm lại biển rồi chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-013",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 103.328 (cộng sàn V1 là 103.692, khớp status.json) tam giác, 3,044 × 8,456 × 3,234 m, 1,68 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, hai cánh sau khép và mở 55 độ, khép lại chờm nhau 2 cm. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Qua cửa mở thấy hai giường gập, gối, hộp y tế. Chữ \"TRẠM Y TẾ / AI ĐAU CŨNG CHỮA\" đủ dấu.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: tâm dấu cộng là ô đen ở cả hai bên hông (preview.png, tâm 200 × 135; goc-04.png, tâm 537 × 176; goc-02.png, tâm 636 × 113; object MAY-013_dau_cong_phan_loai và .001, bên kia .002 và .003, trùng cùng mặt phẳng x 1,163). Gộp thành một hình chữ thập.",
+   "Bản lề cánh sau bên phải xe nằm ở mép tự do thay vì mép ngoài (can-canh.png, 380-400 × 130-490; goc-03.png, khoảng 505 × 190-300; object MAY-013_canh_sau_tach_khoi.001: bản lề x 0,45-0,52, tâm quay x 1,07). Cánh này là bản chép, chưa lật gương.",
+   "Vệt đen và mảng sáng tối gãy ở góc dưới cabin (preview.png, 393-430 × 310-345; goc-02.png, 432-462 × 262-290; goc-04.png, 222-265 × 270-285; object MAY-013_khoi_cabin, mặt 28 cạnh tô mịn).",
+   "Chim én và số 05 gần chìm vào màu sơn (preview.png, 440-480 × 250-305; object MAY-013_chim_en_so).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-013_kinh_truoc, _o_kinh_ben; vỏ MAY-013_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-013_bac_len, _bac_len.001 với MAY-013_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-013_chan_bun … với MAY-013_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 7,3 cm (object MAY-013_truc_banh_tach.001 với MAY-013_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Ý trạm y tế rõ, bên trong có đồ thật. Chưa đạt vì dấu cộng, điểm nhận ra xe, bị ô đen ngay giữa. Lỗi này sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-014",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 93.680 tam giác, 2,564 × 5,730 × 4,045 m, 1,56 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Đủ gầm cao, ăng-ten, bốn đèn nóc, thêm khung chống lật, cản trước và đồ sau thùng. Nhỏ hẳn so với chín xe kia. Chữ \"CHIM ÉN\" đủ dấu.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: hai tấm hông thùng hiện mảng tam giác sáng tối như giấy gấp (preview.png, 270-390 × 290-383; goc-02.png, 475-560 × 260-320; can-canh.png, 0-60 × 370-540; object MAY-014_thanh_thung_thap và .001: mặt phẳng 31 cạnh tô mịn, pháp tuyến góc lệch tới 18,4 độ). Tách mặt hoặc dùng pháp tuyến có trọng số.",
+   "Số 06 bị tay nắm cửa che một phần (goc-04.png, 285-315 × 305-320; object MAY-014_chim_en_so với MAY-014_tay_nam).",
+   "Góc dưới cabin có mảng sáng tối gãy (goc-04.png, 320-375 × 325-338; object MAY-014_khoi_cabin).",
+   "Hai cụm đèn sau và biển rời thân 6,7 cm (object MAY-014_den_hau với MAY-014_san_ban_tai).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-014_kinh_truoc, _o_kinh_ben; vỏ MAY-014_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-014_bac_len, _bac_len.001 với MAY-014_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-014_chan_bun … với MAY-014_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 6,5 cm (object MAY-014_truc_banh_tach.001 với MAY-014_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Dáng xe trinh sát rất rõ. Chưa đạt vì hai tấm hông lớn nhất bị gãy sáng tối ngay ở ảnh chính. Sửa pháp tuyến là gần đủ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-015",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 116.808 (cộng sàn V1 là 117.172, khớp status.json) tam giác, 3,092 × 8,557 × 4,055 m, 1,67 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, hai ăng-ten gập 48 độ, chảo quay đủ một vòng, hai cánh sau mở thêm 28 độ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Ba tủ máy phát đèn xanh thấy qua cửa. Có tấm giấu bộ phát (goc-02.png, 478-504 × 213-262). Chữ \"ĐÀI SỐ 9 / NÓI CHO CẢ THÀNH PHỐ NGHE\" đủ dấu.",
+   "Đã render một ảnh thử 480 × 270 ở khung 4 để xem chỗ chảo chạm ăng-ten.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "Bản lề cánh sau bên phải xe nằm ở mép tự do, cửa như treo vào không khí khi quay gần đuôi xe (can-canh.png, 447-472 × 150-490; object MAY-015_canh_sau_tach_khoi.001: bản lề x 0,11-0,20, tâm quay x 1,09). Cùng lỗi với MAY-013.",
+   "Chảo quay quệt vào ăng-ten sau ở các khung 4, 13, 15, 16 (object MAY-015_chao_nho với MAY-015_angten_gap_tinh.001_luoi_v2). Dời ăng-ten ra ngoài bán kính chảo 0,5 m.",
+   "Chân hai ăng-ten lún qua nóc 3 cm khi gập (object MAY-015_angten_gap_tinh_luoi_v2, .001 với MAY-015_noc_thung).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-015_kinh_truoc, _o_kinh_ben; vỏ MAY-015_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-015_bac_len, _bac_len.001 với MAY-015_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-015_chan_bun … với MAY-015_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 12,5 cm (object MAY-015_truc_banh_tach.001 với MAY-015_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng. Xe radio nhận ra ngay, có chuyện để kể. Dùng được ở trung cảnh phía trước và bên hông; nên sửa bản lề và chỗ chảo quệt trước khi quay đuôi xe.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-016",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 138.136 tam giác, 3,332 × 9,403 × 3,435 m, 1,68 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, mâm quay 59 độ, cần nâng 34 độ, hai đoạn thụt 1,35 m và 0,95 m, móc luôn thẳng đứng. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Bốn chân chống ra 0,62 m rồi hạ tới z 0,002, chạm đất thật. Ty và vỏ xi lanh luôn còn lồng nhau. Cần quét ngang không cắt cabin.",
+   "Cơ cấu chạy tốt nhất lô, khác hẳn chín xe kia.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "Nẹp cần đè lên chữ \"CHIM ÉN 08\": chữ C và số 0 mất nét (can-canh.png, 245-475 × 72-193, nẹp ở x khoảng 267-282 và 447-460; preview.png, 365-428 × 88-112; goc-04.png, 375-460 × 115-130; object MAY-016_can_cau_gap đè MAY-016_chu_can). Dời chữ vào giữa hai nẹp.",
+   "Vỏ xi lanh nâng ăn vào bệ cẩu khi cần lên cao (object MAY-016_xi_lanh_nang với MAY-016_vo_cau_ha, khung 7-19). Khó thấy.",
+   "Đèn sau và biển treo rời, cách sàn xe 11 cm, không có giá đỡ (object MAY-016_den_hau với MAY-016_sau_xe_cau).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-016_kinh_truoc, _o_kinh_ben và _kinh_buong_cau; vỏ MAY-016_khoi_cabin, _buong_lai_cau; vật liệu VL-021). Lỗi chung cả lô. Xe này lộ rõ nhất vì kính lái vàng.",
+   "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-016_bac_len, _bac_len.001 với MAY-016_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-016_chan_bun … với MAY-016_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 14,2 cm (object MAY-016_truc_banh_tach.002 với MAY-016_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Đạt. Cần cẩu, chân chống và móc chạy đúng, có trọng lượng. Dùng được ở trung cảnh; nên dời chữ trên cần trước khi quay gần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-017",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 137.420 tam giác, 3,248 × 8,785 × 2,956 m, 1,84 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, thùng ben nâng 30 độ, cửa hậu mở 30 độ, xi lanh còn lồng 0,32 m ở tầm hết cỡ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Bánh vàng khác màu rõ ở bên trái. Dây buộc nắp máy, tay quay, cáp câu bình và gỗ chèn kể được chuyện xe hay chết máy. Chữ cửa hậu đủ dấu.",
+   "Đã render một ảnh thử 480 × 270 ở khung 5 để xem chỗ thùng cắt cabin.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: tấm che đầu thùng ben nằm chìm trong cabin 36 cm lúc nghỉ, khi nâng thì chui ra qua vách và nóc cabin (clip khung 0-17, rõ nhất 12-17; vùng 235-275 × 70-100 ở khung 12; object MAY-017_vang_thung: mái y -1,30 đến -0,88, z 2,47-2,51, với MAY-017_khoi_cabin: vách sau y -0,94, nóc z 2,90; cắt nhau ở tư thế 1-5). Nâng mái che lên trên nóc cabin và lùi vách thùng ra sau.",
+   "Dây buộc nắp máy trùng màu sơn cam nên khó đọc (can-canh.png, 337-475 × 195-265 và 497-680 × 172-350; object MAY-017_day_buoc_trang_tri_luoi_v2, .001).",
+   "Cáp câu đỏ che chữ H của biển \"CHIM ÉN 09\" (preview.png, 712-792 × 343-398; can-canh.png, 508-648 × 400-488; object MAY-017_tay_quay_day_cau).",
+   "Bánh vàng không thấy ở ảnh chính, chỉ thấy ở goc-02, goc-03, goc-04.",
+   "Đèn sau và biển rời dầm khung 7,5 cm (object MAY-017_den_hau với MAY-017_dam_doc).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-017_kinh_truoc, _o_kinh_ben; vỏ MAY-017_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-017_chan_bun … với MAY-017_lop_banh …). Lỗi chung của khuôn.",
+   "Cầu sau và nhíp không gắn vào khung, hở 13,4 cm (object MAY-017_truc_banh_tach.002 với MAY-017_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Xe có hồn nhất lô, ảnh tĩnh đủ đạt. Thiếu một điểm vì nâng ben là động tác chính mà thùng chui xuyên cabin.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-018",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết, không lỗi: 132.098 tam giác, 3,758 × 8,346 × 4,234 m, 2,06 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+   "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, mái hiên hạ 9 độ, không cắt nồi hay quầy. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+   "Đủ ống khói, cửa bán hàng, nồi treo, thêm bảng thực đơn, đèn bếp và quầy. Chữ hông phải \"BẾP CHIM ÉN\" đủ dấu, đọc tốt.",
+   "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "loi_con_lai": [
+   "Chữ \"BẾP CHIM ÉN\" hông trái kem trên nền kem, bị gân tôn cắt, gần như không đọc được (goc-02.png, 208-295 × 150-190; object MAY-018_chu_xe trên MAY-018_vach_trai). Đổi sang màu cam hoặc nâu.",
+   "Nồi treo bị mái hiên che, chỉ thấy ở goc-04.png, 350-470 × 195-215 (object MAY-018_noi_treo …).",
+   "Vệt đen chéo ở góc dưới cửa cabin (preview.png, 375-475 × 360-372; goc-04.png, 205-245 × 295-308; object MAY-018_gioang_khe trên MAY-018_cabin, mặt 28 cạnh tô mịn).",
+   "Ô đen nhỏ ở góc trên khung cửa bán hàng (can-canh.png, 893-907 × 82-92; object MAY-018_vach_duoi).",
+   "Bậc lên cabin ăn vào lốp trước (preview.png, 460-482 × 368-408; object MAY-018_tay_nam_bac với MAY-018_Mesh_4, _Mesh_4.003).",
+   "Đèn sau và biển rời khung 5 cm (object MAY-018_den_hau với MAY-018_Mesh_0).",
+   "Mái hiên chỉ hạ được 9 độ nên không khép được cửa hàng (object MAY-018_khop_mai).",
+   "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-018_kinh_truoc, _kinh_hong; vỏ MAY-018_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+   "Cầu sau và nhíp không gắn vào khung, hở 4,0 cm (object MAY-018_cau_1 với MAY-018_Mesh_0). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "nhan_xet": "Đạt. Xe bếp ấm, vui, nhận ra ngay kể cả ở 160 px. Dùng được ở trung cảnh bên phải; tránh quay hông trái cho tới khi đổi màu chữ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -55,8 +55,8 @@ def run(code, fast=False):
     bpy.context.preferences.filepaths.save_version = 0; times = {}
     if fast == 'kiem': print('V2_KIEM', code, 'nút', len(grp.nodes), 'cảnh báo', [n.name for n in grp.nodes if n.bl_idname == 'NodeUndefined'], flush=True); return
     def shot(cam, name, w, h, spp, sunny):
-        t = time.monotonic(); so.hide_render = not sunny; sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = spp if not fast else max(8, spp // 3); sc.render.filepath = str(out / name); bpy.ops.render.render(write_still=True); times[name] = round(time.monotonic() - t, 2)
-    shot(cam, 'preview.png', 960, 540, min(20, c.get('spp', 20)), False); shot(c1, 'kiem-lap.png', 800, 450, 9, True); shot(c2, 'can-canh.png', 800, 450, 15, False)
+        t = time.monotonic(); so.hide_render = not sunny; so.rotation_euler = (math.radians(76), 0, math.radians(-68)) if name == 'can-canh.png' else so.rotation_euler; sun.energy = 1.5 if name == 'can-canh.png' else sun.energy; sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = w, h; cy.samples = spp if not fast else max(8, spp // 3); sc.render.filepath = str(out / name); bpy.ops.render.render(write_still=True); times[name] = round(time.monotonic() - t, 2)
+    shot(cam, 'preview.png', 960, 540, min(20, c.get('spp', 20)), False); shot(c1, 'kiem-lap.png', 800, 450, 9, True); shot(c2, 'can-canh.png', 800, 450, 15, code == 'VL-035')
     sc.camera = cam; so.hide_render = True; sc.render.resolution_x, sc.render.resolution_y = 1120, 630; sc.render.filepath = '//preview.png'
     assert all([tuple(r) for r in sc.objects[n].matrix_basis] == v for n, v in before.items()), 'V1 bị xê dịch'
     bpy.ops.wm.save_as_mainfile(filepath=str(out / (code + '.blend')), compress=True)

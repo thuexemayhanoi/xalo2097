@@ -1,8 +1,8 @@
 {
   "ma": "MAY-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 137420,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,5 +70,37 @@
     "turn.mp4": 188.1
   },
   "ram_dinh_mib": 998.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-017"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-017",
+  "loi_con_lai": [
+    "LỖI CHÍNH: tấm che đầu thùng ben nằm chìm trong cabin 36 cm lúc nghỉ, khi nâng thì chui ra qua vách và nóc cabin (clip khung 0-17, rõ nhất 12-17; vùng 235-275 × 70-100 ở khung 12; object MAY-017_vang_thung: mái y -1,30 đến -0,88, z 2,47-2,51, với MAY-017_khoi_cabin: vách sau y -0,94, nóc z 2,90; cắt nhau ở tư thế 1-5). Nâng mái che lên trên nóc cabin và lùi vách thùng ra sau.",
+    "Dây buộc nắp máy trùng màu sơn cam nên khó đọc (can-canh.png, 337-475 × 195-265 và 497-680 × 172-350; object MAY-017_day_buoc_trang_tri_luoi_v2, .001).",
+    "Cáp câu đỏ che chữ H của biển \"CHIM ÉN 09\" (preview.png, 712-792 × 343-398; can-canh.png, 508-648 × 400-488; object MAY-017_tay_quay_day_cau).",
+    "Bánh vàng không thấy ở ảnh chính, chỉ thấy ở goc-02, goc-03, goc-04.",
+    "Đèn sau và biển rời dầm khung 7,5 cm (object MAY-017_den_hau với MAY-017_dam_doc).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-017_kinh_truoc, _o_kinh_ben; vỏ MAY-017_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-017_chan_bun … với MAY-017_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 13,4 cm (object MAY-017_truc_banh_tach.002 với MAY-017_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 10,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 137.420 tam giác, 3,248 × 8,785 × 2,956 m, 1,84 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 6 bánh, thùng ben nâng 30 độ, cửa hậu mở 30 độ, xi lanh còn lồng 0,32 m ở tầm hết cỡ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Bánh vàng khác màu rõ ở bên trái. Dây buộc nắp máy, tay quay, cáp câu bình và gỗ chèn kể được chuyện xe hay chết máy. Chữ cửa hậu đủ dấu.",
+    "Đã render một ảnh thử 480 × 270 ở khung 5 để xem chỗ thùng cắt cabin.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

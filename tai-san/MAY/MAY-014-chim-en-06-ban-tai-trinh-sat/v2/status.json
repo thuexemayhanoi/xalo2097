@@ -1,8 +1,8 @@
 {
   "ma": "MAY-014",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac": 93680,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -63,5 +63,35 @@
     "turn.mp4": 106.3
   },
   "ram_dinh_mib": 973.8,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-014"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-014",
+  "loi_con_lai": [
+    "LỖI CHÍNH: hai tấm hông thùng hiện mảng tam giác sáng tối như giấy gấp (preview.png, 270-390 × 290-383; goc-02.png, 475-560 × 260-320; can-canh.png, 0-60 × 370-540; object MAY-014_thanh_thung_thap và .001: mặt phẳng 31 cạnh tô mịn, pháp tuyến góc lệch tới 18,4 độ). Tách mặt hoặc dùng pháp tuyến có trọng số.",
+    "Số 06 bị tay nắm cửa che một phần (goc-04.png, 285-315 × 305-320; object MAY-014_chim_en_so với MAY-014_tay_nam).",
+    "Góc dưới cabin có mảng sáng tối gãy (goc-04.png, 320-375 × 325-338; object MAY-014_khoi_cabin).",
+    "Hai cụm đèn sau và biển rời thân 6,7 cm (object MAY-014_den_hau với MAY-014_san_ban_tai).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-014_kinh_truoc, _o_kinh_ben; vỏ MAY-014_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-014_bac_len, _bac_len.001 với MAY-014_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-014_chan_bun … với MAY-014_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 6,5 cm (object MAY-014_truc_banh_tach.001 với MAY-014_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 93.680 tam giác, 2,564 × 5,730 × 4,045 m, 1,56 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Đủ gầm cao, ăng-ten, bốn đèn nóc, thêm khung chống lật, cản trước và đồ sau thùng. Nhỏ hẳn so với chín xe kia. Chữ \"CHIM ÉN\" đủ dấu.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-015",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 117172,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,5 +70,35 @@
     "turn.mp4": 144.7
   },
   "ram_dinh_mib": 991.4,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-015"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-015",
+  "loi_con_lai": [
+    "Bản lề cánh sau bên phải xe nằm ở mép tự do, cửa như treo vào không khí khi quay gần đuôi xe (can-canh.png, 447-472 × 150-490; object MAY-015_canh_sau_tach_khoi.001: bản lề x 0,11-0,20, tâm quay x 1,09). Cùng lỗi với MAY-013.",
+    "Chảo quay quệt vào ăng-ten sau ở các khung 4, 13, 15, 16 (object MAY-015_chao_nho với MAY-015_angten_gap_tinh.001_luoi_v2). Dời ăng-ten ra ngoài bán kính chảo 0,5 m.",
+    "Chân hai ăng-ten lún qua nóc 3 cm khi gập (object MAY-015_angten_gap_tinh_luoi_v2, .001 với MAY-015_noc_thung).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-015_kinh_truoc, _o_kinh_ben; vỏ MAY-015_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-015_bac_len, _bac_len.001 với MAY-015_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-015_chan_bun … với MAY-015_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 12,5 cm (object MAY-015_truc_banh_tach.001 với MAY-015_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 116.808 (cộng sàn V1 là 117.172, khớp status.json) tam giác, 3,092 × 8,557 × 4,055 m, 1,67 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, hai ăng-ten gập 48 độ, chảo quay đủ một vòng, hai cánh sau mở thêm 28 độ. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Ba tủ máy phát đèn xanh thấy qua cửa. Có tấm giấu bộ phát (goc-02.png, 478-504 × 213-262). Chữ \"ĐÀI SỐ 9 / NÓI CHO CẢ THÀNH PHỐ NGHE\" đủ dấu.",
+    "Đã render một ảnh thử 480 × 270 ở khung 4 để xem chỗ chảo chạm ăng-ten.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

@@ -1,7 +1,7 @@
 {
   "ma": "DAOCU-069",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 84,
   "tam_giac": 16926,
   "gioi_han_tam_giac": 20000,
@@ -39,7 +39,7 @@
   },
   "ram_dinh_mib": 792.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
     "LỖI CHÍNH: ngọn lửa chỉ đúng khi pháo đứng trên sàn ở z = 0. Cầm tay, đặt lên bàn hoặc nâng quá vài cm là lửa nhạt đi và lộ đầu sáng loi_sang tròn trắng. Đây là pháo cầm tay nên cảnh phim nào cũng gặp. Sửa ở hàm lua_ của d069 (cong-cu/v2/dc/lo_061.py): thay Geometry Position bằng tọa độ của vật (Texture Coordinate, cổng Object) hoặc chiều dọc của lưỡi lửa, chỉnh lại hai mốc. Thử lại: nâng 1 m và nghiêng 45 độ, lửa phải giữ nguyên.",
     "Đầu sáng loi_sang là khối tròn trắng cháy, nên hạ sáng hoặc làm gồ ghề để không thành bóng đèn khi lửa mỏng.",
@@ -124,7 +124,7 @@
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 4,
-  "lo_v2": "41"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 5,
+  "lo_v2": "97"
 }

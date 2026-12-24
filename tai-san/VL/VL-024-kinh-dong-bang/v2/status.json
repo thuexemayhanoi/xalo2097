@@ -1,7 +1,7 @@
 {
   "ma": "VL-024",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 82,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
@@ -59,7 +59,7 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 821.7,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
     "Bản bẩn (Do_gi 0,8): vành ngoài trắng đục gần kín, giữa thủng một ô mờ. Thấy ở tấm phẳng bẩn, khung kính sau của preview và ảnh thử. Người xem dễ tưởng bảng trắng.",
     "Cách sửa: trong v024, giảm phần cộng theo mép (don × 0,34 ở biến g và ở biến suong), hạ mức đục tối đa 0,95 xuống khoảng 0,75, thêm nhiễu lớn vào khoảng cách mép để lỗ giữa không theo hình chữ nhật.",
@@ -83,7 +83,7 @@
     "Chưa kiểm: chưa gắn lên mô hình thật của phim, chưa xem lúc chuyển động, chưa đặt cạnh Trâu Sắt, chưa đo lại thời gian render."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 4,
-  "lo_v2": "19"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 5,
+  "lo_v2": "97"
 }

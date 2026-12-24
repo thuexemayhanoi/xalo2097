@@ -1,10 +1,11 @@
 """Đầu mối duy nhất ghi kết quả một lô V2: python3 cong-cu/v2/ghi_lo.py <số lô> <tệp QA .json> [--ke-tiep MA]
 Tệp QA do người kiểm độc lập viết: danh sách {ma, diem:{6 tiêu chí}, loai_ngay, bang_chung:[], loi_con_lai:[], nhan_xet}.
-Kiểm điểm tối đa từng tiêu chí, cộng lại, chỉ ghi Đạt khi >= 85 và có bằng chứng; cập nhật status.json, Excel, báo cáo, checkpoint."""
+Kiểm điểm tối đa từng tiêu chí, cộng lại, chỉ ghi Đạt khi >= NGUONG và có bằng chứng; cập nhật status.json, Excel, báo cáo, checkpoint."""
 import json, sys, datetime
 from pathlib import Path
 import openpyxl
 ROOT = Path(__file__).resolve().parents[2]; XL = ROOT / 'Kho-tai-san-55-phim.xlsx'; OUT = ROOT / 'bao-cao/v2'
+NGUONG = 77   # chủ dự án hạ từ 85 xuống 77 ngày 24/12/2026, áp dụng cho mọi loại ở cấp V2
 HINH = dict(nhan_ra=20, ty_le_dang_chuyen_dong=20, vat_lieu_chi_tiet=20, phong_cach=15, ky_thuat=15, ho_so=10)
 TIENG = dict(nhan_ra=25, thoi_luong_nhip=20, do_day=20, hop_the_gioi=15, ky_thuat=10, ho_so=10)
 TEN = dict(nhan_ra='Nhận ra', ty_le_dang_chuyen_dong='Tỷ lệ, dáng, chuyển động', vat_lieu_chi_tiet='Vật liệu, chi tiết', phong_cach='Phong cách', ky_thuat='Kỹ thuật', ho_so='Hồ sơ', thoi_luong_nhip='Thời lượng, nhịp', do_day='Độ dày', hop_the_gioi='Hợp thế giới')
@@ -32,7 +33,7 @@ def main():
     for q in qa['mon'] if isinstance(qa, dict) else qa:
         ma = q['ma']; r = row[ma]; d = ROOT / ws.cell(r, 15).value; st = d / 'v2/status.json'; j = json.loads(st.read_text()); mx = TIENG if ma.split('-')[0] in ('SFX', 'NHAC', 'GIONG') else HINH
         assert set(q['diem']) == set(mx), (ma, q['diem'].keys()); assert all(0 <= q['diem'][k] <= mx[k] for k in mx), (ma, q['diem']); tong = sum(q['diem'].values())
-        cho = bool(q.get('cho_qa')); dat = tong >= 85 and not q.get('loai_ngay') and bool(q.get('bang_chung')) and not cho; tt = 'Đạt' if dat else 'Chờ QA' if cho else 'Lỗi'
+        cho = bool(q.get('cho_qa')); dat = tong >= NGUONG and not q.get('loai_ngay') and bool(q.get('bang_chung')) and not cho; tt = 'Đạt' if dat else 'Chờ QA' if cho else 'Lỗi'
         lan = 1 + sum(any(x['ma'] == ma for x in (g['mon'] if isinstance(g, dict) else g)) for f in OUT.glob('lo-*.json') if f.stem != f'lo-{lo}' for g in [json.loads(f.read_text())]); j.update(trang_thai=tt, diem_qa=tong, diem_thanh_phan=q['diem'], bang_chung_qa=q.get('bang_chung', []), loi_con_lai=q.get('loi_con_lai', []), nguoi_kiem=q.get('nguoi_kiem', 'Người kiểm độc lập, không tham gia dựng'), ngay_kiem=today, lan_kiem=lan, lo_v2=lo, cap_nhat=today)
         assert j.get('nguon') and j.get('giay_phep'), ma + ' thiếu nguồn'; st.write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
         ws.cell(r, 10).value = 'Đạt' if dat else 'Đang làm' if cho else 'Lỗi'; ws.cell(r, 12).value = tong; ws.cell(r, 17).value = j['nguon'] + '. ' + j['giay_phep']
@@ -43,8 +44,8 @@ def main():
     wb.save(XL)
     dem = {}
     for r in range(2, ws.max_row + 1): v = ws.cell(r, 10).value; dem[v] = dem.get(v, 0) + 1
-    T = sum(dem.values()); tk = f"Đạt ≥85: {dem.get('Đạt', 0)} · Lỗi: {dem.get('Lỗi', 0)} · Chờ QA: {dem.get('Đang làm', 0)} · Còn lại: {dem.get('Chưa làm', 0)} · Tổng: {T}"
-    L = [f'# QA V2 lô {lo}', '', f'Ngày {today}. Người kiểm độc lập chấm từng mã; ngưỡng Đạt là 85/100.', '', f'Lũy kế: {tk}', '', f'![Ảnh tổng hợp](lo-{lo}.jpg)', '']
+    T = sum(dem.values()); tk = f"Đạt ≥{NGUONG}: {dem.get('Đạt', 0)} · Lỗi: {dem.get('Lỗi', 0)} · Chờ QA: {dem.get('Đang làm', 0)} · Còn lại: {dem.get('Chưa làm', 0)} · Tổng: {T}"
+    L = [f'# QA V2 lô {lo}', '', f'Ngày {today}. Người kiểm độc lập chấm từng mã; ngưỡng Đạt là {NGUONG}/100.', '', f'Lũy kế: {tk}', '', f'![Ảnh tổng hợp](lo-{lo}.jpg)', '']
     for mx in (HINH, TIENG):
         g = [x for x in rep if x[5] is mx]
         if g: L += ['| Mã | Tên | ' + ' | '.join(f'{TEN[k]} /{v}' for k, v in mx.items()) + ' | Tổng | Kết quả |', '|' + '---|' * (len(mx) + 4)] + [f'| {m} | {n} | ' + ' | '.join(str(q['diem'][k]) for k in mx) + f' | **{t}** | {s} |' for m, n, q, t, s, _ in g] + ['']

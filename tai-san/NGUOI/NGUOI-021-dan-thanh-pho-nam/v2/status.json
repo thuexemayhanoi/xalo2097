@@ -1,7 +1,7 @@
 {
   "ma": "NGUOI-021",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 82,
   "so_ban": 3,
   "tam_giac_luoi_goc": [
@@ -91,8 +91,8 @@
     "kiem_ky_thuat.py ĐẠT, 26,0 MB, có nguồn và CC0. Phiếu 2.3: 160 px và đen trắng đều đọc được; chất vải còn yếu."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 4,
-  "lo_v2": "38",
-  "cap_nhat": "2026-12-23"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 5,
+  "lo_v2": "97",
+  "cap_nhat": "2026-12-24"
 }

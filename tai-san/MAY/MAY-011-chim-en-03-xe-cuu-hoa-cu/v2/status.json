@@ -1,8 +1,8 @@
 {
   "ma": "MAY-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 94772,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -66,5 +66,35 @@
     "turn.mp4": 89.9
   },
   "ram_dinh_mib": 975.2,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-011"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-011",
+  "loi_con_lai": [
+    "LỖI CHÍNH: cả hai tầng thang cắm vào vách sau cabin 0,48 m. Đầu thang ở y -1,99, vách cabin ở y -1,51, thang z 2,56-2,84 thấp hơn nóc cabin z 2,88. Khi nâng, thang chui ra qua nóc cabin (goc-03.png, khoảng 268-300 × 45-75; clip khung 0-9; object MAY-011_thanh_thang_gap … _luoi_v2, MAY-011_bac_thang.000-001 và .015-.016 với MAY-011_khoi_cabin). Rút ngắn thang hoặc nâng cao hơn nóc.",
+    "LỖI CHÍNH: cuộn vòi, một trong ba yêu cầu, chìm nửa vào nóc thùng nên chỉ còn nửa đĩa gỉ (goc-02.png, 530-588 × 50-88; goc-03.png, 330-390 × 93-135; can-canh.png, 125-250 × 0-65; object MAY-011_cuon_voi_trang_tri: z 2,28-2,90, nóc thùng z 2,51).",
+    "Chữ \"CỨU HỎA · THÀNH PHỐ SỐ 9\" nhỏ và mờ, không đọc được ở trung cảnh (goc-04.png, 440-545 × 147-155; object MAY-011_chu_thung).",
+    "Bốn đồng hồ sau trắng trơn, không vạch, không kim (can-canh.png, 390-566 × 233-267; object MAY-011_bang_bom).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-011_kinh_truoc, _o_kinh_ben; vỏ MAY-011_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-011_bac_len, _bac_len.001 với MAY-011_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-011_chan_bun … với MAY-011_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 12,5 cm (object MAY-011_truc_banh_tach.001 với MAY-011_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 94.772 tam giác, 3,176 × 8,165 × 3,109 m, 1,54 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, thang trên nâng 38 độ quanh đầu sau, hai đèn quay 2 vòng. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Màu đỏ bạc, cửa cuốn, bảng bơm và hai đèn nóc đọc ra xe cứu hỏa ngay.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }

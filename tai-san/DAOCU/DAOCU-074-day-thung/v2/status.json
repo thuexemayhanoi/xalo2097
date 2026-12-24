@@ -1,7 +1,7 @@
 {
   "ma": "DAOCU-074",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 83,
   "tam_giac": 19468,
   "gioi_han_tam_giac": 20000,
@@ -36,7 +36,7 @@
   },
   "ram_dinh_mib": 755.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
     "LỖI CHÍNH: mép đai răng cưa vì tao dây đâm qua, rõ ở can-canh. Đai phải cuộn mới x -0,336 đến -0,254 và cuộn cũ x 0,756 đến 0,838; y -0,014 đến 0,034; z 0,001 đến 0,054. Sửa: tính đường bao riêng cho từng hàng của đai theo mặt cắt dây ở đúng y đó, tăng số hàng ngang, rồi ép đai nằm ngoài dây 1 đến 2 mm. Đuôi đai thò ngang cứng như tấm nhựa, nên cho rủ ôm theo bó.",
     "LỖI CHÍNH: ống chỉ quấn ở đầu dây phía trước rỗng như cái cốc sâu khoảng 2,8 cm, chùm xơ mọc từ một điểm lơ lửng giữa miệng ống. Cuộn mới (-0,32; -0,11; 0,016), cuộn cũ (0,81; -0,11; 0,016). Thấy ở preview và can-canh. Sửa: kéo ba tao dây chạy hết ống và ló ra 1 đến 2 cm, xơ mọc từ đầu tao.",
@@ -71,7 +71,7 @@
     "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "41"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "97"
 }

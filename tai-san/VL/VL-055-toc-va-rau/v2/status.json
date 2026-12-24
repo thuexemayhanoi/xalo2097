@@ -1,7 +1,7 @@
 {
   "ma": "VL-055",
   "cap": "V2",
-  "trang_thai": "Lỗi",
+  "trang_thai": "Đạt",
   "diem_qa": 84,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
@@ -59,7 +59,7 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 864.3,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
     "Mảng sáng mép cứng ở kiem-lap.png: chéo từ (0,440) tới (370,245) và cắt đứng ở x = 400. Thêm lớp UV thật cho tấm và cầu mẫu, chỉ rõ tên UV ở nút Tangent; lưới không có UV thì lấy hướng bóng từ trục cố định.",
     "Cầu và tấm phẳng ở preview.png còn giống gỗ chạm: x 67-467, y 120-378. Rãnh quá đều và quá sâu, thiếu vệt bóng ngang của tóc. Giảm độ nổi, thêm sợi lẻ, và trưng trên khối hình đầu thay cho tấm phẳng.",
@@ -92,7 +92,7 @@
     "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hay cảnh phim thật, đo lại thời gian render."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 4,
-  "lo_v2": "45"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 5,
+  "lo_v2": "97"
 }

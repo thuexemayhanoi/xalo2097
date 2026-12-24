@@ -1,8 +1,8 @@
 {
   "ma": "MAY-013",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 103692,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -69,5 +69,35 @@
     "turn.mp4": 203.6
   },
   "ram_dinh_mib": 986.9,
-  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-013"
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-013",
+  "loi_con_lai": [
+    "LỖI CHÍNH: tâm dấu cộng là ô đen ở cả hai bên hông (preview.png, tâm 200 × 135; goc-04.png, tâm 537 × 176; goc-02.png, tâm 636 × 113; object MAY-013_dau_cong_phan_loai và .001, bên kia .002 và .003, trùng cùng mặt phẳng x 1,163). Gộp thành một hình chữ thập.",
+    "Bản lề cánh sau bên phải xe nằm ở mép tự do thay vì mép ngoài (can-canh.png, 380-400 × 130-490; goc-03.png, khoảng 505 × 190-300; object MAY-013_canh_sau_tach_khoi.001: bản lề x 0,45-0,52, tâm quay x 1,07). Cánh này là bản chép, chưa lật gương.",
+    "Vệt đen và mảng sáng tối gãy ở góc dưới cabin (preview.png, 393-430 × 310-345; goc-02.png, 432-462 × 262-290; goc-04.png, 222-265 × 270-285; object MAY-013_khoi_cabin, mặt 28 cạnh tô mịn).",
+    "Chim én và số 05 gần chìm vào màu sơn (preview.png, 440-480 × 250-305; object MAY-013_chim_en_so).",
+    "Kính cabin là miếng dán cách vỏ đặc 1 mm, không khoét ô, không có khoang lái, nên kính ngả đúng màu sơn thân (object MAY-013_kinh_truoc, _o_kinh_ben; vỏ MAY-013_khoi_cabin; vật liệu VL-021). Lỗi chung cả lô.",
+    "Bậc lên cabin nằm xuyên trong lốp trước (object MAY-013_bac_len, _bac_len.001 với MAY-013_lop_banh, .001). Tấm chắn bùn xuyên vào gai lốp ở mọi khung (object MAY-013_chan_bun … với MAY-013_lop_banh …). Lỗi chung của khuôn.",
+    "Cầu sau và nhíp không gắn vào khung, hở 7,3 cm (object MAY-013_truc_banh_tach.001 với MAY-013_dam_doc). Chỉ lộ ở góc máy thấp. Lỗi chung của khuôn.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (người dựng cũng tự ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py chạy hết, không lỗi: 103.328 (cộng sàn V1 là 103.692, khớp status.json) tam giác, 3,044 × 8,456 × 3,234 m, 1,68 MB, hệ mét, đáy z 0,001, không mất object V1, không thiếu ảnh, đủ tệp, nguồn và giấy phép ghi rõ.",
+    "Khớp đo trong .blend từng khung 1-24: 2 lái, 4 bánh, hai cánh sau khép và mở 55 độ, khép lại chờm nhau 2 cm. Lái 22 độ mỗi bên và cánh, cần đều có giới hạn; bánh quay 3 vòng.",
+    "Qua cửa mở thấy hai giường gập, gối, hộp y tế. Chữ \"TRẠM Y TẾ / AI ĐAU CŨNG CHỮA\" đủ dấu.",
+    "Đã xem đủ 5 ảnh ở cỡ gốc và clip 72 khung, giải mã sạch. Ảnh 160 px và ảnh đen trắng vẫn nhận ra xe, tách nền tốt. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép vào cảnh phim cùng Trâu Sắt; clip chỉ có 24 tư thế nên chưa xem được chuyển động mịn."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "96",
+  "cap_nhat": "2026-12-24"
 }
