@@ -1,8 +1,8 @@
 {
   "ma": "KX-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 81,
   "tam_giac_boi_canh": 35792,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,35 @@
   "tong_giay_render": 1057,
   "ram_dinh_mib": 1261.9,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Phải sửa trước khi dùng lớp ghép: lop-alpha.webm và fx-alpha.png không có màng và vân. Trong cong-cu/v2/kx/kx_020.py, hàm k027, xuất thêm lớp cộng sáng nền đen cho cả a, b, c như KX-025 (D.cong_het, cần bật cả D.co_hat vì mã này chưa có hạt). Xem lại ảnh ghép sau khi bật vì độ đục mới cũng đi vào nút ghép.",
+    "Lớp trong suốt chỉ xuất cho a. Tia nhấc và khiên không có lớp riêng.",
+    "Clip a gần như đứng yên 5 giây, chỉ vân trôi nhẹ. Chưa có cảnh vòm bật lên hoặc tắt đi.",
+    "Vòng gợn va chạm trên khiên dày và đục như vành khói (clip-c khung 11 đến 16), mép dải cứng ở khung 38.",
+    "Tia nhấc có sọc dọc cứng do ba hình nón lồng nhau. Nền mẫu trống, đường chân trời là mép phẳng."
   ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Ba kiểu nằm ở ba sân cách nhau 400 m trong cùng tệp; bien_the 1 vòm, 2 tia nhấc, 3 khiên. Màng xanh là phe Bạch Giáp, khiên vàng cam là Trâu Sắt"
+  "ghi_chu": "Ba kiểu nằm ở ba sân cách nhau 400 m trong cùng tệp; bien_the 1 vòm, 2 tia nhấc, 3 khiên. Màng xanh là phe Bạch Giáp, khiên vàng cam là Trâu Sắt",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 8,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Xem V1, preview, bien-the-b, bien-the-c, fx-alpha và 12 khung mỗi clip a, b, c.",
+    "Đủ 3 kiểu theo yêu cầu: vòm úp thành phố, tia hút nhấc xe, khiên cầu quanh Trâu Sắt; khác hẳn nhau.",
+    "Clip 480×270, 60 khung, 12 khung/giây, 5 giây, không khung lặp. Đo độ sáng cả 60 khung từng clip: không có chớp lặp, không ô nào vượt 3 lần mỗi giây.",
+    "Kiểm lớp trong suốt: chỉ 1,8% điểm ảnh của fx-alpha.png có độ đục, đó là vòng sáng chân vòm. Màng và vân tổ ong nằm ở vùng độ đục bằng 0 nên ghép bình thường sẽ mất.",
+    "Ánh sáng có hắt ra nền: viền xanh trên mặt nước, vệt sáng dưới tia, nền vàng quanh khiên.",
+    "Mở .blend: 25.080 tam giác hiện, hệ mét, không vật liệu trống, không nút lỗi, object V1 còn đủ và đã ẩn.",
+    "Thu 160 px và đen trắng: cả 3 kiểu vẫn nhận ra. Phóng to biển đầu xe: không logo thật. Đĩa bay là dáng chung, không giống phim cụ thể.",
+    "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa thử đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép thử vào cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "156"
 }

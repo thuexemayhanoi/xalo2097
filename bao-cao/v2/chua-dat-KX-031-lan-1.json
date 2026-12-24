@@ -1,0 +1,36 @@
+[
+ {
+  "ma": "KX-031",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 11,
+   "ky_thuat": 6,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha; phóng to khung 14, 33 và 2 ảnh tĩnh.",
+   "Đo chớp: độ sáng 71 lên 232 rồi 245 trong 2 khung, sau đó giảm đều về 71, không tăng lại. Đúng một lần chớp ở cả a và b.",
+   "Lỗi lớp: từ khung 6 đến khoảng 32 (hơn 2 giây) có vạch ngang cứng ở chân trời. Cùng một tòa nhà, phần trên sáng 211, phần dưới 126 (khung 16).",
+   "Khối khói và cầu lửa vẽ đè lên các tòa nhà đứng gần máy hơn. Bắn tia: từ x = -60 đến -30 m, phần thấp hơn 150 m của cột khói đáng lẽ bị nhà che.",
+   "Nguyên nhân: nhóm KX-031_nen_xa (cả thành phố) bị loại khỏi lớp HieuUng. Đã dựng thử 1 khung 480×270 với nhóm này đặt holdout: vạch ngang mất, cầu lửa nằm sau nhà đúng chỗ.",
+   "So a với b cùng khung: 6 đến 10% điểm ảnh lệch trên 20 mức; cùng máy, cùng thành phố, cùng nhịp. bien-the-b.png chụp ở khung 84, preview ở khung 52 nên trông khác hơn thực tế.",
+   "Lớp trong suốt chỉ có khói và lửa, thiếu vòng xung kích và chớp trắng.",
+   "23.420 tam giác, hệ mét, không nút lỗi. Không mô tả cơ chế vũ khí, không địa danh, không logo.",
+   "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa thử đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép thử vào cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Vạch ngang cắt đôi thành phố lúc chớp và khói đè lên nhà gần: thêm D.san_khoet = True ở đầu k031 trong cong-cu/v2/kx/kx_028.py, dựng lại cả hai clip. Sau khi sửa, chân cột khói bị nhà che một phần nên có thể cần nâng máy quay.",
+   "Hai biến thể gần như một. Mã ghi b là 'trong sương' nhưng ảnh không có sương. Đổi góc máy, khoảng cách hoặc giờ cho b, ví dụ nhìn từ trong phố hoặc từ trên cao.",
+   "Chưa có hậu quả: vòng xung kích đi qua mà nhà nguyên vẹn, cửa sổ vẫn sáng, không bụi, xe không rung. Cho đèn tắt dần theo vòng xung kích và bụi cuốn qua xe.",
+   "Vòng xung kích là vòm mờ, viền gãy cạnh. Tăng số múi (na 96, EL 10) và thêm bụi sát đất.",
+   "Xuất riêng lớp cộng sáng cho chớp và vòng xung kích, vì lop-alpha.webm hiện không có."
+  ],
+  "nhan_xet": "Chớp trắng đúng một lần, cầu lửa và cột khói nhận ra ngay. Chưa đạt vì vạch ngang cắt đôi thành phố hơn 2 giây, người xem thấy ngay, và hai biến thể gần giống nhau.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]

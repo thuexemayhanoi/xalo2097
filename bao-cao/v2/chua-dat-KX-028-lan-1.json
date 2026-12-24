@@ -1,0 +1,35 @@
+[
+ {
+  "ma": "KX-028",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem V1, preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha; phóng to khung 27 đến 59.",
+   "Khung cuối clip-a: trạm gác và xe vẫn đứng nguyên, đèn vẫn sáng, bụi tuyết còn ở sau lưng trạm. Tính theo mã: mặt trước bụi mới tới y = 9,6 m ở khung cuối, lưng trạm ở y khoảng 4,7 m.",
+   "Lỗi lớp: cây thông ở y = 12 m bị xóa dần từ ngọn (khung clip 38 đến 48) dù bụi lúc đó còn ở y khoảng 24 đến 37 m, tức là phía sau cây.",
+   "Nguyên nhân: nhóm KX-028_nen_xa (sườn núi, cây, đá) bị loại khỏi lớp HieuUng nên không che được hiệu ứng. Đã dựng thử 1 khung 480×270 với nhóm này đặt holdout: cây hiện lại đủ, khối tuyết cũng sáng ra.",
+   "Lớp trong suốt có thật: khối tuyết và bụi tách nền sạch, nhưng bị khoét hình trạm, xe, cột ăng ten.",
+   "Clip 480×270, 60 khung, 12 khung/giây, chạy liền. Đo độ sáng cả 60 khung từng clip: không có chớp lặp, không ô nào vượt 3 lần mỗi giây.",
+   "80.496 tam giác, hệ mét, không nút lỗi. status.json có dòng dung_lai_bo_nho_dem.",
+   "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa thử đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép thử vào cảnh phim thật."
+  ],
+  "loi_con_lai": [
+   "Thiếu hành động chính: không biến thể nào vùi trạm gác. status.json ghi 'a vùi trạm gác' là sai. Phim 15 kết bằng mất cả trạm nên đây là phần bắt buộc.",
+   "Cách sửa: biến thể a trong cong-cu/v2/kx/mp_028.py (kx028) tăng V từ 17 lên khoảng 26 để bụi qua trạm trước khung 105, và đổi cùng số trong cong-cu/v2/kx/kx_028.py (dòng ('a', 900, -16, 17)). Thêm đống tuyết dâng lên phủ tường và mái trạm.",
+   "Lỗi lớp cây bị xóa: thêm D.san_khoet = True ở đầu k028 trong cong-cu/v2/kx/kx_028.py rồi dựng lại.",
+   "Khối tuyết xanh xám, cạnh sắc, trông như đá. Làm sáng hơn, nhỏ hơn, thêm vụn tuyết.",
+   "Hai biến thể cùng góc máy, cùng nhịp, chỉ khác độ cao bụi và số khối. Khi a vùi trạm thật thì mới khác rõ."
+  ],
+  "nhan_xet": "Sóng bụi tuyết cuộn khá, nhận ra tuyết lở. Chưa đạt vì clip dừng trước khi vùi trạm và cây phía trước bị bụi phía sau xóa mất.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 1
+ }
+]
