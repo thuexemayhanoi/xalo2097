@@ -1,8 +1,8 @@
 {
   "ma": "MAY-071",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 88948,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -64,6 +64,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-071",
   "ghi_chu": "Clip thử: bước dài tại chỗ, tay trái giơ lên vẫy, đầu quay. Cao gầy, hai mắt nhỏ, khớp lộ: đối lập với Robot Đỏ.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bề mặt sạch, ít vết dùng, nhìn xa hơi giống nhựa; nên thêm bẩn chảy ở khớp và bàn chân.",
+    "Khi giơ tay, bầu vai tách khỏi thân, không thấy trục vai nối.",
+    "Ngón chân tròn như chân người, lạc với phần máy.",
+    "Bộ chân và tay gần trùng MAY-067, MAY-082. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 88.948 tam giác, 2,114×1,047×4,736 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp qua 40 khung: tay trái giơ 96 độ và gập khuỷu 58 độ để vẫy, đầu quay ±26 độ, bước có gối; bàn tay liền cẳng tay ở mọi khung đo.",
+    "Chân lún sàn nhiều nhất 3 mm.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

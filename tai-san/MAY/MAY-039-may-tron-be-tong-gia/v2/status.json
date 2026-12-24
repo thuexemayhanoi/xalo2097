@@ -1,8 +1,8 @@
 {
   "ma": "MAY-039",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 84,
   "tam_giac": 120712,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -71,6 +71,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-039",
   "ghi_chu": "Máy trộn bê tông già: bồn quay rất chậm, 120 độ trong cả đoạn thử. Khớp: bồn, máng đổ, sáu bánh, lái.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Hai lốp sau mỗi bên dính vào nhau 29 cm, thấy ngay ở goc-04 và goc-03. Vị trí này có từ V1. Nên thu lốp sau còn khoảng 0,80 m hoặc giãn trục lên 1,15 m.",
+    "Hai chắn bùn sau bắt chéo nhau thành chữ X ở giữa.",
+    "Đèn hậu trái như treo cạnh khung, không thấy tai gá.",
+    "Bồn cắt nhẹ vào giá đỡ và khung khi quay.",
+    "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 120.712 tam giác, 2,579×5,996×2,543 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp: bồn quay chậm, máng đổ ±26 độ, sáu bánh lăn, lái ±14 độ.",
+    "Đo trục sau: hai trục cách nhau 0,82 m, lốp đường kính 1,107 m, nên lốp chìm vào nhau khoảng 0,29 m ở cả hai bên.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

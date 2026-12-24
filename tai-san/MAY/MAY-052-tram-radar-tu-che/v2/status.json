@@ -1,8 +1,8 @@
 {
   "ma": "MAY-052",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 90,
   "tam_giac": 81041,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -65,6 +65,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-052",
   "ghi_chu": "Trạm radar tự chế trên xe trượt. Khớp: phương vị xoay theo vô lăng, góc ngẩng chảo, chong chóng đo gió, tia quét màn hình. Pháo sáng chỉ là đạo cụ báo hiệu.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Mép dưới chảo quét qua vô lăng tay ở khung 5 đến 12. Nên hạ vô lăng khoảng 12 cm hoặc bớt góc quay một phía.",
+    "Đệm ghế phủ một tấm vải cứng như bìa, không rủ.",
+    "Tuyết trên sàn là mảng phẳng, mép đều.",
+    "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 18,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 81.041 tam giác, 2,552×2,380×3,883 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đếm đủ 6 ống pháo sáng, một ống đã bắn; chảo ghép 14 múi thép; có vô lăng, xích và mâm răng để xoay tay.",
+    "Đo khớp qua 48 khung: phương vị ±42 độ có giới hạn, góc ngẩng ±7 độ, vô lăng quay theo, chong chóng gió và tia quét chạy.",
+    "Đo xuyên: mép chảo cắt vô lăng tối đa 9 cm quanh khung 5 đến 12, các khung khác không chạm.",
+    "Đo lại V1: đáy z = 0,000, hết lỗi cắt sàn 0,115 m ghi ở Excel.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

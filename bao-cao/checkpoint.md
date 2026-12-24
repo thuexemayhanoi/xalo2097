@@ -536,3 +536,4 @@
 - V2 lô 136 (2026-12-24): Đạt NHAC-012, NHAC-013, NHAC-014, NHAC-015, NHAC-016, NHAC-017, NHAC-018, NHAC-019, NHAC-020, NHAC-024; Lỗi không; Chờ QA không. Đạt ≥70: 545 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 153 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 137 (2026-12-24): Đạt NHAC-025, NHAC-026, NHAC-028, NHAC-029, NHAC-031, NHAC-032, NHAC-033, NHAC-034, NHAC-035, NHAC-036; Lỗi không; Chờ QA không. Đạt ≥70: 555 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 143 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 138 (2026-12-24): Đạt NHAC-038, NHAC-039, NHAC-040, NHAC-041, NHAC-042, NHAC-043; Lỗi không; Chờ QA không. Đạt ≥70: 561 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 137 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 139 (2026-12-24): Đạt MAY-036, MAY-037, MAY-038, MAY-039, MAY-052, MAY-053, MAY-067, MAY-070, MAY-071, MAY-082; Lỗi không; Chờ QA không. Đạt ≥70: 571 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 127 · Tổng: 698. Kế tiếp: ?.

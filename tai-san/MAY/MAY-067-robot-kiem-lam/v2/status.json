@@ -1,8 +1,8 @@
 {
   "ma": "MAY-067",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "tam_giac": 97858,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -67,6 +67,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-067",
   "ghi_chu": "Clip thử: tay phải đưa ra gieo hạt, đầu quay, bước tại chỗ. Rêu và dương xỉ là lưới thật, bám theo thân.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Rêu là các viên cầu nhẵn, xanh tươi, giống hạt đậu nhựa hơn là rêu. Nên làm mảng thấp, sần, nhiều sắc xanh và nâu, mọc theo khe và mặt trên.",
+    "Vài viên rêu lơ lửng ngoài hông trái và sau vai, thấy ở goc-04 và preview. Cần dán về mặt thân.",
+    "Vành mũ cắt ngang nửa trên hai mắt đèn, mặt trông cụt.",
+    "Bàn tay gieo hạt nhỏ, hạt khó thấy ở trung cảnh.",
+    "Bộ chân, gối, bàn chân gần trùng MAY-071 và MAY-082. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 11,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 97.858 tam giác, 1,786×1,155×2,701 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp qua 40 khung: tay phải đưa ra 58 độ gieo hạt, đầu quay ±28 độ, chân bước có gối và cổ chân; chân lún sàn nhiều nhất 2 mm.",
+    "Đo rêu: 36 đám rời hở khỏi thân trên 1 cm, xa nhất 15 cm ở sau vai.",
+    "Phóng to can-canh và goc-04 chỗ rêu.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

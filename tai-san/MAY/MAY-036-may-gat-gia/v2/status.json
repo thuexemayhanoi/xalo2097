@@ -1,8 +1,8 @@
 {
   "ma": "MAY-036",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 82310,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,6 +70,32 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-036",
   "ghi_chu": "Máy gặt già sơn vàng phai: một thanh guồng gãy còn treo. Khớp: guồng, vít gom, bốn bánh, lái.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lốp trước trái chạm thang leo và hốc bánh cabin ở mọi khung, nặng hơn khi đánh lái. Nên dời thang ra 8 đến 10 cm và khoét hốc bánh.",
+    "Thanh guồng gãy (guong_gay.003) xuyên máng và vít khi guồng quay, đo ở khung 10. Nên cắt ngắn hoặc bớt góc quay.",
+    "Hai đèn trước nằm sau máng gặt, gần như bị che hết khi nhìn từ trước.",
+    "Máy thấp: cao 2,54 m, buồng lái chỉ cao khoảng 1 m. Đặt người thật cạnh sẽ thấy nhỏ.",
+    "Lỗ thủng gỉ là đốm đen đặc, nhìn gần giống vết mực. Rêu nóc là tấm phẳng.",
+    "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 82.310 tam giác, 4,005×7,199×2,541 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp qua 30 khung: guồng quay 0 đến 150 độ, vít gom, bốn bánh lăn, lái ±12 độ; bánh lún sàn nhiều nhất 4 mm.",
+    "Đo xuyên: lốp trước trái cắt vào thang và hốc bánh cabin (đỉnh cabin vào tới bán kính 0,355 trên 0,553 m); lốp sau trái cắt cụm puli.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

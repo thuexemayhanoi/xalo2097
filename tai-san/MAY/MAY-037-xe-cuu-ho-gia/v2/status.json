@@ -1,8 +1,8 @@
 {
   "ma": "MAY-037",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 98296,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,6 +70,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-037",
   "ghi_chu": "Xe cứu hộ già: hai đèn xoay còn quay chậm. Khớp: hai chóa đèn, móc cẩu, bốn bánh, lái.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Can đỏ sau cabin đỏ tươi, sạch, không vết bẩn, lạc với xe cũ.",
+    "Rêu trên nóc và sàn là tấm phẳng mép cắt, nhìn gần giống miếng giấy.",
+    "Chữ CỨU HỘ đè lên tay nắm và khe cửa.",
+    "Lốp trước cắt vào mặt trong chắn bùn khi đánh lái; cần tránh quay sát hốc bánh.",
+    "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 98.296 tam giác, 2,557×5,735×2,303 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khớp qua 36 khung: hai chóa đèn xoay ngược chiều nhau gần trọn vòng, bốn bánh lăn, lái ±16 độ, móc đung đưa ±1,5 độ.",
+    "Đo xuyên: lốp trước cắt mặt trong chắn bùn và cabin, lốp sau cắt thùng xe; không thấy ở các ảnh đã giao.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

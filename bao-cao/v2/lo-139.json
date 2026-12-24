@@ -1,0 +1,327 @@
+[
+ {
+  "ma": "MAY-036",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 82.310 tam giác, 4,005×7,199×2,541 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp qua 30 khung: guồng quay 0 đến 150 độ, vít gom, bốn bánh lăn, lái ±12 độ; bánh lún sàn nhiều nhất 4 mm.",
+   "Đo xuyên: lốp trước trái cắt vào thang và hốc bánh cabin (đỉnh cabin vào tới bán kính 0,355 trên 0,553 m); lốp sau trái cắt cụm puli.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Lốp trước trái chạm thang leo và hốc bánh cabin ở mọi khung, nặng hơn khi đánh lái. Nên dời thang ra 8 đến 10 cm và khoét hốc bánh.",
+   "Thanh guồng gãy (guong_gay.003) xuyên máng và vít khi guồng quay, đo ở khung 10. Nên cắt ngắn hoặc bớt góc quay.",
+   "Hai đèn trước nằm sau máng gặt, gần như bị che hết khi nhìn từ trước.",
+   "Máy thấp: cao 2,54 m, buồng lái chỉ cao khoảng 1 m. Đặt người thật cạnh sẽ thấy nhỏ.",
+   "Lỗ thủng gỉ là đốm đen đặc, nhìn gần giống vết mực. Rêu nóc là tấm phẳng.",
+   "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Đọc ra ngay là máy gặt già: sơn vàng phai, guồng có thanh gãy còn treo, vít gom và rơm vướng. Dùng tốt ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-037",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 18,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 98.296 tam giác, 2,557×5,735×2,303 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp qua 36 khung: hai chóa đèn xoay ngược chiều nhau gần trọn vòng, bốn bánh lăn, lái ±16 độ, móc đung đưa ±1,5 độ.",
+   "Đo xuyên: lốp trước cắt mặt trong chắn bùn và cabin, lốp sau cắt thùng xe; không thấy ở các ảnh đã giao.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Can đỏ sau cabin đỏ tươi, sạch, không vết bẩn, lạc với xe cũ.",
+   "Rêu trên nóc và sàn là tấm phẳng mép cắt, nhìn gần giống miếng giấy.",
+   "Chữ CỨU HỘ đè lên tay nắm và khe cửa.",
+   "Lốp trước cắt vào mặt trong chắn bùn khi đánh lái; cần tránh quay sát hốc bánh.",
+   "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Dáng xe cứu hộ rất rõ, đèn hổ phách sáng đẹp, cần cẩu và móc có chất thật. Dùng tốt ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-038",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 147.984 tam giác, 17,984×35,248×15,736 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Thân tàu nghiêng 11,7 độ, đúng yêu cầu nằm nghiêng.",
+   "Đo đáy tàu so với mặt bùn: phần lớn điểm thấp của vỏ còn cao hơn bùn 0,1 đến 0,6 m, chỉ mũi, giữa tàu và gần lái chạm.",
+   "Mở ảnh gốc can-canh.png: con tàu chỉ chiếm khoảng 1/7 bề ngang khung, không phải cận cảnh.",
+   "Phóng to vỏ tàu và chữ: BỀN BỈ 9 đúng chính tả.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Ảnh can-canh.png hỏng khung: máy quay đặt quá xa, tàu bé xíu, thiếu cận cảnh thật. Cần chỉnh tham số can rồi dựng lại một ảnh.",
+   "Tàu đứng trên bùn chứ chưa lún: thấy khe tối dưới bụng ở preview. Nên hạ tàu hoặc đắp bùn cao thêm 0,5 đến 0,8 m quanh sống đáy.",
+   "Đốm trắng li ti rải đều khắp vỏ xanh và đỏ, trông như nhiễu, không có lý do. Nên gom về mép, đường nước và chỗ cọ.",
+   "Lốp đệm mạn trái che mất số 9 của tên tàu.",
+   "147.984 tam giác, sát trần 150.000. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Dáng tàu kéo, lầu lái, ống khói và vệt gỉ lỗ xả rất rõ. Yếu ở chỗ tiếp đất và ảnh cận cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-039",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 120.712 tam giác, 2,579×5,996×2,543 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp: bồn quay chậm, máng đổ ±26 độ, sáu bánh lăn, lái ±14 độ.",
+   "Đo trục sau: hai trục cách nhau 0,82 m, lốp đường kính 1,107 m, nên lốp chìm vào nhau khoảng 0,29 m ở cả hai bên.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai lốp sau mỗi bên dính vào nhau 29 cm, thấy ngay ở goc-04 và goc-03. Vị trí này có từ V1. Nên thu lốp sau còn khoảng 0,80 m hoặc giãn trục lên 1,15 m.",
+   "Hai chắn bùn sau bắt chéo nhau thành chữ X ở giữa.",
+   "Đèn hậu trái như treo cạnh khung, không thấy tai gá.",
+   "Bồn cắt nhẹ vào giá đỡ và khung khi quay.",
+   "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Bồn vá thép, đai gỉ, vệt bê tông khô và máng đổ rất thuyết phục. Lỗi dính lốp cần tránh khi quay ngang.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-052",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 18,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 81.041 tam giác, 2,552×2,380×3,883 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đếm đủ 6 ống pháo sáng, một ống đã bắn; chảo ghép 14 múi thép; có vô lăng, xích và mâm răng để xoay tay.",
+   "Đo khớp qua 48 khung: phương vị ±42 độ có giới hạn, góc ngẩng ±7 độ, vô lăng quay theo, chong chóng gió và tia quét chạy.",
+   "Đo xuyên: mép chảo cắt vô lăng tối đa 9 cm quanh khung 5 đến 12, các khung khác không chạm.",
+   "Đo lại V1: đáy z = 0,000, hết lỗi cắt sàn 0,115 m ghi ở Excel.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Mép dưới chảo quét qua vô lăng tay ở khung 5 đến 12. Nên hạ vô lăng khoảng 12 cm hoặc bớt góc quay một phía.",
+   "Đệm ghế phủ một tấm vải cứng như bìa, không rủ.",
+   "Tuyết trên sàn là mảng phẳng, mép đều.",
+   "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Đọc ra ngay là radar tự chế: chảo chắp vá, màn hình xanh, giá pháo sáng. Món tốt nhất lô.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đo lại ngày 24/12/2026: 2,50×2,30×3,82 m, đáy z = 0,000, chảo quay về -Y, 6 ống pháo sáng tách rời, file mở được, có preview, status.json, nguồn tự dựng. Hết lỗi cắt sàn 0,115 m. Đủ 4 điều kiện mục 4.1, đạt 40."
+  }
+ },
+ {
+  "ma": "MAY-053",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 149.362 tam giác, 7,358×18,189×8,727 m; hệ mét, đáy chạm sàn, đủ tên object V1, riêng hai tai (tai_voi) đổi hướng so với V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Có đủ: hai ngà cuộn đồng đỏ rực ở gốc, nhà kính lưng có cây và đèn, chữ 200 TẤN, lưỡi ủi.",
+   "Đo khớp qua 48 khung: vòi, tai, lưỡi nâng 7 độ, ngà 5 độ, nắp ống xả đều chạy. Cụm xích chỉ lắc ±4 độ, dải xích không chạy.",
+   "Đo xuyên: khi lưỡi nâng (khung 12 đến 36) mép trên lưỡi ăn vào hai ngà tối đa 14 cm; lúc nghỉ không chạm.",
+   "Đo lại V1: đáy z = 0,000, hết lỗi lún 0,470 m ghi ở Excel.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Lưỡi ủi nâng lên thì cắt vào hai ngà 14 cm. Nên cho ngà nâng cùng góc hoặc hạ mép lưỡi.",
+   "Dải xích không lăn, chỉ lắc cả cụm. Cảnh xe chạy phải che gầm hoặc thêm chuyển động mắt xích.",
+   "Con lăn đỡ xích nhìn ngang như những quả cầu trắng xám, không ra bánh thép.",
+   "Lá cây là tam giác gãy, chỉ nhìn được từ xa.",
+   "149.362 tam giác, sát trần 150.000. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Ý tưởng voi trắng rất rõ và riêng: vòi thổi tuyết, tai tản nhiệt, ngà nóng, nhà kính sáng đèn. Hợp làm ảnh bìa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đo lại ngày 24/12/2026: 7,20×18,13×8,55 m, đáy z = 0,000, lưỡi ủi ở phía -Y, nhận ra xe ủi hình voi có hai ngà và nhà kính, file mở được, có preview, status.json, nguồn tự dựng. Hết lỗi lún sàn 0,470 m. Đủ 4 điều kiện mục 4.1, đạt 40."
+  }
+ },
+ {
+  "ma": "MAY-067",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 11,
+   "ky_thuat": 11,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 97.858 tam giác, 1,786×1,155×2,701 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp qua 40 khung: tay phải đưa ra 58 độ gieo hạt, đầu quay ±28 độ, chân bước có gối và cổ chân; chân lún sàn nhiều nhất 2 mm.",
+   "Đo rêu: 36 đám rời hở khỏi thân trên 1 cm, xa nhất 15 cm ở sau vai.",
+   "Phóng to can-canh và goc-04 chỗ rêu.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Rêu là các viên cầu nhẵn, xanh tươi, giống hạt đậu nhựa hơn là rêu. Nên làm mảng thấp, sần, nhiều sắc xanh và nâu, mọc theo khe và mặt trên.",
+   "Vài viên rêu lơ lửng ngoài hông trái và sau vai, thấy ở goc-04 và preview. Cần dán về mặt thân.",
+   "Vành mũ cắt ngang nửa trên hai mắt đèn, mặt trông cụt.",
+   "Bàn tay gieo hạt nhỏ, hạt khó thấy ở trung cảnh.",
+   "Bộ chân, gối, bàn chân gần trùng MAY-071 và MAY-082. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Mũ kiểm lâm, đèn xanh lá, balô dương xỉ kể đúng nghề. Rêu dạng viên cầu kéo chất liệu xuống, tránh quay gần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-070",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 11,
+   "ky_thuat": 10,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 93.708 tam giác, 3,716×1,237×4,331 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp qua 40 khung: bước, đầu quay ±22 độ, tay ±15 độ; chân lún sàn nhiều nhất 3 mm.",
+   "Đo khe cẳng tay đến bàn tay: hở 13,2 cm ở cả hai bên và ở mọi khung, không có trục cổ tay nối.",
+   "Phóng to goc-03 và can-canh.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Hai bàn tay lơ lửng, hở cẳng tay 13 cm, nhìn thấy trời ở giữa. Người xem nhận ra ngay ở mọi góc và cả clip. Phải thêm trục cổ tay hoặc kéo mat_keo_tinh về sát cang_tay_L/R.",
+   "Thân và đầu bo tròn nhiều, chưa ra khối vuông giáp dày như yêu cầu; hơi giống robot thiếc đồ chơi.",
+   "Ngực gần như một màu đỏ phẳng, sứt sơn ít và nhỏ, thiếu lớp thép lộ ở mép giáp.",
+   "Lưới tay nắm tính quá mịn so với chỗ thiếu cổ tay. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Một mắt lớn và vai dày cho cá tính tốt, đối lập rõ với Robot Xanh. Phải nối cổ tay trước khi vào phim vì đây là vai chính phim 43.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-071",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 13,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 88.948 tam giác, 2,114×1,047×4,736 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khớp qua 40 khung: tay trái giơ 96 độ và gập khuỷu 58 độ để vẫy, đầu quay ±26 độ, bước có gối; bàn tay liền cẳng tay ở mọi khung đo.",
+   "Chân lún sàn nhiều nhất 3 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bề mặt sạch, ít vết dùng, nhìn xa hơi giống nhựa; nên thêm bẩn chảy ở khớp và bàn chân.",
+   "Khi giơ tay, bầu vai tách khỏi thân, không thấy trục vai nối.",
+   "Ngón chân tròn như chân người, lạc với phần máy.",
+   "Bộ chân và tay gần trùng MAY-067, MAY-082. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Cao gầy, hai mắt nhỏ, eo ống xếp: đối lập rõ với Robot Đỏ. Dùng được ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-082",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+   "Mở .blend: 83.412 tam giác, 2,192×0,776×3,014 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+   "Đo khe cẳng tay đến nắm tay: hở 4,1 cm ở cả hai bên, mọi khung.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, chỉ bật ban_nhe_nhan_ban: hình vỡ, đầu, thân, chân dồn về gốc tọa độ, tay lơ lửng. Đo lưới nhẹ: z từ -0,70 đến 2,29 m, bản đủ là 0 đến 3,01 m.",
+   "Đọc mã tìm nguyên nhân: hàm nhe_mot_khoi trong cong-cu/v2/may/nhom_060.py lấy v.co tại chỗ, thiếu nhân o.matrix_world.",
+   "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Bản lưới nhẹ để nhân hàng trăm con bị vỡ, không dùng được. Sửa một chỗ trong nhe_mot_khoi: V_ += [o.matrix_world @ v.co ...], rồi xuất lại .blend. Trước khi sửa, chỉ nhân bản bản đủ 83.412 tam giác.",
+   "Hai nắm tay hở cẳng tay 4 cm, thấy nền ở goc-04 và preview. Thêm trục cổ tay hoặc kéo nam_tay_L/R sát lại.",
+   "Sáu thoi xếp rời ở hai bên ngực, có thoi lún nửa vào tấm nan; trông như mảnh dán lẻ, chưa ra một huy hiệu.",
+   "Đèn mắt và đèn sườn ra màu hồng cam sáng, yêu cầu là đỏ sậm. Nên giảm độ sáng và kéo về đỏ sẫm.",
+   "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "nhan_xet": "Dáng lính máy đen dữ và rõ, đứng hàng loạt sẽ mạnh. Ảnh đẹp nhưng phần nhân bản đã giao bị hỏng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

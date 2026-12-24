@@ -1,14 +1,14 @@
 {
   "ma": "MAY-052",
   "cap": "V1",
-  "trang_thai": "Chờ QA",
-  "diem_qa": null,
-  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Bản thô V1: khối đơn giản, chi tiết để V2"
+    "Bản thô V1"
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "seed": 52,
   "tam_giac": 4208,
   "kich_thuoc_m": [
@@ -16,5 +16,6 @@
     2.3,
     3.78
   ],
-  "phien_ban_cong_cu": "Blender 4.3.2"
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "qa": "Đo lại ngày 24/12/2026: 2,50×2,30×3,82 m, đáy z = 0,000, chảo quay về -Y, 6 ống pháo sáng tách rời, file mở được, có preview, status.json, nguồn tự dựng. Hết lỗi cắt sàn 0,115 m. Đủ 4 điều kiện mục 4.1, đạt 40."
 }

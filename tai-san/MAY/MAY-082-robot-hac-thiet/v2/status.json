@@ -1,8 +1,8 @@
 {
   "ma": "MAY-082",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 76,
   "tam_giac": 83412,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -64,6 +64,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-082",
   "ghi_chu": "Clip thử: bước đều, đầu quay. Có bản lưới nhẹ ẩn (ban_nhe_nhan_ban) để nhân hàng trăm con giống hệt nhau. Dấu hiệu sáu thoi tự thiết kế.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Bản lưới nhẹ để nhân hàng trăm con bị vỡ, không dùng được. Sửa một chỗ trong nhe_mot_khoi: V_ += [o.matrix_world @ v.co ...], rồi xuất lại .blend. Trước khi sửa, chỉ nhân bản bản đủ 83.412 tam giác.",
+    "Hai nắm tay hở cẳng tay 4 cm, thấy nền ở goc-04 và preview. Thêm trục cổ tay hoặc kéo nam_tay_L/R sát lại.",
+    "Sáu thoi xếp rời ở hai bên ngực, có thoi lún nửa vào tấm nan; trông như mảnh dán lẻ, chưa ra một huy hiệu.",
+    "Đèn mắt và đèn sườn ra màu hồng cam sáng, yêu cầu là đỏ sậm. Nên giảm độ sáng và kéo về đỏ sẫm.",
+    "Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 83.412 tam giác, 2,192×0,776×3,014 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Đo khe cẳng tay đến nắm tay: hở 4,1 cm ở cả hai bên, mọi khung.",
+    "Dựng 1 ảnh thử 480×270, 8 mẫu, chỉ bật ban_nhe_nhan_ban: hình vỡ, đầu, thân, chân dồn về gốc tọa độ, tay lơ lửng. Đo lưới nhẹ: z từ -0,70 đến 2,29 m, bản đủ là 0 đến 3,01 m.",
+    "Đọc mã tìm nguyên nhân: hàm nhe_mot_khoi trong cong-cu/v2/may/nhom_060.py lấy v.co tại chỗ, thiếu nhân o.matrix_world.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24",
+  "sua_sau_cham": "24/12/2026: sửa bản lưới nhẹ (nhân ma trận thế giới), đo lại z từ 0,00 đến 3,02 m; hình và khớp không đổi, tệp .blend không còn camera quay thử"
 }

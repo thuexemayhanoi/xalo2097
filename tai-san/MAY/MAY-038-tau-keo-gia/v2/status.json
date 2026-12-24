@@ -1,8 +1,8 @@
 {
   "ma": "MAY-038",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 147984,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -72,6 +72,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-038",
   "ghi_chu": "Tàu kéo già nằm nghiêng trên bùn. Khớp: chân vịt, bánh lái, thanh quét, đèn pha mái, cửa mạn.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Ảnh can-canh.png hỏng khung: máy quay đặt quá xa, tàu bé xíu, thiếu cận cảnh thật. Cần chỉnh tham số can rồi dựng lại một ảnh.",
+    "Tàu đứng trên bùn chứ chưa lún: thấy khe tối dưới bụng ở preview. Nên hạ tàu hoặc đắp bùn cao thêm 0,5 đến 0,8 m quanh sống đáy.",
+    "Đốm trắng li ti rải đều khắp vỏ xanh và đỏ, trông như nhiễu, không có lý do. Nên gom về mép, đường nước và chỗ cọ.",
+    "Lốp đệm mạn trái che mất số 9 của tên tàu.",
+    "147.984 tam giác, sát trần 150.000. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 147.984 tam giác, 17,984×35,248×15,736 m; hệ mét, đáy chạm sàn, tên và vị trí object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Thân tàu nghiêng 11,7 độ, đúng yêu cầu nằm nghiêng.",
+    "Đo đáy tàu so với mặt bùn: phần lớn điểm thấp của vỏ còn cao hơn bùn 0,1 đến 0,6 m, chỉ mũi, giữa tàu và gần lái chạm.",
+    "Mở ảnh gốc can-canh.png: con tàu chỉ chiếm khoảng 1/7 bề ngang khung, không phải cận cảnh.",
+    "Phóng to vỏ tàu và chữ: BỀN BỈ 9 đúng chính tả.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }

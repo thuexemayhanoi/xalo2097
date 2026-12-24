@@ -146,10 +146,10 @@ class May(DaoCu):
                 truoc('preview.png', C[0][0]); t_ = float(os.environ.get('XEM_T', '.5')); s.khoa(41 if t_ != .5 else 3); sc.frame_set(round(1 + 40 * t_) if t_ != .5 else 2); q, n, az = C[int(os.environ.get('XEM_GOC', '0'))]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
-            if fast and n in ('goc-02.png', 'goc-04.png'): continue
+            if CHI_LUU or fast and n in ('goc-02.png', 'goc-04.png'): continue
             truoc(n, q); t0 = time.monotonic(); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = (960, 540) if n in ('preview.png', 'can-canh.png') else (800, 450); cy.samples = 7 if fast else 11; sc.render.filepath = str(out / n); bpy.ops.render.render(write_still=True); tm[n] = round(time.monotonic() - t0, 2)
         clip = None; truoc('preview.png', C[0][0])
-        if N and not fast:
+        if N and not fast and not CHI_LUU:
             tmp = Path(tempfile.mkdtemp(prefix=s.ma)); q = cams('camera_xoay', az0, cao_clip, c, rad, lens); mid = []
             for f in (1, N // 4, N // 2, 3 * N // 4):
                 sc.frame_set(f); bpy.context.view_layer.update()
@@ -179,9 +179,10 @@ class May(DaoCu):
         ds = lambda a, b: [round(x, 3) for x in (b - a)]
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac=tr, gioi_han_tam_giac=TRAN, kich_thuoc_v1_m=ds(lo0, hi0), kich_thuoc_v2_m=ds(lo, hi), object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), khop=[e.name for e, _, _ in s.khop], tep=['preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png', 'can-canh.png'] + ([clip] if clip else []) + [f'{s.ma}.blend'], vat_lieu=ten_vl, nguon=nguon or 'Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise', seed=int(s.ma[-3:]), giay_render=tm, ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), lenh=f'blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- {s.ma}')
         if note: j['ghi_chu'] = note
-        if not fast: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
+        if not fast and not CHI_LUU: (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n')
         print('V2_MAY', s.ma, tr, 'v1', j['kich_thuoc_v1_m'], 'v2', j['kich_thuoc_v2_m'], 'khớp', len(s.khop), 'chưa', len(chua), round(sum(tm.values())), 's', flush=True)
 
+CHI_LUU = os.environ.get('CHI_LUU') == '1'   # chỉ dựng lại và lưu tệp .blend, giữ ảnh, clip và hồ sơ đang có
 NHIP = int(os.environ.get('NHIP', '1'))   # 2: clip khớp 16 hình mỗi giây, lâu gấp đôi
 BANG = {}
 def dang_ky(mod):

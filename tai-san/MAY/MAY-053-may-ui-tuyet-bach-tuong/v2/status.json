@@ -1,8 +1,8 @@
 {
   "ma": "MAY-053",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 149362,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -80,6 +80,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-053",
   "ghi_chu": "Máy ủi tuyết 200 tấn, dài 18 m. Khớp: vòi, hai tai, lưỡi ủi có xi lanh, hai ngà, bốn cụm xích, nắp ống xả, đuôi cáp. Nhà kính lưng có cây và đèn.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lưỡi ủi nâng lên thì cắt vào hai ngà 14 cm. Nên cho ngà nâng cùng góc hoặc hạ mép lưỡi.",
+    "Dải xích không lăn, chỉ lắc cả cụm. Cảnh xe chạy phải che gầm hoặc thêm chuyển động mắt xích.",
+    "Con lăn đỡ xích nhìn ngang như những quả cầu trắng xám, không ra bánh thép.",
+    "Lá cây là tam giác gãy, chỉ nhìn được từ xa.",
+    "149.362 tam giác, sát trần 150.000. Clip 480×270 chỉ có 8 hình mới mỗi giây (mỗi hình lặp 3 lần) nên xem giật; khớp trong .blend vẫn chạy đủ khung."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Xem ảnh ghép V1, preview, 3 góc, can-canh; xem 8 khung của turn.mp4.",
+    "Mở .blend: 149.362 tam giác, 7,358×18,189×8,727 m; hệ mét, đáy chạm sàn, đủ tên object V1, riêng hai tai (tai_voi) đổi hướng so với V1, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài.",
+    "Có đủ: hai ngà cuộn đồng đỏ rực ở gốc, nhà kính lưng có cây và đèn, chữ 200 TẤN, lưỡi ủi.",
+    "Đo khớp qua 48 khung: vòi, tai, lưỡi nâng 7 độ, ngà 5 độ, nắp ống xả đều chạy. Cụm xích chỉ lắc ±4 độ, dải xích không chạy.",
+    "Đo xuyên: khi lưỡi nâng (khung 12 đến 36) mép trên lưỡi ăn vào hai ngà tối đa 14 cm; lúc nghỉ không chạm.",
+    "Đo lại V1: đáy z = 0,000, hết lỗi lún 0,470 m ghi ở Excel.",
+    "Thu còn 160 px và đổi đen trắng: vẫn nhận ra.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "139",
+  "cap_nhat": "2026-12-24"
 }
