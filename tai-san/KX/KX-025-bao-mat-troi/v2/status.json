@@ -1,8 +1,8 @@
 {
   "ma": "KX-025",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 74,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
   "tam_giac_boi_canh": 34510,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -33,41 +33,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 25,
-  "giay_moi_khung": 6.74,
-  "tong_giay_render": 823,
-  "ram_dinh_mib": 934.3,
-  "loi_con_lai": [
-    "LỖI CHÍNH 1: cực quang đè lên trước nhà, nuốt hết nóc các tòa cao, còn lại các mảng trời xanh xám lộn ngược dưới mép cực quang. Thấy ở mọi khung cả hai biến thể: preview.png (0-182, 205-375, 438-485, 590-775; y khoảng 200-215), bien-the-b.png (0-775, y khoảng 205-245), clip-a và clip-b cùng chỗ. Sửa: đặt D.san_khoet = True trong k025 (cong-cu/v2/kx/kx_020.py) để nhóm nen_xa thành holdout ở lớp HieuUng, kiểm lại phông trời y 420 vẫn nằm sau cực quang, rồi dựng lại ảnh và clip.",
-    "LỖI CHÍNH 2: lớp ghép mất hẳn cực quang, tức mất hiệu ứng chính (fx-alpha.png, lop-alpha.webm, lop-tia-cong.mp4 chỉ có hạt). Vật liệu là Trong suốt cộng Phát sáng nên alpha bằng 0. Sửa: xuất cực quang trên nền đen vào lop-tia-cong.mp4 để cộng sáng, hoặc tính alpha từ độ sáng như al_sang; xuất cho cả a và b; ghi cách ghép vào ghi_chu. Kiểm: ghép lên nền xanh phải thấy cực quang.",
-    "LỖI CHÍNH 3: nhiễu tín hiệu, một trong ba yêu cầu, gần như mất trong clip. Khoảng ba phần tư số khung, hai màn hình gần như là ô màu phẳng: độ lệch sáng dưới 5/255, trong khi ảnh tĩnh thu về cùng cỡ là 27/255 (clip-a, clip-b vùng 160-218 × 205-232). Trong preview.png (325-435, 420-465) vân đều như vảy cá, không giống nhiễu sóng. Sửa trong hàm man() của k025: hạt nhiễu to gấp 3-4 lần, thêm dải ngang trôi, hình xé lệch, chữ vỡ thấy được ở 480×270; không khử nhiễu riêng vùng màn hình; đưa màn hình lên to gấp đôi trong khung.",
-    "Hạt sáng là chấm trắng rải đều, đọc như sao hoặc nhiễu ảnh nằm đè lên nhà đen (preview.png 0-960 × 210-420). Cho hạt có vệt ngắn theo hướng rơi, vài hạt to gần máy, màu theo cực quang.",
-    "Mép dưới cực quang gọn như mép rèm và lưới đứng yên, chỉ có sọc đổi sáng tại chỗ. Cho mép tan dần và màn lượn nhẹ theo thời gian.",
-    "status.json chỉ ghi chung \"Chỉ dùng trong Blender và clip đã dựng\", chưa báo rõ lớp ghép thiếu cực quang; lớp ghép chỉ có biến thể a. Nhà là khối đen trơn, ô cửa sổ vuông to và thưa."
-  ],
+  "giay_moi_khung": 3.69,
+  "tong_giay_render": 894,
+  "ram_dinh_mib": 920.6,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Màn cực quang là dải lưới có sọc trôi trong vật liệu; màn hình nhiễu giữ độ sáng trung bình đều nên không chớp",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 14,
-    "phong_cach": 13,
-    "ky_thuat": 8,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "kiem_ky_thuat.py chạy hết: 34.510 tam giác bối cảnh, hệ mét, 120 khung ở 24 khung/giây, không mất object V1, không thiếu ảnh. Đã mở cả hai biến thể: a có 3 màn cực quang và 420 hạt, b có 4 màn và 900 hạt. Đổi màu và số màn khác nhau rõ.",
-    "Dò tia từ máy quay qua lưới 96×54 ô ở khung 1: mọi ô có cả nhà và cực quang thì nhà đều gần hơn (nhà cách 30-295 m, cực quang 139-384 m). Số ô đó chiếm 41% diện tích cực quang ở a (778/1.918) và 43% ở b (1.001/2.307), nhưng ảnh vẫn vẽ cực quang đè lên nhà.",
-    "Nguyên nhân thấy trong .blend: lớp HieuUng loại hẳn nhóm KX-025_nen_xa (exclude) chứ không khoét (holdout), nên thành phố không che được hiệu ứng.",
-    "Đọc kênh alpha thật: fx-alpha.png chỉ 0,13% điểm ảnh có alpha trên 10; lop-alpha.webm 60 khung đều 0,11-0,14%. Chỉ có hạt. Vùng cực quang alpha gần 0 và màu RGB đã vỡ thành mảng trắng, không cứu lại được. lop-tia-cong.mp4 cũng chỉ có hạt.",
-    "Ghép thử fx-alpha.png và lop-alpha.webm (khung 30) lên nền xanh: chỉ thấy chấm hạt, không có cực quang.",
-    "Chớp sáng: độ sáng trung bình cả khung đổi tối đa 0,003 mỗi khung (thang 0-1) ở cả a và b; ô 10 px tệ nhất 0,4 lần mỗi giây; hai màn hình giữ độ sáng 0,23-0,25 và 0,20-0,22. An toàn, dưới 3 lần mỗi giây.",
-    "Ánh cực quang hắt xuống sàn mái đổi theo biến thể (xanh ở a, hồng ở b), có tương tác ánh sáng. Đã xem 12 khung mỗi clip và 12 khung liền ở màn hình; clip 480×270, 12 khung/giây, 5 giây, giải mã sạch.",
-    "Mục 2.3: 160 px nhận ra cực quang (đạt), đen trắng tách nền (đạt), có cặp nóng lạnh nhờ tủ cam (đạt), chất liệu tủ, tường đọc được nhưng nhà là khối đen (tạm), hợp cảnh công nghiệp (đạt). Nguồn tự làm, giấy phép ghi rõ.",
-    "Chưa kiểm: chưa chạy lại script cùng seed; chưa ghép vào cảnh phim 11 và 54."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "101"
+  "ghi_chu": "Màn cực quang là dải lưới có sọc trôi trong vật liệu; màn hình nhiễu giữ độ sáng trung bình đều nên không chớp"
 }

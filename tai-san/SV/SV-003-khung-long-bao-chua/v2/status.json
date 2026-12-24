@@ -1,8 +1,8 @@
 {
   "ma": "SV-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 78,
   "tam_giac": 117036,
   "tam_giac_tung_con": {
     "SV-003": 117036
@@ -105,6 +105,35 @@
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh; chưa mô phỏng cơ rung khi chạm đất."
-  ]
+    "Quay đuôi mà đứng một chân: chân trái treo cách đất 45 cm, bất động khung 31-72 của SV-003_huc_quay_duoi (huc-quay-duoi.mp4 khung 16-36, chân phía xa, 345-385 × 225-270). Thân và đầu cũng gần như đứng im. Nên đặt chân xuống trước khi quất, cho hông và đầu xoay ngược chiều đuôi.",
+    "Khi chân co lên, gối thành cục tròn ở sườn, cẳng chân lút trong bụng, trông như chân mọc từ vai (chay.mp4 khung 8, 9, 19, 20; huc-quay-duoi.mp4 khung 6; dong-tac.mp4 khung 34; goc-03.png, 305-400 × 215-330). Nên đưa gối ra ngoài hông thêm và hạ góc đùi còn khoảng 65-70 độ.",
+    "Đốm trắng li ti lấp lánh ở gáy và sống lưng, đổi chỗ theo từng khung, nhìn như nhiễu hoặc sương (preview.png, 400-770 × 80-290; dong-tac.mp4 khung 47-52). Tăng độ nhám hoặc giảm gồ của SV-003_da ở lưng.",
+    "Chưa có bụi hay đất rung khi chân chạm đất, trong khi yêu cầu là bước nặng làm rung đất (cả ba clip). Cần ghép kỹ xảo bụi khi vào phim.",
+    "Da chưa thật sẫm, cẳng chân ngả be sáng; sẹo ít và nhỏ; bàn chân sần cục, ngón khó đọc (goc-02.png, 445-530 × 430-470)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py báo lỗi mở vì mã này không có .blend của V1; đã tự mở v2/SV-003.blend bằng Blender -t 1 để đo.",
+    "Đo lưới: 117.036 tam giác (giới hạn 150.000), dáng nghỉ 2,168 × 12,84 × 5,561 m (yêu cầu dài 13 m), đáy z -0,013, hệ mét, mặt trước về -Y. Không đỉnh rời, không mặt suy biến, không đỉnh thiếu trọng số, không ảnh ngoài. Tên có tiền tố SV-003. 32 xương, 3 hoạt cảnh.",
+    "Chân trụ trượt tối đa 3,7 mm mỗi khung trên con dài 13 m, mắt không thấy. Ngón và vuốt không chìm dưới đất khi vung (thấp nhất bằng đúng mức đáy -13,5 mm). Đùi vung tối đa 82 độ. Hai chân gần như không xuyên nhau.",
+    "Clip: dong-tac.mp4 5 giây 120 khung, chay.mp4 2 giây 24 khung, huc-quay-duoi.mp4 3 giây 36 khung, giải mã sạch. Đã xem 24, 24 và 36 khung, phóng to 25 khung.",
+    "Đi, quay đầu, gầm: tốt, có sức nặng, há hàm rõ, đuôi và cổ mềm. Húc: đầu hạ từ 5,9 m xuống 2,3 m rồi hất lên, đọc được.",
+    "Quay đuôi: đuôi quất sang hai bên hơn 3 m. Nhưng chân trái treo cách đất 45 cm và đứng im suốt khung 31-72 của SV-003_huc_quay_duoi.",
+    "Đo phần cẳng chân bị thân che khi chạy: 20 đến 37 phần trăm ở mỗi lượt co chân; cạnh lưới giãn tới 21 lần.",
+    "Có sẹo: một vết ở cổ phải, hai vết cào ở sườn trái. Da nâu ô liu, lưng tối hơn bụng, có nếp cổ.",
+    "Năm câu mục 2.3: 160 px nhận ra bạo chúa (đạt); đen trắng tách nền rõ (đạt); màu nâu tối, trời lạnh nắng ấm (đạt); đọc ra da vảy, răng, vuốt (đạt); cùng thế giới bán chân thực (đạt). Có người đứng cạnh thấy cỡ.",
+    "Không giống rõ khủng long của phim nào: có hàng vảy gồ dọc lưng, sẹo riêng, cổ dày. Không máu me. Đã dựng 1 ảnh thử 480×270 khung 17 của SV-003_chay để xem gối.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cảnh cùng Trâu Sắt, chưa xem chạy đủ 24 khung/giây (clip giao 12 khung/giây)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "102"
 }

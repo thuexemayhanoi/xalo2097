@@ -1,8 +1,8 @@
 {
   "ma": "SV-001",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 90280,
   "tam_giac_tung_con": {
     "SV-001": 90280
@@ -96,7 +96,35 @@
   "giay_phep": "Thuộc chủ dự án",
   "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Lông là hệ sợi hạt của Blender, không tính vào số tam giác; cảnh bầy đông nên giảm số sợi con.",
-    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
-  ]
+    "Mặt trong đùi vẫn là mảng gần đen, nhìn như lỗ khi chân đưa ra sau (chay.mp4 khung 1 và 2 con đầu; khung 4, 9, 14 con sau cùng).",
+    "Đen trắng tách nền yếu: lông, đất và trời gần cùng độ sáng (preview.png, goc-03.png). Vào phim cần nền tối hơn hoặc đèn viền.",
+    "Vảy mặt và cổ một kiểu ô nứt gần đều cỡ, cổ chưa có nếp gấp (can-canh.png, 670-800 × 380-720). Tránh cận mặt.",
+    "Lúc quay đầu, mặt nằm trong bóng nên khó đọc (dong-tac.mp4 khung 46-62). Cổ dựng đứng, hơi giống đà điểu.",
+    "Khi gối lên cao còn cục nhỏ màu nâu ở sườn trước (chay.mp4 khung 1 con thứ hai; goc-03.png con bên phải, 640-665 × 250-285). Nhẹ, không vượt sống lưng."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chấm lại lần 2. kiem_ky_thuat.py báo lỗi mở vì mã này không có .blend của V1; đã tự mở v2/SV-001.blend bằng Blender -t 1 để đo.",
+    "Lỗi cũ 1 (đùi đội u trên sống lưng khi chạy): ĐÃ HẾT. Đo SV-001_chay 48 khung: đùi vung cao nhất 88 độ (trước 122), da đùi luôn thấp hơn sống lưng ít nhất 6,1 cm. Đã xem đủ 24 khung chay.mp4, sống lưng liền.",
+    "Lỗi cũ 2 (ngón chân vung cày dưới đất khi đi): ĐÃ HẾT. Đo SV-001_clip 120 khung: điểm thấp nhất của bàn, ngón và vuốt không dưới -2,0 mm; giữa lượt vung nhấc tới 16 cm.",
+    "Lỗi cũ 3 (lông ngả nâu be): ĐÃ SỬA. Lông thân trong preview.png đo 166/163/160, ra trắng xám.",
+    "Lỗi cũ 4 (vảy một kiểu, chưa có nếp da): CÒN, mức nhẹ. Lỗi cũ 5 (mảng gần đen ở mặt trong đùi): CÒN.",
+    "Đo lưới: 90.280 tam giác mỗi con (giới hạn 150.000), dáng nghỉ 0,495 × 3,225 × 1,783 m, đáy z -0,002, hệ mét, 24 khung/giây, mặt trước về -Y. Không đỉnh rời, không mặt suy biến, không đỉnh thiếu trọng số, không ảnh ngoài. Tên có tiền tố SV-001.",
+    "Chân trụ trượt tối đa 1,0 mm mỗi khung. Chạy 6,9 m/giây, có lúc hai chân cùng rời đất. Cạnh lưới giãn tối đa 10,9 lần (trước 20 lần).",
+    "Clip: dong-tac.mp4 5 giây 120 khung, chay.mp4 2 giây 24 khung (12 khung/giây), giải mã sạch. Đã xem 24 khung đi-quay-gầm và 24 khung chạy, phóng to 14 khung.",
+    "Năm câu mục 2.3: 160 px nhận ra khủng long nhỏ có lông (đạt); đen trắng tách nền yếu vì lông, đất và trời cùng độ sáng (tạm); màu trắng xám đúng yêu cầu (đạt); đọc ra vảy, lông, vuốt (đạt); cùng thế giới bán chân thực (đạt).",
+    "Không giống rõ khủng long của phim nào. Không máu me, không dáng thú bông. Nguồn và giấy phép ghi rõ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa thử bầy đông, chưa ghép cảnh cùng Trâu Sắt."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "102"
 }
