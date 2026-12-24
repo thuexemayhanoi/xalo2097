@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac": 92480,
+  "tam_giac": 92784,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     0.77,
@@ -12,12 +12,12 @@
   ],
   "kich_thuoc_v2_m": [
     0.598,
-    0.371,
+    0.374,
     1.112
   ],
   "object_v1_giu_ten": 14,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 6,
+  "object_them": 7,
   "khop": [
     "MAY-079_khop_mu_lat",
     "MAY-079_khop_dau_quay"
@@ -46,14 +46,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 79,
   "giay_render": {
-    "preview.png": 26.17,
-    "goc-02.png": 17.82,
-    "goc-03.png": 18.11,
-    "goc-04.png": 16.3,
-    "can-canh.png": 40.98,
-    "turn.mp4": 164.5
+    "preview.png": 17.61,
+    "goc-02.png": 12.06,
+    "goc-03.png": 12.16,
+    "goc-04.png": 11.37,
+    "can-canh.png": 25.2,
+    "turn.mp4": 152.4
   },
-  "ram_dinh_mib": 926.2,
+  "ram_dinh_mib": 928.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-079",
   "ghi_chu": "Clip thử: mũ lật ra sau để lộ vỏ trắng và khe sáng, đầu quay hai phía.",
   "loi_con_lai": [

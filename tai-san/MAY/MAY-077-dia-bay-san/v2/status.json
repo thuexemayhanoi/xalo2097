@@ -50,5 +50,8 @@
   },
   "ram_dinh_mib": 886.3,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-077",
-  "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1."
+  "ghi_chu": "Clip thử: đĩa nghiêng như lúc vào cua, vành ngoài xoay. Bay cao thấp do cảnh phim đặt; gốc toạ độ giữ ở mặt đất như V1.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
