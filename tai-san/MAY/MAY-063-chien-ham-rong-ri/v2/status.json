@@ -1,9 +1,9 @@
 {
   "ma": "MAY-063",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 84,
-  "tam_giac": 100250,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 105222,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     7.388,
@@ -17,7 +17,7 @@
   ],
   "object_v1_giu_ten": 193,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 14,
+  "object_them": 16,
   "khop": [
     "MAY-063_khop_ra_da",
     "MAY-063_khop_den_pha_trai",
@@ -62,45 +62,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 63,
   "giay_render": {
-    "preview.png": 29.9,
-    "goc-02.png": 25.06,
-    "goc-03.png": 24.32,
-    "goc-04.png": 30.46,
-    "can-canh.png": 114.15,
-    "turn.mp4": 246.5
+    "preview.png": 39.32,
+    "goc-02.png": 32.66,
+    "goc-03.png": 25.73,
+    "goc-04.png": 30.19,
+    "can-canh.png": 80.89,
+    "turn.mp4": 310.0
   },
-  "ram_dinh_mib": 1044.1,
+  "ram_dinh_mib": 1048.1,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-063",
-  "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái.",
-  "loi_con_lai": [
-    "LỖI CHÍNH: 21 trong 30 container trên boong lơ lửng từ 0,31 đến 0,82 m, bên dưới không có gì đỡ. Thấy khe sáng ở goc-04.png (280-740, 258-266), khe đen ở preview.png và goc-03.png. Theo số đuôi: .003-.005, .015-.017, .027-.029 hở 0,60; .006-.008, .018-.020 hở 0,31; .009-.011, .021-.023 hở 0,82. Sửa: hạ xuống sát boong, hoặc hàn dầm thép và chân kê bên dưới.",
-    "Đốm gỉ rải đều như muối tiêu trên mọi container và cabin, trái luật không phủ nhiễu đều. Dồn gỉ về mép, góc, mối hàn và vệt nước chảy.",
-    "Cabin sau hở khoảng 0,14 m trên container .024-.026 (đáy cabin z 7,44, nóc container z 7,30) và lún vào .027-.029 (nóc z 7,81).",
-    "Thang đuôi thò đầu dưới ra ngoài thân. Mép dưới tấm xanh cuối ở đuôi cong vênh gợn sóng (goc-03.png).",
-    "Vân gỉ trên ra đa, đèn pha, bánh lái đứng yên khi các phần này quay. Biên độ nhỏ nên khó thấy.",
-    "Container nhỏ, 1,96 × 2,35 × 2,04 m, theo cỡ V1.",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 14,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem 5 ảnh cỡ gốc, ảnh V1 và 16 khung clip (48 khung riêng, 6 giây).",
-    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra tàu container, tách khỏi nền.",
-    "Mở .blend: 100.250 tam giác, 7,58 × 33,92 × 14,40 m, đáy z 0. Kiểm kỹ thuật PASS. Trên boong đủ 30 container.",
-    "Bắn tia từ đáy 30 container xuống boong: 9 cái hở 0,09 m, 6 cái hở 0,31 m, 9 cái hở 0,60 m, 6 cái hở 0,82 m.",
-    "Đo cắt nhau khung 1 đến 46: ra đa, móc, cần, bánh lái, đèn pha chỉ chạm giá đỡ của chính nó. Khớp có giới hạn.",
-    "30 container dùng chung 3 lưới. Vết bẩn lấy theo gốc chung nên không lặp y hệt, ảnh xác nhận.",
-    "Chưa kiểm: tàu trên mặt nước, xuất GLB, cận cảnh dưới 3 m."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "54",
-  "cap_nhat": "2026-12-24"
+  "ghi_chu": "30 container trên boong, sườn tàu là 24 vách container hàn chắp. Khớp: ra đa, hai đèn pha, giàn móc, móc kéo, tang tời, chân vịt, bánh lái."
 }

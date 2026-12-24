@@ -1,9 +1,9 @@
 {
   "ma": "MAY-059",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac": 138214,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 140142,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     27.65,
@@ -17,7 +17,7 @@
   ],
   "object_v1_giu_ten": 101,
   "object_v1_chua_thay_luoi": [],
-  "object_them": 38,
+  "object_them": 39,
   "khop": [
     "MAY-059_khop_xe_con",
     "MAY-059_khop_cap",
@@ -72,47 +72,14 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 59,
   "giay_render": {
-    "preview.png": 19.1,
-    "goc-02.png": 13.39,
-    "goc-03.png": 14.54,
-    "goc-04.png": 25.68,
-    "can-canh.png": 45.0,
-    "turn.mp4": 175.1
+    "preview.png": 37.0,
+    "goc-02.png": 14.73,
+    "goc-03.png": 13.94,
+    "goc-04.png": 44.91,
+    "can-canh.png": 74.91,
+    "turn.mp4": 168.2
   },
-  "ram_dinh_mib": 992.2,
+  "ram_dinh_mib": 996.8,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-059",
-  "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m.",
-  "loi_con_lai": [
-    "LỖI CHÍNH: vạch đen cảnh báo ở chân thò ra ngoài mép chân khoảng 0,25 m, lơ lửng trong không khí. Thấy ngay ở goc-04.png (660-720, 253-295) và (752-762, 253-265), cũng thấy ở preview.png (590,428). Đo: vạch dài tới ±1,53 m, nửa bề sâu chân chỉ 1,28 m, z 7,1 đến 9,0. Sửa: cắt vạch theo mép chân.",
-    "LỖI CHÍNH: 20 sàn luoi_tam_chan chồng khít ở một chân (x -13,28 đến -9,32; y -12,32 đến -8,35; z 7,47 đến 8,63), ba chân kia không có sàn nào. 14 tấm giang_chan cũng chồng một chỗ (x -13,56 đến -9,04; y -10,08 đến -6,88; z 51,6 đến 55,98). Do lưới V1 nằm lệch trong dữ liệu, còn gốc object đều ở (0;0;0). Sửa: đặt lại vị trí từng bản sao, hoặc xóa bản thừa.",
-    "Trục bánh là thanh tối thò ra ngoài lốp khoảng 0,63 m, nhìn như cọc cắm vào bánh (goc-04.png quanh (655,412) và (735,432)). Rút ngắn còn sát moay ơ.",
-    "Vân gỉ, xước trên phần chuyển động lấy theo gốc đứng yên MAY-059_goc_vat_lieu: bánh, cụm lái, móc, xe con quay hoặc chạy thì vết bẩn đứng yên tại chỗ. Cùng loại lỗi đã đo ở MAY-064. Sửa: ghi vị trí gốc vào từng lưới như van_bam.py.",
-    "Xe con đi xuyên thanh giằng nóc (z 57,0 đến 57,3) và nhà máy (x 0 đến 5,9; z 57 đến 58,5) khi chạy về +X. Nằm khuất giữa hai dầm, clip không lộ. Nâng giằng và nhà máy lên trên z 57,7.",
-    "Sơn vàng còn đều và sạch, chưa ra cẩu 60 m cũ. Vòng thép đen có vệt trắng như vân đá. Thêm gỉ chảy từ mối nối, dầu ở móc và trục.",
-    "Bánh phía trong ở chân xa quay mặt lõm ra ngoài (preview.png).",
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn (hồ sơ đã ghi)."
-  ],
-  "diem_thanh_phan": {
-    "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Xem 5 ảnh cỡ gốc, ảnh V1 và 16 khung clip (48 khung riêng, 6 giây).",
-    "Thu preview còn 160 px và chuyển đen trắng: vẫn nhận ra cần cẩu cổng, tách khỏi nền.",
-    "Mở .blend: 138.214 tam giác, 27,18 × 28,65 × 60,01 m, đáy z -0,009. Kiểm kỹ thuật PASS, đủ object V1, không thiếu vật liệu.",
-    "Cáp co giãn đúng theo móc. Xe con chạy ±3,6 m, móc và nhà container đi theo. Bánh quay đúng tâm, đúng chiều tiến. Cụm bánh lái ±22 độ, trước sau ngược nhau.",
-    "Đo hộp bao: 20 vật luoi_tam_chan trùng một chỗ, 14 vật giang_chan trùng một chỗ.",
-    "Đo cắt nhau 9 khung: xe con cắt dầm ngang 434 đến 1.855 cặp mặt.",
-    "Vết bẩn lấy theo gốc chung nên bốn chân không lặp y hệt nhau.",
-    "Chưa kiểm: xuất GLB, cận cảnh dưới 5 m, cảnh cẩu tự chạy trên mặt đất."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "54",
-  "cap_nhat": "2026-12-24"
+  "ghi_chu": "Cẩu cổng 60 m. Khớp: 4 cụm bánh lái, 16 bánh quay, xe con chạy ngang, cáp co giãn, móc nâng hạ nhà container 6 m."
 }
