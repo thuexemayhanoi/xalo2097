@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-108",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 77,
   "tam_giac": 12051,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -40,9 +40,15 @@
   },
   "ram_dinh_mib": 759.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH (lỗi cũ chưa hết): tắt nhóm băng thì tuyet_dinh và suong_bong không mất. Gỡ hai object này khỏi nhóm DAOCU-108_asset, chỉ để ở DAOCU-108_bang_tat_bat.",
+    "LỖI CHÍNH: tuyết quanh bầu là mấy mảng phẳng dày 3 đến 4 mm, mép răng cưa hình sao, như giấy cắt dán lên (can-canh.png, 242-529 × 304-450; preview.png, 364-453 × 331-379; object suong_bong). Cho dày ở giữa, mỏng dần ra mép, bỏ gai nhọn.",
+    "Chữ LẠNH bị đầu ống kính và vạch 20 đè vào chân chữ N, H (preview.png, 408-433 × 100-119). Nâng chữ lên khoảng 10 mm hoặc hạ đỉnh ống.",
+    "Cột đỏ cụt, hở 7,5 mm với bầu đỏ, giữa là tuyết trắng (can-canh.png, 383-407 × 346-363; preview.png, 406-417 × 340-347). Kéo cot_do xuống z 0,112.",
+    "Diềm tuyết trước là tấm dựng đứng dày 8 mm, hai đầu cắt thẳng, không vòng sang hông (preview.png, x 351 và x 474, y 52-96; goc-2.png, 211-218 × 43-61). Bo đầu và cho trùm qua góc.",
+    "Hồ sơ ghi băng bật tắt được nhưng chưa đúng với hai object trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -50,5 +56,26 @@
     "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "Băng bám, nhũ băng, tuyết đỉnh là object riêng để bật tắt"
+  "ghi_chu": "Băng bám, nhũ băng, tuyết đỉnh là object riêng để bật tắt",
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 12.051 tam giác (trần 20.000), 0,23 × 0,13 × 0,64 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px nay ra nhiệt kế nhờ vạch và cột đỏ.",
+    "Lỗi chính cũ 1 đã hết: mực ở y -0,0484, nằm trước tấm men (y -0,0475). Đọc được LẠNH, °C, 20, -20, -40, -60.",
+    "Lỗi chính cũ 2 đã đổi dạng: băng quanh bầu nay là mảng tuyết, không còn miếng băng dính vuông.",
+    "Thử tắt nhóm DAOCU-108_bang_tat_bat bằng hide_render, hide_viewport và exclude, dựng lại một ảnh 480×270: tuyết đỉnh và tuyết quanh bầu VẪN CÒN. Hai object tuyet_dinh, suong_bong nằm đồng thời ở nhóm _asset và nhóm _bang_tat_bat.",
+    "Đo: đỉnh ống kính z 0,514, chữ LẠNH từ z 0,509 đến 0,533. Đáy cột đỏ z 0,124, đỉnh bầu đỏ z 0,1165.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "77"
 }

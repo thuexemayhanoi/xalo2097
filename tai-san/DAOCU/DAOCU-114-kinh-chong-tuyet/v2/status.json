@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-114",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
   "tam_giac": 6480,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -36,9 +36,16 @@
   },
   "ram_dinh_mib": 764.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: sương mép kính trông như dải giấy xám xé, đục đều, hai đầu cụt vuông (preview.png, 256-492 × 152-217 và 550-664 × 125-218; can-canh.png, 21-257 × 257-321). Cho trong dần về phía giữa tròng, hai đầu vuốt nhọn, thêm vân tinh thể.",
+    "LỖI CHÍNH: tuyết trên gọng là tám cục trơn như trứng, xếp cách nhau (preview.png, 297-315 × 142-158 và 412-438 × 137-157; object vo_bang_bam*). Thay bằng dải tuyết sần, mỏng, bám dọc gờ trên.",
+    "LỖI KÈM: tắt nhóm băng thì sương mép kính vẫn còn. Chuyển suong_mep_kinh từ nhóm asset sang bang_tat_bat.",
+    "Khe thoáng là các mẩu đen nổi 2 mm, cách không đều, như vụn rơi trên gọng (preview.png, 286-437 × 123-142 và 550-638 × 97-127). Khoét lõm, chia đều.",
+    "Khóa dây có vân sần quá to, như đá hoặc than (preview.png, 157-228 × 177-268). Giảm độ cao vân khoảng ba lần.",
+    "Viền gọng và cầu mũi gãy mặt khi nhìn gần, trong khi mới dùng 6.480 trên 20.000 tam giác (preview.png, 455-545 × 180-225).",
+    "Góc can-canh đặt lệch. Hạ điểm nhìn và lùi máy để thấy trọn kính.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -46,5 +53,26 @@
     "da_khep": 1,
     "con_ho": []
   },
-  "ghi_chu": "Sương mép kính và tuyết là object riêng để bật tắt"
+  "ghi_chu": "Sương mép kính và tuyết là object riêng để bật tắt",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 6.480 tam giác (trần 20.000), 0,25 × 0,27 × 0,09 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px ra ngay kính chống tuyết, tách rõ khỏi nền.",
+    "Thử tắt nhóm DAOCU-114_bang_tat_bat, dựng một ảnh 480×270: 8 cục tuyết mất, sương mép kính VẪN CÒN. suong_mep_kinh chỉ nằm ở nhóm _asset.",
+    "Đo suong_mep_kinh: dải đục bám cách tròng 0,5 đến 2,2 mm, hai đầu cắt cụt ở z 0,055.",
+    "Tám cục tuyết đều chạm gọng, mỗi cục rộng khoảng 1 cm.",
+    "can-canh.png: gần nửa trên khung trống, gọng trái bị cắt mép trái và mép dưới.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "77"
 }

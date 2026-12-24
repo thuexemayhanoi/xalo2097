@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-107",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 19478,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -34,14 +34,39 @@
   },
   "ram_dinh_mib": 759.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Sợi lưới vẫn trơn như ống nhựa, sợi ngang chỉ nằm đè lên sợi dọc, không có nút hay mối buộc (can-canh.png, 440-800 × 250-450). Thêm vân xoắn bằng bump, buộc nút ở khoảng một phần ba số giao điểm.",
+    "Khoen thép ở góc trái dưới dựng nghiêng, trông như que bạc gác ngang mắt dây (preview.png, 200-225 × 382-402). Đặt khoen nằm theo mặt mắt dây.",
+    "Viền trước và dây góc phải còn nhấc khỏi sàn, bóng tách ra (preview.png, 640-765 × 225-250).",
+    "Lưới sát trần, còn 522 tam giác.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 0,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.478 tam giác (trần 20.000), 1,74 × 1,43 × 0,05 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px vẫn ra tấm lưới, dây mảnh nhưng còn tách khỏi nền.",
+    "Lỗi chính cũ đã hết: đo hai đầu của cả 26 sợi. 13 sợi ngang chạm viền (hở dưới 1 mm). Sợi dọc hở nhiều nhất 3,0 mm ở soi_doc.012, nhìn ảnh không thấy.",
+    "Lỗi kèm cũ đã giảm rõ: lưới nhấp nhô tối đa 44 mm (trước là 89 mm), trung vị cách sàn 15 đến 18 mm.",
+    "Lỗi cũ về móc đã hết: năm móc chữ S luồn quanh viền, cách viền 2 đến 4 mm, nhận ra được.",
+    "Một sợi dọc đứt có đầu cong (soi_doc.008) là chủ ý, đọc đúng là sợi đứt.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "77"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-104",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 15856,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -36,14 +36,38 @@
   },
   "ram_dinh_mib": 765.4,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Dây bám vẫn cứng, cong ngang ra ngoài mà không võng, giữa hai nút dây lơ lửng cách sàn 43 đến 61 mm (preview.png, 150-345 × 240-360; object DAOCU-104_day_ngoai_phao*_luoi_v2). Hạ giữa nhịp xuống sát sàn.",
+    "Chữ THÀNH PHỐ vẫn vắt qua hai múi màu, nét mảnh (preview.png, 183-258 × 98-168).",
+    "Dây vải có đốm nâu như gỉ, không có lý do (can-canh.png, quanh 432,326 và 540-553 × 305-312).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 1,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 15.856 tam giác (trần 20.000), 0,76 × 0,73 × 0,11 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px vẫn ra vòng phao, tách khỏi nền.",
+    "Lỗi chính cũ đã hết: chỗ rách nay là một khe dài có vạt vải lật, lõi xốp liền, hết hàng khía đen (preview.png, 189-248 × 240-268; can-canh.png, 67-147 × 121-169).",
+    "Lỗi kèm cũ đã hết: mép múi cam và trắng cong liền, có đường may phủ, hết bậc thang.",
+    "Lỗi cũ sát trần đã hết: từ 19.856 xuống 15.856 tam giác.",
+    "Đo dây bám 8 hướng: đáy dây cách sàn 32 đến 61 mm, không võng.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "77"
 }

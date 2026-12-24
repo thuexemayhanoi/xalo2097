@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-113",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 73,
   "tam_giac": 16570,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,9 +39,16 @@
   },
   "ram_dinh_mib": 764.9,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: ô cửa đen kịt, không thấy than hồng dù đã dựng (can-canh.png, 327-471 × 162-296; preview.png, 347-403 × 244-298). Xóa các mặt long_lo của vo_phuy_suoi ở |x| < 0,10, y < -0,2, z 0,31 đến 0,52, rồi render lại.",
+    "LỖI CHÍNH: mảnh cam sáng đâm qua vỏ thùng, nằm ngoài cửa bên phải (preview.png, 412-422 × 279-292; can-canh.png, 500-517 × 265-292; object mat_vang_cam). Thu bề ngang than còn ±0,12 và lùi mép trước về y -0,22.",
+    "LỖI CHÍNH: hai đầu củi xuyên qua song cửa, che đứt song, lơ lửng giữa ô (can-canh.png, 338-375 × 200-235 và 422-460 × 196-227; object cui_chay). Lùi củi vào trong khoảng 5 cm, đặt nằm trên than.",
+    "LỖI KÈM: tro trên sàn là một tấm xám hình bình hành phẳng như tờ giấy (preview.png, 335-432 × 392-414; object tro_roi). Làm đống tro thấp, viền loang.",
+    "LỖI KÈM: tuyết là 8 viên trắng tròn như sỏi rải trên sàn (preview.png, 243-479 × 379-417; object vo_bang_bam*). Yêu cầu là lớp băng bám: thêm tuyết trên nắp, chóp ống và nhũ băng ở gờ, để trong nhóm bật tắt.",
+    "Vệt bầu dục đen ở hông phải dưới cửa không rõ là gì (preview.png, 421-432 × 312-342; can-canh.png, 519-537 × 350-429).",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn.",
+    "Hồ sơ chưa ghi lỗi than bị che và than đâm ra ngoài."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -54,5 +61,26 @@
       ]
     ]
   },
-  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng"
+  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 16.570 tam giác (trần 20.000), 1,13 × 0,75 × 1,10 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh ở cỡ gốc và phóng to. Đã thu còn 160 px và đổi đen trắng. 160 px ra thùng phuy có ống khói và cửa, nhưng không thấy đang cháy.",
+    "Bắn lưới 432 tia qua ô cửa ở preview: 258 tia đi tới than hồng, cả 258 đều bị mặt trong thùng (vo_phuy_suoi, vật liệu long_lo) chặn trước. can-canh: 245 trên 246 tia bị chặn. Vỏ thùng chưa khoét lỗ sau cửa.",
+    "Đo mat_vang_cam: góc trước ở x ±0,16, y -0,265, bán kính 0,31 m, vỏ thùng chỉ 0,288 m. Góc than đâm ra ngoài khoảng 2 cm.",
+    "Đo cui_chay: hai khúc củi tới y -0,31, song cửa ở y -0,293 đến -0,311. Củi cắt vào song_gia (22 cặp mặt) và song_gia.002 (23 cặp mặt).",
+    "Nhóm DAOCU-113_bang_tat_bat chỉ có 8 cục tuyết rời trên sàn, không có băng bám trên lò.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt, xem trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "77"
 }
