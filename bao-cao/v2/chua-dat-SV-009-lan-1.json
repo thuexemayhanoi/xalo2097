@@ -1,0 +1,35 @@
+[
+ {
+  "ma": "SV-009",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 11,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết (không so được với V1 vì là sinh vật); đã tự mở v2/SV-009.blend bằng Blender -t 1. Con lớn cùng con non 144.122 tam giác theo status, tự đếm từng lưới khớp, dưới 150.000. Hệ mét, mặt trước về -Y, không ảnh ngoài thiếu, không nút lỗi, da hai con không có cạnh hở.",
+   "Đo thế nghỉ: con lớn cao 117,7 m trên đáy biển z = 0 (120,6 m tính cả ngón), con non dài 29,8 m. Đúng yêu cầu. Mặt nước ở z khoảng 17 m, ngập tới cẳng chân.",
+   "Bàn chân trụ đứng yên khi đi và khi chạy, chỉ lăn theo gót vài chục cm; thân lắc và đổ người có trọng lượng. Trong dong-tac.mp4 có đủ bước, quay đầu, gầm.",
+   "Đã tách 20 khung cộng 12 khung phóng to dong-tac.mp4 (5 giây, 24 khung/giây), 12 khung cộng 9 khung liền so-den.mp4 và 12 khung boi-con-non.mp4 (mỗi clip 3 giây, 12 khung/giây). Giải mã sạch. Tự dựng 1 ảnh nhỏ của động tác chạy vì không clip nào quay.",
+   "so-den.mp4: ở tư thế giơ tay che mặt, 643 cạnh lưới dài hơn 5 m, cạnh dài nhất 22,4 m (thế nghỉ trung bình 1,1 m). Bàn tay đi tới 241 m/giây, xong trong khoảng 0,5 giây. Mảnh rong cách da 13,6 m, vỏ hàu cách da 10,4 m.",
+   "Mục 2.3: 160 px nhận ra quái vật biển khổng lồ nhờ ngọn hải đăng (đạt); đen trắng tách nền trời (đạt); da xanh rêu với đèn vàng, có cặp nóng lạnh (đạt); da đá và rong đọc được, răng lược không ra chất sừng (tạm); hợp thế giới chung (đạt). Dáng đầu búa sáu mắt là dáng riêng, không giống rõ con quái phim nào. Không máu me. Nguồn và giấy phép ghi rõ.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 34, 40, 43 hoặc cạnh Trâu Sắt; chưa có ảnh nào có cả hai con để so cỡ; hai clip phụ chỉ xem ở 12 khung/giây."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH, thấy ngay: giơ tay che đèn thì da từ đùi tới bàn tay trái bị kéo thành tấm màn sọc dọc cao khoảng 80 m, trông như cây bách mọc trước ngực (goc-02.png 465-570, 85-460; so-den.mp4 từ giây 1,2 tới hết). Nguyên nhân: lưới SV-009_lon_than dính liền cẳng tay với đùi, 121 cạnh nối bên trái và 122 bên phải. Sửa trong _quai_bien, cong-cu/v2/sv/loai_bien.py dòng 47 (BT, CH): đưa tay ở thế nghỉ ra xa đùi hoặc không cho khối tay hòa với khối chân, rồi dựng lại lưới và trọng số. Đạt khi không còn cạnh nối truocL/truocR với sauL/sauR và cạnh dài nhất lúc giơ tay dưới khoảng 8 m.",
+   "Cùng lỗi ở clip chính: đầu clip tay phải dính vào đùi phải thành một mảng da, chỉ hở một lỗ vòm sát nước (dong-tac.mp4 giây 0-0,8, vùng 170-215, 150-205); goc-02.png 305-470, 250-460 cũng vậy.",
+   "Giơ tay quá nhanh so với con thú 120 m: 0,5 giây từ mặt nước lên quá đầu, mất hết sức nặng. Hàm so_den dòng 105-107: kéo k ra khoảng 1,5-2 giây, thêm nhịp lấy đà, và cho clip dài 5 giây.",
+   "Rong và vỏ hàu của tay trái treo lơ lửng giữa trời sau khi giơ tay (goc-02.png 565-590, 180-370). Object SV-009_lon_rong, SV-009_lon_hau: lấy trọng số theo điểm da gần nhất thay vì gán một xương theo độ cao. Sợi xích SV-009_lon_sat_vun không móc vào đâu, đầu phải cách da 5-7 m, đầu trái chìa ra ngoài thân (preview.png 490-580, 245-305).",
+   "Răng lược như hàng rào gỗ hoặc lược nhựa: tấm phẳng, thẳng, hở nhau, không cong theo hàm (can-canh.png 390-890, 380-545). Lúc gầm miệng mở ít, bị răng che nên khó đọc. Object SV-009_lon_ham_luoc, SV-009_non_ham_luoc.",
+   "Mắt là đĩa xanh phẳng, sáng đều như đèn LED, chưa phải phát sáng yếu; bốn mắt phụ không nhắm khi bị chiếu đèn (can-canh.png 735-900, 240-275; goc-02.png 405-445, 130-145). Vật liệu SV-009_mat_phu: giảm phát sáng, thêm con ngươi hoặc độ sâu.",
+   "File .blend mở ra có cả hai con cùng bật render, con non nằm giữa hai chân con lớn. Tắt sẵn một con hoặc đặt lệch ra."
+  ],
+  "nhan_xet": "Chưa đạt, 71/100. Thiết kế, cỡ và bước đi của con lớn tốt, con non bơi dùng được ở toàn cảnh. Nhưng cảnh sợ đèn, yêu cầu riêng của con này, bị kéo da rất lộ. Tách tay khỏi đùi, làm chậm cú giơ tay và gắn lại rong là có thể qua ngưỡng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

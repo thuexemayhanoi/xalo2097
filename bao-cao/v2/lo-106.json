@@ -1,0 +1,33 @@
+[
+ {
+  "ma": "SV-010",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "kiem_ky_thuat.py chạy hết (không so được với V1 vì là sinh vật); đã tự mở v2/SV-010.blend bằng Blender -t 1. Con thú 109.456 tam giác theo status, tự đếm từng lưới khớp (giới hạn 150.000), 188 xương, tám vòi mỗi vòi 22 đốt. Hệ mét, không ảnh ngoài, không nút lỗi, da không có cạnh hở.",
+   "Đo cỡ: sải vòi ở thế nghỉ 166,8 m; từ chót áo tới chót vòi khi bơi 125,8 m, duỗi thẳng tối đa khoảng 128 m. Yêu cầu ghi dài 150 m, xem lỗi thứ nhất.",
+   "Quấn chân giàn thật: vòi 1 quấn 1,57 vòng quanh chân B, vòi 8 quấn dần quanh chân A trong clip. Đo 30 khung, vòi 8 không xuyên giàn; 7 khung, không phần nào của con thú xuyên giàn. Khe giữa da và cột 0,14-0,6 m, nhìn thường không thấy.",
+   "Khoảng 75% số điểm lưới nằm dưới mặt nước, đúng ý phần lớn chìm trong nước đục. Có cảnh trên mặt nước và cảnh dưới nước đục.",
+   "Đã tách 20 khung cộng 15 khung phóng to dong-tac.mp4 (5 giây, 24 khung/giây), 12 khung duoi-nuoc.mp4 và 12 khung boi.mp4 (mỗi clip 3 giây, 12 khung/giây). Giải mã sạch. Tự dựng 1 ảnh nhỏ nhìn gần chỗ quấn.",
+   "Mục 2.3: 160 px nhận ra vòi khổng lồ ôm giàn khoan (đạt), riêng preview.png con thú hơi nhỏ; đen trắng tách nền (đạt); giàn cam gỉ với biển xanh lạnh (đạt); giác bám và mắt đúng chất, da hơi giống đá hoặc rắn (tạm); hợp thế giới chung (đạt). Bạch tuộc khổng lồ là hình tượng chung, sừng lưng và gờ giáp là nét riêng, không giống rõ con quái phim nào. Không logo, không máu me. Nguồn và giấy phép ghi rõ.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; chưa ghép cảnh phim 37 hoặc cạnh Trâu Sắt; hai clip dưới nước chỉ xem ở 12 khung/giây. Thư mục v2 lúc kiểm chưa được commit."
+  ],
+  "loi_con_lai": [
+   "Dài thật từ chót áo tới chót vòi chỉ 126-128 m, thiếu khoảng 15% so với 150 m; chỉ sải vòi mới vượt 150 m. status.json chưa nói rõ. Nên kéo dài vòi (L_ = 78 trong m010) hoặc ghi rõ cách đo.",
+   "File .blend không giữ được cảnh nước đục: phần ghép hình đang tắt, chỉ còn một thế giới trời, màu nước đục nằm trong script. Mở file dựng cảnh dưới nước sẽ không ra như goc-02.png và goc-04.png.",
+   "Hành động chính bị khuất: vòi 8 quấn chân A ở xa, sau chân giàn và ba ống đứng (dong-tac.mp4 giây 1-3, vùng 200-260, 145-195). Vòi 1 và thân gần như đứng yên, vòi 1 chỉ nhích tối đa 0,4 m/giây; chưa thấy siết hay giàn rung. Nên cho vòi gần máy quay quấn vào.",
+   "Gốc vòi 1 và 8 cắt xuyên vào đầu ở đốt 1-5 suốt động tác quấn, vòi 2 và 7 cũng cạ vào đầu (dưới nước, z 45-58, quanh mặt). Nước đục che bớt, nhưng tránh quay gần mặt ở động tác này.",
+   "Da vòi nứt mảng đều như đá hoặc da rắn, thiếu chất nhầy ướt (preview.png 715-845, 415-500). Dưới nước đèn cắt thành mép gắt: chân giàn cháy trắng rồi đen ngay (goc-02.png 435-470, 215-500). Bơi còn cứng, nhịp phụt nước khó thấy trong 3 giây (boi.mp4)."
+  ],
+  "nhan_xet": "Đạt 80/100. Cảnh vòi ôm chân giàn và cảnh dưới nước đục có không khí tốt, vòi không xuyên giàn, giác bám đẹp. Dùng tốt ở toàn cảnh và trung cảnh; khi dựng phim nên cho vòi quấn ở gần máy quay và lấy lớp nước đục từ script.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

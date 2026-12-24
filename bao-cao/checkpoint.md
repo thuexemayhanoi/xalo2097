@@ -503,3 +503,4 @@
 - V2 lô 103 (2026-12-24): Đạt SV-005, KX-025; Lỗi không; Chờ QA không. Đạt ≥77: 302 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 396 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 104 (2026-12-24): Đạt SV-004, SV-006; Lỗi không; Chờ QA không. Đạt ≥77: 304 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 394 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 105 (2026-12-24): Đạt SV-007; Lỗi không; Chờ QA không. Đạt ≥77: 305 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 393 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 106 (2026-12-24): Đạt SV-010; Lỗi không; Chờ QA không. Đạt ≥77: 306 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 392 · Tổng: 698. Kế tiếp: ?.
