@@ -38,13 +38,28 @@ def kx008(bt):  # đám cháy lớn ở dãy nhà thấp: lửa phụt qua cửa
     def nguon(s, t, dt): n = np.clip(.55 + .8 * np.sin(no * 5 + t * 2.6) * np.cos(no2 * 4 - t * 1.7), 0, 1.2); q = (q0 * n).astype(F); s.h = np.maximum(s.h, q); s.d = np.maximum(s.d, q * .95); k = q0 > .2; s.u[2][k] += dt * 9 * n[k]; s.u[1][k & (s.X[2] < 2.6)] -= dt * 11
     return s, *s.chay(120, nguon, nong=7.5, noi=.5, xoay=1.2, tan=.16, nguoi=1.05 if not b else 1.6, gio=(.75, .1, 0), truoc=40)
 
-def kx009(bt):  # nổ nhiên liệu ba cỡ: khối khí phình nhanh rồi cuộn thành nấm khói; b nhỏ, a vừa, c lớn
-    k_ = {'a': 1.0, 'b': .45, 'c': 2.1}[bt]; n = 66; s = Khi((n, n, 72), .118 * k_, seed=9 + ord(bt), goc=(-n * .059 * k_, -n * .059 * k_, .012)); v = math.sqrt(k_); no = s.nhieu(4, 2); no2 = s.nhieu(9, 4)
-    def nguon(s, t, dt):
-        u = (t - .30) / (.34 * v); s.phun = None
-        if 0 <= u < 1: R = (.55 + .9 * u) * k_; q = np.maximum(s.cau((0, 0, .55 * k_), R, .7), s.cau((0, 0, 0), R * 1.25, .6) * np.clip((.42 * k_ - s.X[2]) / (.30 * k_), 0, 1)) * np.clip(.75 + .9 * no + .6 * no2, 0, 1.8); s.phun = (q * s.dx * 13 * (1 - u) ** 1.2 / v).astype(F); s.h = np.maximum(s.h, np.clip(q * 1.25, 0, 1.25)); s.d = np.maximum(s.d, np.clip(q * .9, 0, 1))
-        elif 1 <= u < 5: q = s.cau((0, 0, 0), 1.25 * k_, .8) * np.clip(.45 + no, 0, 1); s.h = np.maximum(s.h, q * .75 * (1 - (u - 1) / 4)); s.d = np.maximum(s.d, q * .5)
-    return s, *s.chay(120, nguon, nong=5.5 * v / k_ ** .15, noi=.25, xoay=1.5, tan=.07, nguoi=1.25 / v, gio=(.25 * v, 0, 0), can=.15)
+def kx009(bt):  # nổ nhiên liệu ba cỡ: nhiều búi lửa cuộn theo vành xoáy, mũ rộng, thân dày, váy bụi sát đất; b nhỏ, a vừa, c lớn
+    from mp_028 import nhieu_lap
+    k_ = {'a': 1.0, 'b': .45, 'c': 2.1}[bt]; v = math.sqrt(k_) ** .8; n, m = 104, 100; dx = .100 * k_; s = Khi((n, n, m), dx, seed=9, goc=(-n * .40 * dx, -n / 2 * dx, .012)); lay = nhieu_lap(90 + ord(bt), (22,) * 3, (28,) * 3, (34,) * 3); g = np.random.default_rng(400 + ord(bt)); X = [q / k_ for q in s.X]; D, H = [], []; h_ = dx / k_
+    N = 74; a0 = np.arange(N) * 2.39996 + g.uniform(-.3, .3, N); p0 = g.uniform(0, math.tau, N); co = g.uniform(.78, 1.25, N); tre = g.uniform(0, .10, N); sau_ = g.uniform(.25, 1.0, N); M = 30; aT = np.arange(M) * 2.39996 + 1; hT = (np.arange(M) + g.uniform(0, 1, M)) / M; cT = g.uniform(.8, 1.25, M); K = 52; aK = np.arange(K) * math.tau * 2 / K + g.uniform(-.2, .2, K); cK = g.uniform(.5, 1.45, K)
+    for f in range(120):
+        t = f / 24; u = (t - .30) / v; d = np.zeros(s.n, F); lo = np.zeros(s.n, F)
+        if u <= 0: D.append(d); H.append(lo); continue
+        no = 1 - math.exp(-u / .13); R = 1.15 * no + .62 * (1 - math.exp(-u / .9)) + .16 * u; Z = .80 * no + 2.15 * (1 - math.exp(-u / 1.1)) + .50 * u; troi = (.24 * u + .03 * u * u, .06 * u)
+        B = []   # (x, y, z, bán kính, độ nóng): mũ cuộn, thân, váy sát đất
+        for i in range(N):
+            w = p0[i] + 2.9 * (1 - math.exp(-u / 1.5)) * 1.6; q = .56 + .46 * math.cos(w) * sau_[i]; e = np.clip((u - tre[i]) / .10, 0, 1); B.append((R * q * math.cos(a0[i]) * e, R * q * math.sin(a0[i]) * e, Z + R * (.62 * math.sin(w) * sau_[i]) * e, R * .43 * co[i] * (.55 + .45 * e), 1.0 if sau_[i] < .6 else .8))
+        for i in range(M): zt = hT[i] * Z * .92; rt = (.62 + .50 * (1 - hT[i])) * min(1, R); B.append((rt * math.cos(aT[i] + u * .8) * .62, rt * math.sin(aT[i] + u * .8) * .62, zt, (.70 + .12 * u ** .5) * cT[i] * min(1, no * 1.1), .75 - .30 * hT[i]))
+        rk = 1.25 * no + .75 * (1 - math.exp(-u / .7)) + .10 * u
+        for i in range(K): B.append((rk * math.cos(aK[i]) * (.58 + .34 * cK[i]), rk * math.sin(aK[i]) * (.58 + .34 * cK[i]), .16 * cK[i] + .05 * u, (.32 + .12 * u ** .5) * cK[i] * no, .35))
+        for bx, by, bz, r, nong in B:
+            fz = np.clip(bz / max(Z, .4), 0, 1.2); bx += troi[0] * fz; by += troi[1] * fz; c = (bx, by, bz); I = tuple(slice(max(0, int((c[j] - r - float(X[j].flat[0])) / h_)), max(0, int((c[j] + r - float(X[j].flat[0])) / h_) + 2)) for j in range(3)); q = np.sqrt(sum((X[j][I] - c[j]) ** 2 for j in range(3))) / r
+            if q.size: w = np.clip(1 - q, 0, 1); d[I] = np.maximum(d[I], w) + .22 * np.minimum(d[I], w); lo[I] = np.maximum(lo[I], w * nong)
+        I = d > 0; x, y, z = (q[I] for q in X); zz = z - Z * .8; x = x - troi[0]; nh = 0   # mép búi khoét bằng nhiễu gập trôi theo khói: bông cải, không phải bóng tròn
+        for i, (w, sc_, vt) in enumerate(((.50, 1.55, .5), (.30, 3.5, .8), (.20, 7.6, 1.2))): nh = nh + w * (1 - np.abs(2 * lay(i, x * sc_ + 3 * i + 40, y * sc_ + 45, zz * sc_ + 40 - u * vt) - 1))
+        tan_ = max(0, u - 1.6); q = d[I]; q = np.clip((q - .10 + (nh - .56) * (.66 + .24 * min(u, 3))) * 5.2, 0, 1) * np.clip(1.12 - .15 * tan_ - (1 - nh) * .80 * tan_, 0, 1); d[I] = q
+        ng = math.exp(-max(0, u - .30) / .95); b = np.clip((lo[I] * 1.55 + .30 - (1 - nh) * (1.05 + .62 * u)) * 1.9, 0, 1) * ng; b = np.maximum(b, np.clip(1.15 - u * 3.2, 0, 1) * (q > .05)); lo[I] = (b * np.clip(q * 2.2, 0, 1)).astype(F); D.append((d * s.mep).astype(F)); H.append((lo * 1.25).astype(F))
+    return s, np.stack(D), np.stack(H)
 
 def kx010(bt):  # sóng xung kích: vành bụi chạy sát đất, trường giải tích theo bán kính nên không cần giải áp suất
     b = bt == 'b'; n = 108; s = Khi((n, n, 20), .20, seed=10, goc=(-10.8, -10.8, .012)); x, y, z = s.X; r = np.sqrt(x * x + y * y); g = np.arctan2(y, x); V = 17 if not b else 10; from scipy import ndimage as nd; rg = np.random.default_rng(3); T = rg.random((48, 128, 12)).astype(F); T2 = rg.random((24, 48, 8)).astype(F); D = []

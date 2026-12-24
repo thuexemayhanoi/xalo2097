@@ -59,6 +59,28 @@ def chay(manh, tinh, F=120, day_=None, buoc=10):
         for i, o in enumerate(X): m = o.evaluated_get(dg).matrix_world; P[f - 1, i] = m.translation; Q[f - 1, i] = np.array(m.to_3x3())
     bpy.ops.rigidbody.world_remove(); [bpy.data.objects.remove(o) for o in tam]; bpy.context.window.scene = cu; bpy.data.scenes.remove(sc); bpy.data.collections.remove(C); return P, Q
 
+def giu_xuong(manh, P, Q, nguong=.085):
+    """Bộ giải đôi khi hất mảnh chồng nhau bay ngược lên. Mảnh nào vọt lên quá nhanh thì cho rơi tự do từ lúc đó tới mặt đống đổ nát."""
+    P, Q = P.copy(), Q.copy(); n = 0; cuoi = P[-1].copy(); xau = [i for i in range(len(manh)) if (np.diff(P[:, i, 2]) > nguong).any() or P[:, i, 2].max() > manh[i]['c'][2] + .35]; tot = np.array([i for i in range(len(manh)) if i not in set(xau)])
+    for i in xau:
+        dz = np.diff(P[:, i, 2]); f0 = int(np.argmax(dz > nguong)) if (dz > nguong).any() else int(np.argmax(P[:, i, 2] > manh[i]['c'][2] + .35)); f0 = max(1, f0); v = P[f0, i] - P[f0 - 1, i]; v = np.clip(v, (-.10, -.12, -.25), (.10, .06, .02)); p = P[f0, i].copy(); p[2] = min(p[2], manh[i]['c'][2]); r = max(.05, float(np.abs(manh[i]['V']).max(0).min())); nam = False; n += 1; q0 = Q[f0, i].copy()
+        for f in range(f0 + 1, len(P)):
+            if not nam:
+                v[2] -= 9.81 / 576; p = p + v; k = np.hypot(cuoi[tot, 0] - p[0], cuoi[tot, 1] - p[1]) < .45; day = max(r, float(cuoi[tot][k, 2].max()) + r * .8 if k.any() else r)
+                if p[2] <= day: p[2] = day; nam = True
+            P[f, i] = p; Q[f, i] = q0
+    return P, Q, n
+
+def va_cham(manh, P, toi_thieu=1.6):
+    """Tìm lúc mảnh đang rơi bị hãm đột ngột: trả [khung, x, y, z, năng lượng J, 0], gộp các chỗ gần nhau."""
+    V = np.diff(P[:, :, 2], axis=0) * 24; O = {}
+    for i, q in enumerate(manh):
+        z = V[:, i]
+        for f in range(1, len(z)):
+            if z[f - 1] < -toi_thieu and z[f] - z[f - 1] > .45 * -z[f - 1]:
+                x, y, h = P[f, i]; k = (f // 3, round(x / 1.1), round(y / 1.1), round(h / 1.4)); e = .5 * q['m'] * z[f - 1] ** 2; O.setdefault(k, []).append((f + 1, x, y, h, e))
+    return [[round(min(a[0] for a in L)), *[round(float(sum(a[j] * a[4] for a in L) / sum(a[4] for a in L)), 3) for j in (1, 2, 3)], round(float(sum(a[4] for a in L)), 1), 0] for L in O.values()]
+
 def dat(D, k, ten, manh, P, Q, vl, hien=1):
     """Đưa kết quả va chạm vào cảnh thành một vật duy nhất."""
     import hat_gn as hg

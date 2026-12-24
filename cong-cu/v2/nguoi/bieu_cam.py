@@ -4,7 +4,7 @@ E, B, M, N = 'eye-', 'eyebrows-', 'mouth-', 'nose-'
 BIEU_CAM = {
  'binh_thuong': {},
  'mim_cuoi': {M+'corner-puller': .55, E+'slit': .18, B+'extern-up': .10},
- 'cuoi_lon': {M+'upward-retraction': .72, M+'open': .15, M+'corner-puller': .35, M+'elevation': .42, N+'elevation': .15, E+'slit': .48, B+'up': .12, N+'dilatation': .2},
+ 'cuoi_lon': {M+'upward-retraction': .56, M+'open': .17, M+'corner-puller': .46, M+'elevation': .10, N+'elevation': .05, E+'slit': .48, B+'up': .12, N+'dilatation': .2},
  'buon': {B+'inner-up': .85, M+'depression': .62, E+'closure': .12, N+'depression': .2},
  'khoc_nen': {B+'inner-up': 1.0, B+'down': .35, E+'slit': .75, M+'depression': .55, M+'depression-retraction': .22, M+'compression': .30, N+'elevation': .35, 'neck-platysma': .5},
  'gian': {B+'down': 1.0, E+'opened-up': .42, M+'parling': .55, M+'elevation': .40, M+'depression': .45, M+'open': .05, N+'dilatation': .9, N+'elevation': .55, 'neck-platysma': .08},

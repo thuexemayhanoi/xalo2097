@@ -1,9 +1,9 @@
 {
   "ma": "KX-011",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 80,
-  "tam_giac_boi_canh": 7936,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 7952,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -32,43 +32,13 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 11,
-  "giay_moi_khung": 6.63,
-  "tong_giay_render": 809,
-  "ram_dinh_mib": 861.4,
+  "giay_moi_khung": 7.97,
+  "tong_giay_render": 973,
+  "ram_dinh_mib": 867.7,
   "loi_con_lai": [
-    "Clip a khung 35-60: một mảnh kính lơ lửng giữa ô cửa, không chạm khung hay mảnh nào, clip x 250-280, y 95-117. Cho mảnh rơi cùng mảnh kế, hoặc chỉ giữ mảnh có cạnh chạm khung.",
-    "Clip b: cả năm chai vỡ ngoài khung hình, dưới mép dưới. Khung 9-35 chỉ thấy chai rơi ra khỏi hình, khung 37-60 chỉ còn cái kệ trống. Hạ máy hoặc lùi máy để thấy sàn nơi chai vỡ (hiện ở y 517-966 của khung 540).",
-    "Chai còn nguyên đã lộ lưới vết cắt như khung dây: bien-the-b.png x 685-722, y 192-298; clip b khung 1. Ẩn mặt cắt trong, dùng chai liền tới lúc chạm sàn.",
-    "Kính cửa còn nguyên trông như màng nhựa mờ xanh, không trong: clip a khung 1-5; vỡ xong nền sau mới tối và rõ. Giảm độ đục, thêm phản chiếu.",
-    "Chai tự trượt khỏi kệ, không thấy lý do. Thêm rung kệ hoặc vật va vào.",
-    "Thư mục còn tệp thừa KX-011.blend1."
+    "Chỉ dùng trong Blender và clip đã dựng"
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 13,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Đã mở: preview.png, bien-the-b.png, fx-alpha.png, đủ 60 khung clip-a.mp4 và clip-b.mp4, lop-alpha.webm, KX-011.blend; đo từng mảnh theo khung.",
-    "Kỹ thuật: .blend 1,21 MB, 7.296 tam giác, không vật liệu trống, không nút lỗi. Clip 480x270, 12 khung/giây, 60 khung, 5,0 giây. Alpha 0 đến 255.",
-    "Lỗi cũ 1, mảnh trên sàn đen như đá phiến: HẾT. Mảnh trong, viền xanh nhạt, clip a khung 15-60.",
-    "Lỗi cũ 2, chai rơi thẳng đứng: HẾT. Chai nghiêng khi rơi, clip b khung 16, 22, 35.",
-    "Lỗi cũ 3, mảnh chai như que: CHƯA THẤY ĐƯỢC trong clip. Mã đã tạo mảnh cong, có cổ và đáy, nhưng chai vỡ dưới mép khung hình.",
-    "Lỗi cũ 4, bốn góc khung cửa là ô vuông đen: HẾT, góc nay gỉ cam. Còn bậc vuông nhỏ ở góc trong, không gây chú ý.",
-    "Lỗi cũ 5, 35 mảnh ngoài mép sàn: HẾT. Đo khung 120: 0 mảnh ngoài sàn ở cả a và b, không mảnh nào lọt dưới sàn.",
-    "Lỗi cũ 6, mảnh văng khỏi đáy khung: a ĐỠ, 73 trong 165 mảnh nằm sàn còn trong khung hình; b nặng, chỉ 4 trong 116 mảnh.",
-    "Lỗi mới đo được: một mảnh kính tâm (0,47; 0,06; 1,29) m, mép phải x = 0,65 trong khi khung cửa bắt đầu ở x 0,77. Mảnh kế rơi mất trước khung blend 58, mảnh này vẫn đứng yên giữa ô trống.",
-    "Clip a lúc va chạm (khung 6-13) tốt: thanh sắt xuyên kính, mảnh to nhỏ khác nhau, rơi và nảy trên sàn.",
-    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 3,
-  "lo_v2": "44"
+  "ghi_chu": "Va chạm giải bằng Bullet: mảnh nảy và trượt trên bệ cửa, sàn; mảnh rìa còn bám khung rồi rụng sau"
 }

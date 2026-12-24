@@ -79,7 +79,10 @@ class Kx(Canh):
                 if sdf and n == 'flame': continue
                 g = vdb.FloatGrid(); g.copyFromArray(A[f].astype(np.float32) * (ma_ if not sdf and not lap else 1) / 63, tolerance=0.0); g.prune(); g.name = n; g.transform = T; g.saveFloatAsHalf = True; g.gridClass = vdb.GridClass.FOG_VOLUME; G.append(g)
             vdb.write(str(p / f'{f + 1:04d}.vdb'), grids=G)
-        v = bpy.data.volumes.new(f'{s.ma}_{ten}_{k}'); v.filepath = str(p / '0001.vdb'); v.is_sequence = True; v.frame_start = 1; v.frame_duration = len(D); v.sequence_mode = 'REPEAT' if lap else 'EXTEND'; v.materials.append(vl); v.render.space = 'OBJECT'; v.render.step_size = 0; o = bpy.data.objects.new(v.name, v); s.vao(o, k); o.scale = (tl,) * 3; o.rotation_euler.z = R(xoay); o.location = loc; s.dem_[k] = s.dem_.get(k, 0) + sum(q.stat().st_size for q in p.glob('*.vdb')); return o
+        v = bpy.data.volumes.new(f'{s.ma}_{ten}_{k}'); v.filepath = str(p / '0001.vdb'); v.is_sequence = True; v.frame_start = 1; v.frame_duration = len(D); v.sequence_mode = 'REPEAT' if lap else 'EXTEND'; v.materials.append(vl); v.render.space = 'OBJECT'; v.render.step_size = 0; o = bpy.data.objects.new(v.name, v); s.vao(o, k); o.scale = (tl,) * 3; o.rotation_euler.z = R(xoay); o.location = loc; s.dem_[k] = s.dem_.get(k, 0) + sum(q.stat().st_size for q in p.glob('*.vdb'))
+        if s.khoi_xa_nen:   # hộp khói nằm trong nhóm con riêng để lớp Nen bỏ hẳn: hết mảng sáng mép thẳng trên đất
+            t = f'{s.ma}_khoi_rieng_{k}'; c = bpy.data.collections.get(t) or bpy.data.collections.new(t); (c.name in s.cf[k].children) or s.cf[k].children.link(c); s.cf[k].objects.unlink(o); c.objects.link(o)
+        return o
     def vl_khoi(s, ten, col, day, hap=None, di=.25, hat=5.0, mon=.35, troi=(0, 0, 1), lua=None, tro=0.0):
         """Chất khói: day độ đặc, mon mức gặm mép theo nhiễu cỡ hat, troi vận tốc nhiễu (m/s); lua = (độ sáng, [(mốc, màu)])."""
         m = bpy.data.materials.new(f'{s.ma}_{ten}'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); out = N.new('ShaderNodeOutputMaterial'); pv = N.new('ShaderNodeVolumePrincipled'); pv.inputs['Color'].default_value = (*col, 1); pv.inputs['Density Attribute'].default_value = ''; pv.inputs['Anisotropy'].default_value = di
@@ -178,7 +181,7 @@ class Kx(Canh):
         for vl in (a, b):
             for lc in vl.layer_collection.children:
                 n = lc.name
-                if n in [c.name for c in s.cf.values()]: lc.indirect_only = vl is a
+                if n in [c.name for c in s.cf.values()]: lc.indirect_only = vl is a; [setattr(q, 'exclude', vl is a) for q in lc.children if '_khoi_rieng_' in q.name]
                 elif n == s.cs.name: lc.holdout = vl is b
                 elif n == s.cx.name: lc.exclude = vl is b and not s.san_khoet; lc.holdout = vl is b and s.san_khoet
             vl['day_du'] = 1.0 if vl is a else 0.0; vl.use_pass_combined = True; vl.cycles.denoising_store_passes = False
@@ -196,7 +199,7 @@ class Kx(Canh):
         K.new(al, sa.inputs[1]); K.new(sa.outputs[0], ov.inputs[2])  # kênh alpha của khói cũng khử nhiễu
         if s.choi: g = N.new('CompositorNodeGlare'); g.glare_type = 'FOG_GLOW'; g.quality = 'MEDIUM'; g.threshold = s.choi[0]; g.size = s.choi[1]; g.mix = s.choi[2]; g.name = 'quang_sang'; K.new(ra, g.inputs[0]); ra = g.outputs[0]
         c = N.new('CompositorNodeComposite'); K.new(ra, c.inputs[0]); fo = N.new('CompositorNodeOutputFile'); fo.name = 'xuat_alpha'; fo.format.file_format = 'PNG'; fo.format.color_mode = 'RGBA'; fo.format.color_depth = '8'; fo.file_slots[0].path = 'fx-'; K.new(sa.outputs[0], fo.inputs[0]); s.fo = fo; [setattr(n, 'location', (i * 260, 0)) for i, n in enumerate(N)]
-    nhin_xuyen = False; lop_tron = False   # lop_tron: xuất thêm lớp alpha không bị đạo cụ cảnh mẫu che
+    khoi_xa_nen = False; nhin_xuyen = False; lop_tron = False   # lop_tron: xuất thêm lớp alpha không bị đạo cụ cảnh mẫu che
     choi = None; san_khoet = False  # san_khoet: hiệu ứng chui xuống dưới sàn nên sàn phải khoét
     def xong(s, fast=False, goc=None, note=None, nguon='', phoi=0.0, spp=10, spn=4, anh=(48, 90), canh2=None, buoc_a=2, buoc_b=2, vsteps=192, nay=0, co=(480, 270), buoc_tich=2.5):
         """goc = (vị trí, điểm nhìn, tiêu cự); anh = hai khung làm ảnh tĩnh."""

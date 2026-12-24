@@ -142,11 +142,11 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
         q = T / 'mat'; q.mkdir(); w = 480
         for i, f in enumerate(range(1, 241, 2)): sc.frame_set(f); (P.mat_(az=10, xa=1.18) if i == 0 else None); P.chup(q / f'{i:04d}.png', w, w, 7)
         phim(q, out / 'bieu-cam-10s.mp4'); q = T / 'di'; q.mkdir(); i = 0; W, Hh, xa, le = (720, 440, 6.0, -52) if nh else (560, 480, 4.6, -58)
-        for f in range(261, 313, 2): sc.frame_set(f); y = N.rig.location.y; p = Vector((xg, y, cao * .52)); P.sang(p, 1.0 if not nh else 1.3); P.ngam(p, xa, le, 5, 52); P.san.location = (0, 0, 0); P.chup(q / f'{i:04d}.png', W, Hh, 6); i += 1
+        for f in range(261, 313): sc.frame_set(f); y = N.rig.location.y; p = Vector((xg, y, cao * .52)); P.sang(p, 1.0 if not nh else 1.3); P.ngam(p, xa, le, 5, 52); P.san.location = (0, 0, 0); P.chup(q / f'{i:04d}.png', W, Hh, 6); i += 1
         gs = [ghe(P) for _ in Ls]
         for g, k in zip(gs, Ls): g.location.x = k.rig.location.x; g.location.y = 0; g.scale = (.92, 1, 1)
-        for f in list(range(331, 392, 2)) + [391] * 5: sc.frame_set(f); p = Vector((xg, .1, cao * .45)); (P.sang(p, 1.0 if not nh else 1.3), P.ngam(p, xa * .96, -48 if not nh else -30, 6, 52)) if f == 331 else None; (P.chup(q / f'{i:04d}.png', W, Hh, 6) if f < 391 or not (q / 'cuoi').exists() else shutil.copy(q / f'{i - 1:04d}.png', q / f'{i:04d}.png')); (q / 'cuoi').touch() if f == 391 else None; i += 1
-        phim(q, out / 'di-ngoi.mp4'); [setattr(g, 'hide_render', True) for g in gs]
+        for f in list(range(331, 392)) + [391] * 10: sc.frame_set(f); p = Vector((xg, .1, cao * .45)); (P.sang(p, 1.0 if not nh else 1.3), P.ngam(p, xa * .96, -48 if not nh else -30, 6, 52)) if f == 331 else None; (P.chup(q / f'{i:04d}.png', W, Hh, 6) if f < 391 or not (q / 'cuoi').exists() else shutil.copy(q / f'{i - 1:04d}.png', q / f'{i:04d}.png')); (q / 'cuoi').touch() if f == 391 else None; i += 1
+        phim(q, out / 'di-ngoi.mp4', 24); [setattr(g, 'hide_render', True) for g in gs]
     sc.frame_set(1); mac(bo_goc); NH = []
     if nhe:
         for i, q in enumerate(Ls):

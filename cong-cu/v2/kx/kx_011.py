@@ -1,4 +1,5 @@
 """KX-011…013: kính vỡ, bê tông sập, thép bẻ cong rồi rách."""
+import json
 import math, random, bpy
 import numpy as np
 from kx_001 import vl_nha
@@ -85,23 +86,57 @@ def kinh_mong(D, lanh=False, chai=False):
     else: mat_ = tron(.02 if chai else .014, mat_, tan)
     vien = tron(.52, tron(.30, tan, bs('BsdfGlossy', (.80, 1, .95), Roughness=.12)), trong); K.new(tron(lp.outputs['Is Shadow Ray'], tron(at.outputs['Fac'], mat_, vien), bs('BsdfTransparent', (.90, .97, .955))), o.inputs[0]); return m
 
-def k012(D):  # bê tông sập nhiều lớp: góc nhà ba sàn, sàn trên rơi đè sàn dưới; khối lớn, mảnh vừa, vụn, cốt thép và bụi
-    ngoai(D, '026', 60, .5, .4, ((.34, .36, .40), (.12, .145, .19)), (3.2, (1, .84, .62), (-6, -5, 5)), 11, 30); be = D.vl('029', .6, .5, .4); be2 = D.vl('028', .5, .5, .3); X0, X1, Y0, Y1 = -3.6, 3.6, 0, 5.2; L = Luoi()
+def vl_mat_gay(D):
+    """Mặt bê tông mới gãy: vữa xám ẩm, đá dăm lộ ra nhiều cỡ, gồ ghề."""
+    m = bpy.data.materials.new(f'{D.ma}_mat_gay'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; b = N['Principled BSDF']; uv = N.new('ShaderNodeUVMap'); uv.uv_map = 'UVMap'; b.inputs['Roughness'].default_value = .95; b.inputs['Specular IOR Level'].default_value = .2
+    def n(kieu, vao=(), **kw):
+        q = N.new('ShaderNode' + kieu); [setattr(q, a, v) for a, v in kw.items()]
+        for a, v in vao: K.new(v, q.inputs[a]) if hasattr(v, 'links') else setattr(q.inputs[a], 'default_value', v)
+        return q
+    cao = None; mau = n('RGB').outputs[0]; mau.default_value = (.205, .190, .168, 1); no = n('TexNoise', [('Vector', uv.outputs[0]), ('Scale', 5.0), ('Detail', 7), ('Roughness', .7)]); r = n('MapRange', [(0, no.outputs[0]), (1, .3), (2, .7), (3, .55), (4, 1.25)]); mau = n('MixRGB', [(0, 1.0), (1, mau), (2, r.outputs[0])], blend_type='MULTIPLY').outputs[0]
+    for sc, ng in ((26, .30), (62, .27)):
+        v = n('TexVoronoi', [('Vector', uv.outputs[0]), ('Scale', sc)]); da = n('MapRange', [(0, v.outputs['Distance']), (1, ng), (2, ng * .8), (3, 0), (4, 1)]); c = n('ValToRGB', [(0, n('SeparateColor', [(0, v.outputs['Color'])]).outputs[0])]); e = c.color_ramp.elements; e[0].color = (.085, .080, .078, 1); e[1].color = (.40, .37, .33, 1); q = e.new(.5); q.color = (.23, .19, .15, 1); mau = n('MixRGB', [(0, da.outputs[0]), (1, mau), (2, c.outputs[0])]).outputs[0]; cao = da.outputs[0] if cao is None else n('Math', [(0, cao), (1, da.outputs[0])], operation='MAXIMUM').outputs[0]
+    K.new(mau, b.inputs['Base Color']); h = n('Math', [(0, no.outputs[0]), (1, 2.2), (2, cao)], operation='MULTIPLY_ADD'); bp = n('Bump', [('Height', h.outputs[0]), ('Strength', 1.0), ('Distance', .016)]); K.new(bp.outputs[0], b.inputs['Normal']); m.diffuse_color = (.2, .19, .17, 1); return m
+
+def k012(D):  # bê tông sập nhiều lớp: góc nhà ba sàn, sàn trên rơi đè sàn dưới; khối lớn, vụn, cốt thép và bụi là các lớp riêng
+    ngoai(D, '026', 60, .5, .4, ((.34, .36, .40), (.12, .145, .19)), (3.2, (1, .84, .62), (-6, -5, 5)), 11, 0, pho=True, suong=((.30, .315, .34), .80)); D.khoi_xa_nen = True; D.den('phu', 'AREA', (15, -24, 12), 2600, (.58, .74, 1), 12, (0, 2, 3)); be = D.vl('029', .6, .5, .4); gay = vl_mat_gay(D); thep = D.vl('003', .5, .5, .9); X0, X1, Y0, Y1 = -3.6, 3.6, 0, 5.2; L = Luoi()
     [L.box((x, 5.35, 4.6), (.42, .42, 9.2), .02, 2) for x in (-3.4, 0, 3.4)]; [L.box((0, 6.1, z), (7.6, 1.6, .26), .02, 2) for z in (3.0, 6.0, 9.0)]; [L.box((x, 6.75, 1.5 + 3 * i), (2.9, .16, 2.7), 0, 1) for i in range(3) for x in (-1.75, 1.75)]; D.them('phan_con_lai', L, be); L = Luoi(); g = random.Random(5)
     for z in (3.0, 6.0, 9.0):  # cốt thép lòi ra ở mép gãy
         for i in range(17): x = -3.5 + i * .44 + g.uniform(-.05, .05); L.tube([Vector((x, 5.32, z)), Vector((x + g.uniform(-.05, .05), 4.9, z - .05)), Vector((x + g.uniform(-.2, .2), 4.9 - g.uniform(.25, .75), z - g.uniform(.15, .65)))], .009, 6)
-    D.them('cot_thep', L, D.vl('003', .5, .5, .9))
+    D.them('cot_thep', L, thep); XE = ((-5.6, -3.0, 0), 25); RAO = ((4.9, -3.6, 0), 95)
+    def hop_can(goc, rz, tam, k): c, s_ = math.cos(R(rz)), math.sin(R(rz)); return ((goc[0] + tam[0] * c - tam[1] * s_, goc[1] + tam[0] * s_ + tam[1] * c, tam[2]), k, (0, 0, R(rz)))
+    def tach(q, lo, hi):   # chia mặt: mặt ngoài của tấm và mặt gãy
+        W = q['V'] + np.asarray(q['c']); n = [any(all(abs(W[i][k] - b[k]) < 1e-4 for i in f) for k in range(3) for b in (lo, hi)) for f in q['F']]; q['ngoai'] = [f for f, a in zip(q['F'], n) if a]; q['gay'] = [f for f, a in zip(q['F'], n) if not a]; return q
     for k, sd, tt in (('a', 12, (12, 24, 38)), ('b', 13, (12, 70, 999))):
-        G = random.Random(sd); A = []
+        G = random.Random(sd); A, C, S_ = [], [], []
         for i, z in enumerate((9.0, 6.0, 3.0)):
-            t0 = tt[i]
-            for q in vr.cat_khoi((X0, Y0, z - .13), (X1, Y1, z + .13), 46, sd * 10 + i): d = q['c'][1] / Y1; q['t'] = (t0 + int((1 - d) * 3 + abs(q['c'][0]) * .9 + G.uniform(0, 5))) if t0 < 900 else 400; q['v'] = (G.gauss(0, .12), -.25 - .5 * (1 - d), -.4 - (1.6 if i else 0)); q['w'] = (G.gauss(.25, .25), G.gauss(0, .25), 0); A.append(q)
+            t0 = tt[i]; lo, hi = (X0, Y0, z - .13), (X1, Y1, z + .13)
+            for q in vr.cat_khoi(lo, hi, 46, sd * 10 + i): tach(q, lo, hi); q['san'] = 1; d = q['c'][1] / Y1; q['t'] = (t0 + int((1 - d) * 3 + abs(q['c'][0]) * .9 + G.uniform(0, 5))) if t0 < 900 else 400; q['v'] = (G.gauss(0, .12), -.25 - .5 * (1 - d), -.4 - (1.6 if i else 0)); q['w'] = (G.gauss(.25, .25), G.gauss(0, .25), 0); A.append(q)
             for x in (-3.4, 0, 3.4):
-                for q in vr.cat_khoi((x - .2, .0, z - 2.87), (x + .2, .4, z - .13), 7, sd * 20 + i * 3 + int(x)): q['t'] = t0 + G.randint(0, 5) if t0 < 900 else 400; q['v'] = (G.gauss(0, .5), -G.uniform(.2, 1.4), -.2); q['w'] = (G.gauss(.5, .8), G.gauss(0, .6), G.gauss(0, .3)); A.append(q)
-        for i in range(210): z = G.choice([w for w, t in zip((9, 6, 3), tt) if t < 900]); s = G.uniform(.05, .17); V = np.array([(x * s * G.uniform(.5, 1), y * s * G.uniform(.5, 1), w * s * G.uniform(.4, 1)) for x in (-.5, .5) for y in (-.5, .5) for w in (-.5, .5)]); A.append(dict(V=V, F=[(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], c=np.array((G.uniform(-3.5, 3.5), G.uniform(-.25, 4.8), z - .28)), m=s ** 3 * 1200, t=tt[(9, 6, 3).index(z)] + G.randint(0, 16), v=(G.gauss(0, .9), -G.uniform(0, 2.2), G.gauss(-.3, .7)), w=tuple(G.gauss(0, 4) for _ in range(3))))
-        P, Q = vr.chay(A, [((0, 0, -.5), (40, 40, 1), (0, 0, 0)), ((0, 6.2, 4.5), (8, 1.5, 9), (0, 0, 0))], buoc=8); vr.dat(D, k, 'manh_be_tong', A, P, Q, be2); print('V2_KX012', k, len(A), 'mảnh; cao nhất cuối', round(float(P[-1, :, 2].max()), 2), 'thấp nhất', round(float(P[-1, :, 2].min()), 2))
-    vl = D.vl_khoi('bui_be_tong', (.62, .60, .57), 3.4, hap=(.5, .48, .45), di=.3, hat=1.4, mon=.40, troi=(.2, -.6, .5), tro=.55); [D.khoi(k, vl, nang=((-6, -5, 5), 2.0)) for k in 'ab']; D.dat('DAOCU-093', (-5.6, -3.0, 0), 25); D.dat('DAOCU-080', (4.9, -3.6, 0), 95); D.dat('NGUOI-000', (0, 0, 0)) if False else None
-    return dict(goc=((-7.4, -13.2, 1.8), (.1, 1.6, 4.1), 26), phoi=.05, anh=(44, 40), spp=9, buoc_tich=2, note='a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Khối lớn, vụn, bụi, cốt thép là lớp riêng')
+                lo, hi = (x - .2, .0, z - 2.87), (x + .2, .4, z - .13)
+                for q in vr.cat_khoi(lo, hi, 7, sd * 20 + i * 3 + int(x)): tach(q, lo, hi); q['t'] = t0 + G.randint(0, 5) if t0 < 900 else 400; q['v'] = (G.gauss(0, .5), -G.uniform(.2, 1.4), -.2); q['w'] = (G.gauss(.5, .8), G.gauss(0, .6), G.gauss(0, .3)); A.append(q)
+        nl = len(A); FB = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+        for i in range(300):
+            z = G.choice([w for w, t in zip((9, 6, 3), tt) if t < 900]); s = G.uniform(.04, .17) * (1.35 if i % 9 == 0 else 1); V = np.array([(x * s * G.uniform(.35, 1), y * s * G.uniform(.35, 1), w * s * G.uniform(.3, 1)) for x in (-.5, .5) for y in (-.5, .5) for w in (-.5, .5)]); A.append(dict(V=V, F=FB, c=np.array((G.uniform(-3.5, 3.5), G.uniform(-.25, 4.8), z - .28)), m=s ** 3 * 1200, t=tt[(9, 6, 3).index(z)] + G.randint(2, 18), v=(G.gauss(0, .9), -G.uniform(0, 2.2), G.gauss(-.5, .5)), w=tuple(G.gauss(0, 4) for _ in range(3))))
+        CAN = [((0, 0, -.5), (40, 40, 1), (0, 0, 0)), ((0, 6.2, 4.5), (8, 1.5, 9), (0, 0, 0)), hop_can(*XE, (0, 0, .48), (1.95, 4.5, .82)), hop_can(*XE, (0, .25, 1.10), (1.55, 2.2, .58)), hop_can(*RAO, (0, 0, .35), (1.9, .56, .70))]
+        P, Q = vr.chay(A, CAN, buoc=8); P, Q, so = vr.giu_xuong(A, P, Q)
+        T1 = [min(q['t'] + 1, 121) for q in A]; dat_ = lambda ten, B, i0, vl, **kw: vr.dat(D, k, ten, B, P[:, i0], Q[:, i0], vl, **kw); idx = np.arange(nl)
+        dat_('khoi_lon', [dict(V=q['V'], F=q['ngoai']) for q in A[:nl]], idx, be); dat_('mat_gay', [dict(V=q['V'], F=q['gay']) for q in A[:nl]], idx, gay)
+        W = []; IT = []   # cốt thép mắc trong tấm sàn vỡ, thò ra hai đầu, hơi oằn
+        for i, q in enumerate(A[:nl]):
+            if not q.get('san'): continue
+            lo, hi = q['V'].min(0), q['V'].max(0)
+            for ax in (0, 1):
+                if hi[ax] - lo[ax] < .5 or G.random() < .25: continue
+                for n_ in range(G.choice((1, 2, 2, 3))):
+                    o = 1 - ax; h = G.uniform(lo[o] * .6, hi[o] * .6); a, b = lo[ax] * .75 - G.uniform(.05, .28), hi[ax] * .75 + G.uniform(.05, .28); e1, e2 = G.uniform(-.10, .04), G.uniform(-.10, .04); D_ = Luoi(); pt = lambda u, z: Vector((u, h, z)) if ax == 0 else Vector((h, u, z)); D_.tube([pt(a, e1), pt(a * .72, e1 * .25), pt(b * .72, e2 * .25), pt(b, e2)], .0085, 6); W.append(dict(V=np.array([tuple(v) for v in D_.v]), F=[tuple(f) for f in D_.f])); IT.append(i)
+        dat_('cot_thep_gay', W, np.array(IT), thep); dat_('manh_vun', A[nl:], np.arange(nl, len(A)), gay, hien=T1[nl:])
+        E = vr.va_cham(A[:nl], P[:, :nl]); r_ = random.Random(sd)   # chỗ chạm → bụi; thêm bụi rơi từ mép gãy khi sàn vừa đứt
+        for z, t0 in zip((9.0, 6.0, 3.0), tt):
+            if t0 < 900: E += [[t0 + r_.randint(0, 16), r_.uniform(-3.5, 3.5), r_.uniform(4.7, 5.1), z - .1, 0, 1] for _ in range(16)] + [[t0 + r_.randint(0, 9), r_.uniform(-3.4, 3.4), r_.uniform(.2, 4.6), z - .15, 0, 1] for _ in range(12)]
+        D.ck.mkdir(parents=True, exist_ok=True); (D.ck / f'va-cham-{k}.json').write_text(json.dumps(E)); print('V2_KX012', k, len(A), 'mảnh; kéo lại', so, 'mảnh bật ngược; chỗ chạm', len(E), 'cao nhất mọi khung', round(float(P[:, :, 2].max()), 2), 'cao nhất cuối', round(float(P[-1, :, 2].max()), 2))
+    vl = D.vl_khoi('bui_be_tong', (.43, .40, .355), 1.05, hap=(.32, .295, .26), di=.35, hat=1.5, mon=.42, troi=(.2, -.6, .5), tro=.42); [D.khoi(k, vl, nang=((-6, -5, 5), 1.5)) for k in 'ab']; D.dat('DAOCU-093', *XE); D.dat('DAOCU-080', *RAO)
+    return dict(goc=((-7.4, -13.2, 1.8), (.1, 1.6, 4.1), 26), phoi=.05, anh=(38, 44), spp=9, buoc_tich=2, note='a sập cả ba sàn chồng lên nhau, b sập hai đợt và sàn dưới còn trụ. Các lớp riêng, bật tắt được: khoi_lon + mat_gay, manh_vun, cot_thep_gay, bụi (khoi). Bụi sinh theo lúc và chỗ mảnh chạm đất')
 
 def k013(D):  # thép bị bẻ cong rồi rách: tấm thép tường tàu bị đẩy phồng, rách theo mép răng cưa rồi bung hai cánh
     san(D, '031', 12, .6, .5, y0=-6, y1=6); D.phong((.050, .060, .075), (.010, .013, .019), y=5.6, cao=7); thep = D.vl('002', .6, .6, .5, 1.0, 2); son = D.vl('004', .6, .6, .45, 1.0, 4); trong = D.vl('014', .5, .5, .4); W, H, z0 = 2.2, 1.7, .35; L = Luoi(); [L.box((e * (W / 2 + .09), .02, z0 + H / 2), (.20, .20, H + .5), .012, 2) for e in (-1, 1)]; [L.box((0, .02, z0 + H / 2 + e * (H / 2 + .09)), (W + .12, .185, .20), .012, 2) for e in (-1, 1)]
