@@ -60,5 +60,8 @@
   "ram_dinh_mib": 1592.0,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-043",
-  "ghi_chu": "104 khoang V1 nằm giữa lối đi hoặc chồng lên tám khoang gần được ẩn, giữ nguyên trong file. Năm kiểu sinh vật và khoang tắt là collection riêng, đổi bằng instance_collection"
+  "ghi_chu": "104 khoang V1 nằm giữa lối đi hoặc chồng lên tám khoang gần được ẩn, giữ nguyên trong file. Năm kiểu sinh vật và khoang tắt là collection riêng, đổi bằng instance_collection",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

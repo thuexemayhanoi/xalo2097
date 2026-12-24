@@ -145,7 +145,7 @@ def c030(D):  # nội thất tàu Bắc Đẩu (phim 39): hai toa khách, phòng
     D.them('day_leo', TL, than_, goc=70); D.them('la_day_leo', LA, *la_, goc=180)
     # ---- đồ khách bỏ lại
     for ma, p, g in (('DAOCU-075', (-1.93, -9.53, 1.245), 185), ('DAOCU-131', (-.99, -9.62, 1.247), 24), ('DAOCU-134', (.99, -7.40, 1.245), 10), ('DAOCU-124', (-1.93, 4.68, 1.245), 200), ('DAOCU-121', (-.99, 4.62, 1.245), 30), ('DAOCU-131', (.99, 2.52, 1.247), -160), ('DAOCU-122', (1.93, 6.80, 1.245), 0), ('DAOCU-132', (.99, 8.92, 1.245), 170), ('DAOCU-060', (-.99, -5.28, 1.245), 0), ('DAOCU-123', (1.93, -5.30, 1.245), 0), ('DAOCU-053', (-2.55, -12.75, F0 + .005), 20), ('DAOCU-121', (1.56, 12.42, 1.405), 40), ('DAOCU-049', (-1.75, 12.46, 1.42), 12)): D.dat(ma, p, g)
-    for ma, p, g in (('DAOCU-075', (-2.56, -3.6, 2.85), 90), ('DAOCU-065', (-2.56, 3.4, 2.85), 90), ('DAOCU-124', (-2.56, 6.1, 2.85), 80), ('DAOCU-062', (2.56, 5.2, 2.85), 90), ('DAOCU-075', (2.56, 9.0, 2.85), -90), ('DAOCU-132', (-2.56, -7.2, 2.85), 88)): D.dat(ma, p, g)
+    for ma, p, g in (('DAOCU-065', (-2.56, 3.4, 2.85), 90), ('DAOCU-124', (-2.56, 6.1, 2.85), 80), ('DAOCU-062', (2.56, 5.2, 2.85), 90), ('DAOCU-132', (-2.56, -7.2, 2.85), 88)): D.dat(ma, p, g)
     # ---- ngoài kính: cầu cạn, ray, cột điện, đồng ngập và phế tích chạy lùi 400 m trong 120 khung; núi xa đứng yên
     chay = bpy.data.objects.new(f'{D.ma}_canh_chay', None); D.col.objects.link(chay); D.new.append(chay)
     for f, y in ((1, 0.), (121, -400.)): chay.location.y = y; chay.keyframe_insert('location', index=1, frame=f)

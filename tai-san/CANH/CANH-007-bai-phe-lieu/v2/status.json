@@ -70,5 +70,8 @@
   "ram_dinh_mib": 1819.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-007",
-  "ghi_chu": "Nền V1 dựng bù theo Excel: núi xe ép, lò nung, đường ray cẩu. Mảnh tàu lạ và vòng sắt bò thuộc phim 7; muốn bãi trước khi tàu rơi (phim 26) thì ẩn các object manh_tau_roi, khe_sang_tau_la, sat_vun và khoi_ho"
+  "ghi_chu": "Nền V1 dựng bù theo Excel: núi xe ép, lò nung, đường ray cẩu. Mảnh tàu lạ và vòng sắt bò thuộc phim 7; muốn bãi trước khi tàu rơi (phim 26) thì ẩn các object manh_tau_roi, khe_sang_tau_la, sat_vun và khoi_ho",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

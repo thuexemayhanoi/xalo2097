@@ -58,5 +58,8 @@
   "ram_dinh_mib": 1525.4,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-039",
-  "ghi_chu": "Hướng nắng cố định cho cả ba mức; mức đêm là lúc Mặt Trời bị che. V1 đặt địa cầu mô hình bán kính 24 m, V2 giữ tên và gốc object nhưng dựng chỏm cầu lớn để thấy đường chân trời cong như từ quỹ đạo thấp. Trái Đất và Mặt Trời chỉ hiện với máy quay"
+  "ghi_chu": "Hướng nắng cố định cho cả ba mức; mức đêm là lúc Mặt Trời bị che. V1 đặt địa cầu mô hình bán kính 24 m, V2 giữ tên và gốc object nhưng dựng chỏm cầu lớn để thấy đường chân trời cong như từ quỹ đạo thấp. Trái Đất và Mặt Trời chỉ hiện với máy quay",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

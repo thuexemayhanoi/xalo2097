@@ -191,7 +191,7 @@ def c031(D):  # làng lều trên lưng Robot Núi đang ngủ (phim 40): sàn l
     D.nhan('thong_dau', TM[0], [TH, TL], [((h.x, h.y, h.z - .15), rnd.uniform(0, 6), rnd.uniform(.30, .72)) for h in dau], goc=66)
     # ===== rừng, đồi, biển, núi
     n = Nut(D, 'dat_rung'); vua, mn, lon = n.nhieu(None, .22, 6, .66), n.nhieu(None, 2.6, 5, .72), n.nhieu(None, .02, 4, .6); c = n.tron(vua, (.030, .044, .014), (.092, .098, .034)); c = n.tron(n.mul(n.buoc(lon, .5, .64), .6), c, (.13, .11, .050)); c = n.tron(n.mul(n.buoc(mn, .56, .70), .6), c, (.052, .036, .022)); lv = n.buoc(n.m_('MULTIPLY', n.ab(n.add(n.x, n.add(39.8, n.mul(n.sub(vua, .5), 5.)))), 1.), 1.4, 3.2, 1, 0); lv = n.mul(lv, n.buoc(n.y, -9., -13., 0, 1)); c = n.tron(lv, c, n.tron(mn, (.075, .052, .034), (.17, .125, .082))); bai = n.buoc(n.x, 125., 150.); c = n.tron(bai, c, (.24, .20, .14)); DR = n.xong(D, c, .95, noi=n.add(n.mul(mn, .4), n.mul(vua, .4)), cao=.16)
-    an_(D, 'nen'); dia_hinh(D, 'dat_rung', cao_dat, 620, 230, [DR], mu=2.3); mat_bien(D, (150, 620, -420, 420), 7, .5, -1.6, vl_bien(D, z0=-1.6, cao=.5, bui_=.25), gio=200)
+    an_(D, 'nen'); an_(D, 'san_xam_trung_bay'); dia_hinh(D, 'dat_rung', cao_dat, 620, 230, [DR], mu=2.3); mat_bien(D, (150, 620, -420, 420), 7, .5, -1.6, vl_bien(D, z0=-1.6, cao=.5, bui_=.25), gio=200)
     R0 = [];
     while len(R0) < 1900:
         a, r = rnd.uniform(0, math.tau), 40 + 270 * rnd.random() ** .72; x, y = r * math.cos(a), r * math.sin(a)

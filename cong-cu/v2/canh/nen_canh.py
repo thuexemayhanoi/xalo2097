@@ -12,6 +12,12 @@ import nen, bang_mau
 from nen import Luoi, DaoCu, R, ROOT
 from nen_may import May, MX
 
+def dung_yen(O):
+    """Xe trong kho đứng yên ở dạng gốc: gỡ hoạt cảnh khoe (bánh quay, tầng tách) để xe đỗ không tự chạy."""
+    for o in O:
+        for d in (o, getattr(o.data, 'shape_keys', None)):
+            if d is not None and d.animation_data and d.animation_data.action: d.animation_data.action = None
+
 class Canh(May):
     def __init__(s, ma):
         DaoCu.__init__(s, ma); s.tl = 1.0; s.khop = []; s.kho = {}; s.dat_ = []; s.den_ = []; s.sc['muc_sang'] = 1; s.sc.id_properties_ui('muc_sang').update(min=1, max=3, description='1 ngày, 2 hoàng hôn, 3 đêm')
@@ -26,7 +32,7 @@ class Canh(May):
         d = next((ROOT / 'tai-san' / ma.split('-')[0]).glob(ma + '-*')); f = d / 'v2' / f'{ma}.blend'; v2 = f.exists()
         if not v2: f = d / f'{ma}.blend'; s.thieu.append(ma)
         with bpy.data.libraries.load(str(f)) as (a, b): b.objects = [n for n in a.objects if n.startswith(ma)]
-        c = bpy.data.collections.new(f'kho_{ma}'); O = [o for o in b.objects if o]; bo = [o for o in O if o.type in ('LIGHT', 'CAMERA') or o.hide_render or any(k in o.name for k in ('phong_nen', 'san_xoay', 'san_thu', 'san_preview', '_stage', 'box_nen', '_xemthu_')) or o.name.endswith('_nen') or (o.type == 'MESH' and max(o.dimensions) > 60)]
+        c = bpy.data.collections.new(f'kho_{ma}'); O = [o for o in b.objects if o]; ma.startswith('MAY') and dung_yen(O); bo = [o for o in O if o.type in ('LIGHT', 'CAMERA') or o.hide_render or any(k in o.name for k in ('phong_nen', 'san_xoay', 'san_thu', 'san_preview', '_stage', 'box_nen', '_xemthu_')) or o.name.endswith('_nen') or (o.type == 'MESH' and max(o.dimensions) > 60)]
         for o in O:
             if o not in bo: c.objects.link(o)
         for o in bo:
