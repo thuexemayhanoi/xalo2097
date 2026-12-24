@@ -121,7 +121,7 @@ class Luoi:
             if kieu == 1: y = goc + H * .52; D = [(x0 - .085, y - .040), (x0 + w * .50, y - .040), (x0 + w * .50, y + .040), (x0 - .085, y + .040)]
             elif kieu == 2: y = y1 - .125; D = [(x1 - w * .52, y - .034), (x1 + .065, y - .034), (x1 + .065, y + .034), (x1 - w * .52, y + .034)]
             else: y = goc + H; r = .5 * (.60 if kieu == 4 else 1); D = [(x1 - .115 * r * 2, y - .13 * r * 2 - .02), (x1 - .005, y - .10 * r * 2), (x1 + .075, y - .045), (x1 + .110, y + .035), (x1 + .110, y + .100), (x1 + .030, y + .100), (x1 + .030, y + .045), (x1 + .005, y + .005), (x1 - .055, y - .035)]
-            b = len(vs); m = len(D); z = (-e, e) if e else (0,); vs += [Vector((x, yy, q)) for q in z for x, yy in D]; fs += [tuple(range(b, b + m))] + ([tuple(range(b + m, b + 2 * m))] + [(b + q, b + (q + 1) % m, b + m + (q + 1) % m, b + m + q) for q in range(m)] if e else [])
+            b = len(vs); m = len(D); nh = .0003 / size; z = (-e, e + nh) if e else (nh,); vs += [Vector((x, yy, q)) for q in z for x, yy in D]; fs += [tuple(range(b, b + m))] + ([tuple(range(b + m, b + 2 * m))] + [(b + q, b + (q + 1) % m, b + m + (q + 1) % m, b + m + q) for q in range(m)] if e else [])
         return s.raw([v * size for v in vs], fs, k, s.rot(rot), loc)
     def thit(s, voxel=.003, tron=6, ti_le=1.0, day=None, k=0):
         """Hòa các khối thành một da liền (remesh thể tích + làm mượt), dùng cho da, vải, đệm, tay cầm."""

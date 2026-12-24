@@ -3,7 +3,7 @@ import math
 import numpy as np
 from scipy import ndimage as nd
 from mo_phong import Khi, F
-def nhieu_lap(seed, *co): g = np.random.default_rng(seed); T = [g.random(c).astype(F) for c in co]; return lambda i, *q: nd.map_coordinates(T[i], [w % (m - 1) for w, m in zip(np.broadcast_arrays(*q), T[i].shape)], order=1, mode='wrap', output=F)
+def nhieu_lap(seed, *co): g = np.random.default_rng(seed); T = [g.random(c).astype(F) for c in co]; return lambda i, *q: nd.map_coordinates(T[i], [w % m for w, m in zip(np.broadcast_arrays(*q), T[i].shape)], order=1, mode='grid-wrap', output=F)
 def cuon(lay, p, t, tl):
     """Bề mặt cuộn như bông cải: nhiễu gập nhiều tầng, 0…1, cao ở búi tròn, thấp ở khe."""
     x, y, z = p; r = 0
