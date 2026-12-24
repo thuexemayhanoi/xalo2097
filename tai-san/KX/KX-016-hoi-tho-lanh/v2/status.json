@@ -1,8 +1,8 @@
 {
   "ma": "KX-016",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 74,
   "tam_giac_boi_canh": 18088,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -37,8 +37,40 @@
   "giay_moi_khung": 3.88,
   "tong_giay_render": 474,
   "ram_dinh_mib": 939.6,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH 1: hơi thở đặc và có mép cứng như cục bông hoặc khói ống xả, không giống hơi nước. preview.png (485-628, 238-306), bien-the-b.png (578-712, 232-330), clip-b khung 7-10, 17-22, 29-31, 39-42. Sửa: giảm độ đặc 46 của vật liệu hoi_tho trong k016 (cong-cu/v2/kx/kx_004.py), để giữa cụm vẫn nhìn xuyên được và mép tan dần.",
+    "LỖI CHÍNH 2: hơi không loãng mà vỡ thành mảnh vụn sắc rồi bay ngang ra khỏi khung. clip-a khung 13-15, 21-25, 41-45; clip-b khung 13-17, 25-27, 33-37, 45-47, vùng x 340-479, y 110-160; preview.png (638-740, 240-312). Hơi thật phải nở rộng, bốc nhẹ lên và mất trong khoảng 30-40 cm. Nghi do mức gặm mép mon=.40 (nhiễu hat=26) khoét nát phần hơi đã loãng, chưa thử để xác minh. Sửa: hạ mon gần 0, cho hơi nở rộng dần và bốc nhẹ lên trong kx016 (mp_004.py).",
+    "Vừa: hơi hiện ra như quả cầu tròn ngay trước viền lông, không từ trong mũ ra: clip-a khung 5, 13, 23 và clip-b khung 5, 15 tại (245-262, 112-135). Sửa: đặt nguồn lùi vào miệng, phun thành chùm hẹp rồi mở ra.",
+    "Vừa: lop-alpha.webm nhạt hơn clip khoảng một nửa, phần đuôi gần như mất; trên nền sáng khung 19 không còn thấy. Sửa: xuất alpha theo độ sáng mắt thấy như đã làm với tia lửa của KX-013.",
+    "Vừa: KX-016_goc nằm ở (0, 0, 0), còn miệng thở ở (0,15, 0, 1,52). Đặt gốc này trùng xương hàm như ghi_chu dặn thì hơi phun cao hơn miệng khoảng 1,5 m. Sửa: dời gốc về đúng miệng.",
+    "Vừa: yêu cầu là gắn theo thoại, nhưng nhịp nằm cứng trong danh sách NH của mp_004.py, muốn khớp câu thoại phải mô phỏng lại. Nên cho đọc mốc giờ từ file thoại, hoặc giao từng hơi lẻ ngắn, vừa, dài để xếp theo lời.",
+    "Nhẹ: người mẫu là mũ rỗng đen, khăn như ba vòng ống, không có mặt để xét vị trí miệng (preview.png 145-510, 65-485).",
+    "Hồ sơ chưa ghi các lỗi trên; KX-016.py mới có trên máy, chưa vào git; còn file thừa KX-016.blend1."
+  ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-016 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Object gốc KX-016_goc: gắn làm con của xương hàm là hơi thở đi theo miệng; nhịp a theo 8 tiếng nói, b thở dốc. Mũ trùm chỉ để đo cỡ, không phải nhân vật"
+  "ghi_chu": "Object gốc KX-016_goc: gắn làm con của xương hàm là hơi thở đi theo miệng; nhịp a theo 8 tiếng nói, b thở dốc. Mũ trùm chỉ để đo cỡ, không phải nhân vật",
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem cỡ gốc V1, preview, bien-the-b. Tách đủ 60 khung của clip-a, clip-b, lop-alpha.webm; xem cách 1 khung cả hai clip, đo từng khung 15-25 của b.",
+    "Clip 480x270, 12 khung/giây, 5 giây, không khung lỗi. Không nhảy, không đứng hình; 4 khung đầu chưa có hơi là hợp lý. Không có mảng lớn nào chớp quá 3 lần mỗi giây.",
+    "Nhịp: a có 8 hơi dài ngắn không đều theo tiếng nói, b có 6 hơi đều cách nhau 0,86 giây. Hai biến thể khác nhau về nhịp, hình cụm hơi thì gần giống nhau.",
+    "Độ đặc: cụm hơi trong preview sáng phẳng 173-182 ở giữa, mép trên từ nền 74 lên 173 chỉ trong khoảng 6 điểm ảnh. Alpha lớp ghép lên tới 0,98.",
+    "Hướng: tâm cụm ở b khung 15-25 giữ nguyên độ cao y 125-139, chỉ chạy ngang từ x 246 tới 383.",
+    "Lớp alpha: nền trong suốt sạch, góc bằng 0, không quầng. Ghép lại lên đúng nền cũ thì hơi chỉ còn 15% đến 69% độ sáng so với clip-a (khung 19: 35%, khung 43: 18%).",
+    "File mở được, hệ mét, 18.088 tam giác, 0,6 MB. Khối khói cần tệp VDB sinh lại từ npz, hồ sơ có ghi lệnh. Có nguồn, giấy phép.",
+    "Phiếu 5 câu: 160 px nhận ra nhờ cái mũ, riêng cụm hơi giống bông gòn; đen trắng tách nền tốt; màu lạnh đúng; chất hơi chưa đúng; hợp phim ở mức vừa.",
+    "Chưa kiểm: chạy lại script cùng seed, chạy lệnh sinh lại VDB trên máy sạch, gắn thử lên nhân vật thật, khớp với file thoại."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "78"
 }

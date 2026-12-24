@@ -1,0 +1,106 @@
+[
+ {
+  "ma": "KX-013",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc V1, preview, bien-the-b. Tách đủ 60 khung của clip-a, clip-b, lop-tia-cong.mp4, lop-alpha.webm; đo cả 60 khung, xem liền khung a 19-49 và b 40-60. Clip 480x270, 12 khung/giây, 5 giây.",
+   "LỖI CŨ 1 (lớp tia cộng sáng đen): ĐÃ HẾT. Tia có từ khung 22 đến 42, điểm sáng nhất 255, khớp thời điểm rách trong clip-a.",
+   "LỖI CŨ 2 (lớp alpha mất tia): ĐÃ HẾT. Alpha tại tia ngoài tấm thép 219 đến 250/255 (trước là 14). Ghép riêng lop-alpha.webm lên nền cũ: tia (179,150,131), trong clip là (180,151,134), gần như trùng.",
+   "LỖI CŨ 3 (tia phình thành giọt): ĐÃ HẾT. Tia nay mảnh, có hướng, đầu trắng đuôi cam.",
+   "Lớp alpha đặt lên nền sáng và nền tối ở khung 24, 29, 36, 41, 50: lỗ rách trong suốt, viền sạch, không quầng, bốn góc bằng 0.",
+   "Dựng thử 1 khung từ .blend (khung 57, 480x270, 8 mẫu): ra đủ tia, khớp khung clip 29. Kênh hat đã nối và có ở cả hai lớp render.",
+   "Uốn trước khi đứt: đúng. Bản a phồng khung 5-21, tóe tia khung 22, rách hết chiều cao khoảng khung 40, lắng từ khung 43. Bản b phồng chậm tới khung 41, tóe tia khung 42, chỉ rách một phần. Hai biến thể khác nhau rõ.",
+   "Không nhảy khung: chênh giữa hai khung liền tăng giảm đều, lớn nhất 6,0 ở a và 2,9 ở b. Chỉ 4 khung đầu gần như đứng yên (0,3 giây), hợp lý. Không có vùng nào chớp quá 3 lần mỗi giây.",
+   "Phiếu 5 câu: 160 px nhận ra vết rách và tia; đen trắng tách nền tốt; cặp cam và xanh xám rõ; ra chất thép sơn; hợp với Trâu Sắt.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt vào cảnh phim có Trâu Sắt, xem ở 24 khung/giây."
+  ],
+  "loi_con_lai": [
+   "Vừa: ghi_chu trong status.json không còn đúng. Nó dặn dùng lop-tia-cong.mp4 và bỏ tia trong lop-alpha.webm, nhưng tia đã nằm sẵn trong lớp alpha. Ghép cả hai thì tia bị nhân đôi, cháy trắng: khung clip 36, vùng x 345-480, tia thành (251,244,239), trong clip là (194,161,139). Sửa: ghi rõ chỉ cần lop-alpha.webm.",
+   "Nhẹ: lop-tia-cong.mp4 quá sáng, tia gần trắng (242,232,227), mất màu cam. Hạ độ sáng hoặc chuyển qua cùng bảng màu với clip.",
+   "Nhẹ: tia trong clip 480x270 bị bậc thang và đứt điểm khi phóng to (clip-a khung 29-37, vùng 330-460 x 150-260). Bản 960x540 không bị. Dựng clip lớn hơn hoặc tăng mẫu.",
+   "Nhẹ: cuối clip-a cánh trái (KX-013_tam_t_a) gần như phẳng, răng cưa đều nhau, hơi giống bìa cứng: khung 43-60, mép ở x 235-250, y 10-240. Nên cho mép cong và răng to nhỏ khác nhau.",
+   "Nhẹ: clip-b hết ở khung 60 khi tia còn bắn, chưa có đoạn lắng để cắt cảnh.",
+   "Nhẹ: lớp alpha và lớp tia chỉ có biến thể a, hồ sơ chưa ghi. Thư mục cache rỗng, còn file thừa KX-013.blend1."
+  ],
+  "nhan_xet": "Hai lỗi nặng của lô 73 đã hết, lớp alpha ghép được ngay lên nền sáng và nền tối. Dùng được ở trung cảnh; cần sửa lại câu hướng dẫn ghép tia.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-015",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 13,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc V1, preview, bien-the-b, fx-alpha. Tách đủ 60 khung của clip-a, clip-b, lop-alpha.webm; xem 8 khung liền đầu, khung 20-27 và cách 4 khung tới hết.",
+   "Clip 480x270, 12 khung/giây, 5 giây, không khung lỗi. Chênh giữa hai khung liền 3,0 đến 4,8 ở a và 3,6 đến 5,8 ở b, không nhảy, không đứng hình. Không chớp.",
+   "Tuyết bay ngang đúng yêu cầu, có đợt mù đậm nhạt theo gió: bảng chỉ đường lúc rõ lúc mờ, tự nhiên. Đèn xe vàng ấm xuyên màn tuyết tạo cặp nóng lạnh tốt.",
+   "Tầm nhìn đo bằng tương phản trung vị. Bản a: bảng cách 5,5 m là 16%, xe cách 10,4 m còn 3,9%, cột đèn 9,9 m còn 3,4%. Bản b: 9,5%, 2,2%, 0,8%. Lấy ngưỡng 5% thì a nhìn xa khoảng 9-10 m, b khoảng 7-8 m, xa hơn mức 5 m yêu cầu.",
+   "Hai biến thể khác nhau: b dày hạt và mù hơn, đọc được khi đặt cạnh nhau.",
+   "File mở được, hệ mét, 300.530 tam giác, 4 MB, không ảnh thiếu, không nút lỗi. Có nguồn, giấy phép. Chữ trên biển là hư cấu.",
+   "Phiếu 5 câu: 160 px nhận ra bão tuyết; đen trắng thì bản b nhạt, vật gần như chìm; màu đúng; chất tuyết chưa đúng; hợp với Trâu Sắt nhưng vật không bám tuyết.",
+   "Chưa kiểm: chạy lại script cùng seed, đặt hiệu ứng vào cảnh phim khác trong .blend, lớp alpha của b (không có file)."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH 1: lop-alpha.webm và fx-alpha.png in sẵn hình đạo cụ cảnh mẫu. Ghép lên nền khác thì hiện bóng ma của rào chắn (40-172, 160-240), bảng chỉ đường (250-353, 75-220), xe tải (0-240, 60-165), cột đèn (345, 0-175). Alpha chỗ bảng 159, xung quanh 248; chỗ rào 145, xung quanh 225. Thấy rõ ở mọi khung, cả nền sáng lẫn nền tối. Sửa: bật D.lop_tron = True trong k015 (cong-cu/v2/kx/kx_014.py) để xuất lop-alpha-khong-khoet.webm, và làm cả bản fx-alpha không khoét.",
+   "LỖI CHÍNH 2: hạt tuyết là giọt có đầu tròn cứng và đuôi nhọn, giống nòng nọc hoặc phi tiêu, không giống tuyết. Thấy ở preview.png (500-522, 127-140), (605-630, 172-192), (640-668, 175-190), (880-900, 310-325), bien-the-b.png (300-345, 215-235). Lý do: hat_roi trong k015 còn dùng vệt mẫu của tia lửa. Sửa: dùng bong=True như KX-014, làm vệt nhòe hai đầu mềm, độ đục thấp hơn, trộn thêm hạt bụi nhỏ.",
+   "Vừa: bão lớn nhưng mặt trên rào chắn, bảng, cột sạch trơn. preview.png mép trên ván (80-345, 340-360) và (83-345, 398-430), nóc bảng (500-700, 150-156). Sửa: gọi tuyet_dong đã có trong kx_014.py cho DAOCU-077, 079, 082 và MAY-001.",
+   "Vừa: bản a nhìn xa gần gấp đôi yêu cầu 5 m, và ghi_chu nói xa hơn 5 m mất hẳn là chưa đúng (xe 10,4 m và cột đèn vẫn thấy, preview.png (290-480, 110-300), (690, 110-350)). Sửa: tăng độ đặc màn KX-015_man_a, hoặc sửa hồ sơ.",
+   "Nhẹ: vết bánh xe còn sắc nét giữa bão (preview.png 180-330, 440-540). Nên phủ mờ.",
+   "Hồ sơ chưa ghi các lỗi trên; KX-015.py mới có trên máy, chưa vào git; thư mục cache rỗng; còn file thừa KX-015.blend1."
+  ],
+  "nhan_xet": "Không khí bão và nhịp gió rất tốt, clip mẫu xem được. Chưa đạt vì lớp alpha để lộ bóng rào chắn, bảng và xe khi ghép, và hạt tuyết nhìn như giọt có đuôi.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "KX-016",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc V1, preview, bien-the-b. Tách đủ 60 khung của clip-a, clip-b, lop-alpha.webm; xem cách 1 khung cả hai clip, đo từng khung 15-25 của b.",
+   "Clip 480x270, 12 khung/giây, 5 giây, không khung lỗi. Không nhảy, không đứng hình; 4 khung đầu chưa có hơi là hợp lý. Không có mảng lớn nào chớp quá 3 lần mỗi giây.",
+   "Nhịp: a có 8 hơi dài ngắn không đều theo tiếng nói, b có 6 hơi đều cách nhau 0,86 giây. Hai biến thể khác nhau về nhịp, hình cụm hơi thì gần giống nhau.",
+   "Độ đặc: cụm hơi trong preview sáng phẳng 173-182 ở giữa, mép trên từ nền 74 lên 173 chỉ trong khoảng 6 điểm ảnh. Alpha lớp ghép lên tới 0,98.",
+   "Hướng: tâm cụm ở b khung 15-25 giữ nguyên độ cao y 125-139, chỉ chạy ngang từ x 246 tới 383.",
+   "Lớp alpha: nền trong suốt sạch, góc bằng 0, không quầng. Ghép lại lên đúng nền cũ thì hơi chỉ còn 15% đến 69% độ sáng so với clip-a (khung 19: 35%, khung 43: 18%).",
+   "File mở được, hệ mét, 18.088 tam giác, 0,6 MB. Khối khói cần tệp VDB sinh lại từ npz, hồ sơ có ghi lệnh. Có nguồn, giấy phép.",
+   "Phiếu 5 câu: 160 px nhận ra nhờ cái mũ, riêng cụm hơi giống bông gòn; đen trắng tách nền tốt; màu lạnh đúng; chất hơi chưa đúng; hợp phim ở mức vừa.",
+   "Chưa kiểm: chạy lại script cùng seed, chạy lệnh sinh lại VDB trên máy sạch, gắn thử lên nhân vật thật, khớp với file thoại."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH 1: hơi thở đặc và có mép cứng như cục bông hoặc khói ống xả, không giống hơi nước. preview.png (485-628, 238-306), bien-the-b.png (578-712, 232-330), clip-b khung 7-10, 17-22, 29-31, 39-42. Sửa: giảm độ đặc 46 của vật liệu hoi_tho trong k016 (cong-cu/v2/kx/kx_004.py), để giữa cụm vẫn nhìn xuyên được và mép tan dần.",
+   "LỖI CHÍNH 2: hơi không loãng mà vỡ thành mảnh vụn sắc rồi bay ngang ra khỏi khung. clip-a khung 13-15, 21-25, 41-45; clip-b khung 13-17, 25-27, 33-37, 45-47, vùng x 340-479, y 110-160; preview.png (638-740, 240-312). Hơi thật phải nở rộng, bốc nhẹ lên và mất trong khoảng 30-40 cm. Nghi do mức gặm mép mon=.40 (nhiễu hat=26) khoét nát phần hơi đã loãng, chưa thử để xác minh. Sửa: hạ mon gần 0, cho hơi nở rộng dần và bốc nhẹ lên trong kx016 (mp_004.py).",
+   "Vừa: hơi hiện ra như quả cầu tròn ngay trước viền lông, không từ trong mũ ra: clip-a khung 5, 13, 23 và clip-b khung 5, 15 tại (245-262, 112-135). Sửa: đặt nguồn lùi vào miệng, phun thành chùm hẹp rồi mở ra.",
+   "Vừa: lop-alpha.webm nhạt hơn clip khoảng một nửa, phần đuôi gần như mất; trên nền sáng khung 19 không còn thấy. Sửa: xuất alpha theo độ sáng mắt thấy như đã làm với tia lửa của KX-013.",
+   "Vừa: KX-016_goc nằm ở (0, 0, 0), còn miệng thở ở (0,15, 0, 1,52). Đặt gốc này trùng xương hàm như ghi_chu dặn thì hơi phun cao hơn miệng khoảng 1,5 m. Sửa: dời gốc về đúng miệng.",
+   "Vừa: yêu cầu là gắn theo thoại, nhưng nhịp nằm cứng trong danh sách NH của mp_004.py, muốn khớp câu thoại phải mô phỏng lại. Nên cho đọc mốc giờ từ file thoại, hoặc giao từng hơi lẻ ngắn, vừa, dài để xếp theo lời.",
+   "Nhẹ: người mẫu là mũ rỗng đen, khăn như ba vòng ống, không có mặt để xét vị trí miệng (preview.png 145-510, 65-485).",
+   "Hồ sơ chưa ghi các lỗi trên; KX-016.py mới có trên máy, chưa vào git; còn file thừa KX-016.blend1."
+  ],
+  "nhan_xet": "Nhịp nói và nhịp thở dốc hợp lý, đọc ra trời lạnh. Chưa đạt vì hơi đặc như bông, vỡ vụn thay vì tan, và điểm gắn không nằm ở miệng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

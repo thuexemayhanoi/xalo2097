@@ -1,8 +1,8 @@
 {
   "ma": "KX-015",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 77,
   "tam_giac_boi_canh": 300542,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -35,8 +35,37 @@
   "giay_moi_khung": 13.87,
   "tong_giay_render": 1693,
   "ram_dinh_mib": 1728.7,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "LỖI CHÍNH 1: lop-alpha.webm và fx-alpha.png in sẵn hình đạo cụ cảnh mẫu. Ghép lên nền khác thì hiện bóng ma của rào chắn (40-172, 160-240), bảng chỉ đường (250-353, 75-220), xe tải (0-240, 60-165), cột đèn (345, 0-175). Alpha chỗ bảng 159, xung quanh 248; chỗ rào 145, xung quanh 225. Thấy rõ ở mọi khung, cả nền sáng lẫn nền tối. Sửa: bật D.lop_tron = True trong k015 (cong-cu/v2/kx/kx_014.py) để xuất lop-alpha-khong-khoet.webm, và làm cả bản fx-alpha không khoét.",
+    "LỖI CHÍNH 2: hạt tuyết là giọt có đầu tròn cứng và đuôi nhọn, giống nòng nọc hoặc phi tiêu, không giống tuyết. Thấy ở preview.png (500-522, 127-140), (605-630, 172-192), (640-668, 175-190), (880-900, 310-325), bien-the-b.png (300-345, 215-235). Lý do: hat_roi trong k015 còn dùng vệt mẫu của tia lửa. Sửa: dùng bong=True như KX-014, làm vệt nhòe hai đầu mềm, độ đục thấp hơn, trộn thêm hạt bụi nhỏ.",
+    "Vừa: bão lớn nhưng mặt trên rào chắn, bảng, cột sạch trơn. preview.png mép trên ván (80-345, 340-360) và (83-345, 398-430), nóc bảng (500-700, 150-156). Sửa: gọi tuyet_dong đã có trong kx_014.py cho DAOCU-077, 079, 082 và MAY-001.",
+    "Vừa: bản a nhìn xa gần gấp đôi yêu cầu 5 m, và ghi_chu nói xa hơn 5 m mất hẳn là chưa đúng (xe 10,4 m và cột đèn vẫn thấy, preview.png (290-480, 110-300), (690, 110-350)). Sửa: tăng độ đặc màn KX-015_man_a, hoặc sửa hồ sơ.",
+    "Nhẹ: vết bánh xe còn sắc nét giữa bão (preview.png 180-330, 440-540). Nên phủ mờ.",
+    "Hồ sơ chưa ghi các lỗi trên; KX-015.py mới có trên máy, chưa vào git; thư mục cache rỗng; còn file thừa KX-015.blend1."
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Màn tuyết che dần: vật ở 5 m còn thấy bóng, xa hơn mất hẳn"
+  "ghi_chu": "Màn tuyết che dần: vật ở 5 m còn thấy bóng, xa hơn mất hẳn",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 13,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem cỡ gốc V1, preview, bien-the-b, fx-alpha. Tách đủ 60 khung của clip-a, clip-b, lop-alpha.webm; xem 8 khung liền đầu, khung 20-27 và cách 4 khung tới hết.",
+    "Clip 480x270, 12 khung/giây, 5 giây, không khung lỗi. Chênh giữa hai khung liền 3,0 đến 4,8 ở a và 3,6 đến 5,8 ở b, không nhảy, không đứng hình. Không chớp.",
+    "Tuyết bay ngang đúng yêu cầu, có đợt mù đậm nhạt theo gió: bảng chỉ đường lúc rõ lúc mờ, tự nhiên. Đèn xe vàng ấm xuyên màn tuyết tạo cặp nóng lạnh tốt.",
+    "Tầm nhìn đo bằng tương phản trung vị. Bản a: bảng cách 5,5 m là 16%, xe cách 10,4 m còn 3,9%, cột đèn 9,9 m còn 3,4%. Bản b: 9,5%, 2,2%, 0,8%. Lấy ngưỡng 5% thì a nhìn xa khoảng 9-10 m, b khoảng 7-8 m, xa hơn mức 5 m yêu cầu.",
+    "Hai biến thể khác nhau: b dày hạt và mù hơn, đọc được khi đặt cạnh nhau.",
+    "File mở được, hệ mét, 300.530 tam giác, 4 MB, không ảnh thiếu, không nút lỗi. Có nguồn, giấy phép. Chữ trên biển là hư cấu.",
+    "Phiếu 5 câu: 160 px nhận ra bão tuyết; đen trắng thì bản b nhạt, vật gần như chìm; màu đúng; chất tuyết chưa đúng; hợp với Trâu Sắt nhưng vật không bám tuyết.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt hiệu ứng vào cảnh phim khác trong .blend, lớp alpha của b (không có file)."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "78"
 }
