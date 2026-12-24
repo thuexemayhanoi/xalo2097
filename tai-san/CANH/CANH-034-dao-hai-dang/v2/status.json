@@ -1,0 +1,67 @@
+{
+  "ma": "CANH-034",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 721614,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 844150,
+  "kich_thuoc_v2_m": [
+    5200.0,
+    5200.0,
+    133.91
+  ],
+  "object_v1_giu_ten": 93,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 907,
+  "dao_cu_kho": {
+    "DAOCU-104": 1,
+    "DAOCU-107": 1,
+    "DAOCU-106": 1,
+    "DAOCU-099": 1,
+    "DAOCU-098": 1,
+    "DAOCU-102": 1,
+    "DAOCU-060": 1,
+    "DAOCU-053": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.35,
+    0.45,
+    1.15
+  ],
+  "duong_may": "CANH-034_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-034.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 34,
+  "giay_render": {
+    "preview.png": 21.9,
+    "goc-02.png": 78.3,
+    "goc-03.png": 15.9,
+    "goc-04.png": 25.2,
+    "goc-05.png": 21.0,
+    "sang-1-ngay.png": 7.5,
+    "sang-2-hoang-hon.png": 9.6,
+    "sang-3-dem.png": 11.3
+  },
+  "ram_dinh_mib": 1354.4,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-034",
+  "ghi_chu": "Đèn quay nửa vòng mỗi 120 khung quanh CANH-034_truc_quay_den (hai chùm nên lặp liền). Bàn cờ bu lông giữa hai chỗ ngồi đỏ, xanh dành cho hai cỗ máy MAY-069, MAY-070",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}

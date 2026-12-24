@@ -1,0 +1,68 @@
+{
+  "ma": "CANH-029",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_luoi_rieng": 4413438,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 4555989,
+  "kich_thuoc_v2_m": [
+    1240.92,
+    1231.07,
+    310.83
+  ],
+  "object_v1_giu_ten": 268,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 1460,
+  "dao_cu_kho": {
+    "MAY-001": 1,
+    "DAOCU-094": 1,
+    "DAOCU-093": 1,
+    "DAOCU-096": 1,
+    "DAOCU-091": 1,
+    "DAOCU-088": 2,
+    "DAOCU-077": 1,
+    "DAOCU-098": 1,
+    "DAOCU-099": 1
+  },
+  "dao_cu_con_o_v1": [],
+  "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
+  "bu_sang_theo_muc": [
+    -0.25,
+    0.75,
+    0.75
+  ],
+  "duong_may": "CANH-029_may_quay_chay, khung 1–120",
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "goc-05.png",
+    "sang-1-ngay.png",
+    "sang-2-hoang-hon.png",
+    "sang-3-dem.png",
+    "duong-may.jpg",
+    "CANH-029.blend"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 29,
+  "giay_render": {
+    "preview.png": 102.5,
+    "goc-02.png": 68.4,
+    "goc-03.png": 68.4,
+    "goc-04.png": 77.7,
+    "goc-05.png": 62.2,
+    "sang-1-ngay.png": 26.6,
+    "sang-2-hoang-hon.png": 32.8,
+    "sang-3-dem.png": 46.0
+  },
+  "ram_dinh_mib": 1840.9,
+  "gioi_han_ram_mib": 5120,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-029",
+  "ghi_chu": "Lối đi thay đổi: Scene[\"quan_1\"] = 1 thì lối đông mở, lối tây bị rễ chặn; = 0 thì ngược lại; đặt khóa chuyển động cho thuộc tính này để rễ trồi, lặn. Robot Kiểm Lâm (MAY-067) đặt thêm khi dựng phim",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
+}
