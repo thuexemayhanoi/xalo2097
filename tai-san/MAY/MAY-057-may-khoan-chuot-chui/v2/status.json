@@ -1,8 +1,8 @@
 {
   "ma": "MAY-057",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 144884,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -75,6 +75,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-057",
   "ghi_chu": "Máy khoan băng Chuột Chũi. Khớp: mũi khoan quay, ba khớp thân uốn, sáu má kẹp vách, hai bàn tay đào.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Hai tay đào quay cùng chiều nên luân phiên một tay cắm vào mũi khoan khoảng 0,37 m. Sửa: chỉ cho tay quay ra ngoài, hoặc đảo dấu góc của một tay và giới hạn góc vào trong bằng 0.",
+    "Chữ CHUỘT CHŨI màu cam mờ, gỉ ăn nét, khó đọc ở trung cảnh.",
+    "Tuyết trên lưng trắng phẳng, mép gọn như miếng dán; cục băng trên mũi khoan giống viên sỏi.",
+    "Kính buồng lái đục nâu, không đọc ra kính; mắt đèn trước bị mũi khoan che.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend không lỗi: hệ mét, đáy chạm z = 0, tên object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Đủ .blend, .py, preview, goc-02, goc-03, goc-04, can-canh, turn.mp4, status.json; có nguồn và giấy phép. Không thấy logo hay địa danh thật.",
+    "Đo: 144.884 tam giác (trần 150.000), 5,95×21,02×5,35 m. Mũi khoan đường kính 4,02 m, đúng yêu cầu 4 m; thân 4 đốt có ống xếp, có khớp gập.",
+    "Đo tay đào: khung 7 tay 2 lún vào mũi khoan khoảng 0,37 m, khung 19 tới lượt tay 1 cũng 0,37 m; khung 1 không chạm. Ảnh thử khung 7 thấy rõ bàn tay cắm vào mũi khoan.",
+    "Xem 5 ảnh giao và các khung của turn.mp4 (144 khung).",
+    "Thu còn 160 px và đổi đen trắng: nhận ra ngay máy khoan, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim. Va chạm chỉ lấy mẫu mỗi 6 khung."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "140",
+  "cap_nhat": "2026-12-24"
 }

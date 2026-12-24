@@ -1,14 +1,14 @@
 {
   "ma": "MAY-057",
   "cap": "V1",
-  "trang_thai": "Chờ QA",
-  "diem_qa": null,
-  "nguon": "Tự dựng bằng mã trong dự án: cong-cu/khuon/xe_bo_sung.py",
-  "giay_phep": "Tài sản thuộc dự án; không dùng nguồn ngoài.",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
   "loi_con_lai": [
-    "Bản thô V1: khối đơn giản, chi tiết để V2"
+    "Bản thô V1"
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "seed": 57,
   "tam_giac": 4956,
   "kich_thuoc_m": [
@@ -16,5 +16,6 @@
     20.8,
     4.43
   ],
-  "phien_ban_cong_cu": "Blender 4.3.2"
+  "phien_ban_cong_cu": "Blender 4.3.2",
+  "qa": "Mở .blend V1: nhận ra máy khoan 4 đốt; hệ mét, 5,12×20,8×4,43 m, xích chạm z = 0, mũi khoan từ z 0,15 đến 4,15 nên lỗi xuyên sàn 0,577 m đã hết, mũi hướng -Y; có preview và status.json; có nguồn, giấy phép, không logo, không địa danh thật. Đủ 4 điều kiện."
 }

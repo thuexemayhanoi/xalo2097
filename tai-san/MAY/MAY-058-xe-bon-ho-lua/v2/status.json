@@ -1,8 +1,8 @@
 {
   "ma": "MAY-058",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 83,
   "tam_giac": 129347,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -80,6 +80,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-058",
   "ghi_chu": "Xe bồn Hổ Lửa vằn đen cam, giáp thoi treo cách vỏ. Khớp: 6 bánh, lái, cửa trái, ba nắp nạp, hai van, thang gập.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Cửa trái mở ngược vào trong cabin, xuyên ghế và bảng điều khiển. Sửa: đảo dấu góc của khop_cua_T để cửa mở ra ngoài.",
+    "Hai đầu bồn trơn, không có vằn, nhìn từ sau mất chất hổ.",
+    "Nóc cabin và ca pô cháy sáng ở vài góc.",
+    "Lốp trước chạm nhẹ chắn bùn khi đánh lái; bánh quay tại chỗ trong clip.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend không lỗi: hệ mét, đáy chạm z = 0, tên object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Đủ .blend, .py, preview, goc-02, goc-03, goc-04, can-canh, turn.mp4, status.json; có nguồn và giấy phép. Không thấy logo hay địa danh thật.",
+    "Đo: 129.347 tam giác, 3,22×8,03×3,16 m. Bồn cam vằn đen, mỗi bên 5 tấm giáp thoi, thêm giáp sườn, lưới kính, chắn trước.",
+    "Đo cửa trái: tâm cửa dời từ x = -1,105 (khung 1) vào x = -0,651 (khung 10), tức mở vào trong cabin và giao nội thất. Ảnh thử khung 13 và clip đều thấy cửa nằm trong cabin.",
+    "Xem 5 ảnh giao và các khung của turn.mp4 (108 khung). Đọc được HỔ LỬA, CẤM LỬA.",
+    "Thu còn 160 px và đổi đen trắng: nhận ra ngay xe bồn vằn hổ, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim. Va chạm chỉ lấy mẫu mỗi 6 khung."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "140",
+  "cap_nhat": "2026-12-24"
 }

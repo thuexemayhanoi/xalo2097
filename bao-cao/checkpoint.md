@@ -543,3 +543,4 @@
 - Bản thu ghi CC0 trong FSD50K vẫn phải đối chiếu trang gốc và mô tả của tác giả. Không dùng các bản sau (nay cấm thương mại, đổi giấy phép, hoặc ghép từ nguồn không rõ quyền): 45659, 107640, 114049, 132929, 146205, 146206, 146209, 146234, 146249, 155790, 177556, 186925, 186945, 228610, 341264, 366086, 366090.
 - 12 món đã Đạt trước đó có dùng các bản trên và đã dựng lại, chờ chấm lần 2: SFX-034, 039, 044, 047, 055, 106, 107, 108, 132, 138, 202, 209. Tệp WAV trên GitHub của 12 món này còn là bản cũ, chưa dùng cho phim.
 - Công thức các món sửa: `cong-cu/v2/am/rieng.py`. Đo hàng loạt: `cong-cu/v2/do_am.py`.
+- V2 lô 140 (2026-12-24): Đạt MAY-054, MAY-057, MAY-058, MAY-062, MAY-065; Lỗi không; Chờ QA không. Đạt ≥70: 576 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 122 · Tổng: 698. Kế tiếp: ?.

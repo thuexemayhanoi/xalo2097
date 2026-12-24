@@ -1,8 +1,8 @@
 {
   "ma": "MAY-062",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "tam_giac": 82966,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -75,6 +75,33 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-062",
   "ghi_chu": "Bán tải chết máy: cửa phải rơi, lốp sau phải xẹp, két nước tháo rời; clip lắp két vào ổ rồi đóng ca pô. Nền V1 treo cao 25 cm nên đã hạ nút can_day xuống đất. Khớp: két nước, ca pô, cửa trái, thành sau, bánh lái.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Cửa rơi đứng nghiêng giữa không trung, cách xe 27 cm. Sửa: dời vào cho tựa sườn xe, hoặc đặt nằm trên đất.",
+    "Két nước xuyên lưới trước và nắp ca pô khi lắp vào. Sửa: nâng két cao hơn rồi hạ thẳng, sau khi ca pô mở hết.",
+    "Vết bong sơn là đốm rải đều khắp thân, ít lý do. Nên dồn về mép, gờ và chỗ nước đọng.",
+    "Khớp vô lăng và cửa trái có tạo nhưng không chuyển động trong clip.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ và bẩn (hồ sơ đã ghi)."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở .blend không lỗi: hệ mét, đáy chạm z = 0, tên object V1 còn đủ, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Đủ .blend, .py, preview, goc-02, goc-03, goc-04, can-canh, turn.mp4, status.json; có nguồn và giấy phép. Không thấy logo hay địa danh thật.",
+    "Đo: 82.966 tam giác, 3,26×6,49×1,87 m. Đủ ba yêu cầu: cửa phải rơi, lốp sau phải xẹp và phình, két nước tháo rời.",
+    "Đo cửa rơi: đứng nghiêng trên mép, phần xe gần nhất cách 27 cm, tức không tựa vào đâu.",
+    "Đo két nước khi lắp vào: giao lưới trước ở khung 13, 19, 25 và giao nắp ca pô ở khung 31.",
+    "So với V1, cả xe hạ 25 cm để lốp chạm đất; hợp lý và hồ sơ có ghi.",
+    "Xem 5 ảnh giao, 1 ảnh thử đuôi xe và các khung của turn.mp4 (120 khung).",
+    "Thu còn 160 px và đổi đen trắng: nhận ra bán tải hỏng mở ca pô, tách khỏi nền.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim. Va chạm chỉ lấy mẫu mỗi 6 khung."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "140",
+  "cap_nhat": "2026-12-24"
 }
