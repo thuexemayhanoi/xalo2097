@@ -221,7 +221,7 @@ def mat_uot(s, mau=(.10, .052, .028)):
     return s
 def vl_toc(ten, mau=(.022, .014, .010), nham=.40):
     """Sợi tóc sẫm: Principled đủ giống và nhanh trên CPU; mỗi sợi lệch sáng nhẹ."""
-    m = bpy.data.materials.new(ten); m.use_nodes = True; N, K, b = _nut(m); h = N.new('ShaderNodeHairInfo'); g = _map(N, K, h.outputs['Random'], 0, 1, .65, 1.7); c = N.new('ShaderNodeCombineXYZ'); [K.new(g, c.inputs[i]) for i in range(3)]; K.new(_tron(N, K, 1.0, mau, c.outputs[0], 'MULTIPLY'), b.inputs['Base Color']); b.inputs['Roughness'].default_value = nham; b.inputs['Specular IOR Level'].default_value = .45; b.inputs['Anisotropic'].default_value = .5; m.diffuse_color = (*mau, 1); return m
+    m = bpy.data.materials.new(ten); m.use_nodes = True; N, K, b = _nut(m); h = N.new('ShaderNodeHairInfo'); bac_ = max(mau) > .12; g = _map(N, K, h.outputs['Random'], 0, 1, .34 if bac_ else .45, 1.75 if bac_ else 2.5); g = _mt(N, K, 'MULTIPLY', g, _map(N, K, h.outputs['Intercept'], 0, .55, .62, 1.12)); c = N.new('ShaderNodeCombineXYZ'); K.new(g, c.inputs[0]); [K.new(_mt(N, K, 'POWER', g, e_), c.inputs[i + 1]) for i, e_ in enumerate((.92, .82))]; K.new(_tron(N, K, 1.0, mau, c.outputs[0], 'MULTIPLY'), b.inputs['Base Color']); b.inputs['Roughness'].default_value = nham; b.inputs['Specular IOR Level'].default_value = .45; b.inputs['Anisotropic'].default_value = .5; m.diffuse_color = (*mau, 1); return m
 def anh_alpha(o):
     """Độ phủ của kiểu tóc CC0 theo ảnh: hàm(điểm, mặt) → 0..1."""
     im = next((n.image for sl in o.material_slots for n in sl.material.node_tree.nodes if n.type == 'TEX_IMAGE' and n.image and n.image.channels == 4), None)

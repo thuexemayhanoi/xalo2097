@@ -57,6 +57,14 @@ def nen_da_dau(s, key, mau):
     for sl in s.body.material_slots:
         N, K, b = G._nut(sl.material)
         if b: a = N.new('ShaderNodeAttribute'); a.attribute_name = 'da_dau'; K.new(G._tron(N, K, G._map(N, K, a.outputs['Fac'], .35, .85, 0, .92), G._mau(K, b), tuple(x * .8 for x in mau)), b.inputs['Base Color'])
+def so_mi_chi_tiet(s, mt, nut, tui_=(.62, .080), so=6, x=.004, day_=(.93, .06), chi=None):
+    """Áo sơ mi, áo khoác vải: nẹp cúc, hàng cúc, hai túi ngực có nắp."""
+    a, b = z_(s, day_[0]), z_(s, day_[1]); mieng(s, 'nep_cuc', mt, (x, (a + b) / 2), .032, abs(a - b), day=.0022, nx=3, nz=30, off=.0016); bv = cay(s, True, True); L = Luoi()
+    for i in range(so):
+        z = a + (b - a) * (i + .5) / so; h, n, _, _ = bv.ray_cast(Vector((x, -.7, z)), Vector((0, 1, 0)))
+        if h: L.lathe([(.0066, 0), (.0070, .0016), (.0058, .0026), (.0048, .0020), (0, .0020)], h + Vector((0, -.0040, 0)), (0, -1, 0), 18, 0)
+    vat_ = luoi(s, 'cuc_ao', L, nut); trong_so(s, vat_, True, False); ngoai_ao(s, vat_, .0016)
+    if tui_: [tui(s, f'tui_nguc_{k}', mt, (k * tui_[1], z_(s, tui_[0])), .092, .105, .005) for k in (-1, 1)]
 def do_dang_mac(s): return [o for o in s.rig.children if o.type == 'MESH' and 'suit' in o.name and not o.hide_render]
 def mac(s, key, giu=None, VL=None, luat=None, day=0., nep=1.):
     """Mặc món CC0: giu = số hiệu các mảnh rời cần giữ (0 = mảnh to nhất), VL = vật liệu cho từng mảnh theo thứ tự trong giu."""
@@ -68,8 +76,6 @@ def mac(s, key, giu=None, VL=None, luat=None, day=0., nep=1.):
         for f in me.polygons: f.material_index = luat(f) if luat else bang[g[f.vertices[0]]]
     if day: d = o.modifiers.new('phong', 'DISPLACE'); d.strength = day; d.mid_level = 0
     if nep: nep_vai(s, o, nep, sum(map(ord, s.ma + key)))
-    if s.thong_so['gioi'] < .5:   # vải căng phẳng qua ngực thay vì ôm từng khối
-        P = G.hinh_goc(s, o); a, b = z_(s, .42), z_(s, .93); vg = o.vertex_groups.new(name='vai_cang'); [vg.add([i], min(1, max(0, 1.6 - abs((p[2] - (a + b) / 2) / (b - a)) * 2.6)), 'REPLACE') for i, p in enumerate(P) if a < p[2] < b and p[1] < .03]; q = o.modifiers.new('vai_cang', 'SMOOTH'); q.iterations = 14; q.factor = .6; q.vertex_group = 'vai_cang'
     s.mon = getattr(s, 'mon', []) + [o]; return o
 def vai_moi(s, ten, mau, **kw): m = G.vai(G.vl(s, ten, mau, .85), mau=mau, bo_anh=True, **kw); m.use_fake_user = True; return m   # MPFB dọn vật liệu chưa gán, phải giữ tới lúc mặc
 def _nguon(s, ao=True, tay=True):
@@ -158,28 +164,56 @@ def ngoai_ao(s, o, cach=.005, chi=None):
     for q in (chi or [q for q in do_dang_mac(s) if q is not o]):
         m = o.modifiers.new('ngoai_ao', 'SHRINKWRAP'); m.target = q; m.wrap_method = 'NEAREST_SURFACEPOINT'; m.wrap_mode = 'OUTSIDE'; m.offset = cach / s.rig.scale.x; k = next(i for i, x in enumerate(o.modifiers) if x.type == 'ARMATURE'); o.modifiers.move(len(o.modifiers) - 1, k + 1)
     return o
+def _nh(x, y, z, seed=0):
+    """Nhiễu giá trị mượt 0..1 trên mảng tọa độ (numpy)."""
+    T = np.random.default_rng(seed + 4001).random((32, 32, 32)); C = [np.asarray(q, float) + 977.0 for q in np.broadcast_arrays(x, y, z)]; I = [np.floor(q).astype(int) for q in C]; U = [(q - i) for q, i in zip(C, I)]; U = [u * u * (3 - 2 * u) for u in U]; r = 0
+    for a in (0, 1):
+        for b in (0, 1):
+            for c in (0, 1): r = r + T[(I[0] + a) % 32, (I[1] + b) % 32, (I[2] + c) % 32] * (U[0] if a else 1 - U[0]) * (U[1] if b else 1 - U[1]) * (U[2] if c else 1 - U[2])
+    return r
+def _gap(x, y, z, seed):
+    """Sống nếp: đỉnh gọn, lòng rộng như vải dồn; nhiễu dị hướng nên không thành sóng đều."""
+    a = 1 - np.abs(2 * _nh(x, y, z, seed) - 1); b = 1 - np.abs(2 * _nh(x * 1.9 + 7, y * 1.6, z * 1.9, seed + 1) - 1); return np.clip(a, 0, 1) ** 3.2 * .75 + np.clip(b, 0, 1) ** 3.0 * .35 - .22
 def nep_vai(s, o, muc=1., seed=0):
-    """Nếp vải thật trên lưới: dồn ở khuỷu, gối, cổ chân, eo, kéo chéo từ nách. Dựng ở dáng gốc nên không trôi."""
+    """Nếp vải thật trên lưới: dồn ở khuỷu, gối, cổ chân, eo, kéo chéo từ nách và đáy quần, cộng độ chùng nhẹ toàn thân. Dựng ở dáng gốc nên không trôi."""
     B = s.rig.data.bones; bm = bmesh.new(); bm.from_mesh(o.data)
-    if len(bm.verts) < 9000: bmesh.ops.subdivide_edges(bm, edges=bm.edges[:], cuts=1, use_grid_fill=True, smooth=.35)
-    bm.to_mesh(o.data); bm.free(); P = G.hinh_goc(s, o); n = len(P); nr = np.array([tuple(v.normal) for v in o.data.vertices]); kh = {}; [kh.setdefault(tuple(np.round(p, 4)), []).append(i) for i, p in enumerate(P)]
+    while len(bm.verts) < 15000: bmesh.ops.subdivide_edges(bm, edges=bm.edges[:], cuts=1, use_grid_fill=True, smooth=.35)
+    bm.to_mesh(o.data); bm.free(); P = G.hinh_goc(s, o); n = len(P); E = np.array([tuple(e.vertices) for e in o.data.edges]); C = np.maximum(np.bincount(E.ravel(), minlength=n), 1)[:, None]
+    def lang(D, vong, w=1.):
+        for _ in range(vong): A = np.zeros_like(D); np.add.at(A, E[:, 0], D[E[:, 1]]); np.add.at(A, E[:, 1], D[E[:, 0]]); D = D + (A / C - D) * .6 * w
+        return D
+    if s.thong_so['gioi'] < .5:   # vải căng phẳng qua ngực thay vì ôm từng khối; làm trước khi đặt nếp để nếp còn nguyên
+        a, b = z_(s, .42), z_(s, .93); w = np.clip(1.6 - np.abs((P[:, 2] - (a + b) / 2) / (b - a)) * 2.6, 0, 1) * (P[:, 1] < .03) * (P[:, 2] > a) * (P[:, 2] < b); P = lang(P, 26, w[:, None]); o.data.vertices.foreach_set('co', P.ravel()); o.data.update()
+    nr = np.array([tuple(v.normal) for v in o.data.vertices]); kh = {}; [kh.setdefault(tuple(np.round(p, 4)), []).append(i) for i, p in enumerate(P)]
     for L in kh.values():
         if len(L) > 1: nr[L] = nr[L].mean(0)
-    nr /= np.linalg.norm(nr, axis=1)[:, None] + 1e-9; rg = np.random.default_rng(seed + 11); d = np.zeros(n); song = lambda t, k: np.abs(np.mod(t / k, 1.) * 2 - 1) ** 1.5 - .45
-    def chi_(a, b, tam, rong, buoc, cao, lech):
-        """Nếp vòng chéo quanh chi a→b, dồn tại vị trí tam (m tính từ a)."""
-        a, b = np.array(a), np.array(b); u = (b - a) / np.linalg.norm(b - a); v = P - a; t = v @ u; r = v - t[:, None] * u; R1 = np.linalg.norm(r, axis=1); e = np.cross(u, (0, 1, 0)); e /= np.linalg.norm(e); f = np.cross(u, e); g = np.arctan2(r @ e, r @ f); m = np.exp(-((t - tam) / rong) ** 2) * (R1 < .135); ph = rg.uniform(0, 6.28, 3); return m * cao * song(t + lech * np.sin(g + ph[0]) + .010 * np.sin(2 * g + ph[1]) + .006 * np.sin(5 * g + ph[2] + t * 30), buoc) * (.55 + .45 * np.sin(g * 1.5 + ph[1] + t * 22))
-    for sd in 'LR':
-        h, k, c = (B[x + sd].head_local for x in ('upperleg01.', 'lowerleg01.', 'foot.')); q = (k - h).length; w = (c - k).length; d += chi_(h, k, q * .98, .075, .036, .0050, .016) + chi_(h, k, .05, .06, .040, .0045, .030) + chi_(k, c, w - .035, .065, .030, .0062, .009) + chi_(k, c, w * .42, .12, .060, .0028, .030)
-        h, k, c = (B[x + sd].head_local for x in ('upperarm01.', 'lowerarm01.', 'wrist.')); q = (k - h).length; w = (c - k).length; d += chi_(h, k, q * .98, .055, .027, .0042, .012) + chi_(k, c, w - .03, .055, .025, .0040, .008) + chi_(h, k, q * .35, .08, .045, .0026, .022)
-    zc, ze = z_(s, .02), z_(s, .72); than = (np.abs(P[:, 0]) < .20) & (P[:, 2] > zc - .04) & (P[:, 2] < ze + .06); x, z = P[:, 0], P[:, 2]; ph = rg.uniform(0, 6.28, 4); d += than * np.exp(-((z - zc - .05) / .075) ** 2) * .0050 * song(z + .10 * np.abs(x) + .012 * np.sin(x * 21 + ph[0]) + .010 * np.sin(P[:, 1] * 24 + ph[1]), .040) * (.6 + .4 * np.sin(x * 17 + ph[2])); m = np.exp(-((z - ze + .06) / .10) ** 2) * np.clip((np.abs(x) - .05) / .07, 0, 1); d += than * m * .0036 * song(z * .8 - np.abs(x) * 1.15 + .008 * np.sin(z * 31 + ph[3]), .046)
+    nr = lang(nr, 3); nr /= np.linalg.norm(nr, axis=1)[:, None] + 1e-9; d = np.zeros(n); x, y, z = P.T
+    def chi_(a, b, tam, rong, buoc, cao, xoan, k):
+        """Nếp vòng chéo quanh chi a→b, dồn tại vị trí tam (m tính từ a); buoc: khoảng cách nếp, xoan: độ chéo."""
+        a, b = np.array(a), np.array(b); u = (b - a) / np.linalg.norm(b - a); v = P - a; t = v @ u; r = v - t[:, None] * u; R1 = np.linalg.norm(r, axis=1); e = np.cross(u, (0, 1, 0)); e /= np.linalg.norm(e); f = np.cross(u, e); ca, sa = (r @ e) / (R1 + 1e-6), (r @ f) / (R1 + 1e-6); m = np.exp(-((t - tam) / rong) ** 2) * (R1 < .135); q = t / buoc + xoan * ca + .5 * xoan * sa; return m * cao * _gap(q, ca * 1.15 + 3, sa * 1.15 + q * .12, seed + k)
+    for i, sd in enumerate('LR'):
+        h, k, c = (B[g + sd].head_local for g in ('upperleg01.', 'lowerleg01.', 'foot.')); q = (k - h).length; w = (c - k).length; d += chi_(h, k, q * .99, .085, .034, .0125, .55, 11 + i) + chi_(h, k, .03, .075, .042, .0095, 1.3, 21 + i) + chi_(h, k, q * .55, .16, .075, .0050, 1.5, 31 + i) + chi_(k, c, w - .035, .075, .030, .0140, .35, 41 + i) + chi_(k, c, w * .45, .15, .070, .0060, 1.2, 51 + i)
+        h, k, c = (B[g + sd].head_local for g in ('upperarm01.', 'lowerarm01.', 'wrist.')); q = (k - h).length; w = (c - k).length; d += chi_(h, k, q * .98, .070, .027, .0105, .50, 61 + i) + chi_(k, c, w - .035, .060, .024, .0085, .35, 71 + i) + chi_(h, k, q * .40, .10, .050, .0060, 1.2, 81 + i) + chi_(k, c, w * .5, .08, .045, .0045, 1.0, 91 + i)
+    zc, ze = z_(s, .02), z_(s, .72); ax = np.abs(x); than = (ax < .21) & (z > zc - .05) & (z < ze + .07); d += than * np.exp(-((z - zc - .06) / .085) ** 2) * .0105 * _gap(z / .036 + ax * 2.2, x * 7, y * 7, seed + 101)
+    d += than * np.exp(-((z - ze + .05) / .12) ** 2) * np.clip((ax - .04) / .07, 0, 1) * .0085 * _gap((z * .75 - ax * 1.1) / .042, ax * 5 + np.sign(x) * 3, y * 4, seed + 111); d += than * .0050 * _gap((z * .5 + x * .9) / .10, (x * .5 - z) * 3.0, y * 5, seed + 121)
+    d += .0050 * (_nh(x * 11, y * 11, z * 7, seed + 131) - .5)
     vien = np.zeros(n); dem = {}
     for f in o.data.polygons:
         for k in f.edge_keys: dem[k] = dem.get(k, 0) + 1
     for (a, b), c in dem.items():
         if c == 1: vien[a] = vien[b] = 1
-    Q = np.empty(n * 3); o.data.vertices.foreach_get('co', Q); Q = Q.reshape(-1, 3) + nr * (np.clip(d * muc, -.0020, .0075) * (1 - .8 * vien))[:, None]; o.data.vertices.foreach_set('co', Q.ravel()); o.data.update(); return o
-def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=34, cot=72, day=.003, ho=0., seed=1, chan=True, bo_tay=True, dau=None):
+    vien = np.clip(lang(vien[:, None], 2)[:, 0] * 1.6, 0, 1); Q = P + nr * (np.clip(d * muc * 1.25, -.0024, .0140) * (1 - .75 * vien))[:, None]; o.data.vertices.foreach_set('co', Q.ravel()); o.data.update(); gap_mep(s, o); return o
+def gap_mep(s, o, toi_da=.016, ho=.0022):
+    """Gấu tay, gấu áo, ống quần: gập mép vào trong tới sát da nên không còn viền đen của lòng áo."""
+    bv = cay(s, False, True); bm = bmesh.new(); bm.from_mesh(o.data); bm.normal_update(); E = [e for e in bm.edges if e.is_boundary]; nh = {v: v.normal.copy() for e in E for v in e.verts}; r = bmesh.ops.extrude_edge_only(bm, edges=E); moi = [q for q in r['geom'] if isinstance(q, bmesh.types.BMVert)]
+    for v in moi:
+        h, nn, _, d = bv.find_nearest(v.co)
+        if h: q = (h + nn * ho) - v.co; v.co += q * min(1, toi_da / max(1e-6, q.length))
+    bm.to_mesh(o.data); bm.free(); o.data.update(); return o
+def B_goc(s):
+    """Góc nghỉ giữa xương gốc và hai xương đùi, để bộ điều khiển chỉ đo phần gập thêm."""
+    B = s.rig.data.bones; r = B['root'].matrix_local.to_quaternion(); return [r.rotation_difference(B['upperleg01.' + k].matrix_local.to_quaternion()).angle for k in 'LR']
+def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=34, cot=72, day=.003, ho=0., seed=1, chan=True, bo_tay=True, dau=None, ngoi=0.):
     """Tấm vải rủ quanh thân từ góc g0 tới g1 (độ, 0 = trước mặt, 90 = bên trái nhân vật), từ cao z0 xuống z1. Bán kính chỉ tăng khi đi xuống như vải treo."""
     bv = cay(s, True, not bo_tay); G_ = random.Random(seed); kin = abs(g1 - g0) >= 359.9; n = cot if kin else cot + 1; yc = -.01; R_ = np.zeros((hang + 1, n)); ph = [G_.uniform(0, 6.28) for _ in range(4)]
     for j in range(hang + 1):
@@ -198,8 +232,16 @@ def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=
     zh = s.rig.data.bones['upperleg01.L'].head_local.z + .03
     def sua(p, w):
         if not chan or p.z > zh: return w if p.z > zh + .10 or not chan else w
-        u = min(1, (zh - p.z) / .45); e = .5 + .5 * math.tanh(p.x / .05); return {'root': 1 - .62 * u, 'upperleg01.L': .62 * u * e, 'upperleg01.R': .62 * u * (1 - e)}
-    o = vat(s, ten, V, F, mt, min_=1, day=day); trong_so(s, o, True, False); chan and muot_ts(o, 10); return ngoai_ao(s, o, max(.004, off * .7))
+        u = min(1, (zh - p.z) / .45); e = .5 + .5 * math.tanh(p.x / (.09 if ngoi else .05)); k_ = .93 if ngoi else .62; u = min(1, u * 1.5) if ngoi else u; return {'root': 1 - k_ * u, 'upperleg01.L': k_ * u * e, 'upperleg01.R': k_ * u * (1 - e)}
+    o = vat(s, ten, V, F, mt, min_=1, day=day); trong_so(s, o, True, False); chan and muot_ts(o, 10)
+    if ngoi:   # ngồi xuống: vải võng giữa hai đùi, hai mép rủ theo sườn đùi; mức võng chạy theo góc gập háng
+        o.shape_key_add(name='goc'); kb = o.shape_key_add(name='ngoi_ru'); q_ = max(abs(v.co.x) for v in o.data.vertices if v.co.z < zh)
+        for v in o.data.vertices:
+            u = max(0, min(1, (zh - v.co.z) / .16)); t = abs(v.co.x) / q_; kb.data[v.index].co = v.co + Vector((v.co.x * .10 * u * max(0, t - .6) * 2.5, ngoi * u * (math.exp(-(v.co.x / .045) ** 2) * .60 + 1.9 * max(0, t - .62) ** 1.3 / .38 ** 1.3), 0))
+        d_ = kb.driver_add('value').driver; d_.type = 'SCRIPTED'
+        for i, b in enumerate('LR'): w_ = d_.variables.new(); w_.name = 'g' + b; w_.type = 'ROTATION_DIFF'; w_.targets[0].id = w_.targets[1].id = s.rig; w_.targets[0].bone_target = 'root'; w_.targets[1].bone_target = 'upperleg01.' + b
+        g0_ = B_goc(s); d_.expression = f'min(1,max(0,(min(abs(gL-{g0_[0]:.4f}),abs(gR-{g0_[1]:.4f}))-.55)/.75))'
+    return ngoai_ao(s, o, max(.004, off * .7))
 def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=0., goc=0., ben=None):
     """Miếng phẳng ôm theo mặt áo: túi, bảng tên, miếng vá, dây phản quang. tam = (x, z); ben='L'/'R' chiếu từ bên hông."""
     bv = cay(s, True, True); V = []; hg = Vector((0, 1, 0)) if truoc else Vector((0, -1, 0))
@@ -322,7 +364,7 @@ def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma
     q = _soi(s, 'rau_soi', Q, mau, .00010); return bo_xuong(s, q, xuong)
 def toc_dai(s, key, n=15000, mau=(.020, .013, .010), dai=(.10, .19), seed=5, pt=12, phan_ngoi=0., ban_kinh=.00011, buoc_toc=None, goc_buoc=None):
     """Tóc dài từng sợi chạy trên bề mặt kiểu tóc CC0: rẽ ngôi, xuôi theo trọng lực; goc_buoc = điểm buộc thì sợi phần sọ hướng về đó."""
-    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < .035; ng[bay_] += G_.uniform(.002, .008, int(bay_.sum()))
+    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < .075; ng[bay_] += G_.uniform(.002, .011, int(bay_.sum()))
     for i in range(n):
         p = Vector(X[i]); h, nn, fi, _ = bv.find_nearest(p)
         if al(p, fi) < .35: continue

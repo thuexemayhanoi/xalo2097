@@ -1,9 +1,9 @@
 {
   "ma": "MAY-024",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 76,
-  "tam_giac": 51054,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
+  "tam_giac": 51670,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
     1.958,
@@ -16,11 +16,8 @@
     1.188
   ],
   "object_v1_giu_ten": 20,
-  "object_v1_chua_thay_luoi": [
-    "MAY-024_cang_gia_khoa_banh",
-    "MAY-024_cang_gia_khoa_banh.001"
-  ],
-  "object_them": 3,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 5,
   "khop": [
     "MAY-024_khop_cang_T",
     "MAY-024_khop_cang_P",
@@ -52,39 +49,45 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 24,
   "giay_render": {
-    "preview.png": 24.33,
-    "goc-02.png": 18.47,
-    "goc-03.png": 22.32,
-    "goc-04.png": 14.1,
-    "can-canh.png": 31.8,
-    "turn.mp4": 88.1
+    "preview.png": 22.77,
+    "goc-02.png": 27.02,
+    "goc-03.png": 26.24,
+    "goc-04.png": 14.87,
+    "can-canh.png": 24.18,
+    "turn.mp4": 103.2
   },
-  "ram_dinh_mib": 891.0,
+  "ram_dinh_mib": 889.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-024",
   "loi_con_lai": [
-    "LỖI CHẶN: hai ống càng V1 (MAY-024_cang_gia_khoa_banh và .001) còn sót trong V2. Ống xám to, gãy khúc, chạy song song dưới càng mới ở x 0,46 đến 0,98; y -2,49 đến -1,47; z 0,17 đến 0,41. Đầu sau cụt, treo giữa không khí ở (±0,57; -1,47; 0,33). Ống xuyên qua vòng kẹp dau_cang (147 cặp mặt) và đứng yên khi càng mới mở. Thấy ngay ở preview.png, can-canh.png, goc-02, goc-04 và cả clip. Sửa: bỏ hoặc thay lưới hai ống này, chụp lại ảnh và clip.",
-    "Đèn xanh nháy đúng nhịp (2 lần mỗi 24 khung) nhưng cháy thành trắng, chỉ hơi xanh lúc tối. Cường độ đang nhảy 22 xuống 1,2. Sửa: giảm cường độ, tăng độ đậm màu xanh.",
-    "Bánh không có trục nối: chi tiết gần nhất cách 3,2 đến 4,6 cm, khuất trong hốc bánh.",
-    "status.json ghi rộng 1,684 m, đo thật 1,958 m do bỏ sót hai ống cũ. Đuôi xe còn phẳng, ít chi tiết."
+    "Gốc càng cắm thẳng vào thanh cản, 139 đến 149 cặp mặt cắt nhau. Chốt xoay nhỏ, quay gần sẽ thấy càng trượt trong cản (can-canh.png quanh (165,285) và (445,245)). Nên khoét hốc hoặc làm ổ khớp to hơn.",
+    "Kính trước phản chiếu đèn thành mảng trắng lớn ở preview.png, dễ nhìn thành tấm giấy. Giảm độ bóng hoặc xoay đèn chụp.",
+    "Vỏ còn hơi bóng, ít dấu dùng. Có nét chỉ cụt trên đuôi, goc-03.png (505–580, 178).",
+    "Vòng lặp 24 khung có khung 1 trùng khung 24 nên bánh khựng một khung mỗi giây. Đặt khóa cuối ở khung 25.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất bẩn và xước (status.json đã ghi)."
   ],
   "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 15,
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 18,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 7
+    "ky_thuat": 13,
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Mở được, 51.054 tam giác, đo 1,96 × 4,27 × 1,19 m, đáy z 0,0005. Có nguồn và giấy phép.",
-    "Đã xem 5 ảnh, clip 15 khung, đo file blend cả vòng chuyển động.",
-    "Thân thấp, trắng nhẵn, hai càng trước có vòng kẹp: ra xe khóa bánh của Điều Phối. Thử 160 px và đen trắng vẫn nhận ra.",
-    "Bánh lăn, bánh lái ±14 độ, càng mở 0 đến 16 độ đều có giới hạn; lốp lệch sàn dưới 1 mm.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+    "Mở được, 0,78 MB, 51.670 tam giác khớp status.json, dưới giới hạn 150.000. Đáy bánh z 0,0005 m, lúc lăn thấp nhất -0,9 mm. Gốc ở giữa đáy, đủ 21 object V1. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, tách đủ 72 khung turn.mp4, xem kỹ lúc càng khép (khung 1, 72), càng mở (13, 61) và đèn sáng, tối.",
+    "Lỗi chặn cũ, hai ống càng V1 còn sót: đã hết. Hai object giữ tên nhưng không còn mặt lưới (bevel 0), không thấy trong ảnh hay clip. Càng mới gắn vào khớp và mở cùng khớp.",
+    "Lỗi cũ đèn xanh cháy trắng: đã hết. Cường độ 5 xuống 0,35, màu (0,01; 0,16; 1). Clip đổi rõ xanh nhạt sang xanh đậm, 2 lần mỗi giây, dưới mức 3 lần.",
+    "Lỗi cũ bánh không có trục: đã hết, có MAY-024_treo_banh. Ghép theo ngưỡng hở 4 mm thì cả xe là một cụm ở khung 1, 7, 13: không có chi tiết lơ lửng.",
+    "Lỗi cũ bề rộng trong status.json: đã hết. Đo 1,684 m ở khung 1. Số 1,80 m của script kiểm là do tính cả đường cong V1 đã rỗng.",
+    "Lỗi cũ đuôi xe trơ: đỡ nhiều, đã có khe thoát và dải đèn sau (goc-03.png).",
+    "Càng mở tối đa 15,9 độ, giới hạn khớp 16 độ. Lái 14 độ, đúng giới hạn. Lốp không chạm vỏ ở khung 1, 7, 13, 19.",
+    "Đọc rõ là xe tuần tra có càng ở 160 px và ảnh đen trắng. Trắng, nhẵn, ánh lạnh, đúng phe Điều Phối.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt cạnh Trâu Sắt trong một cảnh."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
   "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "46",
+  "lan_kiem": 2,
+  "lo_v2": "50",
   "cap_nhat": "2026-12-24"
 }

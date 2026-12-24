@@ -2,18 +2,18 @@
   "ma": "KX-009",
   "cap": "V2",
   "trang_thai": "Lỗi",
-  "diem_qa": 82,
+  "diem_qa": 83,
   "tam_giac_boi_canh": 7434,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
   },
   "bien_the": {
-    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b, 3 là c"
   },
   "bo_nho_dem": {
     "a": "5.77 MB",
-    "b": "5.34 MB",
+    "b": "5.33 MB",
     "c": "6.64 MB"
   },
   "goc_dat": "KX-009_goc (kéo để đặt hiệu ứng vào cảnh khác)",
@@ -26,6 +26,8 @@
     "clip-b.mp4",
     "lop-alpha.webm",
     "KX-009.blend",
+    "bien-the-c.png",
+    "clip-c.mp4",
     "cache/mo-phong-a.npz",
     "cache/mo-phong-b.npz",
     "cache/mo-phong-c.npz"
@@ -36,43 +38,41 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 9,
-  "giay_moi_khung": 6.84,
-  "tong_giay_render": 1251,
-  "ram_dinh_mib": 1165.7,
+  "giay_moi_khung": 6.42,
+  "tong_giay_render": 1174,
+  "ram_dinh_mib": 1159.7,
   "loi_con_lai": [
-    "Biến thể c còn mảng sáng chữ nhật trên đất, mép trước thẳng: bien-the-c.png x 232-819, y 459-481; clip c khung 9-23. Do hộp khối KX-009_khoi_c. Cho mật độ và phát sáng về 0 trước khi chạm biên hộp, hoặc nới hộp rộng hơn.",
-    "Thùng rác đổ rồi nằm lơ lửng cách đất 9 cm, bóng rời khỏi thùng: preview.png x 180-255, y 415-465; clip a và c từ khoảng khung 11 tới hết. Hạ xuống z = 0.",
-    "Biến thể b: đất vẫn sáng cam rộng khi lửa đã tắt, clip b khung 13-25. Đèn KX-009_anh_no để 5.200 W cho cả ba cỡ; cần giảm theo cỡ và tắt cùng lửa.",
-    "status.json chưa ghi biến thể c, clip-c.mp4 và bien-the-c.png.",
-    "Vạch tối ở chân trời giữa các nhà: preview.png quanh (485-547,349), (717-740,350), (935-960,352).",
-    "Thư mục còn tệp thừa KX-009.blend1."
+    "LỖI CHÍNH: khói tàn ở a và b giống bóng người đứng, đọc như ma, trái luật 5. Sửa: đổi seed hoặc tăng xoáy để khói cuộn thành nấm, dày và tối hơn, rồi xem lại khung 19–36.",
+    "Mảng sáng có mép thẳng trên đất ở biến thể c. Nguyên nhân là hộp khói KX-009_khoi_c còn tham gia chiếu sáng lớp Nen. Sửa: bỏ hộp khói khỏi ánh sáng lớp Nen, hoặc tắt bóng của hộp với đèn KX-009_anh_no_c.",
+    "Clip c khung 26–30, lửa hình chữ T, có nhánh ngang phẳng về bên phải.",
+    "preview.png còn vạch đen ở chân trời: (485–547,349), (717–740,350), (935–960,352).",
+    "status.json ghi 7.434 tam giác, đo 6.282. Thư mục còn KX-009.blend1 (không vào git)."
   ],
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-009 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m",
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
+    "ty_le_dang_chuyen_dong": 15,
     "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 12,
-    "ho_so": 7
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "Đã mở: preview.png, bien-the-b.png, bien-the-c.png, fx-alpha.png, đủ 60 khung của cả ba clip, lop-alpha.webm, KX-009.blend.",
-    "Kỹ thuật: .blend 2,57 MB, 6.282 tam giác đang hiện, không vật liệu trống, không nút lỗi. Ba clip 480x270, 12 khung/giây, 60 khung, 5,0 giây. Alpha 0 đến 255.",
-    "Đủ 3 cỡ, nhìn là phân biệt được: b khoảng 2 m, a 5 m, c 10 m. Chỉ một lần loé rồi tắt dần.",
-    "Lỗi cũ 1, mảng sáng chữ nhật mép thẳng: a và b HẾT; c CÒN, mờ hơn trước. bien-the-c.png mép trước thẳng từ (232,481) tới (819,459), độ sáng tụt 107 xuống 70 khi qua mép ở x = 300; clip c khung 9-23.",
-    "Đã xác minh nguyên nhân: bốn góc mảng sáng trùng hình chiếu của hộp khối KX-009_khoi_c, không phải tấm cháy sém.",
-    "Lỗi cũ 2, khối lửa lơ lửng: HẾT ở a và c; b còn hở nhẹ giữa khói và vết cháy, khung 17-25.",
-    "Lỗi cũ 3, mảnh văng là khối đen: HẾT, nay là mảnh tôn mỏng, cong, bắt sáng.",
-    "Lỗi cũ 4, nền đều và không có phản ứng: ĐỠ. Có vết cháy, xe rung, thùng rác đổ; nhà cao thấp khác nhau nhưng cửa sổ còn đều tăm tắp.",
-    "Lỗi cũ 5, status.json thiếu biến thể c: CÒN. Mục bien_the chỉ ghi 1 là a, 2 là b.",
-    "Đo trong .blend: thùng rác DAOCU-086 sau khi đổ có đáy ở z 0,091 đến 0,097 m, từ khung blend 22 tới 120.",
-    "Chưa kiểm: chạy lại script cùng seed, ghép chung khung với Trâu Sắt hoặc cảnh phim thật; clip chấm qua khung hình tách ra, không xem phát liền."
+    "Mở được, 2,59 MB, 6.282 tam giác đang hiện, đủ 109 object V1. Ba clip 480×270, 12 hình/giây, 60 khung, 5,0 giây. Có nguồn và giấy phép.",
+    "Đã xem ảnh tĩnh, tách đủ 60 khung của ba clip a, b, c và lớp alpha.",
+    "Lỗi cũ thùng rác lơ lửng 9 cm: đã hết. Đáy ở z 0,0018 m từ khung blend 30 đến 120, bóng chạm đáy.",
+    "Lỗi cũ mặt đất biến thể b giữ màu cam: đã hết. Đèn b còn khoảng 1 W ở khung blend 60, màu đất về mức nền từ khoảng khung clip 16.",
+    "Lỗi cũ status.json thiếu biến thể c: đã hết. Đủ 3 biến thể, bien-the-c.png và clip-c.mp4.",
+    "Lỗi cũ mảng sáng vuông ở c: đỡ nhiều, CHƯA hết. bien-the-c.png có mép thẳng từ (232,483) đến (830,458), chênh sáng 20 đến 31 mức. Trong clip c, khung 9–28 thấy hình thoi nhạt, góc phải gần (800–830, 455–460) theo cỡ ảnh 960.",
+    "Đã render thử khung blend 25: xóa KX-009_khoi_c thì mảng sáng mất, giữ lại thì mảng sáng hiện. Mép trùng chân hộp khói x -3,59 đến 4,09, y -3,59.",
+    "Lỗi mới: khói tàn có đầu, thân, chân như người đứng. Clip a khung 26–36, rõ nhất 28, 30, 34. Clip b khung 19–36 quanh (240,185). lop-alpha.webm khung 34 cũng vậy.",
+    "Ba cỡ nổ khác nhau rõ, một lần chớp rồi tắt dần. 150 mảnh của biến thể a đều nằm đất ở khung blend 90. Lớp alpha ghép lại khớp clip.",
+    "Chưa kiểm: chạy lại script cùng seed, ghép vào cảnh phim thật, mảnh vỡ nằm đất ở b và c."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-23",
-  "lan_kiem": 2,
-  "lo_v2": "44"
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "49"
 }
