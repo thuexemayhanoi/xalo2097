@@ -1,0 +1,130 @@
+{
+  "ma": "SV-009",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 144122,
+  "tam_giac_tung_con": {
+    "SV-009_lon": 93655,
+    "SV-009_non": 50467
+  },
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_m": [
+    82.2,
+    123.53,
+    121.41
+  ],
+  "day_z": -2.817,
+  "xuong": {
+    "SV-009_lon": [
+      "hip",
+      "spine",
+      "chest",
+      "sauL_thigh",
+      "sauL_shin",
+      "sauL_foot",
+      "sauL_toe",
+      "sauR_thigh",
+      "sauR_shin",
+      "sauR_foot",
+      "sauR_toe",
+      "neck_1",
+      "neck_2",
+      "head",
+      "jaw",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "mi_tren_L",
+      "mi_duoi_L",
+      "mi_tren_R",
+      "mi_duoi_R"
+    ],
+    "SV-009_non": [
+      "hip",
+      "spine",
+      "chest",
+      "neck_1",
+      "neck_2",
+      "head",
+      "jaw",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4",
+      "tail_5",
+      "truocL_thigh",
+      "truocL_shin",
+      "truocL_foot",
+      "truocR_thigh",
+      "truocR_shin",
+      "truocR_foot",
+      "mi_tren_L",
+      "mi_duoi_L",
+      "mi_tren_R",
+      "mi_duoi_R"
+    ]
+  },
+  "dong_tac": [
+    "SV-009_lon_chay",
+    "SV-009_lon_clip",
+    "SV-009_lon_so_den",
+    "SV-009_non_boi"
+  ],
+  "do_chan": {
+    "lon_loi_quay_gam": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 67.9
+    },
+    "lon_chay": {
+      "truot_chan_mm": 0.0,
+      "lech_cao_mm": 0.0,
+      "mui_ban_chan_thap_nhat_mm": -0.0,
+      "dui_sau_nhac_cao_nhat_do": 79.1
+    }
+  },
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "dong-tac.mp4",
+    "so-den.mp4",
+    "boi-con-non.mp4",
+    "dai-dong-tac.jpg",
+    "dai-so-den.jpg",
+    "dai-boi-con-non.jpg",
+    "SV-009.blend"
+  ],
+  "giay_render": {
+    "preview.png": 49.8,
+    "goc-02.png": 26.9,
+    "goc-03.png": 28.6,
+    "goc-04.png": 31.2,
+    "can-canh.png": 67.7,
+    "dong-tac.mp4": 1070.3,
+    "so-den.mp4": 660.9,
+    "boi-con-non.mp4": 412.6
+  },
+  "ram_dinh_mb": 1302,
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OIDN",
+  "nguon": "Tự dựng bằng mã: da liền từ hàm khoảng cách, vật liệu thủ tục, chuyển động tính từ dấu chân. Không dùng mẫu, ảnh hoặc dữ liệu ngoài. Người đứng làm thước tỉ lệ trong ảnh là NGUOI-001 của kho (nền MPFB, CC0).",
+  "giay_phep": "Thuộc chủ dự án",
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Rong bám cứng theo xương, chưa mô phỏng vải.",
+    "Bọt nước quanh chân và nước chảy từ người để phần kỹ xảo làm.",
+    "Da dùng gồ bề mặt thủ tục, chưa nướng ra ảnh."
+  ]
+}
