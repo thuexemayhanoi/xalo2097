@@ -188,7 +188,7 @@ class Kx(Canh):
         sc.use_nodes = True; nt = sc.node_tree; N, K = nt.nodes, nt.links; N.clear(); r1 = N.new('CompositorNodeRLayers'); r1.layer = 'Nen'; r1.name = 'lop_nen'; r2 = N.new('CompositorNodeRLayers'); r2.layer = 'HieuUng'; r2.name = 'lop_hieu_ung'; ov = N.new('CompositorNodeAlphaOver'); K.new(r1.outputs[0], ov.inputs[1]); ra = ov.outputs[0]
         anh = r2.outputs[0]
         if s.co_hat:   # tách hạt khỏi ảnh gộp → khử nhiễu phần còn lại → cộng hạt trở lại, hạt giữ nguyên nét
-            [(q := b.aovs.add(), setattr(q, 'name', t), setattr(q, 'type', k)) for t, k in (('hat', 'COLOR'), ('hat_che', 'VALUE'))]; b.cycles.use_denoising = False; b.cycles.denoising_store_passes = True
+            [(q := v.aovs.add(), setattr(q, 'name', t), setattr(q, 'type', k)) for v in ((a, b) if os.environ.get('HAT_CA_HAI', '1') == '1' else (b,)) for t, k in (('hat', 'COLOR'), ('hat_che', 'VALUE'))]; b.cycles.use_denoising = False; b.cycles.denoising_store_passes = True
             def tron(kieu, x, y): q = N.new('CompositorNodeMixRGB'); q.blend_type = kieu; q.inputs[0].default_value = 1; [K.new(v, q.inputs[i]) if not isinstance(v, tuple) else setattr(q.inputs[i], 'default_value', v) for i, v in ((1, x), (2, y))]; return q.outputs[0]
             d2 = N.new('CompositorNodeDenoise'); d2.name = 'khu_nhieu_khong_hat'; K.new(tron('LIGHTEN', tron('SUBTRACT', r2.outputs[0], r2.outputs['hat']), (0, 0, 0, 1)), d2.inputs['Image']); [K.new(r2.outputs[t], d2.inputs[t.split()[-1]]) for t in ('Denoising Albedo', 'Denoising Normal')]; anh = tron('ADD', d2.outputs[0], r2.outputs['hat'])
         dn = N.new('CompositorNodeDenoise'); dn.name = 'khu_nhieu_alpha'; dn.prefilter = 'NONE'; dn.use_hdr = False; K.new(r2.outputs['Alpha'], dn.inputs['Image']); bw = N.new('CompositorNodeRGBToBW'); K.new(dn.outputs[0], bw.inputs[0]); sa = N.new('CompositorNodeSetAlpha'); sa.mode = 'REPLACE_ALPHA'; K.new(anh, sa.inputs[0]); al = bw.outputs[0]
@@ -209,7 +209,7 @@ class Kx(Canh):
         if fast == 'kiem': print('V2_KIEM', s.ma, 'lưới', s.tri(), 'cache KB', {k: round(v / 1024) for k, v in s.dem_.items()}, 'đạo cụ', len(s.dat_), 'thiếu', s.thieu, flush=True); shutil.rmtree(tam); return
         if fast == 'xem':
             X = Path(os.environ['XEM'])
-            for i, (f, bt) in enumerate(eval(os.environ.get('XEM_KX', '((30,1),(75,1),(115,1),(75,2))'))): a = chup(f, X / f'{s.ma}-{i + 1}.png', bt, *co); shutil.copy(a, X / f'{s.ma}-{i + 1}-alpha.png')
+            for i, (f, bt) in enumerate(eval(os.environ.get('XEM_KX', '((30,1),(75,1),(115,1),(75,2))'))): a = chup(f, X / f'{s.ma}-{i + 1}.png', bt, *co); shutil.copy(a, X / f'{s.ma}-{i + 1}-alpha.png'); s.co_hat and shutil.copy(tam / f'hat-{f:04d}.png', X / f'{s.ma}-{i + 1}-hat.png')
             print('V2_XEM', s.ma, tm, 'cache KB', {k: round(v / 1024) for k, v in s.dem_.items()}, 'RAM', round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), flush=True); shutil.rmtree(tam); return
         N = sc.frame_end
         for k, bt, b in [('a', 1, buoc_a), ('b', 2, buoc_b), ('c', 3, buoc_b)][:len(s.bt)]:
