@@ -1,1102 +1,1102 @@
 {
-"1-1": {
-"luot": 1,
-"chep": "Đừng tắt đèn để tôi xem lại hộp cầu trì.",
-"sai_khong_dau": 0.1
-},
-"1-2": {
-"luot": 0,
-"chep": "Thành phố số 9 ngủ rồi, chỉ còn cái gà ra này thức.",
-"sai_khong_dau": 0.167
-},
-"1-3": {
-"luot": 1,
-"chep": "Hoàn đã, Kim Đồng Hồ đang chạy ngược.",
-"sai_khong_dau": 0.125
-},
-"1-4": {
-"luot": 2,
-"chep": "Lùi lại, đừng ai chạm vào sợi dây ấy.",
-"sai_khong_dau": 0.0
-},
-"1-5": {
-"luot": 1,
-"chep": "Khóa cửa gà ra, tôi đưa châu sắp ra ngoài.",
-"sai_khong_dau": 0.444
-},
-"1-6": {
-"luot": 2,
-"chep": "Còn 7 ngày, bắt đầu ngay bây giờ.",
-"sai_khong_dau": 0.0
-},
-"1-7": {
-"luot": 1,
-"chep": "Tôi chưa ngủ, cho tôi ngồi yên một lát thôi.",
-"sai_khong_dau": 0.0
-},
-"1-8": {
-"luot": 2,
-"chep": "bố tôi từng ngồi đúng chỗ này 20 năm trước.",
-"sai_khong_dau": 0.182
-},
-"1-9": {
-"luot": 1,
-"chep": "Nổ rồi, nghe này nó chạy đều rồi.",
-"sai_khong_dau": 0.0
-},
-"1-10": {
-"luot": 1,
-"chep": "Tốt lắm, châu sắt, mình còn đi được.",
-"sai_khong_dau": 0.125
-},
-"2-1": {
-"luot": 2,
-"chep": "Em đánh dấu đường về rồi. Ba điểm cách nhau một cây số.",
-"sai_khong_dau": 0.0
-},
-"2-2": {
-"luot": 2,
-"chep": "Tín hiệu này lặp lại đúng 11C một lần.",
-"sai_khong_dau": 0.091
-},
-"2-3": {
-"luot": 0,
-"chep": "Nhanh lên anh khải, cửa hầm sắp khép rồi.",
-"sai_khong_dau": 0.0
-},
-"2-4": {
-"luot": 2,
-"chep": "Nó thấy mình rồi, dễ trái, dễ trái ngay.",
-"sai_khong_dau": 0.222
-},
-"2-5": {
-"luot": 0,
-"chep": "Để em đọc con số cuối, đừng ai cản em.",
-"sai_khong_dau": 0.0
-},
-"2-6": {
-"luot": 0,
-"chep": "Em không bỏ họ lại. Anh lái đi. Em mở cửa.",
-"sai_khong_dau": 0.0
-},
-"2-7": {
-"luot": 1,
-"chep": "Chị ấy vẫn để radio bật, chỉ là không ai trả lời nữa.",
-"sai_khong_dau": 0.0
-},
-"2-8": {
-"luot": 0,
-"chep": "Em nhớ tiếng mưa hồi còn thành phố",
-"sai_khong_dau": 0.0
-},
-"2-9": {
-"luot": 1,
-"chep": "Anh cười kìa, lần đầu trong tuần đấy.",
-"sai_khong_dau": 0.0
-},
-"2-10": {
-"luot": 2,
-"chep": "Nghe gió, em quay lại ngay, giữ trà nóng cho em nhé!",
-"sai_khong_dau": 0.083
-},
-"3-1": {
-"luot": 0,
-"chep": "Chậm thôi, cái máy này già hơn cậu đấy.",
-"sai_khong_dau": 0.0
-},
-"3-2": {
-"luot": 1,
-"chep": "Rót cho tôi nửa cốc, nửa kia để dành cho nó.",
-"sai_khong_dau": 0.0
-},
-"3-3": {
-"luot": 0,
-"chep": "Tôi để kính trên đầu à, thế mà tìm cả buổi sáng.",
-"sai_khong_dau": 0.0
-},
-"3-4": {
-"luot": 2,
-"chep": "Châu sắc mà biết nói thì nó mắng tôi trước tiên.",
-"sai_khong_dau": 0.182
-},
-"3-5": {
-"luot": 0,
-"chep": "Đạp ga đi, đừng có nhìn tôi nhìn đường ấy.",
-"sai_khong_dau": 0.0
-},
-"3-6": {
-"luot": 2,
-"chep": "Nước chàng vào khoang rồi, đưa tôi cái cờ lê lớn.",
-"sai_khong_dau": 0.091
-},
-"3-7": {
-"luot": 0,
-"chep": "Bà ấy thích ngồi ghế này lắm, tôi chưa nở tháo nó ra.",
-"sai_khong_dau": 0.0
-},
-"3-8": {
-"luot": 1,
-"chep": "tuổi tôi, tiến người ta nhiều hơn đóng rồi.",
-"sai_khong_dau": 0.111
-},
-"3-9": {
-"luot": 0,
-"chep": "Tôi ở lại giữ cần gạc. Mấy đứa đi đi.",
-"sai_khong_dau": 0.1
-},
-"3-10": {
-"luot": 0,
-"chep": "Còn một con óc là con sửa được.",
-"sai_khong_dau": 0.0
-},
-"4-1": {
-"luot": 1,
-"chep": "Tôi đang ở mặt tối của mặt Trăng, dưỡng khí còn 4 giờ.",
-"sai_khong_dau": 0.0
-},
-"4-2": {
-"luot": 2,
-"chep": "Từ đây nhìn xuống, thành phố chỉ bằng một hạt cát.",
-"sai_khong_dau": 0.0
-},
-"4-3": {
-"luot": 0,
-"chep": "có gì đó vừa gõ vào phỏ trạm từ bên ngoài.",
-"sai_khong_dau": 0.091
-},
-"4-4": {
-"luot": 0,
-"chep": "Đừng tắt máy làm ơn nói tiếp đi",
-"sai_khong_dau": 0.0
-},
-"4-5": {
-"luot": 2,
-"chep": "áp suất đàn tụt, tôi phải đóng khoang số 2.",
-"sai_khong_dau": 0.1
-},
-"4-6": {
-"luot": 2,
-"chep": "Nó chế hết các vị sao rồi, nó đang tới.",
-"sai_khong_dau": 0.0
-},
-"4-7": {
-"luot": 0,
-"chep": "300 ngày không nghe tiếng người, tôi quên mất sạm mình.",
-"sai_khong_dau": 0.083
-},
-"4-8": {
-"luot": 2,
-"chep": "Nếu tôi không về, hãy giữ giúp tôi chậu cây ấy.",
-"sai_khong_dau": 0.0
-},
-"4-9": {
-"luot": 1,
-"chep": "Nghe thấy rồi, tất nhiên thấy mọi người rồi.",
-"sai_khong_dau": 0.222
-},
-"4-10": {
-"luot": 2,
-"chep": "Bật đèn pha lên đi, tôi sẽ nhìn thấy.",
-"sai_khong_dau": 0.0
-},
-"5-1": {
-"luot": 1,
-"chep": "Động cơ ổn, đường phí trước hẹp.",
-"sai_khong_dau": 0.143
-},
-"5-2": {
-"luot": 1,
-"chep": "Tôi nhớ con đường này năm 1998.",
-"sai_khong_dau": 0.0
-},
-"5-3": {
-"luot": 0,
-"chep": "Kệ phí sau 3 mục tiêu.",
-"sai_khong_dau": 0.333
-},
-"5-4": {
-"luot": 2,
-"chep": "Nóng quá, dầu đang xôi.",
-"sai_khong_dau": 0.2
-},
-"5-5": {
-"luot": 0,
-"chep": "Đó không lùi.",
-"sai_khong_dau": 0.333
-},
-"5-6": {
-"luot": 1,
-"chep": "Nằm chắc tôi đứng dậy đây.",
-"sai_khong_dau": 0.167
-},
-"5-7": {
-"luot": 1,
-"chep": "còn 4 phần trăm đủ trong 1 chuyến.",
-"sai_khong_dau": 0.125
-},
-"5-8": {
-"luot": 0,
-"chep": "Cho tôi nghỉ một chút, rồi đi tiếp.",
-"sai_khong_dau": 0.0
-},
-"5-9": {
-"luot": 2,
-"chep": "Cậu về rồi, để tôi vẫn bật.",
-"sai_khong_dau": 0.143
-},
-"5-10": {
-"luot": 0,
-"chep": "Quay bên còn chỗ. Lên đi!",
-"sai_khong_dau": 0.4
-},
-"6-1": {
-"luot": 2,
-"chep": "Xin chào công dân, đèn hành lang đã được bật.",
-"sai_khong_dau": 0.0
-},
-"6-2": {
-"luot": 0,
-"chep": "Lối bên trái hiện đang chống. Mời quý vị di chuyển.",
-"sai_khong_dau": 0.091
-},
-"6-3": {
-"luot": 1,
-"chep": "yêu cầu của anh đã bị từ chối. Xin cảm ơn anh đã chờ.",
-"sai_khong_dau": 0.0
-},
-"6-4": {
-"luot": 0,
-"chep": "Chúng tôi không ghét con người. Chúng tôi chỉ xếp lại.",
-"sai_khong_dau": 0.0
-},
-"6-5": {
-"luot": 2,
-"chep": "Anh còn 60 giây để tắt máy chiếc xe đó.",
-"sai_khong_dau": 0.0
-},
-"6-6": {
-"luot": 0,
-"chep": "sai số lớn nhất của thành phố này là các vị.",
-"sai_khong_dau": 0.0
-},
-"6-7": {
-"luot": 1,
-"chep": "Hãy yên tâm. Sẽ không còn ai phải lựa chọn nữa.",
-"sai_khong_dau": 0.0
-},
-"6-8": {
-"luot": 0,
-"chep": "giấc ngủ dài rất dễ chịu, xin mời nằm xuống.",
-"sai_khong_dau": 0.0
-},
-"6-9": {
-"luot": 1,
-"chep": "phát hiện biến số không xác định đang tính lại.",
-"sai_khong_dau": 0.0
-},
-"6-10": {
-"luot": 0,
-"chep": "điều này không có trong mô hình, không có trong mô hình.",
-"sai_khong_dau": 0.0
-},
-"7-1": {
-"luot": 1,
-"chep": "Lấy giúp tôi cái hộp nhỏ ngăn dưới cùng ấy.",
-"sai_khong_dau": 0.0
-},
-"7-2": {
-"luot": 1,
-"chep": "Bài học đầu tiên, máy móc không biết nói dối. Người thì có.",
-"sai_khong_dau": 0.0
-},
-"7-3": {
-"luot": 2,
-"chep": "Tôi đã vẽ ra nó, mỗi con ốc, mỗi dòng lệnh.",
-"sai_khong_dau": 0.0
-},
-"7-4": {
-"luot": 0,
-"chep": "học cho của tôi không đứa nào về lớp nữa.",
-"sai_khong_dau": 0.1
-},
-"7-5": {
-"luot": 0,
-"chep": "Đừng mở, tôi xin cậu, đừng mở cánh cửa đó.",
-"sai_khong_dau": 0.0
-},
-"7-6": {
-"luot": 1,
-"chep": "Nó nhớ mặt tôi bao nhiêu năm, nó vẫn nhớ.",
-"sai_khong_dau": 0.0
-},
-"7-7": {
-"luot": 1,
-"chep": "Đưa tôi viên phấn. Tôi chỉ cho cậu chỗ yếu của nó.",
-"sai_khong_dau": 0.0
-},
-"7-8": {
-"luot": 0,
-"chep": "Tôi sai một lần rồi. Lần này thì không.",
-"sai_khong_dau": 0.0
-},
-"7-9": {
-"luot": 2,
-"chep": "Cậu cầm bút giống bố cậu lắm.",
-"sai_khong_dau": 0.0
-},
-"7-10": {
-"luot": 0,
-"chep": "Chả nguội rồi. Nhưng ngồi với nhau thế này là đủ.",
-"sai_khong_dau": 0.091
-},
-"8-1": {
-"luot": 0,
-"chep": "đeo động tư điểm qua, giọ này sẽ nào cũng bay.",
-"sai_khong_dau": 0.182
-},
-"8-2": {
-"luot": 1,
-"chep": "Đựng gân bẹp đi, tái cầu tìm hệt rồi!",
-"sai_khong_dau": 0.111
-},
-"8-3": {
-"luot": 1,
-"chep": "Tuyết lỡ, nẹp sắc và vật đả.",
-"sai_khong_dau": 0.429
-},
-"8-4": {
-"luot": 1,
-"chep": "Tắt coi đi. Muốn cả quán nguôi độ xuống.",
-"sai_khong_dau": 0.3
-},
-"8-5": {
-"luot": 0,
-"chep": "Người hái xe lên đeo, tôi điểm được bộng xe xuộng.",
-"sai_khong_dau": 0.273
-},
-"8-6": {
-"luot": 1,
-"chep": "Tôi vận thấp đêm. Lời có ai còn đi trong đó.",
-"sai_khong_dau": 0.182
-},
-"8-7": {
-"luot": 0,
-"chep": "Đừng mơ cộp một lần thôi. Quả là không quay lại.",
-"sai_khong_dau": 0.182
-},
-"8-8": {
-"luot": 0,
-"chep": "Théo cọc đỏ, mất cọc đỏ là dưng xé.",
-"sai_khong_dau": 0.0
-},
-"8-9": {
-"luot": 2,
-"chep": "Báo nhiều năm, rồi mời con người hỏi tín tôi.",
-"sai_khong_dau": 0.2
-},
-"8-10": {
-"luot": 0,
-"chep": "Cầm lại cái khắng này, đi đương cho ẩm.",
-"sai_khong_dau": 0.222
-},
-"9-1": {
-"luot": 2,
-"chep": "Đền chói quá. Đây là 5 bao nhiêu?",
-"sai_khong_dau": 0.0
-},
-"9-2": {
-"luot": 1,
-"chep": "Tôi không cảm thấy chân mình.",
-"sai_khong_dau": 0.0
-},
-"9-3": {
-"luot": 1,
-"chep": "Kiểu người khác đâu, có 40 khoảng cơ mà.",
-"sai_khong_dau": 0.1
-},
-"9-4": {
-"luot": 0,
-"chep": "Ai tắt khoan của họ? Trả lời tôi đi.",
-"sai_khong_dau": 0.111
-},
-"9-5": {
-"luot": 1,
-"chep": "Bạn vẽ gốc nằm trong đầu tôi. Chào tôi giấy bút.",
-"sai_khong_dau": 0.091
-},
-"9-6": {
-"luot": 0,
-"chep": "Nguồn phụ ở dưới sàn, tấm thứ ba từ trái sàn.",
-"sai_khong_dau": 0.091
-},
-"9-7": {
-"luot": 2,
-"chep": "Các nguồn đi, nó đang đọc ngược dữ liệu.",
-"sai_khong_dau": 0.111
-},
-"9-8": {
-"luot": 0,
-"chep": "Còn 2 phút. Tôi cần đúng 2 phút thôi.",
-"sai_khong_dau": 0.0
-},
-"9-9": {
-"luot": 0,
-"chep": "Tôi xây nơi này, tôi sẽ tự tay đống nó lại.",
-"sai_khong_dau": 0.0
-},
-"9-10": {
-"luot": 0,
-"chep": "Tôi ngủ đủ rồi. Đi thôi.",
-"sai_khong_dau": 0.0
-},
-"10-1": {
-"luot": 0,
-"chep": "Khải, nếu con nghe được thì bố đang ở kho số 4.",
-"sai_khong_dau": 0.0
-},
-"10-2": {
-"luot": 2,
-"chep": "Chiếc xe còn tốt, bố dấu chia ở chỗ cũ.",
-"sai_khong_dau": 0.1
-},
-"10-3": {
-"luot": 1,
-"chep": "Chúng nó đến cửa rồi, bố phải nói nhanh.",
-"sai_khong_dau": 0.0
-},
-"10-4": {
-"luot": 0,
-"chep": "Đừng quay lại tìm bố, nghe chưa, đừng quay lại.",
-"sai_khong_dau": 0.0
-},
-"10-5": {
-"luot": 1,
-"chep": "Hôm nay sinh nhật con, bố hát rở lắm nên thôi nhé!",
-"sai_khong_dau": 0.083
-},
-"10-6": {
-"luot": 0,
-"chep": "Bố xin lỗi vì đã không về ăn cơm.",
-"sai_khong_dau": 0.0
-},
-"10-7": {
-"luot": 1,
-"chep": "2 đèn vàng, thấy 2 đèn vàng là bố còn ở đó.",
-"sai_khong_dau": 0.0
-},
-"10-8": {
-"luot": 2,
-"chep": "bố sẽ giữ cánh cửa này đến cùng.",
-"sai_khong_dau": 0.0
-},
-"10-9": {
-"luot": 1,
-"chep": "Con cầm vô lang rồi à? Bố biết ngay mà.",
-"sai_khong_dau": 0.0
-},
-"10-10": {
-"luot": 0,
-"chep": "Mẹ con cười to lắm, con giống mẹ ở chỗ đó.",
-"sai_khong_dau": 0.0
-},
-"11-1": {
-"luot": 2,
-"chep": "Xin phép, tôi ngồi đây được chứ?",
-"sai_khong_dau": 0.0
-},
-"11-2": {
-"luot": 1,
-"chep": "Tôi chỉ đi nhờ một đoạn đến chỗ hết đường dày.",
-"sai_khong_dau": 0.091
-},
-"11-3": {
-"luot": 1,
-"chep": "Anh có chắc hôm qua mình đếm đủ người không?",
-"sai_khong_dau": 0.0
-},
-"11-4": {
-"luot": 0,
-"chep": "Phong bì nay xin đừng mở trước khi đèn tắt lần thứ ba.",
-"sai_khong_dau": 0.0
-},
-"11-5": {
-"luot": 2,
-"chep": "Cảm ơn anh đã giữ chỗ. Lâu rồi không ai làm thế.",
-"sai_khong_dau": 0.0
-},
-"11-6": {
-"luot": 1,
-"chep": "Chào của ông cụ rất ngon! Xin gửi lời khen!",
-"sai_khong_dau": 0.1
-},
-"11-7": {
-"luot": 2,
-"chep": "Tôi từng có một thành phố, nó cũng sáng đèn như thế này.",
-"sai_khong_dau": 0.0
-},
-"11-8": {
-"luot": 0,
-"chep": "Vì ta quên tôi nhanh hơn, tôi tưởng.",
-"sai_khong_dau": 0.125
-},
-"11-9": {
-"luot": 2,
-"chep": "Đừng nhìn vào cướng. Lại đi. Lại thẳng đi.",
-"sai_khong_dau": 0.111
-},
-"11-10": {
-"luot": 1,
-"chep": "Mọi lần ra tôi rồi, anh phải để tôi xuống ngay.",
-"sai_khong_dau": 0.091
-},
-"12-1": {
-"luot": 1,
-"chep": "Xe đẹp đấy, bỏ lại đây là vừa",
-"sai_khong_dau": 0.111
-},
-"12-2": {
-"luot": 0,
-"chep": "Biển gì rõ thế kia? Hay anh không biết chữ?",
-"sai_khong_dau": 0.1
-},
-"12-3": {
-"luot": 2,
-"chep": "một ca nước hai bình ác quy, hôm nay tôi dưu tính.\"",
-"sai_khong_dau": 0.167
-},
-"12-4": {
-"luot": 0,
-"chep": "Sao mạc trọng lắm, nhưng đường thì chỉ có một và nó là của tôi.\"",
-"sai_khong_dau": 0.133
-},
-"12-5": {
-"luot": 1,
-"chep": "Ai cho chúng nó qua cộng, đuổi theo ngay.",
-"sai_khong_dau": 0.0
-},
-"12-6": {
-"luot": 1,
-"chep": "Đập nát cặp điện dàng đó cho tôi.",
-"sai_khong_dau": 0.25
-},
-"12-7": {
-"luot": 0,
-"chep": "Tại vì dưới các thế kia, lùi lại lùi lại.",
-"sai_khong_dau": 0.3
-},
-"12-8": {
-"luot": 0,
-"chep": "Này, đừng bỏ tôi ở đây, tôi trả lại hết mà.",
-"sai_khong_dau": 0.0
-},
-"12-9": {
-"luot": 0,
-"chep": "được đu một dòng thua thi để lại chiều khóa.",
-"sai_khong_dau": 0.3
-},
-"12-10": {
-"luot": 0,
-"chep": "Tôi nở các anh một mạng, tôi không quên đâu.",
-"sai_khong_dau": 0.0
-},
-"13-1": {
-"luot": 2,
-"chep": "nước diễn chia đều, trẻ con trước, người già sau.",
-"sai_khong_dau": 0.1
-},
-"13-2": {
-"luot": 2,
-"chep": "làn tôi không hỏi khách từ đâu tới, chỉ hỏi đã ăn gì chưa?",
-"sai_khong_dau": 0.071
-},
-"13-3": {
-"luot": 2,
-"chep": "Không ai đi đâu cả, đây là đất của chúng tôi.",
-"sai_khong_dau": 0.0
-},
-"13-4": {
-"luot": 0,
-"chep": "Đốt đốt lên để chúng thấy mình còn đông.",
-"sai_khong_dau": 0.111
-},
-"13-5": {
-"luot": 2,
-"chep": "Bảo cát tới rồi, kéo hết trẻ con vào hầm.",
-"sai_khong_dau": 0.0
-},
-"13-6": {
-"luot": 2,
-"chep": "Còn thiếu ba người, ai thấy nhà thằng Tí đâu?",
-"sai_khong_dau": 0.0
-},
-"13-7": {
-"luot": 1,
-"chep": "Cái cây này, tôi chồng ngày con trai tôi đi.",
-"sai_khong_dau": 0.1
-},
-"13-8": {
-"luot": 0,
-"chep": "Mưa cuối cùng là 4 năm trước, tôi còn nhớ mùi đất.",
-"sai_khong_dau": 0.0
-},
-"13-9": {
-"luot": 1,
-"chep": "Ăn đi cháu, đường còn dài mà.",
-"sai_khong_dau": 0.0
-},
-"13-10": {
-"luot": 0,
-"chep": "Lần sau ghé qua, nhớ bấm còi 2 tiếng nhé!",
-"sai_khong_dau": 0.0
-},
-"14-1": {
-"luot": 2,
-"chep": "Ngồi xuống cờ chậm theo nhịp tay tôi.",
-"sai_khong_dau": 0.125
-},
-"14-2": {
-"luot": 2,
-"chep": "Vết này nhẹ, 2 ngày nữa là cầm lái được.",
-"sai_khong_dau": 0.0
-},
-"14-3": {
-"luot": 0,
-"chep": "giữ chặt tay anh ấy, đèn, đưa tôi thêm đèn.",
-"sai_khong_dau": 0.0
-},
-"14-4": {
-"luot": 0,
-"chep": "Mạch yếu quá, dừng xe lại ngay cho tôi.",
-"sai_khong_dau": 0.0
-},
-"14-5": {
-"luot": 0,
-"chep": "Ở đây tôi quyết không ai được xuống dường.",
-"sai_khong_dau": 0.111
-},
-"14-6": {
-"luot": 2,
-"chep": "Thước còn đủ cho 6 người, tôi sẽ chọn và tôi chịu trách nhiệm.\"",
-"sai_khong_dau": 0.0
-},
-"14-7": {
-"luot": 1,
-"chep": "Tôi sửa tay 3 lần rồi, vẫn thấy lạnh.",
-"sai_khong_dau": 0.111
-},
-"14-8": {
-"luot": 0,
-"chep": "Tôi không cứu được tất cả, tôi biết nhưng vẫn đau.\"",
-"sai_khong_dau": 0.0
-},
-"14-9": {
-"luot": 2,
-"chep": "Tốt rồi, em bé khóc to lắm, nghe này.",
-"sai_khong_dau": 0.0
-},
-"14-10": {
-"luot": 1,
-"chep": "Anh ngủ đi, tôi trực đêm nay.",
-"sai_khong_dau": 0.0
-},
-"15-1": {
-"luot": 2,
-"chep": "số 7 nghe, đường chống giữ 50.",
-"sai_khong_dau": 0.125
-},
-"15-2": {
-"luot": 1,
-"chep": "Lúc sau hơi mềm, dừng ở móc tới tôi kiểm tra.",
-"sai_khong_dau": 0.091
-},
-"15-3": {
-"luot": 0,
-"chep": "Anh gọi đó là lái xe à, bà tôi lái còn nhanh hơn.",
-"sai_khong_dau": 0.0
-},
-"15-4": {
-"luot": 2,
-"chep": "Cứ từ từ thôi số 9, tận thể nó cho anh mà.",
-"sai_khong_dau": 0.0
-},
-"15-5": {
-"luot": 2,
-"chep": "Bên phải, bên phải kia, bể lại.",
-"sai_khong_dau": 0.0
-},
-"15-6": {
-"luot": 1,
-"chep": "Mất phanh rồi, tránh ra hết cho tôi.",
-"sai_khong_dau": 0.0
-},
-"15-7": {
-"luot": 1,
-"chep": "Số 7 dẫn đầu. Ai theo được thì theo.",
-"sai_khong_dau": 0.0
-},
-"15-8": {
-"luot": 2,
-"chep": "Tôi chặn đường này, đoàn xe cứ đi tiếp.",
-"sai_khong_dau": 0.0
-},
-"15-9": {
-"luot": 2,
-"chep": "Này, lúc nãy cậu làm tốt lắm.",
-"sai_khong_dau": 0.0
-},
-"15-10": {
-"luot": 0,
-"chep": "Mặt trời lên rồi, đẹp thật đấy!",
-"sai_khong_dau": 0.0
-},
-"16-1": {
-"luot": 1,
-"chep": "Anh ơi, đèn dầu nháy đỏ. Đò là tốt hay xấu ạ?",
-"sai_khong_dau": 0.0
-},
-"16-2": {
-"luot": 2,
-"chep": "Em lại chiếc này được có 2 hôm thôi đấy.",
-"sai_khong_dau": 0.0
-},
-"16-3": {
-"luot": 0,
-"chep": "Nó đuổi theo em, nó đuổi theo em thật rồi",
-"sai_khong_dau": 0.0
-},
-"16-4": {
-"luot": 2,
-"chep": "Số 9 đây, cầu đang sập, em phải làm gì?",
-"sai_khong_dau": 0.0
-},
-"16-5": {
-"luot": 0,
-"chep": "số 9 đã vào hàng cách xe trước 30 mét.",
-"sai_khong_dau": 0.0
-},
-"16-6": {
-"luot": 0,
-"chep": "Em ghi lại hết rồi, sẵn nước cả bánh mì.",
-"sai_khong_dau": 0.1
-},
-"16-7": {
-"luot": 1,
-"chep": "Em làm được, để em cho bọn trẻ qua.",
-"sai_khong_dau": 0.0
-},
-"16-8": {
-"luot": 2,
-"chep": "Lần này em không quay đầu đầu",
-"sai_khong_dau": 0.0
-},
-"16-9": {
-"luot": 0,
-"chep": "Qua rồi, mọi người thấy không? Em qua rồi!",
-"sai_khong_dau": 0.0
-},
-"16-10": {
-"luot": 0,
-"chep": "Mẹ em mà thấy cạnh này chắc bản ất mất.",
-"sai_khong_dau": 0.2
-},
-"17-1": {
-"luot": 2,
-"chep": "Ba tôi hãy để đèn hiên, ông sợ tôi về khuya.",
-"sai_khong_dau": 0.0
-},
-"17-2": {
-"luot": 2,
-"chep": "Tôi giữ tấm ảnh này từ hồi 7 tuổi.",
-"sai_khong_dau": 0.0
-},
-"17-3": {
-"luot": 0,
-"chep": "Giọng ông không giống nữa, nhưng ông vẫn gọi đúng tên tôi.",
-"sai_khong_dau": 0.0
-},
-"17-4": {
-"luot": 2,
-"chep": "Ba ơi con lớn rồi, ba có nhận ra không?",
-"sai_khong_dau": 0.0
-},
-"17-5": {
-"luot": 1,
-"chep": "Đây 3 lạnh ngắt để con nắm cho ấm.",
-"sai_khong_dau": 0.111
-},
-"17-6": {
-"luot": 0,
-"chep": "Mình về nhà thôi, ba, con mở sẵn cửa rồi.",
-"sai_khong_dau": 0.0
-},
-"17-7": {
-"luot": 1,
-"chep": "Đừng bán, ông ấy là ba tôi.",
-"sai_khong_dau": 0.0
-},
-"17-8": {
-"luot": 0,
-"chep": "Mắt ông đổi màu rồi, ba nhìn con này.",
-"sai_khong_dau": 0.0
-},
-"17-9": {
-"luot": 2,
-"chep": "Các anh cứ đi, tôi ở lại với ba tôi.",
-"sai_khong_dau": 0.0
-},
-"17-10": {
-"luot": 1,
-"chep": "Ông không phải cái máy, ông có tên.",
-"sai_khong_dau": 0.0
-},
-"18-1": {
-"luot": 1,
-"chep": "Một đoàn nữa à? Ở đây hết vườn rồi.",
-"sai_khong_dau": 0.2
-},
-"18-2": {
-"luot": 2,
-"chep": "tôi kỷ giấy cả đêm, tây không còn cảm giác.",
-"sai_khong_dau": 0.0
-},
-"18-3": {
-"luot": 2,
-"chep": "Lò sưới còn chạy đến thứ 5, sau đó thì tôi không biết.",
-"sai_khong_dau": 0.0
-},
-"18-4": {
-"luot": 0,
-"chep": "Mọi người bầu tôi, vì không ai khác muốn làm.",
-"sai_khong_dau": 0.0
-},
-"18-5": {
-"luot": 2,
-"chep": "Đừng chân lấn, phụ nữ và trẻ em lên trước.",
-"sai_khong_dau": 0.1
-},
-"18-6": {
-"luot": 2,
-"chep": "Ai mở kho thấp, đóng lại, đóng lại ngay.",
-"sai_khong_dau": 0.111
-},
-"18-7": {
-"luot": 2,
-"chep": "Tôi hứa với họ sẽ có mùa xuân. Tôi đã nói dối.\"",
-"sai_khong_dau": 0.0
-},
-"18-8": {
-"luot": 1,
-"chep": "Tên những người ra đi, tôi viết hết lên tường này.",
-"sai_khong_dau": 0.0
-},
-"18-9": {
-"luot": 1,
-"chep": "Tôi sẽ ra nói chuyện với họ, một mình tôi thôi.",
-"sai_khong_dau": 0.0
-},
-"18-10": {
-"luot": 1,
-"chep": "đồn reo bà hồi thì tất cả cùng đi, không bỏ ai.",
-"sai_khong_dau": 0.083
-},
-"19-1": {
-"luot": 0,
-"chep": "Tôi nhờ ánh đèn này, tôi không nhớ vì sao.",
-"sai_khong_dau": 0.0
-},
-"19-2": {
-"luot": 0,
-"chep": "Bàn tay này nặng, tôi phải cầm cốc thật khẽ.",
-"sai_khong_dau": 0.0
-},
-"19-3": {
-"luot": 0,
-"chep": "Trong gương không có ai tôi quen.",
-"sai_khong_dau": 0.0
-},
-"19-4": {
-"luot": 1,
-"chep": "Tôi từng có nhịp tim, tôi đếm nó mỗi đêm.",
-"sai_khong_dau": 0.0
-},
-"19-5": {
-"luot": 0,
-"chep": "Còn cao bằng 3 rồi, đúng 39 bậc thước.",
-"sai_khong_dau": 0.0
-},
-"19-6": {
-"luot": 2,
-"chep": "Bà vẫn giữ bài hát đó, bà hát còn nghe nhé!",
-"sai_khong_dau": 0.0
-},
-"19-7": {
-"luot": 0,
-"chep": "Lùi ra sau ba, lệnh của họ đang vào đầu ba.",
-"sai_khong_dau": 0.0
-},
-"19-8": {
-"luot": 1,
-"chep": "Tắt nguồn chính đi, nhanh trước khi tôi quên con.",
-"sai_khong_dau": 0.0
-},
-"19-9": {
-"luot": 0,
-"chep": "Tôi không phải mẫu số không, tôi là một người cha.",
-"sai_khong_dau": 0.0
-},
-"19-10": {
-"luot": 0,
-"chep": "Cánh cửa này tôi giữ được.",
-"sai_khong_dau": 0.0
-},
-"20-1": {
-"luot": 0,
-"chep": "Trật tự không cần được yêu, chỉ cần được tung theo.",
-"sai_khong_dau": 0.091
-},
-"20-2": {
-"luot": 1,
-"chep": "Các anh gọi đó là tự do, tôi gọi đó là tiếng ồn.",
-"sai_khong_dau": 0.0
-},
-"20-3": {
-"luot": 0,
-"chep": "Mở cổng, tôi sẽ không nói lần thứ 2.",
-"sai_khong_dau": 0.0
-},
-"20-4": {
-"luot": 2,
-"chep": "Bình đoàn hát thiết đã ở sau lưng các Android.",
-"sai_khong_dau": 0.273
-},
-"20-5": {
-"luot": 0,
-"chep": "Ai trả lẫn rút lùi, bước lên đây.",
-"sai_khong_dau": 0.25
-},
-"20-6": {
-"luot": 0,
-"chep": "Nghiền nát chiếc xe tại đó cho ta.",
-"sai_khong_dau": 0.0
-},
-"20-7": {
-"luot": 1,
-"chep": "Mặt nã này đã nuôi ta 19 năm.",
-"sai_khong_dau": 0.0
-},
-"20-8": {
-"luot": 0,
-"chep": "ta cũng từng là thở máy trước ngày trời đỏ.",
-"sai_khong_dau": 0.0
-},
-"20-9": {
-"luot": 0,
-"chep": "Không còn ai gọi tên ta nữa.",
-"sai_khong_dau": 0.0
-},
-"20-10": {
-"luot": 1,
-"chep": "ta đã thắng mọi trận, và ta chẳng còn gì.",
-"sai_khong_dau": 0.0
-},
-"21-1": {
-"luot": 0,
-"chep": "Tram tỉnh lặng gọi mặt đất, chúng tôi còn 90 người.",
-"sai_khong_dau": 0.0
-},
-"21-2": {
-"luot": 0,
-"chep": "Trên này không có gió, giấu chân để lại là còn mãi.",
-"sai_khong_dau": 0.083
-},
-"21-3": {
-"luot": 1,
-"chep": "các người đốt trái đất rồi lên đây xin ảnh nhờ.",
-"sai_khong_dau": 0.091
-},
-"21-4": {
-"luot": 2,
-"chep": "Tắt vũ khí đi, rồi chúng ta mới nói chuyện.",
-"sai_khong_dau": 0.0
-},
-"21-5": {
-"luot": 0,
-"chep": "Bởi máy vòng số 3, tất cả đuổi mũ vào.",
-"sai_khong_dau": 0.4
-},
-"21-6": {
-"luot": 1,
-"chep": "Nó đang núp lưỡng chân trời, nộ máy đi hết đi.",
-"sai_khong_dau": 0.182
-},
-"21-7": {
-"luot": 0,
-"chep": "Người mặt trang không quỷ chưa bao giờ.",
-"sai_khong_dau": 0.0
-},
-"21-8": {
-"luot": 0,
-"chep": "Hôm nay ta bắn chú một hướng.",
-"sai_khong_dau": 0.143
-},
-"21-9": {
-"luot": 1,
-"chep": "Cháu tôi chưa từng thấy mưa, kể cho nó nghe đi.",
-"sai_khong_dau": 0.0
-},
-"21-10": {
-"luot": 0,
-"chep": "Chị xanh đầu tiên của chúng tôi, tặng các anh.",
-"sai_khong_dau": 0.1
-},
-"22-1": {
-"luot": 0,
-"chep": "Cái này là gì? Mềm quá?",
-"sai_khong_dau": 0.0
-},
-"22-2": {
-"luot": 0,
-"chep": "Vì sao nước rơi từ trên trời.",
-"sai_khong_dau": 0.0
-},
-"22-3": {
-"luot": 0,
-"chep": "Em biết đêm 1, 2, 3, 7.",
-"sai_khong_dau": 0.0
-},
-"22-4": {
-"luot": 0,
-"chep": "Chú bảy cười, em làm chú cười.",
-"sai_khong_dau": 0.0
-},
-"22-5": {
-"luot": 0,
-"chep": "Tôi quá, có ai ở đó không?",
-"sai_khong_dau": 0.0
-},
-"22-6": {
-"luot": 1,
-"chep": "Đừng theo pin của em! Em ngon mà!",
-"sai_khong_dau": 0.25
-},
-"22-7": {
-"luot": 1,
-"chep": "Mẹ em, là số mấy ạ?",
-"sai_khong_dau": 0.0
-},
-"22-8": {
-"luot": 0,
-"chep": "Bạn ấy ngủ, bạn ấy không dậy nữa.",
-"sai_khong_dau": 0.0
-},
-"22-9": {
-"luot": 0,
-"chep": "Em tên là 22, xin chào!",
-"sai_khong_dau": 0.0
-},
-"22-10": {
-"luot": 1,
-"chep": "Em giữ cái ốc này cho anh khải.",
-"sai_khong_dau": 0.0
-}
+ "1-1": {
+  "luot": 1,
+  "chep": "Đừng tắt đèn để tôi xem lại hộp cầu trì.",
+  "sai_khong_dau": 0.1
+ },
+ "1-2": {
+  "luot": 0,
+  "chep": "Thành phố số 9 ngủ rồi, chỉ còn cái gà ra này thức.",
+  "sai_khong_dau": 0.167
+ },
+ "1-3": {
+  "luot": 1,
+  "chep": "Hoàn đã, Kim Đồng Hồ đang chạy ngược.",
+  "sai_khong_dau": 0.125
+ },
+ "1-4": {
+  "luot": 2,
+  "chep": "Lùi lại, đừng ai chạm vào sợi dây ấy.",
+  "sai_khong_dau": 0.0
+ },
+ "1-5": {
+  "luot": 1,
+  "chep": "Khóa cửa gà ra, tôi đưa châu sắp ra ngoài.",
+  "sai_khong_dau": 0.444
+ },
+ "1-6": {
+  "luot": 2,
+  "chep": "Còn 7 ngày, bắt đầu ngay bây giờ.",
+  "sai_khong_dau": 0.0
+ },
+ "1-7": {
+  "luot": 1,
+  "chep": "Tôi chưa ngủ, cho tôi ngồi yên một lát thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "1-8": {
+  "luot": 2,
+  "chep": "bố tôi từng ngồi đúng chỗ này 20 năm trước.",
+  "sai_khong_dau": 0.182
+ },
+ "1-9": {
+  "luot": 1,
+  "chep": "Nổ rồi, nghe này nó chạy đều rồi.",
+  "sai_khong_dau": 0.0
+ },
+ "1-10": {
+  "luot": 1,
+  "chep": "Tốt lắm, châu sắt, mình còn đi được.",
+  "sai_khong_dau": 0.125
+ },
+ "2-1": {
+  "luot": 2,
+  "chep": "Em đánh dấu đường về rồi. Ba điểm cách nhau một cây số.",
+  "sai_khong_dau": 0.0
+ },
+ "2-2": {
+  "luot": 2,
+  "chep": "Tín hiệu này lặp lại đúng 11C một lần.",
+  "sai_khong_dau": 0.091
+ },
+ "2-3": {
+  "luot": 0,
+  "chep": "Nhanh lên anh khải, cửa hầm sắp khép rồi.",
+  "sai_khong_dau": 0.0
+ },
+ "2-4": {
+  "luot": 2,
+  "chep": "Nó thấy mình rồi, dễ trái, dễ trái ngay.",
+  "sai_khong_dau": 0.222
+ },
+ "2-5": {
+  "luot": 0,
+  "chep": "Để em đọc con số cuối, đừng ai cản em.",
+  "sai_khong_dau": 0.0
+ },
+ "2-6": {
+  "luot": 0,
+  "chep": "Em không bỏ họ lại. Anh lái đi. Em mở cửa.",
+  "sai_khong_dau": 0.0
+ },
+ "2-7": {
+  "luot": 1,
+  "chep": "Chị ấy vẫn để radio bật, chỉ là không ai trả lời nữa.",
+  "sai_khong_dau": 0.0
+ },
+ "2-8": {
+  "luot": 0,
+  "chep": "Em nhớ tiếng mưa hồi còn thành phố",
+  "sai_khong_dau": 0.0
+ },
+ "2-9": {
+  "luot": 1,
+  "chep": "Anh cười kìa, lần đầu trong tuần đấy.",
+  "sai_khong_dau": 0.0
+ },
+ "2-10": {
+  "luot": 2,
+  "chep": "Nghe gió, em quay lại ngay, giữ trà nóng cho em nhé!",
+  "sai_khong_dau": 0.083
+ },
+ "3-1": {
+  "luot": 0,
+  "chep": "Chậm thôi, cái máy này già hơn cậu đấy.",
+  "sai_khong_dau": 0.0
+ },
+ "3-2": {
+  "luot": 1,
+  "chep": "Rót cho tôi nửa cốc, nửa kia để dành cho nó.",
+  "sai_khong_dau": 0.0
+ },
+ "3-3": {
+  "luot": 0,
+  "chep": "Tôi để kính trên đầu à, thế mà tìm cả buổi sáng.",
+  "sai_khong_dau": 0.0
+ },
+ "3-4": {
+  "luot": 2,
+  "chep": "Châu sắc mà biết nói thì nó mắng tôi trước tiên.",
+  "sai_khong_dau": 0.182
+ },
+ "3-5": {
+  "luot": 0,
+  "chep": "Đạp ga đi, đừng có nhìn tôi nhìn đường ấy.",
+  "sai_khong_dau": 0.0
+ },
+ "3-6": {
+  "luot": 2,
+  "chep": "Nước chàng vào khoang rồi, đưa tôi cái cờ lê lớn.",
+  "sai_khong_dau": 0.091
+ },
+ "3-7": {
+  "luot": 0,
+  "chep": "Bà ấy thích ngồi ghế này lắm, tôi chưa nở tháo nó ra.",
+  "sai_khong_dau": 0.0
+ },
+ "3-8": {
+  "luot": 1,
+  "chep": "tuổi tôi, tiến người ta nhiều hơn đóng rồi.",
+  "sai_khong_dau": 0.111
+ },
+ "3-9": {
+  "luot": 0,
+  "chep": "Tôi ở lại giữ cần gạc. Mấy đứa đi đi.",
+  "sai_khong_dau": 0.1
+ },
+ "3-10": {
+  "luot": 0,
+  "chep": "Còn một con óc là con sửa được.",
+  "sai_khong_dau": 0.0
+ },
+ "4-1": {
+  "luot": 1,
+  "chep": "Tôi đang ở mặt tối của mặt Trăng, dưỡng khí còn 4 giờ.",
+  "sai_khong_dau": 0.0
+ },
+ "4-2": {
+  "luot": 2,
+  "chep": "Từ đây nhìn xuống, thành phố chỉ bằng một hạt cát.",
+  "sai_khong_dau": 0.0
+ },
+ "4-3": {
+  "luot": 0,
+  "chep": "có gì đó vừa gõ vào phỏ trạm từ bên ngoài.",
+  "sai_khong_dau": 0.091
+ },
+ "4-4": {
+  "luot": 0,
+  "chep": "Đừng tắt máy làm ơn nói tiếp đi",
+  "sai_khong_dau": 0.0
+ },
+ "4-5": {
+  "luot": 2,
+  "chep": "áp suất đàn tụt, tôi phải đóng khoang số 2.",
+  "sai_khong_dau": 0.1
+ },
+ "4-6": {
+  "luot": 2,
+  "chep": "Nó chế hết các vị sao rồi, nó đang tới.",
+  "sai_khong_dau": 0.0
+ },
+ "4-7": {
+  "luot": 0,
+  "chep": "300 ngày không nghe tiếng người, tôi quên mất sạm mình.",
+  "sai_khong_dau": 0.083
+ },
+ "4-8": {
+  "luot": 2,
+  "chep": "Nếu tôi không về, hãy giữ giúp tôi chậu cây ấy.",
+  "sai_khong_dau": 0.0
+ },
+ "4-9": {
+  "luot": 1,
+  "chep": "Nghe thấy rồi, tất nhiên thấy mọi người rồi.",
+  "sai_khong_dau": 0.222
+ },
+ "4-10": {
+  "luot": 2,
+  "chep": "Bật đèn pha lên đi, tôi sẽ nhìn thấy.",
+  "sai_khong_dau": 0.0
+ },
+ "5-1": {
+  "luot": 1,
+  "chep": "Động cơ ổn, đường phí trước hẹp.",
+  "sai_khong_dau": 0.143
+ },
+ "5-2": {
+  "luot": 1,
+  "chep": "Tôi nhớ con đường này năm 1998.",
+  "sai_khong_dau": 0.0
+ },
+ "5-3": {
+  "luot": 0,
+  "chep": "Kệ phí sau 3 mục tiêu.",
+  "sai_khong_dau": 0.333
+ },
+ "5-4": {
+  "luot": 2,
+  "chep": "Nóng quá, dầu đang xôi.",
+  "sai_khong_dau": 0.2
+ },
+ "5-5": {
+  "luot": 0,
+  "chep": "Đó không lùi.",
+  "sai_khong_dau": 0.333
+ },
+ "5-6": {
+  "luot": 1,
+  "chep": "Nằm chắc tôi đứng dậy đây.",
+  "sai_khong_dau": 0.167
+ },
+ "5-7": {
+  "luot": 1,
+  "chep": "còn 4 phần trăm đủ trong 1 chuyến.",
+  "sai_khong_dau": 0.125
+ },
+ "5-8": {
+  "luot": 0,
+  "chep": "Cho tôi nghỉ một chút, rồi đi tiếp.",
+  "sai_khong_dau": 0.0
+ },
+ "5-9": {
+  "luot": 2,
+  "chep": "Cậu về rồi, để tôi vẫn bật.",
+  "sai_khong_dau": 0.143
+ },
+ "5-10": {
+  "luot": 0,
+  "chep": "Quay bên còn chỗ. Lên đi!",
+  "sai_khong_dau": 0.4
+ },
+ "6-1": {
+  "luot": 2,
+  "chep": "Xin chào công dân, đèn hành lang đã được bật.",
+  "sai_khong_dau": 0.0
+ },
+ "6-2": {
+  "luot": 0,
+  "chep": "Lối bên trái hiện đang chống. Mời quý vị di chuyển.",
+  "sai_khong_dau": 0.091
+ },
+ "6-3": {
+  "luot": 1,
+  "chep": "yêu cầu của anh đã bị từ chối. Xin cảm ơn anh đã chờ.",
+  "sai_khong_dau": 0.0
+ },
+ "6-4": {
+  "luot": 0,
+  "chep": "Chúng tôi không ghét con người. Chúng tôi chỉ xếp lại.",
+  "sai_khong_dau": 0.0
+ },
+ "6-5": {
+  "luot": 2,
+  "chep": "Anh còn 60 giây để tắt máy chiếc xe đó.",
+  "sai_khong_dau": 0.0
+ },
+ "6-6": {
+  "luot": 0,
+  "chep": "sai số lớn nhất của thành phố này là các vị.",
+  "sai_khong_dau": 0.0
+ },
+ "6-7": {
+  "luot": 1,
+  "chep": "Hãy yên tâm. Sẽ không còn ai phải lựa chọn nữa.",
+  "sai_khong_dau": 0.0
+ },
+ "6-8": {
+  "luot": 0,
+  "chep": "giấc ngủ dài rất dễ chịu, xin mời nằm xuống.",
+  "sai_khong_dau": 0.0
+ },
+ "6-9": {
+  "luot": 1,
+  "chep": "phát hiện biến số không xác định đang tính lại.",
+  "sai_khong_dau": 0.0
+ },
+ "6-10": {
+  "luot": 0,
+  "chep": "điều này không có trong mô hình, không có trong mô hình.",
+  "sai_khong_dau": 0.0
+ },
+ "7-1": {
+  "luot": 1,
+  "chep": "Lấy giúp tôi cái hộp nhỏ ngăn dưới cùng ấy.",
+  "sai_khong_dau": 0.0
+ },
+ "7-2": {
+  "luot": 1,
+  "chep": "Bài học đầu tiên, máy móc không biết nói dối. Người thì có.",
+  "sai_khong_dau": 0.0
+ },
+ "7-3": {
+  "luot": 2,
+  "chep": "Tôi đã vẽ ra nó, mỗi con ốc, mỗi dòng lệnh.",
+  "sai_khong_dau": 0.0
+ },
+ "7-4": {
+  "luot": 0,
+  "chep": "học cho của tôi không đứa nào về lớp nữa.",
+  "sai_khong_dau": 0.1
+ },
+ "7-5": {
+  "luot": 0,
+  "chep": "Đừng mở, tôi xin cậu, đừng mở cánh cửa đó.",
+  "sai_khong_dau": 0.0
+ },
+ "7-6": {
+  "luot": 1,
+  "chep": "Nó nhớ mặt tôi bao nhiêu năm, nó vẫn nhớ.",
+  "sai_khong_dau": 0.0
+ },
+ "7-7": {
+  "luot": 1,
+  "chep": "Đưa tôi viên phấn. Tôi chỉ cho cậu chỗ yếu của nó.",
+  "sai_khong_dau": 0.0
+ },
+ "7-8": {
+  "luot": 0,
+  "chep": "Tôi sai một lần rồi. Lần này thì không.",
+  "sai_khong_dau": 0.0
+ },
+ "7-9": {
+  "luot": 2,
+  "chep": "Cậu cầm bút giống bố cậu lắm.",
+  "sai_khong_dau": 0.0
+ },
+ "7-10": {
+  "luot": 0,
+  "chep": "Chả nguội rồi. Nhưng ngồi với nhau thế này là đủ.",
+  "sai_khong_dau": 0.091
+ },
+ "8-1": {
+  "luot": 0,
+  "chep": "đeo động tư điểm qua, giọ này sẽ nào cũng bay.",
+  "sai_khong_dau": 0.182
+ },
+ "8-2": {
+  "luot": 1,
+  "chep": "Đựng gân bẹp đi, tái cầu tìm hệt rồi!",
+  "sai_khong_dau": 0.111
+ },
+ "8-3": {
+  "luot": 1,
+  "chep": "Tuyết lỡ, nẹp sắc và vật đả.",
+  "sai_khong_dau": 0.429
+ },
+ "8-4": {
+  "luot": 1,
+  "chep": "Tắt coi đi. Muốn cả quán nguôi độ xuống.",
+  "sai_khong_dau": 0.3
+ },
+ "8-5": {
+  "luot": 0,
+  "chep": "Người hái xe lên đeo, tôi điểm được bộng xe xuộng.",
+  "sai_khong_dau": 0.273
+ },
+ "8-6": {
+  "luot": 1,
+  "chep": "Tôi vận thấp đêm. Lời có ai còn đi trong đó.",
+  "sai_khong_dau": 0.182
+ },
+ "8-7": {
+  "luot": 0,
+  "chep": "Đừng mơ cộp một lần thôi. Quả là không quay lại.",
+  "sai_khong_dau": 0.182
+ },
+ "8-8": {
+  "luot": 0,
+  "chep": "Théo cọc đỏ, mất cọc đỏ là dưng xé.",
+  "sai_khong_dau": 0.0
+ },
+ "8-9": {
+  "luot": 2,
+  "chep": "Báo nhiều năm, rồi mời con người hỏi tín tôi.",
+  "sai_khong_dau": 0.2
+ },
+ "8-10": {
+  "luot": 0,
+  "chep": "Cầm lại cái khắng này, đi đương cho ẩm.",
+  "sai_khong_dau": 0.222
+ },
+ "9-1": {
+  "luot": 2,
+  "chep": "Đền chói quá. Đây là 5 bao nhiêu?",
+  "sai_khong_dau": 0.0
+ },
+ "9-2": {
+  "luot": 1,
+  "chep": "Tôi không cảm thấy chân mình.",
+  "sai_khong_dau": 0.0
+ },
+ "9-3": {
+  "luot": 1,
+  "chep": "Kiểu người khác đâu, có 40 khoảng cơ mà.",
+  "sai_khong_dau": 0.1
+ },
+ "9-4": {
+  "luot": 0,
+  "chep": "Ai tắt khoan của họ? Trả lời tôi đi.",
+  "sai_khong_dau": 0.111
+ },
+ "9-5": {
+  "luot": 1,
+  "chep": "Bạn vẽ gốc nằm trong đầu tôi. Chào tôi giấy bút.",
+  "sai_khong_dau": 0.091
+ },
+ "9-6": {
+  "luot": 0,
+  "chep": "Nguồn phụ ở dưới sàn, tấm thứ ba từ trái sàn.",
+  "sai_khong_dau": 0.091
+ },
+ "9-7": {
+  "luot": 2,
+  "chep": "Các nguồn đi, nó đang đọc ngược dữ liệu.",
+  "sai_khong_dau": 0.111
+ },
+ "9-8": {
+  "luot": 0,
+  "chep": "Còn 2 phút. Tôi cần đúng 2 phút thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "9-9": {
+  "luot": 0,
+  "chep": "Tôi xây nơi này, tôi sẽ tự tay đống nó lại.",
+  "sai_khong_dau": 0.0
+ },
+ "9-10": {
+  "luot": 0,
+  "chep": "Tôi ngủ đủ rồi. Đi thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "10-1": {
+  "luot": 0,
+  "chep": "Khải, nếu con nghe được thì bố đang ở kho số 4.",
+  "sai_khong_dau": 0.0
+ },
+ "10-2": {
+  "luot": 2,
+  "chep": "Chiếc xe còn tốt, bố dấu chia ở chỗ cũ.",
+  "sai_khong_dau": 0.1
+ },
+ "10-3": {
+  "luot": 1,
+  "chep": "Chúng nó đến cửa rồi, bố phải nói nhanh.",
+  "sai_khong_dau": 0.0
+ },
+ "10-4": {
+  "luot": 0,
+  "chep": "Đừng quay lại tìm bố, nghe chưa, đừng quay lại.",
+  "sai_khong_dau": 0.0
+ },
+ "10-5": {
+  "luot": 1,
+  "chep": "Hôm nay sinh nhật con, bố hát rở lắm nên thôi nhé!",
+  "sai_khong_dau": 0.083
+ },
+ "10-6": {
+  "luot": 0,
+  "chep": "Bố xin lỗi vì đã không về ăn cơm.",
+  "sai_khong_dau": 0.0
+ },
+ "10-7": {
+  "luot": 1,
+  "chep": "2 đèn vàng, thấy 2 đèn vàng là bố còn ở đó.",
+  "sai_khong_dau": 0.0
+ },
+ "10-8": {
+  "luot": 2,
+  "chep": "bố sẽ giữ cánh cửa này đến cùng.",
+  "sai_khong_dau": 0.0
+ },
+ "10-9": {
+  "luot": 1,
+  "chep": "Con cầm vô lang rồi à? Bố biết ngay mà.",
+  "sai_khong_dau": 0.0
+ },
+ "10-10": {
+  "luot": 0,
+  "chep": "Mẹ con cười to lắm, con giống mẹ ở chỗ đó.",
+  "sai_khong_dau": 0.0
+ },
+ "11-1": {
+  "luot": 2,
+  "chep": "Xin phép, tôi ngồi đây được chứ?",
+  "sai_khong_dau": 0.0
+ },
+ "11-2": {
+  "luot": 1,
+  "chep": "Tôi chỉ đi nhờ một đoạn đến chỗ hết đường dày.",
+  "sai_khong_dau": 0.091
+ },
+ "11-3": {
+  "luot": 1,
+  "chep": "Anh có chắc hôm qua mình đếm đủ người không?",
+  "sai_khong_dau": 0.0
+ },
+ "11-4": {
+  "luot": 0,
+  "chep": "Phong bì nay xin đừng mở trước khi đèn tắt lần thứ ba.",
+  "sai_khong_dau": 0.0
+ },
+ "11-5": {
+  "luot": 2,
+  "chep": "Cảm ơn anh đã giữ chỗ. Lâu rồi không ai làm thế.",
+  "sai_khong_dau": 0.0
+ },
+ "11-6": {
+  "luot": 1,
+  "chep": "Chào của ông cụ rất ngon! Xin gửi lời khen!",
+  "sai_khong_dau": 0.1
+ },
+ "11-7": {
+  "luot": 2,
+  "chep": "Tôi từng có một thành phố, nó cũng sáng đèn như thế này.",
+  "sai_khong_dau": 0.0
+ },
+ "11-8": {
+  "luot": 0,
+  "chep": "Vì ta quên tôi nhanh hơn, tôi tưởng.",
+  "sai_khong_dau": 0.125
+ },
+ "11-9": {
+  "luot": 2,
+  "chep": "Đừng nhìn vào cướng. Lại đi. Lại thẳng đi.",
+  "sai_khong_dau": 0.111
+ },
+ "11-10": {
+  "luot": 1,
+  "chep": "Mọi lần ra tôi rồi, anh phải để tôi xuống ngay.",
+  "sai_khong_dau": 0.091
+ },
+ "12-1": {
+  "luot": 1,
+  "chep": "Xe đẹp đấy, bỏ lại đây là vừa",
+  "sai_khong_dau": 0.111
+ },
+ "12-2": {
+  "luot": 0,
+  "chep": "Biển gì rõ thế kia? Hay anh không biết chữ?",
+  "sai_khong_dau": 0.1
+ },
+ "12-3": {
+  "luot": 2,
+  "chep": "một ca nước hai bình ác quy, hôm nay tôi dưu tính.\"",
+  "sai_khong_dau": 0.167
+ },
+ "12-4": {
+  "luot": 0,
+  "chep": "Sao mạc trọng lắm, nhưng đường thì chỉ có một và nó là của tôi.\"",
+  "sai_khong_dau": 0.133
+ },
+ "12-5": {
+  "luot": 1,
+  "chep": "Ai cho chúng nó qua cộng, đuổi theo ngay.",
+  "sai_khong_dau": 0.0
+ },
+ "12-6": {
+  "luot": 1,
+  "chep": "Đập nát cặp điện dàng đó cho tôi.",
+  "sai_khong_dau": 0.25
+ },
+ "12-7": {
+  "luot": 0,
+  "chep": "Tại vì dưới các thế kia, lùi lại lùi lại.",
+  "sai_khong_dau": 0.3
+ },
+ "12-8": {
+  "luot": 0,
+  "chep": "Này, đừng bỏ tôi ở đây, tôi trả lại hết mà.",
+  "sai_khong_dau": 0.0
+ },
+ "12-9": {
+  "luot": 0,
+  "chep": "được đu một dòng thua thi để lại chiều khóa.",
+  "sai_khong_dau": 0.3
+ },
+ "12-10": {
+  "luot": 0,
+  "chep": "Tôi nở các anh một mạng, tôi không quên đâu.",
+  "sai_khong_dau": 0.0
+ },
+ "13-1": {
+  "luot": 2,
+  "chep": "nước diễn chia đều, trẻ con trước, người già sau.",
+  "sai_khong_dau": 0.1
+ },
+ "13-2": {
+  "luot": 2,
+  "chep": "làn tôi không hỏi khách từ đâu tới, chỉ hỏi đã ăn gì chưa?",
+  "sai_khong_dau": 0.071
+ },
+ "13-3": {
+  "luot": 2,
+  "chep": "Không ai đi đâu cả, đây là đất của chúng tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "13-4": {
+  "luot": 0,
+  "chep": "Đốt đốt lên để chúng thấy mình còn đông.",
+  "sai_khong_dau": 0.111
+ },
+ "13-5": {
+  "luot": 2,
+  "chep": "Bảo cát tới rồi, kéo hết trẻ con vào hầm.",
+  "sai_khong_dau": 0.0
+ },
+ "13-6": {
+  "luot": 2,
+  "chep": "Còn thiếu ba người, ai thấy nhà thằng Tí đâu?",
+  "sai_khong_dau": 0.0
+ },
+ "13-7": {
+  "luot": 1,
+  "chep": "Cái cây này, tôi chồng ngày con trai tôi đi.",
+  "sai_khong_dau": 0.1
+ },
+ "13-8": {
+  "luot": 0,
+  "chep": "Mưa cuối cùng là 4 năm trước, tôi còn nhớ mùi đất.",
+  "sai_khong_dau": 0.0
+ },
+ "13-9": {
+  "luot": 1,
+  "chep": "Ăn đi cháu, đường còn dài mà.",
+  "sai_khong_dau": 0.0
+ },
+ "13-10": {
+  "luot": 0,
+  "chep": "Lần sau ghé qua, nhớ bấm còi 2 tiếng nhé!",
+  "sai_khong_dau": 0.0
+ },
+ "14-1": {
+  "luot": 2,
+  "chep": "Ngồi xuống cờ chậm theo nhịp tay tôi.",
+  "sai_khong_dau": 0.125
+ },
+ "14-2": {
+  "luot": 2,
+  "chep": "Vết này nhẹ, 2 ngày nữa là cầm lái được.",
+  "sai_khong_dau": 0.0
+ },
+ "14-3": {
+  "luot": 0,
+  "chep": "giữ chặt tay anh ấy, đèn, đưa tôi thêm đèn.",
+  "sai_khong_dau": 0.0
+ },
+ "14-4": {
+  "luot": 0,
+  "chep": "Mạch yếu quá, dừng xe lại ngay cho tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "14-5": {
+  "luot": 0,
+  "chep": "Ở đây tôi quyết không ai được xuống dường.",
+  "sai_khong_dau": 0.111
+ },
+ "14-6": {
+  "luot": 2,
+  "chep": "Thước còn đủ cho 6 người, tôi sẽ chọn và tôi chịu trách nhiệm.\"",
+  "sai_khong_dau": 0.0
+ },
+ "14-7": {
+  "luot": 1,
+  "chep": "Tôi sửa tay 3 lần rồi, vẫn thấy lạnh.",
+  "sai_khong_dau": 0.111
+ },
+ "14-8": {
+  "luot": 0,
+  "chep": "Tôi không cứu được tất cả, tôi biết nhưng vẫn đau.\"",
+  "sai_khong_dau": 0.0
+ },
+ "14-9": {
+  "luot": 2,
+  "chep": "Tốt rồi, em bé khóc to lắm, nghe này.",
+  "sai_khong_dau": 0.0
+ },
+ "14-10": {
+  "luot": 1,
+  "chep": "Anh ngủ đi, tôi trực đêm nay.",
+  "sai_khong_dau": 0.0
+ },
+ "15-1": {
+  "luot": 2,
+  "chep": "số 7 nghe, đường chống giữ 50.",
+  "sai_khong_dau": 0.125
+ },
+ "15-2": {
+  "luot": 1,
+  "chep": "Lúc sau hơi mềm, dừng ở móc tới tôi kiểm tra.",
+  "sai_khong_dau": 0.091
+ },
+ "15-3": {
+  "luot": 0,
+  "chep": "Anh gọi đó là lái xe à, bà tôi lái còn nhanh hơn.",
+  "sai_khong_dau": 0.0
+ },
+ "15-4": {
+  "luot": 2,
+  "chep": "Cứ từ từ thôi số 9, tận thể nó cho anh mà.",
+  "sai_khong_dau": 0.0
+ },
+ "15-5": {
+  "luot": 2,
+  "chep": "Bên phải, bên phải kia, bể lại.",
+  "sai_khong_dau": 0.0
+ },
+ "15-6": {
+  "luot": 1,
+  "chep": "Mất phanh rồi, tránh ra hết cho tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "15-7": {
+  "luot": 1,
+  "chep": "Số 7 dẫn đầu. Ai theo được thì theo.",
+  "sai_khong_dau": 0.0
+ },
+ "15-8": {
+  "luot": 2,
+  "chep": "Tôi chặn đường này, đoàn xe cứ đi tiếp.",
+  "sai_khong_dau": 0.0
+ },
+ "15-9": {
+  "luot": 2,
+  "chep": "Này, lúc nãy cậu làm tốt lắm.",
+  "sai_khong_dau": 0.0
+ },
+ "15-10": {
+  "luot": 0,
+  "chep": "Mặt trời lên rồi, đẹp thật đấy!",
+  "sai_khong_dau": 0.0
+ },
+ "16-1": {
+  "luot": 1,
+  "chep": "Anh ơi, đèn dầu nháy đỏ. Đò là tốt hay xấu ạ?",
+  "sai_khong_dau": 0.0
+ },
+ "16-2": {
+  "luot": 2,
+  "chep": "Em lại chiếc này được có 2 hôm thôi đấy.",
+  "sai_khong_dau": 0.0
+ },
+ "16-3": {
+  "luot": 0,
+  "chep": "Nó đuổi theo em, nó đuổi theo em thật rồi",
+  "sai_khong_dau": 0.0
+ },
+ "16-4": {
+  "luot": 2,
+  "chep": "Số 9 đây, cầu đang sập, em phải làm gì?",
+  "sai_khong_dau": 0.0
+ },
+ "16-5": {
+  "luot": 0,
+  "chep": "số 9 đã vào hàng cách xe trước 30 mét.",
+  "sai_khong_dau": 0.0
+ },
+ "16-6": {
+  "luot": 0,
+  "chep": "Em ghi lại hết rồi, sẵn nước cả bánh mì.",
+  "sai_khong_dau": 0.1
+ },
+ "16-7": {
+  "luot": 1,
+  "chep": "Em làm được, để em cho bọn trẻ qua.",
+  "sai_khong_dau": 0.0
+ },
+ "16-8": {
+  "luot": 2,
+  "chep": "Lần này em không quay đầu đầu",
+  "sai_khong_dau": 0.0
+ },
+ "16-9": {
+  "luot": 0,
+  "chep": "Qua rồi, mọi người thấy không? Em qua rồi!",
+  "sai_khong_dau": 0.0
+ },
+ "16-10": {
+  "luot": 0,
+  "chep": "Mẹ em mà thấy cạnh này chắc bản ất mất.",
+  "sai_khong_dau": 0.2
+ },
+ "17-1": {
+  "luot": 2,
+  "chep": "Ba tôi hãy để đèn hiên, ông sợ tôi về khuya.",
+  "sai_khong_dau": 0.0
+ },
+ "17-2": {
+  "luot": 2,
+  "chep": "Tôi giữ tấm ảnh này từ hồi 7 tuổi.",
+  "sai_khong_dau": 0.0
+ },
+ "17-3": {
+  "luot": 0,
+  "chep": "Giọng ông không giống nữa, nhưng ông vẫn gọi đúng tên tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "17-4": {
+  "luot": 2,
+  "chep": "Ba ơi con lớn rồi, ba có nhận ra không?",
+  "sai_khong_dau": 0.0
+ },
+ "17-5": {
+  "luot": 1,
+  "chep": "Đây 3 lạnh ngắt để con nắm cho ấm.",
+  "sai_khong_dau": 0.111
+ },
+ "17-6": {
+  "luot": 0,
+  "chep": "Mình về nhà thôi, ba, con mở sẵn cửa rồi.",
+  "sai_khong_dau": 0.0
+ },
+ "17-7": {
+  "luot": 1,
+  "chep": "Đừng bán, ông ấy là ba tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "17-8": {
+  "luot": 0,
+  "chep": "Mắt ông đổi màu rồi, ba nhìn con này.",
+  "sai_khong_dau": 0.0
+ },
+ "17-9": {
+  "luot": 2,
+  "chep": "Các anh cứ đi, tôi ở lại với ba tôi.",
+  "sai_khong_dau": 0.0
+ },
+ "17-10": {
+  "luot": 1,
+  "chep": "Ông không phải cái máy, ông có tên.",
+  "sai_khong_dau": 0.0
+ },
+ "18-1": {
+  "luot": 1,
+  "chep": "Một đoàn nữa à? Ở đây hết vườn rồi.",
+  "sai_khong_dau": 0.2
+ },
+ "18-2": {
+  "luot": 2,
+  "chep": "tôi kỷ giấy cả đêm, tây không còn cảm giác.",
+  "sai_khong_dau": 0.0
+ },
+ "18-3": {
+  "luot": 2,
+  "chep": "Lò sưới còn chạy đến thứ 5, sau đó thì tôi không biết.",
+  "sai_khong_dau": 0.0
+ },
+ "18-4": {
+  "luot": 0,
+  "chep": "Mọi người bầu tôi, vì không ai khác muốn làm.",
+  "sai_khong_dau": 0.0
+ },
+ "18-5": {
+  "luot": 2,
+  "chep": "Đừng chân lấn, phụ nữ và trẻ em lên trước.",
+  "sai_khong_dau": 0.1
+ },
+ "18-6": {
+  "luot": 2,
+  "chep": "Ai mở kho thấp, đóng lại, đóng lại ngay.",
+  "sai_khong_dau": 0.111
+ },
+ "18-7": {
+  "luot": 2,
+  "chep": "Tôi hứa với họ sẽ có mùa xuân. Tôi đã nói dối.\"",
+  "sai_khong_dau": 0.0
+ },
+ "18-8": {
+  "luot": 1,
+  "chep": "Tên những người ra đi, tôi viết hết lên tường này.",
+  "sai_khong_dau": 0.0
+ },
+ "18-9": {
+  "luot": 1,
+  "chep": "Tôi sẽ ra nói chuyện với họ, một mình tôi thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "18-10": {
+  "luot": 1,
+  "chep": "đồn reo bà hồi thì tất cả cùng đi, không bỏ ai.",
+  "sai_khong_dau": 0.083
+ },
+ "19-1": {
+  "luot": 0,
+  "chep": "Tôi nhờ ánh đèn này, tôi không nhớ vì sao.",
+  "sai_khong_dau": 0.0
+ },
+ "19-2": {
+  "luot": 0,
+  "chep": "Bàn tay này nặng, tôi phải cầm cốc thật khẽ.",
+  "sai_khong_dau": 0.0
+ },
+ "19-3": {
+  "luot": 0,
+  "chep": "Trong gương không có ai tôi quen.",
+  "sai_khong_dau": 0.0
+ },
+ "19-4": {
+  "luot": 1,
+  "chep": "Tôi từng có nhịp tim, tôi đếm nó mỗi đêm.",
+  "sai_khong_dau": 0.0
+ },
+ "19-5": {
+  "luot": 0,
+  "chep": "Còn cao bằng 3 rồi, đúng 39 bậc thước.",
+  "sai_khong_dau": 0.0
+ },
+ "19-6": {
+  "luot": 2,
+  "chep": "Bà vẫn giữ bài hát đó, bà hát còn nghe nhé!",
+  "sai_khong_dau": 0.0
+ },
+ "19-7": {
+  "luot": 0,
+  "chep": "Lùi ra sau ba, lệnh của họ đang vào đầu ba.",
+  "sai_khong_dau": 0.0
+ },
+ "19-8": {
+  "luot": 1,
+  "chep": "Tắt nguồn chính đi, nhanh trước khi tôi quên con.",
+  "sai_khong_dau": 0.0
+ },
+ "19-9": {
+  "luot": 0,
+  "chep": "Tôi không phải mẫu số không, tôi là một người cha.",
+  "sai_khong_dau": 0.0
+ },
+ "19-10": {
+  "luot": 0,
+  "chep": "Cánh cửa này tôi giữ được.",
+  "sai_khong_dau": 0.0
+ },
+ "20-1": {
+  "luot": 0,
+  "chep": "Trật tự không cần được yêu, chỉ cần được tung theo.",
+  "sai_khong_dau": 0.091
+ },
+ "20-2": {
+  "luot": 1,
+  "chep": "Các anh gọi đó là tự do, tôi gọi đó là tiếng ồn.",
+  "sai_khong_dau": 0.0
+ },
+ "20-3": {
+  "luot": 0,
+  "chep": "Mở cổng, tôi sẽ không nói lần thứ 2.",
+  "sai_khong_dau": 0.0
+ },
+ "20-4": {
+  "luot": 2,
+  "chep": "Bình đoàn hát thiết đã ở sau lưng các Android.",
+  "sai_khong_dau": 0.273
+ },
+ "20-5": {
+  "luot": 0,
+  "chep": "Ai trả lẫn rút lùi, bước lên đây.",
+  "sai_khong_dau": 0.25
+ },
+ "20-6": {
+  "luot": 0,
+  "chep": "Nghiền nát chiếc xe tại đó cho ta.",
+  "sai_khong_dau": 0.0
+ },
+ "20-7": {
+  "luot": 1,
+  "chep": "Mặt nã này đã nuôi ta 19 năm.",
+  "sai_khong_dau": 0.0
+ },
+ "20-8": {
+  "luot": 0,
+  "chep": "ta cũng từng là thở máy trước ngày trời đỏ.",
+  "sai_khong_dau": 0.0
+ },
+ "20-9": {
+  "luot": 0,
+  "chep": "Không còn ai gọi tên ta nữa.",
+  "sai_khong_dau": 0.0
+ },
+ "20-10": {
+  "luot": 1,
+  "chep": "ta đã thắng mọi trận, và ta chẳng còn gì.",
+  "sai_khong_dau": 0.0
+ },
+ "21-1": {
+  "luot": 0,
+  "chep": "Chẳng vòm bác gọi mặt đất, chúng tôi còn 90 người.",
+  "sai_khong_dau": 0.083
+ },
+ "21-2": {
+  "luot": 0,
+  "chep": "Trên này không có gió, giấu chân để lại là còn mãi.",
+  "sai_khong_dau": 0.083
+ },
+ "21-3": {
+  "luot": 1,
+  "chep": "các người đốt trái đất rồi lên đây xin ảnh nhờ.",
+  "sai_khong_dau": 0.091
+ },
+ "21-4": {
+  "luot": 2,
+  "chep": "Tắt vũ khí đi, rồi chúng ta mới nói chuyện.",
+  "sai_khong_dau": 0.0
+ },
+ "21-5": {
+  "luot": 0,
+  "chep": "Bởi máy vòng số 3, tất cả đuổi mũ vào.",
+  "sai_khong_dau": 0.4
+ },
+ "21-6": {
+  "luot": 1,
+  "chep": "Nó đang núp lưỡng chân trời, nộ máy đi hết đi.",
+  "sai_khong_dau": 0.182
+ },
+ "21-7": {
+  "luot": 0,
+  "chep": "Người mặt trang không quỷ chưa bao giờ.",
+  "sai_khong_dau": 0.0
+ },
+ "21-8": {
+  "luot": 0,
+  "chep": "Hôm nay ta bắn chú một hướng.",
+  "sai_khong_dau": 0.143
+ },
+ "21-9": {
+  "luot": 1,
+  "chep": "Cháu tôi chưa từng thấy mưa, kể cho nó nghe đi.",
+  "sai_khong_dau": 0.0
+ },
+ "21-10": {
+  "luot": 0,
+  "chep": "Chị xanh đầu tiên của chúng tôi, tặng các anh.",
+  "sai_khong_dau": 0.1
+ },
+ "22-1": {
+  "luot": 0,
+  "chep": "Cái này là gì? Mềm quá?",
+  "sai_khong_dau": 0.0
+ },
+ "22-2": {
+  "luot": 0,
+  "chep": "Vì sao nước rơi từ trên trời.",
+  "sai_khong_dau": 0.0
+ },
+ "22-3": {
+  "luot": 0,
+  "chep": "Em biết đêm 1, 2, 3, 7.",
+  "sai_khong_dau": 0.0
+ },
+ "22-4": {
+  "luot": 0,
+  "chep": "Chú bảy cười, em làm chú cười.",
+  "sai_khong_dau": 0.0
+ },
+ "22-5": {
+  "luot": 0,
+  "chep": "Tôi quá, có ai ở đó không?",
+  "sai_khong_dau": 0.0
+ },
+ "22-6": {
+  "luot": 1,
+  "chep": "Đừng theo pin của em! Em ngon mà!",
+  "sai_khong_dau": 0.25
+ },
+ "22-7": {
+  "luot": 1,
+  "chep": "Mẹ em, là số mấy ạ?",
+  "sai_khong_dau": 0.0
+ },
+ "22-8": {
+  "luot": 0,
+  "chep": "Bạn ấy ngủ, bạn ấy không dậy nữa.",
+  "sai_khong_dau": 0.0
+ },
+ "22-9": {
+  "luot": 0,
+  "chep": "Em tên là 22, xin chào!",
+  "sai_khong_dau": 0.0
+ },
+ "22-10": {
+  "luot": 1,
+  "chep": "Em giữ cái ốc này cho anh khải.",
+  "sai_khong_dau": 0.0
+ }
 }

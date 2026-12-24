@@ -62,5 +62,8 @@
   },
   "ram_dinh_mib": 906.4,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-071",
-  "ghi_chu": "Clip thử: bước dài tại chỗ, tay trái giơ lên vẫy, đầu quay. Cao gầy, hai mắt nhỏ, khớp lộ: đối lập với Robot Đỏ."
+  "ghi_chu": "Clip thử: bước dài tại chỗ, tay trái giơ lên vẫy, đầu quay. Cao gầy, hai mắt nhỏ, khớp lộ: đối lập với Robot Đỏ.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }

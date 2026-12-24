@@ -65,5 +65,8 @@
   },
   "ram_dinh_mib": 934.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-067",
-  "ghi_chu": "Clip thử: tay phải đưa ra gieo hạt, đầu quay, bước tại chỗ. Rêu và dương xỉ là lưới thật, bám theo thân."
+  "ghi_chu": "Clip thử: tay phải đưa ra gieo hạt, đầu quay, bước tại chỗ. Rêu và dương xỉ là lưới thật, bám theo thân.",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+  ]
 }
