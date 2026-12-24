@@ -93,11 +93,11 @@ def k009(D):  # nổ nhiên liệu hư cấu ba cỡ: khối lửa phình, cuộ
     return dict(goc=((-3.2, -15.0, 1.9), (.2, 0, 2.7), 35), canh2=[((-2.4, -9.6, 1.5), (.2, 0, 1.35), 35), ((-6.0, -27.0, 2.6), (.4, 0, 6.2), 33)], phoi=.2, anh=(28, 28), spp=9, note='Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m')
 
 def k010(D):  # sóng xung kích: vành bụi chạy sát đất và màng không khí khúc xạ mỏng
-    ngoai(D, '043', 46, .3, .4, ((.44, .40, .35), (.15, .18, .23)), (3.0, (1, .82, .60), (7, 5, 3.6)), 11, 25, pho=True)
+    ngoai(D, '043', 46, .3, .4, ((.44, .40, .35), (.15, .18, .23)), (3.0, (1, .82, .60), (7, 5, 3.6)), 11, 25, pho=True, suong=((.40, .37, .33), .75))
     def den_noi(d):   # giờ vành sóng tới khoảng cách d, theo cùng công thức bán kính của mô phỏng
         return tuple(next(t for t in (i / 200 for i in range(1000)) if .5 + V * .62 * (1 - math.exp(-t / .62)) + V * .10 * t >= d) + .25 for V in (17, 10))
     for ma, x, y, rz, A, kw in (('MAY-001', 3.2, 5.2, 62, (1.5, 1.0), dict(i=1, w=8, tat=1.6)), ('DAOCU-079', -4.6, -2.6, 12, (-11, -7), dict(i=0, w=9, tat=2.2)), ('DAOCU-088', -3.0, -4.6, 0, (82, 82), dict(i=0, do=True, nua=.17)), ('DAOCU-088', 1.4, -5.0, 0, (82, 82), dict(i=0, do=True, nua=.17)), ('DAOCU-093', -7.0, 3.6, 130, (2.8, 1.8), dict(i=1, w=10, tat=1.9))): D.lac(D.dat(ma, (x, y, 0), rz), den_noi(math.hypot(x, y)), A, **kw)
-    vl = D.vl_khoi('vanh_bui', (.60, .50, .39), 1.7, hap=(.45, .36, .27), di=.35, hat=1.7, mon=.58, troi=(0, 0, .8), tro=.42); [D.khoi(k, vl, nang=((7, 5, 3.6), 1.6)) for k in 'ab']; m = bpy.data.materials.new('KX-010_khong_khi_meo'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); D.nhin_xuyen = D.lop_tron = True
+    D.khoi_xa_nen = True; vl = D.vl_khoi('vanh_bui', (.60, .50, .39), 1.7, hap=(.45, .36, .27), di=.35, hat=1.7, mon=.58, troi=(0, 0, .8), tro=.42); [D.khoi(k, vl, nang=((7, 5, 3.6), 1.6)) for k in 'ab']; m = bpy.data.materials.new('KX-010_khong_khi_meo'); m.use_nodes = True; nt = m.node_tree; N, K = nt.nodes, nt.links; N.clear(); D.nhin_xuyen = D.lop_tron = True
     # màng khí chỉ bẻ cong tia nhìn: chiết suất nhích khỏi 1 ở vành, không trộn ngẫu nhiên nên không nhiễu, không tối viền
     def tinh(op, a, b=0., c=None):
         q = N.new('ShaderNodeMath'); q.operation = op; [K.new(v, q.inputs[i]) if not isinstance(v, (int, float)) else setattr(q.inputs[i], 'default_value', v) for i, v in enumerate((a, b) if c is None else (a, b, c))]; return q.outputs[0]

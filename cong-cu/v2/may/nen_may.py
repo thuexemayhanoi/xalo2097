@@ -77,7 +77,7 @@ class May(DaoCu):
             if tt: setattr(c, f'use_min_{x}', True); setattr(c, f'use_max_{x}', True)
             else: setattr(c, f'use_limit_{x}', True)
             setattr(c, f'min_{x}', f(a)); setattr(c, f'max_{x}', f(b))
-    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12, moc=None):
+    def xong(s, fast=False, goc=((-35, 12), (38, 12), (148, 16), (90, 5)), can=None, note=None, phong=1.0, khung=24, lens=55, nguon='', trai=1.0, thu=None, canh_nen=None, truoc=None, cao_clip=12, moc=None, may=None):
         out = s.d / 'v2'; out.mkdir(exist_ok=True); bpy.context.view_layer.update(); sc = s.sc; s.ve_goc(); s.gioi_han(); bpy.context.view_layer.update()
         bad = [n for n, m in s.old.items() if any(abs(a - b) > 1e-4 for r0, r1 in zip([tuple(r) for r in sc.objects[n].matrix_world], m) for a, b in zip(r0, r1))]; assert not bad, ('đổi vị trí', bad[:5])
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
@@ -102,6 +102,11 @@ class May(DaoCu):
         C = []
         for i, (az, el) in enumerate(goc[:4]): q = cams(f'camera_{i + 1}', az, el, c, rad, lens); fit(q, pts, .88 * phong); C.append((q, ('preview.png', 'goc-02.png', 'goc-03.png', 'goc-04.png')[i], az))
         t = can or (c, .42); q = cams('camera_can', t[2] if len(t) > 2 else az0 + 15, t[3] if len(t) > 3 else 8, t[0], rad * t[1], 70); C.append((q, 'can-canh.png', t[2] if len(t) > 2 else az0 + 15))
+        dat_ = lambda q, p, d, ln: (setattr(q, 'location', Vector(p)), setattr(q, 'rotation_euler', (Vector(d) - Vector(p)).to_track_quat('-Z', 'Y').to_euler()), setattr(q.data, 'lens', ln))
+        if may:   # món rất dài: đặt máy quay bằng tay để thân lùi xa theo phối cảnh thay vì thu cả đoàn thành một vạch
+            for i, (q, n, az) in enumerate(C):
+                if n in may: p, d, ln = may[n]; dat_(q, p, d, ln); q.data.clip_start = .05; q.data.clip_end = 4000; C[i] = (q, n, math.degrees(math.atan2(p[0] - d[0], -(p[1] - d[1]))))
+            az0 = C[0][2]
         N = khung if s.khop else 0
         if canh_nen: canh_nen(s, B, san)
         if truoc is None: truoc = lambda n, q: None
@@ -127,7 +132,10 @@ class May(DaoCu):
                 for o in vis:
                     if o.type == 'MESH': mid += [o.matrix_world @ Vector(b) for b in o.bound_box]
             r_ = max((Vector((p.x - c.x, p.y - c.y, 0))).length for p in mid); zt = max(p.z for p in mid); fit(q, [Vector((c.x + r_ * math.cos(a), c.y + r_ * math.sin(a), z)) for a in [math.tau * i / 16 for i in range(16)] for z in (lo.z, zt)], .94); W = q.matrix_world.copy() if False else None; san.rotation_euler.z = 0; q.parent = san; q.matrix_parent_inverse = Matrix.Translation(san.location).inverted()
-            for f in range(1, N + 1): san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai; san.keyframe_insert('rotation_euler', index=2, frame=f)
+            if may and 'clip' in may: q.parent = None; q.data.clip_start = .05; q.data.clip_end = 4000
+            for f in range(1, N + 1):
+                if may and 'clip' in may: dat_(q, *may['clip']((f - 1) / (N - 1))); [q.keyframe_insert(k, frame=f) for k in ('location', 'rotation_euler')]
+                else: san.rotation_euler.z = R(-340 * (f - 1) / (N - 1)) * trai; san.keyframe_insert('rotation_euler', index=2, frame=f)
             sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 480, 270; cy.samples = 6; t0 = time.monotonic()
             for f in range(1, N + 1): sc.frame_set(f); sc.render.filepath = str(tmp / f'{f:04d}.png'); bpy.ops.render.render(write_still=True)
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '8', '-i', str(tmp / '%04d.png'), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '24', str(out / 'turn.mp4')], check=True); tm['turn.mp4'] = round(time.monotonic() - t0, 1); clip = 'turn.mp4'
