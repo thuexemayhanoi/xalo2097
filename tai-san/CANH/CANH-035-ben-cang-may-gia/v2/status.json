@@ -61,5 +61,8 @@
   "ram_dinh_mib": 2794.9,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-035",
-  "ghi_chu": "300 máy là bản nhân của 12 lưới gộp (gop_*), mỗi máy một object may_gia_001…300 nên dời, xoay, ẩn từng máy được. Ô đậu V1 vẫn còn trong tệp, đã ẩn"
+  "ghi_chu": "300 máy là bản nhân của 12 lưới gộp (gop_*), mỗi máy một object may_gia_001…300 nên dời, xoay, ẩn từng máy được. Ô đậu V1 vẫn còn trong tệp, đã ẩn",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

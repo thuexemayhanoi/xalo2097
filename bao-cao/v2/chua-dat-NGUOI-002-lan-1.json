@@ -1,0 +1,45 @@
+[
+ {
+  "ma": "NGUOI-002",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 11,
+   "phong_cach": 12,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ở cỡ gốc: V1, preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách 16 khung bieu-cam-10s, 16 khung đoạn nói, 20 khung di-ngoi. Có so với Khải (001) và dân thành phố (021, 022).",
+   "Mở .blend: 140.700 tam giác khi dựng (tính cả phông 44, chưa tính tóc sợi), 30.208 sợi tóc, 163 xương, 34 cơ mặt, cao 1,654 m, hệ mét, đế giày sát sàn, tên đúng tiền tố, không ô vật liệu trống.",
+   "Chép .blend sang thư mục khác rồi mở: 4 ảnh mất (brown_eye, eyebrow001, eyelashes01, short02_diffuse). Dựng thử 200×200: mắt và lông mày ra màu hồng tím. Ảnh đang trỏ vào thư mục nháp /tmp. NGUOI-021 và NGUOI-022 đã Đạt cũng chưa gói ảnh; Khải thì đã gói đủ.",
+   "Đo tóc: 71% điểm sợi tóc bị khối tóc nền short02 phủ ra ngoài (Khải, short04: 37%). Khối này cách da 7 mm ở giữa, tới 22 mm. 206/280 mặt dây kính nằm dưới khối tóc.",
+   "Dựng thử 3 ảnh 240×240: ẩn khối tóc nền thì nhìn từ trước thành tóc ngắn thật; còn mảng hói ở thái dương phải và gáy vẫn trơn.",
+   "Bắn tia vào ngực: từ cao 1,20 tới 1,30 m, tia lọt qua khe áo và trúng mặt trong lưng áo khoác. Đó là lỗ rỗng, không phải áo lót đen.",
+   "Bàn tay chìm vào quần (đã loại mép gấu áo): đứng khung 1 tay phải 25 mm; đi khung 267, 281, 293, 306 từ 28 đến 33 mm.",
+   "Đế giày khi đi: chân trụ lệch sàn không quá 5 mm. Ngồi: quần lún vào ghế 24 mm. Chớp mắt 3 lần trong 10 giây, hai mắt cùng lúc.",
+   "Thu 160 px và đen trắng: vẫn đọc ra người mặc áo nhiều túi, kính trên trán, tách khỏi nền.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, chuyển động đủ 24 hình/giây (clip thử chỉ có 12 hình thật mỗi giây)."
+  ],
+  "loi_con_lai": [
+   "[BỘ MÃ CHUNG 1, NẶNG NHẤT] Ảnh mắt, lông mày, lông mi, tóc không gói vào .blend. Mở ở máy khác hoặc khi thư mục nháp bị dọn là mắt màu hồng. Sửa: xuat.py hàm nhe_anh, nhánh `continue` cho ảnh có độ trong suốt phải gọi im.pack() trước; trước khi lưu, dừng nếu còn ảnh FILE chưa gói. Lưu lại cả 021 và 022.",
+   "[BỘ MÃ CHUNG 2, NẶNG] Tóc như mũ da trơn úp lên sợi, thấy ngay ở can-mat, preview và mọi góc sau. ng_dan.py hàm co_ban: short02, short03 nằm trong nhóm `cat` nên khối tóc nền vẫn hiện (the_an=False). Sửa: với short02, short03 cho the_an=True (hoặc ép khối nền còn cách da 2 mm trở xuống), rồi vá mảng hói thái dương. Trong toc_soi nâng sợi gáy và hai bên từ 2,8 lên khoảng 6 mm, giu .46 lên .6 cho ra lọn.",
+   "[BỘ MÃ CHUNG 3, NẶNG] Khe áo giữa ngực rỗng, thấy vệt đen (preview, can-mat, xoay ô 1). Do áo male_casualsuit05 ẩn thân dưới áo; 14 chỗ trong ng_*.py dùng áo này. Sửa: trong do_them.py hàm mac, bỏ vùng ngực giữa (|x| < 6 cm, từ cổ tới rốn) khỏi nhóm Delete, hoặc thêm một lớp áo lót bằng T.lop.",
+   "[BỘ MÃ CHUNG 4, VỪA] Dây kính chui dưới tóc rồi lòi ra thành mảnh trắng nhọn. Sửa: gọi DD.kinh với tren=(N.phu[N.key_toc],); vật liệu dây đặt bac=0 vì lớp bạc gờ (0,35 mặc định trong vai) nhiều khả năng làm trắng cả dải mỏng.",
+   "[BỘ MÃ CHUNG 5, VỪA] Miệng: răng xám có khe tối như niềng răng (cười lớn, đau đớn, CHX, TDN), há to là hố đen không thấy lưỡi, lúc nghỉ còn hở vệt răng ở khóe. Sửa: hạ ha_rang từ .0060/.0074 về khoảng .0040/.0035; tăng phát sáng răng .055 lên khoảng .12; nâng lưỡi 4 đến 6 mm; thêm khoang miệng đỏ sẫm.",
+   "[BỘ MÃ CHUNG 6, VỪA] Mặt bình thường trông lo buồn, giống nét mặt 021 và 022, dễ thành 28 người một nét. 'Ngạc nhiên' nhìn như giận vì chỉ dùng eyebrows-up; 'quyết tâm' thành cười mỉm. Sửa bieu_cam.py: cho binh_thuong khóe miệng .08 và hạ nhẹ đầu mày trong; ngac_nhien thêm inner-up .45, bớt up còn .8; quyet_tam bỏ corner-puller, compression còn .6.",
+   "[BỘ MÃ CHUNG 7, VỪA] Vải như đất nặn: vai tròn dày, không đường may, cúc, khóa; vết bẩn mờ thành loang màu. Sửa: thêm đường chỉ và mép viền ở vai, tay, túi, nẹp; giảm bán kính nếp, tập trung nếp ở nách, khuỷu; tăng dau và đặt vết ở cổ tay, mép túi.",
+   "[BỘ MÃ CHUNG 8, NHẸ] Bàn tay chìm vào quần 25 đến 33 mm khi đứng và đi. Hàm tranh_than chỉ đo tới 70% cẳng tay và bỏ qua quần. Sửa: thêm điểm đo ở cổ tay và gốc ngón, tính cả quần.",
+   "[BỘ MÃ CHUNG 9, NHẸ] status.json ghi lỗi mẫu 'Áo choàng, tạp dề' trong khi An không mặc hai món đó; không nêu lỗi tóc và lỗ ngực.",
+   "[RIÊNG AN] Dáng đọc thành nam: áo khoác nam vai rộng, tóc úp, không thấy eo. Nên thu vai áo khoảng 3 cm mỗi bên, siết nhẹ eo, để tóc mai và mái lọn rõ hơn.",
+   "[RIÊNG AN] Hai túi ngực dựng thêm nằm lệch trên túi có sẵn của áo nền, thành túi chồng túi. Dời xuống che túi nền hoặc xóa túi nền.",
+   "[RIÊNG AN] Mắt phải của nhân vật híp hơn mắt trái vì hai độ lệch asym-eye-4-r và asym-eye-7-r cùng dồn một bên. Giảm còn khoảng .12. Hàm tao bốc ngẫu nhiên nên người khác cũng có thể bị.",
+   "[RIÊNG AN] Cao đo được 1,654 m, thấp hơn 1,68 m đã đặt 26 mm."
+  ],
+  "nhan_xet": "Mặt, da, kính, áo nhiều túi và chuyển động đã khá, không giống người nổi tiếng. Chưa đạt vì .blend mất ảnh mắt khi rời máy này, tóc như mũ da và ngực áo rỗng. Cả ba là lỗi bộ mã chung: sửa trước khi dựng 28 người còn lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

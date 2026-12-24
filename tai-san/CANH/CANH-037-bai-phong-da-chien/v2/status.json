@@ -84,5 +84,8 @@
   "ram_dinh_mib": 2793.7,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-037",
-  "ghi_chu": "Cảnh trang trí hư cấu: giàn giáo, bệ thép và cột báo không có bộ phận phóng. MAY-007 và 12 xe Chim Én là bản nhân của kho nên thay, xoay, ẩn từng xe được. Ô xe V1 còn trong tệp, đã ẩn"
+  "ghi_chu": "Cảnh trang trí hư cấu: giàn giáo, bệ thép và cột báo không có bộ phận phóng. MAY-007 và 12 xe Chim Én là bản nhân của kho nên thay, xoay, ẩn từng xe được. Ô xe V1 còn trong tệp, đã ẩn",
+  "loi_con_lai": [
+    "Vật liệu thủ tục chưa nướng ra ảnh; chỉ dùng trong Blender"
+  ]
 }

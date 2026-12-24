@@ -126,14 +126,16 @@ class Canh(May):
             X = Path(os.environ['XEM'])
             for i in [int(k) for k in os.environ.get('XEM_GOC', '0,1,2').split(',')]: chup(C[i], int(os.environ.get('XEM_MUC', goc[i][3])), X / f'{s.ma}-goc-{i + 1}.png', 640, 360, 6, goc[i][4] if len(goc[i]) > 4 else ())
             print('V2_XEM', s.ma, tr, tt, tm, 'RAM', round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024), flush=True); return
-        anh_ = ['preview.png'] + [f'goc-{i + 1:02d}.png' for i in range(1, len(C))]
+        tat0 = goc[0][4] if len(goc[0]) > 4 else (); anh_ = ['preview.png'] + [f'goc-{i + 1:02d}.png' for i in range(1, len(C))]
         for i, n in enumerate(anh_): chup(C[i], goc[i][3], out / n, 960 if i == 0 else 800, 540 if i == 0 else 450, spp, goc[i][4] if len(goc[i]) > 4 else ())
-        for m, n in ((1, 'sang-1-ngay.png'), (2, 'sang-2-hoang-hon.png'), (3, 'sang-3-dem.png')): chup(C[0], m, out / n, 640, 360, max(6, spp - 3))
+        for m, n in ((1, 'sang-1-ngay.png'), (2, 'sang-2-hoang-hon.png'), (3, 'sang-3-dem.png')): chup(C[0], m, out / n, 640, 360, max(6, spp - 3), tat0)
         clip = None
         if getattr(s, 'mqc', None):
             tmp = Path(tempfile.mkdtemp(prefix=s.ma)); N = sc.frame_end
-            for i in range(12): sc.frame_set(1 + round((N - 1) * i / 11)); chup(s.mqc, goc[0][3], tmp / f'{i + 1:02d}.png', 400, 225, 6); tm.pop(f'{i + 1:02d}.png')
+            for i in range(12): sc.frame_set(1 + round((N - 1) * i / 11)); chup(s.mqc, goc[0][3], tmp / f'{i + 1:02d}.png', 400, 225, 6, tat0); tm.pop(f'{i + 1:02d}.png')
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '1', '-i', str(tmp / '%02d.png'), '-frames:v', '1', '-vf', 'tile=4x3:padding=4', '-q:v', '3', str(out / 'duong-may.jpg')], check=True); shutil.rmtree(tmp); clip = 'duong-may.jpg'; sc.frame_set(1)
+        for k in range(1, 5):   # lưu đúng trạng thái của góc chính
+            if f'quan_{k}' in sc: sc[f'quan_{k}'] = 0.0 if k in tat0 else 1.0
         sc['muc_sang'] = goc[0][3]; sc.update_tag(); sc.frame_set(1); sc.view_settings.exposure = E3[goc[0][3] - 1]; sc.camera = C[0]; sc.render.resolution_x, sc.render.resolution_y = 960, 540; cy.samples = 24; sc.render.filepath = '//preview.png'; bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.wm.save_as_mainfile(filepath=str(out / f'{s.ma}.blend'), compress=True); ram = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1)
         j = dict(ma=s.ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, tam_giac_luoi_rieng=tr, tam_giac_ke_ca_dao_cu_nhan_ban=tt, kich_thuoc_v2_m=[round(q, 2) for q in hi - lo], object_v1_giu_ten=len(s.v1), object_v1_chua_thay_luoi=chua, object_them=len(s.new), dao_cu_kho=dc, dao_cu_con_o_v1=s.thieu, muc_sang='Scene["muc_sang"]: 1 ngày, 2 hoàng hôn, 3 đêm', bu_sang_theo_muc=list(E3), duong_may=f'{s.ma}_may_quay_chay, khung 1–{sc.frame_end}' if clip else None, tep=anh_ + ['sang-1-ngay.png', 'sang-2-hoang-hon.png', 'sang-3-dem.png'] + ([clip] if clip else []) + [f'{s.ma}.blend'], nguon=nguon or 'Dựng mới bằng mã trong dự án, giữ tên và vị trí object V1; đạo cụ là tài sản V2 của chính kho này', giay_phep='Thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise', seed=int(s.ma[-3:]), giay_render=tm, ram_dinh_mib=ram, gioi_han_ram_mib=5120, lenh=f'blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- {s.ma}')
         if note: j['ghi_chu'] = note
