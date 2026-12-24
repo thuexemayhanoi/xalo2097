@@ -1,0 +1,35 @@
+[
+ {
+  "ma": "SV-009",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 9
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm lại lần 2. kiem_ky_thuat.py chạy hết: hệ mét, 14 vật liệu, không ảnh thiếu, không nút lỗi, không vật liệu trống. Tự đếm: con lớn 93.972 tam giác, con non 50.787, dưới 150.000. Không so được với V1 vì là sinh vật.",
+   "Đo thế nghỉ: con lớn cao 117,7 m trên đáy biển z = 0, 120,5 m tính cả ngón cắm xuống 2,8 m. Con non dài 29,8 m. Mặt nước ở z khoảng 17 m.",
+   "Lỗi chính lần 1 ĐÃ HẾT: giơ tay che đèn không còn tấm da kéo dọc. Cạnh lưới dài nhất trong so-den là 8,0 m (lần trước 22,4 m), cả cú giơ không cạnh nào vượt 8 m. Còn 52 cạnh nối tay với đùi (lần trước 243) nhưng không thấy trên hình.",
+   "Giơ tay ĐÃ CHẬM: bàn tay nhanh nhất khoảng 76 m/giây (lần trước 241), kéo dài khoảng 1,5 giây, có đà. Clip so-den dài 4 giây.",
+   "Clip chính: tay tách rõ khỏi đùi từ khung đầu. File .blend đã tắt sẵn con non.",
+   "Tay không xuyên đầu, cổ, ngực khi che mặt: khoảng cách gần nhất 5,6 m ở 4 khung đo. Chân trụ trượt tối đa 0,11 m khi đi, 0,40 m khi chạy, chỉ lúc đặt chân; không đáng kể với con cao 120 m.",
+   "Đã xem preview, goc-02, goc-03, goc-04, can-canh; tách 15 khung cộng 8 khung phóng to dong-tac.mp4 (5 giây), 12 khung cộng 16 khung liền so-den.mp4, 12 khung boi-con-non.mp4 (3 giây). Giải mã sạch.",
+   "Mục 2.3: 160 px ra quái vật khổng lồ nhờ hải đăng, nhưng đầu hơi giống đội nón (tạm); đen trắng tách nền (đạt); xanh rêu với đèn vàng (đạt); da đá và rong đọc được, răng lược chưa ra sừng (tạm); hợp thế giới chung (đạt). Không máu me, không giống rõ quái vật phim nào. Nguồn và giấy phép có ghi.",
+   "Chưa kiểm: chưa chạy lại script cùng hạt giống; động tác chạy chỉ đo số, không có clip; chưa đặt cạnh Trâu Sắt hoặc trong cảnh phim 34, 40, 43; chưa có ảnh nào có cả hai con."
+  ],
+  "loi_con_lai": [
+   "CHƯA HẾT, rong, hàu và sắt còn rời da: ở tư thế che mặt 22 mảnh hàu và 22 mảnh rong cách da hơn 1,5 m, xa nhất 10,1 m và 13,7 m. Thấy được: hai chấm lơ lửng dưới nách phải (goc-02.png quanh 377, 365); chùm rong và xích treo trước ngực (goc-02.png quanh 435, 205). Lấy trọng số theo điểm da gần nhất.",
+   "CHƯA HẾT, thanh dầm gỉ chìa ra khỏi vai phải, cách da khoảng 4 m, kèm mảnh vụn bay cạnh; lộ trên nền trời ở gần hết clip chính (preview.png 490-515, 225-245; can-canh.png 330-395, 495-630). Object SV-009_lon_sat_vun.",
+   "CHƯA HẾT, răng lược vẫn là các tấm phẳng thẳng như hàng rào gỗ, xếp thành khối hộp (can-canh.png 390-890, 380-550). Lúc gầm miệng mở gấp gần hai lần nhưng răng vẫn che, ở toàn cảnh khó đọc là đang gầm.",
+   "CHƯA HẾT, mắt là đĩa xanh sáng đều như đèn LED, sáng hơn yêu cầu phát sáng yếu; bốn mắt phụ vẫn mở khi bị rọi đèn (goc-02.png 405-545, 135-145). Vật liệu SV-009_mat_phu.",
+   "Nhìn thẳng từ trước, đầu dẹt rộng trên hàm dưới giống người đội nón có râu (dong-tac.mp4 giây 1,3-2,7). Khi quay phim nên chọn góc chéo hoặc thấp."
+  ],
+  "nhan_xet": "Đạt, 78/100. Lỗi kéo da ở cảnh sợ đèn đã hết, cú giơ tay có sức nặng, chân và bước đi tốt. Dùng ở toàn cảnh và trung cảnh xa; chưa nên quay cận miệng, mắt và vai phải.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

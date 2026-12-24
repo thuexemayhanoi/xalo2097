@@ -1,0 +1,74 @@
+{
+  "ma": "MAY-042",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac": 62648,
+  "gioi_han_tam_giac": 150000,
+  "kich_thuoc_v1_m": [
+    1.47,
+    1.417,
+    2.106
+  ],
+  "kich_thuoc_v2_m": [
+    1.471,
+    1.448,
+    2.163
+  ],
+  "object_v1_giu_ten": 32,
+  "object_v1_chua_thay_luoi": [],
+  "object_them": 6,
+  "khop": [
+    "MAY-042_khop_hong_L",
+    "MAY-042_khop_goi_L",
+    "MAY-042_khop_co_chan_L",
+    "MAY-042_khop_hong_R",
+    "MAY-042_khop_goi_R",
+    "MAY-042_khop_co_chan_R",
+    "MAY-042_khop_than",
+    "MAY-042_khop_vai_R",
+    "MAY-042_khop_khuyu_R",
+    "MAY-042_khop_co_tay_R",
+    "MAY-042_khop_ngon_R1",
+    "MAY-042_khop_ngon_R2",
+    "MAY-042_khop_cai_R",
+    "MAY-042_khop_vai_L",
+    "MAY-042_khop_khuyu_L",
+    "MAY-042_khop_co_tay_L",
+    "MAY-042_khop_ngon_L1",
+    "MAY-042_khop_ngon_L2",
+    "MAY-042_khop_cai_L",
+    "MAY-042_khop_cua_nguc"
+  ],
+  "tep": [
+    "preview.png",
+    "goc-02.png",
+    "goc-03.png",
+    "goc-04.png",
+    "can-canh.png",
+    "turn.mp4",
+    "MAY-042.blend"
+  ],
+  "vat_lieu": [
+    "MAY-042_VL-007",
+    "MAY-042_VL-017",
+    "MAY-042_VL-019",
+    "MAY-042_son_chinh",
+    "MAY-042_son_phu"
+  ],
+  "nguon": "Dựng mới bằng mã trong dự án, giữ tên và vị trí object của bản V1",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "seed": 42,
+  "giay_render": {
+    "preview.png": 23.57,
+    "goc-02.png": 19.46,
+    "goc-03.png": 18.51,
+    "goc-04.png": 16.61,
+    "can-canh.png": 42.39,
+    "turn.mp4": 153.2
+  },
+  "ram_dinh_mib": 897.4,
+  "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-042",
+  "ghi_chu": "Cửa ngực mở sẵn như V1, bên trong có giá đồ nghề thật; clip thử: cửa đóng vào rồi mở ra, bước tại chỗ."
+}
