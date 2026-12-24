@@ -1,8 +1,8 @@
 {
   "ma": "MAY-024",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 76,
   "tam_giac": 51054,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -62,6 +62,29 @@
   "ram_dinh_mib": 891.0,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-024",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "LỖI CHẶN: hai ống càng V1 (MAY-024_cang_gia_khoa_banh và .001) còn sót trong V2. Ống xám to, gãy khúc, chạy song song dưới càng mới ở x 0,46 đến 0,98; y -2,49 đến -1,47; z 0,17 đến 0,41. Đầu sau cụt, treo giữa không khí ở (±0,57; -1,47; 0,33). Ống xuyên qua vòng kẹp dau_cang (147 cặp mặt) và đứng yên khi càng mới mở. Thấy ngay ở preview.png, can-canh.png, goc-02, goc-04 và cả clip. Sửa: bỏ hoặc thay lưới hai ống này, chụp lại ảnh và clip.",
+    "Đèn xanh nháy đúng nhịp (2 lần mỗi 24 khung) nhưng cháy thành trắng, chỉ hơi xanh lúc tối. Cường độ đang nhảy 22 xuống 1,2. Sửa: giảm cường độ, tăng độ đậm màu xanh.",
+    "Bánh không có trục nối: chi tiết gần nhất cách 3,2 đến 4,6 cm, khuất trong hốc bánh.",
+    "status.json ghi rộng 1,684 m, đo thật 1,958 m do bỏ sót hai ống cũ. Đuôi xe còn phẳng, ít chi tiết."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 10,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Mở được, 51.054 tam giác, đo 1,96 × 4,27 × 1,19 m, đáy z 0,0005. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip 15 khung, đo file blend cả vòng chuyển động.",
+    "Thân thấp, trắng nhẵn, hai càng trước có vòng kẹp: ra xe khóa bánh của Điều Phối. Thử 160 px và đen trắng vẫn nhận ra.",
+    "Bánh lăn, bánh lái ±14 độ, càng mở 0 đến 16 độ đều có giới hạn; lốp lệch sàn dưới 1 mm.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 1,
+  "lo_v2": "46",
+  "cap_nhat": "2026-12-24"
 }

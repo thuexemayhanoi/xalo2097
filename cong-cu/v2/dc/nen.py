@@ -192,6 +192,13 @@ class DaoCu:
         """Dựng lại một mắt xích hình ôvan đúng hộp bao, vị trí và hướng của mắt V1."""
         bb = [Vector(b) for b in o.bound_box]; lo = Vector([min(v[i] for v in bb) for i in range(3)]); hi = Vector([max(v[i] for v in bb) for i in range(3)]); d = hi - lo; ax = sorted(range(3), key=lambda i: -d[i]); e = [Vector((0, 0, 0)) for _ in range(3)]; [e[i].__setitem__(ax[i], 1) for i in range(3)]; r = min(d[ax[2]] / 2, d[ax[1]] * day); a, b = d[ax[0]] / 2 - r, d[ax[1]] / 2 - r; st = max(0, a - b); c = (lo + hi) / 2
         P = [c + e[0] * (st + b * math.cos(R(90 - 180 * i / m))) + e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)] + [c - e[0] * (st + b * math.cos(R(90 - 180 * i / m))) - e[1] * b * math.sin(R(90 - 180 * i / m)) for i in range(m + 1)]; return s.thay(o.name, Luoi().tube([o.matrix_world @ p for p in P], r * o.matrix_world.median_scale, canh, closed=True), mat, goc=60)
+    def chung_goc(s, *mats):
+        """Vết bẩn, gỉ tính theo gốc chung của cả món thay vì từng mảnh, để các mảnh giống nhau không lặp cùng một vết."""
+        e = bpy.data.objects.get(f'{s.ma}_goc_vat_lieu') or bpy.data.objects.new(f'{s.ma}_goc_vat_lieu', None)
+        if not e.users_collection: s.col.objects.link(e); e.empty_display_size = .05; e.hide_render = True
+        for m in mats:
+            for n in m.node_tree.nodes['THONG_SO'].node_tree.nodes:
+                if n.type == 'TEX_COORD': n.object = e
     def tho_go(s):
         """Vân gỗ chạy dọc từng thanh: ghi VL_uv theo trục dài của mỗi mảnh dùng VL-034."""
         import numpy as np
@@ -209,7 +216,7 @@ class DaoCu:
             nh = {}
             for q in me.polygons:
                 if q.material_index in go: nh.setdefault(tim(q.vertices[0]), []).append(q)
-            at = me.attributes.new('VL_uv', 'FLOAT_VECTOR', 'CORNER'); rnd = random.Random(int(s.ma[-3:]) * 7 + len(C))
+            at = me.attributes.new('VL_uv', 'FLOAT_VECTOR', 'CORNER'); rnd = random.Random(int(s.ma[-3:]) * 7 + len(C) + sum((i + 1) * ord(c) for i, c in enumerate(o.name)))   # mỗi tấm ván một chỗ vân khác nhau
             for r, Q in nh.items():
                 ix = sorted({i for q in Q for i in q.vertices}); X = C[ix] - C[ix].mean(0); w, V = np.linalg.eigh(X.T @ X + np.eye(3) * 1e-12); e1, e2, e3 = V[:, 2], V[:, 1], V[:, 0]; du, dv, da = rnd.uniform(0, 9), rnd.uniform(0, 9), 1 + rnd.uniform(.05, .95)
                 for q in Q:

@@ -1,8 +1,8 @@
 {
   "ma": "MAY-050",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 88,
   "tam_giac": 96316,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -71,6 +71,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-050",
   "ghi_chu": "Ba gác Bà Tư: không có mạch điện, thắp đèn dầu. Khớp: ghi đông kéo càng trước, đèn dầu đung đưa, ba bánh, cửa sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Đèn dầu khi đung đưa chạm vào cọc lái, lún 1,8 cm ở (0; -0,90; 1,07), khung blend 6 và 24. Sửa: đẩy móc đèn ra trước 3 cm.",
+    "Bao gạo có nếp đều quanh đỉnh, chưa có miệng buộc nên hơi giống quả bí. Lá rau phẳng và dày.",
+    "khop_lai chưa có giới hạn góc.",
+    "Bốn quai nhíp dưới khung hở 1,2 đến 1,6 cm, chỉ thấy khi nhìn sát."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 96.316 tam giác khớp hồ sơ, 1,40 × 2,74 × 1,47 m, đáy z 0. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip 16 khung, đo 12 khung, dựng thử 1 ảnh nhỏ từ phía sau.",
+    "Lỗi cũ đã hết: chuông đã gắn trên ghi đông, thùng gỗ có gối kê lên khung, vân gỗ chạy dọc ván, bao gạo mịn và có nếp.",
+    "Khung sắt, thùng gỗ, đèn dầu cháy, không thấy chip. Chữ BÀ TƯ đọc được.",
+    "Ba bánh lăn sát sàn (lệch 1 mm), cửa sau mở 96 độ lộ hàng bên trong, đèn dầu đung đưa.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "46",
+  "cap_nhat": "2026-12-24"
 }

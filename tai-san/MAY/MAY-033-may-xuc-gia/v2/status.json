@@ -1,8 +1,8 @@
 {
   "ma": "MAY-033",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 80,
   "tam_giac": 66301,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -72,6 +72,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-033",
   "ghi_chu": "Máy xúc già ở bến cảng: gầu mòn, một răng gãy, chim làm tổ trên khuỷu cần. Khớp: mâm quay, cần, tay gầu, gầu; xi lanh co duỗi theo.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "LỖI CHẶN: chân cần không gắn vào máy. Chốt chân cần ở (0,41 đến 0,91; -0,05 đến 0,25; 1,51 đến 1,81), mặt sàn ở z 1,10, giữa là khoảng 40 cm không khí. Chỉ hai xi lanh nâng nối cần với thân. Thấy ở preview.png (375,240), goc-02, goc-03, goc-04 và clip quanh khung 50. Sửa: thêm hai má đỡ từ sàn lên chốt, như chan_can của MAY-046.",
+    "Thân trên hở mâm quay 5 cm: mam_rang cao tới z 0,80, ban_quay bắt đầu ở 0,85. Góc thấp thấy khe sáng, đúng lỗi đã làm MAY-046 rớt ở lô 43. Sửa: nâng mâm răng lên chạm bàn quay.",
+    "Ba núm cần gạt trong cabin ở (-0,08; -0,33 đến 0; 1,19 đến 1,35) lơ lửng 2,8 đến 4,7 cm, thấy chấm đen ở goc-04. Lưng ghế hở 2,8 cm.",
+    "Lỗ gỉ là mảng đen phẳng hình sao, nhìn như miếng dán: preview.png (425,160) và (640,258), can-canh.png (258,515).",
+    "khop_can_may chưa có giới hạn góc; bánh xích chưa có khớp lăn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 14,
+    "ky_thuat": 9,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 66.301 tam giác khớp hồ sơ, 2,54 × 7,00 × 3,85 m, đáy z 0,009. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip 15 khung, đo đủ 30 khung, dựng thử 2 ảnh nhỏ ở góc thấp.",
+    "Lỗi cũ đã hết: ống dầu bám theo cần có kẹp, khối kim loại rời đã bỏ, gầu không còn lún sàn (thấp nhất 0,064 m ở khung 10, trước là -0,85 m).",
+    "Gầu mòn, tổ chim trên cần, rêu và cỏ đều thấy rõ. Thử 160 px và đen trắng vẫn nhận ra.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "46",
+  "cap_nhat": "2026-12-24"
 }

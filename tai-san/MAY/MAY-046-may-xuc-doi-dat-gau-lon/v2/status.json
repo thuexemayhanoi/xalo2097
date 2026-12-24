@@ -1,8 +1,8 @@
 {
   "ma": "MAY-046",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 114275,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -77,6 +77,30 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-046",
   "ghi_chu": "Máy xúc Đội Đất cần đôi hai khúc, gầu 5 khối. Khớp: mâm quay, cần, khúc hai, tay gầu, gầu, đèn xoay; xi lanh co duỗi theo.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Vệt đất bên hông gầu có viền bậc thang (can-canh.png quanh (380,410)); mép đen lưng gầu hở khỏi thành (330,165).",
+    "Xi lanh khuỷu hở cần 2,5 cm, chốt ở (0,66; -2,32; 3,84) hở 3,3 cm. Cần gạt cabin hở 2,6 cm, bóng đèn làm việc 2,2 cm, ghế 1,7 cm.",
+    "khop_can_may chưa có giới hạn góc; bánh xích chưa có khớp lăn.",
+    "Chữ SỐ 1 trên cần bị xi lanh che ở goc-04."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 114.275 tam giác khớp hồ sơ, 3,44 × 7,55 × 4,61 m, đáy z 0,009. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip 16 khung, đo khung 1 đến 36, dựng thử 1 ảnh nhỏ ở góc thấp.",
+    "Lỗi chặn ở lô 43 đã hết: mâm quay khít (mam_rang tới z 0,865, bàn quay từ 0,85), ảnh góc thấp không còn khe sáng.",
+    "Đèn nóc nằm đúng trên mái ở mọi khung đã đo, không còn chấm cam dưới gầm. can-canh.png đã ngắm đúng gầu có chữ 5 KHỐI.",
+    "Gầu thấp nhất 0,048 m, không lún sàn. Chân cần có má đỡ. Sơn vàng, cabin mở, gầu lớn đúng yêu cầu.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "46",
+  "cap_nhat": "2026-12-24"
 }

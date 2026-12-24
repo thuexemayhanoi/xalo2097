@@ -1,8 +1,8 @@
 {
   "ma": "MAY-048",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 87,
   "tam_giac": 86020,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -78,6 +78,31 @@
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-048",
   "ghi_chu": "Xe nâng Cua Vàng. Khớp: bàn nâng, hai càng khép mở kèm xi lanh, hai mắt đèn, đèn nóc, bốn bánh, lái cầu sau.",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
-  ]
+    "Lốp sau cắt vào khối đối trọng 5,7 cm ở (-0,58; 1,48; 0,50), khi đánh lái tới 7,7 cm. Khuất trong hốc bánh, ảnh dựng thử không lộ. Sửa: khoét hốc bánh sâu thêm 8 cm. Lốp trước chạm trụ nâng 2 đến 3 cm.",
+    "can-canh.png gần như lặp lại preview, cắt mất mũi càng trái ở đáy và sát mép đèn nóc. Sửa: ngắm hẳn vào càng.",
+    "Hai dải xích hở trụ nâng 3,8 đến 4,4 cm.",
+    "Số 9 bên hông bị vè che nửa dưới, nhìn thành chữ O (goc-04). Chữ xước trên hai càng không đọc được.",
+    "Hai càng còn mặt phẳng gãy khúc, hơi trơn khi nhìn gần."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 17,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 86.020 tam giác khớp hồ sơ, 2,02 × 5,55 × 2,87 m, đáy z 0,001. Có nguồn và giấy phép.",
+    "Đã xem 5 ảnh, clip 16 khung, đo 18 khung, dựng thử 1 ảnh nhỏ từ phía sau.",
+    "Lỗi chặn ở lô 42 đã hết: tâm khop_den_noc nay ở (0; 0,74; 2,67), chóa đèn quay tại chỗ trên mái, không còn bay quanh xe.",
+    "Ba cần gạt và bảng điều khiển đã gắn vào thân.",
+    "Hai càng cong có răng, khép mở và nâng hạ được; lốp lệch sàn tối đa 4 mm. Chữ CUA VÀNG và KHÍ NÉN đọc được.",
+    "Chưa kiểm: chạy lại script cùng seed, đặt chung khung hình với Trâu Sắt gốc, ghép vào cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "46",
+  "cap_nhat": "2026-12-24"
 }
