@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-120",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 13870,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,14 +37,38 @@
   },
   "ram_dinh_mib": 769.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Mép trên lớp muội còn một đường ranh ngang rõ quanh nồi, phần dưới xám lì, phần trên bóng, như nồi hai màu (preview.png, 235-570 × 270-310; object muoi_day). Cho độ trong giảm về 0 trước khi tới mép.",
+    "Chữ B và Ế bị giật bậc ở nét đứng, nét cong gãy góc (preview.png, 347-398 × 218-272; can-canh.png, 192-265 × 225-285). Vẫn đọc được.",
+    "Vết xước thân nồi là vài đường thẳng dài, sáng gắt, rải ngẫu nhiên. Nên ngắn và theo chiều cọ rửa.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 18,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 13.870 tam giác (trần 20.000), 0,73 × 0,61 × 0,44 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: vẫn nhận ra nồi to và muôi, tách khỏi nền.",
+    "Lỗi cũ muôi lơ lửng đã hết: đáy muôi chạm sàn z = 0, cán tựa vành nắp, hở 3,4 mm, cách thân 5 mm. Không cắt thân, nắp hay quai (0 cặp mặt).",
+    "Lỗi cũ vệt trào như băng dán đã hết: nay là vệt nâu mỏng, đậm nhạt, chảy thuôn xuống.",
+    "Lỗi cũ muội đáy phẳng đã đỡ: chuyển dần từ đen lên xám bằng nhiễu, không còn mảnh trắng lòi ra.",
+    "Chữ BẾP CHUNG không còn đỉnh nào chìm vào thân (0 trên 625).",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "81"
 }

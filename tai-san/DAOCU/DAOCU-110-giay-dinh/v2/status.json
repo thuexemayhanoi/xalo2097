@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-110",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 81,
   "tam_giac": 19656,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,9 +38,14 @@
   },
   "ram_dinh_mib": 783.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "LỖI CHÍNH: băng bám vẫn đọc ra giấy trắng xé hoặc sơn quét. Mép trên đã vụn, nhưng mép dưới còn thẳng, sắc, gãy khúc và vênh khỏi giày; màu trắng phẳng, không có khối (preview.png, 257-388 × 267-370 và 379-510 × 224-308; can-canh.png, 189-468 × 230-450; object vo_bang_bam*). Ở goc-2 mảng băng còn bị cắt đứng một đường thẳng sát gót (goc-2.png, 255-283 × 200-218). Sửa: kéo mép dưới áp sát đế, cho dày 5 đến 12 mm ở giữa mảng, làm vụn cả mép dưới và hai đầu.",
+    "LỖI KÈM: một mảnh băng trắng nhọn chìa ra khỏi mũi giày trái (can-canh.png, 572-595 × 378-424; preview.png, 424-438 × 327-352; object vo_bang_bam). Cắt bỏ hoặc áp vào giày.",
+    "LỖI KÈM: đai mũi rách lỗ chỗ, thấy chỉ trắng thò qua, khóa chiếc phải nằm chênh ngoài mũi (can-canh.png, 733-773 × 172-217 và 504-552 × 308-350; object dai_0, dai_1). Nâng đai theo mặt mũi cao su 2 đến 3 mm, cho ôm sát cả phần trên.",
+    "Mũi cao su có nếp gấp đen to như túi nhăn, không ra cao su dày (can-canh.png, 440-590 × 340-450). Giảm độ sâu nếp.",
+    "Hồ sơ chưa ghi lỗi băng vênh và đai chìm vào mũi.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -48,5 +53,27 @@
     "da_khep": 4,
     "con_ho": []
   },
-  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới"
+  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.656 tam giác (trần 20.000), 0,41 × 0,44 × 0,40 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0,2 mm.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay đôi giày đinh cao cổ, tách khỏi nền.",
+    "Lỗi cũ mũi giày thủng đã hết: bắn tia ở preview (410, 350), (416, 354), (530, 290) đều chạm mũi cao su trước.",
+    "Lỗi cũ đai cổ chân cụt đã hết: đai vòng kín, có khóa thép gỉ. Khóa đai mũi đã phẳng, đọc ra khóa. Vệt đỏ trên cổ len đã đổi sang xám.",
+    "Lỗi cũ băng như giấy xé chưa hết: đo mép dưới của bốn mảng băng, chỗ xa nhất cách mặt giày 13 đến 15 mm, lưới hở 30 cạnh, không có độ dày.",
+    "Đai mũi: cách giày tới 15 mm ở lưng mũi, rồi chìm vào mũi cao su ở má ngoài (31 và 28 cặp mặt cắt nhau).",
+    "Dựng một ảnh thử 480 × 270, 8 mẫu, tắt nhóm DAOCU-110_bang_tat_bat: băng mất hết, giày còn nguyên. Bật tắt chạy đúng.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "81"
 }

@@ -26,7 +26,9 @@
     "DAOCU-130_VL-019",
     "DAOCU-130_VL-034",
     "DAOCU-130_VL-034.001",
-    "DAOCU-130_VL-043",
+    "DAOCU-130_da_nau",
+    "DAOCU-130_da_toi",
+    "DAOCU-130_da_xam",
     "DAOCU-130_son_hop_ghi"
   ],
   "nguon": "Tự dựng bằng code (cong-cu/v2/dc) trên nền bản V1; vật liệu thủ tục VL V2 tự viết, không tài nguyên tải về",
@@ -34,11 +36,11 @@
   "phien_ban_cong_cu": "Blender 4.3.2 / Cycles CPU + OIDN",
   "seed": 11,
   "giay_render": {
-    "preview.png": 26.12,
-    "goc-2.png": 9.99,
-    "can-canh.png": 39.59
+    "preview.png": 22.41,
+    "goc-2.png": 6.48,
+    "can-canh.png": 34.77
   },
-  "ram_dinh_mib": 755.3,
+  "ram_dinh_mib": 822.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
   "cap_nhat": "2026-12-23",
   "loi_con_lai": [],

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-119",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 8442,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -38,9 +38,12 @@
   },
   "ram_dinh_mib": 774.6,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Vết cốc chưa sửa: vẫn là vòng nét đen mảnh, đều, giống vẽ bút hoặc sợi dây đặt trên bàn (preview.png, 239-292 × 78-93; can-canh.png, 472-548 × 277-314; object vet_dung). Đổi thành vệt nâu nhạt, rộng 3 đến 5 mm, đứt quãng.",
+    "Vòng nằm sau bát trông như quai bát ở can-canh (475-525 × 112-138). Dời ra chỗ khác.",
+    "Mặt gỗ kẻ thanh rất đều, sọc nhỏ có thể nhấp nháy khi máy quay lùi xa.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -48,5 +51,26 @@
     "da_khep": 3,
     "con_ho": []
   },
-  "ghi_chu": "Thêm bát men, đũa và vết cốc"
+  "ghi_chu": "Thêm bát men, đũa và vết cốc",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 8.442 tam giác (trần 20.000), 1,21 × 0,74 × 0,81 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: vẫn nhận ra bàn gấp có bát, tách khỏi nền.",
+    "Lỗi cũ chốt lệch đã hết: tâm chốt ở x = 0, z = 0,389 m, đúng giao điểm hai ống. Trục dài 71 mm, xuyên cả hai ống ở cả hai bên.",
+    "Lỗi cũ que cụt đã hết: thanh giằng nối hai ống ở cả hai bên, hai đầu có chốt, hở dưới 1 mm.",
+    "Lỗi cũ bát nâu đã hết: bát men trắng ngà, viền xanh, đọc đúng chất men.",
+    "Bát và đũa chạm mặt bàn, hở dưới 1 mm.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "81"
 }

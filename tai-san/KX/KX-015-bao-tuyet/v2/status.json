@@ -37,7 +37,9 @@
   "giay_moi_khung": 10.86,
   "tong_giay_render": 1988,
   "ram_dinh_mib": 1199.1,
-  "loi_con_lai": [],
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
   "ghi_chu": "Màn tuyết che dần: vật ở 5 m còn thấy bóng, chừng 9 m chỉ còn vệt mờ và quầng đèn. Ghép lên cảnh khác thì dùng lop-alpha-khong-khoet.webm; lop-alpha.webm đã khoét theo đạo cụ của cảnh mẫu"

@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-115",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 19334,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,9 +39,12 @@
   },
   "ram_dinh_mib": 767.2,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Đầu trái mũ tuyết còn hở: nhìn vào thấy vỏ mỏng, rỗng, mép răng nhọn (can-canh.png, 172-207 × 117-153; preview.png, 226-243 × 40-53; object tuyet_bien). Bịt kín hai đầu. Ở trung cảnh chỉ là một chấm nhỏ.",
+    "Vùng sáng mặt biển vẫn là hình chữ nhật thẳng cạnh, có viền xám quanh (preview.png, 270-545 × 65-200). Mép đã mềm hơn, nhìn như hộp đèn thật nên chấp nhận được.",
+    "Dòng THÀNH PHỐ · 12 km nét mảnh, khó đọc khi xem nhỏ.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -49,5 +52,27 @@
     "da_khep": 0,
     "con_ho": []
   },
-  "ghi_chu": "Sương băng mặt biển, nhũ băng, tuyết nằm trong nhóm DAOCU-115_bang_tat_bat: tắt nhóm là biển sạch băng"
+  "ghi_chu": "Sương băng mặt biển, nhũ băng, tuyết nằm trong nhóm DAOCU-115_bang_tat_bat: tắt nhóm là biển sạch băng",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.334 tam giác (trần 20.000), 1,36 × 0,59 × 1,29 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay biển đường sáng, đọc được XA LỘ SỐ 9.",
+    "Lỗi cũ không bật tắt được đã hết: nhóm DAOCU-115_bang_tat_bat có 17 object, gồm lop_bang_mat, tuyet_bien và 15 bang_bam_mep, đã gỡ khỏi asset.",
+    "Dựng một ảnh thử 480 × 270, 8 mẫu, tắt nhóm đó: sương, nhũ băng, tuyết mất hết, biển và cột còn nguyên, có đế bu lông.",
+    "Lỗi cũ ống đèn cắt chữ đã hết: mặt biển sáng đều, chữ không bị vạch nào cắt.",
+    "Lỗi cũ góc khung thò qua tuyết đã hết: mũ tuyết không cắt khung (0 cặp mặt).",
+    "Hai đống tuyết chân cột có mép vụn, không còn răng cưa. Chữ là địa danh hư cấu, không logo.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "81"
 }

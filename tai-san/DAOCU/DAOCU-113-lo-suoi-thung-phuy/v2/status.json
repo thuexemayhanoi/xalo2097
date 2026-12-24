@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-113",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 19006,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -37,9 +37,12 @@
   },
   "ram_dinh_mib": 783.8,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
+  "cap_nhat": "2026-12-24",
   "loi_con_lai": [
-    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn"
+    "Nhìn gần, than giống đá bọt hoặc san hô phát sáng, chưa ra từng cục; đáy đống than hở khỏi sàn lò, không có vỉ đỡ (can-canh.png, 329-464 × 175-285; object mat_vang_cam). Tách thành cục rời, thêm vỉ sắt tối bên dưới.",
+    "Tuyết sau lưng trắng phẳng, mép ngoài tua đều như lông (goc-2.png, 212-320 × 194-234). Thêm khối và mép không đều.",
+    "Khúc củi dự trữ cắt vào tuyết bên phải (36 cặp mặt), chưa có vết lún. Khó thấy ở trung cảnh.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
   ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
@@ -47,5 +50,27 @@
     "da_khep": 7,
     "con_ho": []
   },
-  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng"
+  "ghi_chu": "Tuyết quanh lò và đống củi là object riêng",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Mở được, 19.006 tam giác (trần 20.000), 1,10 × 0,83 × 1,12 m, hệ mét. Đủ object V1, đúng vị trí, tên có tiền tố mã. Không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Có nguồn và giấy phép. Đáy z = 0.",
+    "Đã xem V1, preview, goc-2, can-canh và phóng to ảnh gốc. Thu còn 160 px và đổi đen trắng: ra ngay lò phuy đang cháy, ô cửa sáng rõ cả khi đen trắng.",
+    "Lỗi cũ than phẳng đã hết: nay có đốm đen, khe sáng, đậm nhạt rõ, đọc ra lửa than. Vách trong ô cửa có ánh cam hắt lên.",
+    "Than và củi không cắt vỏ thùng, khung cửa và ba song (0 cặp mặt ở cả 10 phép đo).",
+    "Lỗi cũ tuyết xếp ly sau lưng đã hết: nay là một đống liền, mép vụn.",
+    "Tro trên sàn đã có mép mỏng dần, không còn như tờ giấy.",
+    "Băng tuyết gồm 10 object, đều nằm trong DAOCU-113_bang_tat_bat.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa thử chuyển động máy quay."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 3,
+  "lo_v2": "81"
 }
