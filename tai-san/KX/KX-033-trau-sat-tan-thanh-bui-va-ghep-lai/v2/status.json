@@ -1,0 +1,44 @@
+{
+  "ma": "KX-033",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 690230,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "10.89 MB",
+    "b": "10.89 MB"
+  },
+  "goc_dat": "KX-033_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-033.blend"
+  ],
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 33,
+  "giay_moi_khung": 9.8,
+  "tong_giay_render": 1196,
+  "ram_dinh_mib": 1724.7,
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
+  "cap_nhat": "2026-12-24",
+  "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
+  "ghi_chu": "Mặt xe xóa hoặc hiện theo thuộc tính tg (giây) trên từng mặt; b là chiều ghép lại, có hạt sáng dẫn. Dùng lưới V2 của MAY-001 nên thân cuối đúng hình"
+}

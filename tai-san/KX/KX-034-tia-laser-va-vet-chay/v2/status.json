@@ -1,0 +1,45 @@
+{
+  "ma": "KX-034",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 7178,
+  "lop": {
+    "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
+    "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
+  },
+  "bien_the": {
+    "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
+  },
+  "bo_nho_dem": {
+    "a": "0.11 MB",
+    "b": "0.08 MB"
+  },
+  "goc_dat": "KX-034_goc (kéo để đặt hiệu ứng vào cảnh khác)",
+  "khung": "1–120 ở 24 khung/giây",
+  "tep": [
+    "preview.png",
+    "bien-the-b.png",
+    "fx-alpha.png",
+    "clip-a.mp4",
+    "clip-b.mp4",
+    "lop-alpha.webm",
+    "KX-034.blend",
+    "lop-tia-cong.mp4"
+  ],
+  "object_v1": "giữ nguyên tên trong file, ẩn khi render",
+  "dao_cu_con_o_v1": [],
+  "nguon": "Tự mô phỏng và dựng bằng mã trong dự án",
+  "giay_phep": "Thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
+  "seed": 34,
+  "giay_moi_khung": 8.16,
+  "tong_giay_render": 996,
+  "ram_dinh_mib": 1257.2,
+  "loi_con_lai": [
+    "Chỉ dùng trong Blender và clip đã dựng"
+  ],
+  "cap_nhat": "2026-12-24",
+  "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
+  "ghi_chu": "Hai phe luân phiên, 2,5 phát mỗi giây nên không vượt 3 chớp mỗi giây; vết cháy là miếng dán có giá trị nong nguội dần, dùng lại được trên mọi mặt phẳng"
+}

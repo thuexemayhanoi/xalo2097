@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac_boi_canh": 80496,
+  "tam_giac_boi_canh": 87386,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,7 +12,7 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "36.98 MB",
+    "a": "42.56 MB",
     "b": "23.15 MB"
   },
   "goc_dat": "KX-028_goc (kéo để đặt hiệu ứng vào cảnh khác)",
@@ -34,12 +34,10 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 28,
-  "giay_moi_khung": 6.45,
-  "tong_giay_render": 786,
-  "ram_dinh_mib": 1315.6,
-  "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
-  ],
+  "giay_moi_khung": 6.65,
+  "tong_giay_render": 812,
+  "ram_dinh_mib": 1320.2,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-028 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a vùi trạm gác, b dừng cách trạm chừng 10 m. Mảng tuyết là khối rời thật, bụi tuyết là khối VDB"
