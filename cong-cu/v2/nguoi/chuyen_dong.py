@@ -110,7 +110,7 @@ def tay_nghi(N):
     """Góc cho tay buông xuôi: cổ tay hơi trước hông, khuỷu gập nhẹ, lòng bàn tay hướng vào đùi."""
     if not hasattr(N, 'tay0'):
         N.tay0, N.ban0 = {}, {}; B = N.rig.data.bones
-        for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * .062, -.050, -.985 * (u + w))), v0 + Vector((sg * .066, .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
+        for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; ra_ = 0 if N.ma == 'NGUOI-001' else .025; N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * (.062 + ra_), -.050, -.985 * (u + w))), v0 + Vector((sg * (.066 + ra_ * .55), .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
         print('TAY', N.tay0, N.ban0, flush=True)
     return N.tay0
 def xoay_vai(N, sd, them, khung, mo=0., xo=0.):
