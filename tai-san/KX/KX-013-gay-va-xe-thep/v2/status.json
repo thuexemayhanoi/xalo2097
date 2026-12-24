@@ -1,9 +1,9 @@
 {
   "ma": "KX-013",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 73,
-  "tam_giac_boi_canh": 34990,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 51568,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,8 +12,8 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "1.88 MB",
-    "b": "1.64 MB"
+    "a": "1.86 MB",
+    "b": "1.68 MB"
   },
   "goc_dat": "KX-013_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -24,7 +24,8 @@
     "clip-a.mp4",
     "clip-b.mp4",
     "lop-alpha.webm",
-    "KX-013.blend"
+    "KX-013.blend",
+    "lop-tia-cong.mp4"
   ],
   "object_v1": "giữ nguyên tên trong file, ẩn khi render",
   "dao_cu_con_o_v1": [],
@@ -32,46 +33,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 13,
-  "giay_moi_khung": 22.08,
-  "tong_giay_render": 2694,
-  "ram_dinh_mib": 942.4,
-  "loi_con_lai": [
-    "NẶNG, thấy ngay: vết tróc sơn chảy và biến hình trên tấm thép khi đang phồng. Clip a khung clip 5–24 (0,3–2 giây), clip b khung clip 4–40 (0,3–3,3 giây): mảng tróc tan, trôi, hiện chỗ khác. Lý do: VL-004_shader lấy tọa độ Object, tấm thép đi xuyên qua vân nhiễu. Sửa: lưu tọa độ (và pháp tuyến) của hình phẳng khung 1 thành thuộc tính trên tam_t, tam_p, lung_t, lung_p của a và b, rồi cho bản sao vật liệu của KX-013 đọc thuộc tính đó.",
-    "NẶNG: hai lớp thép đảo mặt khi cánh cuộn quá 90 độ. Thấy ở preview.png mép phải lỗ rách (khoảng x 585–640, y 130–400) và mép trái (x 435–480, y 145–240): đốm nâu cam răng cưa lẫn vào sơn. Lý do: hàm tam() trong kx_011.py dời mặt lưng 6 mm theo trục Y (Y2 + mat). Sửa: dời theo pháp tuyến đã uốn, hoặc dùng một lớp với Solidify.",
-    "Lớp alpha làm tia lửa gần như mất khi ghép: trong lỗ rách chỉ còn vệt xám mảnh. Sửa: xuất tia thành lớp cộng sáng riêng hoặc EXR 32 bit. Tạm thời không ghép tia bằng lop-alpha.webm.",
-    "Cánh thép trông như vải hoặc cao su: mép lượn sóng đều, giãn khoảng 30%, không có viền thép trần sáng (clip a khung clip 36–60). Sửa: giữ chiều dài cung khi cuộn, bớt sóng sin, mép gãy sắc hơn, thêm viền kim loại trần dày thật.",
-    "Tia lửa không bám đầu vết rách. Bản b: nguồn tia chạy trước đầu nứt 0,1–0,2 m, bắn ra từ thép còn nguyên (bien-the-b.png cụm tia x 505, y 345; clip b khung clip 48–57), tia đầu tiên có trước vết nứt 2 khung. Bản a: từ khung 57 nguồn tia nằm trong khoảng trống của lỗ, cách đầu rách khoảng 0,3 m. Sửa: lấy vị trí nguồn từ đúng đầu rách trong hàm tam().",
-    "Tia lửa chưa chiếu sáng xung quanh: khung thép cạnh tấm giữ nguyên độ sáng 69,4 trước và trong lúc tóe tia ở b. Nên thêm đèn cam nhỏ đi theo đầu rách, không nhấp nháy.",
-    "Nhẹ: đoạn phồng khó thấy ở góc máy này dù cao gần 0,3 m, nên cho đèn quét sát mặt. Clip a đứng yên hoàn toàn hơn 1 giây cuối.",
-    "status.json chưa ghi các lỗi trên."
-  ],
+  "giay_moi_khung": 17.29,
+  "tong_giay_render": 2109,
+  "ram_dinh_mib": 1016.1,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
-  "ghi_chu": "Tấm thép là khóa hình 12 mốc: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược; b cong lâu rồi mới rách một nửa",
-  "diem_thanh_phan": {
-    "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 14,
-    "vat_lieu_chi_tiet": 11,
-    "phong_cach": 13,
-    "ky_thuat": 10,
-    "ho_so": 8
-  },
-  "bang_chung_qa": [
-    "Đã mở: ảnh V1, preview.png, bien-the-b.png, fx-alpha.png; tách đủ 60 khung clip-a, 60 khung clip-b, 60 khung lop-alpha.webm; mở .blend và đo lưới theo khung.",
-    "Kỹ thuật: .blend 2,11 MB, 34.990 tam giác, hệ mét, không ảnh thiếu, không nút lỗi. Clip 480x270, 12 khung/giây, 60 khung, 5,0 giây.",
-    "Uốn trước khi đứt: đúng. Bản a phồng 0,295 m tới khung 41 rồi mới nứt ở khung 45. Bản b phồng 0,31 m, nứt ở khung 91.",
-    "Hai biến thể khác nhau rõ: a rách hết chiều cao, bung hai cánh; b cong lâu, chỉ rách khoảng 1,1 m trên 1,7 m.",
-    "Chớp sáng: không có. Độ sáng trung bình mỗi khung chỉ trôi chậm (a 95 xuống 80, b 95 xuống 86), không nhấp nháy. Không có khói nên không che chủ thể.",
-    "Mảng tróc sơn: chiếu 5.002 điểm lưới lên từng khung clip, so vùng tróc với khung 1. Độ trùng ở a: 1,0 (khung 5), 0,49 (khung 13), 0,16 (khung 21), 0,04 (khung 41). Ở b: 0,30 (khung 25), 0,04 (khung 81). Nghĩa là vết tróc không bám vào thép.",
-    "Hai lớp mặt trước và mặt lưng: đo độ lệch theo pháp tuyến. Bản a khung 62 có 12% đỉnh bị đảo mặt, khung 78 trở đi 37%, lệch ngược tới 5,6 mm.",
-    "Chiều ngang mỗi cánh ở a dài từ tối đa 1,16 m lên 1,51 m, tức giãn khoảng 30%.",
-    "Lớp alpha trong suốt thật (0 đến 255), bốn góc bằng 0, không dính nền. Ghép fx-alpha.png lên màu nền tương tự: tia ngoài tấm thép sáng 91 so với 171 trong preview; trong lỗ rách còn 2 điểm sáng trên 150 so với 907.",
-    "Bộ đệm: dữ liệu tia và vảy nằm trong .blend (a 1,88 MB, b 1,64 MB), hai biến thể đổi bằng Scene[\"bien_the\"], mở lại chạy đúng.",
-    "Phiếu 5 câu: 160 px nhận ra ở a, b vẫn thấy lỗ thủng; đen trắng tách nền tốt; cặp cam và xanh xám đúng; chất liệu chưa đạt; cạnh Trâu Sắt hợp màu sơn cam.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed. Ảnh thử duy nhất (góc phải, khung 100) bị tôi tắt nhầm lớp hiệu ứng nên không dùng làm bằng chứng; lỗi đảo mặt kết luận từ số đo và preview.png. Chưa ghép cùng khung với Trâu Sắt."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "68"
+  "ghi_chu": "Tấm thép là khóa hình: phồng, rách từ giữa ra hai đầu, hai cánh cuộn ngược giữ nguyên chiều dài, vết tróc sơn bám theo tọa độ lúc còn phẳng; b cong lâu rồi mới rách một nửa. Ghép tia lửa bằng lop-tia-cong.mp4 (chế độ cộng sáng hoặc screen), không dùng tia trong lop-alpha.webm"
 }

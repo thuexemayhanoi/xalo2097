@@ -1,8 +1,8 @@
 {
   "ma": "MAY-056",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 99228,
   "gioi_han_tam_giac": 150000,
   "kich_thuoc_v1_m": [
@@ -70,5 +70,37 @@
   },
   "ram_dinh_mib": 1018.6,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/may/nen_may.py -- MAY-056",
-  "ghi_chu": "goc-02 chụp lúc cửa giữa mở. Lò sưởi trung tâm ba tầng. Khớp: hai cầu dao lớn, cửa lò giữa, kim đồng hồ, van tay quay."
+  "ghi_chu": "goc-02 chụp lúc cửa giữa mở. Lò sưởi trung tâm ba tầng. Khớp: hai cầu dao lớn, cửa lò giữa, kim đồng hồ, van tay quay.",
+  "loi_con_lai": [
+    "NÊN SỬA: than và lửa là mảng hồng trắng phẳng, than tròn như đồng xu cắt giấy. Rõ ở can-canh.png (480-725, 60-480). Sửa ở nhom_054.py, m056: hạ lua_1 từ 5,0 còn khoảng 2, lua_0 từ 3,2 còn 1,5, cho viên than có cạnh và lõi tối, lửa cam dần lên đỉnh.",
+    "Lửa đứng yên: vật liệu lua_* không có chuyển động. Khi quay phải ghép lửa động hoặc cho độ sáng nhấp nháy nhẹ dưới 3 lần mỗi giây.",
+    "Hai góc sau bệ gạch còn vệt đen nhỏ ở hàng giữa: goc-03.png quanh (303, 405), goc-04.png quanh (279, 404), preview.png quanh (253, 418). Không phải lỗ; hai viên gạch chồng mặt đúng x ±1,81. Sửa: lùi viên y 1,262 vào 5 mm hoặc bỏ.",
+    "Chữ MỞ và TẮT còn bị lưỡi cầu dao che gần nửa khi gạt lên. Thấy ở can-canh.png, cả hai bảng.",
+    "Khung gang còn vệt nâu dọc, hơi giống gỗ; vỏ đỏ có sọc dọc, rõ ở goc-03.png. Xô than vẫn giống gỗ hoặc đất nung. Lưng lò trống. Nóc cháy trắng nhẹ ở goc-03.png.",
+    "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ mới ghi mỗi lỗi này."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Kiểm lại sau lô 69 (84 điểm). Xem 5 ảnh mới, 24 khung cách đều của turn.mp4 (144 khung, 6 giây), phóng to cửa lò, cầu dao, bệ gạch, ống. Không dựng ảnh thử.",
+    "LỖI CHÍNH CŨ ĐÃ HẾT: cả ba cửa nay có buồng lửa thật. Bắn 640 tia qua mỗi ô cửa ở khung 25: 0 tia trúng vỏ đỏ; 70 đến 75% trúng vách tối sâu 0,46 m, 25 đến 30% trúng than và lửa.",
+    "LỖI CŨ ĐÃ HẾT: clip mở cửa đúng lúc lò quay mặt trước ra máy, khoảng giây 2 đến 3,5. goc-02.png cũng chụp lúc cửa mở, thấy rõ than bên trong.",
+    "Đo khớp ở 24 khung: cửa giữa quay quanh bản lề trái 0 đến 62 độ rồi đóng kín; hai cầu dao gạt 78 độ lệch nhịp; kim, van, dây găng đều chạy. Cửa không đụng cầu dao, khung hay lò. Chỗ chạm còn lại đều là trục, bản lề, má kẹp.",
+    "Hàng gạch giữa đã có nửa viên ở góc, không còn lỗ thủng.",
+    "File mở được, hệ mét, đáy z 0. 99.228 tam giác (giới hạn 150.000), 3,64 × 2,54 × 3,81 m, 2,17 MB. Đủ 49 object V1, không vật liệu trống, không thiếu ảnh ngoài.",
+    "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); đỏ ấm trên nền lạnh (3/3); chất liệu (2/3); cùng phim với Trâu Sắt (3/3).",
+    "Có nguồn, giấy phép. Không thấy logo, địa danh thật.",
+    "Chưa kiểm: cảnh tối chỉ có ánh lò, ghép khói và hơi nước, xuất GLB, chạy lại script cùng seed."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "71",
+  "cap_nhat": "2026-12-24"
 }

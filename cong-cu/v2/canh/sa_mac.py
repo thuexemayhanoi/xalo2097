@@ -1,6 +1,7 @@
 """Bộ dựng chung cho bối cảnh mùa cát đỏ: cát gợn gió, núi bàn phân tầng, bụi khô, màn bụi."""
 from bang import *
 from bang import _N
+RX = lambda g: Matrix.Rotation(R(g), 4, "X"); RY = lambda g: Matrix.Rotation(R(g), 4, "Y")
 
 def vl_cat(D, ten='cat', mau=((.31, .175, .095), (.56, .36, .205)), gon=1.0, tl=1.0, soi=.35):
     """Cát khô: gợn sóng theo gió, mảng đậm nhạt, sỏi nhỏ; tl = cỡ gợn."""
@@ -43,3 +44,47 @@ def nhan_cat(D, ten, nen, tam, ban, n, mat, seed=1, co=((1.2, 4.6), (.5, 1.6), (
         i += 1
         if not tranh(x, y): dun_tuyet(L, (x, y, nen(x, y) - .03), (q.uniform(*co[0]), q.uniform(*co[1]), q.uniform(*co[2])), i + seed * 50, goc_ + q.uniform(-12, 12), 0, 14)
     return D.them(ten, L, mat, goc=180)
+
+def o_nut(L, x0, x1, y0, y1, co, seed, z, tranh=lambda x, y: False, ke=.05, day=.17, k=0, ck=1):
+    """Mặt bùn khô nứt thành phiến thật: ô Voronoi trên lưới xê dịch, mỗi phiến cong mép lên. ke = nửa khe nứt."""
+    r = random.Random(seed); nx, ny = math.ceil((x1 - x0) / co), math.ceil((y1 - y0) / co); P = {(i, j): Vector((x0 + (i + .5 + r.uniform(-.42, .42)) * (x1 - x0) / nx, y0 + (j + .5 + r.uniform(-.42, .42)) * (y1 - y0) / ny)) for i in range(-2, nx + 2) for j in range(-2, ny + 2)}
+    for i in range(nx):
+        for j in range(ny):
+            c = P[i, j]
+            if tranh(c.x, c.y): continue
+            Q = [Vector(p) for p in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+            for a in range(-2, 3):
+                for b in range(-2, 3):
+                    if not (a or b): continue
+                    d = P[i + a, j + b] - c if (i + a, j + b) in P else None
+                    if d is None: continue
+                    m, h = c + d / 2 - d.normalized() * ke * (1 + .7 * _N.noise(Vector((c.x + d.x / 2, c.y + d.y / 2, seed)))), d; W = []
+                    for e in range(len(Q)):
+                        p, q = Q[e], Q[(e + 1) % len(Q)]; sp, sq = (p - m).dot(h), (q - m).dot(h)
+                        if sp <= 0: W.append(p)
+                        if (sp < 0) != (sq < 0) and sp != sq: W.append(p.lerp(q, sp / (sp - sq)))
+                    Q = W
+                    if len(Q) < 3: break
+                if len(Q) < 3: break
+            if len(Q) < 3: continue
+            B = []
+            for e in range(len(Q)):
+                p, q = Q[e], Q[(e + 1) % len(Q)]; n = max(1, round((q - p).length / (co * .20))); B += [p.lerp(q, t / n) for t in range(n)]
+            g = sum(B, Vector((0, 0))) / len(B); B = [p.lerp(g, .05) + Vector((_N.noise(Vector((p.x * 5, p.y * 5, 1))), _N.noise(Vector((p.x * 5, p.y * 5, 7))))) * co * .055 for p in B]; n = len(B); cong_ = r.uniform(.012, .055) * co; ng = Vector((r.uniform(-.03, .03), r.uniform(-.03, .03))); zz = z + r.uniform(-.012, .018); H = lambda p, t: Vector((p.x, p.y, zz + cong_ * t ** 3 + (p - g).dot(ng) + .012 * _N.noise(Vector((p.x * 2.2, p.y * 2.2, 3)))))
+            V = [Vector((p.x, p.y, z - day)) for p in [q.lerp(g, .07) for q in B]] + [H(p, 1.) - Z * .012 for p in B] + [H(p.lerp(g, .05), .97) for p in B] + [H(p.lerp(g, .38), .6) for p in B] + [H(g, 0)]; F = [(o * n + e, o * n + (e + 1) % n, (o + 1) * n + (e + 1) % n, (o + 1) * n + e) for o in range(3) for e in range(n)] + [(3 * n + e, 3 * n + (e + 1) % n, 4 * n) for e in range(n)]; f0 = len(L.f); L.raw(V, F, k)
+            for q in range(f0, f0 + n): L.k[q] = ck
+    return L
+
+def cay_xanh(L, goc, cao, seed, kt=0, kl=1, tan=1.0, sau=5):
+    """Cây tán rộng: thân xoắn, cành chia bốn lần, lá bản dẹt mọc quanh cành nhỏ."""
+    q = random.Random(seed); la = []
+    def canh(p, d, l, r, s):
+        Q = [p]; e = d.copy()
+        for _ in range(5): e = (e + Vector((q.gauss(0, .16), q.gauss(0, .16), q.gauss(.02, .10)))).normalized(); Q.append(Q[-1] + e * l / 5)
+        L.tube(Q, r, max(5, int(5 + r * 24)), kt, rf=lambda t: 1 - .38 * t)
+        if s <= 1: la.extend((Q[j], l) for j in (2, 3, 4, 5))
+        if s: [canh(Q[-1 - (i > 1)], (e * .55 + Vector((q.gauss(0, .75), q.gauss(0, .75), q.gauss(.18, .30))) * tan).normalized(), l * q.uniform(.62, .86), r * q.uniform(.50, .64), s - 1) for i in range(3)]
+    canh(Vector(goc), Vector((q.uniform(-.12, .12), q.uniform(-.12, .12), 1)).normalized(), cao * .36, cao * .050, sau - 1)
+    for p, l in la:
+        for _ in range(9): c = p + Vector((q.gauss(0, .30), q.gauss(0, .30), q.gauss(.02, .20))); t = Vector((q.gauss(0, 1), q.gauss(0, 1), q.gauss(-.2, .5))).normalized() * q.uniform(.13, .24); n = Vector((q.gauss(0, 1), q.gauss(0, 1), q.gauss(0, 1))).cross(t).normalized() * t.length * .34; L.raw([c, c + t * .5 + n, c + t, c + t * .5 - n], [(0, 1, 2, 3)], kl)
+    return L

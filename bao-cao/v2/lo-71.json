@@ -1,0 +1,78 @@
+[
+ {
+  "ma": "CANH-004",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh V1, preview, 3 góc phụ, 3 ảnh sáng, bảng 12 khung đường máy ở cỡ gốc; phóng to biển, cửa hàng, vạch đường, mái nhà.",
+   "Hơn hẳn V1: phố ướt, cổng chữ THÀNH PHỐ SỐ 9 • 2097, tàu trên cao, tháp xa, ba lớp gần, giữa, xa.",
+   "Ba mức sáng đổi thật bằng Scene[\"muc_sang\"]: ngày, hoàng hôn, đêm khác nhau rõ. Độ sáng trung bình ngày 100, hoàng hôn 57, đêm (preview) 67 trên 255. 51 driver, không cái nào hỏng.",
+   "Dựng 1 ảnh thử 480×270, 8 mẫu, mức đêm, quan_1 = 0: cửa sổ, tủ kính, chữ biển và chữ cổng tắt. Đèn đường và ánh neon hắt lên tường vẫn sáng.",
+   "Đọc driver: 5 đèn CANH-004_den_duong_* và 6 đèn CANH-004_neon_* chỉ nghe muc_sang, không nghe quan_1. Quận 2, 3, 4 có driver riêng cho cửa sổ tháp.",
+   "Đường máy CANH-004_may_quay_chay chạy khung 1-120, dài 22 m, lên từ 1,7 m tới 5,5 m, chui dưới cổng. Mượt, nhanh nhất 7,6 m/giây, vật gần nhất cách 1,47 m, không xuyên.",
+   "Đạo cụ có chuyện: xe hỏng mở nắp máy, xe đạp dựng trước tiệm SỬA XE ĐÊM, quần áo phơi, chậu cây, thùng rác, nón và rào chắn. 19 lần đặt, 13 mã, đều chạm đất.",
+   "Đo hộp bao: 11 trong 18 biển ngang bị cục nóng điều hòa đè; biển dọc SỐ 9 bị sàn ban công cắt ngang.",
+   "RAM đỉnh tự đo 1.330 MiB ở ảnh thử nhỏ; status ghi 1.580 MiB. Giới hạn 5.120 MiB.",
+   "File mở được, hệ mét, 207.155 tam giác lưới riêng, 8,4 MB, đủ 630 object V1, không vật liệu trống, không thiếu ảnh ngoài. Có nguồn, giấy phép.",
+   "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách lớp (3/3); cặp cam và xanh rõ (3/3); chất liệu (2/3, tủ kính phẳng); cùng phim với Trâu Sắt (3/3).",
+   "Không thấy nhãn hiệu hay địa danh thật.",
+   "Chưa kiểm: ảnh tắt riêng quận 2, 3, 4 (mới đọc driver), diễn viên và Trâu Sắt đứng trong phố, quay ngược về phía nam, chạy lại script cùng seed."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH 1: biển đứng SỐ 9 bị sàn ban công cắt ngang giữa chữ Ố. Thấy ở preview.png (225-265, 28-117), goc-04.png, cả 3 ảnh sáng và 4 ô đầu đường máy. Sửa ở cong-cu/v2/canh/khu_004.py dòng 67: dời 'SỐ 9' từ y -12,4 về khoảng y -13,2 cho khỏi ban công (y -12,91 đến -10,86). Biển PIN cũng chạm sàn ban công 4 cm: dời y -6,6 về -7,1.",
+   "LỖI CHÍNH 2: cục nóng điều hòa đè lên chữ biển hiệu. SỬA XE ĐÊM mất đầu chữ S, Ử và chữ M; CƠM NÓNG mất đầu chữ C. Thấy ở preview.png (160-240, 205-280) và (755-870, 230-280), goc-03.png (40-255, 130-205). Sửa ở hàm nha: bỏ điều hòa ở hàng cửa sổ thấp nhất, hoặc dời sang cạnh biển.",
+   "LỖI CHÍNH 3: tắt quận 1 thì chữ tắt nhưng đèn đường và ánh neon vẫn sáng, biển tắt vẫn có quầng xanh. Yêu cầu Excel là bật tắt đèn theo quận. Sửa ở dòng 106-107: nhân thêm quan_1 vào driver của den_duong_* và neon_*, cả bóng đèn DAOCU-082. Nên giao kèm 1 ảnh đã tắt một quận.",
+   "Tủ kính cửa hàng là tấm trắng phẳng dán bóng xám, không có chiều sâu. Rõ nhất ở mép trái preview.png (0-100, 250-480), nơi hai hộp đen và vàng như dán lên giấy, và ở goc-03.png (10-245, 230-400). Sửa: lùi vách sáng vào 0,5 m, thêm kệ và hàng thật cho 3 tiệm gần máy quay, giảm sáng.",
+   "Cuối đường máy (3 ô cuối duong-may.jpg) nửa dưới khung tối đen, phố trống, thấy mép đường cụt ở y 48. Đèn đường chỉ có tới y 12. Sửa: thêm 2-3 đèn và vài đạo cụ từ y 18 đến 45, hoặc hạ góc máy.",
+   "Hoàng hôn ở phố tối hơn cả đêm (57 so với 67), xe đỏ chìm mất. Sửa: tăng nhẹ sáng trời mức 2.",
+   "goc-02.png: đèn báo đỏ trên mái là khối vuông to, rõ ở (320, 253) và (419, 200); mái nhà gần trống. Sửa: thu còn khoảng 1/3, thêm bồn nước, ống, ăng ten cho 5-6 mái gần.",
+   "Lốp sau trái xe DAOCU-094 lún vào bó vỉa khoảng 10 cm (x -3,90, vỉa bắt đầu -3,80). Vạch giữa đường chạy đè qua vạch sang đường ở preview.png (500-545, 430-475).",
+   "Vùng sáng đèn đường không trùng chao đèn: đèn SPOT ở x ±2,6, cao 7 m, còn cột đèn ở x ±4,35, cao 4,6 m.",
+   "Chưa có người trong phố, khung hình vắng. Vật liệu thủ tục chưa nướng ra ảnh (hồ sơ đã ghi). Hồ sơ chưa ghi các lỗi trên."
+  ],
+  "nhan_xet": "Không khí, ánh sáng và quy mô rất tốt, gần đủ dùng. Chưa qua vì biển hiệu bị ban công và điều hòa cắt ngay ở góc ảnh chính, và tắt quận 1 thì đèn đường, ánh neon vẫn sáng. Đều là lỗi sửa nhanh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "MAY-056",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Kiểm lại sau lô 69 (84 điểm). Xem 5 ảnh mới, 24 khung cách đều của turn.mp4 (144 khung, 6 giây), phóng to cửa lò, cầu dao, bệ gạch, ống. Không dựng ảnh thử.",
+   "LỖI CHÍNH CŨ ĐÃ HẾT: cả ba cửa nay có buồng lửa thật. Bắn 640 tia qua mỗi ô cửa ở khung 25: 0 tia trúng vỏ đỏ; 70 đến 75% trúng vách tối sâu 0,46 m, 25 đến 30% trúng than và lửa.",
+   "LỖI CŨ ĐÃ HẾT: clip mở cửa đúng lúc lò quay mặt trước ra máy, khoảng giây 2 đến 3,5. goc-02.png cũng chụp lúc cửa mở, thấy rõ than bên trong.",
+   "Đo khớp ở 24 khung: cửa giữa quay quanh bản lề trái 0 đến 62 độ rồi đóng kín; hai cầu dao gạt 78 độ lệch nhịp; kim, van, dây găng đều chạy. Cửa không đụng cầu dao, khung hay lò. Chỗ chạm còn lại đều là trục, bản lề, má kẹp.",
+   "Hàng gạch giữa đã có nửa viên ở góc, không còn lỗ thủng.",
+   "File mở được, hệ mét, đáy z 0. 99.228 tam giác (giới hạn 150.000), 3,64 × 2,54 × 3,81 m, 2,17 MB. Đủ 49 object V1, không vật liệu trống, không thiếu ảnh ngoài.",
+   "5 câu mục 2.3: 160 px nhận ra (3/3); đen trắng tách nền (3/3); đỏ ấm trên nền lạnh (3/3); chất liệu (2/3); cùng phim với Trâu Sắt (3/3).",
+   "Có nguồn, giấy phép. Không thấy logo, địa danh thật.",
+   "Chưa kiểm: cảnh tối chỉ có ánh lò, ghép khói và hơi nước, xuất GLB, chạy lại script cùng seed."
+  ],
+  "loi_con_lai": [
+   "NÊN SỬA: than và lửa là mảng hồng trắng phẳng, than tròn như đồng xu cắt giấy. Rõ ở can-canh.png (480-725, 60-480). Sửa ở nhom_054.py, m056: hạ lua_1 từ 5,0 còn khoảng 2, lua_0 từ 3,2 còn 1,5, cho viên than có cạnh và lõi tối, lửa cam dần lên đỉnh.",
+   "Lửa đứng yên: vật liệu lua_* không có chuyển động. Khi quay phải ghép lửa động hoặc cho độ sáng nhấp nháy nhẹ dưới 3 lần mỗi giây.",
+   "Hai góc sau bệ gạch còn vệt đen nhỏ ở hàng giữa: goc-03.png quanh (303, 405), goc-04.png quanh (279, 404), preview.png quanh (253, 418). Không phải lỗ; hai viên gạch chồng mặt đúng x ±1,81. Sửa: lùi viên y 1,262 vào 5 mm hoặc bỏ.",
+   "Chữ MỞ và TẮT còn bị lưỡi cầu dao che gần nửa khi gạt lên. Thấy ở can-canh.png, cả hai bảng.",
+   "Khung gang còn vệt nâu dọc, hơi giống gỗ; vỏ đỏ có sọc dọc, rõ ở goc-03.png. Xô than vẫn giống gỗ hoặc đất nung. Lưng lò trống. Nóc cháy trắng nhẹ ở goc-03.png.",
+   "Vật liệu thủ tục chưa nướng ra ảnh, xuất GLB sẽ mất gỉ, xước, bẩn. Hồ sơ mới ghi mỗi lỗi này."
+  ],
+  "nhan_xet": "Lò nay có ruột thật, cửa mở ra thấy lửa, clip khoe đúng động tác. Dùng được ở trung cảnh; tránh quay cận than cho tới khi giảm sáng và thêm lửa động.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
