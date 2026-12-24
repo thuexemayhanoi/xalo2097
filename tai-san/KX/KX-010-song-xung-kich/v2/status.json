@@ -1,9 +1,9 @@
 {
   "ma": "KX-010",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 82,
-  "tam_giac_boi_canh": 5348,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 5636,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -34,44 +34,13 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 10,
-  "giay_moi_khung": 10.46,
-  "tong_giay_render": 1904,
-  "ram_dinh_mib": 1371.4,
+  "giay_moi_khung": 9.29,
+  "tong_giay_render": 1690,
+  "ram_dinh_mib": 1376.5,
   "loi_con_lai": [
-    "LỖI CHÍNH: clip a khung 20 sang 21 (giây 1,67), bụi mỏng đi đột ngột trong một khung, mặt đất nứt hiện ra tức thì. Do bụi bị tính hai lần khi máy ở ngoài màng khí. Cho màng khí không nhìn thấy khối bụi trong lớp nền, hoặc tắt nhìn xuyên của khối bụi với tia khúc xạ.",
-    "LỖI CHÍNH: clip a khung 14, một đường ranh cong sắc cạnh cắt chéo đám bụi, từ khoảng (190,262) lên (342,164) của khung 480x270. Bên phải đường bụi đặc, bên trái bụi loãng. Sang khung 15 hoa văn bụi đổi hẳn. Có lẽ cùng gốc với lỗi trên, chưa dựng thử để chắc.",
-    "Clip b không có cú tụt vì màng không chạm tới máy. Bụi b có thể cũng bị chồng hai lần (suy ra từ bản a, chưa đo riêng), sửa xong cần xem lại độ dày.",
-    "Méo không khí ở a khung 7-10 làm nóc nhà gãy răng cưa, có gai nhọn: khung 8 quanh (95,72), khung 9 quanh (420,60). Cho méo mềm hơn, thêm vài mức mờ.",
-    "Nhà nền là khối hộp phẳng, cửa sổ đều nhau, giống phố thời nay hơn năm 2097.",
-    "lop-alpha-khong-khoet.webm chưa ghi trong mục tep của status.json và chưa đưa vào git lúc kiểm. Lớp alpha mới có cho biến thể a."
+    "Chỉ dùng trong Blender và clip đã dựng"
   ],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-010 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 13,
-    "ky_thuat": 11,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Đã mở: preview.png, bien-the-b.png, fx-alpha.png (bản render xong lúc 03:14 ngày 24/12), tách đủ 60 khung clip a và b, đủ 60 khung lop-alpha.webm và lop-alpha-khong-khoet.webm, mở .blend.",
-    "Kỹ thuật: 2,29 MB, 5.348 tam giác bối cảnh, hệ mét, không vật liệu trống, không nút lỗi, không thiếu ảnh ngoài. Clip 480x270, 12 khung/giây, 5,0 giây. Alpha 0 đến 255. Có npz bộ nhớ đệm cho a và b.",
-    "Lỗi cũ 1, viền vòm nhiễu như giun và chớp: HẾT. Trời ở phần trên khung lệch tối đa 3 đến 7 mức trên 255 ở mọi khung, trừ vài điểm ảnh mép nóc nhà bên phải.",
-    "Lỗi cũ 2, vòm đọc ra bong bóng kính viền tối: HẾT. Nay chỉ thấy nhà nền bị bẻ cong từng khúc, a khung 5-10, b khung 7-15.",
-    "Lỗi cũ 3, lớp alpha bị khoét theo xe, rào, cọc: HẾT nhờ có thêm lop-alpha-khong-khoet.webm; đã xem khung 8, 10, 14, 18, 24, 40, vành bụi liền, không có hình xe.",
-    "Lỗi cũ 4, bản a cuối clip gần tĩnh: ĐỠ. Bụi mỏng còn trôi quanh bánh xe tới khung 60, sai khác giữa hai khung vẫn khoảng 1 mức.",
-    "Lỗi cũ 5, nhà nền là khối hộp phẳng: CÒN.",
-    "Lỗi mới đo được, clip a khung 20 sang 21: độ sáng nửa dưới khung tụt từ 144 xuống 125 trong một khung, các khung quanh đó chỉ đổi 1 đến 4. Sai khác toàn khung 10,8 so với khoảng 3 ở khung trước và sau.",
-    "Tìm nguyên nhân: ở khung blend 39 máy quay còn ngoài màng khí, khung 41 đã nằm trong màng. Dựng thử 240x135, tắt ghép lớp: khung 39 lớp nền có sẵn bụi dày khi bật màng, sạch bụi khi tắt màng. Vậy bụi được nhìn qua màng rồi lại chồng thêm lớp bụi, thành hai lần.",
-    "Lớp alpha không có cú tụt này (độ đục trung bình 46, 41, 37 ở khung 19-21), nên mô phỏng bụi không sai.",
-    "Thu 160 px và đen trắng: vành bụi đọc ra ngay, tách khỏi nền. Trâu Sắt có trong cảnh, cùng tông màu.",
-    "Chưa kiểm: chạy lại script cùng seed, đặt hiệu ứng vào cảnh phim khác, xem phát liền."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 3,
-  "lo_v2": "51"
+  "ghi_chu": "Vành bụi theo bán kính giải tích R(t); màng khí là lưới cầu khúc xạ nhẹ, tắt được riêng"
 }

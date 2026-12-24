@@ -25,6 +25,11 @@ def bam_truoc(s, D, cao=.008, n=60):
 def mo_mat(s, key, tren=.040, rong=.052):
     """Cắt mái tóc CC0 che mắt: bỏ mảng tóc nằm trước mặt, thấp hơn lông mày."""
     o = s.phu[key]; H = G.hinh_goc(s, o); L, Rr = G.moc_mat(s); xau = lambda p, k=0.: p[1] < L.y + .030 + k * .6 and abs(p[0]) < rong + k and p[2] < L.z + tren + k; s.xau_toc = xau; return o
+def mep_buoc(s, key):
+    """Đường chân tóc cho kiểu buộc sau gáy: vát từ thái dương lên trên vành tai, bỏ mảng thẻ tóc vuông trước tai."""
+    L, Rr = G.moc_mat(s); X0, Y0 = [-.02, .008, .020, .034, .050, .064, .076, .098], [.046, .034, .012, -.004, -.013, -.012, .006, .012]
+    def xau(p, k=0.): y = p[1] - L.y; return y < .098 and abs(p[0]) > .030 and p[2] - L.z < float(np.interp(y, X0, Y0)) + k
+    s.xau_toc = xau; return (0., L.y + .158, L.z + .026)
 def ha_rang(s, tren=.0036, duoi=.0030):
     """Hạ hai hàm răng vài mm để há miệng thấy cả răng trên; lúc ngậm miệng môi vẫn che kín."""
     o = s.phu.get('teeth_base')
@@ -51,6 +56,7 @@ def nen_da_dau(s, key, mau):
     for i in range(13380):
         if P[i][2] > L.z - .06 and P[i][1] > L.y + (.012 if P[i][2] > L.z + .055 else .062):
             h = th.find_nearest(Vector(P[i]), .022)
+            if key.startswith('ponytail') and P[i][1] < L.y + .116 and (P[i][2] < L.z + .016 and P[i][1] > L.y + .062 or s.xau_toc(P[i], -.002)): continue   # vành tai và thái dương giữ màu da
             if h[0]: v[i] = 1 if P[i][1] > L.y + .10 else min(1, al(h[0], h[2]) * 1.2)
     if key == 'short01': i = np.nonzero((P[:, 2] > L.z - .06) & (np.arange(len(P)) < 13380))[0]; v[i] = np.clip((G.lam_mem(P[i], P[i], v[i], .014) - .30) * 2.4, 0, 1)
     G.thuoc_tinh(s, 'da_dau', v)
@@ -362,28 +368,34 @@ def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma
             p = Vector(Q[i, j]); h_, nn, _, dd = bv.find_nearest(p); nn = nn if h_ else None; cao_ = .0005 + .0004 * j
             if nn is not None and dd < .02 and (p - h_).dot(nn) < cao_: Q[i, j:] += np.array(nn) * (cao_ - (p - h_).dot(nn))
     q = _soi(s, 'rau_soi', Q, mau, .00010); return bo_xuong(s, q, xuong)
-def toc_dai(s, key, n=15000, mau=(.020, .013, .010), dai=(.10, .19), seed=5, pt=12, phan_ngoi=0., ban_kinh=.00011, buoc_toc=None, goc_buoc=None):
+def toc_dai(s, key, n=15000, lon=0., so_lon=420, bay=.075, mau=(.020, .013, .010), dai=(.10, .19), seed=5, pt=12, phan_ngoi=0., ban_kinh=.00011, buoc_toc=None, goc_buoc=None):
     """Tóc dài từng sợi chạy trên bề mặt kiểu tóc CC0: rẽ ngôi, xuôi theo trọng lực; goc_buoc = điểm buộc thì sợi phần sọ hướng về đó."""
-    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < .075; ng[bay_] += G_.uniform(.002, .011, int(bay_.sum()))
+    G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < bay; ng[bay_] += G_.uniform(.002, .011, int(bay_.sum()))
     for i in range(n):
         p = Vector(X[i]); h, nn, fi, _ = bv.find_nearest(p)
         if al(p, fi) < .35: continue
         ra = (p - c); nn = nn if nn.dot(Vector((ra.x, ra.y, max(0, ra.z)))) > 0 else -nn; l = G_.uniform(*dai) / (pt - 1); lech = Vector(G_.normal(0, .10, 3)); D = None; giu[i] = True
         for j in range(pt):
             Q[i, j] = p + nn * ng[i]; tr = max(0, min(1, (nn.z - .25) / .5)); g = Vector((0, .05, -1)) * (1 - tr) + Vector((math.copysign(1, p.x - phan_ngoi + 1e-6), .25, -.1)) * tr
-            if buoc is not None and p.z > buoc[2] - .01 and p.y < buoc[1] + .02: g = (Vector(buoc) - p).normalized() * 1.4 + Vector((0, 0, .15 * tr))
+            if buoc is not None and p.y < buoc[1] - .012 and p.z > buoc[2] - .12: g = (Vector(buoc) - p).normalized() * 1.4 + Vector((0, 0, .15 * tr))
             g = g + lech; g -= nn * g.dot(nn); g = g.normalized() if g.length > 1e-5 else Vector((0, 0, -1)); D = g if D is None else (D * .55 + g * .45).normalized(); q = p + D * l; h, n2, _, dd = bv.find_nearest(q)
             if dd < .02: n2 = n2 if n2.dot(nn) > 0 else -n2; p, nn = h.lerp(q, .15), n2
             else: p = q
+    Q = Q[giu]
+    if lon:   # gom thành lọn: càng về ngọn càng chụm vào sợi đầu lọn, lọn dài ngắn khác nhau
+        from mathutils.kdtree import KDTree
+        dl = G_.choice(len(Q), min(so_lon, len(Q)), replace=False); kd = KDTree(len(dl)); [kd.insert(Vector(Q[i, 0]), j) for j, i in enumerate(dl)]; kd.balance(); gan = np.array([kd.find(Vector(q[0]))[1] for q in Q]); w = (np.linspace(0, 1, pt) ** 1.3 * lon)[None, :, None] * G_.uniform(.6, 1.1, len(Q))[:, None, None]; cat = G_.uniform(.80, 1.0, len(dl))[gan] * G_.uniform(.90, 1.0, len(Q)); Q = Q + (Q[dl][gan] - Q) * np.clip(w, 0, .92); tt = np.linspace(0, 1, pt); Q = np.stack([[np.interp(tt * cat[i], tt, Q[i, :, k]) for k in range(3)] for i in range(len(Q))]).transpose(0, 2, 1)
+    con = np.ones(len(Q), bool)
     if getattr(s, 'xau_toc', None):   # tỉa ngọn tóc ở mép mặt, mỗi sợi dài ngắn khác nhau
-        for i in np.flatnonzero(giu):
+        for i in range(len(Q)):
             e = G_.normal(0, .0045); b = next((j for j in range(pt) if s.xau_toc(Q[i, j], e)), None)
             if b is not None:
-                if b < 2: giu[i] = False
+                if b < 2: con[i] = False
                 else: Q[i, b:] = Q[i, b - 1] + (Q[i, b - 1] - Q[i, b - 2]) * np.linspace(.02, .3, pt - b)[:, None]
-    Q = Q[giu]; s.toc = _soi(s, 'toc_soi', Q, mau, ban_kinh); s.key_toc = key
+    Q = Q[con]
+    s.toc = _soi(s, 'toc_soi', Q, mau, ban_kinh); s.key_toc = key
     for sl in o.material_slots:
-        N, K, b = G._nut(sl.material); [K.remove(l) for l in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value = (*[x * .55 for x in mau], 1); b.inputs['Roughness'].default_value = .75; b.inputs['Specular IOR Level'].default_value = .15
+        N, K, b = G._nut(sl.material); [K.remove(l) for l in list(b.inputs['Base Color'].links)]; b.inputs['Base Color'].default_value = (*[x * (.8 if lon else .55) for x in mau], 1); b.inputs['Roughness'].default_value = .75; b.inputs['Specular IOR Level'].default_value = .15
     return len(Q)
 def tai_nghe(s, nhua, dem, kl):
     """Tai nghe radio chụp tai có cần mic."""

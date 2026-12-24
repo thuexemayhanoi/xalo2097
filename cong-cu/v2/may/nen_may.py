@@ -43,6 +43,24 @@ class May(DaoCu):
         if cha: e.parent = cha; e.matrix_parent_inverse = s._M0(cha).inverted()
         for o in obs: s.gan(o, e)
         s.khop.append((e, truc, fn)); return e
+    def chung_goc(s, *mats):
+        """Vết bẩn, gỉ tính theo chỗ đứng lúc nghỉ của từng vật trong cả máy: mảnh giống nhau không lặp vết, và vết đi theo mảnh khi khớp quay."""
+        s.bam_vat = True
+        for m in mats:
+            t = m.node_tree.nodes['THONG_SO'].node_tree; N, K = t.nodes, t.links
+            for n in [n for n in N if n.type == 'TEX_COORD']:
+                L = [l.to_socket for l in n.outputs['Object'].links]
+                if not L: continue
+                g = N.new('ShaderNodeCombineXYZ'); d0 = None
+                for i, x in enumerate('xyz'):
+                    q = N.new('ShaderNodeAttribute'); q.attribute_type = 'OBJECT'; q.attribute_name = 'vt_' + x; v = N.new('ShaderNodeVectorMath'); v.operation = 'DOT_PRODUCT'; K.new(n.outputs['Object'], v.inputs[0]); K.new(q.outputs['Vector'], v.inputs[1]); K.new(v.outputs['Value'], g.inputs[i])
+                q = N.new('ShaderNodeAttribute'); q.attribute_type = 'OBJECT'; q.attribute_name = 'vt_t'; c = N.new('ShaderNodeVectorMath'); K.new(g.outputs[0], c.inputs[0]); K.new(q.outputs['Vector'], c.inputs[1]); [K.new(c.outputs[0], x) for x in L]
+    def ghi_cho_dung(s):
+        """Ghi ma trận lúc nghỉ vào từng vật cho chung_goc đọc."""
+        for o in s.sc.objects:
+            if o.type in ('MESH', 'CURVE', 'FONT'):
+                for i, x in enumerate('xyz'): o['vt_' + x] = tuple(float(v) for v in o.matrix_world[i][:3])
+                o['vt_t'] = tuple(float(v) for v in o.matrix_world.translation)
     def khoa(s, N):
         """Ghi khóa hoạt hình thử khớp vào file, khung 1 là dáng gốc."""
         for e, tr, fn in s.khop:
@@ -83,7 +101,7 @@ class May(DaoCu):
         tr = s.tri(); vis = [o for o in s.v1 + s.new if not o.hide_render]; lo, hi = s.dims([o for o in vis if o.type == 'MESH']); lo0, hi0 = s.size0; sc.unit_settings.system = 'METRIC'; chua = [o.name for o in s.v1 if o.name not in s.done and o.type != 'EMPTY']
         if fast == 'kiem':
             print('V2_KIEM', s.ma, tr, 'QUA' if tr > TRAN else '', 'v1', [round(q, 2) for q in hi0 - lo0], 'v2', [round(q, 2) for q in hi - lo], 'day', round(lo.z, 4), 'khop', len(s.khop), 'chưa', len(chua), [n[8:] for n in chua[:8]], flush=True); return
-        import van_bam; s.tho_go(); van_bam.bam(s.v1 + s.new)
+        import van_bam; s.ghi_cho_dung() if getattr(s, 'bam_vat', False) else None; s.tho_go(); van_bam.bam(s.v1 + s.new)
         for o in s.aux: o.hide_render = True
         c = (lo + hi) / 2; rad = (hi - lo).length / 2; S = rad / .82; B, cam = bang_mau.stage(s.ma, S); bpy.data.objects.remove(cam)
         san = bpy.data.objects.new(f'{s.ma}_v2_san_xoay', None); B.col.objects.link(san); san.location = (c.x, c.y, 0); az0 = goc[0][0]
@@ -119,7 +137,7 @@ class May(DaoCu):
         if fast == 'xem':  # hai ảnh nhỏ vào thư mục nháp, không đụng v2/
             for q, n, az in ((C[-1],) if os.environ.get('XEM_CAN') else (C[0],) if os.environ.get("XEM_1") else C if canh_nen else (C[0], C[2])): truoc(n, q); san.rotation_euler.z = R(az - az0); sc.camera = q; sc.render.resolution_x, sc.render.resolution_y = 640, 360; cy.samples = 5; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-{n}'); bpy.ops.render.render(write_still=True)
             if not os.environ.get("XEM_1") and not os.environ.get('XEM_CAN') and any(x == 'M' or abs(f(.5)) > 1 or (isinstance(x, tuple) and abs(f(.5)) > .01) for _, x, f in s.khop):  # dáng khớp mở hết giữa clip
-                truoc('preview.png', C[0][0]); t_ = float(os.environ.get('XEM_T', '.5')); s.khoa(41 if t_ != .5 else 3); sc.frame_set(round(1 + 40 * t_) if t_ != .5 else 2); q, n, az = C[os.environ.get('XEM_GOC', '0') == '2' and 2 or 0]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
+                truoc('preview.png', C[0][0]); t_ = float(os.environ.get('XEM_T', '.5')); s.khoa(41 if t_ != .5 else 3); sc.frame_set(round(1 + 40 * t_) if t_ != .5 else 2); q, n, az = C[int(os.environ.get('XEM_GOC', '0'))]; san.rotation_euler.z = R(az - az0); sc.camera = q; q.data.lens *= .8; sc.render.filepath = str(Path(os.environ['XEM']) / f'{s.ma}-khop'); bpy.ops.render.render(write_still=True)
             print('V2_XEM', s.ma, tr, flush=True); return
         for q, n, az in C:
             if fast and n in ('goc-02.png', 'goc-04.png'): continue

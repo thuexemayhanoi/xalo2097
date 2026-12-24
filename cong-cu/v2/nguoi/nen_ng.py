@@ -217,7 +217,7 @@ def mat_uot(s, mau=(.10, .052, .028)):
         if not isinstance(c, tuple): h = N.new('ShaderNodeHueSaturation'); h.inputs['Hue'].default_value = .518; h.inputs['Saturation'].default_value = .80; h.inputs['Value'].default_value = .95; K.new(c, h.inputs['Color']); K.new(h.outputs[0], b.inputs['Base Color'])
         b.inputs['Roughness'].default_value = .10; b.inputs['Coat Weight'].default_value = 1.0; b.inputs['Coat Roughness'].default_value = .02
     for k in ('teeth_base', 'tongue01'):
-        for sl in (s.phu[k].material_slots if k in s.phu else ()): N, K, b = _nut(sl.material); c = _mau(K, b); K.new(_tron(N, K, 1.0, c, (1.0, .90, .76) if k == 'teeth_base' else (.85, .62, .58), 'MULTIPLY'), b.inputs['Base Color']); b.inputs['Roughness'].default_value = .30
+        for sl in (s.phu[k].material_slots if k in s.phu else ()): N, K, b = _nut(sl.material); c = _mau(K, b); K.new(_tron(N, K, 1.0, c, (1.0, .90, .76) if k == 'teeth_base' else (.85, .62, .58), 'MULTIPLY'), b.inputs['Base Color']); b.inputs['Roughness'].default_value = .30; b.inputs['Emission Color'].default_value = (1., .90, .76, 1) if k == 'teeth_base' else (0, 0, 0, 1); b.inputs['Emission Strength'].default_value = .055 if k == 'teeth_base' else 0   # bù khoang miệng tối, răng khỏi xám
     return s
 def vl_toc(ten, mau=(.022, .014, .010), nham=.40):
     """Sợi tóc sẫm: Principled đủ giống và nhanh trên CPU; mỗi sợi lệch sáng nhẹ."""

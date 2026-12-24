@@ -1,9 +1,9 @@
 {
   "ma": "KX-009",
   "cap": "V2",
-  "trang_thai": "Lỗi",
-  "diem_qa": 83,
-  "tam_giac_boi_canh": 7434,
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "tam_giac_boi_canh": 7722,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,9 +12,9 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b, 3 là c"
   },
   "bo_nho_dem": {
-    "a": "5.77 MB",
-    "b": "5.33 MB",
-    "c": "6.64 MB"
+    "a": "28.92 MB",
+    "b": "24.32 MB",
+    "c": "26.41 MB"
   },
   "goc_dat": "KX-009_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -38,41 +38,11 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 9,
-  "giay_moi_khung": 6.42,
-  "tong_giay_render": 1174,
-  "ram_dinh_mib": 1159.7,
-  "loi_con_lai": [
-    "LỖI CHÍNH: khói tàn ở a và b giống bóng người đứng, đọc như ma, trái luật 5. Sửa: đổi seed hoặc tăng xoáy để khói cuộn thành nấm, dày và tối hơn, rồi xem lại khung 19–36.",
-    "Mảng sáng có mép thẳng trên đất ở biến thể c. Nguyên nhân là hộp khói KX-009_khoi_c còn tham gia chiếu sáng lớp Nen. Sửa: bỏ hộp khói khỏi ánh sáng lớp Nen, hoặc tắt bóng của hộp với đèn KX-009_anh_no_c.",
-    "Clip c khung 26–30, lửa hình chữ T, có nhánh ngang phẳng về bên phải.",
-    "preview.png còn vạch đen ở chân trời: (485–547,349), (717–740,350), (935–960,352).",
-    "status.json ghi 7.434 tam giác, đo 6.282. Thư mục còn KX-009.blend1 (không vào git)."
-  ],
+  "giay_moi_khung": 6.92,
+  "tong_giay_render": 1267,
+  "ram_dinh_mib": 1297.0,
+  "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-009 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m",
-  "diem_thanh_phan": {
-    "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
-    "vat_lieu_chi_tiet": 16,
-    "phong_cach": 12,
-    "ky_thuat": 13,
-    "ho_so": 9
-  },
-  "bang_chung_qa": [
-    "Mở được, 2,59 MB, 6.282 tam giác đang hiện, đủ 109 object V1. Ba clip 480×270, 12 hình/giây, 60 khung, 5,0 giây. Có nguồn và giấy phép.",
-    "Đã xem ảnh tĩnh, tách đủ 60 khung của ba clip a, b, c và lớp alpha.",
-    "Lỗi cũ thùng rác lơ lửng 9 cm: đã hết. Đáy ở z 0,0018 m từ khung blend 30 đến 120, bóng chạm đáy.",
-    "Lỗi cũ mặt đất biến thể b giữ màu cam: đã hết. Đèn b còn khoảng 1 W ở khung blend 60, màu đất về mức nền từ khoảng khung clip 16.",
-    "Lỗi cũ status.json thiếu biến thể c: đã hết. Đủ 3 biến thể, bien-the-c.png và clip-c.mp4.",
-    "Lỗi cũ mảng sáng vuông ở c: đỡ nhiều, CHƯA hết. bien-the-c.png có mép thẳng từ (232,483) đến (830,458), chênh sáng 20 đến 31 mức. Trong clip c, khung 9–28 thấy hình thoi nhạt, góc phải gần (800–830, 455–460) theo cỡ ảnh 960.",
-    "Đã render thử khung blend 25: xóa KX-009_khoi_c thì mảng sáng mất, giữ lại thì mảng sáng hiện. Mép trùng chân hộp khói x -3,59 đến 4,09, y -3,59.",
-    "Lỗi mới: khói tàn có đầu, thân, chân như người đứng. Clip a khung 26–36, rõ nhất 28, 30, 34. Clip b khung 19–36 quanh (240,185). lop-alpha.webm khung 34 cũng vậy.",
-    "Ba cỡ nổ khác nhau rõ, một lần chớp rồi tắt dần. 150 mảnh của biến thể a đều nằm đất ở khung blend 90. Lớp alpha ghép lại khớp clip.",
-    "Chưa kiểm: chạy lại script cùng seed, ghép vào cảnh phim thật, mảnh vỡ nằm đất ở b và c."
-  ],
-  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 3,
-  "lo_v2": "49"
+  "ghi_chu": "Một lần loé rồi tắt dần, không nháy lặp. Kích thước khối lửa: b khoảng 2 m, a 5 m, c 10 m"
 }

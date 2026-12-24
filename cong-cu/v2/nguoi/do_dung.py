@@ -47,13 +47,13 @@ def day_lung(s, da_, kl, vai_, z=None):
     for v in o.data.vertices:   # túi treo: phần dưới lưng quần đi theo đùi khi ngồi, không chìm vào chân
         w = .72 * max(0., min(1., (z - .026 - v.co.z) / .055)); gr['root'].add([v.index], 1 - w, 'REPLACE'); w and gr['upperleg01.' + ('L' if v.co.x > 0 else 'R')].add([v.index], w, 'REPLACE')
     q = o.modifiers.new('xuong', 'ARMATURE'); q.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0); return o
-def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3):
+def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
     """Khăn quàng dày quấn hai vòng, lộn xộn có nếp; che=True kéo lên tới mũi."""
     c = s.rig.data.bones['neck01']; zc = (c.head_local.z + c.tail_local.z) / 2; G_ = random.Random(seed); L = Luoi(); rows, cols = 26, 84; V = []; yc = c.head_local.y - .012; hi = .115 if che else .062
-    if not che: P_ = G.hinh_goc(s)[:13380]; Lm, _r = G.moc_mat(s); cam = P_[(np.abs(P_[:, 0]) < .02) & (P_[:, 1] < Lm.y + .012) & (P_[:, 2] > c.head_local.z)][:, 2].min(); hi = max(.022, min(hi, cam - zc - .034))   # khăn dừng dưới cằm
+    if not che: P_ = G.hinh_goc(s)[:13380]; Lm, _r = G.moc_mat(s); cam = P_[(np.abs(P_[:, 0]) < .02) & (P_[:, 1] < Lm.y + .012) & (P_[:, 2] > c.head_local.z)][:, 2].min(); hi = max(.012, min(hi, cam - zc - .034 - ha))   # khăn dừng dưới cằm
     for j in range(rows + 1):
         v = j / rows; prof = math.sin(math.pi * (.04 + .92 * v)) ** .45
-        for i in range(cols): a = i / cols * math.tau; f = .0060 * math.sin(3 * a + 7 * v) + .0032 * math.sin(5 * a - 9 * v) + .0014 * math.sin(11 * a + 13 * v); lop = .010 * (1 if (v * 3 + .25 * math.sin(a + 1)) % 1 < .5 else 0) * prof; r = (.062 + .034 * prof * day) * (1.10 - .34 * v) + f + lop; ty = 1.12 + .10 * (1 - v); V.append((r * math.cos(a), yc + r * ty * math.sin(a) - (.018 * v if che else 0) * max(0, -math.sin(a)), zc - .042 + (hi + .042) * v + .012 * math.cos(a - 1) * (1 - v) + .006 * math.sin(2 * a + 5 * v)))
+        for i in range(cols): a = i / cols * math.tau; f = .0060 * math.sin(3 * a + 7 * v) + .0032 * math.sin(5 * a - 9 * v) + .0014 * math.sin(11 * a + 13 * v); lop = .010 * (1 if (v * 3 + .25 * math.sin(a + 1)) % 1 < .5 else 0) * prof; r = (.062 + long_ * (.55 + .45 * v) + .034 * prof * day) * (1.10 - .34 * v) + f + lop; ty = 1.12 + .10 * (1 - v); V.append((r * math.cos(a), yc + r * ty * math.sin(a) - (.018 * v if che else 0) * max(0, -math.sin(a)), zc - .042 + (hi + .042) * v + .012 * math.cos(a - 1) * (1 - v) + .006 * math.sin(2 * a + 5 * v)))
     from do_them import cay   # đẩy khăn ra ngoài cổ áo để mũi ve áo không đâm qua
     bv = cay(s, True, True); D = np.zeros((rows + 1, cols)); Va = np.array(V).reshape(rows + 1, cols, 3)
     for j in range(rows + 1):
