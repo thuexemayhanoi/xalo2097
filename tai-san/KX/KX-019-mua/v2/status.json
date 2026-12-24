@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac_boi_canh": 141582,
+  "tam_giac_boi_canh": 164304,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,8 +12,8 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "4.49 MB",
-    "b": "8.44 MB"
+    "a": "9.35 MB",
+    "b": "19.87 MB"
   },
   "goc_dat": "KX-019_goc (kéo để đặt hiệu ứng vào cảnh khác)",
   "khung": "1–120 ở 24 khung/giây",
@@ -24,7 +24,9 @@
     "clip-a.mp4",
     "clip-b.mp4",
     "lop-alpha.webm",
-    "KX-019.blend"
+    "KX-019.blend",
+    "lop-alpha-khong-khoet.webm",
+    "fx-alpha-khong-khoet.png"
   ],
   "object_v1": "giữ nguyên tên trong file, ẩn khi render",
   "dao_cu_con_o_v1": [],
@@ -32,9 +34,9 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 19,
-  "giay_moi_khung": 7.92,
-  "tong_giay_render": 967,
-  "ram_dinh_mib": 1178.1,
+  "giay_moi_khung": 5.43,
+  "tong_giay_render": 994,
+  "ram_dinh_mib": 1195.1,
   "loi_con_lai": [],
   "cap_nhat": "2026-12-24",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",

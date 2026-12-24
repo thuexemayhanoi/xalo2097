@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-110",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 85,
   "tam_giac": 19964,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -39,13 +39,39 @@
   },
   "ram_dinh_mib": 775.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Băng nhìn gần vẫn gãy góc, thắt nút, trắng phẳng như bột trét (can-canh.png, 200-425 × 258-450 và 442-655 × 152-290; object DAOCU-110_vo_bang_bam). Làm tròn mép, thêm hạt vụn, ngả xanh ở chỗ dày.",
+    "Que băng trắng mỏng chìa cạnh quai đinh giày phải (can-canh.png, 656-676 × 286-295; object DAOCU-110_vo_bang_bam.009). Xóa hoặc áp sát.",
+    "Mũi cao su còn nếp gấp đen như túi nhăn, đã nhẹ hơn (can-canh.png, 415-585 × 370-450).",
+    "Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.2,
     "da_khep": 4,
     "con_ho": []
   },
-  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới"
+  "ghi_chu": "Băng bám là object riêng để bật tắt; khung đinh và đai là phần mới",
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.964 tam giác, kích thước 0,407 × 0,438 × 0,398 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi cũ 1 đã hết: bắn tia preview.png (516,246), (520,247), (523,252), (526,254) đều trúng đai dai_1, không còn xuyên ra nền. Mũi chỉ cách mặt da tối đa 3,1 mm, thường 0,9 mm. Đai mũi cách giày tối đa 3,8 mm.",
+    "Lỗi cũ 2 đã hết: tia can-canh.png (588,400) ra nền, mảnh băng nhọn mũi giày trái không còn.",
+    "Băng nằm riêng trong collection DAOCU-110_bang_tat_bat, 18 object kín, bật tắt được như Excel yêu cầu.",
+    "Ảnh 160 px và đen trắng vẫn nhận ra đôi giày đinh.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 4,
+  "lo_v2": "85"
 }

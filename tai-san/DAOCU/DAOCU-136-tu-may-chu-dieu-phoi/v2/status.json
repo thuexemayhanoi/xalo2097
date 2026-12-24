@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-136",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 86,
   "tam_giac": 14591,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -35,12 +35,37 @@
   },
   "ram_dinh_mib": 775.3,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "Chữ KHO SỐ 9 vẫn cháy sáng, nét dính nhau, còn đọc được (preview.png, 405-450 × 48-65; object DAOCU-136_ma_tu_luoi_v2). Giảm độ sáng, giãn chữ.",
+    "Mặt sau trơn hoàn toàn (goc-2.png, 240-288 × 40-230). Còn hơn 5.000 tam giác để làm cửa sau hoặc ổ cắm.",
+    "Khe ngang hông dừng lửng, không chạy hết tấm (preview.png, 315-347 × 162-172 và 275-290). Kéo đủ tới khe dọc và mép sau.",
+    "Mười ngăn giống hệt nhau, chỉ khác đèn.",
+    "Hồ sơ chưa ghi các lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 3,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 14.591 tam giác, kích thước 0,902 × 0,730 × 2,056 m, chạm đất, đủ nguồn và giấy phép.",
+    "Lỗi chính cũ đã hết: khe ngang hai hông rút về y -0,21 đến 0,21, nhô khỏi vỏ tối đa 2,9 mm. Tia preview.png (312,164) ra nền, không còn que đen treo.",
+    "Trắng nhẵn, ánh xanh lạnh, không biểu tượng thật, đúng yêu cầu Excel. Ảnh 160 px và đen trắng nhận ra tủ máy chủ.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "85"
 }

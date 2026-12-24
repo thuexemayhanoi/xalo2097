@@ -1,8 +1,8 @@
 {
   "ma": "DAOCU-132",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Lỗi",
+  "diem_qa": 84,
   "tam_giac": 19777,
   "gioi_han_tam_giac": 20000,
   "kich_thuoc_v1_m": [
@@ -44,12 +44,39 @@
   },
   "ram_dinh_mib": 805.7,
   "giu_nguyen": "Tên object V1, vị trí, gốc tọa độ, tỉ lệ",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": [],
+  "cap_nhat": "2026-12-24",
+  "loi_con_lai": [
+    "LỖI CHÍNH: chữ Ạ của HẠT có mảng đen, ngay trên tên hộp (can-canh.png, 331-362 × 408-436; preview.png, 392-400 × 357-362; object DAOCU-132_chu_hop, vật liệu chu_son). Dựng lại lưới chữ Ạ, bỏ mặt chồng và mặt ngược.",
+    "LỖI KÈM: nẹp quanh hộp thò mũi nhọn ở góc bo như mảnh tôn bung (preview.png, 242-249 × 273-280; 245-251 × 311-318; 575-581 × 296-302; 572-579 × 335-340; can-canh.png, 788-800 × 372-379; goc-2.png, 321-327 × 132-135 và 121-125 × 167-172; object DAOCU-132_vo_hop_hat). Bo góc nẹp theo vỏ.",
+    "Dấu của chữ Ố đè lên nẹp trên (preview.png, 468-485 × 315-327), chữ G gãy cạnh (can-canh.png, 446-493 × 370-416).",
+    "Đốm gỉ đỏ trên bìa kraft trông lạc (goc-2.png, 232-238 × 86-90).",
+    "Hồ sơ chưa ghi hai lỗi trên.",
+    "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
   "kiem_bo_phan_roi": {
     "cong_cu": "cong-cu/v2/kiem_roi.py",
     "day_mm": 0.0,
     "da_khep": 221,
     "con_ho": []
-  }
+  },
+  "diem_thanh_phan": {
+    "nhan_ra": 19,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 14,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "kiem_ky_thuat.py: đạt. 19.777 tam giác, kích thước 0,614 × 0,479 × 0,522 m, chạm đất, đủ nguồn và giấy phép.",
+    "Hai lỗi chính cũ đã hết: nắp mở đúng chiều, lòng nắp và giấy dặn quay ra trước; hạt có hình hạt, mỗi ngăn một loại.",
+    "Nhãn ngăn hiện đủ ở preview: ĐẬU ĐỎ, LÚA, BẦU, CẢI.",
+    "Hai lỗi kèm cũ chưa sửa: mảng đen ở chữ Ạ và mũi nhọn của nẹp vẫn thấy ở cả preview lẫn cận cảnh. Tia preview.png (245,276), (248,314), (578,299), (575,337) đều trúng nẹp vo_hop_hat chìa ngoài góc bo.",
+    "Ảnh 160 px và đen trắng vẫn nhận ra hộp hạt giống.",
+    "Chưa kiểm: chưa chạy lại script cùng seed, chưa ghép cùng khung Trâu Sắt, chưa xem trong ánh sáng cảnh phim và khi máy quay chuyển động, không render thêm ảnh thử."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-24",
+  "lan_kiem": 2,
+  "lo_v2": "85"
 }
