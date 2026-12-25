@@ -180,13 +180,31 @@ def mat_na_tay(s):
     for sd, sg in (('L', 1), ('R', -1)):
         d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); n = B['finger5-1.' + sd].head_local - B['finger2-1.' + sd].head_local; p = d.cross(n).normalized(); lo = B['finger1-3.' + sd].tail_local - (B['finger2-1.' + sd].head_local + B['wrist.' + sd].head_local) / 2; p = -p if p.dot(lo) > 0 else p; ben = np.sign(P[:, 0]) == sg; W[ben] *= np.clip(.42 + .72 * (nn[ben] @ np.array(p)), .12, 1) * (1 if sg > 0 else .8)
     return np.clip(W, 0, 1)
-def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao=1., dau=0.):
+def anh_nep(s, seed=0):
+    """Ảnh nếp nhăn vẽ bằng nét thuôn, chiếu thẳng từ trước vào mặt (đơn vị = khoảng cách hai mắt): trán, giữa mày, đuôi mắt, bọng mắt, rãnh mũi má, khoé miệng, má."""
+    n, rong = 1024, 3.8; rg = np.random.default_rng(seed + sum(map(ord, s.ma))); A = np.zeros((n, n), np.float32)
+    def net(P_, w, a):
+        P_ = np.array(P_, float); t = np.linspace(0, 1, 260); tt = np.linspace(0, 1, len(P_)); q = np.polyfit(tt, P_, min(3, len(P_) - 1)); X = sum(q[-1 - k][None, :] * t[:, None] ** k for k in range(len(q))); X[:, 1] += .010 * np.sin(t * rg.uniform(7, 12) + rg.uniform(0, 6)); g = np.sin(np.pi * np.clip(t, .02, .98)) ** .5 * (.75 + .25 * np.sin(t * rg.uniform(9, 17) + rg.uniform(0, 6)))
+        for (x, z), k in zip(X, g):
+            i, j = (x / rong + .5) * n, (z / rong + .5) * n; r = w * n / rong; m = int(r * 3 + 2); a0, a1, b0, b1 = max(0, int(j) - m), min(n, int(j) + m + 1), max(0, int(i) - m), min(n, int(i) + m + 1)
+            if a0 < a1 and b0 < b1: Y, Z = np.mgrid[a0:a1, b0:b1]; A[a0:a1, b0:b1] = np.maximum(A[a0:a1, b0:b1], a * k * np.exp(-((Y - j) ** 2 + (Z - i) ** 2) / (2 * r * r)))
+    for h, a, x in ((.60, .55, .60), (.74, .85, .72), (.89, .80, .66), (1.03, .50, .48)): net([(-x, h - .05), (-x * .4, h + .02), (x * .3, h + .015), (x, h - .06)], .013, a)
+    for e in (-1, 1):
+        net([(e * .11, .10), (e * .09, .28), (e * .12, .44)], .014, .75)
+        for g, a, l in ((26, .60, .28), (6, .85, .33), (-15, .75, .30), (-34, .45, .24)): c, d = math.cos(R(g)), math.sin(R(g)); net([(e * .80, .00 + .10 * d), (e * (.80 + l * .5 * c), .00 + (.10 + l * .5) * d - .008), (e * (.80 + l * c), (.10 + l) * d - .03)], .010, a)
+        net([(e * .24, -.17), (e * .48, -.27), (e * .76, -.17)], .013, .70); net([(e * .26, -.26), (e * .48, -.38), (e * .70, -.33)], .015, .55)
+        net([(e * .27, -.55), (e * .42, -.76), (e * .52, -.98), (e * .55, -1.16)], .022, 1.); net([(e * .43, -1.20), (e * .47, -1.34), (e * .45, -1.52)], .016, .65)
+        net([(e * .78, -.62), (e * .80, -.86), (e * .72, -1.10)], .015, .40); net([(e * .92, -.52), (e * .93, -.80), (e * .86, -1.05)], .013, .30)
+    B = np.zeros_like(A)   # đốm tuổi, để ở kênh xanh lục
+    for _ in range(26): x, z, r = rg.uniform(-1.1, 1.1), rg.choice([rg.uniform(.45, 1.35), rg.uniform(-1.0, -.35)]), rg.uniform(.016, .046); Y, Z = np.mgrid[0:n, 0:n]; B = np.maximum(B, rg.uniform(.3, .8) * np.clip(1.6 - np.sqrt(((Y - (z / rong + .5) * n) * rg.uniform(.8, 1.3)) ** 2 + (Z - (x / rong + .5) * n) ** 2) / (r * n / rong), 0, 1))
+    im = bpy.data.images.new(s.ma + '_nep_nhan', n, n); im.colorspace_settings.name = 'Non-Color'; px = np.ones((n, n, 4), np.float32); px[:, :, 0] = np.clip(A, 0, 1); px[:, :, 1] = np.clip(B, 0, 1); px[:, :, 2] = 0; im.pixels.foreach_set(px.ravel()); f = str(Path(__import__('tempfile').mkdtemp()) / 'nep.png'); im.filepath_raw = f; im.file_format = 'PNG'; im.save(); im.source = 'FILE'; im.reload(); im.colorspace_settings.name = 'Non-Color'; im.pack(); return im, rong
+def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao=1., dau=0., nep=0.):
     """Da: tán xạ dưới da nhẹ, lỗ chân lông mịn, vùng trán–mũi hơi bóng, má mũi tai hơi hồng. Không đổi khối mặt."""
     P = hinh_goc(s); L, Rr = moc_mat(s); d = (L - Rr).length; c = (L + Rr) / 2; f = lambda x, y, z, r: np.exp(-(((P - np.array([x, y, z])) / np.array(r)) ** 2).sum(1)); y = c.y - .02
     bong = np.clip(f(0, y - .02, c.z + .75 * d, (.8 * d, .06, .5 * d)) + f(0, y - .035, c.z - .55 * d, (.26 * d, .05, .6 * d)) + .5 * f(0, y - .01, c.z - 2.0 * d, (.4 * d, .05, .25 * d)), 0, 1); hong = np.clip(sum(f(e * .72 * d, y, c.z - .75 * d, (.42 * d, .06, .36 * d)) for e in (-1, 1)) + 1.1 * f(0, y - .035, c.z - .72 * d, (.24 * d, .05, .25 * d)), 0, 1)
     ria = f(0, y - .03, c.z - .98 * d, (.40 * d, .05, .10 * d)) + f(0, y - .02, c.z - 1.62 * d, (.50 * d, .06, .26 * d)) + .8 * sum(f(e * .82 * d, y + .03, c.z - 1.38 * d, (.30 * d, .06, .26 * d)) + .7 * f(e * 1.02 * d, y + .065, c.z - .75 * d, (.12 * d, .025, .5 * d)) for e in (-1, 1))
     thuoc_tinh(s, 'da_bong', bong); thuoc_tinh(s, 'da_hong', hong); thuoc_tinh(s, 'da_rau', np.clip(ria * 1.25 - .12, 0, 1))
-    dau and thuoc_tinh(s, 'da_dau', mat_na_tay(s))
+    dau and thuoc_tinh(s, 'da_dau', mat_na_tay(s)); nep and thuoc_tinh(s, 'da_nep', np.clip((c.y + .062 - P[:, 1]) / .02, 0, 1) * (P[:, 2] > c.z - 1.75 * d)); IN = anh_nep(s) if nep else None
     for sl in s.body.material_slots:
         m = sl.material
         if not m or not m.use_nodes: continue
@@ -203,9 +221,13 @@ def da(s, sss=.10, do_=.16, tan=.0, nham=.52, rau=None, ban=None, nhan=None, bao
         if rau and not m.name.endswith(('.lips', 'nails')): col = _tron(N, K, _mt(N, K, 'MULTIPLY', at('da_rau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 1700, 1), .47, .60), rau), rau * .28), True), col, (.045, .030, .021))
         if ban: h = _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 9, 6, .65), .50, .68), ban); col = _tron(N, K, h, col, (.07, .055, .042))
         if dau and not m.name.endswith('.lips'): h = _mt(N, K, 'MULTIPLY', at('da_dau'), _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 34, 7, .66), .44, .60), dau), _mt(N, K, 'MULTIPLY', _map(N, K, _nhieu(N, K, T, 150, 4, .6), .46, .66), dau * .45)), True); col = _tron(N, K, h, col, (.030, .022, .017))
+        cao_nep = None
+        if nep and not m.name.endswith(('.lips', 'nails')):
+            q = N.new('ShaderNodeSeparateXYZ'); K.new(T, q.inputs[0]); u_ = N.new('ShaderNodeCombineXYZ'); K.new(_mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', q.outputs[0], 1 / (IN[1] * d)), .5 - c.x / (IN[1] * d)), u_.inputs[0]); K.new(_mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', q.outputs[2], 1 / (IN[1] * d)), .5 - c.z / (IN[1] * d)), u_.inputs[1]); t_ = N.new('ShaderNodeTexImage'); t_.image = IN[0]; t_.extension = 'CLIP'; K.new(u_.outputs[0], t_.inputs[0]); w_ = N.new('ShaderNodeSeparateColor'); K.new(t_.outputs[0], w_.inputs[0]); cao_nep = _mt(N, K, 'MULTIPLY', w_.outputs[0], at('da_nep')); col = _tron(N, K, _mt(N, K, 'MULTIPLY', cao_nep, .62 * nep, True), col, (.50, .30, .24), 'MULTIPLY'); col = _tron(N, K, _mt(N, K, 'MULTIPLY', _mt(N, K, 'MULTIPLY', w_.outputs[1], at('da_nep')), .50 * nep, True), col, (.62, .44, .34), 'MULTIPLY')
         if not isinstance(col, tuple): K.new(col, b.inputs['Base Color'])
         r = _mt(N, K, 'ADD', _mt(N, K, 'MULTIPLY', _nhieu(N, K, T, 420, 3), .22), nham - .11); r = _mt(N, K, 'SUBTRACT', r, _mt(N, K, 'MULTIPLY', at('da_bong'), .09)); K.new(r, b.inputs['Roughness']); b.inputs['Subsurface Weight'].default_value = sss; b.inputs['Subsurface Radius'].default_value = (1., .32, .16); b.inputs['Subsurface Scale'].default_value = .010; b.inputs['Specular IOR Level'].default_value = .42
         v = N.new('ShaderNodeTexVoronoi'); v.feature = 'F1'; K.new(T, v.inputs['Vector']); v.inputs['Scale'].default_value = 1050; _gop(N, K, b, _map(N, K, v.outputs['Distance'], .0, .55), .00016, .55)
+        if cao_nep is not None: _gop(N, K, b, _mt(N, K, 'MULTIPLY', cao_nep, -1.), .0016 * nep, .9)
     return s
 def mat_uot(s, mau=(.10, .052, .028)):
     """Mắt: nâu sẫm, bớt đỏ, bề mặt ướt có điểm sáng."""

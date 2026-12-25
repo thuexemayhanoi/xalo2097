@@ -49,6 +49,16 @@ def ha_rang(s, tren=.0036, duoi=.0030, luoi_=.0045):
     g = phan(o); P = G.hinh_goc(s, o); tb = {i: P[g == i][:, 2].mean() for i in np.unique(g)}; giua = np.median(P[:, 2]); d = np.array([-(tren if tb[i] > giua else duoi) for i in g]); kb = o.data.shape_keys.key_blocks if o.data.shape_keys else None
     for D in ([k.data for k in kb] if kb else [o.data.vertices]):
         for i, v in enumerate(D): v.co = v.co + Vector((0, 0, d[i]))
+    if kb and s.ma != 'NGUOI-001':   # chu môi (O, Ô, U): răng ở nguyên trong hàm, lùi vào và tách ra để thấy khoang miệng chứ không lấp kín khe môi
+        goc_ = np.empty(len(o.data.vertices) * 3); kb[0].data.foreach_get('co', goc_); goc_ = goc_.reshape(-1, 3); D_ = np.zeros_like(goc_); D_[:, 1] = 1.; D_[:, 2] = [tren if tb[i] > giua else -duoi for i in g]
+        for u, y_, z_ in (('bc_mouth-protusion', .0045, .9), ('bc_mouth-pursing', .0090, 1.6)):
+            if u in kb: kb[u].data.foreach_set('co', (goc_ + D_ * np.array([0, y_, z_])).ravel())
+        for sl in o.material_slots:   # môi chúm che sáng: răng tối dần theo độ chu môi
+            nt = sl.material.node_tree; N_, K_, b_ = G._nut(sl.material)
+            if not b_: continue
+            v_ = N_.new('ShaderNodeValue'); v_.name = 'bong_moi'; dr = v_.outputs[0].driver_add('default_value').driver; dr.type = 'SCRIPTED'
+            for ten, u in (('a', 'mouth-protusion'), ('b', 'mouth-pursing')): w_ = dr.variables.new(); w_.name = ten; w_.targets[0].id_type = 'KEY'; w_.targets[0].id = s.body.data.shape_keys; w_.targets[0].data_path = f'key_blocks["bc_{u}"].value'
+            dr.expression = '1-0.86*min(1,0.55*a+0.95*b)'; c_ = N_.new('ShaderNodeCombineXYZ'); [K_.new(v_.outputs[0], q) for q in c_.inputs]; K_.new(G._tron(N_, K_, 1., G._mau(K_, b_), c_.outputs[0], 'MULTIPLY'), b_.inputs['Base Color']); i_ = b_.inputs['Emission Strength']; e_ = i_.links[0].from_socket if i_.is_linked else i_.default_value; K_.new(G._mt(N_, K_, 'MULTIPLY', v_.outputs[0], e_), b_.inputs['Emission Strength'])
     l = s.phu.get('tongue01')
     if l is not None and s.ma != 'NGUOI-001':   # nâng lưỡi để há miệng thấy lưỡi hồng, không phải hố đen
         kb = l.data.shape_keys.key_blocks if l.data.shape_keys else None
@@ -277,9 +287,9 @@ def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=
         for i, b in enumerate('LR'): w_ = d_.variables.new(); w_.name = 'g' + b; w_.type = 'ROTATION_DIFF'; w_.targets[0].id = w_.targets[1].id = s.rig; w_.targets[0].bone_target = 'root'; w_.targets[1].bone_target = 'upperleg01.' + b
         g0_ = B_goc(s); d_.expression = f'min(1,max(0,(min(abs(min(gL,6.28319-gL)-{g0_[0]:.4f}),abs(min(gR,6.28319-gR)-{g0_[1]:.4f}))-.5)/.5))'
     return ngoai_ao(s, o, max(.004, off * .7))
-def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=0., goc=0., ben=None):
+def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=0., goc=0., ben=None, bv=None):
     """Miếng phẳng ôm theo mặt áo: túi, bảng tên, miếng vá, dây phản quang. tam = (x, z); ben='L'/'R' chiếu từ bên hông."""
-    bv = cay(s, True, True); V = []; hg = Vector((0, 1, 0)) if truoc else Vector((0, -1, 0))
+    bv = bv or cay(s, True, True); V = []; hg = Vector((0, 1, 0)) if truoc else Vector((0, -1, 0))
     if ben: hg = Vector((-1 if ben == 'L' else 1, 0, 0))
     for j in range(nz + 1):
         for i in range(nx + 1):
@@ -287,10 +297,10 @@ def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=
     F = [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(nz) for i in range(nx)]
     if not truoc or ben == 'R': F = [f[::-1] for f in F]
     return trong_so(s, vat(s, ten, V, F, mt, day=day))
-def tui(s, ten, mt, tam, w, h, sau=.018, nap=True, **kw):
+def tui(s, ten, mt, tam, w, h, sau=.018, nap=True, off=.001, **kw):
     """Túi hộp có nắp trên mặt áo."""
-    a = mieng(s, ten, mt, tam, w, h, day=sau, off=.001, bo=.12, **kw); b = a.modifiers.new('vat', 'BEVEL'); b.width = min(.005, sau * .4); b.segments = 2
-    if nap: c = mieng(s, ten + '_nap', mt, (tam[0], tam[1] + h * .36), w * 1.05, h * .34, day=.004, off=sau + .001, bo=.12, **kw)
+    a = mieng(s, ten, mt, tam, w, h, day=sau, off=off, bo=.12, **kw); b = a.modifiers.new('vat', 'BEVEL'); b.width = min(.005, sau * .4); b.segments = 2
+    if nap: c = mieng(s, ten + '_nap', mt, (tam[0], tam[1] + h * .36), w * 1.05, h * .34, day=.004, off=sau + off, bo=.12, **kw)
     return a
 def day_deo(s, ten, mt, diem, r=.012, det=.0035, n=60, ao=True):
     """Dây đeo dẹt nối các điểm và nằm sát mặt áo (quai túi, đai chéo, dây ba lô)."""
@@ -369,14 +379,24 @@ def mu(s, ten, mt, truoc=.052, sau=-.02, off=.010, cao=.0, vanh=None, mt_vanh=No
             if h[0] and r > h[3] - .0045: X[i] = c + d.normalized() * (h[3] - .0045); k += 1
         cd.position_data.foreach_set('vector', X.ravel()); print('TOC_DUOI_MU', k, flush=True)
     return ra
+def rang_toi(s, k):
+    """Giảm sáng răng cho người có vành nón, mũ rộng che mặt."""
+    for sl in s.phu['teeth_base'].material_slots:
+        for d in sl.material.node_tree.animation_data.drivers: d.driver.expression = f'{k}*({d.driver.expression})'
+def theo_vai(s, o, vai, cung=False):
+    """Đồ gắn trên tạp dề, áo choàng: lấy trọng số xương từ đỉnh vải gần nhất; cung=True thì mỗi mảnh rời dùng chung một bộ trọng số nên không bị bẻ cong."""
+    X, P = G.hinh_goc(s, o), G.hinh_goc(s, vai); kd = KDTree(len(P)); [kd.insert(Vector(p), i) for i, p in enumerate(P)]; kd.balance(); ten = [g.name for g in vai.vertex_groups]; g = G.phan(o) if cung else None; W = [{ten[e.group]: e.weight for e in vai.data.vertices[kd.find(Vector(X[g == g[i]].mean(0)) if cung else Vector(p))[1]].groups} for i, p in enumerate(X)]; o.vertex_groups.clear(); nh = {}
+    for i, w in enumerate(W):
+        for k, x in w.items(): nh[k] = nh.get(k) or o.vertex_groups.new(name=k); nh[k].add([i], x, 'REPLACE')
+    return o
 def kinh_can(s, gong, mat_kinh, day=1.0, vuong=.5, to=1.0):
     """Kính cận: hai tròng, cầu mũi, gọng ôm tới tai."""
-    A, B = G.moc_mat(s); d = (A - B).length; bv, c, _ = _dau(s, False); L = Luoi(); t = (A + B) / 2; y = bv.ray_cast(Vector((0, -.6, t.z - .012)), Vector((0, 1, 0)))[0].y - .003; n = 32; r = d * .37 * to
+    A, B = G.moc_mat(s); d = (A - B).length; bv, c, _ = _dau(s, False); L = Luoi(); t = (A + B) / 2; y = bv.ray_cast(Vector((0, -.6, t.z - .012)), Vector((0, 1, 0)))[0].y - .011; n = 32; r = d * .37 * to   # chừa 8 mm cho da mày dồn ra khi cau mày
     for e in (-1, 1):
         cx, cz = e * d * .52, t.z - .004; ov = lambda a: (lambda q: (r * 1.10 * math.copysign(abs(math.cos(a)) ** q, math.cos(a)), r * .86 * math.copysign(abs(math.sin(a)) ** q, math.sin(a))))(1 - vuong * .45); V = []
         for a in range(n): x, z = ov(a / n * math.tau); V.append(Vector((cx + x, y + .10 * (abs(cx + x) - .01) ** 2 * 10 + .004, cz + z)))
         L.tube(V, .0017 * day, 8, 0, closed=True); L.raw([v + Vector((0, .0006, 0)) for v in V] + [Vector((cx, y + .001, cz))], [(i, (i + 1) % n, n) for i in range(n)], 1); g = Vector((cx + e * r * 1.10, V[0].y, cz + .004)); tai = Vector((e * .078, c.y + .022, t.z + .012)); h = bv.ray_cast(Vector((e * .3, c.y, t.z + .010)), Vector((-e, 0, 0)))[0]; tx = abs(h.x) + .003 if h else .078; L.tube([g, Vector((e * tx, g.y + .030, g.z + .006)), Vector((e * tx, c.y + .004, t.z + .012)), Vector((e * tx, c.y + .030, t.z - .012))], .0015 * day, 6, 0)
-    L.tube([Vector((-d * .52 + r * 1.06, y + .003, t.z + .004)), Vector((0, y - .002, t.z + .010)), Vector((d * .52 - r * 1.06, y + .003, t.z + .004))], .0015 * day, 6, 0); return bo_xuong(s, luoi(s, 'kinh_can', L, gong, mat_kinh, goc=60), 'head')
+    bx = d * .52 - r * 1.06; L.tube([Vector((bx * k / 4, y + .003 - .003 * (1 - (k / 4) ** 2), t.z + .004 + .0055 * (1 - (k / 4) ** 2))) for k in range(-4, 5)], .0015 * day, 6, 0); return bo_xuong(s, luoi(s, 'kinh_can', L, gong, mat_kinh, goc=60), 'head')
 def _soi(s, ten, Q, mau, ban_kinh, nham=.42):
     n, pt, _ = Q.shape; cd = bpy.data.hair_curves.new(f'{s.ma}_{ten}'); cd.add_curves([pt] * n); cd.position_data.foreach_set('vector', Q.astype(np.float32).ravel()); ra = cd.attributes.get('radius') or cd.attributes.new('radius', 'FLOAT', 'POINT'); ra.data.foreach_set('value', np.tile(np.linspace(ban_kinh, ban_kinh * .4, pt), n).astype(np.float32)); q = bpy.data.objects.new(cd.name, cd); s.sc.collection.objects.link(q); cd.materials.append(G.vl_toc(f'{s.ma}_{ten}', mau, nham)); return bo_xuong(s, q, 'head')
 def moc_mieng(s):
