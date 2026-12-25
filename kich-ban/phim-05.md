@@ -93,7 +93,7 @@ Người kể: An · Dài dự kiến: 37 phút
 
 - **Nơi, giờ, thời tiết:** quảng trường trước trung tâm, mười giờ, và phòng máy.
 - **Món dùng:** CANH-004, CANH-005, MAY-002, MAY-021, MAY-022, MAY-023, MAY-025, NGUOI-001, NGUOI-002, KX-032, DAOCU-138, SFX-014, SFX-166
-- **Chuyện:** Trên màn hình, Trâu Sắt nằm giữa quảng trường, xe tải trống ép bốn phía, ép chậm, giáp kêu răng rắc. Khải đang dùng xà beng nạy từng cái bánh. Bóng Trắng đưa ra lời đề nghị rất tử tế: xóa bản nháp kia, và chiếc xe được đi. An nhìn Khải trên màn hình. Đúng lúc ấy một chấm vàng bay vào khung hình, đậu lên vai anh. Ốc chớp đèn: dài, ngắn, dài. Khải ngẩng lên thẳng camera, giơ một ngón cái dính dầu. Anh không biết cô có thấy hay không.
+- **Chuyện:** Bóng Trắng vừa sửa con số hai mét thành số không, riêng cho một chiếc xe. Trên màn hình, Trâu Sắt nằm giữa quảng trường, xe tải trống ép bốn phía, ép chậm, giáp kêu răng rắc. Khải đang dùng xà beng nạy từng cái bánh. Bóng Trắng đưa ra lời đề nghị rất tử tế: xóa bản nháp kia, và chiếc xe được đi. An nhìn Khải trên màn hình. Đúng lúc ấy một chấm vàng bay vào khung hình, đậu lên vai anh. Ốc chớp đèn: dài, ngắn, dài. Khải ngẩng lên thẳng camera, giơ một ngón cái dính dầu. Anh không biết cô có thấy hay không.
 - **Máy quay:** đứng yên trước tường màn hình, An là bóng đen nhỏ, hình Khải lớn gấp mười cô; đổi nét khi chấm vàng bay vào.
 - **Thoại chính:**
   - Điều Phối: "Một bản nháp cũ, đổi một chiếc xe cũ. Tôi nghĩ là công bằng."
@@ -169,10 +169,10 @@ Người kể: An · Dài dự kiến: 37 phút
 - Ốc mất ăng-ten, từ giờ không bắt sóng, chỉ nói bằng đèn và tiếng kêu: cài ở cảnh 7, trả ngay ở cảnh 12; phim 10 dùng lại, phim 31 cần gắn ăng-ten mới.
 - Trâu Sắt không bắt sóng nên không có trong danh sách: cài ở phim 1, trả ở cảnh 11.
 - Nửa xe phía Nam mất vĩnh viễn, An tự trách: trả ở phim 53.
-- Xe luôn giữ khoảng cách hai mét: cài ở cảnh 3, Khải dùng ở phim 6.
+- Xe giữ khoảng cách hai mét: cài ở cảnh 3, bị sửa riêng cho Trâu Sắt ở cảnh 8.
 
 ## Món còn thiếu
 
 - Giọng kỹ thuật viên (NGUOI-029): chưa có mã. Viết cho họ sau vách kính cách âm, nói bằng bảng tên.
-- Cabin Trâu Sắt (CANH-009) chưa xếp cho phim 5: các cảnh trong xe quay từ ngoài kính chắn.
+- Nội thất cabin Trâu Sắt chưa xếp cho phim 5: các cảnh trong xe quay từ ngoài kính chắn.
 - Hai chiếc xe rác, xà beng: dựng từ MAY-022 và đồ nghề có sẵn.

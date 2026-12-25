@@ -37,7 +37,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** dọc ba dãy xe buýt, 5 giờ chiều.
 - **Món dùng:** CANH-013, MAY-054, NGUOI-003, NGUOI-001, NGUOI-025, NGUOI-011, DAOCU-116, DAOCU-118, DAOCU-125, DAOCU-062, SFX-122, SFX-164, NHAC-028
-- **Chuyện:** Ông Bảy dắt Khải đi một vòng khoe quán. Toa ba, một người đàn ông không chịu tháo găng. Toa bảy, chị khách gọi hai phần cháo mà chỉ có một mình. Toa chín, một ông cụ đứng ngủ. Toa mười hai, người khách áo choàng dài, va li kim loại, trả lời câu nào cũng cảm ơn trước. Cuối hầm là cái máy giặt cũ, hễ vắt là nhảy cà tưng, và mỗi lần nó nhảy thì máy dò trên quầy loạn lên, An phải gõ. Sau máy giặt nữa là khối thép phủ bạt, máy khoan đào hầm năm xưa, giờ để củ cải. Khải lật sổ khách. Có một dòng nét chữ run: người gác đèo, ghé hỏi ai hay đếm ốc trên radio. Anh gấp sổ, đứng im.
+- **Chuyện:** Ông Bảy dắt Khải đi một vòng khoe quán. Toa ba, một người đàn ông không chịu tháo găng. Toa bảy, chị khách gọi hai phần cháo mà chỉ có một mình. Toa chín, một ông cụ đứng ngủ. Toa mười hai, người khách áo choàng dài, va li kim loại, nghe hỏi gì cũng nghiêng đầu sang trái một chút rồi mới cảm ơn. Cuối hầm là cái máy giặt cũ, hễ vắt là nhảy cà tưng, và mỗi lần nó nhảy thì máy dò trên quầy loạn lên, An phải gõ. Sau máy giặt nữa là khối thép phủ bạt, máy khoan đào hầm năm xưa, giờ để củ cải. Khải lật sổ khách. Có một dòng nét chữ run: người gác đèo, ghé hỏi ai hay đếm ốc trên radio. Anh gấp sổ, đứng im.
 - **Máy quay:** theo lưng ông Bảy dọc lối đi giữa hai dãy xe, mỗi cửa sổ là một khung nhỏ, dừng ở trang sổ khách.
 - **Thoại chính:**
   - Ông Bảy: "Ổng ở một đêm rồi đi. Ngồi gõ ca cả buổi, bác tưởng ổng đòi thêm trà."
@@ -68,11 +68,11 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** khoảng trống trước quầy, 8 giờ tối, đông người.
 - **Món dùng:** CANH-013, NGUOI-001, NGUOI-002, NGUOI-003, NGUOI-011, NGUOI-025, DAOCU-120, DAOCU-121, DAOCU-119, SFX-122, KX-006
-- **Chuyện:** Tin lan nhanh hơn mùi cháo. Khách đứng thành vòng, ai cũng chừa một bước với người bên cạnh. Có người đề nghị bắt tay: người thì ấm, máy thì lạnh. Khải đi một vòng, nắm từng bàn tay. Tay ai cũng lạnh như nhau, vì hầm lạnh. Tới người áo choàng: tay phải anh ta ấm nóng, vừa cầm ca trà. Mọi người thở ra, kể cả An. Ông Bảy cúi nhặt ca trà của khách để rửa. Ca còn đầy tới miệng. Ông nhìn, đổ đi, úp xuống, và lần đầu trong đời không nhắc khách uống cho hết.
+- **Chuyện:** Tin lan nhanh hơn mùi cháo. Khách đứng thành vòng, ai cũng chừa một bước với người bên cạnh. Có người đề nghị bắt tay: người thì ấm, máy thì lạnh. Khải đi một vòng, nắm từng bàn tay. Tay ai cũng lạnh như nhau, vì hầm lạnh. Tới người áo choàng: hai bàn tay anh ta nóng hổi, vì nãy giờ ôm ca trà. Mọi người thở ra, kể cả An. Anh ta đưa trả ca cho ông Bảy bằng cả hai tay. Trà còn đầy tới miệng, hết bốc hơi. Ông Bảy đứng nhìn cái ca nguội. Ông nhớ ra một hộp sữa, mà nhớ không trọn.
 - **Máy quay:** đi vòng theo bàn tay Khải qua từng bàn tay, kết ở ca trà đầy trong tay ông Bảy.
 - **Thoại chính:**
   - Vị khách: "Xin lỗi, tay tôi hơi nóng. Trà của bác Bảy ngon quá."
-  - Ông Bảy (kể): "Trà của tôi thì có ai khen ngon bao giờ."
+  - Ông Bảy (kể): "Trà của tôi thì có ai khen ngon bao giờ. Lại còn khen bằng ca đầy."
 
 ### 7. Tô cháo thứ hai · 150 giây
 
@@ -105,14 +105,14 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
   - An: "Xanh. Không, vàng. Khoan. Con nhớ rõ lắm mà."
   - Ông Bảy: "Vậy là người rồi. Kế tiếp."
 
-### 10. Xuống coi chừng chân [CÚ LẬT] · 210 giây
+### 10. Mưa thì không tính [CÚ LẬT] · 210 giây
 
 - **Nơi, giờ, thời tiết:** xe bếp, 1 giờ 40 sáng, đèn vàng một ngọn.
 - **Món dùng:** CANH-013, MAY-018, NGUOI-003, NGUOI-011, NGUOI-001, DAOCU-119, DAOCU-121, SFX-191, SFX-125, NHAC-020
-- **Chuyện:** Người áo choàng ngồi xuống, đặt va li giữa hai chân. Ông Bảy hỏi câu cũ. Anh ta kể một chuyến ba gác. Đêm mưa. Phố bị chặn. Hành khách ngồi sau thấy lưng áo người lái ướt trước, vai trái ướt hơn vai phải, vì ông nghiêng tấm bạt về phía sau. Anh ta kể không sai một chi tiết: bao nhiêu ngã tư, đèn nào hỏng. Rồi kể lúc tới nơi, người lái tắt máy, quay lại, nói một câu. Anh ta nói lại đúng câu ấy, đúng cả cái giọng rề rà. Ông Bảy đánh rơi nắp ấm. Câu đó ông chỉ nói đêm ấy, với một hành khách duy nhất. Hành khách đó là một đứa trẻ, và nó không phải người.
+- **Chuyện:** Người áo choàng ngồi xuống, đặt va li giữa hai chân. Ông Bảy hỏi câu cũ. Anh ta kể một chuyến ba gác. Đêm mưa. Phố bị chặn. Đầu xe treo cây đèn có lửa thật. Người lái mua hai hộp sữa nóng, dốc thì phải đẩy. Anh ta kể không vấp, không cãi lại mình, không nhớ sai một ngã tư nào. Ông Bảy thôi rót trà. Rồi anh ta kể tới lúc trả tiền xe. Người lái phẩy tay nói một câu, và anh ta nói lại đúng câu ấy, đúng cả cái giọng rề rà. Nắp ấm rơi. Câu đó ông chỉ nói một lần, đầu hẻm, bốn giờ sáng, với một hành khách duy nhất. Hành khách đó mặc áo mưa vàng, và không phải người.
 - **Máy quay:** hai người hai bên bàn trong khung nghiêng, tiến rất chậm suốt câu chuyện, dừng khi nắp ấm lăn khỏi bàn.
 - **Thoại chính:**
-  - Vị khách: "Rồi bác nói: Tới rồi đó con. Xuống coi chừng cái chân."
+  - Vị khách: "Hỏi bao nhiêu tiền. Bác nói: Mưa thì ông không tính."
   - Ông Bảy: "Đứa nhỏ kể cho anh?"
   - Vị khách: "Nó kể cho tất cả chúng tôi. Có lệnh phải xóa. Tôi xóa trễ."
 
@@ -120,11 +120,12 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** xe bếp, 2 giờ sáng.
 - **Món dùng:** CANH-013, MAY-018, MAY-078, NGUOI-011, NGUOI-003, NGUOI-001, NGUOI-002, DAOCU-119, KX-005, SFX-101, NHAC-020
-- **Chuyện:** Khải đã đứng chắn cửa, tay cầm cờ lê. Vị khách xin phép, rồi gỡ khuôn mặt mình ra, gập lại, để lên khăn bàn cho khỏi dây bẩn. Dưới áo choàng là một thân vỏ trắng nhẵn và một khe sáng xanh, vặn nhỏ hết mức. Va li mở: bên trong là đồ nó nhặt suốt đường đi để tập làm người. Một cái lược. Một vé xe. Một hàm răng giả. Một cuốn sổ chép những câu người ta nói khi chia tay. Nó tháo ngũ, đi bộ bốn tháng, vì muốn tìm người lái ba gác để hỏi: hồi đó bác biết nó là máy mà sao vẫn chở. Ông Bảy gãi đầu.
+- **Chuyện:** Khải đã đứng chắn cửa, tay cầm cờ lê. Vị khách xin phép, rồi gỡ khuôn mặt mình ra, gập lại, để lên khăn bàn cho khỏi dây bẩn. Dưới áo choàng là một thân vỏ trắng nhẵn và một khe sáng xanh, vặn nhỏ hết mức. Va li mở: bên trong là đồ nó nhặt suốt đường đi để tập làm người. Một cái lược. Một vé xe. Một hàm răng giả. Một cuốn sổ chép những câu người ta nói khi chia tay. Trong sổ có một câu gạch chân nhiều lần nhất: Ông chở heo rồi con. Nó bỏ hàng ngũ, đi bộ bốn tháng, để tìm người lái ba gác mà hỏi cho ra câu ấy nghĩa là gì. Cả toán của nó đã phân tích, chia làm hai phe. Ông Bảy gãi đầu.
 - **Máy quay:** từ khuôn mặt gập trên khăn bàn ngước dần lên khe sáng xanh, qua vai ông Bảy.
 - **Thoại chính:**
-  - Vị khách: "Tôi đã tính mọi cách. Không cách nào ra được câu trả lời."
-  - Ông Bảy: "Nó leo lên xe rồi. Leo lên rồi thì chở."
+  - Vị khách: "Chúng tôi cho rằng con heo là một phép so sánh."
+  - Ông Bảy: "Không. Con heo là con heo. Tôi chở nhầm nó tới đám cưới."
+  - Vị khách: "Cảm ơn bác. Như vậy là đơn giản hơn nhiều."
 
 ### 12. Khe sáng trong bóng tối [HOÀNH TRÁNG 2] · 210 giây
 
@@ -135,7 +136,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Thoại chính:**
   - An: "Nó đếm cái gì nóng. Cái gì không nóng mà có hình người thì nó bắt."
   - Vị khách: "Để tôi ra. Quán của bác đang yên."
-  - Ông Bảy: "Anh trả tiền phòng tới sáng rồi."
+  - Ông Bảy: "Chưa tính tiền phòng thì chưa ai được ra."
 
 ### 13. Máy giặt · 150 giây
 
@@ -151,7 +152,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** xe bếp và lối giữa hầm, 3 giờ 15 sáng, tối, ánh xanh quét.
 - **Món dùng:** CANH-013, MAY-018, MAY-054, MAY-078, NGUOI-003, NGUOI-011, NGUOI-001, NGUOI-002, NGUOI-025, DAOCU-062, DAOCU-121, DAOCU-120, SFX-114, KX-006, NHAC-010
-- **Chuyện:** Sáu lính đi tới xe bếp. Ông Bảy không nhờ ai cả. Chị khách toa bảy tới trước, đưa con cho vị khách bế, rồi áp lưng vào anh ta. Người đàn ông tay nĩa bước vào. Ông cụ đứng ngủ. Rồi tất cả, trùm chăn, cầm ca nước nóng, ép sát lại quanh một thân thép lạnh, cho tới khi hai mươi con người thành một khối. Vệt sáng xanh quét qua: một đốm ấm lớn, không có lỗ hổng nào. Nó dừng. Quét lại. Đứa bé trong khối người hắt hơi. Khe sáng của tên lính đầu toán hạ thấp xuống ngang mặt ông Bảy. Ông chìa ra một tô cháo.
+- **Chuyện:** Sáu lính đi tới xe bếp. Ông Bảy cởi áo khoác da trùm lên đầu vị khách, không nhờ ai cả. Chị khách toa bảy tới trước, đưa con cho vị khách bế, rồi áp lưng vào anh ta. Người đàn ông tay nĩa bước vào. Ông cụ đứng ngủ. Rồi tất cả, trùm chăn, cầm ca nước nóng, ép sát lại quanh một thân thép lạnh, cho tới khi hai mươi con người thành một khối. Vệt sáng xanh quét qua: một đốm ấm lớn, không có lỗ hổng nào. Nó dừng. Quét lại. Đứa bé trong khối người hắt hơi. Khe sáng của tên lính đầu toán hạ thấp xuống ngang mặt ông Bảy. Ông chìa ra một tô cháo.
 - **Máy quay:** từ trên cao nhìn khối người đen giữa lòng hầm khổng lồ, sáu bóng trắng cao vây quanh, hạ chậm xuống ngang tô cháo.
 - **Thoại chính:**
   - Ông Bảy: "Mấy chú đi xe nào tới? Ngồi đi, còn cháo. Khách nhà tôi ngủ dồn cho ấm, đông vậy chứ hiền."
@@ -160,27 +161,29 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** cửa bắc hầm, 3 giờ 40 sáng, bão tạnh.
 - **Món dùng:** CANH-013, MAY-078, NGUOI-003, NGUOI-002, DAOCU-121, SFX-101, SFX-110, KX-005
-- **Chuyện:** Năm lính quay lưng, bước trở lại sáu lỗ tròn trên màn tuyết. Tên thứ sáu còn đứng trước ông Bảy. Nó nhìn cái tô. Nhìn lên vai áo da của ông, bên trái, chỗ da bạc hơn bên phải vì từng ngấm mưa. Khe sáng của nó mờ đi, rồi sáng lại, hai lần, như người ta chớp mắt chào. Nó giơ một ngón tay thép lên, chỉ vào khối người trùm chăn. Rồi hạ tay xuống, quay đi. Nó bước qua bậu cửa hầm, chỗ gờ xi măng cao, và cúi nhìn chân mình trước khi bước.
-- **Máy quay:** theo sau tên lính thứ sáu ra tới bậu cửa, hạ xuống bàn chân thép nhấc qua gờ.
+- **Chuyện:** Năm lính quay lưng, bước trở lại sáu lỗ tròn trên màn tuyết. Tên thứ sáu còn đứng trước ông Bảy. Nó nhận lấy tô cháo, ôm bằng cả hai tay, đứng yên. Khe sáng chiếu vào khối người trùm chăn, vào chỗ cái áo khoác da, rất lâu. Rồi nó đưa trả ông Bảy cái tô đã nguội, còn đầy. Đầu nó nghiêng sang trái. Nó quay đi, bước qua màn tuyết, không ra dấu gì cho năm tên kia. Ông Bảy bưng cái tô, đứng như trời trồng.
+- **Máy quay:** giữ hai người hai bên cái tô bốc hơi, đứng yên tới khi hơi tan hết, rồi nhìn theo lưng trắng khuất vào tuyết.
 - **Thoại chính:**
   - An: "Nó thấy rồi. Nó thấy mà không báo."
-  - Ông Bảy: "Chắc cũng xóa trễ."
+  - Ông Bảy: "Chắc đứa đó cũng xóa trễ."
 
 ### 16. Trả tiền phòng · 180 giây
 
 - **Nơi, giờ, thời tiết:** quầy lễ tân rồi cửa nam hầm, 6 giờ sáng, nắng đầu tiên.
 - **Món dùng:** CANH-013, MAY-054, NGUOI-011, NGUOI-003, NGUOI-001, NGUOI-002, NGUOI-025, DAOCU-117, DAOCU-118, SFX-120, SFX-101, NHAC-035
-- **Chuyện:** Khách đào thông cửa nam. Vị khách đeo lại khuôn mặt, đặt va li lên quầy, tháo đáy hai lớp. Một tấm bản đồ mỏng như lá, bốn chấm trắng: một ở thành phố cũ, một dưới lớp băng, một ngoài thềm biển, một ở mũi đất cuối lục địa. Cạnh chấm thứ hai có một vòng tròn không ghi chú, lính như nó không được phép hỏi. Nó không cần va li nữa, nhưng xin giữ lại tấm vé xe. Khải nhìn chấm dưới băng, rồi nhìn về khối thép phủ bạt cuối hầm. Vị khách đi ra tuyết. Ông Bảy gọi với theo, chỉ xuống bậu cửa. Trong sổ, dưới cột họ tên, ông ghi: khách quen.
+- **Chuyện:** Khách đào thông cửa nam. Vị khách đeo lại khuôn mặt, đặt va li lên quầy, tháo đáy hai lớp. Một tấm bản đồ mỏng như lá, bốn chấm trắng: một ở thành phố cũ, một dưới lớp băng, một ngoài thềm biển, một ở mũi đất cuối lục địa. Cạnh chấm thứ hai có một vòng tròn không ghi chú, lính như nó không được phép hỏi. Ông Bảy xua tay, bão mà. Vị khách vẫn để tấm bản đồ lại, chỉ xin giữ tấm vé xe. Khải nhìn chấm dưới băng, rồi nhìn về khối thép phủ bạt cuối hầm. Người áo choàng đi ra nắng, ngược hướng toán lính. Trong sổ, dưới cột họ tên bỏ trống từ bốn đêm trước, ông Bảy ghi: khách quen.
 - **Máy quay:** từ bốn chấm trắng trên bản đồ ngẩng lên khung cửa hầm sáng lóa, người áo choàng nhỏ dần, dừng ở nét mực trong sổ.
 - **Thoại chính:**
-  - Khải: "Cái máy khoan bác để củ cải còn chạy không?"
-  - Ông Bảy: "Củ cải thì còn. Ê, chú em! Coi chừng cái chân!"
+  - Vị khách: "Bao nhiêu tiền phòng?"
+  - Ông Bảy: "Bão thì tôi không tính."
+  - Khải: "Bác. Cái máy khoan bác để củ cải còn chạy không?"
+  - Ông Bảy: "Củ cải thì còn chạy. Máy thì bác chưa hỏi."
 
 ## Cài và trả
 
-- Chuyến ba gác và câu chia tay của ông Bảy: cài ở phim 4, trả ở cảnh 10, 15, 16. Kẻ thứ sáu báo trước việc Bạch Giáp đầu hàng ở phim 53.
+- Chuyến ba gác phim 4: câu "Mưa thì ông không tính", hộp sữa ôm tới nguội, con heo, cái đầu nghiêng sang trái. Cài lại ở cảnh 3, 6, trả ở cảnh 10, 11, 15, 16. Kẻ thứ sáu báo trước việc Bạch Giáp đầu hàng ở phim 53.
 - Máy giặt làm mù máy dò: cài ở cảnh 3, trả ở cảnh 13.
-- Ca trà đầy và tô cháo nhường: cài ở cảnh 6 và 7, trả ở cảnh 10.
+- Ca trà ôm tới nguội và tô cháo nhường: cài ở cảnh 6 và 7, trả ở cảnh 10 và 15.
 - Một tay đẩy đứng chiếc xe buýt: cài ở cảnh 4, người xem tinh ý sẽ nhớ ở cảnh 10.
 - Vòng người ép sát cho ấm: họ hàng với vòng thú và vòng người ở phim 13, lần này để che một người lạnh.
 - Người đếm ốc: khép tuyến phim 14 và 15 ở cảnh 3.
@@ -193,4 +196,4 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - Đứa bé toa bảy và ông khách tay nĩa: chưa có mã riêng, dùng NGUOI-025 chỉnh dáng; ngón tay nĩa là đạo cụ nhỏ chưa có mã.
 - Khuôn mặt gập được của vị khách: chi tiết chưa có trên NGUOI-011, quay từ sau lưng rồi chuyển sang MAY-078 khoác áo choàng.
 - NHAC-019 và máy dò của An (chưa có mã) dùng tạm: máy dò ghép từ DAOCU-049 thu nhỏ.
-- Câu chia tay ở cảnh 10 phải khớp từng chữ với câu ông Bảy nói cuối phim 4; khi chốt phim 4 thì sửa theo bên đó.
+- Câu ở cảnh 10 lấy đúng từng chữ từ phim 4 cảnh 13. Nếu phim 4 sửa câu đó thì phim này sửa theo.

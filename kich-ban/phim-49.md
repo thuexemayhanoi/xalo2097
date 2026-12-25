@@ -5,7 +5,7 @@ Người kể: An · Dài dự kiến: 37 phút
 ## Bốn dòng
 
 - **Muốn:** An muốn hỏi thứ trong hang xem Bạch Giáp là gì và làm sao đuổi được chúng.
-- **Trở ngại:** Cỗ máy chỉ còn 2% đèn. Mỗi câu trả lời làm tắt đi một hàng. Hỏi sai thì hết đèn.
+- **Trở ngại:** Cỗ máy chỉ còn 2% đèn. Mỗi câu trả lời làm tắt đi một mảng. Hỏi sai thì hết đèn.
 - **Cách giải quyết:** Thôi hỏi bằng lời. Khải gõ, nó gõ lại; An đọc cách nó tắt đèn thay vì đọc cách nó sáng, và hiểu ra vì sao nó sống lâu như vậy.
 - **Kết:** Cả hang sáng lên một giây. Bản đồ sao bằng bụi, và một chấm trong đó đang đi về phía Mặt Trời của họ.
 - **Cái mới của phim:** MAY-074 Cỗ Máy Gốc, SV-011 Kẻ Nuốt Sao (chỉ là hình bằng bụi và một chấm sáng).
@@ -41,7 +41,7 @@ Người kể: An · Dài dự kiến: 37 phút
 - **Máy quay:** từ ba đèn mũ chụm vào nhau lùi ra xa mãi trong bóng tối, những đốm vàng hiện dần quanh khung; ba người còn bằng một hạt bụi.
 - **Thoại chính:**
   - Khải: "Không có con ốc nào."
-  - Linh: "Hai phần trăm đèn. Tôi đếm từng ô."
+  - Linh: "Hai phần trăm đèn. Ô nào tôi cũng đếm."
   - An: "Hai phần trăm của cái gì mới được."
 
 ### 4. Gõ · 130 giây
@@ -57,10 +57,10 @@ Người kể: An · Dài dự kiến: 37 phút
 
 - **Nơi, giờ, thời tiết:** cùng chỗ, bụi bắt đầu bay lơ lửng.
 - **Món dùng:** CANH-038, MAY-074, NGUOI-001, NGUOI-002, NGUOI-004, DAOCU-145, SFX-045, SFX-051, NHAC-021
-- **Chuyện:** An cho cỗ máy xem một mảnh vỏ trắng của lính Bạch Giáp. Dưới chân họ, bụi rời mặt đất, từng hạt, tụ lại giữa hang thành hình: một mặt cầu, những thành phố, những bóng dáng thanh mảnh không giống người lắm. Bên cạnh họ là những kẻ vỏ trắng nhỏ hơn, bưng nước, dắt trẻ. Bạch Giáp hồi đầu là người giúp việc. Hình rã ra. Cùng lúc, một hàng đèn trên trần tắt, và không sáng lại. Linh ghi con số xuống găng tay: hai trăm mười hai, còn một trăm chín mươi.
-- **Máy quay:** vòng chậm quanh quả cầu bụi, ba người đứng bên kia nhìn xuyên qua; ngẩng lên đúng lúc hàng đèn tắt.
+- **Chuyện:** An cho cỗ máy xem một mảnh vỏ trắng của lính Bạch Giáp. Dưới chân họ, bụi rời mặt đất, từng hạt, tụ lại giữa hang thành hình: một mặt cầu, những thành phố, những bóng dáng thanh mảnh không giống người lắm. Bên cạnh họ là những kẻ vỏ trắng nhỏ hơn, bưng nước, dắt trẻ. Bạch Giáp hồi đầu là người giúp việc. Hình rã ra. Cùng lúc, một mảng đèn trên trần tắt, và không sáng lại. Linh ghi con số xuống găng tay: hai trăm mười hai hàng, còn một trăm chín mươi.
+- **Máy quay:** vòng chậm quanh quả cầu bụi, ba người đứng bên kia nhìn xuyên qua; ngẩng lên đúng lúc mảng đèn tắt.
 - **Thoại chính:**
-  - Linh: "Mỗi lần nó trả lời, mất hai mươi hai cái."
+  - Linh: "Mỗi lần nó trả lời, mất hai mươi hai hàng."
   - An: "Vậy là còn tám câu. Tám câu cho cả vũ trụ."
 
 ### 6. Nuốt [HOÀNH TRÁNG 2] · 170 giây

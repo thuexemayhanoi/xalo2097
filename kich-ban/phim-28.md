@@ -1,6 +1,6 @@
 # Phim 28: Bạo Chúa Sống Lại: 72 Giờ Bị Vây Trong Bão Cát
 
-Người kể: Khải · Dài dự kiến: 42 phút
+Người kể: Khải · Dài dự kiến: 44 phút
 
 ## Bốn dòng
 
@@ -9,7 +9,7 @@ Người kể: Khải · Dài dự kiến: 42 phút
 - **Cách giải quyết:** Chia bữa cơm cuối cho một người lính đi lạc, rồi An hỏi thẳng Điều Phối một câu về khẩu phần.
 - **Kết:** Lính người của Drovik nhấc những ngọn pháo sáng đi chỗ khác, vòng vây tự mở.
 - **Cái mới của phim:** MAY-082, CANH-024. Drovik lần đầu ra mặt với đoàn.
-- **So với hai phim trước:** phim 26 chợ chiều, phim 27 vàng cháy và hội làng; phim này tối, chật, cam sẫm, ba ngày không thấy mặt trời. Phim 27 kết bằng tiệc của cả làng, phim này kết bằng người ở lại phía sau.
+- **So với hai phim trước:** phim 26 chợ chiều, phim 27 vàng cháy và hội làng; phim này tối, chật, cam sẫm, ba ngày không thấy mặt trời. Phim 27 kết bằng tiệc của cả làng, phim này kết bằng hai trăm người ở lại phía sau và một muỗng cơm chừa cho kẻ địch.
 
 ## Cảnh
 
@@ -113,7 +113,7 @@ Người kể: Khải · Dài dự kiến: 42 phút
 
 - **Nơi, giờ, thời tiết:** cửa sau thùng xe, trong bão. Giờ thứ bốn mươi chín.
 - **Món dùng:** CANH-024, MAY-006, NGUOI-001, NGUOI-002, NGUOI-026, DAOCU-069, SFX-112, SFX-145, SFX-214
-- **Chuyện:** Những bóng người ngoài kia lại cúi xuống cắm đèn. Câu trả lời của Drovik nghe được quá. An buông bộ đàm, lần đầu cô có số đúng mà vẫn thua. Cậu lính đứng dậy, gói nửa nắm cơm vào khăn, nhét trong ngực áo. Khải thay cho cậu cái quai dép bằng một khoanh săm lốp, xiết chắc, bảo đi vòng bên trái, tránh chỗ cát sụt. Cậu ta bước ra bão, ngoái lại, giơ ba ngón tay. Rồi mất hút trong hai mét. Khải đứng nhìn chỗ trống rất lâu.
+- **Chuyện:** Những bóng người ngoài kia lại cúi xuống cắm đèn. Câu trả lời của Drovik nghe được quá. An buông bộ đàm, lần đầu cô có số đúng mà vẫn thua. Cậu lính đứng dậy, gói nửa nắm cơm vào khăn, nhét trong ngực áo. Khải thay cho cậu cái quai dép bằng một khoanh săm lốp, xiết chắc, bảo đi vòng bên trái, tránh chỗ cát sụt. Cậu ta bước ra bão, ngoái lại, vỗ nhẹ lên ngực áo chỗ nắm cơm. Rồi mất hút trong hai mét. Khải đứng nhìn chỗ trống rất lâu.
 - **Máy quay:** đứng yên sau lưng Khải ở khe cửa, đốm sáng của cậu lính nhỏ dần rồi lẫn vào hàng đốm sáng khác.
 - **Thoại chính:**
   - An: "Mình vừa trả cho ông ta một người lính ăn no."
@@ -157,25 +157,25 @@ Người kể: Khải · Dài dự kiến: 42 phút
   - An: "Họ dời đường cho mình."
   - Khải: "Đừng nói gì. Đừng nói gì hết."
 
-### 16. Phần dư · 150 giây
+### 16. Đèn tắt trong gương · 120 giây
 
-- **Nơi, giờ, thời tiết:** đáy lòng chảo, bình minh, bão tan. Giờ thứ bảy mươi hai.
-- **Món dùng:** CANH-024, NGUOI-031, MAY-082, DAOCU-059, DAOCU-055, GIONG-020, GIONG-006, SFX-081, NHAC-041
+- **Nơi, giờ, thời tiết:** đồi cát ngoài lòng chảo, rạng sáng, bão lùi khỏi đỉnh đồi nhưng dưới chảo còn mù. Giờ thứ bảy mươi hai.
+- **Món dùng:** CANH-024, MAY-006, MAY-025, NGUOI-001, NGUOI-002, NGUOI-003, NGUOI-026, SFX-026, SFX-145
+- **Chuyện:** Khải dừng xe trên đỉnh đồi. Đủ mười bốn. Anh nhìn gương. Hàng đèn đỏ phía sau vẫn cháy: hai trăm người lính đứng nguyên đó giữ đường cho tới khi xe khuất, vì buông đèn thì robot quay lại ngay. Rồi từ đầu xa nhất, một ngọn tắt. Ngọn kế tắt. Khải mở cửa định quay lại. Ông Bảy giữ tay áo anh, không nói. Đèn tắt lần lượt, đều như người ta đi tắt đèn hành lang, tới ngọn cuối cùng thì ngọn ấy giơ lên cao, vẫy hai cái, rồi tắt. Khải lấy phấn, viết lên vách xe, dưới bảng chia phần: hai trăm.
+- **Máy quay:** nhìn trong gương chiếu hậu bằng một khung cố định, từng đốm sáng tắt dần về phía người xem.
+- **Thoại chính:**
+  - Khải: "Mười bốn đủ. Hai trăm thiếu."
+
+### 17. Phần dư · 150 giây
+
+- **Nơi, giờ, thời tiết:** đáy lòng chảo, giữa sáng, bão tan hẳn. Giờ thứ bảy mươi ba.
+- **Món dùng:** CANH-024, NGUOI-031, MAY-082, DAOCU-059, DAOCU-055, GIONG-020, GIONG-006, NHAC-041, NHAC-035
 - **Chuyện:** Trời trong. Mấy trăm robot đứng thành hàng thẳng tắp, quay mặt vào vách cát, không canh giữ gì cả. Ở giữa lòng chảo chỉ còn dấu bánh xe và cái bếp dầu còn ấm. Drovik đi một mình tới đó. Trên bếp có một cái nồi nhỏ, trong nồi có một muỗng cơm, úp vung cẩn thận. Đi đâu ông Bảy cũng chừa một phần cho người tới trễ. Drovik đứng nhìn rất lâu. Ông ta đậy vung lại, đúng như cũ. Ông ta gọi Điều Phối bằng giọng dịu nhất từ đầu phim.
 - **Máy quay:** trung cảnh từ sau lưng áo choàng, lùi dần, cái bếp nhỏ xíu dưới chân ông ta và hàng robot quay lưng phía xa.
 - **Thoại chính:**
   - Drovik: "Phần này họ để cho ai?"
   - Điều Phối: "Thưa, theo vị trí thì là cho ngài."
-  - Drovik: "Tìm hai trăm người đó. Nhẹ tay thôi. Tôi muốn hỏi xem tôi thiếu họ cái gì."
-
-### 17. Đèn tắt trong gương · 120 giây
-
-- **Nơi, giờ, thời tiết:** đồi cát ngoài lòng chảo, sáng, nắng đầu tiên sau ba ngày.
-- **Món dùng:** CANH-024, MAY-006, MAY-025, NGUOI-001, NGUOI-002, NGUOI-003, NGUOI-026, SFX-026, SFX-145, NHAC-035
-- **Chuyện:** Khải dừng xe trên đỉnh đồi. Đủ mười bốn. Anh nhìn gương. Hàng đèn đỏ phía sau vẫn cháy: hai trăm người lính đứng nguyên đó giữ đường cho tới khi xe khuất, vì buông đèn thì robot quay lại ngay. Rồi từ đầu xa nhất, một ngọn tắt. Ngọn kế tắt. Khải mở cửa định quay lại. Ông Bảy giữ tay áo anh, không nói. Đèn tắt lần lượt, đều như người ta đi tắt đèn hành lang, tới ngọn cuối cùng thì ngọn ấy giơ lên cao, vẫy ba cái, rồi tắt. Khải lấy phấn, viết lên vách xe, dưới bảng chia phần: hai trăm.
-- **Máy quay:** nhìn trong gương chiếu hậu bằng một khung cố định, từng đốm sáng tắt dần về phía người xem.
-- **Thoại chính:**
-  - Khải: "Mười bốn đủ. Hai trăm thiếu."
+  - Drovik: "Còn hai trăm người kia, nhẹ tay thôi. Tôi muốn hỏi xem tôi thiếu họ cái gì."
 
 ## Cài và trả
 
@@ -183,7 +183,7 @@ Người kể: Khải · Dài dự kiến: 42 phút
 - Pháo sáng do người cắm cho robot đứng: cài ở cảnh 5, trả ở cảnh 15.
 - Bảng chia phần mười ba người: cài ở cảnh 3, trả ở cảnh 12; An tự nói ra ở phim 29.
 - Răng số hai: cài ở phim 25 và 27, trả ở cảnh 14 và 15.
-- Phần cơm chừa cho người tới trễ: cài ở cảnh 9 (chia dư), trả ở cảnh 16; Drovik nhắc lại ở phim 32.
+- Phần cơm chừa cho người tới trễ: cài ở cảnh 9 (chia dư), trả ở cảnh 17; Drovik nhắc lại ở phim 32.
 - Hai trăm lính người bị bắt lại: trả ở phim 32, họ chính là hai trăm tù nhân.
 - Mảng móp bên hông phải Trâu Sắt: giữ từ phim này về sau.
 - Đoạn "nghe kể lại" ở cảnh 13: người kể cho Khải nghe là cậu lính, sau phim 32.
@@ -193,4 +193,4 @@ Người kể: Khải · Dài dự kiến: 42 phút
 - Quân phục và giọng của lính người phe Drovik: chưa có mã. Dùng NGUOI-026 che khăn, không nói, không huy hiệu.
 - Bộ đàm đeo vai, ổ bánh, chén trà, nắm cơm, dép: đạo cụ nhỏ chưa có mã.
 - Khẩu pháo gỡ từ đĩa bay gắn trên tháp Trâu Sắt: MAY-006 chưa có, cần ghép thêm.
-- Bếp dầu và nồi ở cảnh 16: đã có DAOCU-059, thêm nồi có vung.
+- Bếp dầu và nồi ở cảnh 17: đã có DAOCU-059, thêm nồi có vung.

@@ -1,6 +1,6 @@
 # Phim 39: Tàu Cao Tốc Cuối Cùng: Mỗi Ga Trễ 10 Năm
 
-Người kể: Khải · Dài dự kiến: 36 phút
+Người kể: Khải · Dài dự kiến: 38 phút
 
 ## Bốn dòng
 
@@ -23,11 +23,11 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Thoại chính:**
   - Khải: "Vé này tôi bấm sáng nay mà."
 
-### 2. Sáu tiếng trước · 150 giây
+### 2. Một giờ trước · 150 giây
 
 - **Nơi, giờ, thời tiết:** trong toa, sân ga Thành Phố Số 9 ngoài cửa sổ, 7 giờ 10 sáng, sương trắng.
 - **Món dùng:** CANH-030, MAY-068, NGUOI-001, NGUOI-030, DAOCU-131, VL-007, VL-008, SFX-185, SFX-179, NHAC-012
-- **Chuyện:** Bắc Đẩu sắp chạy thử: tám toa, sáu mươi người, một vòng quanh hồ rồi về trước bữa trưa. Khải bấm vé, mỗi cái một con ốc. Có người đưa vé "một chiều" cho chuyến không đi đâu, áo khoác dài, xách một chồng sách cũ, ngồi ghế 12. Có một người mẹ dắt đứa con bảy tuổi. Khải bấm cả vé đứa bé. Rồi mẹ nó nhìn cái động cơ trắng nhẵn đang rung cuối toa, đổi ý, bế nó xuống sân ga, dúi vào tay nó cái ô vàng. Đứa bé giơ tấm bìa đã viết sẵn, chữ xiêu vẹo: MẸ VỀ SỚM.
+- **Chuyện:** Biển còn dâng, thành phố cần một con tàu đủ nhanh để chở cả vùng ven bờ vào núi. Bắc Đẩu sắp chạy thử: tám toa, sáu mươi người, năm ga dọc hồ rồi chạy lùi về trước bữa trưa. Khải bấm vé, mỗi cái một con ốc. Có người đưa vé "một chiều" cho chuyến không đi đâu, áo khoác dài, xách một chồng sách cũ, ngồi ghế 12. Có một người mẹ dắt đứa con bảy tuổi. Khải bấm cả vé đứa bé. Rồi mẹ nó nhìn cái động cơ trắng nhẵn đang rung cuối toa, đổi ý, bế nó xuống sân ga, dúi vào tay nó cái ô vàng. Đứa bé giơ tấm bìa đã viết sẵn, chữ xiêu vẹo: MẸ VỀ SỚM.
 - **Máy quay:** đi ngang dọc lối giữa theo tiếng bấm vé, dừng ở cửa sổ có tấm bìa và cái ô vàng nhỏ dần.
 - **Thoại chính:**
   - Khải: "Vé này không có chiều nào hết bác ơi. Đi rồi về."
@@ -102,11 +102,11 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - **Nơi, giờ, thời tiết:** toa 1, bên ngoài tối dần dù đồng hồ chỉ giữa trưa.
 - **Món dùng:** CANH-030, MAY-068, NGUOI-001, NGUOI-030, DAOCU-124, DAOCU-131, DAOCU-121, SFX-179
-- **Chuyện:** Khải tính bằng phấn trên sàn. Muốn tàu vào vòng thì phải có người ở ngoài giữ cần ghi suốt lúc cả tám toa đi qua. Rồi tàu quay về sáng nay. Đứa bé khi ấy sẽ không phải đợi. Nghĩa là năm mươi năm kia không có ai sống hết. Anh lấy tay áo xóa đi, không cho người mẹ thấy. Người ghế 12 đã thấy. Người ấy lấy tấm vé một chiều ra, nhờ Khải bấm. Khải nói bấm rồi. Người ấy xoay mặt sau lại. Rồi xếp sách, cài nút áo khoác, rót hai cốc trà vào bình mang theo.
+- **Chuyện:** Khải tính bằng phấn trên sàn. Muốn tàu vào vòng thì phải có người ở ngoài giữ cần ghi suốt lúc cả tám toa đi qua. Rồi tàu quay về sáng nay. Đứa bé khi ấy sẽ không phải đợi. Nghĩa là năm mươi năm kia không có ai sống hết. Anh lấy tay áo xóa đi, không cho người mẹ thấy. Người ghế 12 đã thấy. Người ấy lấy tấm vé một chiều ra, nhờ Khải bấm. Khải nói bấm rồi. Người ấy xoay mặt sau lại. Rồi xếp sách, cài nút áo khoác, rót trà đầy bình, lấy theo hai cái cốc.
 - **Máy quay:** cúi xuống nét phấn trên sàn, ống tay áo xóa đi, một đôi giày lạ bước vào khung và dừng.
 - **Thoại chính:**
   - Khải: "Đừng nói chị ấy. Để tôi nghĩ cách khác."
-  - Khải: "Bác tính đi đâu mà rót hai cốc?"
+  - Khải: "Bác tính đi đâu mà lấy hai cốc?"
 
 ### 11. Ga cuối, 2147 [CÚ LẬT] · 190 giây
 
@@ -160,7 +160,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - Tấm bìa MẸ VỀ SỚM: cảnh 2, đổi nghĩa ở cảnh 11.
 - Dấu ray kéo lê, đống ray buộc vải vàng: cài ở cảnh 8 và 9, trả ở cảnh 11 và 13.
 - Vé một chiều của ghế 12: cảnh 2, dùng thật ở cảnh 12.
-- Động cơ đĩa bay phim 10: cũng là thứ được gỡ ra làm tầng đẩy ở phim 47.
+- Động cơ đĩa bay phim 10: sau chuyến này bị khóa, không chở khách nữa. Phim 47 gỡ nó ra làm tầng đẩy.
 - Mặt trời giữa trưa còn một viền bạc ở năm 2147: chỉ cho thấy, không giải thích. Trả ở phim 49 và 54.
 - Khải từng đứng ở cổng năm 5 tuổi nhìn cha đi: không ai nói ra trong phim, câu "Đợi lâu chưa?" là để đó. Nối thẳng vào phim 41.
 

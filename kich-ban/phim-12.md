@@ -124,7 +124,7 @@ Người kể: Ông Bảy · Dài dự kiến: 35 phút
 
 - **Nơi, giờ, thời tiết:** trên trạm xăng, hoàng hôn ngày thứ năm, sương dày tới ngang mái nhà.
 - **Món dùng:** CANH-010, MAY-025, MAY-014, NGUOI-002, NGUOI-003, NGUOI-001, DAOCU-072, SFX-166, SFX-169, SFX-171, KX-014
-- **Chuyện:** An thả Ốc lên trên lớp sương. Từ màn hình của cô: xa lộ là một khúc cong khép kín quanh thành phố chết, và dọc mép ngoài là một đường chấm dấu chân, đều như mũi khâu. Con vật đi tuần theo một lối duy nhất, lần nào cũng giẫm lại đúng dấu cũ của mình. An đo: một vòng hết ba giờ hai mươi phút. Ốc tắt đèn, sợ, rồi rơi vì đóng băng cánh; cậu Chín chạy ra chụp được. Trên bản đồ còn đúng một chỗ dấu chân không khép: chân đường đèo.
+- **Chuyện:** Ốc mất ăng-ten từ hồi còn ở thành phố, không gửi hình được, nên An buộc nó vào cuộn dây dài, thả lên khỏi lớp sương như thả diều. Hình chạy theo dây về màn hình trong tay cô: xa lộ là một khúc cong khép kín quanh thành phố chết, và dọc mép ngoài là một đường chấm dấu chân, đều như mũi khâu. Con vật đi tuần theo một lối duy nhất, lần nào cũng giẫm lại đúng dấu cũ của mình. An đo: một vòng hết ba giờ hai mươi phút. Ốc kêu lên sợ hãi, cánh đóng băng, rơi; cậu Chín chạy theo sợi dây ra chụp được. Trên bản đồ còn đúng một chỗ dấu chân không khép: chân đường đèo.
 - **Máy quay:** từ mắt Ốc nhìn thẳng xuống, sương trôi để lộ từng quãng dấu chân, rồi rơi theo Ốc vào tay cậu Chín.
 - **Thoại chính:**
   - An: "Nó giẫm lại dấu cũ. Cho nên dấu nào cũng dài hai mét, vì là nhiều dấu chồng nhau."

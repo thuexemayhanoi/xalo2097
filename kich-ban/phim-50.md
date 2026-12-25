@@ -53,7 +53,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 
 - **Nơi, giờ, thời tiết:** gara, 3 giờ sáng, tuyết rơi qua lỗ mái, ánh xanh.
 - **Món dùng:** CANH-001, MAY-001, NGUOI-001, DAOCU-001, DAOCU-048, DAOCU-025, SFX-154, NHAC-040
-- **Chuyện:** Đêm trên đồi, một mình trong cabin, Khải lẩm bẩm gì đó không nghe rõ. Máy xe tự đề: hụt, hụt, nổ. Đèn lóa. Ba giờ sáng. Cờ lê nghiêng, lần này nghiêng về phía cửa. Khải mở mắt, thở ra khói. Tuyết rơi thành cột qua lỗ mái, mùa hè. Anh đỡ cánh cửa mà không cần nhìn, cất tờ giấy "1 người" vào túi mà không cần nghĩ. Hộp đen: 38. Anh nhìn số, nhìn tuyết. Từ mười hai tới ba mươi tám. Hai mươi lăm lần nữa đâu.
+- **Chuyện:** Đêm trên đồi, một mình trong cabin, Khải lẩm bẩm gì đó không nghe rõ. Máy xe tự đề: hụt, hụt, nổ. Đèn lóa. Ba giờ sáng. Cờ lê nghiêng, lần này nghiêng về phía cửa. Khải mở mắt, thở ra khói. Tuyết rơi thành cột qua lỗ mái, mùa hè. Anh đỡ cánh cửa mà không cần nhìn, cất tờ giấy "1 người" vào túi mà không cần nghĩ. Hộp đen: 38. Anh nhìn số, nhìn tuyết. Mười hai, rồi ba mươi tám. Hai mươi lăm lần ở giữa đi đâu mất rồi.
 - **Máy quay:** lặp đúng góc của cảnh 1 trong hai giây đầu, rồi tách ra đi ngang theo mép cờ lê, tuyết đọng trên từng cái.
 - **Thoại chính:**
   - Khải: "Vậy khỏi đi đâu hết. Ở nhà. Xây tường."

@@ -19,15 +19,20 @@ moc = sorted({round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)}); T = {'
 if che in ('moc', 'ca'):
     r.resolution_x, r.resolution_y = W, H; c.samples = spp; c.use_denoising = True
     for f in moc:
+        if os.path.exists(f'{D}/moc_{f:04d}.png') and os.path.exists(f'{D}/mocvt_{f:04d}.exr'): continue
         sc.frame_set(f); fo.file_slots[0].path = 'mocvt_'; r.filepath = f'{D}/moc_{f:04d}.png'; t = time.time(); bpy.ops.render.render(write_still=True); T['giay_moc'].append(round(time.time() - t, 1)); print('MOC', f, T['giay_moc'][-1], flush=True)
 if che in ('vitri', 'ca'):
     m = bpy.data.materials.new('phang'); m.use_nodes = True; n = m.node_tree.nodes; n.clear(); e = n.new('ShaderNodeEmission'); o = n.new('ShaderNodeOutputMaterial'); m.node_tree.links.new(e.outputs[0], o.inputs[0]); vl.material_override = m
-    for l in sc.objects:
-        if l.type == 'LIGHT': l.hide_render = True
+    def trong(o):  # tấm trong suốt như tia nắng, kính mờ: bỏ khi tính vị trí
+        M = [x.material for x in o.material_slots if x.material and x.material.node_tree]
+        return bool(M) and all(any(n.type == 'BSDF_TRANSPARENT' or (n.type == 'BSDF_PRINCIPLED' and not n.inputs['Alpha'].is_linked and n.inputs['Alpha'].default_value < .5) for n in x.node_tree.nodes) for x in M)
+    bo = [o for o in sc.objects if o.type == 'LIGHT' or trong(o)]; print('BO', len(bo), [o.name for o in bo if o.type != 'LIGHT'][:8])
+    for o in bo: o.hide_render = True
     r.resolution_x, r.resolution_y = W * 2, H * 2; c.samples = 1; c.use_adaptive_sampling = False; c.use_denoising = False; c.max_bounces = 0; c.pixel_filter_type = 'BOX'; c.filter_width = .01
     for f in range(a, b + 1):
+        if os.path.exists(f'{D}/vt_{f:04d}.exr') and f != b: continue
         sc.frame_set(f); fo.file_slots[0].path = 'vt_'; r.filepath = f'{D}/bo.png'; t = time.time(); bpy.ops.render.render(write_still=False); T['giay_vitri'].append(round(time.time() - t, 2))
-    print('VITRI tb', sum(T['giay_vitri']) / len(T['giay_vitri']), flush=True)
+    print('VITRI tb', sum(T['giay_vitri']) / max(len(T['giay_vitri']), 1), flush=True)
 p = f'{D}/tt.json'; old = json.load(open(p)) if os.path.exists(p) else {}
 for q in ('giay_moc', 'giay_vitri'):
     if not T[q]: T[q] = old.get(q, [])
