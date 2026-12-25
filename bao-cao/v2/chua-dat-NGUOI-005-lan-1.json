@@ -1,0 +1,42 @@
+[
+ {
+  "ma": "NGUOI-005",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 6,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh, khung tách từ hai clip. So với V1.",
+   "Chép .blend ra thư mục khác rồi mở: 7/7 ảnh đã gói. 128.868 tam giác hiện (tính cả phòng nền), 30.704 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,634 m. Object nhân vật đều có tiền tố mã.",
+   "Kính: nhìn thẳng từ trước, da mày che 21 đến 26% số đỉnh vành trước ở giận, quát, ghê tởm, đau đớn, nghi ngờ, quyết tâm; gọng chìm trong da tới 6,6 mm. Trên ảnh mất hẳn nửa trên phía trong của hai vành, kính trông như gãy đôi. Lặp lại trong clip giao, khoảng giây 3 đến 5,9.",
+   "Thử trên bản nháp: đẩy vành kính ra trước 8 mm thì cả 6 biểu cảm trên và mặt nghỉ không còn chỗ nào bị che (6 mm còn tối đa 2%). Chưa chụp lại ảnh sau khi thử.",
+   "Túi đồ: nằm lọt dưới tạp dề. Bắn tia từ 5 hướng ở khung đứng, đi, ngồi: từ 97% số điểm túi trở lên bị che, coi như không thấy túi.",
+   "Dụng cụ: đứng và đi thì thấy. Lúc ngồi gắn xương hông nên đâm qua tạp dề (198 cặp mặt cắt nhau ở khung 391).",
+   "Tay không vào trong áo, trừ khung 355 (19 đỉnh, 11 mm). Lúc sắp ngồi tay xuyên mép tạp dề, khung 352 đến 358, nặng nhất 97 đỉnh. Tạp dề phủ đùi, quần không lòi qua ở các khung đo.",
+   "Tay run: ngón giữa lệch trung bình 4 mm, khoảng 4 lần mỗi giây, thân đứng yên. Đúng yêu cầu tay run.",
+   "Đi: chân trụ trượt tối đa 3,9 mm mỗi khung, đế lún sàn tối đa 8 mm. Ngồi: mông lún ghế 17 mm, lúc chạm 24 mm.",
+   "15 biểu cảm khác nhau từ 3,1 mm trở lên; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn. Chớp mắt đều hai bên 3 lần. Râu bám da ở cả 8 mặt đã đo, không hở quá 2 mm.",
+   "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+   "Thu 160 px và đen trắng: vẫn nhận ra ông thợ già đeo kính, tạp dề. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Da mày che gọng kính ở 6/15 biểu cảm và trong clip giao. Tệp cong-cu/v2/nguoi/do_them.py, hàm kinh_can (dòng 372). Nguyên nhân: vị trí kính lấy từ một tia bắn vào sống mũi khi mặt nghỉ, không tính lúc cau mày. Sửa nhanh: ở dòng tính y đổi '- .003' thành '- .011'; đầu càng ở tai tính riêng nên giữ nguyên. Sửa chắc: với mỗi điểm vành lấy chỗ da nhô nhất khi bật các cơ mày, mũi, mắt rồi chừa 3 mm. Hiện chỉ NGUOI-005 gọi hàm này.",
+   "[MÃ CHUNG] Cầu kính là một mũi nhọn chĩa lên vì ống chỉ có 3 điểm (cuối hàm kinh_can). Sửa: dùng từ 5 đến 7 điểm theo cung tròn.",
+   "[MÃ CHUNG + RIÊNG] Túi đồ chìm dưới tạp dề. Hàm tui trong do_them.py dòng 292 đặt cứng off=.001, tính từ mặt áo. Sửa: cho tui nhận tham số off, rồi trong ng_chinh.py n005 truyền khoảng .020 hoặc chiếu lên mặt tạp dề; đổi màu da túi khác tạp dề một bậc.",
+   "[RIÊNG] Dụng cụ như dán trước bụng, ngồi thì đâm qua tạp dề. ng_chinh.py n005: cắm vào miệng túi sau khi túi đã nổi lên, và cho túi cùng dụng cụ đi theo mặt tạp dề (Surface Deform hoặc chép trọng số từ tạp dề), không gắn xương 'root'.",
+   "[RIÊNG] Mặt đọc ra khoảng 50 đến 55 tuổi, Excel cần 71. ng_chinh.py n005: tăng tuoi, thêm nếp trán, đuôi mắt, rãnh má và da cổ chùng.",
+   "[MÃ CHUNG] Khẩu hình O, Ô, U: răng xám lấp kín khe miệng. do_them.py ha_rang (dòng 45) hạ răng một lượng cố định. Sửa: thêm dịch răng lùi vào trong theo cơ chu môi, hoặc giảm mức hạ khi miệng chúm. Chưa thử.",
+   "[RIÊNG] Tay xuyên mép tạp dề lúc sắp ngồi; góc tạp dề cứng khi ngồi. n005 gọi bao không truyền ngoi, nên thử ngoi=.075 như NGUOI-022. Hai góc trên tạp dề có gai nhỏ, dây lưng tụ giữa lưng mà không buộc vào đâu."
+  ],
+  "nhan_xet": "Chưa đạt, 67. Tóc bạc, râu, tạp dề da, tay run rất đúng người, đẹp hơn V1 nhiều. Nhưng kính dày là món đầu tiên trong yêu cầu mà cứ cau mày là gọng bị da nuốt, thấy ngay trong clip giao. Sửa một số trong hàm kính, kéo túi ra ngoài tạp dề rồi dựng lại là đủ để chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

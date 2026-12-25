@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-008",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 72,
   "so_ban": 1,
   "tam_giac_luoi_goc": 111540,
   "chieu_cao_m": 1.715,
@@ -36,6 +36,34 @@
   "ram_dinh_mib": 1486.4,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-008",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[RIÊNG] Vest, sơ mi và cà vạt cùng một màu xám nên nhìn xa như đồ bảo hộ, kém V1 ở điểm này. ng_chinh.py n008: lớp so_mi_trong đang bị tắt bằng 'if False'. Sửa: dùng tham số luat của T.mac để tô mặt lưới vùng cổ sơ mi và cà vạt bằng vật liệu khác màu.",
+    "[RIÊNG] Miếng cam trên ve áo trông như bảng tên, không ra khăn túi. ng_chinh.py n008, dòng T.mieng 'khan_tui': dời sang túi ngực, thu nhỏ và gấp góc, hoặc bỏ.",
+    "[MÃ CHUNG] Khẩu hình O, Ô, U: răng xám lấp kín khe miệng. do_them.py ha_rang (dòng 45) hạ răng một lượng cố định. Sửa: dịch răng lùi vào trong theo cơ chu môi, hoặc giảm mức hạ khi miệng chúm. Chưa thử.",
+    "[MÃ CHUNG] Da mặt nhẵn, trán bóng, má và mũi ngả cam; tóc có đốm sáng đổi chỗ giữa các khung clip.",
+    "[MÃ CHUNG] Mông lún ghế 33 đến 39 mm, bàn chân lướt 32 mm ở khung vừa chạm đất."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 11,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh, khung tách từ hai clip. So với V1.",
+    "Chép .blend ra thư mục khác rồi mở: 7/7 ảnh đã gói. 90.284 tam giác hiện (tính cả phòng nền), 30.779 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,715 m. Object nhân vật đều có tiền tố mã.",
+    "Ánh mắt căng: mày chau, mắt nhìn gắt ngay ở mặt nghỉ. 15 biểu cảm khác nhau từ 3,1 mm trở lên, đa số đọc ra được; ghê tởm với giận, mệt mỏi với buồn còn gần nhau.",
+    "Tay so với áo và quần ở 24 khung đi và ngồi: chỉ chạm nhẹ lúc sắp ngồi (17 đỉnh, 5 mm), còn lại không xuyên.",
+    "Đi: chân trụ trượt tối đa 3,5 mm mỗi khung; riêng 4 khung vừa chạm đất bàn chân còn lướt 31,7 mm, xem clip khó thấy. Đế lún sàn tối đa 9 mm. Ngồi: mông lún ghế 33 mm, lúc chạm 39 mm.",
+    "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được. Chớp mắt đều hai bên 3 lần.",
+    "Lưới áo chỉ hở ở cổ, tay, gấu và cạp. Chấm đen ở nách sau lưng không phải lỗ lưới, nhiều khả năng là nếp gấp sâu.",
+    "Thu 160 px và đen trắng: ra người đàn ông mặc áo xám tối, chưa ra ngay bộ vest. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "161",
+  "cap_nhat": "2026-12-25"
 }
