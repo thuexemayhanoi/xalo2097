@@ -1,0 +1,37 @@
+[
+ {
+  "ma": "NGUOI-016",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 13,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 9,
+   "phong_cach": 10,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách 31 khung clip đi ngồi và 18 khung clip biểu cảm, phóng to 17 khung; đặt cạnh V1 và 17 nhân vật khác. Dựng 1 ảnh thử 480×270, 8 mẫu, để xem găng. V1 đã Đạt trong Excel.",
+   "Đúng tuổi khoảng 22, mặt non, áo vàng nhìn ra rộng hơn người. Số 9 đọc rõ. Thu 160 px và đen trắng vẫn tách nền.",
+   "TAY ÁO NỨT NHƯ ĐẤT SÉT: preview và mọi góc xoay thấy mảng vải nứt, vểnh, gấp vào nhau ở khuỷu và cổ tay. Đo khung 1: 6.273 trên 14.996 mặt tay áo tự cắt nhau (42%). NGUOI-015 chỉ 6%. Tắt lớp phồng thì còn 166.",
+   "NẾP VẢI TRÔI KHI CỬ ĐỘNG: lớp nhiễu 'nep' tính theo vị trí sau khi xương đã kéo, nên nếp tay áo đổi khoảng 2 đến 3 mm, chỗ nhiều gần 10 mm, giữa dáng đứng và khi đi, ngồi. Trong clip đi, vết nứt trên tay áo hiện rồi mất.",
+   "GĂNG KHÔNG RÁCH: ảnh thử cho thấy găng cụt ngón phẳng, mép tròn, không lỗ, không xơ, không ra sợi len. Lưới găng chỉ có lỗ cổ tay và lỗ ngón. Yêu cầu Excel là găng rách.",
+   "Miếng số 9 nổi khỏi áo: trung vị 14 đến 19 mm, có chỗ 26 mm. Nhìn nghiêng và trong clip thấy tấm trắng chìa ra trước ngực; góc phải thấy mặt sau tối.",
+   "Đi: chân trụ trượt tối đa 3,2 mm mỗi khung, riêng khung vừa chạm đất lướt 32,4 mm; đế lún sàn 10 mm. Bàn tay không chìm vào áo khi đi. Ngồi: mông lún thùng 14 mm, lúc chạm 30 mm.",
+   "15 biểu cảm khác nhau từ 3,1 mm, sáng rõ, đọc được; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn, quyết tâm với mỉm cười. Chớp mắt 3 lần, đều hai bên. 16 khẩu hình khác nhau từ 2,3 mm; A, O, Ô, U, I rõ. Mắt, răng không hở.",
+   "Mở được .blend: ảnh đã gói đủ, hệ mét, đáy z = 0, mặt về -Y, 163 xương, 34 cơ mặt, object nhân vật đều có tiền tố mã (phòng nền dùng NG_nen). Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Nguồn MakeHuman/MPFB CC0 và phần tự dựng có ghi. Không logo, cờ, địa danh thật.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG, NẶNG NHẤT] Tay áo nứt, tự cắt. ng_phu.py n016 dòng 56: hai lớp DISPLACE 'rong' 34 mm và 'nep' 26 mm đẩy theo pháp tuyến của lưới đã có nếp gấp. Sửa: bỏ hai lớp này, nướng độ rộng thẳng vào lưới áo, đẩy tỏa tròn từ trục xương tay (thân áo dùng pháp tuyến làm mượt 40 vòng). Đã thử trong bộ nhớ, chưa dựng ảnh: mặt tay áo tự cắt giảm từ 6.273 còn khoảng 660. Mã thử: qa/lo-ng-j/p8.py. Tốt hơn nữa: phồng trước rồi mới gọi nep_vai.",
+   "[RIÊNG] Nếp trôi khi cử động: lớp 'nep' dùng texture CLOUDS tọa độ LOCAL, đứng sau Armature. Nướng nhiễu vào lưới cùng lúc với lỗi trên là hết.",
+   "[MÃ CHUNG] Găng không rách. phu_kien.py gang_ho() (dòng 140): độ lởm chởm ở ngưỡng chọn mặt không đủ thấy và bị lop() nắn mép mất. Sửa: thêm tham số rach, sau lop() xóa 3 đến 4 cụm mặt 6 đến 10 mm ở khớp ngón, mu tay và mép, thêm ít sợi xơ và một miếng vá. NGUOI-015 giữ găng lành.",
+   "[RIÊNG] Miếng số 9 nổi 14 đến 26 mm. n016 dòng 57: T.mieng dùng off = 0,038 cố định vì đo áo trước khi phồng. Sửa: sau khi nướng độ rộng thì để off = 0,003; hoặc truyền bv=_cay_het(N) để đo mặt áo thật.",
+   "[MÃ CHUNG, NHẸ] Tóc: viền cam đỏ và vài sợi dài lạc trên trán, khối tóc nhìn xa như mũ, tóc mai cắt vuông. nen_ng.py toc_soi() kiểu 'dung': cắt ngắn sợi ở mép trán còn 6 đến 8 mm, làm thưa dần mép."
+  ],
+  "nhan_xet": "Chưa đạt ngưỡng 70. Mặt, tuổi, biểu cảm, dáng đi và ngồi dùng được. Trả lại vì áo quá khổ, món chính của mã này, bị nứt như đất sét ở mọi ảnh và clip, còn găng thì lành chứ không rách. Sửa áo, găng, miếng số rồi dựng lại; giữ nguyên mặt và chuyển động.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

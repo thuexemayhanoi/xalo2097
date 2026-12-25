@@ -1,0 +1,36 @@
+[
+ {
+  "ma": "NGUOI-015",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách 31 khung clip đi ngồi và 18 khung clip biểu cảm, phóng to 17 khung; đặt cạnh V1 và 17 nhân vật khác. Không dựng ảnh thử cho mã này. V1 đã Đạt trong Excel.",
+   "Đủ đồ yêu cầu: tai nghe radio có cần mic, áo khoác xanh. Thêm tóc đuôi ngựa, găng cụt ngón, huy hiệu cam. Thu 160 px và đen trắng vẫn nhận ra tai nghe, áo, chủ thể tách nền.",
+   "SỐ 7 ĐỌC THÀNH DẤU HỎI: ở preview, xoay-8-goc và clip, huy hiệu hiện '?' thay vì '7'. Đo: mặt chữ chỉ có 4 tam giác, cạnh dài 36,8 mm, huy hiệu vồng theo ngực nên đoạn giữa nét chéo chìm 1,6 mm, bị che gần hết ở khoảng 20 đến 60% chiều cao chữ, ở cả 7 khung đo.",
+   "Tai lòi ra trước chụp tai nghe: tâm chụp nằm sau tâm vành tai khoảng 27 mm mỗi bên, vành tai thò ra trước mép chụp khoảng 8 đến 9 mm. Thấy ở can-mat và preview. Mic cách da ít nhất 15 mm, không chạm môi; tai nghe không chạm áo ở 12 khung đo; 2% sợi tóc xuyên gọng.",
+   "Đi: chân trụ trượt tối đa 2,6 mm mỗi khung, riêng khung vừa chạm đất lướt 30,6 mm; đế lún sàn 6 mm. Bàn tay lướt vào vạt áo 10 đến 14 mm (53 đến 114 điểm) ở phần lớn chu kỳ đi. Ngồi: mông lún thùng 26 mm, lúc chạm 40 mm; hai tay cách thân từ 3 mm.",
+   "15 biểu cảm khác nhau từ 3,1 mm, sáng rõ, đọc được; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn, quyết tâm với mỉm cười. Chớp mắt 3 lần, đều hai bên. 16 khẩu hình khác nhau từ 2,3 mm; A, O, Ô, U, I rõ.",
+   "Mắt, răng không hở. Đuôi tóc cứng theo đầu, chỗ sát cổ áo bị áo che khoảng 12% diện tích nhìn từ sau, sâu tới 16 mm.",
+   "Mở được .blend: ảnh đã gói đủ, hệ mét, đáy z = 0, mặt về -Y, 163 xương, 34 cơ mặt, object nhân vật đều có tiền tố mã (phòng nền dùng NG_nen). Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Nguồn MakeHuman/MPFB CC0 và phần tự dựng có ghi. Không logo, cờ, địa danh thật.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NÊN SỬA TRƯỚC KHI QUAY] Số 7 trên huy hiệu đọc thành '?'. ng_phu.py chu() (dòng 8) chỉ chiếu các đỉnh viền chữ lên mặt cong, nét dài thẳng nên chìm vào giữa; tham số off không được dùng. Sửa: chia nhỏ mặt chữ cho cạnh không quá 4 mm rồi mới chiếu; hoặc tạm nâng 3,2 mm lên 6 mm. Hàm này còn dùng cho NGUOI-012, 016 và ng_quan.py dòng 13.",
+   "[MÃ CHUNG] do_them.py tai_nghe() (dòng 482): chụp đặt ở y = c.y + 0,012 nên nằm sau tai. Sửa: dời chụp và gọng ra trước khoảng 26 mm (c.y - 0,014) và đo lại ex ở chỗ mới.",
+   "[RIÊNG] Nhìn chính diện dễ tưởng nam: tóc vuốt ngược thấy như tóc ngắn, đuôi tóc bị khuất. Sửa trong n015: thêm vài lọn mai hai bên má hoặc vắt đuôi tóc qua một vai.",
+   "[MÃ CHUNG, NHẸ] Bàn tay lướt vào vạt áo 10 đến 14 mm khi vung. chuyen_dong.py di(): dạng tay thêm khoảng 2 độ khi mặc áo khoác rộng.",
+   "[NHẸ] status.json chưa ghi lỗi số 7 và tai nghe. Đuôi tóc không đung đưa khi đi."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng 70. Tai nghe, cần mic, áo khoác xanh nhận ra ngay; đi, ngồi, biểu cảm dùng được. Lỗi khó coi nhất là số 7 hiện thành dấu hỏi, sửa nhanh nên làm trước khi đưa vào phim. Tạm thời tránh quay rõ huy hiệu và cận hai tai.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
