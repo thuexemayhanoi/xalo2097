@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-027",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 72,
   "so_ban": 1,
   "tam_giac_luoi_goc": 167808,
   "chieu_cao_m": 1.75,
@@ -38,6 +38,36 @@
   "seed": 584,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] phu_kien.py, hàm ung: ống ủng nhân từ ống quần rộng rồi dừng ở cao 4 cm, không thu về cổ chân nên phình và thắt vào giày. Sửa: từ cao 16 cm trở xuống thu dần tiết diện về khoảng 105 x 130 mm theo cổ giày, kéo ống phủ lên thân giày cho liền khối, giảm độ dày còn 5-6 mm và cho miệng ủng ôm ống quần, hở khoảng 10 mm.",
+    "[MÃ CHUNG] chuyen_dong.py, hàm di, dòng ha = [min(a, b) ...]: lấy min với đường hông chưa làm mượt nên mỗi bước hông tụt gắt khoảng 25 mm trong 1 khung rồi bật lên (quanh khung 273, 286, 299, 312). Sửa: lấy min trên cửa sổ 3-5 khung rồi mới làm mượt, không min lại với đường gốc.",
+    "[RIÊNG] ng_quan.py, n027, vòng lặp khuy_go: đặt cố định x = .020 với dây ±35 mm. Sửa: dò hai mép áo ở từng độ cao, đặt khuy giữa khe và cho dây dài tới quá mỗi mép 15-20 mm.",
+    "[RIÊNG] ng_quan.py, n027, ao_mua và rau_soi: giảm độ bóng tay áo, thêm vệt muối hoặc bẩn ở gấu; râu mảnh hơn, cong nhẹ và ngắn đều.",
+    "[MÃ CHUNG] chuyen_dong.py, hàm ngoi: tay trái đi xuyên vạt áo khoảng khung 347-358. Sửa: đẩy đường đi của bàn tay ra trước vạt áo thêm 10-15 mm trong đoạn hạ người."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 12,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Nhìn là nhận ra ngay người đi biển: áo mưa vàng, mũ mưa vành tròn, áo len xám, râu lởm chởm, ủng xanh đen. Đủ hai món yêu cầu là áo mưa và ủng. Hơn hẳn V1.",
+    "Ủng sai dáng, thấy ngay ở ảnh toàn thân và clip: ống phình ở cổ chân rồi thắt vào chiếc giày thấp, trông như ống bọc ngoài giày. Đo ở cao 12 cm: ống rộng 171 x 197 mm, trong khi giày ngay dưới chỉ rộng 75-82 mm. Miệng ủng hở rộng quanh ống quần.",
+    "4 khuy gỗ không cài hai mép áo: thân khuy lệch hẳn về một mép, đầu dây bên kia hụt mép áo tới 11 mm, nhìn như lửng trên áo len.",
+    "Tỷ lệ người thật, cao 1,75 m, nam trung niên, nét mặt tự nhiên, mắt và răng không hở. Mũ cách da đầu ít nhất 12 mm, không cắt da, không sợi tóc nào đâm qua mũ. Chân râu bám da.",
+    "15 biểu cảm khác nhau và đọc được; cặp gần nhất là ghê tởm và giận, lệch 3,1 mm. Đau đớn để hai mắt nhắm lệch (3% và 31%). Khẩu hình A, O, U, môi khép đọc rõ, gần nhất lệch 2,3 mm.",
+    "Đi: chân trụ trượt tối đa 3,6 mm lúc nhấc gót; ngay trước khi chạm đất bàn chân lướt khoảng 32 mm. Hông tụt gắt khoảng 26 mm mỗi bước. Hai ống ủng không cắt nhau, quần không lòi qua ủng ở các khung đo.",
+    "Ngồi: đế ủng dịch tối đa 2,7 mm. Tay trái lọt vào vạt áo khoảng khung 347-358, theo mặt gần nhất sâu tới 10 mm, khung 363 đã hết; trong clip khó thấy. Áo lún vào thùng 16-28 mm, khuất máy quay.",
+    "Áo mưa bóng hợp lý nhưng vệt sáng dày ở tay áo hơi giống nhựa. Râu là sợi thẳng, thô khi xem cận.",
+    "3 lần chớp mắt, đều hai bên. Cuối clip biểu cảm đầu giật 9 mm trong 1 khung (239 sang 240).",
+    "Tệp .blend mở được, ảnh đã gói, vật liệu không lỗi, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y, xương kéo đúng áo, hai chân có IK. 16,3 MB, 212.076 tam giác tính cả phông.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không logo, cờ, địa danh; không giống người thật cụ thể. Thu 160 px và đen trắng vẫn nhận ra, tách nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "173",
+  "cap_nhat": "2026-12-25"
 }

@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-026",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "so_ban": 1,
   "tam_giac_luoi_goc": 152176,
   "chieu_cao_m": 1.692,
@@ -39,6 +39,37 @@
   "seed": 583,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] chuyen_dong.py, hàm di, dòng ha = [min(a, b) ...]: lấy min với đường hông chưa làm mượt nên mỗi bước hông tụt gắt khoảng 25 mm trong 1 khung rồi bật lên (quanh khung 273, 286, 299, 312). Sửa: lấy min trên cửa sổ 3-5 khung rồi mới làm mượt, không min lại với đường gốc.",
+    "[MÃ CHUNG] do_them.py, hàm khan_mat: vải chỉ quét từ -178 đến 178 độ nên hở khe đen sau gáy. Sửa: cho hai mép chồng nhau quá 180 độ, hoặc khép kín vòng và thêm nút buộc.",
+    "[RIÊNG] ng_quan.py, n026, khan_that_lung: off=.016 làm đai đứng rời áo như vành cứng. Sửa: off khoảng .006, thêm nếp ngang và một đầu đai buông xuống.",
+    "[RIÊNG] ng_quan.py, n026, khan_dau: dùng khuôn mũ nên trơn như mũ bơi có viền ống. Sửa: thêm nếp quấn chéo và một vạt phủ xuống gáy; vạt này cũng che khe gáy.",
+    "[RIÊNG] Khăn che lõm vào miệng khi há to (quát, hoảng hốt, A) và khăn cổ bẹt, cắt vào choàng vai. Sửa: tăng độ hở ở vùng môi, làm khăn cổ dày và tròn hơn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Nhìn là nhận ra ngay dân sa mạc: khăn đầu màu cát viền gạch, khăn che từ sống mũi xuống cổ, kính bụi tròng hổ phách đẩy lên trán, choàng vai và khăn cổ đỏ gạch, áo dài màu cát, đai vải, găng hở ngón. Đủ yêu cầu khăn che và kính bụi. Hơn hẳn V1.",
+    "Tỷ lệ người thật, cao 1,69 m, mặt người lớn, nét tự nhiên. Tuổi khó đoán vì khăn che nửa mặt.",
+    "Ẩn khăn che trong bản sao .blend và chụp thử 12 mặt: miệng A, O, U, EE, MBP khác nhau rõ; quát, giận, buồn, đau, cười lớn, ghê tởm đọc được; răng và khoang miệng không hở.",
+    "Khi đeo khăn chỉ còn mắt và mày để đọc cảm xúc. 15 biểu cảm khác nhau thật nhưng nhiều cặp gần giống khi bị che: ghê tởm và giận lệch tối đa 3,1 mm, mệt và buồn 3,4 mm. Khẩu hình gần nhất lệch 2,3 mm.",
+    "Đo 6 khung (đứng, đi, ngồi): da mặt không lòi qua khăn che (nhiều nhất 1 trên 672 tia, 0,7 mm); khăn đầu không cắt da, không sợi tóc nào đâm qua khăn đầu; dây kính cách khăn đầu khoảng 8 mm, chỗ xa nhất 19 mm, gọng cắt nhẹ viền khăn, nhìn liền.",
+    "Đai vải cách áo 18 mm ở giữa, chỗ xa nhất 39 mm; ở preview và khi ngồi thấy như vành cứng rời thân.",
+    "Gáy có khe đen dọc giữa khăn che, thấy ở các góc sau của xoay-8-goc.",
+    "Đi: chân trụ không trượt giữa bước, tối đa 2,4 mm lúc nhấc gót; ngay trước khi chạm đất bàn chân lướt khoảng 31 mm. Hông tụt gắt khoảng 25 mm mỗi bước. Tay không xuyên áo ở mọi khung đo.",
+    "Ngồi: đế giày dịch tối đa 3,2 mm, tay đặt trên đùi. Áo lún vào thùng ngồi 24-32 mm, khuất máy quay. Vạt áo cứng, xòe ngang như tấm bìa.",
+    "3 lần chớp mắt, đều hai bên. Cuối clip biểu cảm đầu giật 8 mm trong 1 khung (239 sang 240).",
+    "Tệp .blend mở được, ảnh đã gói, vật liệu không lỗi, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y, xương kéo đúng áo, hai chân có IK. 14,3 MB, 279.940 tam giác tính cả phông.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không logo, cờ, địa danh; không giống người thật cụ thể. Thu 160 px và đen trắng vẫn nhận ra, tách nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "173",
+  "cap_nhat": "2026-12-25"
 }
