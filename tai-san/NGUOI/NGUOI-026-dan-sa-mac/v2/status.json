@@ -1,0 +1,44 @@
+{
+  "ma": "NGUOI-026",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 152176,
+  "chieu_cao_m": 1.692,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 1,
+  "soi_toc": [
+    29370
+  ],
+  "truot_ban_chan_mm": 2.46,
+  "sai_khoa_co_chan_mm": 0.03,
+  "blend_mb": 14.3,
+  "tep": [
+    "NGUOI-026.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1137,
+  "tong_giay": 1488,
+  "ram_dinh_mib": 2154.8,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-026",
+  "ghi_chu": "Khăn che kéo theo hàm khi nói; kính bụi đẩy lên trán.",
+  "seed": 583,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "loi_con_lai": [
+    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
+  ]
+}
