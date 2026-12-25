@@ -3,12 +3,13 @@
 - Kịch bản V1: 55/55, 0 lỗi theo `cong-cu/kich_ban/kiem.py`, kết phim khớp cốt truyện đã duyệt; tổng 2122 phút dự kiến. Chưa có người đọc độc lập trọn bộ.
 - `Ma-tran-lam-phim.xlsx`: tiến độ, 55 phim, từng cảnh, chống lặp. Cập nhật bằng `cong-cu/kich_ban/ma_tran.py`, trạng thái đã ghi được giữ.
 - Cách quay nhanh ở `cong-cu/quay/`: `xep.py` xếp cảnh theo tờ khai, `moc.py` render khung mốc và vị trí bề mặt, `lop.py` lớp vật động và bóng, `chieu.py` chiếu màu, `ghep.py` ghép tiếng, `quay.sh` chạy trọn một cảnh. Đo ở gara 1280x720: quay thường 113 giây một khung, vị trí bề mặt 2,1 giây một khung.
-- Clip thử phong cách phim 1, bản 2: chấm độc lập 73/100, đạt V2 (bản 1: 65). Tệp `phim/phim-01/clip-thu/clip-thu-ban-2.mp4`, nguồn ở `NGUON.md` cùng thư mục. CHỜ CHỦ DỰ ÁN DUYỆT PHONG CÁCH.
+- Clip thử phong cách phim 1, bản 2: chấm độc lập 73/100, đạt V2 (bản 1: 65). Tệp `phim/phim-01/clip-thu/clip-thu-ban-2.mp4`, nguồn ở `NGUON.md` cùng thư mục. Chủ dự án duyệt phong cách và giọng Khải ngày 25/12/2026.
 - Phải sửa khi quay thật: Khải cứng (diễn xuất 4,5/10), vệt đèn trên đường tắt đột ngột ở 12,5 giây, kính lái trắng bệch 15,8 đến 17,0 giây, cảnh 5 thiếu Trâu Sắt, đường trong cabin đứng yên.
 - Chủ dự án chốt 25/12/2026: mỗi phim 10 đến 12 phút, không có card NVIDIA, dựng bằng CPU.
 - Lời thoại phim 1: `phim/phim-01/loi-thoai.md`, 108 câu, dùng đủ. Góc quay: `phim/phim-01/goc-quay.md`, 103 góc, 10 phút 50 giây, 61 góc động; kiểm bằng `cong-cu/quay/kiem_goc.py`.
 - Đĩa: bản đồ vị trí tạm khoảng 3 đến 4 GB một cảnh 4 giây; `quay.sh` tự xóa khi đủ khung và dừng khi còn dưới 6 GB.
-- Kế tiếp: duyệt phong cách, rồi viết tờ khai và quay 103 góc của phim 1 theo `phim/phim-01/goc-quay.md`.
+- TẠM DỪNG: chủ dự án dặn chưa làm phim (25/12/2026). Chỉ quay khi có lệnh mới.
+- Kế tiếp khi có lệnh: sửa diễn xuất Khải, viết tờ khai và quay 103 góc của phim 1 theo `phim/phim-01/goc-quay.md`.
 - Không dùng GitHub Actions để render phim: điều khoản chỉ cho việc phần mềm.
 - Chờ quyết hoặc sửa: giọng GIONG-009 và GIONG-013 ghi nữ trong khi nhân vật dựng nam; GIONG-020; GIONG-008; chưa có âm thanh điệu huýt sáo bốn câu của cha; các mục "Món còn thiếu" cuối mỗi kịch bản.
 

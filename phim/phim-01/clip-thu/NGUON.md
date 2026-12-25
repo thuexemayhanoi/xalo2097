@@ -2,7 +2,7 @@
 
 Hình dựng bằng Blender Cycles CPU từ tài sản trong kho này; giọng Khải tổng hợp bằng VieNeu-TTS, xem `phim/phim-01/thoai/NGUON.md`.
 
-Chấm độc lập bản 2: 73/100, đạt V2 (ngưỡng 70). Tiếng chỉ đo bằng máy, chưa có người nghe. Chờ chủ dự án duyệt phong cách.
+Chấm độc lập bản 2: 73/100, đạt V2 (ngưỡng 70). Tiếng chỉ đo bằng máy, chưa có người nghe. Chủ dự án duyệt phong cách và giọng Khải ngày 25/12/2026.
 
 | Mã | Nguồn | Giấy phép |
 |---|---|---|
