@@ -138,7 +138,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
             for k in c.keyframe_points: k.interpolation = 'LINEAR'
         if getattr(q, 'run', 0):   # tay run: nhiễu nhỏ, nhanh trên cổ tay và ngón
             for c in q.rig.animation_data.action.fcurves:
-                if any(f'"{b}' in c.data_path for b in ('wrist.', 'finger2-1.', 'finger3-1.', 'finger4-1.', 'lowerarm02.')) and c.array_index: m = c.modifiers.new('NOISE'); m.scale = 3.2; m.strength = .055 * q.run; m.phase = hash(c.data_path) % 97 + c.array_index * 7; m.depth = 1
+                if any(f'"{b}' in c.data_path for b in ('wrist.', 'finger2-1.', 'finger3-1.', 'finger4-1.', 'lowerarm02.')) and c.array_index: m = c.modifiers.new('NOISE'); m.scale = 3.2; m.strength = .055 * q.run; m.phase = __import__('zlib').crc32(c.data_path.encode()) % 97 + c.array_index * 7; m.depth = 1
             q.rig['run_tay'] = q.run
         sc.frame_set(1); a, b = do_truot(q, ik, 261, 52); TR.append(a); CH.append(b)
     sc.frame_start, sc.frame_end = 1, 391; [sc.timeline_markers.new(t, frame=f) for t, f in (('bieu_cam_10s', 1), ('di_bo', 261), ('ngoi_xuong', 331))]; sc.frame_set(1); tr, ch = max(TR), max(CH)
@@ -166,4 +166,5 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
     te = sorted(p.name for p in out.iterdir() if p.suffix in ('.png', '.jpg', '.mp4', '.blend', '.json')); j = dict(ma=ma, cap='V2', trang_thai='Chờ QA độc lập', diem_qa=None, so_ban=len(Ls), tam_giac_luoi_goc=tri if nh else tri[0], chieu_cao_m=CAO if nh else CAO[0], xuong=len(N.rig.data.bones), co_mat=len(DON_VI), bieu_cam=len(BIEU_CAM), khau_hinh=len(KHAU_HINH) - 1, trang_phuc=len(bo) if not nh else len(Ls), soi_toc=[len(q.toc.data.curves) if getattr(q, 'toc', None) else 0 for q in Ls], truot_ban_chan_mm=tr, sai_khoa_co_chan_mm=ch, blend_mb=round(mb, 1), tep=te, nguon='Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án', giay_phep='CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án', cong_cu='Blender ' + bpy.app.version_string + ', Cycles CPU, OpenImageDenoise', giay_render=round(sum(P.tm.values())), tong_giay=round(time.monotonic() - t0), ram_dinh_mib=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024, 1), lenh=f'MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py {ma}')
     if NH: j['ban_nhe_tam_giac'] = [n for n, _ in NH]
     if note: j['ghi_chu'] = note
+    j['seed'] = sum(map(ord, ma)); j['seed_ghi_chu'] = 'Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script'
     (out / 'status.json').write_text(json.dumps(j, ensure_ascii=False, indent=2) + '\n'); shutil.rmtree(T); print('V2_NG', ma, 'cao', CAO, 'tam giác', tri, 'nhẹ', [n for n, _ in NH], 'trượt', TR, 'khoá', CH, 'MB', j['blend_mb'], 'giây', j['tong_giay'], flush=True)

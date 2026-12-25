@@ -36,14 +36,19 @@ def kinh(s, vien, kinh_, day_, tran=True, tren=()):
     L.raw(V, [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(m + 2)], 2); o = luoi(s, 'kinh_bao_ho', L, vien, kinh_, day_); k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0014; G.gan_xuong(s, o, 'head'); return o
 def day_lung(s, da_, kl, vai_, z=None, tui=True):
     """Thắt lưng da có túi đồ nghề, búa và cờ lê, gắn vào chậu."""
-    o0 = [o for o in s.rig.children if o.type == 'MESH' and any(k in o.name for k in ('suit',)) and not o.hide_render]; V0, F0 = [], []
+    o0 = [o for o in s.rig.children if o.type == 'MESH' and any(k in o.name for k in ('suit',)) and not o.hide_render]; V0, F0 = [], []; GL = {o for o in o0 if 'day_ra' in o.modifiers}; gl = .002 if GL else 0   # có áo ghi lê thì đo mặt ngoài thật của áo, đai thắt ra ngoài
+    for o in GL: bpy.context.view_layer.update(); e = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data; b = len(V0); V0 += [v.co.copy() for v in e.vertices]; F0 += [tuple(b + i for i in q.vertices) for q in e.polygons]
     for o in o0 or [s.body]: P = G.hinh_goc(s, o); b = len(V0); V0 += [Vector(p) for p in P]; F0 += [tuple(b + i for i in q.vertices) for q in o.data.polygons if max(q.vertices) < (13380 if o is s.body else 1e9)]
-    bv = BVHTree.FromPolygons(V0, F0); z = z or s.rig.data.bones['upperleg01.L'].head_local.z + .075; L = Luoi(); m = 60; pt = lambda g, h, x=.006: (lambda q: (lambda r: (r[0] if r[0] else q * .16 + Vector((0, 0, h))) + q * x)(bv.ray_cast(Vector((0, -.01, h)) + q * .45, -q)))(Vector((math.cos(g), math.sin(g), 0)))
+    bv = BVHTree.FromPolygons(V0, F0); z = z or s.rig.data.bones['upperleg01.L'].head_local.z + .075; L = Luoi(); m = 60; pt = lambda g, h, x=.006: (lambda q: (lambda r: (r[0] if r[0] else q * .16 + Vector((0, 0, h))) + q * (x + gl))(bv.ray_cast(Vector((0, -.01, h)) + q * .45, -q)))(Vector((math.cos(g), math.sin(g), 0)))
     C = [pt(i / m * math.tau, z - .012 * math.cos(i / m * math.tau * 2)) for i in range(m)]; C = [(C[i - 1] + C[i] * 2 + C[(i + 1) % m]) / 4 for i in range(m)]; c0 = Vector((0, -.01, 0)); V = []
+    for _ in range(14 if gl else 0):   # đai căng qua khe hở trước ngực áo ghi lê, không lõm vào
+        r_ = [Vector((p.x, p.y + .01, 0)).length for p in C]; C = [(lambda k, p: Vector((p.x * k, (p.y + .01) * k - .01, p.z)))(max(1., (r_[i - 1] + r_[(i + 1) % m]) / 2 / r_[i]), p) for i, p in enumerate(C)]
     for i, p in enumerate(C): q = (p - c0); q.z = 0; q.normalize(); V += [p + q * x + Vector((0, 0, w)) for x, w in ((0, -.021), (.0035, -.021), (.0035, .021), (0, .021))]
     L.raw(V, [(4 * i + j, 4 * ((i + 1) % m) + j, 4 * ((i + 1) % m) + (j + 1) % 4, 4 * i + (j + 1) % 4) for i in range(m) for j in range(4)], 0)
     def goc_(g): p = pt(g, z, .010); q = Vector((math.cos(g), math.sin(g), 0)); return p, Matrix((Vector((-q.y, q.x, 0)), q, Vector((0, 0, 1)))).transposed()
-    p, M = goc_(-math.pi / 2); L.box(tuple(p), (.052, .006, .050), .003, 2, M, 1)
+    p, M = goc_(-math.pi / 2)
+    if gl: p = C[m * 3 // 4] + Vector((0, -.006, 0))   # khoá nằm trên mặt đai
+    L.box(tuple(p), (.052, .006, .050), .003, 2, M, 1)
     g1, g2, g3 = (-2.45, -.62, -.18) if s.ma == 'NGUOI-001' else (2.62, .52, .10)   # túi đeo lệch ra sau hông: ngồi không cắm vào đùi
     for g, w, h in ((g1, .085, .115), (g2, .070, .095), (g3, .060, .13)) if tui else (): p, M = goc_(g); L.box(tuple(p + M @ Vector((0, .016, -h * .42))), (w, .030, h), .008, 3, M, 0); L.box(tuple(p + M @ Vector((0, .020, -.004))), (w * 1.04, .036, .034), .007, 3, M, 2)
     if tui: p, M = goc_(g1); L.box(tuple(p + M @ Vector((.012, .016, .040))), (.016, .010, .085), .003, 2, M, 1); L.box(tuple(p + M @ Vector((-.018, .016, .028))), (.012, .012, .075), .004, 2, M, 2); p, M = goc_(g3); L.box(tuple(p + M @ Vector((0, .018, -.012))), (.022, .018, .10), .006, 3, M, 2); L.box(tuple(p + M @ Vector((0, .018, .043))), (.075, .022, .024), .004, 2, M, 1)

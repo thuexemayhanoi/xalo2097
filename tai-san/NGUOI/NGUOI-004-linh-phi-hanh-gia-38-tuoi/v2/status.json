@@ -72,5 +72,7 @@
   "ngay_kiem": "2026-12-25",
   "lan_kiem": 1,
   "lo_v2": "159",
-  "cap_nhat": "2026-12-25"
+  "cap_nhat": "2026-12-25",
+  "seed": 579,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script"
 }
