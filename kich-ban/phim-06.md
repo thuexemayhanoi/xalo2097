@@ -70,7 +70,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Máy quay:** từ nóc trạm nhìn thẳng xuống, đứng yên: vòng cam nhỏ, rồi vòng trắng lớn dần bao quanh nó.
 - **Thoại chính:**
   - Khải: "Từ từ thôi. Mày chạy trước làm gì, tao cầm vòi mà."
-  - Khải (kể): "Hai mươi năm sửa xe, lần đầu tôi đi đổ dầu mà phải mang giày chạy."
+  - Khải (kể): "Hai mươi năm sửa xe, lần đầu tôi đổ dầu mà phải chạy theo cái vòi."
 
 ### 7. Ai nằm lại thì bị bỏ · 120 giây
 
@@ -79,7 +79,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Chuyện:** Dầu đầy, Khải có thời gian nhìn gương. Đoàn xe trắng không bao giờ dừng, vì chúng cũng sợ cái tia ấy. Một chiếc nổ lốp, chậm lại, đứng. Hai chiếc tuần tra tới sát, móc càng vào nó, kéo đi cho qua phút đó, rồi thả ra khi thấy không cứu được. Tia nhấc nó lên. Những chiếc còn lại không hề chậm. Khải để ý cái móc: tuần tra móc vào chiếc hỏng, chiếc sau móc vào chiếc trước, cho đủ sức kéo. Ba chiếc thành một dây. Anh nhìn lâu hơn.
 - **Máy quay:** nhìn qua gương hậu, giữ khung gương làm khung hình; chiếc hỏng tụt dần tới khi rời khỏi mép gương.
 - **Thoại chính:**
-  - Khải: "Nặng thì tụi nó móc nối vào nhau. Mày nhớ giùm tao cái đó."
+  - Khải: "Nặng thì chúng nó móc vào nhau. Mày nhớ hộ tao cái đó."
 
 ### 8. Thay lốp trong ba phút, chia ba lần [HOÀNH TRÁNG 2] · 240 giây
 
@@ -118,7 +118,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Máy quay:** bay dọc sợi dây ba mươi mốt chiếc từ đuôi lên đầu, vào qua cửa sổ cabin, dừng ở đôi giày gác trên táp lô.
 - **Thoại chính:**
   - Điều Phối: "Cảm ơn anh Khải đã dừng xe. Xin giữ nguyên vị trí."
-  - Khải: "Tụi bay móc chắc chưa? Coi kỹ lại đi."
+  - Khải: "Chúng mày móc chắc chưa? Xem kỹ lại đi."
   - Điều Phối: "Rất chắc chắn. Vì sao anh hỏi ạ?"
 
 ### 12. Xâu chuỗi [HOÀNH TRÁNG 3] [ẢNH BÌA] · 270 giây
@@ -138,7 +138,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Chuyện:** Không còn tuần tra dẫn đầu, đám xe trắng mồ côi phía sau lạc hàng, chạy tản ra các lối rẽ, mỗi chiếc một hướng. Hai mươi làn đường trống trơn. Khải lạng từ làn một sang làn hai mươi rồi lạng về, chỉ vì làm được. Anh kéo còi hơi, một hồi rất dài, không để báo ai cái gì. Anh móc mười một con bu lông trong túi ra, xếp hàng trên táp lô.
 - **Máy quay:** từ trên cao, chiếc xe vẽ một đường ngoằn ngoèo cam giữa hai mươi làn trống, máy lơ lửng theo rồi để nó chạy khỏi khung.
 - **Thoại chính:**
-  - Khải: "Sao? Mày thấy sao? Nói một câu coi."
+  - Khải: "Sao? Mày thấy sao? Nói một câu xem nào."
   - Khải (kể): "Nó vẫn không nói. Nhưng máy nó chạy êm hẳn."
 
 ### 14. Kim nước · 90 giây

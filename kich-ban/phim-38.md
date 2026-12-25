@@ -146,7 +146,7 @@ Người kể: Ông Bảy · Dài dự kiến: 35 phút
 - **Máy quay:** lùi trước mặt robot, sương vàng dâng kín nền sau; tới bìa rừng thì máy ở lại ngoài, nhìn khe rễ khép và đốm xanh lá cuối cùng.
 - **Thoại chính:**
   - Ông Bảy: "Lại đây! Lối này! Bước nữa, cái chân kia, bước nữa!"
-  - Ông Bảy (kể): "Bốn mươi năm tôi đón khách. Chưa bao giờ tôi mong một ông khách tới bến như thế."
+  - Ông Bảy (kể): "Khách tới trễ, tôi quen rồi. Hôm đó tôi đứng đếm từng bước chân của nó."
 
 ### 14. Hộp bốn trăm lẻ một ngăn · 140 giây
 

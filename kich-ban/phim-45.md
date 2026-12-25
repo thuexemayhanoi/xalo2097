@@ -1,6 +1,6 @@
 # Phim 45: Trạm Vũ Trụ Rơi: 45 Phút Để Sơ Tán Cả Thành Phố
 
-Người kể: An · Dài dự kiến: 37 phút
+Người kể: An · Dài dự kiến: 36 phút
 
 ## Bốn dòng
 
@@ -9,7 +9,7 @@ Người kể: An · Dài dự kiến: 37 phút
 - **Cách giải quyết:** Đội Đất không lấp được chỗ đứt nên tự lái máy xuống đứng lấp vào đó, cho người đi qua trên lưng máy. An giữ nhịp chân của cả thành phố bằng một ngọn đèn xoay.
 - **Kết:** Không thiếu một ai. Trên mảnh vỡ còn nóng có đường hàn tay và một dấu tay người.
 - **Cái mới của phim:** MAY-075 trạm vũ trụ, CANH-039 quỹ đạo thấp. CANH-033 quay lại nhưng là buổi trưa, nước đã rút nửa mét, nhìn từ mặt đê chứ không nhìn từ chân đê như phim 42.
-- **So với hai phim trước:** phim 43 kẹt trên một hòn đảo trong đêm, phim 44 là bến cảng rạng sáng và kết bằng im lặng. Phim này giữa trưa, trắng cháy, đông người, và kết bằng một câu hỏi. Cả phim chạy gần đúng thời gian thật: 45 phút trong truyện, 37 phút trên màn hình.
+- **So với hai phim trước:** phim 43 kẹt trên một hòn đảo trong đêm, phim 44 là bến cảng rạng sáng và kết bằng im lặng. Phim này giữa trưa, trắng cháy, đông người, và kết bằng một câu hỏi. Cả phim chạy gần đúng thời gian thật: 45 phút trong truyện, 36 phút trên màn hình.
 
 ## Cảnh
 

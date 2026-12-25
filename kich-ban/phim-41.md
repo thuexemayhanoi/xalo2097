@@ -1,6 +1,6 @@
 # Phim 41: Tín Hiệu Radio Từ 30 Năm Trước
 
-Người kể: Khải · Dài dự kiến: 34 phút
+Người kể: Khải · Dài dự kiến: 37 phút
 
 ## Bốn dòng
 
@@ -27,7 +27,7 @@ Người kể: Khải · Dài dự kiến: 34 phút
 
 - **Nơi, giờ, thời tiết:** đường đèo, chiều hôm trước, nắng xiên.
 - **Món dùng:** MAY-001, MAY-015, CANH-032, NGUOI-001, NGUOI-015, DAOCU-122, SFX-156, NHAC-002
-- **Chuyện:** Trâu Sắt chạy sau xe 07. Sau mấy tuần ngâm nước ngọt cạo muối, Khải đã tháo hết giáp, tháp, thùng. Nó lại là cái xe tải cũ của ngày đầu tiên, nhẹ, vênh, đầy sẹo, chân cửa vá miếng thép mới. Nữ tài xế gọi qua bộ đàm chê nó như người vừa ốm dậy. Trên táp lô, khung ảnh cha vẫn ở đó. Từ sau mùa băng, mỗi lần nhìn vào Khải chỉ thấy một người đàn ông lạ đứng cạnh xe mình. Anh lật khung ảnh úp xuống, để đỡ phải lịch sự với người lạ.
+- **Chuyện:** Trâu Sắt chạy sau xe 07. Sau mấy tuần ngâm nước ngọt cạo muối, Khải đã tháo hết giáp, tháp, thùng. Nó lại là cái xe tải cũ của ngày đầu tiên, nhẹ, vênh, đầy sẹo, chân cửa vá miếng thép mới. Nữ tài xế gọi qua bộ đàm chê nó như người vừa ốm dậy. Trên táp lô, khung ảnh cha vẫn ở đó. Từ mùa trước, mỗi lần nhìn vào Khải chỉ thấy một người đàn ông lạ đứng cạnh xe mình. Anh lật khung ảnh úp xuống, để đỡ phải lịch sự với người lạ.
 - **Máy quay:** đi ngang song song hai chiếc xe trên đèo, rồi vào cabin, dừng ở khung ảnh bị úp.
 - **Thoại chính:**
   - Nữ tài xế xe 7: "Xe anh trông như mới cởi áo giữa chợ."

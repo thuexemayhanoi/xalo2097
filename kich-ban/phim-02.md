@@ -132,7 +132,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - **Chuyện:** Bốn mươi thùng phuy, tất cả dầu, tất cả pallet, mười một năm đồ nhặt. Khải châm cái đầu tiên, người ta chạy châm những cái còn lại. Cả bãi bừng vàng. Hai trăm khe sáng bật lên cùng lúc, quét loạn, không dừng được ở đâu: chỗ nào cũng ấm. Dầu chỉ đủ cháy bốn mươi phút, nên phải đi ngay. Cua Vàng kẹp container có sáu mươi người, nhấc cao hết cỡ, chạy giữa rừng lửa. Hàng lính đứng chắn lối ra bờ sông. Khải nhớ con chim bồ câu. Anh vẫy cho càng nâng lên nữa. Khối thép lướt qua ngay trên đầu chúng, tro rơi lả tả xuống những cái vai trắng. Không con nào ngẩng lên. Sáu mươi người chạm đất bên kia đường, chạy về phía ga tàu điện.
 - **Máy quay:** ngang tầm vai lính, đi dọc hàng cùng chiều xe nâng; container che dần hết trời phía trên, hàng lính cao hai mét hai làm thước đo.
 - **Thoại chính:**
-  - Khải: "Lên nữa. Tụi nó từ trên trời rơi xuống mà không biết nhìn trời."
+  - Khải: "Lên nữa. Chúng nó từ trên trời rơi xuống mà không biết nhìn trời."
   - Khải (kể): "Sáu mươi. Quay lại lấy sáu mươi nữa."
 
 ### 14. Tiếng cửa cuốn [CÚ LẬT] · 150 giây

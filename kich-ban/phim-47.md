@@ -1,6 +1,6 @@
 # Phim 47: Du Hành Vũ Trụ Bằng Xe Tải: Chở Bom Phản Vật Chất Lên Quỹ Đạo
 
-Người kể: Khải · Dài dự kiến: 38 phút
+Người kể: Khải · Dài dự kiến: 35 phút
 
 ## Bốn dòng
 

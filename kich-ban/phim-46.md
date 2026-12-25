@@ -1,6 +1,6 @@
 # Phim 46: Phi Hành Gia Trở Về Trái Đất Không Còn Ai Trả Lời
 
-Người kể: Linh · Dài dự kiến: 37 phút
+Người kể: Linh · Dài dự kiến: 35 phút
 
 ## Bốn dòng
 
@@ -71,10 +71,10 @@ Người kể: Linh · Dài dự kiến: 37 phút
 
 - **Nơi, giờ, thời tiết:** trong và ngoài khoang, đêm ngày một, lạnh, trăng khuyết.
 - **Món dùng:** CANH-036, MAY-072, SV-002, NGUOI-004, DAOCU-147, SFX-186, NHAC-029
-- **Chuyện:** Linh quấn mình trong dù, nằm trong khoang. Vỏ khoang vẫn còn ấm từ lúc rơi. Có tiếng thở không phải của cô. Bóng một cái đầu dài chắn ô cửa tròn. Cô nín thở, tay nắm cái cốc nhựa, thứ vũ khí duy nhất. Cái đầu biến mất. Vỏ khoang rung nhẹ, rồi yên. Cô chờ rất lâu mới dám nhìn ra. Một con khủng long non, cao tới hông người, nằm cuộn sát mạn khoang, má tì vào chỗ thép ấm nhất, ngủ ngon lành như thể nó làm việc này cả đời.
+- **Chuyện:** Linh quấn mình trong dù, nằm trong khoang. Vỏ khoang vẫn còn ấm từ lúc rơi. Có tiếng thở không phải của cô. Bóng một cái đầu dài chắn ô cửa tròn. Cô nín thở, tay nắm cái cốc nhựa, thứ vũ khí duy nhất. Cái đầu biến mất. Vỏ khoang rung nhẹ, rồi yên. Cô chờ rất lâu mới dám nhìn ra. Một con khủng long non, cao ngang ngực người, nằm cuộn sát mạn khoang, má tì vào chỗ thép ấm nhất, ngủ ngon lành như thể nó làm việc này cả đời. Trên trán nó có một vệt sơn cam đã phai. Cổ nó đeo một sợi dây, xỏ một cái vòng sắt nhỏ, loại lót dưới con ốc.
 - **Máy quay:** từ trong nhìn ra ô cửa, rồi trượt qua vách khoang ra ngoài, hai kẻ nằm cách nhau đúng một lớp thép.
 - **Thoại chính:**
-  - Linh (kể): "Nó chọn đúng chỗ máy còn nóng. Hình như có ai từng cho nó nằm cạnh máy."
+  - Linh (kể): "Nó chọn đúng chỗ máy còn nóng. Khủng long mà đeo vòng cổ. Vậy là vẫn còn ai đó."
 
 ### 8. Dãy đồi biết đi [HOÀNH TRÁNG 2] [ẢNH BÌA] · 160 giây
 
@@ -152,7 +152,7 @@ Người kể: Linh · Dài dự kiến: 37 phút
 
 - "Mười chín giờ, nhiễu định kỳ. Đã lọc." (cảnh 2, nhắc lại bằng cử chỉ ở cảnh 14): trả ở phim 48, đó là tiếng gọi của người Mặt Trăng. Không được giải thích trong phim này.
 - Đốm sáng tắt trên Mặt Trăng (cảnh 1), mép thép gập vào (cảnh 10): trả ở phim 47 và 48.
-- Con non thích nằm cạnh máy ấm: trả cho phim 14, nơi nó nằm cạnh ống xả của Trâu Sắt. Nó nhận ra tiếng máy trước Linh ở cảnh 15. Phim 55 nó đã lớn.
+- Con non là Long Đền của phim 14: vệt sơn cam trên trán, vòng long đền trên cổ, quen nằm cạnh ống xả. Linh không biết tên nó. Nó nhận ra tiếng máy trước cô ở cảnh 15. Phim 55 nó đã lớn.
 - Khoang rơi chậm: nối với cảnh 16 phim 45. Khói cam ở cảnh 13 là thứ đoàn Khải nhìn thấy.
 - Câu "nghe rõ" cuối phim: Linh lặp lại ở cuối phim 48, lần đó là trả lời thật.
 
@@ -162,4 +162,4 @@ Người kể: Linh · Dài dự kiến: 37 phút
 - Khói và lửa đốt dù ở cảnh 13 mượn KX-008, chưa xếp cho phim 46; cần bản nhỏ, khói màu cam.
 - Xác tàu gỉ ngoài mép nước: CANH-036 chưa ghi là có, mượn phần xác tàu của CANH-019.
 - Bên trong trạm vũ trụ (cảnh 2) chưa có bối cảnh riêng: quay sát trong lòng một khoang của MAY-075.
-- Con non ở phim này lớn hơn mẫu 1 mét một chút: phóng SV-002 lên khoảng 1,3 lần.
+- Con non ở phim này lớn hơn mẫu 1 mét: phóng SV-002 lên khoảng 1,4 lần, thêm vệt sơn cam và vòng đeo cổ như phim 14.

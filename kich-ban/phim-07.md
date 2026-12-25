@@ -1,6 +1,6 @@
 # Phim 7: Bãi Phế Liệu Thức Giấc: Quái Vật Sắt Vụn
 
-Người kể: Khải · Dài dự kiến: 37 phút
+Người kể: Khải · Dài dự kiến: 40 phút
 
 ## Bốn dòng
 
@@ -16,11 +16,11 @@ Người kể: Khải · Dài dự kiến: 37 phút
 ### 1. Con ốc đi lên dốc [MỞ MÀN] · 60 giây
 
 - **Nơi, giờ, thời tiết:** cổng bãi phế liệu ven đô, chập tối, trời còn một vệt đỏ.
-- **Món dùng:** CANH-007, MAY-002, NGUOI-001, KX-008, DAOCU-092, SFX-136, SFX-073, NHAC-020, NHAC-034
+- **Món dùng:** CANH-007, MAY-002, NGUOI-001, KX-008, DAOCU-092, SFX-073, NHAC-020, NHAC-034
 - **Chuyện:** Trâu Sắt thả dốc, tắt máy, lăn không tiếng động vào giữa những núi xe ép. Trên trời, một mảnh trắng to bằng căn nhà rụng khỏi bụng tàu mẹ, vạch một đường sáng rồi lặn sau núi sắt. Đất nảy một cái. Khải đợi tiếng nổ. Không nổ. Một con ốc nhỏ lăn ngang mũi giày anh, lăn lên dốc. Rồi tới một cái nắp hộp số. Rồi một chiếc xe đạp không người, dựng dậy, đi theo. Trong ánh đỏ cuối ngày, hàng trăm món đồ lặt vặt lặng lẽ đi ngược dốc, về phía mảnh trắng vừa rơi.
 - **Máy quay:** sát mặt đất, đi theo con ốc từ mũi giày Khải lên dốc, nâng dần tới khi thấy cả dòng đồ vật và núi xe phía trên.
 - **Thoại chính:**
-  - Khải (kể): "Chắc nó nuốt cái xâu chuỗi hồi chiều hơi vội, mẻ mất một miếng. Tôi chỉ định vô đây kiếm cái két nước."
+  - Khải (kể): "Chắc nó nuốt cái xâu chuỗi hồi chiều hơi vội, mẻ mất một miếng. Tôi chỉ định vào đây kiếm cái két nước."
 
 ### 2. Ai xếp bãi này · 150 giây
 
@@ -29,7 +29,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Khải cầm đèn đi giữa các dãy sắt. Bãi hoang mà gọn lạ thường: ốc theo cỡ, trục theo chiều dài, lốp chồng theo độ mòn. Anh tìm được đúng cái két nước vừa cỡ, còn nguyên, nhưng nó nằm trong một chiếc xe cứu hỏa cũ sơn đỏ bạc màu. Xe này chỉ hư có cái bơm. Anh đặt cờ lê vào con ốc két nước, vặn được nửa vòng rồi dừng. Tháo thì chiếc này hết đường chạy. Anh ngồi nghĩ, để cờ lê xuống bên cạnh. Lúc quay lại thì cờ lê không còn ở đó.
 - **Máy quay:** đi ngang theo ánh đèn dọc những dãy sắt xếp hàng, dừng ở chỗ trống nơi cái cờ lê vừa nằm.
 - **Thoại chính:**
-  - Khải (kể): "Tôi giữ gara hai chục năm chưa bao giờ gọn được như vậy. Tôi thấy hơi quê."
+  - Khải (kể): "Tôi giữ gara hai chục năm chưa bao giờ gọn được như vậy. Tôi thấy hơi ngượng."
 
 ### 3. Người dọn bãi · 180 giây
 
@@ -53,8 +53,8 @@ Người kể: Khải · Dài dự kiến: 37 phút
 ### 5. Cái gì đang ăn bãi · 150 giây
 
 - **Nơi, giờ, thời tiết:** phía sau núi xe, hai giờ sáng, sương.
-- **Món dùng:** CANH-007, MAY-081, MAY-051, NGUOI-001, DAOCU-092, DAOCU-016, KX-022, SFX-073, SFX-163, NHAC-020
-- **Chuyện:** Khải đang tháo két thì nghe tiếng sột soạt. Sáng nay có bốn đống ốc. Giờ còn hai. Anh tắt đèn, bò lên nóc xe ép nhìn xuống. Giữa hố đất, mảnh trắng nằm sáng nhịp nhịp. Quanh nó là một con vật cỡ con bò, bốn chân bằng khung xe đạp, lưng bằng nắp capô, đang đi loanh quanh nhặt từng món đắp lên mình, đắp lộn, gỡ ra, đắp lại. Nó thử một cái vành xe lên đầu, thấy không vừa, quăng đi. Khải xém bật cười. Rồi nó hút cả một chiếc xe tải vào sườn. Cỡ con bò thành cỡ căn nhà trong ba nhịp thở.
+- **Món dùng:** CANH-007, MAY-081, MAY-051, NGUOI-001, DAOCU-092, KX-022, SFX-073, SFX-163, NHAC-020
+- **Chuyện:** Khải đang tháo két thì nghe tiếng sột soạt. Sáng nay có bốn đống ốc. Giờ còn hai. Anh tắt đèn, bò lên nóc xe ép nhìn xuống. Giữa hố đất, mảnh trắng nằm sáng nhịp nhịp. Quanh nó là một con vật cỡ con bò, bốn chân bằng khung xe đạp, lưng bằng nắp capô, đang đi loanh quanh nhặt từng món đắp lên mình, đắp lộn, gỡ ra, đắp lại. Nó thử một cái vành xe lên đầu, thấy không vừa, quăng đi. Khải suýt bật cười. Rồi nó hút cả một chiếc xe tải vào sườn. Cỡ con bò thành cỡ căn nhà trong ba nhịp thở.
 - **Máy quay:** nhìn qua vai Khải từ trên cao xuống hố, đứng yên; chiếc xe tải bị hút ngang khung làm thước đo.
 - **Thoại chính:**
   - Khải: "Sắt của người ta xếp cả đời. Mày ăn kiểu gì vậy."
@@ -66,7 +66,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Nó thấy Trâu Sắt, khối thép to nhất còn chưa đắp. Khải chạy tới máy ép xe, dùng đúng cái nó có: tay đẩy thủy lực phóng những khối xe ép nặng hai tấn đi như phóng gạch. Khối thứ nhất trúng ngay ngực. Con quái lùi hai bước. Khải reo. Khối sắt không rơi ra. Nó lún vào, thành cái vai. Khối thứ hai thành đùi. Khối thứ ba, anh đã nhấn nút rồi mới hiểu. Con quái giờ cao mười hai mét, và nó quay ngực về phía anh, đứng đợi, như người ta há miệng chờ muỗng tiếp theo.
 - **Máy quay:** theo khối sắt bay từ máy ép tới ngực con quái, đứng lại ở đó khi nó lún vào; lùi ra cho thấy bóng Khải bên cần điều khiển.
 - **Thoại chính:**
-  - Khải: "Trúng rồi! Trúng rồi... Thôi chết. Mình đang đút cho nó."
+  - Khải: "Trúng rồi! Trúng rồi... Thôi chết. Mình đang đút cho nó ăn."
 
 ### 7. Trốn trong bụng xe ép · 120 giây
 
@@ -93,7 +93,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Từ trên cao, Khải thấy hình của nó. Cánh tay kia không phải cánh tay, hai bên lưng kia không phải vai. Nó đang cố đắp thành một đường cong dài, nhẵn, giống cái bụng tàu trên trời, bằng xe đạp và nắp capô. Mỗi lần gần xong lại sụp, nó lại đắp. Khải lấy than vẽ hình đó lên nắp xe. Anh nhìn bản vẽ, rồi nhìn cánh cửa trái của Trâu Sắt, chỗ vá cũ. Anh lau tay, không vẽ nữa.
 - **Máy quay:** từ nét than trên nắp xe nâng lên con quái ở xa, đường cong trùng khít trong một nhịp rồi sụp.
 - **Thoại chính:**
-  - Khải (kể): "Nó rớt khỏi nhà. Nó đang ráp lại cái nhà. Ráp trật hết trơn, mà ráp hoài."
+  - Khải (kể): "Nó rớt khỏi nhà. Nó đang ráp lại cái nhà. Ráp sai hết, mà cứ ráp."
 
 ### 10. Nó lấy mất xe tôi [HOÀNH TRÁNG 2] · 210 giây
 
@@ -143,11 +143,11 @@ Người kể: Khải · Dài dự kiến: 37 phút
 ### 15. Tám cây số một giờ · 150 giây
 
 - **Nơi, giờ, thời tiết:** cổng bãi, đêm rồi sáng hôm sau.
-- **Món dùng:** CANH-007, MAY-002, MAY-051, MAY-011, NGUOI-001, DAOCU-032, DAOCU-043, SFX-003, SFX-045, NHAC-035
+- **Món dùng:** CANH-007, MAY-002, MAY-051, MAY-011, NGUOI-001, DAOCU-032, DAOCU-043, SFX-045, NHAC-035
 - **Chuyện:** Khải hàn két nước cũ của Trâu Sắt bằng thiếc nóng từ lò, vậy là đủ kín. Lõi trắng nằm trong một cái hộp sắt lót da, ấm ấm, anh nhét dưới ghế lái, không biết để làm gì, chỉ biết không nên để nó lại. Trâu Sắt kéo theo xe cứu hỏa ra cổng. Trong gương có một đốm hồng. Gom Sắt đang đi bộ theo, cánh tay nam châm quàng ngang vai như người mang khăn, bước đều, tám cây số một giờ. Khải dừng đợi hai lần. Lần thứ ba anh xuống xe, lấy sơn cam vẽ một mũi tên lên mặt đường.
 - **Máy quay:** nhìn trong gương hậu, đốm hồng nhỏ dần mà không mất hẳn; kết ở mũi tên cam còn ướt, bước chân robot đi tới bên cạnh.
 - **Thoại chính:**
-  - Khải: "Mày cứ theo dấu sơn. Đi lạc thì ráng chịu."
+  - Khải: "Mày cứ theo dấu sơn. Đi lạc thì tự chịu."
   - Khải (kể): "Từ đó tôi đi đâu cũng vẽ mũi tên. Nó chậm. Nhưng nó chưa bao giờ xếp sai chỗ."
 
 ## Cài và trả
@@ -163,6 +163,6 @@ Người kể: Khải · Dài dự kiến: 37 phút
 ## Món còn thiếu
 
 - Cái cân bàn, cái biển trống: đạo cụ nhỏ chưa có mã, là hình ảnh chính của phim, nên dựng riêng.
-- Đống mảnh trắng: dựng từ mảnh vỡ của MAY-076.
+- Mảnh tàu rơi và đống mảnh trắng: dựng từ mảnh vỡ của tàu mẹ, chưa có mã riêng.
 - Nước phun từ xe cứu hỏa: Excel chưa xếp kỹ xảo nước cho phim 7.
 - Máy ép xe phóng khối sắt: CANH-007 có đường ray và lò, cần kiểm có máy ép hay không.

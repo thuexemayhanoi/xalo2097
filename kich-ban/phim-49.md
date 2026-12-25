@@ -1,6 +1,6 @@
 # Phim 49: Cỗ Máy 4 Tỷ Năm Tuổi: Quái Vật Ngoài Vũ Trụ
 
-Người kể: An · Dài dự kiến: 37 phút
+Người kể: An · Dài dự kiến: 34 phút
 
 ## Bốn dòng
 
@@ -67,9 +67,10 @@ Người kể: An · Dài dự kiến: 37 phút
 
 - **Nơi, giờ, thời tiết:** giữa hang, bụi che kín vòm.
 - **Món dùng:** CANH-038, MAY-074, SV-011, NGUOI-001, NGUOI-002, NGUOI-004, DAOCU-145, SFX-051, NHAC-043
-- **Chuyện:** An hỏi: chủ của chúng đâu. Bụi dựng lại quả cầu, to bằng căn nhà. Phía sau nó, một phần của vòm hang không có bụi. Khoảng trống ấy có mép, và mép ấy đang di chuyển. Nó tới gần quả cầu, chậm, chậm nữa. Một vành sáng mở ra. Quả cầu không vỡ. Nó dài ra như giọt nước sắp rơi, những thành phố bụi kéo thành sợi, trượt vào trong, và hết. Khoảng trống khép lại, đi tiếp. Quả cầu khác. Rồi quả khác. Có quả có vành đai, có quả có hai mặt trời. Những hạt trắng li ti chạy trốn từ quả này sang quả kia, mỗi lần ít đi. Khi hình tan, bụi rơi xuống mũ họ lộp độp không thành tiếng.
+- **Chuyện:** An hỏi: chủ của chúng đâu. Bụi dựng lại quả cầu, to bằng căn nhà. Phía sau nó, một phần của vòm hang không có bụi. Khoảng trống ấy có mép, và mép ấy đang di chuyển. Nó tới gần quả cầu, chậm, chậm nữa. Một vành sáng mở ra. Quả cầu không vỡ. Nó dài ra như giọt nước sắp rơi, những thành phố bụi kéo thành sợi, trượt vào trong, và hết. Khoảng trống khép lại, đi tiếp. Quả cầu khác. Rồi quả khác. Có quả có vành đai, có quả có hai mặt trời. Trước khi một quả biến mất, mặt trời của nó bao giờ cũng bị che gần hết, chỉ còn một viền bạc mỏng. Khải thôi thở mất một nhịp: anh đã thấy cái viền ấy rồi, qua cửa sổ một chuyến tàu. Những hạt trắng li ti chạy trốn từ quả này sang quả kia, mỗi lần ít đi. Khi hình tan, bụi rơi xuống mũ họ lộp độp không thành tiếng.
 - **Máy quay:** đứng dưới đáy ngửa lên, khoảng trống trượt qua trên đầu che dần hết các đốm đèn; ba người ở mép dưới làm thước đo.
 - **Thoại chính:**
+  - Khải: "Cái viền đó tôi thấy rồi. Trên tàu. Ga thứ năm."
   - An (kể): "Tôi đếm được mười bốn hành tinh. Tôi thôi đếm vì thấy mình đang đếm."
 
 ### 7. Dọn nhà · 120 giây
@@ -172,6 +173,7 @@ Người kể: An · Dài dự kiến: 37 phút
 - Nhịp đề máy "hụt, hụt, nổ": cài từ phim 1 (tiếng máy), dùng ở cảnh 4 và 13; trả ở phim 54, hạt bụi Trâu Sắt nháy đúng nhịp này.
 - Cỗ máy giữ 2% đèn vì trốn: trả ở phim 54 khi nó bật hết.
 - Miệng chỉ mở khi sắp ăn, và phải có một hạt bay vào giữa: trả ở phim 54. Câu "ai lái cái hạt đó" chưa có lời đáp cho tới lúc ấy.
+- Mặt trời còn một viền bạc: cài ở phim 39 (ga năm 2147), hiểu ra ở cảnh 6, tới thật ở phim 54.
 - Bạch Giáp từng là người giúp việc, dắt trẻ con: trả ở phim 53 khi chúng đầu hàng. Nối với phim 4.
 - Thành phố tắt đèn để trốn: trả cho phim 11.
 - Đường đèn Mặt Trăng tắt: phim 51 bật lại vì Trâu Sắt.

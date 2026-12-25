@@ -8,7 +8,7 @@ Người kể: Khải · Dài dự kiến: 44 phút
 - **Trở ngại:** Thống chế Drovik vây kín bằng mấy trăm robot Hắc Thiết, chỉ xin một mình An, đổi lại là cơm cho tất cả.
 - **Cách giải quyết:** Chia bữa cơm cuối cho một người lính đi lạc, rồi An hỏi thẳng Điều Phối một câu về khẩu phần.
 - **Kết:** Lính người của Drovik nhấc những ngọn pháo sáng đi chỗ khác, vòng vây tự mở.
-- **Cái mới của phim:** MAY-082, CANH-024. Drovik lần đầu ra mặt với đoàn.
+- **Cái mới của phim:** MAY-082, CANH-024. Drovik lần đầu nói chuyện thẳng với đoàn.
 - **So với hai phim trước:** phim 26 chợ chiều, phim 27 vàng cháy và hội làng; phim này tối, chật, cam sẫm, ba ngày không thấy mặt trời. Phim 27 kết bằng tiệc của cả làng, phim này kết bằng hai trăm người ở lại phía sau và một muỗng cơm chừa cho kẻ địch.
 
 ## Cảnh

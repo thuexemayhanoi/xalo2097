@@ -1,6 +1,6 @@
 # Phim 50: Trọng Sinh Tận Thế: Chiếc Hộp Đen Nhớ 99 Lần Thất Bại
 
-Người kể: Khải · Dài dự kiến: 38 phút
+Người kể: Khải · Dài dự kiến: 35 phút
 
 ## Bốn dòng
 
@@ -166,6 +166,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 
 ## Món còn thiếu
 
+- Đêm thứ bảy ở phim 1 Trâu Sắt đã mặc giáp (MAY-002), chưa xếp cho phim 50: cảnh 12 và 13 chỉ quay hai đèn đuôi và sàn cabin nên dùng MAY-001 được, nếu quay rộng thì mượn MAY-002.
 - DAOCU-048 cần thêm trạng thái: 12, 38, 71, 99, 100 với ô số thứ ba, và tắt hẳn.
 - Bức tường in bóng cờ lê (cảnh 10): một lớp vẽ thêm cho CANH-001. Chỉ có bóng đồ vật và một bàn tay, không có gì khác.
 - Tuyết rơi KX-014, bụi lơ lửng KX-005, ảnh cha DAOCU-122, tấm thép DAOCU-026, CANH-039, SFX-200, NHAC-009, NHAC-021 chưa xếp cho phim 50.

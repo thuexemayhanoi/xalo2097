@@ -1,0 +1,47 @@
+"""Lớp vật động: người, xe chạy, có bóng đổ xuống nền. blender -b canh.blend -P lop.py -- thu_muc W H spp a b buoc"""
+import bpy, sys, os, time, json
+from bpy_extras.object_utils import world_to_camera_view as wc
+from mathutils import Vector
+D, W, H, spp, a, b, st = sys.argv[sys.argv.index('--') + 1:][:7]; W, H, spp, a, b, st = map(int, (W, H, spp, a, b, st)); os.makedirs(D, exist_ok=True)
+sc = bpy.context.scene; r = sc.render; c = sc.cycles; dg0 = bpy.context.evaluated_depsgraph_get()
+r.engine = 'CYCLES'; c.device = 'CPU'; c.samples = spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .05; c.use_denoising = True
+c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 2; r.use_persistent_data = True; r.film_transparent = True; r.use_compositing = False
+r.resolution_x, r.resolution_y, r.resolution_percentage = W, H, 100; r.image_settings.file_format = 'PNG'; r.image_settings.color_mode = 'RGBA'; r.image_settings.color_depth = '8'
+dong = [o for o in sc.objects if o.get('dong') and o.type in ('MESH', 'CURVES', 'CURVE')]
+giu = {o.name for o in dong}; che = []
+for o in bpy.data.objects:  # gồm cả vật trong bộ sưu tập nhân bản
+    if o.name in giu or o.get('dong') or o.type in ('LIGHT', 'CAMERA', 'ARMATURE'): continue
+    M = [x.material for x in o.material_slots if x.material and x.material.node_tree]
+    if M and all(any(k.type == 'BSDF_TRANSPARENT' for k in x.node_tree.nodes) for x in M): o.hide_render = True; continue
+    o.is_holdout = True; che.append(o)
+r.use_border = True; r.use_crop_to_border = False; T = []; V = {}
+for f in range(a, b + 1, st):
+    sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); X, Y = [], []
+    for o in dong:
+        e = o.evaluated_get(dg)
+        for k in e.bound_box:
+            p = e.matrix_world @ Vector(k)
+            for q in (p, Vector((p.x, p.y, max(p.z - .1, 0)))):
+                v = wc(sc, sc.camera, q)
+                if v.z > .05: X.append(v.x); Y.append(v.y)
+    if not X: continue
+    lx = (max(X) - min(X)) * .22; ly = (max(Y) - min(Y)) * .06
+    r.border_min_x = max(0, min(min(X) - lx, .99)); r.border_max_x = min(1, max(max(X) + lx, .01)); r.border_min_y = max(0, min(Y) - ly); r.border_max_y = min(1, max(Y) + ly)
+    if r.border_max_x <= r.border_min_x or r.border_max_y <= r.border_min_y: continue
+    V[f] = (r.border_min_x, r.border_max_x, r.border_min_y, r.border_max_y)
+    if os.path.exists(f'{D}/lop_{f:04d}.png'): continue
+    r.filepath = f'{D}/lop_{f:04d}.png'; t = time.time(); bpy.ops.render.render(write_still=True); T.append(round(time.time() - t, 1)); print('LOP', f, T[-1], round((r.border_max_x - r.border_min_x) * (r.border_max_y - r.border_min_y), 3), flush=True)
+# bóng: tỉ lệ giữa nền có vật động (máy quay không thấy vật) và nền không có, ảnh nhỏ cùng hạt ngẫu nhiên
+for o in che: o.is_holdout = False
+r.film_transparent = False; r.resolution_percentage = 25; c.samples = 12; c.use_adaptive_sampling = False; c.max_bounces = 2; c.sample_clamp_indirect = 1; r.image_settings.color_mode = 'RGB'; B = []
+for ten in 'ab':
+    for o in dong:
+        if ten == 'a': o.visible_camera = False
+        else: o.hide_render = True
+    for f, (x0, x1, y0, y1) in list(V.items())[::2]:
+        p = f'{D}/bong{ten}_{f:04d}.png'
+        if os.path.exists(p): continue
+        w = x1 - x0; r.border_min_x = max(0, x0 - w * .5); r.border_max_x = min(1, x1 + w * .5); r.border_min_y = max(0, y0 - .06); r.border_max_y = min(1, y1)
+        sc.frame_set(f); r.filepath = p; t = time.time(); bpy.ops.render.render(write_still=True); B.append(round(time.time() - t, 1))
+print('BONG', B[:12], flush=True)
+json.dump(T, open(f'{D}/lop.json', 'w'))

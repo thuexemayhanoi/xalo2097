@@ -115,7 +115,7 @@ Người kể: An · Dài dự kiến: 35 phút
 
 - **Nơi, giờ, thời tiết:** miệng hố lớn, mặt trời vừa lên.
 - **Món dùng:** CANH-024, MAY-062, NGUOI-001, NGUOI-002, KX-026, VL-041, VL-040, SFX-208, NHAC-029
-- **Chuyện:** Họ nghe thấy trước khi thấy. Một tiếng rì rào, có nhịp. An tưởng là máu trong tai mình. Nắng tràn qua mép hố, xuống vách, xuống nữa. Cái hố rộng tới mức bờ bên kia mờ trong hơi. Dưới đáy, giữa bốn bề sa mạc, có sóng. Sóng thật, bạc đầu, vỗ vào chân vách muối, kéo ra, vỗ vào. Một vùng nước xanh rêu chạy hút vào bóng tối dưới lòng đất. Hai người đứng cạnh nhau ở mép, môi nứt, chiếc xe cánh buồm treo bên cạnh như con thuyền tới bến. An buông tay Khải ra, lúc đó cô mới biết mình đang nắm.
+- **Chuyện:** Họ nghe thấy trước khi thấy. Một tiếng rì rào, có nhịp. An tưởng là tiếng tim mình. Nắng tràn qua mép hố, xuống vách, xuống nữa. Cái hố rộng tới mức bờ bên kia mờ trong hơi. Dưới đáy, giữa bốn bề sa mạc, có sóng. Sóng thật, bạc đầu, vỗ vào chân vách muối, kéo ra, vỗ vào. Một vùng nước xanh rêu chạy hút vào bóng tối dưới lòng đất. Hai người đứng cạnh nhau ở mép, môi nứt, chiếc xe cánh buồm treo bên cạnh như con thuyền tới bến. An buông tay Khải ra, lúc đó cô mới biết mình đang nắm.
 - **Máy quay:** từ gáy hai người dâng lên, ngả xuống, cả biển nằm trong lòng sa mạc; người và xe là ba chấm trên mép trắng.
 - **Thoại chính:**
   - Khải: "Bao nhiêu mi li lít đấy?"

@@ -66,7 +66,7 @@ Người kể: An · Dài dự kiến: 38 phút
 
 - **Nơi, giờ, thời tiết:** dưới mặt cát, khuya, chỉ có ánh mắt của Ốc.
 - **Món dùng:** CANH-021, MAY-025, MAY-059, NGUOI-002, VL-039, VL-016, SFX-166, SFX-170, SFX-169
-- **Chuyện:** An thả Ốc xuống bằng một sợi chỉ, để đo nhiệt mặt cát. Ốc chạm cát, không bị gì: nó có bước chân đâu. Nó nghiêng đầu nhìn một cái lỗ, rồi tự chui vào. Trên màn hình của An hiện ra một đường ống tròn, vách cát cứng như gốm, đủ cao cho cả một chiếc xe tải: đường con vật đã đi qua, không sập. Dưới đáy có một đống đồ: thìa, chén, nồi, và chiếc giày số ba mươi bảy, còn nguyên. Ốc nhặt cái thìa, gõ thử vào vách. Cộc. Từ sâu trong ống có thứ gì quay lại. Ốc rít lên, phóng ngược về, vẫn ôm cái thìa.
+- **Chuyện:** Ốc cụt ăng-ten từ hồi ở thành phố, không bắt sóng, nên An nối nó với màn hình bằng một cuộn dây mảnh rồi thả xuống đo nhiệt mặt cát. Ốc chạm cát, không bị gì: nó có bước chân đâu. Nó nghiêng đầu nhìn một cái lỗ, rồi tự chui vào. Trên màn hình của An hiện ra một đường ống tròn, vách cát cứng như gốm, đủ cao cho cả một chiếc xe tải: đường con vật đã đi qua, không sập. Dưới đáy có một đống đồ: thìa, chén, nồi, và chiếc giày số ba mươi bảy, còn nguyên. Ốc nhặt cái thìa, gõ thử vào vách. Cộc. Từ sâu trong ống có thứ gì quay lại. Ốc rít lên, phóng ngược về, vẫn ôm cái thìa.
 - **Máy quay:** đi theo mắt Ốc trong đường ống, vệt sáng tròn rọi vách, dừng ở chiếc giày; con người nhỏ hơn đường kính ống nhiều lần.
 - **Thoại chính:**
   - An: "Nó lấy giày, không ăn giày. Vậy nó giận cái gì? Ốc, bỏ cái thìa xuống. Bỏ xuống."
@@ -113,10 +113,10 @@ Người kể: An · Dài dự kiến: 38 phút
 
 - **Nơi, giờ, thời tiết:** chân cẩu, chạng vạng, cát bay.
 - **Món dùng:** CANH-021, MAY-059, MAY-006, MAY-025, NGUOI-001, NGUOI-002, SFX-166, SFX-169, SFX-170
-- **Chuyện:** Muốn cẩu hạ được thì ròng rọc phải quay, mà quay là kêu. Cần một tiếng bước chân khác, ở chỗ khác. Ốc bay tới trước mặt An, chìa cái thìa. Nó gõ vào mái Trâu Sắt: cộc, nghỉ, cộc, nghỉ, năm mươi hai nhịp. An lắc đầu. Bão thế này, quá hai cây số là mất sóng. Ốc gõ to hơn. Khải lau mắt kính cho nó bằng khăn cổ của anh, buộc cái thìa vào tay kẹp bằng dây kẽm, hai vòng. An cúi xuống đặt lại đồng hồ trong bụng nó về năm mươi hai.
+- **Chuyện:** Muốn cẩu hạ được thì ròng rọc phải quay, mà quay là kêu. Cần một tiếng bước chân khác, ở chỗ khác. Ốc bay tới trước mặt An, chìa cái thìa. Nó gõ vào mái Trâu Sắt: cộc, nghỉ, cộc, nghỉ, năm mươi hai nhịp. An lắc đầu. Nó không có ăng-ten, bay khỏi tầm mắt là không ai gọi về được. Ốc gõ to hơn. Khải lau mắt kính cho nó bằng khăn cổ của anh, buộc cái thìa vào tay kẹp bằng dây kẽm, hai vòng. An cúi xuống đặt lại đồng hồ trong bụng nó về năm mươi hai.
 - **Máy quay:** đứng yên ngang mui xe, Ốc nhỏ giữa hai khuôn mặt, tường cát lớn dần phía sau.
 - **Thoại chính:**
-  - An: "Hai cây số thôi. Mất tiếng tôi là quay về. Nghe chưa?"
+  - An: "Hai cây số thôi. Đếm đủ ba nghìn nhịp là quay về. Nghe chưa?"
   - Khải: "Nó nghe. Nó chỉ không hứa."
 
 ### 12. Hạ một thành phố [HOÀNH TRÁNG 3] [ẢNH BÌA] · 270 giây
@@ -142,20 +142,20 @@ Người kể: An · Dài dự kiến: 38 phút
 
 - **Nơi, giờ, thời tiết:** sáng, trời đỏ nhạt, lặng gió.
 - **Món dùng:** CANH-021, MAY-059, NGUOI-002, NGUOI-001, NGUOI-026, DAOCU-098, SFX-081
-- **Chuyện:** Cửa container mở. Một bà cụ bước xuống, đứng im, rồi chao người như đi thuyền: bảy tháng nay chân bà quen lắc, giờ đất đứng yên bà lại say. Bà cười không ra tiếng, níu tay người bên cạnh, người ấy cũng đang chao. Cả thành phố bám nhau tập đứng yên. Khải bôi mỡ bò vào từng khớp của Ông Tướng, vỗ chân nó, bảo nghỉ đi. An nhìn về phía cơn bão đã qua. Mười hai giờ rồi không có tín hiệu.
+- **Chuyện:** Cửa container mở. Một bà cụ bước xuống, đứng im, rồi chao người như đi thuyền: bảy tháng nay chân bà quen lắc, giờ đất đứng yên bà lại say. Bà cười không ra tiếng, níu tay người bên cạnh, người ấy cũng đang chao. Cả thành phố bám nhau tập đứng yên. Khải bôi mỡ bò vào từng khớp của Ông Tướng, vỗ chân nó, bảo nghỉ đi. An đứng nhìn về phía cơn bão đã qua, đếm lại lần thứ tư: ba nghìn nhịp thì phải về từ nửa đêm. Khải mở hộp cơm định ăn sáng. Ốc nằm ngủ trong đó, đầy cát, ôm cái thìa cong queo, không biết về từ lúc nào.
 - **Máy quay:** đi lùi trước mặt bà cụ, bà nghiêng còn đường chân trời thẳng.
 - **Thoại chính:**
-  - Khải: "Mười hai giờ. Pin nó được mười."
-  - An: "Mười một phẩy năm. Tôi sửa rồi."
+  - An: "Nó về mà không báo."
+  - Khải: "Có báo. Nó ăn hết cơm của tôi rồi."
 
-### 15. Một bên thìa cong · 90 giây
+### 15. Mũi tên · 90 giây
 
-- **Nơi, giờ, thời tiết:** mũi thành phố, trưa, nắng gắt.
-- **Món dùng:** CANH-021, MAY-025, MAY-006, NGUOI-002, NGUOI-001, SFX-166, SFX-167, VL-039
-- **Chuyện:** Từ trên trời nhìn xuống, sáu chục container đỏ, vàng, xanh nằm thành một mũi tên khổng lồ trên cát, chỉ ra phía biển cũ. Đó là thứ Ốc nhìn thấy. Nó bay xiên xẹo dọc theo mũi tên về tới mái Trâu Sắt, đáp hụt, lăn xuống tay Khải, đầy cát trong mắt. Cái thìa cong queo vẫn còn buộc hai vòng dây kẽm. An gỡ cái thìa, bẻ thẳng, trả lại cho nó. Ốc cất vào hộp cơm của Khải, bên cạnh một con bu lông bóng loáng nó giấu từ hồi nào.
-- **Máy quay:** nhìn qua mắt Ốc từ trên cao, mũi tên lớn dần cho tới khi thấy hai người đứng ở đầu mũi.
+- **Nơi, giờ, thời tiết:** đỉnh Ông Tướng, trưa, nắng gắt.
+- **Món dùng:** CANH-021, MAY-059, MAY-025, MAY-006, NGUOI-002, NGUOI-001, SFX-166, SFX-167, VL-039
+- **Chuyện:** An leo lên đỉnh cẩu lần nữa, lần này mở mắt. Từ trên nhìn xuống, sáu chục container đỏ, vàng, xanh nằm thành một mũi tên khổng lồ trên cát, chỉ ra phía biển cũ. Bão đã xẻ làm đôi ở đúng cái mũi ấy, cát dồn sang hai bên như nước rẽ. Ốc đậu trên vai cô, nhìn mũi tên rất lâu, nghiêng đầu, rồi bay một vòng đúng theo hình của nó. Khải ở dưới bẻ thẳng cái thìa, treo lên móc. Ốc sà xuống lấy lại, cất vào hộp cơm, bên cạnh một con bu lông bóng loáng nó giấu từ hồi nào.
+- **Máy quay:** nhìn qua mắt Ốc từ trên cao, mũi tên nằm trọn khung, rồi hạ dần tới hai người đứng ở đầu mũi.
 - **Thoại chính:**
-  - An: "Trễ nửa tiếng. Lần sau trừ lương."
+  - An: "Nhớ đường này. Lỡ lạc thì cứ mũi tên mà bay."
 
 ### 16. Nhường đường · 120 giây
 
@@ -170,7 +170,7 @@ Người kể: An · Dài dự kiến: 38 phút
 
 - Ly nước nghiêng: cài ở cảnh 1, trả ở cảnh 16.
 - Quái thú vồ tiếng động chứ không ăn đồ vật: cài ở cảnh 1 và 6, trả ở cảnh 7.
-- Cái thìa của Ốc: cài ở cảnh 6, trả ở cảnh 11 và 15; phim 31 nó mang về một món khác.
+- Cái thìa của Ốc: cài ở cảnh 6, trả ở cảnh 11 và 14; phim 31 nhịp gõ năm mươi hai cứu nó.
 - Đường ống quái thú để lại không sập, đủ cao cho xe tải: trả ở phim 32.
 - Thành phố hình mũi tên chỉ ra biển cũ: trả ở phim 31 (Ốc theo mũi tên về) và phim 34 (đường ra cảng).
 - Hộp số mẻ răng số hai: Khải đi tìm răng thay ở phim 26, có được ở phim 27.

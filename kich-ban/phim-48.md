@@ -1,6 +1,6 @@
 # Phim 48: Người Mặt Trăng Tấn Công: Ai Đang Lái Những Chiếc Xe Đó?
 
-Người kể: Linh · Dài dự kiến: 38 phút
+Người kể: Linh · Dài dự kiến: 36 phút
 
 ## Bốn dòng
 

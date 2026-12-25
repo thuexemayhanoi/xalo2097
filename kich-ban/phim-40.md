@@ -1,6 +1,6 @@
 # Phim 40: Xây Căn Cứ Trên Lưng Robot Khổng Lồ
 
-Người kể: An · Dài dự kiến: 36 phút
+Người kể: An · Dài dự kiến: 35 phút
 
 ## Bốn dòng
 
