@@ -1,0 +1,45 @@
+[
+ {
+  "ma": "NGUOI-002",
+  "lan_kiem": 2,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách 16 khung biểu cảm, 18 khung đoạn nói, 23 khung đi và ngồi. So với V1, Khải (001) và ảnh tĩnh của 003, 004.",
+   "Chép .blend sang thư mục khác rồi mở: 7/7 ảnh đã gói, còn dữ liệu. Lỗi mất ảnh mắt lần trước đã hết.",
+   "138.118 tam giác đang hiện, 30.005 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y. Object nhân vật đều có tiền tố mã. Xoay thử vai trái 60 độ, tay áo đi theo.",
+   "Khối tóc nền short02 đã ẩn. Ngực đã có áo lót: bắn tia từ cao 1,00 tới 1,30 m không còn lọt ra lưng áo.",
+   "Dây kính: hai đầu dừng ở y = -0,112 m, mép gọng ở y = -0,141 m, hở khoảng 25 đến 30 mm. Tâm dây cao hơn tâm gọng khoảng 20 mm. Dây cách da 15 đến 24 mm, cách sợi tóc gần nhất 4 đến 12 mm ở hai bên trước. Dựng thử 240×240 nhìn ngang thấy rõ dây cụt, không nối vào kính.",
+   "Dựng thử 240×240 có và không khử nhiễu: sợi tóc có thật, nhưng khử nhiễu ở số mẫu thấp xóa hết sợi, tóc thành mảng trơn như mũ da.",
+   "Đi: chân trụ trượt không quá 2,3 mm mỗi khung, đế lệch sàn không quá 5 mm. Ngồi: quần lún vào ghế 24 mm. Hai mắt chớp cùng lúc, 3 lần trong 10 giây.",
+   "Tay khi đi: lòng bàn tay lấn vào vạt áo và quần 8 đến 15 mm (lần trước 28 đến 33 mm), xem clip không nhận ra. Đứng và ngồi: không xuyên.",
+   "15 biểu cảm khác nhau, khoảng 12 cái đọc ra ngay. Yếu: quyết tâm, đau đớn, ghê tởm. Khẩu hình A, O, U, I, M-B-P phân biệt được.",
+   "Thu 160 px và đen trắng: vẫn ra người áo nhiều túi, tách khỏi nền; tóc và kính nhập thành một khối tối.",
+   "Cao 1,639 m khi đứng, 1,654 m ở dáng gốc; mã đặt 1,68 m, V1 cao 1,685 m.",
+   "Nguồn MakeHuman/MPFB CC0 có ghi trong status.json. Không thấy giống người nổi tiếng nào (chỉ xem bằng mắt).",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, clip đủ 24 hình mỗi giây (clip thử chỉ có 12 hình thật). Trang Tiêu chuẩn không ghi trần tam giác cho nhân vật nên không chấm mục này."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG 1, NẶNG NHẤT] Dây kính lơ lửng, hai đầu cụt không nối vào gọng. Thấy ngay ở preview, can-mat, xoay. Tệp do_dung.py, hàm kinh; dùng ở 001, 002, 025, 026. Sửa: (a) biến zz đang nâng hai đầu lên 22 mm so với tâm gọng, đổi thành `zz = z0 - .012 * (1 + cos((i / m - .5) * tau)) * .5` để hai đầu ngang gọng, gáy thấp hơn; (b) thêm điểm đầu và cuối của dây đúng mép ngoài gọng (c ± r × 1,12); (c) độ đẩy ra `q * .010` đang đo từ khối tóc nền đã ẩn nên quá xa: khi đeo trên tóc thì đo từ da rồi cộng khoảng 11 mm. Chưa thử cách sửa này.",
+   "[MÃ CHUNG 2, NẶNG] Tóc ngắn thành mảng trơn như mũ da ở trung cảnh, ảnh biểu cảm và clip. Tệp nen_ng.py, hàm toc_soi và vl_toc. Sửa: tăng ban_kinh từ .00015 lên khoảng .00030; đổi sáng tối theo lọn thay vì theo từng sợi; tách lọn rõ hơn. Trong xuat.py nâng số mẫu của biểu cảm và clip (đang 6 đến 9) hoặc giảm mức khử nhiễu, thử một ảnh trước.",
+   "[MÃ CHUNG 3, VỪA] Răng xám, khe đen răng cưa khi nói T-Đ-N, CH-X, đau đớn, cười lớn; lúc ngậm miệng vẫn hở vệt răng mảnh (can-mat). Sửa: nen_ng.py hàm rang_loi tăng phát sáng .09 lên khoảng .16; bieu_cam.py giảm parling của TDN từ .55 còn khoảng .35; thêm compression khoảng .10 cho dáng nghỉ và bình thường.",
+   "[MÃ CHUNG 4, VỪA] Vải nhẵn như đất nặn: không đường may, cúc, khóa; vai áo tròn phồng. Sửa: do_them.py thêm mép chỉ ở vai, nẹp, túi, cổ tay cho áo casualsuit05 (15 nhân vật dùng).",
+   "[MÃ CHUNG 5, NHẸ] Viền mắt đỏ, trông như mắt mệt. Nguồn có thể là lớp da_hong trong hàm da (nen_ng.py) hoặc ảnh da gốc, chưa tách ra kiểm. 'Quyết tâm' vẫn hơi cười: bieu_cam.py đổi elevation thành depression khoảng .12.",
+   "[MÃ CHUNG 6, NHẸ] Người thấp hơn số đặt 26 mm ở dáng gốc, 41 mm khi đứng. nen_ng.py hàm tao cộng sẵn 25 mm đế giày, rồi bước hạ chân lấy mất. Sửa: đo lại sau khi đi giày rồi mới chỉnh tỷ lệ.",
+   "[MÃ CHUNG 7, NHẸ] status.json vẫn ghi lỗi mẫu 'Áo choàng, tạp dề' dù An không mặc; không ghi lỗi dây kính và tóc. Tên lưới bên trong (base, high-poly, teeth_base) chưa có tiền tố mã.",
+   "[RIÊNG AN] Dáng đọc thành nam: áo rộng 512 mm ngang vai trong khi khớp vai rộng 313 mm. Thu vai áo khoảng 3 cm mỗi bên.",
+   "[RIÊNG AN] Túi ngực dựng thêm vẫn chồng lên túi có sẵn của áo nền, thành hai hàng túi lệch nhau.",
+   "[RIÊNG AN] Mắt phải của nhân vật vẫn híp hơn mắt trái, rõ ở khóc nén, đau đớn, ghê tởm."
+  ],
+  "nhan_xet": "Đạt ngưỡng 70. Ba lỗi nặng lần trước (mất ảnh, khối tóc nền, ngực rỗng) đã sửa. Dùng được ở trung cảnh và toàn cảnh; chưa nên cận mặt. Nên sửa dây kính và chất tóc trong mã chung trước khi dựng tiếp.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
