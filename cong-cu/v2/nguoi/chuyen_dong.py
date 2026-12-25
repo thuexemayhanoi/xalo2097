@@ -234,7 +234,7 @@ def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
             goc = voi(N, sd, D, P, (vai + P) / 2 + Vector((sg * .09, .08, -.05)) * (.35 + .65 * s), r(c, 3, 3), r(a, 4, 3), r(b, 4, 4), tranh=TR[f], xo=xo1 * s) if 0 < s else tay_nghi(N)[sd]
             huong = Vector((-sg, .30, 0)).normalized().lerp(-n_ + Vector((0, -.1, 0)), s).normalized(); up = up_tay(N, sd, goc, huong, D, xo1 * s) if s > 0 else N.ban0[sd]; G_[sd].append([*goc, up, gap1 * s, xo1 * s])
     lam = lambda A, k=1.6: np.array([(lambda w: (w[:, None] * A).sum(0) / w.sum())(np.exp(-((np.arange(len(A)) - i) / k) ** 2 / 2)) for i in range(len(A))])
-    for sd in 'LR': A = np.array(G_[sd]); c = np.array([*CU[sd][0], CU[sd][1], CU[sd][2], CU[sd][6]]); e = np.array([muot((f / n - den) / .25) for f in range(n + 1)])[:, None]; A = A * (1 - e) + c * e; G_[sd] = np.concatenate([A[:1], lam(A)[1:-1], A[-1:]])
+    for sd in 'LR': A = np.array(G_[sd]); c = np.array([*CU[sd][0], CU[sd][1], CU[sd][2], CU[sd][6]]); e = np.array([muot((f / n - den - .20) / .20) for f in range(n + 1)])[:, None]; A = A * (1 - e) + c * e; G_[sd] = np.concatenate([A[:1], lam(A)[1:-1], A[-1:]])
     for vong in range(3):   # còn lún vào quần thì nâng cẳng tay ở đúng khung đó, làm mượt lại
         x = 0.
         for f in range(n + 1): [tay(sd, G_[sd][f][:3], G_[sd][f][3], G_[sd][f][4], f0 + f, G_[sd][f][5]) for sd in 'LR']

@@ -93,6 +93,11 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                         for j, a in enumerate((65, 5)): P.sang(p, .30); P.ngam(p, .75, a, 12, 85); P.chup(Path(os.environ['XEM']) / f'{k}-tay{f}-{j}.png', 300, 300, 8)
             if any(o.get('tui') for o in q.rig.children_recursive): print('TAY_TUI', q.ma, 'mm theo khung', [(f, *tay_tui(q)) for f in (240, *range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], flush=True)
             if any(o.get('vat_dai') for o in q.rig.children_recursive): print('TAY_VAT', q.ma, 'mm theo khung', [(f, tay_vat(q)[0]) for f in (*range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], 'đáy vạt khi ngồi', tay_vat(q)[1], flush=True)
+            KC = {sd: [] for sd in 'LR'}   # khoảng cách cổ tay tới trục đùi (mm) sau khi chạm ghế: phải êm, không nhún
+            for f in range(353, 392, 2):
+                sc.frame_set(f)
+                for sd in 'LR': a = q.diem('upperleg01.' + sd); u = (q.diem('lowerleg01.' + sd) - a).normalized(); w = q.diem('wrist.' + sd) - a; KC[sd].append(round((w - u * w.dot(u)).length * 1000))
+            print('NHUN_TAY', q.ma, {sd: (max(v) - min(v), v) for sd, v in KC.items()}, flush=True)
             for o, v in T_.items():
                 if max(v)[0] >= 14: print('CAM_NGUOI', q.ma, o, 'sâu thêm, khung, số đỉnh', max(v), 'đi', max(x for x in v if x[1] < 331), flush=True)
             print('XONG_DO', q.ma, flush=True)
