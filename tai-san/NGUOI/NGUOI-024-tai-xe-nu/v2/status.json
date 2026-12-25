@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-024",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 74,
   "so_ban": 1,
   "tam_giac_luoi_goc": 160796,
   "chieu_cao_m": 1.629,
@@ -39,6 +39,37 @@
   "seed": 581,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] do_them.py, hàm tui (dòng 335-339): tạo nắp túi c nhưng chỉ trả về a, nên phép đổi bộ không ẩn được nắp. Sửa: trả về [a, c] rồi sửa chỗ gọi, hoặc trong n024 thêm object nap_tui_nap vào BO[1].",
+    "[MÃ CHUNG] chuyen_dong.py, hàm _rong_vat và tay_nghi: chỉ tính vật có cờ vat_dai, nên bỏ qua áo khoác ngắn có vạt loe; tay vung đi xuyên vạt áo. Sửa: tính cả áo khoác thường và độ dày găng ở tầm bàn tay, hoặc gọi tranh_than trong hàm di để mở góc vai.",
+    "[MÃ CHUNG] chuyen_dong.py, hàm di, nhánh chân lăng: độ cao z về 0 khi u = 0,926, còn đường tiến w tới u = 1 mới dừng, nên bàn chân lướt sát sàn khoảng 30 mm ngay trước khi trụ. Sửa: dùng w = muot(min(1, u*1.08)) cho cùng nhịp với z.",
+    "[RIÊNG] ng_quan.py, n024: nhìn thẳng khó nhận là nữ, viền tóc trán cứng như mũ. Sửa: thả vài lọn tóc hai bên mặt, đưa đuôi tóc sang một vai, làm thưa mép trán.",
+    "[RIÊNG] ng_quan.py, n024: ba bản quá giống nhau và thiếu dấu hiệu tài xế. Sửa: đổi màu áo khoác hoặc áo trong theo bản, thêm găng lái, chìa khóa đeo thắt lưng, đưa túi ra cạnh hông."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đọc ra phụ nữ khoảng 35-45 tuổi khi nhìn chếch, ngang, sau lưng: tóc buộc đuôi, áo khoác nâu, khăn cổ xanh. Nhìn thẳng mặt (can-mat, bieu-cam, khau-hinh) dễ tưởng đàn ông tóc chải ngược vì đuôi tóc bị che.",
+    "Đúng yêu cầu áo khoác, khăn, 3 biến thể. Không có dấu hiệu riêng của nghề lái xe (găng, chìa khóa, kính, thẻ).",
+    "3 biến thể: đổi trang_phuc 1/2/3 trong .blend bật tắt đúng khăn, mũ và túi. Mặt, áo khoác, áo trong, quần, giày giống hệt nhau. Bản 3 (khăn trùm đỏ nâu, túi đeo) khác rõ nhất; túi gần như khuất sau lưng.",
+    "Nắp túi da NGUOI-024_nap_tui_nap vẫn hiện ở bản 2 và 3 khi thân túi đã ẩn; đo trong .blend và thấy trong trang-phuc.jpg.",
+    "Mũ len không cắt da đầu; khăn trùm cắt da 34 cặp mặt, sâu tới 8 mm, ở ảnh xem không thấy. Theo số đo có 3% (mũ len) và 16% (khăn trùm) điểm tóc sợi nằm ngoài mặt mũ, gồm cả đuôi tóc phía sau; ảnh không thấy sợi nào chọc lên chỏm.",
+    "Khăn cổ có 9-13% đỉnh dưới mặt áo, nhìn vẫn liền. Mép khăn bên vai răng cưa như vải rách, thấy ở can-mat và ảnh thử.",
+    "Đi: chân trụ trượt tối đa 2,5 mm mỗi khung; ngay trước khi trụ bàn chân lướt 30 mm khi đế cách sàn dưới 5 mm; mũi giày lún tới 5 mm. Bàn tay lọt vào vạt áo ở phần lớn khung đo, 7-17% số đỉnh, sâu tới 29 mm; trong clip chỉ thấy tay dính sát mép áo.",
+    "Ngồi: đế giày dịch tối đa 3,1 mm, tay đặt trên đùi không xuyên. Quần áo chìm vào thùng ngồi 27-42 mm, khuất máy quay.",
+    "15 biểu cảm khác nhau: cặp gần nhất là ghê tởm và gian, lệch 3,1 mm; cười, buồn, giận, sợ, hét đọc rõ. Khẩu hình gần nhất lệch 2,3 mm. 3 lần chớp mắt đều hai bên. Mắt, răng, miệng không hở.",
+    "Tệp .blend mở được, ảnh đã đóng gói, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y, xương kéo đúng áo. 15,9 MB, 177.656 tam giác tính cả phông. Hai clip giải mã đủ khung.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+    "Thu 160 px và đen trắng: vẫn nhận ra người mặc áo khoác, khăn; tách khỏi nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "172",
+  "cap_nhat": "2026-12-25"
 }

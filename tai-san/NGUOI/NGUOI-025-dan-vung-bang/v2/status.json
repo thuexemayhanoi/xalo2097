@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-025",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 181784,
   "chieu_cao_m": 1.718,
@@ -38,6 +38,38 @@
   "seed": 582,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] chuyen_dong.py, hàm _rong_vat và tay_nghi: chỉ tính vật có cờ vat_dai, nên bỏ qua áo khoác ngắn có vạt loe; tay vung đi xuyên vạt áo. Sửa: tính cả áo khoác thường và độ dày găng ở tầm bàn tay, hoặc gọi tranh_than trong hàm di để mở góc vai. Món này nặng nhất vì áo dày và có găng.",
+    "[MÃ CHUNG] phu_kien.py, hàm ung: ủng là ống quần sao ra rồi đẩy ngoài, nên thành ống rộng, miệng lởm chởm, cổ chân không dáng. Sửa: dựng ống ủng tròn xoay từ cổ chân tới bắp chân, bóp cổ chân, miệng phẳng có viền, làm bàn ủng trùm cả mũi giày.",
+    "[RIÊNG] ng_quan.py, hàm _vien_long: ống nền viền lông chỉ chạy từ đỉnh 2 tới n-2 và mặt trong không có lông. Sửa: chạy hết mép tới dưới cằm, rắc lông cả mặt trong, tăng số sợi và giảm bề dày sợi, bỏ sợi cắt vùng kính.",
+    "[MÃ CHUNG] phu_kien.py, hàm dai: đai bắc phẳng qua chỗ áo mở, không khóa. Sửa: thêm khóa kim loại, giữ bề rộng đều, tăng khoảng cách với áo thêm 2-3 mm để hết đốm áo chọc qua; riêng n025 nên kéo kín vạt áo trước.",
+    "[MÃ CHUNG] chuyen_dong.py, hàm di, nhánh chân lăng: độ cao z về 0 khi u = 0,926, còn đường tiến w tới u = 1 mới dừng, nên bàn chân lướt sát sàn khoảng 30 mm ngay trước khi trụ. Sửa: dùng w = muot(min(1, u*1.08)) cho cùng nhịp với z."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Nhận ra ngay dân vùng băng: áo chần bông xanh nhạt, mũ trùm viền lông, kính tuyết tròn màu hổ phách, khăn lông, găng, ủng cao. Mặt tròn, má ửng, khoảng 35-45 tuổi. Đúng yêu cầu áo dày, kính tuyết.",
+    "Kính cách da trán vừa phải (giữa 11 mm, lún tối đa 3 mm), không cắt mũ, không cắt viền lông ở 6 khung đo.",
+    "Mũ trùm: không hở gáy (khe 0,5-4 mm), không trôi khi đi và ngồi. 1-16% sợi tóc xuyên vỏ mũ tùy khung và đuôi tóc cắt mũ, khăn; tất cả bị che, ảnh không thấy.",
+    "Viền lông mũ: hai bên lộ dải trơn phẳng như nẹp gỗ, cụt ngang ở đầu dưới; lông thưa, cứng như rơm khi cận mặt; vài sợi vắt ngang tròng kính và tai.",
+    "Ủng: ống rộng cách quần khoảng 26 mm, miệng hở lởm chởm, cổ chân phồng không dáng, chỉ lộ mũi giày nhỏ. Thấy ở 8 góc và trong clip.",
+    "Đai lưng: bám áo 5-6 mm, lún tối đa 14 mm, không trôi. Đai dẹt, không khóa, bản rộng hẹp không đều, bắc thẳng qua chỗ áo mở phía trước; có đốm áo trắng chọc qua.",
+    "Lưng áo có một khe tối cong như miệng túi hở dưới cổ lông, thấy ở các góc sau.",
+    "Đi: chân trụ trượt tối đa 2,5 mm mỗi khung; ngay trước khi trụ bàn chân lướt 32 mm khi đế cách sàn dưới 4 mm; mũi giày lún tới 7 mm. Găng lọt vào vạt áo và quần ở hầu hết khung đo, 16-36% số đỉnh, sâu tới 50 mm; trong clip thấy găng dính vào mép áo.",
+    "Ngồi: đế giày dịch tối đa 3,6 mm, đế ủng 6,3 mm. Tay chỉ xuyên 1-2% đỉnh lúc đang hạ người, ngồi yên thì hết. Quần áo chìm vào thùng 45-53 mm, khuất máy quay.",
+    "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, chớp mắt đều hai bên. Mắt, răng, miệng không hở.",
+    "Tệp .blend mở được, ảnh đã đóng gói, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y, xương dùng được. 17,3 MB, 272.958 tam giác tính cả phông. Hai clip giải mã đủ khung.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+    "Thu 160 px và đen trắng: rất dễ nhận, tách khỏi nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "172",
+  "cap_nhat": "2026-12-25"
 }
