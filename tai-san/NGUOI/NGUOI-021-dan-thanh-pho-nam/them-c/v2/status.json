@@ -1,0 +1,84 @@
+{
+  "ma": "NGUOI-021",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
+  "so_ban": 2,
+  "tam_giac_luoi_goc": [
+    109024,
+    154924
+  ],
+  "chieu_cao_m": [
+    1.804,
+    1.734
+  ],
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 2,
+  "soi_toc": [
+    35298,
+    30265
+  ],
+  "truot_ban_chan_mm": 3.08,
+  "sai_khoa_co_chan_mm": 0.04,
+  "blend_mb": 28.7,
+  "tep": [
+    "NGUOI-021.blend",
+    "ban-nhe-dam-dong.png",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15-ban-1.jpg",
+    "bieu-cam-15-ban-2.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1880,
+  "tong_giay": 2569,
+  "ram_dinh_mib": 2460.4,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-021c",
+  "ban_nhe_tam_giac": [
+    12760,
+    12760
+  ],
+  "seed": 578,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "goi": "c",
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 15,
+    "phong_cach": 12,
+    "ky_thuat": 14,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Mở cỡ gốc preview, can-mat, xoay-8-goc, 2 bảng biểu cảm, khau-hinh, ban-nhe-dam-dong và ảnh cùng tên của bản gốc; ghép 8 mặt cạnh nhau để so.",
+    "Clip di-ngoi: xem 9 khung đi, 9 khung ngồi, phóng 4 khung. Clip biểu cảm: 15 khung.",
+    "Mở .blend: hệ mét, 24 hình/giây, đáy 0 mm, bàn chân hướng -Y. Người 7 cao 1,803 m tính cả mũ (thân 1,775 m), người 8 cao 1,734 m, khớp hồ sơ. Lưới tóc gốc cao 1,775 m của người 8 đã ẩn khi render.",
+    "Bộ sưu tập NGUOI-021_ban_7, _8 và nhóm NGUOI-021_ban_nhe_c có đủ nhe_7, nhe_8; mọi object nhân vật có tiền tố NGUOI-021. Ảnh đều đóng gói, không thiếu, không thư viện ngoài, không ô vật liệu trống.",
+    "Đưa chung ba gói vào một cảnh: 8 người, 8 bản nhẹ, không object nào bị đổi tên vì trùng.",
+    "Bản nhẹ 12.760 tam giác mỗi người; đi theo xương ở khung 1, 275, 360; đáy lệch tối đa 7 mm.",
+    "Đi và ngồi liền tay liền vai, không thấy quần áo thủng; miếng vá gối và dây lưng bám theo người.",
+    "Phiếu 2.3: thu còn 160 px và chuyển đen trắng vẫn tách nền, hai người phân biệt được. Có nguồn và CC0."
+  ],
+  "loi_con_lai": [
+    "LỖI CHÍNH: người 7 lặp người 1 bản gốc: áo thun xanh cùng kiểu cùng tông và khuôn mặt gần giống. Chỉ mũ len, quần vàng nghệ và dây lưng giúp phân biệt. Đổi màu áo trước là rẻ nhất, rồi đổi mũi và hàm.",
+    "Tóc người 8 hở mảng da đầu giữa đường viền trán, thấy rõ ở can-mat và bảng biểu cảm; ở trung cảnh còn là vệt nâu nhạt. Dày thêm chân tóc hoặc tô da đầu tối.",
+    "Khăn người 8 mép răng cưa nhọn, cứng như giấy xé, không ra vải; cùng kiểu thắt với khăn người 5.",
+    "Áo thun người 7 vai và tay phồng cứng, bóng nhẹ như cao su; mũ có bậc gãy giữa gấu và chóp khi nhìn gần.",
+    "Bản nhẹ người 8: tóc là chỏm trơn viền lượn sóng, nhìn như mũ bảo hiểm. Chỉ dùng ở viễn cảnh.",
+    "Khi ngồi, bàn tay phải người 7 chạm mặt khóa dây lưng; khuỷu hai người chạm nhau khi cúi ngồi do đứng cách 0,76 m.",
+    "Clip di-ngoi lặp mỗi hình hai lần, thực khoảng 12 hình/giây; .blend chạy đủ 24.",
+    "Khẩu hình và clip biểu cảm chỉ có người 7. Chưa kiểm: khớp miệng với tiếng, chạy lại script, đứng cạnh Trâu Sắt, số đo trượt chân trong hồ sơ."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "cap_nhat": "2026-12-25"
+}

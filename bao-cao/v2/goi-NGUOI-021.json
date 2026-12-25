@@ -1,0 +1,75 @@
+[
+ {
+  "ma": "NGUOI-021b",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 14,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng biểu cảm, khau-hinh, ban-nhe-dam-dong và ảnh cùng tên của bản gốc; ghép 8 mặt cạnh nhau để so.",
+   "Clip di-ngoi: xem 9 khung đi, 9 khung ngồi, phóng 4 khung. Clip biểu cảm: 15 khung cộng 12 khung liền quanh lần chớp mắt.",
+   "Mở .blend: hệ mét, 24 hình/giây, đáy 0 mm, cao 1,685 / 1,635 / 1,674 m (khung 1), bàn chân hướng -Y. Mỗi rig có gốc ở chân, đặt cách nhau 0,76 m.",
+   "Bộ sưu tập NGUOI-021_ban_4, _5, _6 và nhóm NGUOI-021_ban_nhe_b có đủ nhe_4, nhe_5, nhe_6; mọi object nhân vật có tiền tố NGUOI-021. Ảnh đều đóng gói, không thiếu, không thư viện ngoài, không ô vật liệu trống.",
+   "Đã đưa bộ sưu tập của cả ba gói vào chung một cảnh: 8 người, 8 bản nhẹ, không object nào bị đổi tên vì trùng. Chỉ đồ phông NG_nen_* trùng tên, không ảnh hưởng khi lấy theo bộ sưu tập.",
+   "Bản nhẹ 12.759, 12.760, 12.760 tam giác; đi theo xương ở khung 1, 275, 360; đáy lệch tối đa 5 mm.",
+   "Hai mắt nhắm mở cùng lúc: lỗi chớp lệch của bản gốc không còn.",
+   "Phiếu 2.3: thu còn 160 px và chuyển đen trắng vẫn tách nền, ba người phân biệt được. Có nguồn và CC0."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: ghi lê người 6 vểnh khỏi hai vai, lộ mặt trong đen; thấy ở preview, can-mat, xoay-8-goc và suốt di-ngoi. Cùng lỗi với người 2 bản gốc. Ép cầu vai sát áo hoặc cho mặt trong cùng màu vải.",
+   "Mặt người 4 gần mặt người 1 bản gốc (mắt, mũi, miệng, dáng trán gần như trùng), lại non và hơi nữ. Ở trung cảnh phân biệt nhờ áo khoác, không nhờ mặt. Đổi mạnh hơn mũi, hàm, lông mày hoặc thêm râu.",
+   "Người 4 và 5 nhìn từ sau có mái tóc gần như một; tóc người 5 trong di-ngoi là khối đen viền gọn như mũ bơi.",
+   "Tạp dề người 5: góc vải nhô cứng ra trước khi bước; khi ngồi vải không phủ đùi trái, hở mảng đen bên dưới.",
+   "Quai túi người 4 nổi khỏi vai phải, đầu gập có mép sáng; nhìn từ bên quai mỏng như sợi dây.",
+   "Da người 6 ngả cam gắt, lệch hẳn tông với hai người đứng cạnh.",
+   "Dáng thân ba người gần như nhau dù thông số cân nặng khác; người 5 chỉ béo ở mặt.",
+   "Bản nhẹ: tóc là khối trơn, tóc người 4 thành kiểu mái nhọn dài hơn hẳn bản đủ. Chỉ dùng ở viễn cảnh.",
+   "Khuỷu người 4 và 5 chạm nhau khi cúi ngồi do đứng cách 0,76 m; dựng cảnh nhớ giãn ra.",
+   "Clip di-ngoi lặp mỗi hình hai lần, thực khoảng 12 hình/giây; .blend chạy đủ 24.",
+   "Khẩu hình và clip biểu cảm chỉ có người 4. Chưa kiểm: khớp miệng với tiếng, chạy lại script, đứng cạnh Trâu Sắt, số đo trượt chân trong hồ sơ."
+  ],
+  "nhan_xet": "Ba người khác nhau rõ về tuổi, tóc, đồ mặc và vải có nếp hơn bản gốc; dùng tốt làm người nền. Trừ điểm chính ở ghi lê vểnh vai, tạp dề cứng và mặt người 4 gần người 1.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-021c",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 12,
+   "ky_thuat": 14,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở cỡ gốc preview, can-mat, xoay-8-goc, 2 bảng biểu cảm, khau-hinh, ban-nhe-dam-dong và ảnh cùng tên của bản gốc; ghép 8 mặt cạnh nhau để so.",
+   "Clip di-ngoi: xem 9 khung đi, 9 khung ngồi, phóng 4 khung. Clip biểu cảm: 15 khung.",
+   "Mở .blend: hệ mét, 24 hình/giây, đáy 0 mm, bàn chân hướng -Y. Người 7 cao 1,803 m tính cả mũ (thân 1,775 m), người 8 cao 1,734 m, khớp hồ sơ. Lưới tóc gốc cao 1,775 m của người 8 đã ẩn khi render.",
+   "Bộ sưu tập NGUOI-021_ban_7, _8 và nhóm NGUOI-021_ban_nhe_c có đủ nhe_7, nhe_8; mọi object nhân vật có tiền tố NGUOI-021. Ảnh đều đóng gói, không thiếu, không thư viện ngoài, không ô vật liệu trống.",
+   "Đưa chung ba gói vào một cảnh: 8 người, 8 bản nhẹ, không object nào bị đổi tên vì trùng.",
+   "Bản nhẹ 12.760 tam giác mỗi người; đi theo xương ở khung 1, 275, 360; đáy lệch tối đa 7 mm.",
+   "Đi và ngồi liền tay liền vai, không thấy quần áo thủng; miếng vá gối và dây lưng bám theo người.",
+   "Phiếu 2.3: thu còn 160 px và chuyển đen trắng vẫn tách nền, hai người phân biệt được. Có nguồn và CC0."
+  ],
+  "loi_con_lai": [
+   "LỖI CHÍNH: người 7 lặp người 1 bản gốc: áo thun xanh cùng kiểu cùng tông và khuôn mặt gần giống. Chỉ mũ len, quần vàng nghệ và dây lưng giúp phân biệt. Đổi màu áo trước là rẻ nhất, rồi đổi mũi và hàm.",
+   "Tóc người 8 hở mảng da đầu giữa đường viền trán, thấy rõ ở can-mat và bảng biểu cảm; ở trung cảnh còn là vệt nâu nhạt. Dày thêm chân tóc hoặc tô da đầu tối.",
+   "Khăn người 8 mép răng cưa nhọn, cứng như giấy xé, không ra vải; cùng kiểu thắt với khăn người 5.",
+   "Áo thun người 7 vai và tay phồng cứng, bóng nhẹ như cao su; mũ có bậc gãy giữa gấu và chóp khi nhìn gần.",
+   "Bản nhẹ người 8: tóc là chỏm trơn viền lượn sóng, nhìn như mũ bảo hiểm. Chỉ dùng ở viễn cảnh.",
+   "Khi ngồi, bàn tay phải người 7 chạm mặt khóa dây lưng; khuỷu hai người chạm nhau khi cúi ngồi do đứng cách 0,76 m.",
+   "Clip di-ngoi lặp mỗi hình hai lần, thực khoảng 12 hình/giây; .blend chạy đủ 24.",
+   "Khẩu hình và clip biểu cảm chỉ có người 7. Chưa kiểm: khớp miệng với tiếng, chạy lại script, đứng cạnh Trâu Sắt, số đo trượt chân trong hồ sơ."
+  ],
+  "nhan_xet": "Hai người chuyển động sạch, vải và đồ nghề đọc tốt ở trung cảnh, không có lỗi vểnh vai. Điểm yếu là người 7 dễ nhầm với người 1 và chân tóc, khăn của người 8.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

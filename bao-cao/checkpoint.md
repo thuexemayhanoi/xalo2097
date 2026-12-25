@@ -630,3 +630,5 @@
 - V2 lô 193 (2026-12-25): Đạt GIONG-023, GIONG-024, GIONG-025; Lỗi không; Chờ QA không. Đạt ≥70: 701 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 4 · Tổng: 705. Kế tiếp: NGUOI-033.
 - V2 lô 194 (2026-12-25): Đạt NGUOI-033, NGUOI-035; Lỗi không; Chờ QA không. Đạt ≥70: 703 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 2 · Tổng: 705. Kế tiếp: NGUOI-034.
 - V2 lô 195 (2026-12-25): Đạt NGUOI-034, NGUOI-036; Lỗi không; Chờ QA không. Đạt ≥70: 705 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 0 · Tổng: 705. Kế tiếp: NGUOI-021 gói b, c.
+
+- **Bổ sung 25/12/2026, chủ dự án duyệt, đã xong:** kho 705 món, 705 Đạt từ 70. Mới: NGUOI-033 bé trai 73, 034 bé gái 72, 035 bà cụ 74, 036 ông cụ 76; GIONG-023 78, 024 79, 025 76 (chấm bằng máy, chưa có người nghe). NGUOI-021 và 022 mỗi mã 8 người: gói `them-b` (người 4 đến 6), `them-c` (người 7, 8), điểm 81, 82, 78, 77. Đám đông: không xếp nam 1, 4, 7 cạnh nhau, nữ 1, 5, 7, 8 cạnh nhau. Ảnh: `bao-cao/v2/bo-sung-nhan-vat.jpg`. Phim số 1 vẫn chờ lệnh chủ dự án.
