@@ -2,7 +2,7 @@
   "ma": "NGUOI-006",
   "khoa_ngoai_hinh": {
     "gioi": 1.0,
-    "tuoi": 0.68,
+    "tuoi": 0.8,
     "nang": 0.64,
     "cao": 0.52,
     "co": 0.6,
@@ -23,12 +23,12 @@
       "asym-jaw-1-l": 0.32,
       "asym-nose-1-r": 0.191
     },
-    "da": "middleage_asian_male"
+    "da": "old_asian_male"
   },
   "so_do": {
     "chieu_cao_m": 1.734,
-    "khoang_cach_mat_mm": 61.2,
-    "do_cao_mat_m": 1.596,
+    "khoang_cach_mat_mm": 60.7,
+    "do_cao_mat_m": 1.594,
     "bo_xuong": "NGUOI-006_rig"
   },
   "trang_phuc": [
@@ -257,7 +257,7 @@
   },
   "thoai_thu": "Đường này không ai được qua ban đêm",
   "do_dong": {
-    "truot_ban_chan_mm": 3.45,
+    "truot_ban_chan_mm": 3.62,
     "sai_khoa_co_chan_mm": 0.02
   }
 }
