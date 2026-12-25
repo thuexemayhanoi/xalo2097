@@ -1,8 +1,8 @@
 {
   "ma": "KX-020",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 73,
   "tam_giac_boi_canh": 68222,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
@@ -38,9 +38,39 @@
   "tong_giay_render": 1012,
   "ram_dinh_mib": 1096.7,
   "loi_con_lai": [
-    "Chỉ dùng trong Blender và clip đã dựng"
+    "Giọt bắn vẫn là mảnh góc cạnh như kính vỡ khi nhìn gần. Đo: mỗi giọt chỉ 12 đỉnh, 9 mặt, ống bốn cạnh, không bo mịn (c = 4). Sửa ở cong-cu/v2/kx/hat_gn.py, hàm hat_mau (dat_vet gọi): cho KX-020 dùng cầu mịn hoặc ống từ 8 cạnh, có bo mịn.",
+    "Mép trên vành nước vỡ thành vệt bậc thang, vì vành mỏng hơn một ô lưới (1,64 cm). Sửa ở cong-cu/v2/kx/nuoc_cat.py, hàm vanh: tăng bề dày tối thiểu hoặc tăng độ mịn lưới.",
+    "Sóng tròn ở a nhấp nháy khoảng 1 giây sau cú rơi do sóng dội gặp sóng đi. Sửa ở nuoc_cat.py, hàm mat_be: giảm biên độ sóng sau khi dội còn khoảng 0,3, hoặc xuất clip 24 khung/giây.",
+    "Ở b, khung 15–23 nước vẫn bọc kín mặt trước thùng như lớp thạch. Chân thùng có dải sáng màu be, dễ nhầm là giấy hoặc vải.",
+    "Vũng ở b loang sớm hơn dòng chảy mặt trước khoảng 1–2 khung.",
+    "Bối cảnh trống, mép sàn cong lộ rõ, nền xanh trơn. Khi quay phim nên đặt vào cảnh khác.",
+    "Chưa có lớp tách riêng cho b. Hồ sơ chưa ghi các lỗi trên."
   ],
   "cap_nhat": "2026-12-25",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-020 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
-  "ghi_chu": "Mặt nước lưu thành khối VDB mức nước rồi dựng lưới trong nút; giải bằng Mantaflow"
+  "ghi_chu": "Mặt nước lưu thành khối VDB mức nước rồi dựng lưới trong nút; giải bằng Mantaflow",
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 10,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Bản sửa, xem lại từ đầu: 3 ảnh tĩnh, 48 khung liền nhau của clip-a, đủ 60 khung liền nhau của clip-b, 12 khung của lop-alpha.webm, ảnh phóng to vành nước và thùng.",
+    "Lỗi 1 của lần 1 ĐÃ HẾT: vành nước ở a hạ dần từ khung 18 tới 24 rồi thành sóng tròn. Độ gợn vùng bể giảm đều 3,77 → 3,72 → 3,51 → 3,26 ở khung 21–24, không còn rơi một nửa trong một khung.",
+    "Lỗi 2 ĐÃ HẾT: ở b sàn khô tới hết khung 8. Đo số điểm ảnh vũng nước: 0 ở khung 0–8, rồi 399, 656, 1.534, 2.514, tăng dần tới 12.556 ở khung 59.",
+    "Lỗi 3 ĐÃ HẾT: mở .blend, go_vung, qua_ta, thung_tran, voi_nuoc đã nằm trong nhóm bối cảnh (khoét). Nhóm hiệu ứng chỉ còn mặt nước và giọt. fx-alpha.png: 50% điểm ảnh trong suốt hoàn toàn, phần còn lại chỉ là nước, chỗ quả tạ được khoét. lop-alpha.webm 60 khung, alpha trung bình 111–115.",
+    "Lỗi mới đo được ở a: khung 31–43 sóng tròn sáng rồi tắt luân phiên từng khung (khoảng 6 lần mỗi giây, mức nhẹ). Độ dốc mặt nước trong mo-phong-a.npz ở khung 32–37: 0,156 – 0,102 – 0,145 – 0,077 – 0,144 – 0,066.",
+    "Chớp sáng: đo 144 vùng, không vùng nào có xung sáng từ 10% trở lên. Sáng trung bình a 58–61, b 59–60. An toàn.",
+    "Hai biến thể khác nhau thật: a quả tạ rơi vào bể đá, b vòi rót làm thùng tràn.",
+    "Mở .blend: hệ mét, gốc tại 0, khung 1–120 ở 24 khung/giây, object V1 còn đủ và đã ẩn, không thiếu ảnh. Khối VDB đọc được, lưới nước đổi theo khung ở cả a và b. status.json có dòng dung_lai_bo_nho_dem.",
+    "Thu 160 px và đen trắng: vẫn nhận ra nước bắn và thùng tràn. Không logo, không địa danh.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa thử đổi npz sang VDB trên máy sạch, chưa ghép lớp vào cảnh phim thật."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "160"
 }
