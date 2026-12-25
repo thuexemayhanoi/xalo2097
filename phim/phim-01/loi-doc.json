@@ -1,0 +1,866 @@
+[
+[
+"01-01",
+"Thiện Minh",
+"Ba giờ sáng.",
+0.7,
+0.88,
+-0.3
+],
+[
+"01-02",
+"Thiện Minh",
+"Bốn trăm cái cờ lê nghiêng cùng một lúc. Tôi đếm rồi. Bốn trăm.",
+0.7,
+0.88,
+-0.3
+],
+[
+"01-03",
+"Thiện Minh",
+"Gió đâu ra.",
+0.85,
+0.9,
+-0.1
+],
+[
+"01-04",
+"Thiện Minh",
+"Không có gió. Cửa đóng. Tôi ngồi nghe, và cả thành phố nín thở.",
+0.7,
+0.88,
+-0.3
+],
+[
+"01-05",
+"Thiện Minh",
+"Đèn đường tắt từ chân trời về phía tôi. Tới cổng nhà tôi thì dừng. Như có ai đi tới, đứng trước cửa, rồi không gõ.",
+0.75,
+0.84,
+-0.4
+],
+[
+"02-01",
+"Thiện Minh",
+"Tôi sửa xe. Máy sắp hỏng thì tiếng gõ dày lên. Hai mươi năm tôi nghe tiếng gõ ấy.",
+0.7,
+0.88,
+-0.3
+],
+[
+"02-02",
+"Thiện Minh",
+"Lần này nó ở dưới đất.",
+0.7,
+0.88,
+-0.3
+],
+[
+"02-03",
+"Thiện Minh",
+"Mâm bánh xe. Quả nặng. Một cây bút hết mực còn phân nửa. Được rồi.",
+0.7,
+0.88,
+-0.3
+],
+[
+"02-04",
+"Thiện Minh",
+"Người ta mua máy đo rung bằng tiền của viện nghiên cứu. Tôi làm nó bằng cái mâm xe ba gác.",
+0.7,
+0.88,
+-0.3
+],
+[
+"02-05",
+"Thiện Minh",
+"Mười một tiếng.",
+0.85,
+0.9,
+-0.1
+],
+[
+"02-06",
+"Thiện Minh",
+"Chín tiếng bốn mươi.",
+0.85,
+0.9,
+-0.1
+],
+[
+"02-07",
+"Thiện Minh",
+"Tám tiếng hai mươi.",
+0.9,
+0.92,
+0
+],
+[
+"02-08",
+"Thiện Minh",
+"Nó đang nhanh dần. Tôi kẻ một đường qua các đỉnh. Đường đó chạm vạch không, đúng bảy ngày nữa.",
+0.7,
+0.88,
+-0.3
+],
+[
+"02-09",
+"Thiện Minh",
+"Bảy ngày. Bảy ngày thì thay được cái hộp số.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-01",
+"Thiện Minh",
+"Sáng đó tôi kéo tấm thép đầu tiên về nhà.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-02",
+"Thiện Minh",
+"Cho qua chút. Nặng, không phanh được đâu.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-03",
+"Thiện Minh",
+"Xe tự lái né tôi như né một cục đá. Tụi nó lịch sự lắm. Không bóp còi, chỉ đi vòng.",
+0.9,
+0.9,
+-0.2
+],
+[
+"03-04",
+"Thiện Minh",
+"Tôi dán tờ giấy đo lên cổng. Ai muốn đọc thì đọc.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-05",
+"Thiện Minh",
+"Đọc từ trái qua. Chỗ nào nhọn là đất rung.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-06",
+"Thiện Minh",
+"Họ đọc. Họ chụp hình. Rồi có người gõ vào cửa xe tôi, và cánh cửa rơi xuống đường.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-07",
+"Thiện Minh",
+"Nó hay rơi.",
+0.7,
+0.88,
+-0.3
+],
+[
+"03-08",
+"Thiện Minh",
+"Xe tôi đời một chín chín tám. Ở thành phố này, thứ duy nhất già hơn nó là lòng tốt.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-01",
+"Thiện Minh",
+"Ngồi xuống đã.",
+0.7,
+0.83,
+-0.45
+],
+[
+"04-02",
+"Thiện Minh",
+"Cần số này mòn đúng hình một bàn tay. Không phải tay tôi. Tay tôi nhỏ hơn.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-03",
+"Thiện Minh",
+"Ba tôi để lại chiếc xe, tấm ảnh, và một cái hộp hàn chết dưới ghế. Năm đó tôi năm tuổi.",
+0.75,
+0.84,
+-0.45
+],
+[
+"04-04",
+"Thiện Minh",
+"Đồng hồ này hỏng từ hồi tôi năm tuổi. Chín mươi chín. Không biết là chín mươi chín cái gì.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-05",
+"Thiện Minh",
+"Ki lô mét thì ít quá. Tuổi thì nhiều quá.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-06",
+"Thiện Minh",
+"Ngoài kia hai triệu chiếc xe nói chuyện với nhau cả đêm. Chiếc này không bắt được sóng nào. Người ta cười nó vì vậy.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-07",
+"Thiện Minh",
+"Danh sách. Thép. Nhíp. Dầu. Nước.",
+0.7,
+0.88,
+-0.3
+],
+[
+"04-08",
+"Thiện Minh",
+"Thép lấy đâu ra.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-01",
+"Thiện Minh",
+"Tôi không có tiền mua thép.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-02",
+"Thiện Minh",
+"Người ta hỏi tôi lấy thép ở đâu. Tôi đứng trong nó mà.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-03",
+"Thiện Minh",
+"Cổng. Hai trăm ký.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-04",
+"Thiện Minh",
+"Cầu nâng. Bốn trăm.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-05",
+"Thiện Minh",
+"Bàn nguội. Thôi cái này để cuối.",
+0.7,
+0.88,
+-0.3
+],
+[
+"05-06",
+"Thiện Minh",
+"Màu cam này tôi pha lộn. Hết hộp là hết, có muốn cũng không pha lại được.",
+0.95,
+0.93,
+0.2
+],
+[
+"05-07",
+"Thiện Minh",
+"Cứ một tấm lên xe là gara mất một mảng tường. Tới tối, tôi nằm ngủ mà thấy sao.",
+0.7,
+0.88,
+-0.3
+],
+[
+"06-01",
+"Thiện Minh",
+"Thả từ hai mét. Chịu được thì chịu.",
+0.7,
+0.88,
+-0.3
+],
+[
+"06-02",
+"Thiện Minh",
+"Hai ngày.",
+1.0,
+0.98,
+0.1
+],
+[
+"06-03",
+"Thiện Minh",
+"Ngoài cổng người ta vỗ tay. Tôi cũng muốn vỗ. Nó gãy đẹp lắm, thẳng một đường.",
+0.7,
+0.88,
+-0.3
+],
+[
+"06-04",
+"Thiện Minh",
+"Không phải chỗ yếu. Nó gãy ngay chỗ tôi hàn kỹ nhất.",
+0.75,
+0.84,
+-0.4
+],
+[
+"06-05",
+"Thiện Minh",
+"Cứng quá thì gãy. Phải cho nó chỗ để cong.",
+0.85,
+0.95,
+-0.15
+],
+[
+"07-01",
+"Thiện Minh",
+"Nhíp xe là mấy lá thép xếp chồng. Cả đời nó chỉ biết có một việc, là chịu xuống rồi bật lên.",
+0.7,
+0.88,
+-0.3
+],
+[
+"07-02",
+"Thiện Minh",
+"Ba chiếc này chết rồi, cho mượn cái lưng.",
+0.7,
+0.88,
+-0.3
+],
+[
+"07-03",
+"Thiện Minh",
+"Rồi. Lần nữa. Hai mét.",
+1.0,
+1.0,
+0.1
+],
+[
+"07-04",
+"Thiện Minh",
+"Thấy chưa. Thấy chưa.",
+0.95,
+0.93,
+0.2
+],
+[
+"07-05",
+"Thiện Minh",
+"Bốn giờ sáng, tôi khoe với một chiếc xe tải.",
+0.7,
+0.88,
+-0.3
+],
+[
+"07-06",
+"Thiện Minh",
+"Chỗ vá này không đẹp. Người hàn nó tay còn run. Tôi để nguyên.",
+0.75,
+0.84,
+-0.45
+],
+[
+"08-01",
+"Thiện Minh",
+"Ngày thứ tư, chim bay ngược về phía tây. Bảng ngoài phố ghi: bảo trì, xin thông cảm.",
+0.7,
+0.88,
+-0.3
+],
+[
+"08-02",
+"Thiện Minh",
+"Cái bảng nói mọi thứ bình thường. Ly nước thì không biết nói dối.",
+0.7,
+0.88,
+-0.3
+],
+[
+"08-03",
+"Thiện Minh",
+"Có ai thấy không.",
+0.85,
+0.9,
+-0.1
+],
+[
+"08-04",
+"Thiện Minh",
+"Có. Họ thấy. Họ nhìn ly nước, nhìn cái bảng, rồi uống cho xong ly nước.",
+0.7,
+0.88,
+-0.3
+],
+[
+"09-01",
+"Thiện Minh",
+"Chưa tới mà. Còn bốn ngày mà.",
+0.9,
+0.92,
+0
+],
+[
+"09-02",
+"Thiện Minh",
+"Mặt đường trước nhà tôi bung ra như đường chỉ.",
+1.0,
+1.0,
+0.1
+],
+[
+"09-03",
+"Thiện Minh",
+"Chị! Đứng yên đó! Đừng bước!",
+1.0,
+1.0,
+0.1
+],
+[
+"09-04",
+"Thiện Minh",
+"Nổ đi. Nổ đi. Nổ.",
+1.0,
+1.0,
+0.1
+],
+[
+"09-05",
+"Thiện Minh",
+"Tôi lùi xe qua làm cầu. Chị bò trên thùng mà đi.",
+0.85,
+0.95,
+-0.15
+],
+[
+"09-06",
+"Thiện Minh",
+"Đi qua đi. Nó chịu được. Tôi thử rồi.",
+0.85,
+0.95,
+-0.15
+],
+[
+"09-07",
+"Thiện Minh",
+"Bên trái, vịn bên trái. Đừng nhìn xuống. Dưới đó không có gì coi đâu.",
+1.0,
+1.0,
+0.1
+],
+[
+"09-08",
+"Thiện Minh",
+"Bánh sau. Bánh sau tụt rồi.",
+0.9,
+0.92,
+0
+],
+[
+"09-09",
+"Thiện Minh",
+"Cong đi. Cong, đừng gãy.",
+0.85,
+0.95,
+-0.15
+],
+[
+"09-10",
+"Thiện Minh",
+"Ba bộ nhíp của ba chiếc xe chết đẩy tôi lên lại mặt đường.",
+0.7,
+0.88,
+-0.3
+],
+[
+"09-11",
+"Thiện Minh",
+"Chị xuống được rồi. Coi chừng bậc cao.",
+0.7,
+0.83,
+-0.45
+],
+[
+"10-01",
+"Thiện Minh",
+"Một tiếng sau họ lấp xong vết nứt. Bảng ngoài phố ghi: sự cố ống nước.",
+0.7,
+0.88,
+-0.3
+],
+[
+"10-02",
+"Thiện Minh",
+"Ống nước. Sâu mười hai mét, và khô queo.",
+0.9,
+0.9,
+-0.2
+],
+[
+"10-03",
+"Thiện Minh",
+"Chị ấy tới đứng trước cổng. Tôi tưởng chị nói gì. Chị nhìn cả phố, rồi về.",
+0.7,
+0.88,
+-0.3
+],
+[
+"10-04",
+"Thiện Minh",
+"Tôi không trách. Tin tôi thì phải bỏ hết. Cười tôi thì không mất gì.",
+0.7,
+0.88,
+-0.3
+],
+[
+"10-05",
+"Thiện Minh",
+"Ai vẽ thêm cái mặt cười. Vẽ cũng khéo.",
+0.7,
+0.83,
+-0.45
+],
+[
+"11-01",
+"Thiện Minh",
+"Ngày thứ ba, tôi chia đồ. Bốn mươi lon, hai trăm lít nước, ba trăm lít dầu.",
+0.7,
+0.83,
+-0.45
+],
+[
+"11-02",
+"Thiện Minh",
+"Một người. Bốn mươi ngày.",
+0.7,
+0.88,
+-0.3
+],
+[
+"11-03",
+"Thiện Minh",
+"Sáng hôm ba tôi đi, tôi đứng ngay cái cổng đó. Ông không ngoái lại. Tôi chờ tới trưa, coi ông có quên gì không.",
+0.75,
+0.84,
+-0.45
+],
+[
+"11-04",
+"Thiện Minh",
+"Xe này chở được bốn tấn. Vậy mà tôi viết số một.",
+0.75,
+0.84,
+-0.45
+],
+[
+"11-05",
+"Thiện Minh",
+"Thôi. Để trống.",
+0.7,
+0.83,
+-0.45
+],
+[
+"12-01",
+"Thiện Minh",
+"Hai ngày cuối tôi không ngủ. Cản trước. Lưới kính. Bình dầu phụ. Ống xả dựng đứng cho khỏi hít bụi.",
+0.7,
+0.88,
+-0.3
+],
+[
+"12-02",
+"Thiện Minh",
+"Bốn mươi hai. Bốn mươi ba. Bốn mươi bốn con bu lông.",
+0.7,
+0.88,
+-0.3
+],
+[
+"12-03",
+"Thiện Minh",
+"Đếm tới đâu rồi.",
+0.7,
+0.83,
+-0.45
+],
+[
+"12-04",
+"Thiện Minh",
+"Tôi gắn thêm hai hàng ghế dài trong thùng xe. Ghế thì để cột cho chắc dây hàng. Tôi nói với mình như vậy.",
+0.7,
+0.88,
+-0.3
+],
+[
+"12-05",
+"Thiện Minh",
+"Nặng thêm ba tấn. Xấu đi nhiều. Được rồi.",
+0.95,
+0.93,
+0.2
+],
+[
+"12-06",
+"Thiện Minh",
+"Gara của tôi còn bốn cái cột.",
+0.7,
+0.88,
+-0.3
+],
+[
+"13-01",
+"Thiện Minh",
+"Đêm thứ bảy.",
+0.75,
+0.84,
+-0.4
+],
+[
+"13-02",
+"Thiện Minh",
+"Ba. Hai. Một.",
+0.85,
+0.9,
+-0.1
+],
+[
+"13-03",
+"Thiện Minh",
+"Không có gì hết.",
+0.7,
+0.88,
+-0.3
+],
+[
+"13-04",
+"Thiện Minh",
+"Một phút. Rồi ba phút. Bên kia đường có người cười, không ác, chỉ là buồn cười thật.",
+0.75,
+0.84,
+-0.45
+],
+[
+"13-05",
+"Thiện Minh",
+"Sai rồi à. Sai cũng được. Ước gì mình sai.",
+0.75,
+0.84,
+-0.45
+],
+[
+"13-06",
+"Thiện Minh",
+"Khoan.",
+0.9,
+0.92,
+0
+],
+[
+"13-07",
+"Thiện Minh",
+"Đứng lên hết rồi kìa.",
+0.9,
+0.92,
+0
+],
+[
+"14-01",
+"Thiện Minh",
+"Bám vào! Bám vào cái gì đi!",
+1.0,
+1.0,
+0.1
+],
+[
+"14-02",
+"Thiện Minh",
+"Hai triệu chiếc xe đứng lại cùng một lúc. Mất sóng. Tụi nó không biết đường nữa.",
+1.0,
+1.0,
+0.1
+],
+[
+"14-03",
+"Thiện Minh",
+"Xe tôi thì xưa giờ có biết đâu.",
+0.85,
+0.95,
+-0.15
+],
+[
+"14-04",
+"Thiện Minh",
+"Tránh ra. Tránh ra! Trời ơi, không có ai lái hết.",
+1.0,
+0.98,
+0.1
+],
+[
+"14-05",
+"Thiện Minh",
+"Vậy thì xin lỗi cái cản trước.",
+0.85,
+0.95,
+-0.15
+],
+[
+"14-06",
+"Thiện Minh",
+"Đường trống. Bình đầy. Bốn mươi ngày thức ăn.",
+0.7,
+0.88,
+-0.3
+],
+[
+"14-07",
+"Thiện Minh",
+"Trong gương, chị ấy đang gõ cổng nhà tôi. Cái cổng tôi đã cắt mất từ hôm thứ hai.",
+0.7,
+0.88,
+-0.3
+],
+[
+"14-08",
+"Thiện Minh",
+"Bảy ngày tôi hàn cái xe này để chạy. Ba giây tôi biết là mình không chạy được.",
+0.75,
+0.84,
+-0.45
+],
+[
+"15-01",
+"Thiện Minh",
+"Lên xe!",
+0.85,
+0.95,
+-0.15
+],
+[
+"15-02",
+"Thiện Minh",
+"Con nít trước. Bà cụ ngồi trong. Ai có dây thì quăng lên đây.",
+1.0,
+1.0,
+0.1
+],
+[
+"15-03",
+"Thiện Minh",
+"Anh. Cái anh gõ cửa. Đứng đó làm gì.",
+0.7,
+0.88,
+-0.3
+],
+[
+"15-04",
+"Thiện Minh",
+"Còn mười sáu chỗ. Ai cười to nhất thì ngồi gần máy sưởi.",
+0.7,
+0.88,
+-0.3
+],
+[
+"15-05",
+"Thiện Minh",
+"Tôi đếm hai hàng ghế. Mười sáu. Vừa đủ. Tôi đâu có tính trước.",
+0.7,
+0.88,
+-0.3
+],
+[
+"15-06",
+"Thiện Minh",
+"Ngồi xích vô. Chật thì ấm.",
+0.7,
+0.83,
+-0.45
+],
+[
+"16-01",
+"Thiện Minh",
+"Nghe không.",
+0.75,
+0.84,
+-0.4
+],
+[
+"16-02",
+"Thiện Minh",
+"Hết rung. Bảy ngày nay, lần đầu tiên nó im.",
+0.75,
+0.84,
+-0.4
+],
+[
+"16-03",
+"Thiện Minh",
+"Bụi. Bụi bay lên trời.",
+0.85,
+0.9,
+-0.1
+],
+[
+"16-04",
+"Thiện Minh",
+"Tôi tưởng đó là mây. Rồi tôi tưởng đó là trời.",
+0.9,
+0.92,
+0
+],
+[
+"16-05",
+"Thiện Minh",
+"Nó có đường ghép. Trời thì làm gì có đường ghép.",
+0.9,
+0.92,
+0
+],
+[
+"16-06",
+"Thiện Minh",
+"Tôi đo được nó. Tôi chỉ không biết mình đang đo cái gì.",
+0.75,
+0.84,
+-0.45
+],
+[
+"17-01",
+"Thiện Minh",
+"Không ai cười nữa.",
+0.7,
+0.88,
+-0.3
+],
+[
+"17-02",
+"Thiện Minh",
+"Giữ cửa giúp tôi. Nó hay rơi.",
+0.7,
+0.88,
+-0.3
+]
+]
