@@ -6,12 +6,21 @@ import do_dung as DD, chuyen_dong as CD
 AM, AF, YM, YF, OM, OF = 'middleage_asian_male', 'middleage_asian_female', 'young_asian_male', 'young_asian_female', 'old_asian_male', 'old_asian_female'
 DEN = (.020, .013, .010); NAU = (.045, .024, .014); MUOI = (.17, .155, .145); BAC = (.46, .44, .41)
 def co_ban(ma, tao, toc=('short04', 'vuot', {}), da={}, mau_toc=DEN, giay=('shoes04', (.050, .036, .026)), rig=None):
-    N = Nguoi(ma).tao(ten_rig=rig, **tao); N.co_mat(); G.da(N, **{**dict(nhan=(.74, .60, .48)), **da}); G.mat_uot(N); key, kieu, kw = toc; N.them_do('hair', key, 'Hair'); N.key_toc = key; T.ha_rang(N, .0042, .0036); key.startswith('bob') and T.ep_toc(N, key); cat = key in ('bob01', 'bob02', 'long01', 'braid01'); cat and T.mo_mat(N, key, .027 if key in ('braid01', 'bob01') else .040); buoc = T.mep_buoc(N, key) if key.startswith('ponytail') else None; buoc and T.cat_the(N, key, .002); T.nen_da_dau(N, key, mau_toc)
+    N = Nguoi(ma).tao(ten_rig=rig, **tao); N.co_mat(); G.da(N, **{**dict(nhan=(.74, .60, .48)), **da}); G.mat_uot(N); key, kieu, kw = toc; N.them_do('hair', key, 'Hair'); N.key_toc = key; T.ha_rang(N, .0042, .0036); key.startswith('bob') and T.ep_toc(N, key); cat = key in ('bob01', 'bob02', 'long01', 'braid01'); cat and T.mo_mat(N, key, .027 if key in ('braid01', 'bob01') else .040); buoc = T.mep_buoc(N, key) if key.startswith('ponytail') else None; buoc and T.cat_the(N, key, .002); T.nen_da_dau(N, key, mau_toc); max(mau_toc) > .12 and long_may(N, [q * .72 for q in mau_toc])
     if kieu == 'dai': T.toc_dai(N, key, mau=mau_toc, **{**dict(goc_buoc=buoc), **kw})
     else: G.toc_soi(N, key, kieu, mau=mau_toc, **{'the_an': not cat, **(dict(ben=.0055, giu=.60, kin=True, xa=.021) if key in ('short02', 'short03') else {}), **kw})
     if cat: T.cat_the(N, key, {'braid01': .006, 'bob01': .021}.get(key, .010))
     if giay: o = N.them_do('clothes', giay[0], 'Clothes'); o.data.materials.clear(); o.data.materials.append(vai_moi(N, 'giay', giay[1], ban=.4, bac=.4, nhau=.25, nham=.62, det=300))
     return N
+def long_may(N, mau):
+    """Lông mày của người tóc bạc: cùng tông tóc, sẫm hơn một chút."""
+    for k, o in N.phu.items():
+        if not k.startswith('eyebrow'): continue
+        for m in o.data.materials:
+            for n in m.node_tree.nodes:
+                if n.type == 'BSDF_PRINCIPLED':
+                    for l in list(n.inputs['Base Color'].links): m.node_tree.links.remove(l)
+                    n.inputs['Base Color'].default_value = (*mau, 1)
 def dang(N):
     for b in N.rig.pose.bones: b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = (1, 0, 0, 0)
     CD.dang_dung(N, lech=1.0 if sum(map(ord, N.ma)) % 2 else -.7); return CD.chan_phang(N)

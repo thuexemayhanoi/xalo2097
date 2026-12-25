@@ -14,7 +14,7 @@ BIEU_CAM = {
  'ngac_nhien': {B+'up': .75, B+'inner-up': .75, B+'extern-up': .25, E+'opened-up': .8, M+'open': .30, M+'protusion': .18},
  'ghe_tom': {N+'elevation': .95, N+'compression': .5, B+'down': .55, E+'slit': .40, M+'elevation': .45, M+'depression': .25},
  'dau_don': {B+'down': .75, B+'inner-up': .45, E+'slit': 1.0, M+'part-later': .42, M+'upward-retraction': .18, N+'elevation': .5, 'neck-platysma': .15},
- 'met_moi': {E+'closure': .52, B+'inner-up': .60, M+'depression': .42, M+'parling': .38, M+'open': .05, N+'depression': .25},
+ 'met_moi': {E+'closure': .36, B+'inner-up': .60, M+'depression': .42, M+'parling': .38, M+'open': .05, N+'depression': .25},
  'nghi_ngo': {B+'left-extern-up': .95, B+'left-up': .45, B+'right-down': .70, E+'right-slit': .45, E+'left-slit': .12, M+'pursing': .22, M+'compression': .22},
  'quyet_tam': {B+'down': .42, B+'extern-up': .30, E+'slit': .16, M+'compression': .62, M+'elevation': .10, N+'dilatation': .55},
 }

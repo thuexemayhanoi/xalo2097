@@ -110,9 +110,7 @@ def lot_nguc(s, o, mt, rong=.075):
     for g in [s.body.vertex_groups[t] for t in ten if t in s.body.vertex_groups]:
         if g.name == 'body' or 'helper' in g.name.lower(): continue
         g.remove(sorted(C)); n += 1
-    me.materials.append(mt); k = len(me.materials) - 1
-    for f in me.polygons:
-        if all(v in C for v in f.vertices): f.material_index = k
+    zc = z1 - .026; lop(s, 'ao_lot', s.body, lambda p, w: abs(p.x) < rong + .012 and p.y < .03 and z0 - .02 < p.z < zc + .030 * (p.x / rong) ** 2, mt, phong=.0022, day=.0012)   # áo lót là lớp riêng, cổ tròn đã nắn mép; phía trên cổ áo là da
     print('LOT_NGUC', s.ma, len(C), ten, n, flush=True)
 def vai_moi(s, ten, mau, **kw): m = G.vai(G.vl(s, ten, mau, .85), mau=mau, bo_anh=True, **kw); m.use_fake_user = True; return m   # MPFB dọn vật liệu chưa gán, phải giữ tới lúc mặc
 def _nguon(s, ao=True, tay=True):
@@ -388,7 +386,26 @@ def moc_mieng(s):
         while i + 1 < len(Y) and (Y[i + 1] - Y[i]) * dau >= -1e-6: i += 1
         ra.append(float(H[i])); dau = -dau
     return ra
-def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma=.6, seed=3, xuong='jaw'):
+def theo_mieng(s, q, Q, il):
+    """Râu đi theo miệng: mỗi sợi dời cùng chỗ da mọc ra nó theo từng đơn vị biểu cảm; đoạn nằm trên môi được môi đẩy ra trước nên môi không chọc qua ria."""
+    n, pt, _ = Q.shape; P = G.hinh_goc(s); FF = [tuple(f.vertices) for f in s.body.data.polygons if max(f.vertices) < 13380]; FD = [tuple(f.vertices) for f in s.body.data.polygons if max(f.vertices) < 13380 and f.material_index not in il]; V = [Vector(p) for p in P[:13380]]
+    def bam(X, F):
+        bv = BVHTree.FromPolygons(V, F); I = np.zeros((len(X), 4), int); W = np.zeros((len(X), 4))
+        for i, p in enumerate(X):
+            h, _, k, _ = bv.find_nearest(Vector(p)); f = F[k]; w = np.array([1 / ((h - V[v]).length + 1e-5) ** 2 for v in f]); m = min(4, len(f)); I[i, :m] = f[:m]; W[i, :m] = w[:m] / w[:m].sum()
+        return I, W
+    Ir, Wr = bam(Q[:, 0], FD); Ip, Wp = bam(Q.reshape(-1, 3), FF); cd = q.data; nt = bpy.data.node_groups.new(f'{s.ma}_theo_mieng', 'GeometryNodeTree'); it = nt.interface; it.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry'); it.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry'); N, K = nt.nodes, nt.links; vao, ra = N.new('NodeGroupInput'), N.new('NodeGroupOutput'); tong = None; day = []
+    for u in G.DON_VI:
+        if not u.startswith(('mouth', 'nose', 'neck')): continue
+        D = s.delta[u]; R_ = (D[Ir] * Wr[:, :, None]).sum(1); Y = (D[Ip][:, :, 1] * Wp).sum(1).reshape(n, pt); O = np.repeat(R_[:, None], pt, 1); O[:, :, 1] = np.minimum(O[:, :, 1], Y)
+        if np.abs(O).max() < 2e-4: continue
+        a = cd.attributes.new('bc_' + u, 'FLOAT_VECTOR', 'POINT'); a.data.foreach_set('vector', O.astype(np.float32).ravel()); sk = it.new_socket('bc_' + u, in_out='INPUT', socket_type='NodeSocketFloat'); day.append((u, sk.identifier)); at = N.new('GeometryNodeInputNamedAttribute'); at.data_type = 'FLOAT_VECTOR'; at.inputs['Name'].default_value = 'bc_' + u; m = N.new('ShaderNodeVectorMath'); m.operation = 'SCALE'; K.new(at.outputs[0], m.inputs[0]); K.new(vao.outputs['bc_' + u], m.inputs['Scale'])
+        if tong is None: tong = m.outputs[0]
+        else: c = N.new('ShaderNodeVectorMath'); c.operation = 'ADD'; K.new(tong, c.inputs[0]); K.new(m.outputs[0], c.inputs[1]); tong = c.outputs[0]
+    sp = N.new('GeometryNodeSetPosition'); K.new(vao.outputs[0], sp.inputs['Geometry']); K.new(tong, sp.inputs['Offset']); K.new(sp.outputs[0], ra.inputs[0]); md = q.modifiers.new('theo_mieng', 'NODES'); md.node_group = nt
+    for u, k in day: md[k] = 0.0; dr = q.driver_add(f'modifiers["theo_mieng"]["{k}"]').driver; dr.type = 'SUM'; v = dr.variables.new(); v.targets[0].id_type = 'KEY'; v.targets[0].id = s.body.data.shape_keys; v.targets[0].data_path = f'key_blocks["bc_{u}"].value'
+    print('RAU', s.ma, n, 'đơn vị theo miệng', len(day), flush=True); return q
+def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma=.6, seed=3, xuong='head'):
     """Râu từng sợi: ria mép, cằm, quai hàm; dai = (ria, cằm)."""
     G_ = np.random.default_rng(seed); P = G.hinh_goc(s); L, Rr = G.moc_mat(s); d = (L - Rr).length; c = (L + Rr) / 2; y = c.y - .02; F = [q for q in s.body.data.polygons if max(q.vertices) < 13380 and c.z - 2.3 * d < P[q.vertices[0]][2] < c.z - .5 * d and P[q.vertices[0]][1] < c.y + .075]; moi = {sl.name: i for i, sl in enumerate(s.body.material_slots)}; il = {i for k, i in moi.items() if 'lips' in k or 'mouth' in k}; F = [q for q in F if q.material_index not in il]; T = np.array([(q.vertices[0], q.vertices[i], q.vertices[i + 1]) for q in F for i in range(1, len(q.vertices) - 1)]); A, B, C = P[T[:, 0]], P[T[:, 1]], P[T[:, 2]]; nr = np.cross(B - A, C - A); ar = np.linalg.norm(nr, axis=1); nr /= ar[:, None] + 1e-12; m = n * 14; k = G_.choice(len(T), m, p=ar / ar.sum()); u, v = np.sqrt(G_.random(m)), G_.random(m); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Z = nr[k]
     x_, h = np.abs(X[:, 0]) / d, (c.z - X[:, 2]) / d; h_mui, h_mt, h_m, h_md, h_c = moc_mieng(s); print('MIENG', [round(q, 2) for q in (h_mui, h_mt, h_m, h_md, h_c)], flush=True); mep = np.interp(x_, [0, .28, .44, .56, .74, .98, 1.14, 1.30], [h_c + .02, h_c, h_c - .06, h_m - .04, h_m - .18, .72, .30, -.2]); mem = lambda t: np.clip(t, 0, 1); a = ria * mem((h - h_mui - .005) / .03) * mem((h_mt - .015 + (h_m - h_mt + .10) * mem((x_ - .22) / .28) - h) / .04) * mem((.58 - x_) / .08) * mem((x_ - .015) / .03 + .4); b = cam * mem((h - mep) / .12) * mem((.62 - x_) / .12); e = ma * mem((h - mep) / .14) * mem((x_ - .40) / .14) * mem((c.y + .070 - X[:, 1]) / .012); w = np.maximum(np.maximum(a, b), e); ok = G_.random(m) < mem(w * (.75 + .5 * G_.random(m))); X, Z, a, b, e, x_, h = (q[ok][:n] for q in (X, Z, a, b, e, x_, h)); n = len(X); lc = dai[1] * (.30 + .70 * np.exp(-(x_ / .42) ** 2)) * (.55 + .45 * mem((h - 1.3) / .45)); l = np.where(a > np.maximum(b, e) * .99, dai[0], lc) * G_.uniform(.45, 1.12, n); cum = np.stack([np.sin(X[:, 0] * 210 + 1.3) * .22, np.sin(X[:, 0] * 160 + X[:, 2] * 120) * .16, np.zeros(n)], 1); D = Z * .55 + np.stack([np.sign(X[:, 0]) * np.where(a > np.maximum(b, e), .60, .10) - X[:, 0] * 6 * (b > .3), np.full(n, -.06), np.full(n, -1.0)], 1) + cum + G_.normal(0, .15, (n, 3)); D /= np.linalg.norm(D, axis=1)[:, None]; pt = 7; Q = np.zeros((n, pt, 3)); p = X - Z * .0008
@@ -398,7 +415,7 @@ def rau_soi(s, n=7000, dai=(.010, .030), mau=(.42, .40, .37), ria=1., cam=1., ma
         for j in range(1, pt):
             p = Vector(Q[i, j]); h_, nn, _, dd = bv.find_nearest(p); nn = nn if h_ else None; cao_ = .0005 + .0004 * j
             if nn is not None and dd < .02 and (p - h_).dot(nn) < cao_: Q[i, j:] += np.array(nn) * (cao_ - (p - h_).dot(nn))
-    q = _soi(s, 'rau_soi', Q, mau, .00010); return bo_xuong(s, q, xuong)
+    q = _soi(s, 'rau_soi', Q, mau, .00010); theo_mieng(s, q, Q, il); return bo_xuong(s, q, xuong)
 def toc_dai(s, key, n=15000, lon=0., so_lon=420, bay=.075, mau=(.020, .013, .010), dai=(.10, .19), seed=5, pt=12, phan_ngoi=0., ban_kinh=.00011, buoc_toc=None, goc_buoc=None):
     """Tóc dài từng sợi chạy trên bề mặt kiểu tóc CC0: rẽ ngôi, xuôi theo trọng lực; goc_buoc = điểm buộc thì sợi phần sọ hướng về đó."""
     G_ = np.random.default_rng(seed); o = s.phu[key]; H = G.hinh_goc(s, o); FF = [tuple(q.vertices) for q in o.data.polygons]; bv = BVHTree.FromPolygons([Vector(p) for p in H], FF); al = G.anh_alpha(o); T = np.array([(q[0], q[i], q[i + 1]) for q in FF for i in range(1, len(q) - 1)]); tf = np.array([k for k, q in enumerate(FF) for _ in range(1, len(q) - 1)]); A, B, C = H[T[:, 0]], H[T[:, 1]], H[T[:, 2]]; ar = np.linalg.norm(np.cross(B - A, C - A), axis=1); L, Rr = G.moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .088, L.z + .012)); k = G_.choice(len(T), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Q = np.zeros((n, pt, 3)); giu = np.zeros(n, bool); buoc = np.array(goc_buoc) if goc_buoc is not None else None; ng = G_.uniform(.0004, .0052, n) * G_.uniform(.4, 1, n); bay_ = G_.random(n) < bay; ng[bay_] += G_.uniform(.002, .011, int(bay_.sum()))
@@ -413,6 +430,8 @@ def toc_dai(s, key, n=15000, lon=0., so_lon=420, bay=.075, mau=(.020, .013, .010
             if dd < .02: n2 = n2 if n2.dot(nn) > 0 else -n2; p, nn = h.lerp(q, .15), n2
             else: p = q
     Q = Q[giu]
+    if key.startswith('ponytail'):   # chân tóc trước trán: mép lượn, hai góc bo tròn, thưa dần ra ngoài
+        X0_ = Q[:, 0]; tr_ = (X0_[:, 1] < L.y + .085) & (X0_[:, 2] > L.z + .030); xm = np.percentile(np.abs(X0_[tr_, 0]), 98); bx = np.linspace(-xm, xm, 25); zb = np.array([np.percentile(X0_[tr_ & (np.abs(X0_[:, 0] - x) < xm / 14), 2], 2) for x in bx]); hh = X0_[:, 2] - np.interp(X0_[:, 0], bx, zb); x = X0_[:, 0]; ngu = .0035 + .0022 * np.sin(x * 210 + 1.1) + .0018 * np.sin(x * 470 + 2.3) + .0012 * np.sin(x * 990) + .013 * np.clip((np.abs(x) / xm - .66) / .34, 0, 1) ** 1.6; Q = Q[~(tr_ & (hh < ngu + G_.exponential(.0022, len(Q))))]
     if lon:   # gom thành lọn: càng về ngọn càng chụm vào sợi đầu lọn, lọn dài ngắn khác nhau
         from mathutils.kdtree import KDTree
         dl = G_.choice(len(Q), min(so_lon, len(Q)), replace=False); kd = KDTree(len(dl)); [kd.insert(Vector(Q[i, 0]), j) for j, i in enumerate(dl)]; kd.balance(); gan = np.array([kd.find(Vector(q[0]))[1] for q in Q]); w = (np.linspace(0, 1, pt) ** 1.3 * lon)[None, :, None] * G_.uniform(.6, 1.1, len(Q))[:, None, None]; cat = G_.uniform(.80, 1.0, len(dl))[gan] * G_.uniform(.90, 1.0, len(Q)); Q = Q + (Q[dl][gan] - Q) * np.clip(w, 0, .92); tt = np.linspace(0, 1, pt); Q = np.stack([[np.interp(tt * cat[i], tt, Q[i, :, k]) for k in range(3)] for i in range(len(Q))]).transpose(0, 2, 1)
