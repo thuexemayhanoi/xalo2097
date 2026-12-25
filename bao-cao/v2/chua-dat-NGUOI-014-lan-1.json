@@ -1,0 +1,39 @@
+[
+ {
+  "ma": "NGUOI-014",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 12,
+   "ky_thuat": 8,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách 34 khung clip đi ngồi, 18 khung clip biểu cảm; đặt cạnh V1, Trâu Sắt và NGUOI-001, 005, 010, 012. Không dựng thêm ảnh thử. V1 đã Đạt trong Excel.",
+   "Đúng vai: đàn ông châu Á trung niên, áo khoác y tế xanh, túi y tế, băng tay, ống nghe, đèn khám. Thu 160 px và đen trắng vẫn nhận ra. Dấu trên túi là chữ thập xanh lá, băng tay xanh lá dấu trắng; không có chữ thập đỏ, logo, cờ, địa danh thật.",
+   "TAY XUYÊN TÚI: đo điểm bàn tay, tay áo phải trong khối túi dày 86 đến 95 mm. Lúc đứng (khung 1 đến 240): 275/1.587 điểm bàn tay sâu tới 41 mm, 1.703 điểm tay áo sâu tới 46 mm, tức xuyên giữa túi. Lúc đi: bàn tay nằm trong túi từ khung 267 đến 281 của chu kỳ 26 khung, nhiều nhất khung 273 (806/1.587 điểm, sâu 43 mm). Khung 331 còn dính, từ 351 trở đi hết.",
+   "Lỗi trên thấy bằng mắt thường: preview (ống tay cắm vào nắp túi), 4/8 góc xoay (bàn tay thò dưới đáy túi, mảng tay áo xanh lòi ra mặt trước túi) và clip đi.",
+   "Chữ thập trên túi có ô vuông đen ở giữa, thấy ở mọi góc bên phải và trong clip.",
+   "Ống nghe và đèn khám xuyên nắp túi ngực: lưới ống cắt lưới hai túi ở cả 11 khung đã đo (52 đến 86 cặp mặt mỗi túi), đèn cắt túi phải (36 đến 56 cặp); preview thấy ống chui vào nắp rồi lòi ra giữa thân túi.",
+   "Dây đeo không chìm vào áo hay cổ khi đứng, đi, ngồi yên (chỉ khung 356 chìm 16 mm, dưới 1% điểm). Băng tay cách áo trung vị 3 mm, dấu cộng cách áo 5 đến 6 mm, đi theo tay đúng.",
+   "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung, riêng khung vừa chạm đất lướt 31,5 mm; đế lún sàn tối đa 9 mm. Ngồi: giày đứng yên (trung vị 2,6 mm), mông lún thùng 24 mm. Túi chìm thùng gỗ 25 mm khi ngồi yên, 31 mm lúc chạm.",
+   "15 biểu cảm sáng rõ, đọc được, khác nhau từ 3,1 mm; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn, quyết tâm với mỉm cười. Chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; A, O, Ô, U, I rõ.",
+   "Nếp nhăn trán và đuôi mắt đã nằm đúng chỗ. Mắt có hồn, tai, cổ sạch.",
+   "Mở được .blend: ảnh đã gói đủ, hệ mét, đáy z = 0, mặt về -Y, 163 xương, 34 cơ mặt, object nhân vật đều có tiền tố mã (chỉ phòng nền dùng NG_nen). Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Nguồn MakeHuman/MPFB CC0 và phần tự dựng có ghi.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Cánh tay và bàn tay phải xuyên giữa túi khi đứng và hơn nửa chu kỳ đi. phu_kien.py tui_deo() (dòng 95) đặt túi theo thân áo bằng T.cay(s, True, False), bỏ qua cánh tay, đúng chỗ tay buông. Sửa: đưa túi ra sau hông phải, áp phẳng lưng dưới. Vị trí đã thử bằng phép đo, chưa dựng: tâm túi x = -0,06, y = +0,20, z = 0,94 đến 0,98 m, mặt có dấu quay ra sau, cỡ khoảng 0,22 × 0,20 × 0,074 m; khi đó tay cách túi ít nhất 18 mm, áo cách 9 mm, túi không chìm thùng gỗ. Phải dời hai điểm cuối của quai theo. Muốn giữ túi bên hông thì phải dạng tay phải ra khoảng 9 cm và giảm biên độ vung.",
+   "[MÃ CHUNG] tui_deo() còn dùng cho túi giỏ và ống thư trong ng_quan.py (NGUOI-024, NGUOI-030), nên đo tay với túi trước khi dựng các mã đó. Nên thêm phép đo tay trong túi vào thu_xuyen.py, ngưỡng 5 mm.",
+   "[MÃ CHUNG] Ô đen giữa chữ thập: tui_deo() dòng 'if dau' đặt hai thanh L.box cùng độ dày, cùng mặt phẳng nên hai mặt trùng nhau. Sửa: cho một thanh nhô thêm 0,4 mm hoặc dựng một hình chữ thập liền.",
+   "[RIÊNG] Ống nghe và đèn khám xuyên nắp túi ngực. ng_phu.py _ong_nghe (dòng 48) và n014 (dòng 47): bam_truoc chỉ dò mặt áo, hai túi tạo sau. Sửa: tạo túi trước rồi đẩy ống ra ngoài mặt túi thêm 14 đến 16 mm, hoặc dời túi ra x = ±0,115; đèn cài mép ngoài nắp túi, không cắm xuyên.",
+   "[RIÊNG, NHẸ] Túi chìm thùng gỗ 25 mm khi ngồi (hết nếu dời túi như trên). Mặt gần giống Khải (NGUOI-001), hai người lại đi chung đoàn: nên thêm tóc mai bạc hoặc kính. Vài sợi tóc lạc và mảng đỏ ở giữa chân tóc; chấm răng trắng lộ ở hai khóe miệng khi miệng khép (can-mat)."
+  ],
+  "nhan_xet": "Chưa đạt ngưỡng 70. Mặt, biểu cảm, áo khoác và dáng đi tốt, nhìn ra ngay bác sĩ của đoàn. Trả lại vì tay phải xuyên giữa túi y tế ở ảnh chính, bảng xoay và clip đi, mà túi là món bắt buộc của mã này. Chỉ cần dời túi, sửa chữ thập và ống nghe rồi dựng lại; phần mặt và chuyển động giữ nguyên.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
