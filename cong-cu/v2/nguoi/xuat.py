@@ -161,7 +161,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
     sc.frame_set(1); mac(bo_goc); NH = []
     if nhe:
         for i, q in enumerate(Ls):
-            q.rig.data.pose_position = 'REST'; bpy.context.view_layer.update(); n, o = ban_nhe(q, f'{ma}_nhe_{i + 1}'); q.rig.data.pose_position = 'POSE'; NH.append((n, o)); c = bpy.data.collections.get(f'{ma}_ban_nhe') or bpy.data.collections.new(f'{ma}_ban_nhe')
+            q.rig.data.pose_position = 'REST'; bpy.context.view_layer.update(); n, o = ban_nhe(q, f'{ma}_nhe_{i + getattr(q, "so_dau", 1)}'); q.rig.data.pose_position = 'POSE'; NH.append((n, o)); c = bpy.data.collections.get(f'{ma}_ban_nhe' + getattr(q, 'chu_goi', '')) or bpy.data.collections.new(f'{ma}_ban_nhe' + getattr(q, 'chu_goi', ''))
             if c.name not in sc.collection.children: sc.collection.children.link(c)
             [k.objects.unlink(o) for k in list(o.users_collection)]; c.objects.link(o)
         an = [(o, o.hide_render) for q in Ls for o in q.rig.children_recursive]; [setattr(o, 'hide_render', True) for o, _ in an]; [setattr(o, 'hide_render', False) for _, o in NH]; sc.frame_set(275); p = Vector((xg, N.rig.location.y, cao * .49)); P.sang(p, 1.25); P.ngam(p, cao * 3.25, -20, 4, 50); P.chup(out / 'ban-nhe-dam-dong.png', 960, 540, 10); [setattr(o, 'hide_render', h) for o, h in an]; sc.frame_set(1)

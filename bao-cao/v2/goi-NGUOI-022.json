@@ -1,0 +1,76 @@
+[
+ {
+  "ma": "NGUOI-022b",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 3 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong; xem 12 khung clip biểu cảm và khoảng 20 khung đi, ngồi; so với preview và can-mat của bản gốc.",
+   "Clip giải mã không lỗi: biểu cảm 480x480, 240 khung, 10 giây; đi và ngồi 720x440, 124 khung, 5,17 giây; cùng 24 hình/giây.",
+   "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, chiều cao lưới 1,605 / 1,551 / 1,594 m, mặt nhìn về -Y, đáy z = 0 khi đứng; đo 8 khung (đứng, đi, ngồi) đế giày lệch tối đa 1,3 mm.",
+   "Có bộ sưu tập NGUOI-022_ban_4, _5, _6 và NGUOI-022_ban_nhe. Bản nhẹ đủ 3 người, 38.275 tam giác, mỗi người khoảng 12.760, có xương và 139 nhóm trọng số.",
+   "Không thiếu ảnh, không thư viện ngoài, không nút lỗi, không lưới trống vật liệu. Vật thể nhân vật đều có tiền tố NGUOI-022; đèn, máy quay, nền mang tên NG_nen_*.",
+   "So tên với bản gốc: người, xương, tóc, vật liệu không trùng. Trùng bộ sưu tập NGUOI-022_ban_nhe, vật thể NGUOI-022_nhe_1 đến _3 và 3 hoạt ảnh tên chung (KeyAction, Key.005Action, Key.011Action).",
+   "Phiếu 2.3: thu nhỏ vẫn phân biệt được ba người và khác người 1 đến 3; đen trắng tách nền; màu hợp; chất liệu đạt một phần. Chưa đặt cạnh Trâu Sắt. Chưa đo tay lún vào quần áo.",
+   "Sau khi chấm: tên bản nhẹ trùng đã được đổi theo số người, mục lenh đã sửa"
+  ],
+  "loi_con_lai": [
+   "1. LỖI CHÍNH: người 4 thủng tóc trên trán, lộ mảng da màu cam giữa mái. Thấy ở can-mat, mọi ô khẩu hình, cả clip biểu cảm, vẫn thấy ở preview và clip đi, ngồi. Sửa: phủ thêm sợi hoặc tô màu da đầu ở chân mái.",
+   "2. Người 4 dễ nhìn thành nam: tóc rất ngắn, vai rộng, áo thùng thình. Người 6 cũng hơi trung tính. Sửa: thu vai, thêm tóc mai hoặc kiểu tóc nữ rõ hơn.",
+   "3. Người 5 tóc bob gần giống người 1; mặt hai người cũng gần nhau. Phân biệt chủ yếu nhờ áo len và tạp dề. Mái thưa, từng sợi như vẽ bút, tóc mờ nhòe ở viền.",
+   "4. Tạp dề người 5: khi đi vạt gãy lệch, khi ngồi góc vải nhọn cứng chìa ra; nhìn từ sau thấy vạt như tấm bìa.",
+   "5. Cười lớn: răng xám, có khe tối. Khẩu hình tròn môi thấy răng xám đen.",
+   "6. Khăn người 6 cứng, mép răng cưa; quai ba lô người 4 có đốm trắng trên vai.",
+   "7. Bản nhẹ: tóc người 4 và 5 như mũ bảo hiểm, người 5 bị tóc che một mắt; chỉ dùng hậu cảnh.",
+   "8. Bản nhẹ đặt số 1 đến 3 trong khi người là 4 đến 6, trùng tên với bản gốc. Nạp chung thì Blender tự thêm .001, gọi theo tên dễ lấy nhầm người. Sửa: đổi thành nhe_4 đến nhe_6.",
+   "9. status.json: lệnh dựng ghi NGUOI-022, phải là NGUOI-022b (tệp .py thì đúng); chưa có mục loi_con_lai.",
+   "10. Clip biểu cảm và khẩu hình chỉ có người 4."
+  ],
+  "nhan_xet": "Ba người khác nhau rõ về tóc, mũ, áo và đồ mang; dùng được cho đám đông ở trung cảnh và viễn cảnh. Nên vá mảng da lộ trên tóc người 4 trước khi quay gần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-022c",
+  "diem": {
+   "nhan_ra": 15,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 2 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong; xem 12 khung clip biểu cảm và khoảng 20 khung đi, ngồi; so với preview và can-mat của bản gốc và gói b.",
+   "Clip giải mã không lỗi: biểu cảm 480x480, 240 khung, 10 giây; đi và ngồi 720x440, 124 khung, 5,17 giây; cùng 24 hình/giây.",
+   "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, chiều cao lưới 1,681 / 1,660 m, mặt nhìn về -Y, đáy z = 0 khi đứng; đo 8 khung (đứng, đi, ngồi) đế giày lệch tối đa 1,9 mm.",
+   "Có bộ sưu tập NGUOI-022_ban_7, _8 và NGUOI-022_ban_nhe. Bản nhẹ đủ 2 người, 25.520 tam giác, có xương và 139 nhóm trọng số.",
+   "Không thiếu ảnh, không thư viện ngoài, không nút lỗi, không lưới trống vật liệu. Vật thể nhân vật đều có tiền tố NGUOI-022; đèn, máy quay, nền mang tên NG_nen_*.",
+   "So tên với bản gốc và gói b: người, xương, tóc, vật liệu không trùng. Trùng bộ sưu tập NGUOI-022_ban_nhe, vật thể NGUOI-022_nhe_1 và _2, 2 hoạt ảnh tên chung (KeyAction, Key.005Action).",
+   "Phiếu 2.3: thu nhỏ vẫn phân biệt được nhờ khăn cam, thắt lưng đồ nghề, kính và áo đỏ; đen trắng tách nền; màu hợp; chất liệu đạt một phần. Chưa đặt cạnh Trâu Sắt. Chưa đo tay lún vào quần áo.",
+   "Sau khi chấm: tên bản nhẹ trùng đã được đổi theo số người, mục lenh đã sửa"
+  ],
+  "loi_con_lai": [
+   "1. LỖI CHÍNH: lặp kiểu đầu. Nhìn từ trước, người 7 và 8 đều là khối tóc bob sẫm ôm má, giống người 1 và 5; tám người thì bốn người cùng dáng đầu. Người 8 gần như người 1 đeo kính. Sửa: người 7 vuốt tóc gọn ra sau cho đúng kiểu tết, người 8 đổi kiểu hoặc màu tóc.",
+   "2. Người 7: bím tóc sau lưng rõ nhưng phía trước vẫn là tóc bob phồng, hai phần không ăn nhau. Có mảng tóc nâu nhòe trên má phía trái ảnh, thấy ở can-mat và mọi ô khẩu hình.",
+   "3. Mái tóc cả hai người lộ mảng trán sáng, sợi thưa ngắn như vẽ bút; người 8 có thẻ tóc nhọn ở thái dương phía phải ảnh.",
+   "4. Kính người 8: càng kính cụt, thò ra ngoài tóc hai bên và lóe trắng, không chạy về tai.",
+   "5. Quai túi người 8 như dây thừng, gãy khúc trước ngực và hằn vào áo; túi cứng, treo xa lưng khi đi và ngồi.",
+   "6. Vai người 7 rộng, áo phồng tròn, dáng hơi nam. Khăn cam dày và cứng.",
+   "7. Cười lớn: răng xám, có khe tối. Khẩu hình tròn môi thấy răng xám đen.",
+   "8. Bản nhẹ: tóc như mũ bảo hiểm, kính người 8 mờ một bên; chỉ dùng hậu cảnh.",
+   "9. Bản nhẹ đặt số 1, 2 trong khi người là 7, 8, trùng tên với bản gốc và gói b. Nạp chung thì Blender tự thêm .001, gọi theo tên dễ lấy nhầm người. Sửa: đổi thành nhe_7, nhe_8.",
+   "10. status.json: lệnh dựng ghi NGUOI-022, phải là NGUOI-022c (tệp .py thì đúng); chưa có mục loi_con_lai. Clip biểu cảm và khẩu hình chỉ có người 7."
+  ],
+  "nhan_xet": "Hai người dùng được cho đám đông nhờ quần áo và phụ kiện khác hẳn. Mục đích bớt lặp mới đạt một phần vì kiểu tóc nhìn từ trước vẫn trùng người 1 và 5.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -60,7 +60,7 @@ def n036(tam):   # ông cụ 80 tuổi: gầy, hói trán, chống gậy gỗ
 
 # ---------- thêm người cho đám đông: 021 (nam) và 022 (nữ), số 4 đến 8 ----------
 def _nhom(ma, L, dau, cao):
-    for i, N in enumerate(L): dang(N); N.rig.location.x = .76 * (i - (len(L) - 1) / 2); ten_nhom(N, f'{ma}_ban_{dau + i}')
+    for i, N in enumerate(L): dang(N); N.rig.location.x = .76 * (i - (len(L) - 1) / 2); ten_nhom(N, f'{ma}_ban_{dau + i}'); N.so_dau = dau; N.chu_goi = '_b' if dau == 4 else '_c'
     return L, dict(cao=cao, nhe=True)
 def _ng(ma, k, *a, **kw): N = co_ban(f'{ma}_{k}', *a, rig=f'{ma}_rig_{k}', **kw); D, V = _bo(N); return N, D, V
 def n021b(tam):

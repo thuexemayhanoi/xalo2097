@@ -1,0 +1,86 @@
+{
+  "ma": "NGUOI-022",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
+  "so_ban": 2,
+  "tam_giac_luoi_goc": [
+    116200,
+    159304
+  ],
+  "chieu_cao_m": [
+    1.681,
+    1.661
+  ],
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 2,
+  "soi_toc": [
+    14825,
+    16986
+  ],
+  "truot_ban_chan_mm": 2.58,
+  "sai_khoa_co_chan_mm": 0.05,
+  "blend_mb": 28.1,
+  "tep": [
+    "NGUOI-022.blend",
+    "ban-nhe-dam-dong.png",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15-ban-1.jpg",
+    "bieu-cam-15-ban-2.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1850,
+  "tong_giay": 2578,
+  "ram_dinh_mib": 2545.4,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-022c",
+  "ban_nhe_tam_giac": [
+    12760,
+    12760
+  ],
+  "seed": 579,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "goi": "c",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã mở cỡ gốc preview, can-mat, xoay-8-goc, 2 bảng 15 biểu cảm, khau-hinh, ban-nhe-dam-dong; xem 12 khung clip biểu cảm và khoảng 20 khung đi, ngồi; so với preview và can-mat của bản gốc và gói b.",
+    "Clip giải mã không lỗi: biểu cảm 480x480, 240 khung, 10 giây; đi và ngồi 720x440, 124 khung, 5,17 giây; cùng 24 hình/giây.",
+    "Mở .blend bằng Blender 4.3.2: hệ mét, tỉ lệ 1, chiều cao lưới 1,681 / 1,660 m, mặt nhìn về -Y, đáy z = 0 khi đứng; đo 8 khung (đứng, đi, ngồi) đế giày lệch tối đa 1,9 mm.",
+    "Có bộ sưu tập NGUOI-022_ban_7, _8 và NGUOI-022_ban_nhe. Bản nhẹ đủ 2 người, 25.520 tam giác, có xương và 139 nhóm trọng số.",
+    "Không thiếu ảnh, không thư viện ngoài, không nút lỗi, không lưới trống vật liệu. Vật thể nhân vật đều có tiền tố NGUOI-022; đèn, máy quay, nền mang tên NG_nen_*.",
+    "So tên với bản gốc và gói b: người, xương, tóc, vật liệu không trùng. Trùng bộ sưu tập NGUOI-022_ban_nhe, vật thể NGUOI-022_nhe_1 và _2, 2 hoạt ảnh tên chung (KeyAction, Key.005Action).",
+    "Phiếu 2.3: thu nhỏ vẫn phân biệt được nhờ khăn cam, thắt lưng đồ nghề, kính và áo đỏ; đen trắng tách nền; màu hợp; chất liệu đạt một phần. Chưa đặt cạnh Trâu Sắt. Chưa đo tay lún vào quần áo.",
+    "Sau khi chấm: tên bản nhẹ trùng đã được đổi theo số người, mục lenh đã sửa"
+  ],
+  "loi_con_lai": [
+    "1. LỖI CHÍNH: lặp kiểu đầu. Nhìn từ trước, người 7 và 8 đều là khối tóc bob sẫm ôm má, giống người 1 và 5; tám người thì bốn người cùng dáng đầu. Người 8 gần như người 1 đeo kính. Sửa: người 7 vuốt tóc gọn ra sau cho đúng kiểu tết, người 8 đổi kiểu hoặc màu tóc.",
+    "2. Người 7: bím tóc sau lưng rõ nhưng phía trước vẫn là tóc bob phồng, hai phần không ăn nhau. Có mảng tóc nâu nhòe trên má phía trái ảnh, thấy ở can-mat và mọi ô khẩu hình.",
+    "3. Mái tóc cả hai người lộ mảng trán sáng, sợi thưa ngắn như vẽ bút; người 8 có thẻ tóc nhọn ở thái dương phía phải ảnh.",
+    "4. Kính người 8: càng kính cụt, thò ra ngoài tóc hai bên và lóe trắng, không chạy về tai.",
+    "5. Quai túi người 8 như dây thừng, gãy khúc trước ngực và hằn vào áo; túi cứng, treo xa lưng khi đi và ngồi.",
+    "6. Vai người 7 rộng, áo phồng tròn, dáng hơi nam. Khăn cam dày và cứng.",
+    "7. Cười lớn: răng xám, có khe tối. Khẩu hình tròn môi thấy răng xám đen.",
+    "8. Bản nhẹ: tóc như mũ bảo hiểm, kính người 8 mờ một bên; chỉ dùng hậu cảnh.",
+    "9. Bản nhẹ đặt số 1, 2 trong khi người là 7, 8, trùng tên với bản gốc và gói b. Nạp chung thì Blender tự thêm .001, gọi theo tên dễ lấy nhầm người. Sửa: đổi thành nhe_7, nhe_8.",
+    "10. status.json: lệnh dựng ghi NGUOI-022, phải là NGUOI-022c (tệp .py thì đúng); chưa có mục loi_con_lai. Clip biểu cảm và khẩu hình chỉ có người 7."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "cap_nhat": "2026-12-25"
+}
