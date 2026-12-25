@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-007",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 73,
   "so_ban": 1,
   "tam_giac_luoi_goc": 130348,
   "chieu_cao_m": 1.714,
@@ -38,6 +38,37 @@
   "ram_dinh_mib": 1565.5,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-007",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[RIÊNG, NẶNG NHẤT] Bộ sạch có nẹp, cúc, hai túi ngực; bộ tả tơi mất hết, trông như chiếc áo khác. Cắt từ cảnh sạch sang cảnh rách sẽ lộ. Sửa: ng_chinh.py n007 chép thêm nẹp, cúc, túi cho bộ 2 với vật liệu so_mi_ta_toi, bỏ bớt một cúc.",
+    "[MÃ CHUNG] Đầu nẹp cúc đứng trơ giữa cổ chữ V, cúc đầu chìm. do_them.py so_mi_chi_tiet (dòng 96): đặt đỉnh nẹp ở điểm thấp nhất của cổ áo, dò bằng tia chỉ bắn vào áo (cay(s, True, False)) tại x ± 16 mm. Với 007 tính ra day_ = (.82, .06), chưa dựng thử. Dính cả NGUOI-022.",
+    "[RIÊNG] Bộ tả tơi: mặt, tay, tóc vẫn sạch; lỗ rách ở cổ tay và hai bên gối lộ mảng đen kịt; da gối đỏ cam dễ nhìn nhầm thành vết thương. Vật liệu mat_ban đã tạo trong n007 nhưng không thấy dòng nào gắn vào da (đọc mã).",
+    "[RIÊNG] Nụ cười còn hơi căng vì mày vẫn cau. Nên thêm nhếch mày và nheo mắt nhẹ vào nét mim_cuoi của nhân vật này.",
+    "[RIÊNG, NHẸ] Trán rất cao, tóc trên đỉnh loang màu nâu xám, má và mũi ửng cam. Vải áo sạch quá nhẵn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 12,
+    "phong_cach": 11,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem cỡ gốc: preview, can-mat, trang-phuc, xoay-8-goc, bieu-cam-15, khau-hinh; tách 24 khung biểu cảm, 22 khung đoạn nói, 21 khung đi và ngồi. So với V1.",
+    "Chép .blend ra thư mục khác rồi mở: đủ 7 ảnh đã gói. 110.956 tam giác hiện (tính cả phòng nền). Hệ mét, đáy z = 0, mặt về -Y, cao 1,71 m, 163 xương, 34 cơ mặt. Object đều có tiền tố mã.",
+    "Bộ tả tơi: đếm vật liệu theo mặt lưới: 25.264 mặt áo, 13.944 mặt quần, khớp bộ sạch. Quần nay vẫn xám, thấy ở trang-phuc và ảnh thử tự dựng lúc ngồi.",
+    "Nút đổi bộ trang_phuc 1 và 2 chạy đúng: áo, nẹp, cúc, túi và phần thân ẩn đều đổi theo.",
+    "preview, can-mat và trang-phuc nay đều mỉm cười; clip 10 giây cười nhiều lần, răng đều, không lòi.",
+    "Cúc áo: đo ở 5 khung đi và ngồi, năm cúc dưới nổi đều 1,5 đến 2,6 mm, không trôi nữa. Cúc trên cùng chìm vào nẹp, chỉ hiện 43%. Túi ngực không chìm, không hở quá 6 mm.",
+    "Nẹp cúc: đáy cổ chữ V ở z = 1,366 m nhưng nẹp kéo tới 1,428 m, nên 6 cm trên cùng đứng trơ trên da cổ.",
+    "15 biểu cảm khác nhau từ 3,1 mm trở lên, khoảng 12 cái đọc ra ngay. Khẩu hình A, O, Ô, U, I, M-B-P phân biệt được.",
+    "Đi: chân trụ trượt không quá 3,4 mm mỗi khung, đế lún sàn không quá 9 mm; khung vừa chạm đất bàn chân lướt 32 mm, xem clip khó thấy. Ngồi: đế giày đứng yên (không quá 2,6 mm), mông lún ghế 15 mm, lúc chạm ghế 27 mm. Tay không xuyên áo ở 24 khung đo.",
+    "Da xuyên áo: bắn tia 8 hướng, 2 độ cao, 4 khung. Bộ sạch chỉ có một chấm dưới 1 cm ở vai sát cổ áo (thấy ở preview và can-mat). Bộ tả tơi khi ngồi có da ở gối, đúng chỗ rách.",
+    "Dựng 1 ảnh thử 300×270 bộ tả tơi lúc ngồi. Thu 160 px và đen trắng: vẫn ra người đàn ông áo sơ mi, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, chuyển động đủ 24 hình thật mỗi giây (clip thử 12 hình, nhân đôi). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "162",
+  "cap_nhat": "2026-12-25"
 }

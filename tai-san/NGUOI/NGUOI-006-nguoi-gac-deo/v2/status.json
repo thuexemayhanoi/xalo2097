@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-006",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 77,
   "so_ban": 1,
   "tam_giac_luoi_goc": 161132,
   "chieu_cao_m": 1.734,
@@ -37,6 +37,37 @@
   "ram_dinh_mib": 1673.1,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-006",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[RIÊNG, NẶNG NHẤT] Lông cổ thưa, nhìn rõ nền vải trơn; giữa ngực hở một mảng hồng do mép khăn và da cổ lọt qua khe khăn lông (can-mat, khoảng điểm 515, 700, và mọi khung clip biểu cảm). Sửa: ng_chinh.py n006 tăng số sợi long_thu, nối ao_trong lên kín cổ.",
+    "[RIÊNG] Mặt đã sạm hơn nhưng vẫn đọc ra khoảng 40 tuổi, trán căng, nếp mắt nhạt; cốt truyện gọi là 'ông'. Da ngả cam đậm. Mã chung đã thêm nếp nhăn, lần dựng sau sẽ hưởng.",
+    "[MÃ CHUNG] Khăn mặt nhẵn, ít nếp, bóng nhẹ như cao su; mép trên bạc trắng. do_them.py khan_mat: nep .0025 nên lên khoảng .005, thêm nếp ngang và độ nhám vải.",
+    "[MÃ CHUNG] Thắt lưng chìm vào đùi khi ngồi. do_dung.py day_lung: thêm Shrinkwrap mặt ngoài (hàm ngoai_ao đã có).",
+    "[RIÊNG] 'Áo lông' vẫn là áo vải thô có cổ lông; gấu tay và gấu áo trơn. Miếng vá viền trắng, chưa có mũi khâu."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách 24 khung biểu cảm, 22 khung đoạn nói, 21 khung đi và ngồi. So với V1.",
+    "Chép .blend ra thư mục khác rồi mở: đủ 7 ảnh đã gói. 214.880 tam giác hiện (tính cả phòng nền). Hệ mét, đáy z = 0, mặt về -Y, cao 1,73 m, 163 xương, 34 cơ mặt. Object nhân vật đều có tiền tố mã.",
+    "Khăn che mặt: bắn tia từ ngoài vào 418 đỉnh môi và 1.473 đỉnh mặt sau khăn. Đủ 17 khẩu hình (kể cả nghỉ), 15 biểu cảm và các khung cách nhau 2 của đoạn 1-240 và 261-391: không đỉnh nào chòi ra. Môi cách mặt ngoài khăn ít nhất 5,6 mm, da mặt 4,6 mm.",
+    "Đối chứng: khóa 20 cơ mặt mới của khăn thì lỗi lần 1 hiện lại (U chòi 5,6 mm với 193 đỉnh, OO chòi 2,2 mm với 69 đỉnh). Vậy phép đo đúng và chỗ sửa có tác dụng.",
+    "Khăn nay cử động theo miệng: khẩu hình A dịch tối đa 22 mm, quát 24 mm.",
+    "Khăn vòng kín ra sau gáy, xem ở xoay-8-goc ô 3 đến 7. Túi đồ nghề đã bỏ, chỉ còn thắt lưng.",
+    "Đi: chân trụ trượt không quá 3,8 mm mỗi khung, đế lún sàn không quá 10 mm; khung vừa chạm đất bàn chân lướt 32 mm, xem clip khó thấy. Ngồi: đế giày đứng yên (không quá 2 mm), mông lún ghế 14 mm, lúc chạm ghế 26 mm. Tay không xuyên áo ở 24 khung đo.",
+    "Da xuyên quần áo: bắn tia 8 hướng, 2 độ cao, ở 4 khung: không chỗ nào ngoài khe cổ áo.",
+    "Thắt lưng khi ngồi: 9% đỉnh chìm vào quần và áo, sâu nhất 31 đến 44 mm. Ở cỡ clip khó thấy.",
+    "15 biểu cảm: khăn che nửa mặt nên chỉ đọc bằng mắt và mày, khoảng 8 đến 9 nhóm phân biệt được. Chớp mắt có trong clip. Xoay thử tay trái 50 độ: tay áo đi theo, bên phải đứng yên.",
+    "Thu 160 px và đen trắng: ra ngay người vùng tuyết bịt mặt, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, chuyển động đủ 24 hình thật mỗi giây (clip thử 12 hình, nhân đôi). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "162",
+  "cap_nhat": "2026-12-25"
 }
