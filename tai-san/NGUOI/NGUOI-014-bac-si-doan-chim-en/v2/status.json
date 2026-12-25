@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-014",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 76,
   "so_ban": 1,
   "tam_giac_luoi_goc": 156182,
   "chieu_cao_m": 1.706,
@@ -37,6 +37,37 @@
   "ram_dinh_mib": 1680.8,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-014",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG, NẶNG NHẤT] Đầu quai không nối vào túi, hở 27 mm trở lên. do_them.py day_deo() (dòng 339) hút mọi điểm cách áo dưới 90 mm về mặt áo, kể cả hai điểm neo; sau đó phu_kien.py tui_deo() (dòng 107) gọi ngoai_ao cho cả dây. Sửa: thêm tuỳ chọn neo, giữ nguyên P[0] và P[-1], cho độ hút tăng dần trong 8 đến 10 điểm đầu và cuối, loại các điểm đó khỏi ngoai_ao; đo lại đầu quai phải nằm trong túi. Ảnh hưởng mọi mã dùng tui_deo. Chưa thử.",
+    "[RIÊNG] Ống nghe và đèn khám cắt túi ngực. ng_phu.py n014 (dòng 53, 54) gọi _ong_nghe trước khi tạo tui_1, tui_2, và bam_truoc chỉ dò mặt áo. Sửa: tạo túi trước, đưa túi vào mặt dò, hoặc bỏ hai túi thêm vì áo đã có túi sẵn (hết luôn nắp chồng đôi).",
+    "[MÃ CHUNG, NHẸ] Gọng kính chìa khỏi thái dương. do_them.py kinh_can() (dòng 430): tx lấy theo chỗ rộng nhất của đầu ở ngang tai rồi dùng cho cả gọng. Sửa: dò riêng ở phía trước và ở tai, cho gọng đi chéo.",
+    "[MÃ CHUNG, NHẸ] Khung chạm gót trượt 31 mm; ống tay quẹt túi 19 mm khi vung ra sau; sợi tóc lạc giữa trán; chấm răng ở khóe miệng khi khép. Tránh cận mặt chính diện và góc sau khi chưa sửa."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem ở cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách khung hai clip; phóng to túi, quai, ngực áo, mặt; đặt cạnh ảnh Trâu Sắt. Không dựng thêm ảnh thử.",
+    "Lỗi cũ, tay xuyên túi: HẾT. Bàn tay cách túi ít nhất 43 mm ở mọi khung đã đo (lần 1 có 806 đỉnh nằm trong túi). Thân áo cách túi 8 đến 18 mm. Còn ống tay áo quẹt vào cạnh túi sâu tối đa 19 mm ở khoảng 7 khung mỗi chu kỳ đi, góc quay của clip không thấy.",
+    "Lỗi cũ, ô đen giữa chữ thập: HẾT. Chữ thập xanh lá sạch ở mọi góc xoay. Băng tay xanh lá, dấu cộng trắng. Không chữ thập đỏ.",
+    "Lỗi cũ, túi chìm thùng khi ngồi: HẾT, túi cách mặt thùng ít nhất 76 mm.",
+    "Lỗi cũ, ống nghe và đèn khám xuyên nắp túi ngực: CÒN. Ống nghe cắt túi 1 khoảng 40 cặp mặt; đèn cắt túi 2 và nắp 30 đến 42 cặp. Ở preview đèn trông như dính lơ lửng trên túi, ống nghe đè lên mép túi; không thấy lỗ thủng rõ.",
+    "Quai túi: hai đầu quai không chạm túi, hở 27 mm khi đứng, 37 đến 58 mm khi ngồi. Ở góc nghiêng sau của bảng xoay thấy rõ đầu quai cụt nằm trên lưng áo, túi như tự dính vào người.",
+    "Kính: không chìm da ở 7 khung đo, kể cả khi diễn mặt; tròng cách mắt 16 mm. Gọng bên xa chìa khỏi thái dương khoảng 20 mm ở phía trước, thấy ở can-mat và bieu-cam-15. Nhờ kính, mặt khác Khải hơn lần 1.",
+    "Vẫn còn ở can-mat: vài sợi tóc lạc giữa trán, chấm răng trắng ở hai khóe miệng khi khép. Nắp túi ngực chồng đôi vì đặt thêm túi lên túi sẵn có của áo.",
+    "Biểu cảm: độ sáng vùng mặt 0,45, đọc rõ; 15 dáng khác nhau từ 3,1 mm, 16 khẩu hình từ 2,3 mm.",
+    "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung, riêng khung chạm gót trượt 31 mm (273, 286, 299, 312). Đế lún tối đa 9 mm. Ngồi: giày đứng yên, mông lún thùng 22 đến 24 mm. Tay với áo sạch.",
+    "Kỹ thuật: .blend mở được ở chỗ khác, ảnh gói đủ, không nút lỗi, không lưới hỏng. Object nhân vật có tiền tố mã, đáy z = 0, mặt về -Y, thân 1,71 m, 163 xương, xoay xương thì áo theo.",
+    "Thu 160 px và đen trắng: chủ thể tách nền, còn đọc được ống nghe, kính, quai túi. preview không thấy túi y tế. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
+    "Chưa kiểm được: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng trong cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "167",
+  "cap_nhat": "2026-12-25"
 }
