@@ -1,0 +1,111 @@
+[
+ {
+  "ma": "CANH-030",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 18,
+   "phong_cach": 14,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: hai ba lô DAOCU-075 xuyên trần đã bỏ khỏi giá hành lý. Bản cũ mỗi chiếc cắt trần 227 cặp mặt và cắt đèn trần 239 đến 475 cặp mặt.",
+   "Đường máy 120 khung, dài 23,9 m, nhanh nhất 8,7 m/giây, xoay tối đa 0,24 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,49 m khi lướt qua cửa nối toa, khung cửa che 27% ở một khung, hợp với chuyển toa.",
+   "Đủ yêu cầu: hai toa khách, phòng lái, cửa sổ có cảnh chạy (hoạt cảnh canh_chay còn nguyên, ảnh có vệt nhòe).",
+   "Chữ đủ dấu ở ảnh: GIỜ TRÊN TÀU 2097, GIỜ NGOÀI TÀU 2127, GA KẾ +10 NĂM, TỐC ĐỘ, HẠT GIỐNG, MỖI GA +10 NĂM.",
+   "Ba mức sáng: trung bình 61, 63, 54 trên 255; khác nhau qua cửa sổ xám, cam, xanh. Đèn trần, đèn bão, bảng điện là nguồn thật; driver 67, 0 hỏng.",
+   "Ba lớp: ghế da gần, dãy ghế và cửa toa ở giữa, phố ngập và núi ngoài cửa sổ.",
+   ".blend 10,9 MB, mở được bằng Blender 4.3.2, hệ mét; 1.044.486 tam giác; đủ 166 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.693 MiB, dưới 5.120. Có script, seed 30, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra toa tàu; đen trắng tách tốt; nóng lạnh rõ ở mức chiều; da, gỗ, rêu rất tốt; hợp thế giới Trâu Sắt.",
+   "So bản cũ: hơn ở giá hành lý, các phần khác giữ nguyên. Không có lỗi mới; giá hành lý trống hơn một chút.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "DAOCU-132 trên giá tại (-2,6; -7,2; 2,8) vẫn cắt khe đèn (182 cặp mặt), trần (51) và vỏ toa (45). Chưa sửa.",
+   "DAOCU-053 tại (-2,55; -12,77) vẫn cắt vách tàu, 258 cặp mặt.",
+   "Ba mức sáng khó phân biệt khi khung hình không có cửa sổ."
+  ],
+  "nhan_xet": "Một trong những bối cảnh tốt nhất của đợt, dùng được cả ở khung gần. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-031",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: tấm nền xám của V1 đã ẩn khi render, mặt biển nay hiện ở chân trời sau làng lều. Thay đổi này nhỏ trong ảnh.",
+   "Trâu Sắt đứng yên, bánh không còn tự quay. Hoạt cảnh nghiêng mặt đất vẫn còn, đúng yêu cầu mặt đất nghiêng được.",
+   "Đường máy 120 khung, dài 70,5 m, xoay tối đa 1,1 độ mỗi khung, không xuyên vật; gần nhất 2,27 m tới mái lều. Đi từ dưới đất lên lưng robot rất rõ chuyện.",
+   "Đủ yêu cầu: robot khổng lồ ngủ như ngọn núi, mắt cam, hàng bánh răng, làng lều trên lưng, cầu thang, ruộng rau, bếp chung.",
+   "Chữ LỀU 09 đủ dấu ở goc-02; LÀNG TRÊN LƯNG đọc được ở ô 7 của đường máy.",
+   "Ba mức sáng khác nhau: trung bình 100, 95, 41 trên 255, khác rõ về màu. Đèn lều, dây đèn, mắt robot là nguồn thật; driver 83, 0 hỏng.",
+   "Ba lớp: thông và Trâu Sắt gần, robot cùng làng lều ở giữa, núi và biển ở xa. Xe nhỏ cạnh bánh răng cho thấy quy mô.",
+   ".blend 16,1 MB, mở được bằng Blender 4.3.2, hệ mét; 2.193.449 tam giác; đủ 131 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.447 MiB, dưới 5.120. Có script, seed 31, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra robot núi có làng trên lưng; đen trắng tách vừa; nóng lạnh rõ ở mức đêm; đá, gỉ, vải bạt đúng chất; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở mặt biển và xe đứng yên, phần còn lại giữ nguyên. Không có vật nào bị dời, không có lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Cây thông vẫn là các tầng nón tam giác, nhìn gần lộ mặt phẳng, rõ nhất ở cây sát trái preview.",
+   "Ảnh ban ngày vẫn xám xanh phẳng, thiếu cặp nóng lạnh; nên quay lúc chiều hoặc đêm.",
+   "Đường máy vẫn nhanh, 26,4 m/giây; nên kéo dài lên khoảng 240 khung.",
+   "Mức đêm ở góc chính 45% điểm ảnh gần đen, phần dưới robot chìm hết."
+  ],
+  "nhan_xet": "Cảnh có ý tưởng mạnh và rõ quy mô. Không kém bản cũ, dùng tốt ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-032",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi 1 lần trước đã hết: đường máy không còn xuyên cabin Trâu Sắt. Dò 120 khung: 0 khung xuyên vật; gần xe nhất 2,04 m ở khung 50 và 51; ô 5 của đường máy lướt qua đầu xe rất đẹp.",
+   "Lỗi 2 lần trước đã hết: tấm nền xám của V1 đã ẩn. Preview nay thấy tháp chìm dưới nước có bóng phản chiếu, rừng thông và sườn đồi trong sương; bản cũ là một mặt xám phẳng.",
+   "Đường máy dài 45,1 m, nhanh nhất 19,1 m/giây, xoay tối đa 1,3 độ mỗi khung, không giật; đi từ đồi cỏ qua cửa vào tận bàn máy.",
+   "Đủ yêu cầu: phòng máy radio, hai cột ăng-ten, ánh hoàng hôn ở goc-02 và mức chiều.",
+   "Chữ đủ dấu ở ảnh: TRẠM PHÁT SÓNG SỐ 9, BẢN GHI 2067 · ĐANG PHÁT LẠI.",
+   "Ba mức sáng khác nhau rõ: trung bình 117, 92, 46 trên 255. Đèn máy, đèn biển, đèn cột là nguồn thật; driver 77, 0 hỏng. Trâu Sắt đứng yên, bánh không còn tự quay.",
+   "Ba lớp: chảo ăng-ten và xe gần, trạm ở giữa, tháp chìm và núi ở xa.",
+   ".blend 14,4 MB, mở được bằng Blender 4.3.2, hệ mét; 1.449.408 tam giác; đủ 93 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.455 MiB, dưới 5.120. Có script, seed 32, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra trạm phát sóng; đen trắng tách vừa; nóng lạnh rõ trong phòng máy và mức chiều; máy móc, bê tông rất tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn rõ ở đường máy và nền xa. Không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Khung 98 đến 103 máy vẫn đi sát tấm tia nắng nang_cua_so, 0,08 đến 0,16 m; ảnh 12 ô không thấy lóe, nên xem lại khi quay thật.",
+   "Mức đêm ở góc chính 35% điểm ảnh gần đen, Trâu Sắt và chảo ăng-ten chìm hẳn.",
+   "Ảnh ban ngày xám xanh, thiếu cặp nóng lạnh; nên quay lúc hoàng hôn đúng như yêu cầu.",
+   "Đường máy khá nhanh, 19 m/giây ở đoạn ngoài trời; nên kéo dài lên khoảng 180 khung."
+  ],
+  "nhan_xet": "Hai lỗi phải sửa đều đã sạch, phòng máy là điểm sáng. Hơn bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

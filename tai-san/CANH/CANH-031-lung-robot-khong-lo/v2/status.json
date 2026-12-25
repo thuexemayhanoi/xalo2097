@@ -2,18 +2,16 @@
   "ma": "CANH-031",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 81,
-  "tam_giac_luoi_rieng": 2193461,
-  "tam_giac_ke_ca_dao_cu_nhan_ban": 2900146,
+  "diem_qa": 83,
+  "tam_giac_luoi_rieng": 2193449,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 2900134,
   "kich_thuoc_v2_m": [
     5200.0,
     5200.0,
     380.74
   ],
   "object_v1_giu_ten": 130,
-  "object_v1_chua_thay_luoi": [
-    "CANH-031_san_xam_trung_bay"
-  ],
+  "object_v1_chua_thay_luoi": [],
   "object_them": 10272,
   "dao_cu_kho": {
     "DAOCU-116": 5,
@@ -59,49 +57,51 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 31,
   "giay_render": {
-    "preview.png": 38.5,
-    "goc-02.png": 34.8,
-    "goc-03.png": 37.8,
-    "goc-04.png": 33.0,
-    "goc-05.png": 24.7,
-    "sang-1-ngay.png": 14.8,
-    "sang-2-hoang-hon.png": 16.8,
-    "sang-3-dem.png": 19.7
+    "preview.png": 48.9,
+    "goc-02.png": 39.6,
+    "goc-03.png": 41.2,
+    "goc-04.png": 28.8,
+    "goc-05.png": 28.6,
+    "sang-1-ngay.png": 16.1,
+    "sang-2-hoang-hon.png": 17.4,
+    "sang-3-dem.png": 17.1
   },
   "ram_dinh_mib": 2446.7,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-031",
   "ghi_chu": "Lưng nghiêng quanh CANH-031_goc_nghieng (khung 1–53, tới 5,4 độ); mọi thứ trên lưng là con của empty này, con dọi tự treo thẳng nhờ driver. Đầu, vai, tay robot và thang gỗ đứng yên theo mặt đất",
-  "loi_con_lai": [
-    "Tấm nền xám của V1 CANH-031_san_xam_trung_bay (rộng 1600 m, z 0) chưa ẩn khi render, che mất mặt biển ở z -1,6. Thêm an_(D, 'san_xam_trung_bay') cạnh dòng 194 của cong-cu/v2/canh/khu_031.py rồi dựng lại ảnh",
-    "Cây thông dạng nón tam giác, nhìn gần lộ mặt phẳng, rõ nhất là cây sát trái ở preview",
-    "Ảnh ban ngày xám phẳng, thiếu cặp nóng lạnh; nên quay lúc hoàng hôn hoặc đêm",
-    "Máy bay nhanh 26 m/s: kéo dài đường máy từ 120 lên khoảng 240 khung",
-    "Xe đang đỗ nhưng bánh vẫn quay tại chỗ (hoạt cảnh khoe của kho xe, khung 1 đến 97): gỡ action các object có tên quay_banh, khop_banh trước khi quay cận xe"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: robot khổng lồ ngủ như ngọn núi, mắt cam, bánh răng gỉ, làng lều sáng đèn trên lưng, cầu thang gỗ, Trâu Sắt dưới chân",
-    "Ba lớp gần, giữa, xa rõ; dấu hiệu 2097 là chính con robot. Biển LỀU 09 đúng dấu, biển LÀNG TRÊN LƯNG nhỏ",
-    "Đường máy 70,5 m, tối đa 26,4 m/s, 120 khung không xuyên vật, gần nhất 2,27 m",
-    "Độ sáng trung bình 3 mức 100/95/41; đêm có 32% điểm gần đen",
-    "Mặt đất nghiêng theo khóa của V1 (hồ sơ ghi tới 5,4 độ, chưa tự đo)",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh tự đo 2153 MiB ở ảnh thử 480x270; status.json ghi 2446,7 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,15 / 0,75 / 0,95 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: tấm nền xám của V1 đã ẩn khi render, mặt biển nay hiện ở chân trời sau làng lều. Thay đổi này nhỏ trong ảnh.",
+    "Trâu Sắt đứng yên, bánh không còn tự quay. Hoạt cảnh nghiêng mặt đất vẫn còn, đúng yêu cầu mặt đất nghiêng được.",
+    "Đường máy 120 khung, dài 70,5 m, xoay tối đa 1,1 độ mỗi khung, không xuyên vật; gần nhất 2,27 m tới mái lều. Đi từ dưới đất lên lưng robot rất rõ chuyện.",
+    "Đủ yêu cầu: robot khổng lồ ngủ như ngọn núi, mắt cam, hàng bánh răng, làng lều trên lưng, cầu thang, ruộng rau, bếp chung.",
+    "Chữ LỀU 09 đủ dấu ở goc-02; LÀNG TRÊN LƯNG đọc được ở ô 7 của đường máy.",
+    "Ba mức sáng khác nhau: trung bình 100, 95, 41 trên 255, khác rõ về màu. Đèn lều, dây đèn, mắt robot là nguồn thật; driver 83, 0 hỏng.",
+    "Ba lớp: thông và Trâu Sắt gần, robot cùng làng lều ở giữa, núi và biển ở xa. Xe nhỏ cạnh bánh răng cho thấy quy mô.",
+    ".blend 16,1 MB, mở được bằng Blender 4.3.2, hệ mét; 2.193.449 tam giác; đủ 131 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 2.447 MiB, dưới 5.120. Có script, seed 31, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra robot núi có làng trên lưng; đen trắng tách vừa; nóng lạnh rõ ở mức đêm; đá, gỉ, vải bạt đúng chất; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở mặt biển và xe đứng yên, phần còn lại giữ nguyên. Không có vật nào bị dời, không có lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Cây thông vẫn là các tầng nón tam giác, nhìn gần lộ mặt phẳng, rõ nhất ở cây sát trái preview.",
+    "Ảnh ban ngày vẫn xám xanh phẳng, thiếu cặp nóng lạnh; nên quay lúc chiều hoặc đêm.",
+    "Đường máy vẫn nhanh, 26,4 m/giây; nên kéo dài lên khoảng 240 khung.",
+    "Mức đêm ở góc chính 45% điểm ảnh gần đen, phần dưới robot chìm hết."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "154",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "189",
+  "cap_nhat": "2026-12-25"
 }

@@ -2,9 +2,9 @@
   "ma": "CANH-030",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 88,
+  "diem_qa": 89,
   "tam_giac_luoi_rieng": 1044486,
-  "tam_giac_ke_ca_dao_cu_nhan_ban": 1320641,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1281665,
   "kich_thuoc_v2_m": [
     9000.0,
     13300.0,
@@ -14,7 +14,7 @@
   "object_v1_chua_thay_luoi": [],
   "object_them": 166,
   "dao_cu_kho": {
-    "DAOCU-075": 3,
+    "DAOCU-075": 1,
     "DAOCU-131": 2,
     "DAOCU-134": 1,
     "DAOCU-124": 2,
@@ -53,46 +53,49 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 30,
   "giay_render": {
-    "preview.png": 191.8,
-    "goc-02.png": 104.9,
-    "goc-03.png": 81.4,
-    "goc-04.png": 100.1,
-    "goc-05.png": 80.9,
-    "sang-1-ngay.png": 48.7,
-    "sang-2-hoang-hon.png": 60.9,
-    "sang-3-dem.png": 60.5
+    "preview.png": 188.5,
+    "goc-02.png": 109.0,
+    "goc-03.png": 98.5,
+    "goc-04.png": 110.9,
+    "goc-05.png": 86.5,
+    "sang-1-ngay.png": 41.7,
+    "sang-2-hoang-hon.png": 48.0,
+    "sang-3-dem.png": 49.7
   },
-  "ram_dinh_mib": 1696.9,
+  "ram_dinh_mib": 1693.0,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-030",
   "ghi_chu": "Cảnh ngoài kính gắn vào empty CANH-030_canh_chay, lùi 400 m trong 120 khung (tàu 288 km/h), vật ngoài lặp theo chu kỳ 400 m; tắt animation của empty là tàu đứng ở ga. Ghế giữ vị trí V1 nên khách ngồi quay lưng về đầu tàu. Trần và vỏ ngoài là object riêng, ẩn đi để quay từ trên xuống",
-  "loi_con_lai": [
-    "Ba lô DAOCU-075 trên giá hành lý tại (-2,6; -3,6; 2,8) và (2,6; 9,0; 2,8) xuyên trần, cao tới z 3,47. Bỏ hai ba lô này hoặc đặt nằm ngang trên giá; mã ở cong-cu/v2/canh/khu_030.py dòng 148",
-    "DAOCU-132 tại (-2,6; -7,2; 2,8) chạm trần và đèn; DAOCU-053 tại (-2,55; -12,77) cắt vách",
-    "Ba mức sáng khó phân biệt nếu khung hình không có cửa sổ"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 18,
     "phong_cach": 14,
-    "ky_thuat": 12,
+    "ky_thuat": 13,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: 2 toa khách, phòng lái, ghế da cũ, cảnh ngoài cửa sổ chạy, phố ngập và núi xa",
-    "Chữ đúng dấu ở ảnh render: GIỜ TRÊN TÀU 2097, GIỜ NGOÀI TÀU 2127, GA KẾ +10 NĂM, TỐC ĐỘ, HẠT GIỐNG; bảng nhỏ TÀU BẮC ĐẨU bị nhòe",
-    "Đường máy 23,9 m, tối đa 8,7 m/s, 120 khung không xuyên vật, gần nhất 0,49 m ở khung 55 (cửa nối toa)",
-    "Độ sáng trung bình 3 mức 61/63/54: gần nhau, khác chủ yếu ở màu ngoài cửa sổ; hợp với cảnh trong toa",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh tự đo 1444 MiB ở ảnh thử 480x270; status.json ghi 1696,9 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,65 / 0,65 / 0,95 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: hai ba lô DAOCU-075 xuyên trần đã bỏ khỏi giá hành lý. Bản cũ mỗi chiếc cắt trần 227 cặp mặt và cắt đèn trần 239 đến 475 cặp mặt.",
+    "Đường máy 120 khung, dài 23,9 m, nhanh nhất 8,7 m/giây, xoay tối đa 0,24 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,49 m khi lướt qua cửa nối toa, khung cửa che 27% ở một khung, hợp với chuyển toa.",
+    "Đủ yêu cầu: hai toa khách, phòng lái, cửa sổ có cảnh chạy (hoạt cảnh canh_chay còn nguyên, ảnh có vệt nhòe).",
+    "Chữ đủ dấu ở ảnh: GIỜ TRÊN TÀU 2097, GIỜ NGOÀI TÀU 2127, GA KẾ +10 NĂM, TỐC ĐỘ, HẠT GIỐNG, MỖI GA +10 NĂM.",
+    "Ba mức sáng: trung bình 61, 63, 54 trên 255; khác nhau qua cửa sổ xám, cam, xanh. Đèn trần, đèn bão, bảng điện là nguồn thật; driver 67, 0 hỏng.",
+    "Ba lớp: ghế da gần, dãy ghế và cửa toa ở giữa, phố ngập và núi ngoài cửa sổ.",
+    ".blend 10,9 MB, mở được bằng Blender 4.3.2, hệ mét; 1.044.486 tam giác; đủ 166 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.693 MiB, dưới 5.120. Có script, seed 30, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra toa tàu; đen trắng tách tốt; nóng lạnh rõ ở mức chiều; da, gỗ, rêu rất tốt; hợp thế giới Trâu Sắt.",
+    "So bản cũ: hơn ở giá hành lý, các phần khác giữ nguyên. Không có lỗi mới; giá hành lý trống hơn một chút.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "DAOCU-132 trên giá tại (-2,6; -7,2; 2,8) vẫn cắt khe đèn (182 cặp mặt), trần (51) và vỏ toa (45). Chưa sửa.",
+    "DAOCU-053 tại (-2,55; -12,77) vẫn cắt vách tàu, 258 cặp mặt.",
+    "Ba mức sáng khó phân biệt khi khung hình không có cửa sổ."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "154",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "189",
+  "cap_nhat": "2026-12-25"
 }

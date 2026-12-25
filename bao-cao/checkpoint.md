@@ -608,3 +608,4 @@
 - V2 lô 187 (2026-12-25): Đạt CANH-029, CANH-036, CANH-044; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 188 (2026-12-25): Đạt NGUOI-032; Lỗi không; Chờ QA không. Đạt ≥70: 698 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 0 · Tổng: 698. Kế tiếp: ?.
 - **HOÀN THÀNH V2 25/12/2026:** 698/698 Đạt, xem `bao-cao/v2/HOAN-THANH-V2.md`. Việc còn chạy: dựng lại cho đẹp các bối cảnh trong danh sách (bản cũ đã Đạt nên không bắt buộc). Kế tiếp: chờ chủ dự án duyệt, rồi làm phim số 1.
+- V2 lô 189 (2026-12-25): Đạt CANH-030, CANH-031, CANH-032; Lỗi không; Chờ QA không. Đạt ≥70: 698 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 0 · Tổng: 698. Kế tiếp: ?.
