@@ -10,6 +10,17 @@ def _doi_mau(N, a, i, ao, quan, trong, co=None, **k):
     V = lambda t, m, s: vai_moi(N, t, m, **{**dict(ban=.30, bac=.04, nhau=.8), **k}, seed=s)
     return _ban_mau(N, a, f'ao_{i}', [V(f'ao_{i}', ao, 10 * i), V(f'quan_{i}', quan, 10 * i + 1), V(f'trong_{i}', trong, 10 * i + 2), V(f'co_{i}', co or ao, 10 * i + 3)])
 
+def _lui_rang(N, lui=.0040, hep=.90):
+    """Hàm nhỏ của trẻ: thu và lùi răng, nướu, vòm miệng để cười to không đâm qua môi trên."""
+    o = N.phu['teeth_base']; ks = o.data.shape_keys; L = [k.data for k in ks.key_blocks] if ks else [o.data.vertices]
+    if ks: L.append(o.data.vertices)
+    z = [v.co.z for v in o.data.vertices]; zc = (min(z) + max(z)) / 2; P0 = [v.co.copy() for v in o.data.vertices]
+    for d in L:
+        for v, p in zip(d, P0): q = v.co.copy(); v.co = (q.x + p.x * (hep - 1), q.y + lui, q.z + (p.z - zc) * (.86 - 1))
+    o.data.update(); o = next(q for q in N.rig.children_recursive if q.name.endswith('_khoang_mieng')); V = o.data.vertices; c = sum((v.co for v in V), Vector()) / len(V)   # vòm miệng cỡ người lớn: thu theo mặt trẻ
+    for v in V: v.co = c + Vector(((v.co.x - c.x) * .68, (v.co.y - c.y) * .8 + .007, (v.co.z - c.z) * .62 - .003))
+    o.data.update()
+
 def n033(tam):   # bé trai 8 tuổi: áo khoác người lớn sửa lại, đầu gối vá
     N = co_ban('NGUOI-033', dict(gioi=1., tuoi=.115, nang=.50, cao=.50, co=.42, chau_a=1., da=YAM, cao_m=1.27, mat={'head-round': .25, 'nose-scale-horiz-incr': .12, 'cheek-volume-incr': .35, 'chin-triangle': .25, 'mouth-scale-horiz-decr': .15, 'eyebrows-angle-up': .3, 'eye-scale-incr': .12}), ('short04', 'dung', dict(dai=(.040, .022, .012))), dict(nhan=(.92, .79, .68), do_=.11, sss=.13), mau_toc=(.026, .017, .012), giay=('shoes04', (.110, .078, .050))); D, V = _bo(N); N.cao_ghe = .32; N.ti_khan = .80
     a = T.mac(N, AK, [0, 1, 2, 3], [V('ao_khoac', (.155, .195, .165), seed=1), V('quan', (.135, .112, .085), ban=.40, seed=2), V('ao_trong', (.40, .30, .15), seed=3), V('co_ao', (.155, .195, .165), seed=1)]); g = N.rig.data.bones['lowerleg01.L'].head_local
@@ -21,11 +32,11 @@ def n033(tam):   # bé trai 8 tuổi: áo khoác người lớn sửa lại, đ�
     return dang(N), dict(cao=1.30, mac=mac, bo=(('Phố: áo rộng, khăn đỏ', 1), ('Vùng băng: mũ và khăn len', 2), ('Sa mạc: mũ vải, khăn bụi', 3)), anh_mat=12, net='mim_cuoi', dien=[(0, 'binh_thuong', 1, .1), (.7, 'ngac_nhien', .9, .2), (1.8, 'mim_cuoi', 1, .4), (2.8, 'so', .7, .25), (4.0, 'buon', .8, .5), (5.2, 'binh_thuong', 1, .4), (9.2, 'mim_cuoi', 1, .4)], thoai='Chú ơi xe này có chạy được không')
 
 def n034(tam):   # bé gái 7 tuổi: áo len, áo khoác bông không tay, tóc ngắn ngang vai
-    N = co_ban('NGUOI-034', dict(gioi=0., tuoi=.100, nang=.50, cao=.50, co=.40, chau_a=1., da=YAF, cao_m=1.20, mat={'head-oval': .3, 'nose-scale-horiz-decr': .05, 'cheek-volume-incr': .3, 'mouth-lowerlip-volume-incr': .1, 'eyebrows-angle-up': .45, 'eyebrows-trans-up': .2, 'eye-scale-incr': .12}), ('bob01', 'dai', dict(dai=(.05, .10), n=19000, lon=.35)), dict(nhan=(.95, .83, .73), do_=.11, sss=.13), mau_toc=(.032, .020, .014), giay=('shoes04', (.150, .070, .045))); D, V = _bo(N); N.cao_ghe = .30; N.ti_khan = .78
+    N = co_ban('NGUOI-034', dict(gioi=0., tuoi=.100, nang=.50, cao=.50, co=.40, chau_a=1., da=YAF, cao_m=1.225, mat={'head-oval': .3, 'nose-scale-horiz-decr': .05, 'cheek-volume-incr': .3, 'mouth-lowerlip-volume-incr': .1, 'eyebrows-angle-up': .45, 'eyebrows-trans-up': .2, 'eye-scale-incr': .12}), ('bob01', 'dai', dict(dai=(.05, .10), n=19000, lon=.35)), dict(nhan=(.95, .83, .73), do_=.11, sss=.13), mau_toc=(.032, .020, .014), giay=('shoes04', (.150, .070, .045))); D, V = _bo(N); N.cao_ghe = .30; N.ti_khan = .78; N.ha_khan = .016; N.giam_mat = {'upward-retraction': .45, 'part-later': .45}; _lui_rang(N)
     a = T.mac(N, AK, [0, 1, 2, 3], [V('ao_khoac', (.40, .27, .095), seed=1), V('quan', (.095, .110, .135), seed=2), V('ao_trong', (.46, .42, .34), seed=3), V('co_ao', (.40, .27, .095), seed=1)]); tui = [T.tui(N, f'tui_{i}', V('nap', (.33, .215, .075), seed=4), (x, T.z_(N, .20)), .062, .062, .009) for i, x in ((1, .072), (2, -.072))]
-    bo1 = [a, DD.khan(N, V('khan_xanh', (.085, .175, .190), det=520, seed=5), 1.05, 'khan_xanh')]
-    bo2 = [_doi_mau(N, a, 2, (.34, .13, .10), (.150, .140, .130), (.44, .40, .33))] + T.mu(N, 'mu_len', PK.thun(N, 'mu_len', (.42, .38, .30), w=.008, h=.010, seed=6), truoc=.046, sau=-.028, off=.017, no=.010, mep=(.036, .006, PK.thun(N, 'gau_len', (.30, .11, .075), w=.006, h=.05, seed=7))) + [DD.khan(N, PK.thun(N, 'khan_len', (.42, .38, .30), w=.009, h=.011, seed=8), 1.0, 'khan_len', seed=6)]
-    bo3 = [_doi_mau(N, a, 3, (.165, .230, .205), (.185, .145, .100), (.40, .27, .11))] + T.mu(N, 'khan_trum', V('khan_trum', (.42, .30, .14), det=520, nhau=1.1, seed=9), truoc=.042, sau=-.068, off=.008, no=.004) + [DD.khan(N, V('khan_trum2', (.42, .30, .14), det=520, seed=9), 1.05, 'khan_co_vang', seed=8)]
+    bo1 = [a, DD.khan(N, V('khan_xanh', (.085, .175, .190), det=520, seed=5), 1.05, 'khan_xanh', ha=.010)]
+    bo2 = [_doi_mau(N, a, 2, (.34, .13, .10), (.150, .140, .130), (.44, .40, .33))] + T.mu(N, 'mu_len', PK.thun(N, 'mu_len', (.42, .38, .30), w=.008, h=.010, seed=6), truoc=.046, sau=-.028, off=.015, no=.001, mep=(.036, .009, PK.thun(N, 'gau_len', (.42, .38, .30), w=.006, h=.05, seed=7))) + [DD.khan(N, PK.thun(N, 'khan_len', (.42, .38, .30), w=.009, h=.011, seed=8), 1.0, 'khan_len', seed=6, ha=.010)]
+    bo3 = [_doi_mau(N, a, 3, (.165, .230, .205), (.185, .145, .100), (.40, .27, .11))] + T.mu(N, 'khan_trum', V('khan_trum', (.42, .30, .14), det=520, nhau=1.1, seed=9), truoc=.042, sau=-.068, off=.008, no=.004) + [DD.khan(N, V('khan_trum2', (.42, .30, .14), det=520, seed=9), 1.05, 'khan_co_vang', seed=8, ha=.010)]
     BO = {1: bo1, 2: bo2, 3: bo3}; nhom(N, BO, {1: 'bo_1_pho', 2: 'bo_2_bang', 3: 'bo_3_cat'}); mac = PK.doi_bo(N, BO)
     return dang(N), dict(cao=1.24, mac=mac, bo=(('Phố: áo vàng đất, khăn xanh', 1), ('Vùng băng: mũ và khăn len', 2), ('Sa mạc: khăn trùm', 3)), anh_mat=-12, net='mim_cuoi', dien=[(0, 'binh_thuong', 1, .1), (.8, 'mim_cuoi', 1, .4), (1.8, 'ngac_nhien', .9, .2), (2.9, 'buon', .8, .5), (4.2, 'so', .6, .3), (5.2, 'binh_thuong', 1, .4), (9.2, 'mim_cuoi', 1, .4)], thoai='Bà bảo con đếm tới một trăm')
 

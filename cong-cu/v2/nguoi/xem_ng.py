@@ -12,6 +12,9 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
         if os.environ.get('MAT'):   # chỉ xem mặt theo các góc: MAT=90,40
             for i, q in enumerate(L): P.N = q; [(P.mat_(az=float(z), xa=.8), P.chup(O / f'{k}-g{i}{j}.png', 460, 460, 10)) for j, z in enumerate(os.environ['MAT'].split(','))]
             print('XEM', k, 'mat', flush=True); continue
+        if os.environ.get('BC'):   # xem mặt theo biểu cảm: BC=cuoi_lon,dau_don
+            for i, q in enumerate(L): P.N = q; [(q.mat({**BIEU_CAM, **KHAU_HINH}[t]), P.mat_(az=9), P.chup(O / f'{k}-b{i}{t}.png', 420, 420, 10)) for t in os.environ['BC'].split(',')]
+            print('XEM', k, 'bieu cam', flush=True); continue
         for i, a in enumerate((-22, 158)): P.ngam(p, P.cao * (1.72 if len(L) == 1 else 2.75), a, 4, 60); P.chup(O / f'{k}-t{i}.png', w, 640, 8)
         for i, q in enumerate(L): P.N = q; P.mat_(az=(12, -16, 20, -10)[i % 4], xa=1.0); P.chup(O / f'{k}-m{i}.png', 420, 420, 10)
         print('XEM', k, len(L), P.tm, flush=True)

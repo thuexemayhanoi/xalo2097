@@ -86,7 +86,7 @@ class Nguoi:
         """Đặt biểu cảm {đơn vị rút gọn: trọng số}. Tên rút gọn không có left/right thì áp hai bên."""
         W = mo_rong(bc)
         for u, q in s.K.items():
-            q.value = W.get(u, 0) * k
+            q.value = W.get(u, 0) * k * next((g for t, g in getattr(s, 'giam_mat', {}).items() if t in u), 1)   # giam_mat: bớt lực vài cơ mặt cho riêng nhân vật
             if khung is not None: q.keyframe_insert('value', frame=khung)
     # ---------- xương ----------
     def xoay(s, ten, truc, do, khung=None, cong=False):

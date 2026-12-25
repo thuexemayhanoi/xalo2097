@@ -66,7 +66,7 @@ def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
         v = j / rows; prof = math.sin(math.pi * (.04 + .92 * v)) ** .45
         for i in range(cols): a = i / cols * math.tau; f = .0060 * math.sin(3 * a + 7 * v) + .0032 * math.sin(5 * a - 9 * v) + .0014 * math.sin(11 * a + 13 * v); lop = .010 * (1 if (v * 3 + .25 * math.sin(a + 1)) % 1 < .5 else 0) * prof; r = (.062 + long_ * (.55 + .45 * v) + .034 * prof * day) * (1.10 - .34 * v) + f + lop; ty = 1.12 + .10 * (1 - v); V.append((r * math.cos(a), yc + r * ty * math.sin(a) - (.018 * v if che else 0) * max(0, -math.sin(a)), zc - .042 + (hi + .042) * v + .012 * math.cos(a - 1) * (1 - v) + .006 * math.sin(2 * a + 5 * v)))
     from do_them import cay   # đẩy khăn ra ngoài cổ áo để mũi ve áo không đâm qua
-    kt = getattr(s, 'ti_khan', 1.); V = [(x * kt, yc + (y - yc) * kt, zc + (z - zc) * kt) for x, y, z in V] if kt != 1 else V   # trẻ em: khăn nhỏ theo cổ
+    kt = getattr(s, 'ti_khan', 1.); zh = getattr(s, 'ha_khan', 0.); V = [(x * kt, yc + (y - yc) * kt, zc + (z - zc) * kt - zh) for x, y, z in V] if kt != 1 else V   # trẻ em: khăn nhỏ theo cổ
     bv = cay(s, True, True); D = np.zeros((rows + 1, cols)); Va = np.array(V).reshape(rows + 1, cols, 3)
     for j in range(rows + 1):
         for i in range(cols):
@@ -82,7 +82,7 @@ def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
         for j in range(nr + 1):
             v = j / nr
             for i in range(9): u = i / 8 - .5; W.append(Vector((x0 + .035 * v * (1 - 2 * e) + u * (.070 - .012 * v), yc - .118 - .022 * math.sin(v * 2.2) - .008 * e + .008 * math.sin(u * 9 + 4 * v + e), zc - .012 - dai * v + .006 * math.cos(5 * u + v))))
-        if kt != 1: W = [Vector((p.x * kt, yc + (p.y - yc) * kt, zc + (p.z - zc) * kt)) for p in W]
+        if kt != 1: W = [Vector((p.x * kt, yc + (p.y - yc) * kt, zc + (p.z - zc) * kt - zh)) for p in W]
         for k_, p in enumerate(W):   # vạt khăn rủ sát ngực áo, còn nếp gợn, chỗ thắt vẫn phồng
             j, i = divmod(k_, 9); v = j / nr; h_ = bn.ray_cast(Vector((p.x, -.8, p.z)), Vector((0, 1, 0)))[0]; y_ = min((h_.y if h_ else p.y) - .0075 - .009 * (1 - e) * (1 - v) - .0045 * (1 + math.sin((i / 8 - .5) * 11 + 5 * v + 2 * e)), yc - .03); t_ = max(0, min(1, (v - .04) / .42)); t_ = t_ * t_ * (3 - 2 * t_); p.y += (y_ - p.y) * t_; vat_.append(t_)
         L.raw(W, [(j * 9 + i, j * 9 + i + 1, (j + 1) * 9 + i + 1, (j + 1) * 9 + i) for j in range(nr) for i in range(8)], 0)
