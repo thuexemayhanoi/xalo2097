@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-019",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 73,
   "so_ban": 1,
   "tam_giac_luoi_goc": 150304,
   "chieu_cao_m": 1.735,
@@ -39,6 +39,37 @@
   "seed": 585,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] phu_kien.py, hàm cung (dòng 69-71) và do_them.py, hàm bao (dòng cuối gọi ngoai_ao): vật thép vẫn mang SHRINKWRAP nên bị nặn theo áo. Sửa: trong cung() gỡ cả SHRINKWRAP, hoặc bao() bỏ qua ngoai_ao khi vo_cung=True. Sau đó kiểm lại vai: vỏ gốc nằm trong ống tay áo tới 39-43 mm ở 10-17/72 cột mỗi hàng, có thể phải nới vỏ hoặc ép vai áo.",
+    "[CHƯA RÕ CHUNG HAY RIÊNG] chuyen_dong.py, hàm ngoi: tay trái bật lên 19 cm rồi hạ xuống sau khi ngồi. Nghi vòng sửa lún tay (lun_tay trừ vào góc cẳng tay) hoặc tranh_than coi yếm loe là thân áo; chưa chạy lại mã để xác nhận. Sửa: loại yếm khỏi than_ao (cờ cam_cung), giới hạn mức nâng mỗi khung, rồi đo lại cao độ ngón tay khung 355-380.",
+    "[MÃ CHUNG] phu_kien.py, hàm ung: bước làm mượt bị đẩy ngược ra ngoài mặt ống quần nên cổ chân giữ nguyên nếp dồn. Sửa: dựng ống ủng là mặt tròn xoay từ cổ chân tới bắp chân, ẩn phần quần bên trong.",
+    "[RIÊNG] ng_phu.py, n019: miếng vá gối nhô 3-10 mm, mép sau tối như tấm rời; chưa đổi so với lần 1. Sửa: hạ độ phồng còn 1-2 mm và vát mép.",
+    "[MÃ CHUNG] do_them.py, phần tóc sợi: tóc bạc vẫn thành khối như mũ khi nhìn xa. Sửa: cho mép trán và thái dương thưa dần, thêm lọn lệch hướng."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Yếm đồng: MỚI HẾT MỘT PHẦN. Vỏ gốc cứng thật (lệch 0,0 mm ở 8 khung), hết vết cắt lỗ tay, mép có viền và bu lông. Nhưng bộ chỉnh SHRINKWRAP còn sót đẩy 339-371/1512 đỉnh, tới 71 mm (96 mm ở khung 300). So với khung 1, đồng vẫn đổi hình khi đi và ngồi: 5% số đỉnh lệch trên 10-19 mm ở nhiều khung. Ảnh cận mặt thấy rõ một hố đen dưới vòng cổ, preview còn hai múi ngực.",
+    "Ảnh thử 480×270, 8 mẫu, tắt SHRINKWRAP: yếm thành vỏ bầu dục trơn, hết hố, hết múi ngực; ở góc này không thấy tay áo đâm ra.",
+    "Đầu nối ống thở: HẾT. Cách yếm 0-0,6 mm ở mọi khung đo (lần 1 là 11-13 mm).",
+    "Râu với vòng cổ: HẾT VỀ MẮT NHÌN, chưa hết theo số đo. Còn 6-11% sợi xuyên vòng trong clip và 12,8% khi hét, sâu tới 13 mm (lần 1: 9-12% và 14,7%). Bu lông không còn cắt ngang râu; ô hét và hoảng còn vài sợi lòi dưới vòng.",
+    "Quả chì khi ngồi: HẾT. 8 quả lún áo tối đa 13 mm ở khung 349 và 391 (lần 1 là 17-51 mm), cách đai tối đa 9 mm; clip không thấy quả nào chìm vào đùi.",
+    "Ủng: HẾT MỘT NỬA. Ống trơn, miệng gần phẳng; cổ chân vẫn là cục vải nhàu phồng, thấy ở cả 8 góc và trong clip.",
+    "Lỗi mới so với lần 1: khi đã ngồi, tay trái nhấc khỏi đùi rồi hạ xuống trong khoảng 0,7 giây (khung 362-376). Đầu ngón từ cao độ 570 lên 763 mm rồi về 598 mm. Clip lần 1 không có.",
+    "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung lúc nhấc gót, mũi giày lún 11 mm vài khung. Ngồi: đế giày dịch tối đa 2,3 mm. Tay không xuyên áo, đai, chì hay ống thở ở các khung đo.",
+    "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, 3 lần chớp mắt đều hai bên. Mặt đọc ra khoảng 65-70 tuổi. Mắt, răng, miệng không hở.",
+    "Tệp .blend mở được từ thư mục khác, ảnh đã đóng gói, tên object nhân vật có tiền tố mã, chân ở cao độ 0, mặt về -Y, xương cử động đúng. 17,3 MB, 172.632 tam giác.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+    "Thu 160 px và đen trắng: vẫn nhận ra thợ lặn, tách khỏi nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "171",
+  "cap_nhat": "2026-12-25"
 }

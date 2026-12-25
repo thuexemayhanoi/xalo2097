@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-023",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 76,
   "so_ban": 1,
   "tam_giac_luoi_goc": 152546,
   "chieu_cao_m": 1.763,
@@ -39,6 +39,34 @@
   "seed": 580,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[RIÊNG] ng_quan.py, n023: ba biến thể trông như một người đổi mũ, yếu cho vai đám đông ở 8 phim. Sửa: mỗi bản một màu áo khoác và quần, thêm khác biệt về màu tóc, râu hoặc da.",
+    "[MÃ CHUNG] do_them.py, hàm mu: mũ vải trơn như mũ cứng, không đường may, không múi, không nút chỏm; đầu lưỡi trai hở thành bậc ở thái dương. Mũ len giống mũ quả dưa, mũ nắng giống mũ sắt cũ. Sửa: thêm múi, đường chỉ, nút, nếp lún nhẹ; vuốt hai đầu lưỡi trai nhập vào vành.",
+    "[RIÊNG] ng_quan.py, n023: ví da là tấm phẳng dán trên nắp túi. Sửa: hạ xuống để nửa dưới nằm trong túi, thêm độ dày và nếp gấp.",
+    "[RIÊNG] ng_quan.py, n023: thiếu dấu hiệu nghề lái xe. Sửa: thêm găng lái, chùm chìa khóa ở đai hoặc kính bảo hộ đẩy lên mũ."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 14,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 13,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đọc ra đàn ông khoảng 25-30 tuổi, mặt tròn, áo khoác lao động xanh, quần nâu, mũ lưỡi trai. Không có dấu hiệu nghề lái xe ngoài mũ và thẻ số 5 ở bản 3.",
+    "3 biến thể: công tắc trang_phuc 1/2/3 trong .blend bật tắt đúng từng bộ. Xem trang-phuc.jpg: chỉ mũ và một món nhỏ đổi (ví ngực, khăn, thẻ số); mặt, áo khoác, áo trong, quần, giày giống hệt.",
+    "Mũ đo ở từng bản: chỏm cách da đầu 4-31 mm, không cắt da; lưỡi trai bản 1 chạm da 28 cặp mặt. Tóc lọt qua chỏm: bản 1 khoảng 6% điểm mẫu, bản 2 dưới 1%, bản 3 không có; ảnh giao không thấy sợi nào lòi.",
+    "Ví ngực cách áo 1-8 mm, thẻ số 2-9 mm, số 5 là 7-10 mm, không đổi khi đi và ngồi. Khăn có 9-14% đỉnh nằm dưới mặt áo, ảnh nhìn vẫn liền.",
+    "Đi: chân trụ trượt tối đa 3,2 mm mỗi khung lúc nhấc gót; bốn khung đặt gót (273, 286, 299, 312) chân lướt 32,5 mm khi đế cách sàn dưới 6 mm; mũi giày lún 11 mm. Ngồi: đế giày dịch tối đa 3,9 mm; quần áo lún thùng 19-20 mm, bị che.",
+    "Tay không xuyên áo hay quần trong clip (đo lại khung 271-303 và xem ảnh phóng to), đặt trên đùi khi ngồi.",
+    "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, chớp mắt đều. Mắt, răng, miệng không hở.",
+    "Tệp .blend mở được từ thư mục khác, ảnh đã đóng gói, tên object nhân vật có tiền tố mã, chân ở cao độ 0, mặt về -Y, xương cử động đúng. 15,6 MB, 150.080 tam giác.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+    "Thu 160 px và đen trắng: nhận ra người đội mũ mặc áo khoác, tách khỏi nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "171",
+  "cap_nhat": "2026-12-25"
 }

@@ -1,0 +1,73 @@
+[
+ {
+  "ma": "NGUOI-019",
+  "lan_kiem": 2,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Yếm đồng: MỚI HẾT MỘT PHẦN. Vỏ gốc cứng thật (lệch 0,0 mm ở 8 khung), hết vết cắt lỗ tay, mép có viền và bu lông. Nhưng bộ chỉnh SHRINKWRAP còn sót đẩy 339-371/1512 đỉnh, tới 71 mm (96 mm ở khung 300). So với khung 1, đồng vẫn đổi hình khi đi và ngồi: 5% số đỉnh lệch trên 10-19 mm ở nhiều khung. Ảnh cận mặt thấy rõ một hố đen dưới vòng cổ, preview còn hai múi ngực.",
+   "Ảnh thử 480×270, 8 mẫu, tắt SHRINKWRAP: yếm thành vỏ bầu dục trơn, hết hố, hết múi ngực; ở góc này không thấy tay áo đâm ra.",
+   "Đầu nối ống thở: HẾT. Cách yếm 0-0,6 mm ở mọi khung đo (lần 1 là 11-13 mm).",
+   "Râu với vòng cổ: HẾT VỀ MẮT NHÌN, chưa hết theo số đo. Còn 6-11% sợi xuyên vòng trong clip và 12,8% khi hét, sâu tới 13 mm (lần 1: 9-12% và 14,7%). Bu lông không còn cắt ngang râu; ô hét và hoảng còn vài sợi lòi dưới vòng.",
+   "Quả chì khi ngồi: HẾT. 8 quả lún áo tối đa 13 mm ở khung 349 và 391 (lần 1 là 17-51 mm), cách đai tối đa 9 mm; clip không thấy quả nào chìm vào đùi.",
+   "Ủng: HẾT MỘT NỬA. Ống trơn, miệng gần phẳng; cổ chân vẫn là cục vải nhàu phồng, thấy ở cả 8 góc và trong clip.",
+   "Lỗi mới so với lần 1: khi đã ngồi, tay trái nhấc khỏi đùi rồi hạ xuống trong khoảng 0,7 giây (khung 362-376). Đầu ngón từ cao độ 570 lên 763 mm rồi về 598 mm. Clip lần 1 không có.",
+   "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung lúc nhấc gót, mũi giày lún 11 mm vài khung. Ngồi: đế giày dịch tối đa 2,3 mm. Tay không xuyên áo, đai, chì hay ống thở ở các khung đo.",
+   "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, 3 lần chớp mắt đều hai bên. Mặt đọc ra khoảng 65-70 tuổi. Mắt, răng, miệng không hở.",
+   "Tệp .blend mở được từ thư mục khác, ảnh đã đóng gói, tên object nhân vật có tiền tố mã, chân ở cao độ 0, mặt về -Y, xương cử động đúng. 17,3 MB, 172.632 tam giác.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+   "Thu 160 px và đen trắng: vẫn nhận ra thợ lặn, tách khỏi nền."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG] phu_kien.py, hàm cung (dòng 69-71) và do_them.py, hàm bao (dòng cuối gọi ngoai_ao): vật thép vẫn mang SHRINKWRAP nên bị nặn theo áo. Sửa: trong cung() gỡ cả SHRINKWRAP, hoặc bao() bỏ qua ngoai_ao khi vo_cung=True. Sau đó kiểm lại vai: vỏ gốc nằm trong ống tay áo tới 39-43 mm ở 10-17/72 cột mỗi hàng, có thể phải nới vỏ hoặc ép vai áo.",
+   "[CHƯA RÕ CHUNG HAY RIÊNG] chuyen_dong.py, hàm ngoi: tay trái bật lên 19 cm rồi hạ xuống sau khi ngồi. Nghi vòng sửa lún tay (lun_tay trừ vào góc cẳng tay) hoặc tranh_than coi yếm loe là thân áo; chưa chạy lại mã để xác nhận. Sửa: loại yếm khỏi than_ao (cờ cam_cung), giới hạn mức nâng mỗi khung, rồi đo lại cao độ ngón tay khung 355-380.",
+   "[MÃ CHUNG] phu_kien.py, hàm ung: bước làm mượt bị đẩy ngược ra ngoài mặt ống quần nên cổ chân giữ nguyên nếp dồn. Sửa: dựng ống ủng là mặt tròn xoay từ cổ chân tới bắp chân, ẩn phần quần bên trong.",
+   "[RIÊNG] ng_phu.py, n019: miếng vá gối nhô 3-10 mm, mép sau tối như tấm rời; chưa đổi so với lần 1. Sửa: hạ độ phồng còn 1-2 mm và vát mép.",
+   "[MÃ CHUNG] do_them.py, phần tóc sợi: tóc bạc vẫn thành khối như mũ khi nhìn xa. Sửa: cho mép trán và thái dương thưa dần, thêm lọn lệch hướng."
+  ],
+  "nhan_xet": "Đủ dùng cho ảnh cũ và hồi tưởng ở trung cảnh. Đầu nối ống thở và quả chì đã sửa thật; râu ổn khi nhìn; yếm và ủng mới sửa được một phần. Tránh cận vòng cổ và tránh đoạn vừa ngồi xong. Chưa kiểm được: khớp môi với giọng thật (clip không tiếng), dựng lại từ mã cùng hạt giống, đứng cạnh Trâu Sắt, ánh sáng cảnh phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-023",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đọc ra đàn ông khoảng 25-30 tuổi, mặt tròn, áo khoác lao động xanh, quần nâu, mũ lưỡi trai. Không có dấu hiệu nghề lái xe ngoài mũ và thẻ số 5 ở bản 3.",
+   "3 biến thể: công tắc trang_phuc 1/2/3 trong .blend bật tắt đúng từng bộ. Xem trang-phuc.jpg: chỉ mũ và một món nhỏ đổi (ví ngực, khăn, thẻ số); mặt, áo khoác, áo trong, quần, giày giống hệt.",
+   "Mũ đo ở từng bản: chỏm cách da đầu 4-31 mm, không cắt da; lưỡi trai bản 1 chạm da 28 cặp mặt. Tóc lọt qua chỏm: bản 1 khoảng 6% điểm mẫu, bản 2 dưới 1%, bản 3 không có; ảnh giao không thấy sợi nào lòi.",
+   "Ví ngực cách áo 1-8 mm, thẻ số 2-9 mm, số 5 là 7-10 mm, không đổi khi đi và ngồi. Khăn có 9-14% đỉnh nằm dưới mặt áo, ảnh nhìn vẫn liền.",
+   "Đi: chân trụ trượt tối đa 3,2 mm mỗi khung lúc nhấc gót; bốn khung đặt gót (273, 286, 299, 312) chân lướt 32,5 mm khi đế cách sàn dưới 6 mm; mũi giày lún 11 mm. Ngồi: đế giày dịch tối đa 3,9 mm; quần áo lún thùng 19-20 mm, bị che.",
+   "Tay không xuyên áo hay quần trong clip (đo lại khung 271-303 và xem ảnh phóng to), đặt trên đùi khi ngồi.",
+   "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, chớp mắt đều. Mắt, răng, miệng không hở.",
+   "Tệp .blend mở được từ thư mục khác, ảnh đã đóng gói, tên object nhân vật có tiền tố mã, chân ở cao độ 0, mặt về -Y, xương cử động đúng. 15,6 MB, 150.080 tam giác.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, địa danh, không giống người thật cụ thể nào.",
+   "Thu 160 px và đen trắng: nhận ra người đội mũ mặc áo khoác, tách khỏi nền."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG] ng_quan.py, n023: ba biến thể trông như một người đổi mũ, yếu cho vai đám đông ở 8 phim. Sửa: mỗi bản một màu áo khoác và quần, thêm khác biệt về màu tóc, râu hoặc da.",
+   "[MÃ CHUNG] do_them.py, hàm mu: mũ vải trơn như mũ cứng, không đường may, không múi, không nút chỏm; đầu lưỡi trai hở thành bậc ở thái dương. Mũ len giống mũ quả dưa, mũ nắng giống mũ sắt cũ. Sửa: thêm múi, đường chỉ, nút, nếp lún nhẹ; vuốt hai đầu lưỡi trai nhập vào vành.",
+   "[RIÊNG] ng_quan.py, n023: ví da là tấm phẳng dán trên nắp túi. Sửa: hạ xuống để nửa dưới nằm trong túi, thêm độ dày và nếp gấp.",
+   "[RIÊNG] ng_quan.py, n023: thiếu dấu hiệu nghề lái xe. Sửa: thêm găng lái, chùm chìa khóa ở đai hoặc kính bảo hộ đẩy lên mũ."
+  ],
+  "nhan_xet": "Người, áo khoác, dáng đi và ngồi sạch, dùng được ở trung cảnh. Điểm bị giữ vì ba biến thể chỉ khác từ cổ trở lên và chất liệu mũ chưa ra vải. Đừng xếp hai biến thể đứng cạnh nhau. Chưa kiểm được: khớp môi với giọng thật (clip không tiếng), clip đi và ngồi của bản 2 và 3 (chỉ đo trong .blend), áo khoác tự cắt ở khuỷu, dựng lại từ mã cùng hạt giống, đứng cạnh Trâu Sắt, ánh sáng cảnh phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
