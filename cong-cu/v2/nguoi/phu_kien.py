@@ -42,6 +42,54 @@ def ao_choang_lung(s, ten, mt, z1, mo=62, loe=.16, nep=.026, day=.003, off=.012)
         return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), True, False, ngan)
     def sua(p, w): k = max(0, min(1, (p.z - zh) / .30)); u = max(0, min(1, (zh - p.z) / .6)); return {'spine01': k * .8, 'spine02': k * .2, 'spine04': (1 - k) * (1 - u) * .7, 'root': (1 - k) * (.3 + .4 * u), 'upperleg01.L': (1 - k) * u * .15, 'upperleg01.R': (1 - k) * u * .15}
     return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), True, False, sua)
+def ao_choang_sau(s, ten, mt, mo0=50, mo1=116, off=.014, loe=.10, nep=.014, day=.003, hang=40, cot=64, vung=22., cach=.090):
+    """Áo choàng dài: cầu vai phủ hai vai rồi buông SAU cánh tay. Gọi sau dang(N): đo ở dáng đứng thật, tính cả tay vung và chân đá ra sau, rồi quy ngược về dáng gốc.
+    Khi ngồi: phủ lại ở nhiều khung (vải rơi sau ghế, phần thừa trải ra sàn), lưu thành shape key ngoi_*."""
+    import chuyen_dong as CD
+    rig = s.rig; PB = rig.pose.bones; m = lambda t: np.clip(t, 0, 1) ** 2 * (3 - 2 * np.clip(t, 0, 1)); o = None
+    def cay_(ghe=None):   # mọi món đang mặc, hệ bộ xương
+        bpy.context.view_layer.update(); V, F = CD._luoi_the_gioi(s, (s.body,) + ((o,) if o else ()), True)
+        if ghe: x, h = rig.matrix_world.translation.x, ghe + .004; b = len(V); V = np.concatenate([V, [(x + a, .47 + c, z) for z in (0, h) for a, c in ((-.275, -.22), (.275, -.22), (.275, .235), (-.275, .235))]]); F = list(F) + [(b, b + 1, b + 2, b + 3), (b + 4, b + 5, b + 6, b + 7)] + [(b + i, b + (i + 1) % 4, b + 4 + (i + 1) % 4, b + 4 + i) for i in range(4)]
+        W = np.array(rig.matrix_world.inverted()); return BVHTree.FromPolygons([tuple(v) for v in V @ W[:3, :3].T + W[:3, 3]], F)
+    def phu(cay, tr=0.):   # phủ vải: trả đường rủ của từng cột; tr = 1: mép áo trượt hẳn ra sau vai khi hai tay đưa tới trước
+        zf = (rig.matrix_world.inverted() @ Vector((0, 0, 0))).z + .012; c = PB['neck01'].head; hg = (PB['upperleg01.L'].head + PB['upperleg01.R'].head) / 2; vai = (PB['upperarm01.L'].head + PB['upperarm01.R'].head) / 2; zt = c.z + .012; Z = np.linspace(zt, zf, 140); D_ = zt - Z; ds = zt - vai.z
+        mo = mo0 + (mo1 - mo0) * m((D_ - ds - .03 + .06 * tr) / (.19 - .09 * tr)); I = np.arange(cot + 1) / cot; A = np.radians(mo[:, None] + (360 - 2 * mo[:, None]) * I); q = np.stack([np.sin(A), -np.cos(A)], 2)
+        k = np.clip((zt - Z) / max(.05, zt - hg.z), 0, 1); T_ = np.stack([c.x + (hg.x - c.x) * k, c.y + (hg.y - c.y) * k], 1); E = np.full(A.shape, -9.)
+        for bv in cay:
+            for j in range(len(Z)):
+                for i in range(cot + 1):
+                    d = Vector((*q[j, i], 0)); p = Vector((*T_[j], Z[j])); h = bv.ray_cast(p + d * 1.3, -d, 1.3)[0]; E[j, i] = max(E[j, i], (h - p).length + off if h else .085)
+        E += (T_[:, None, :] * q).sum(2)   # khoảng vươn ra theo từng hướng, tính từ gốc chung
+        for _ in range(6): E[:, 1:-1] = np.maximum(E[:, 1:-1], (E[:, :-2] + E[:, 2:]) / 2)
+        for j in range(1, len(Z)): E[j] = np.maximum(E[j], E[j - 1])
+        dz = Z[0] - Z[1]; bx = abs(PB['upperarm01.L'].head.x - PB['upperarm01.R'].head.x) / 2 + .088; Tr = np.sqrt((bx * np.sin(A)) ** 2 + (.200 * np.cos(A)) ** 2) + (T_[:, None, :] * q).sum(2) + .62 * np.maximum(0, D_ - ds - .02)[:, None]; g_ = m((D_ - ds - .22) / .06)[:, None] + m((-np.cos(A) - .30) / .30); E = np.minimum(E, Tr + g_ * 9)   # cầu vai không phồng theo khuỷu tay
+        for j in range(len(Z) - 2, -1, -1): E[j] = np.maximum(E[j], E[j + 1] - (4.5 - 3.35 * float(m((D_[j] - ds + .02) / .10))) * dz)   # vải căng xiên tới chỗ phình; đoạn cổ xuống vai dốc thoải theo vai
+        for _ in range(4): P_ = np.pad(E, 2, 'edge'); g = np.array([1, 4, 6, 4, 1]) / 16; B_ = sum(g[a] * P_[a:a + E.shape[0], 2:-2] for a in range(5)); P_ = np.pad(B_, ((0, 0), (2, 2)), 'edge'); B_ = sum(g[a] * P_[:, a:a + E.shape[1]] for a in range(5)); E = np.maximum(E, np.where(D_[:, None] > ds + .02, B_, E))
+        t = D_ / max(1., zt - zf); E += (loe * t ** 1.3)[:, None] + (nep * np.minimum(1, t * 2.2))[:, None] * (.5 + .5 * np.sin(I * math.tau * 5.5 + 1.7 + .7 * np.sin(2.4 * t)[:, None]))
+        R2 = E - (T_[:, None, :] * q).sum(2); XY = T_[:, None, :] + q * R2[:, :, None]; X = np.concatenate([XY, np.broadcast_to(Z[:, None, None], (*A.shape, 1))], 2)
+        kk = np.arange(1, 45) * .02; duoi = X[-1][None] + np.concatenate([q[-1][None] * kk[:, None, None], (.004 + .004 * np.sin(kk * 40))[:, None, None] * np.ones((1, cot + 1, 1))], 2); return np.concatenate([X, duoi]), len(Z)
+    def lay(X, S):   # điểm trên từng cột ở độ dài vải S
+        L_ = np.concatenate([np.zeros((1, X.shape[1])), np.cumsum(np.linalg.norm(np.diff(X, axis=0), axis=2), 0)]); return np.stack([np.stack([np.interp(S[:, i], L_[:, i], X[:, i, a]) for a in range(3)], 1) for i in range(X.shape[1])], 1)
+    giu = {b.name: (b.rotation_mode, b.rotation_quaternion.copy()) for b in PB}; CAY = [cay_()]
+    for sd in 'LR': CD.xoay_vai(s, sd, vung, None); s.xoay('lowerarm01.' + sd, tuple(CD.tay_truc(s, sd)), CD.tay_nghi(s)[sd][2] - 5); s.xoay('upperleg01.' + sd, (1, 0, 0), 21); s.xoay('lowerleg01.' + sd, (1, 0, 0), 30)
+    CAY.append(cay_())
+    for b in PB: b.rotation_mode, b.rotation_quaternion = giu[b.name]
+    bpy.context.view_layer.update(); X, nz = phu(CAY); L_ = np.concatenate([np.zeros((1, cot + 1)), np.cumsum(np.linalg.norm(np.diff(X, axis=0), axis=2), 0)]); zd = X[0, 0, 2] - (X[nz - 1, 0, 2] - .012 + cach); jj = np.interp(np.linspace(0, 1, hang + 1) ** 1.15 * zd, X[0, 0, 2] - X[:nz, 0, 2], np.arange(nz)); S = np.stack([np.interp(jj, np.arange(nz), L_[:nz, i]) for i in range(cot + 1)], 1)
+    V = lay(X, S).reshape(-1, 3); n = cot + 1; F = [(j * n + i, (j + 1) * n + i, (j + 1) * n + i + 1, j * n + i + 1) for j in range(hang) for i in range(cot)]; zh = (PB['upperleg01.L'].head.z + PB['upperleg01.R'].head.z) / 2; zs = PB['upperarm01.L'].head.z
+    def sua(p, w):
+        k = float(m((p.z - zh) / .30)); u = max(0, min(1, (zh - p.z) / .5)); b = float(m((abs(p.x) - .10) / .12) * m((p.z - zs + .10) / .10)) * .45; sd = 'L' if p.x > 0 else 'R'; r = {'spine01': k * .8 * (1 - b), 'spine02': k * .2 * (1 - b), 'clavicle.' + sd: k * b, 'spine04': (1 - k) * (1 - u) * .7, 'root': (1 - k) * (.3 + .7 * u)}; return {a: c for a, c in r.items() if c > 1e-4}
+    cho = [sua(Vector(v), None) for v in V]; o = T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), True, False, sua); o['ao_choang'] = 1
+    def ve_goc(P):   # điểm ở dáng hiện tại -> dáng gốc
+        D = {b: np.array(PB[b].matrix @ PB[b].bone.matrix_local.inverted()) for b in {b for w in cho for b in w}}; M = np.stack([sum(c * D[b] for b, c in w.items()) / sum(w.values()) for w in cho]); return np.linalg.solve(M, np.concatenate([P, np.ones((len(P), 1))], 1)[:, :, None])[:, :3, 0]
+    o.data.vertices.foreach_set('co', ve_goc(V).astype(np.float32).ravel()); o.data.update()
+    def ngoi_(f0, n_, cao):
+        sc = s.sc; o.data.shape_keys or o.shape_key_add(name='goc'); K = [f0 + round(n_ * k / 10) for k in range(11)]
+        for i, F_ in enumerate(K):
+            sc.frame_set(F_); P = lay(phu([cay_(cao)], float(m((F_ - f0) / (.35 * n_))))[0], S).reshape(-1, 3); kb = o.shape_key_add(name=f'ngoi_{i + 1:02d}'); kb.data.foreach_set('co', ve_goc(P).astype(np.float32).ravel())
+            for f_, v in (((K[i - 1] if i else f0 - 1), 0.), (F_, 1.), *(((K[i + 1], 0.),) if i < 10 else ())): kb.value = v; kb.keyframe_insert('value', frame=f_)
+        for c in o.data.shape_keys.animation_data.action.fcurves:
+            for k in c.keyframe_points: k.interpolation = 'LINEAR'
+    s.sau_ngoi = getattr(s, 'sau_ngoi', []) + [ngoi_]; return o
 def mu_trum(s, mt, ten='mu_trum', w=.112, cao=.022, tru=.030, sau=.135, day=.004, xuong_=.15, gay=0.):
     """Mũ trùm: ống vải bao đầu, hở mặt, chân mũ phủ lên cổ và vai."""
     bv, c, d = T._dau(s); zt = bv.ray_cast(Vector((0, c.y, c.z + .5)), Vector((0, 0, -1)))[0].z; nv, na, nd = 18, 22, 9; V = []; zc = c.z + .01; H = zt + cao - zc; y0, y1 = c.y - .088 - tru, c.y + sau; zv = c.z - .125 - xuong_ * .55
@@ -61,10 +109,10 @@ def mu_trum(s, mt, ten='mu_trum', w=.112, cao=.022, tru=.030, sau=.135, day=.004
     return T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=day), False, True, sua)
 def mat_na(s, cao_su, kl, ten='mat_na_tho', loc=True):
     """Mặt nạ thở che nửa mặt dưới: vỏ cao su ôm mặt, hai bầu lọc, van giữa, quai ôm đầu."""
-    bv, c, d = T._dau(s, False); A, B = G.moc_mat(s); b = T.khan_mat(s, cao_su, ten, tren=.030, duoi=.082, off=.010, nep=0.); L = Luoi(); z = A.z - .066; y = bv.ray_cast(Vector((0, -.6, z)), Vector((0, 1, 0)))[0].y; L.cyl((0, y - .022, z), .021, .026, 'Y', 32, .004, 1); L.cyl((0, y - .036, z), .015, .008, 'Y', 28, .002, 0); [L.box((0, y - .041, z + q), (.022, .002, .0022), .0006, 1, None, 1) for q in (-.007, 0, .007)]
+    bv, c, d = T._dau(s, False); A, B = G.moc_mat(s); b = T.khan_mat(s, cao_su, ten, tren=.030, duoi=.082, off=.010, nep=0., mep=.0030); L = Luoi(); z = A.z - .066; y = bv.ray_cast(Vector((0, -.6, z)), Vector((0, 1, 0)))[0].y; L.cyl((0, y - .022, z), .021, .026, 'Y', 32, .004, 1); L.cyl((0, y - .036, z), .015, .008, 'Y', 28, .002, 0); [L.box((0, y - .041, z + q), (.022, .002, .0022), .0006, 1, None, 1) for q in (-.007, 0, .007)]
     for e in (-1, 1):
         p = Vector((e * .043, y + .006, z - .012)); q = Vector((e * .72, -.66, -.20)).normalized(); M = q.to_track_quat('Z', 'Y').to_matrix(); W = Luoi(); W.cyl((0, 0, .012), .026, .030, 'Z', 32, .004, 0); W.cyl((0, 0, .029), .022, .008, 'Z', 32, .002, 1); [W.cyl((.012 * math.cos(a), .012 * math.sin(a), .0335), .0032, .002, 'Z', 10, .0004, 0) for a in np.linspace(0, math.tau, 7)[:-1]]; L.nhap(W, None, M, p)
-        for zz, dz in ((z + .018, .055), (z - .020, .004)): h = [bv.ray_cast(Vector((0, c.y - .02, zz + dz * k)) + Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)) * .4, -Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)))[0] for k, g in ((0, 62), (.3, 90), (.7, 122), (1, 150), (1.05, 178))]; h = [q_ for q_ in h if q_]; L.tube([Vector((q_.x, q_.y, q_.z)) + Vector((q_.x, q_.y - c.y, 0)).normalized() * .004 for q_ in h], .0042, 6, 0)
+        for zz, cao_ in ((z + .018, (0, .066, .118, .112, .104, .098)), (z - .020, (0, .000, -.004, .000, .004, .006))): h = [bv.ray_cast(Vector((0, c.y - .02, zz + cao_[k])) + Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)) * .4, -Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)))[0] for k, g in enumerate((62, 80, 100, 124, 150, 178))]; h = [q_ for q_ in h if q_]; L.tube([Vector((q_.x, q_.y, q_.z)) + Vector((q_.x, q_.y - c.y, 0)).normalized() * (.003 + .004 * min(1, i_ / 3)) for i_, q_ in enumerate(h)], .0042, 6, 0)
     o = luoi(s, ten + '_loc', L, cao_su, kl); G.gan_xuong(s, o, 'head'); return b, o
 def cung(s, o, xuong):
     """Vật cứng (thép): bỏ trọng số da, gắn trọn vào một xương để không uốn theo người."""

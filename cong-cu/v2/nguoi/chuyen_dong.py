@@ -74,7 +74,7 @@ def than_ao(N):
     """Các mặt thuộc thân áo, thân người (bỏ ống tay, quần, đầu) của những món đang hiện: [(vật, mặt)]."""
     dg = bpy.context.evaluated_depsgraph_get(); R_ = []
     for o in N.rig.children_recursive:
-        if o.type != 'MESH' or o.hide_render or 'cam_tay' in o.constraints or o.get('cam_cung') or not o.vertex_groups: continue
+        if o.type != 'MESH' or o.hide_render or 'cam_tay' in o.constraints or o.get('cam_cung') or o.get('ao_choang') or not o.vertex_groups: continue
         e = o.evaluated_get(dg).data; F = _mat_than(o, e); o['so_dinh'] = len(e.vertices); F and R_.append((o, F))
     return R_
 def tranh_than(N, TA, them=0.):
@@ -255,6 +255,7 @@ def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
         for sd in 'LR': KH[sd] = max(KH.get(sd, (0, 0)), (round(TR[f](PB['upperarm01.' + sd].head, PB['lowerarm01.' + sd].head, PB['wrist.' + sd].head)[1] * 1000), f))
     N.lun_khuyu = {k: v[0] for k, v in KH.items()}; print('KHUYU chìm vào thân áo (mm, khung)', KH, flush=True)
     print('NGOI', kieu, N.ngoi0, 'khe tay-đùi (mm)', KQ, 'lún lớn nhất (mm)', round(x * 1000, 1), flush=True); N.lun_ngoi = round(x * 1000, 1)
+    for g in getattr(N, 'sau_ngoi', ()): g(f0, n, cao)   # áo choàng phủ lại theo dáng ngồi
 def dang_dung(N, khung=None, lech=1.0):
     """Đứng nghỉ tự nhiên: dồn chân trái, vai hơi nghiêng, hai tay khác nhau."""
     for sd, sg in (('L', 1), ('R', -1)):

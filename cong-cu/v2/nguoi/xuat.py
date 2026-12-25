@@ -91,6 +91,13 @@ def ban_nhe(N, ten, tran=12000):
         m = sl.material = sl.material.copy(); L_ = m.node_tree.links
         for l in [l for l in L_ if l.from_socket.name == 'Pointiness']: t = l.to_socket; L_.remove(l); t.default_value = .5
     q.parent = N.rig; a = q.modifiers.new('xuong', 'ARMATURE'); a.object = N.rig; q.hide_render = q.hide_viewport = True; return sum(len(p.vertices) - 2 for p in q.data.polygons), q
+def bang_bo_che(ten):
+    """Bảng 15 biểu cảm khi bỏ món che mặt (tên chứa `ten`), để kiểm miệng và má."""
+    def lam(P, out):
+        an = [o for o in P.N.rig.children_recursive if ten in o.name and not o.hide_render]; T = Path(tempfile.mkdtemp()); fs = []; [setattr(o, 'hide_render', True) for o in an]
+        for t, bc in BIEU_CAM.items(): P.N.mat(bc); P.mat_(az=9); P.chup(T / f'{t}.png', 300, 325, 8); fs.append(T / f'{t}.png')
+        P.N.mat({}); [setattr(o, 'hide_render', False) for o in an]; ghep_ff(fs, out / 'bieu-cam-15-bo-mat-na.jpg', 5); shutil.rmtree(T)
+    return lam
 def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None, thoai=THOAI, cao=1.74, xem=False, note=None, bo_goc=1, anh_mat=9, nhe=False, them_anh=None, net=None):
     """Xuất đủ bộ V2 cho một nhân vật hoặc một nhóm biến thể vào thư mục v2/."""
     import chuyen_dong as CD

@@ -529,7 +529,7 @@ def bo_toc_mai(s, truoc=.060, tren=.050):
     L, _ = G.moc_mat(s); cd = s.toc.data; n = len(cd.curves); a = np.empty(len(cd.points) * 3, np.float32); cd.position_data.foreach_get('vector', a); g = a.reshape(n, -1, 3)[:, 0]; I = np.nonzero((g[:, 1] < L.y + truoc) & (g[:, 2] < L.z + tren))[0]; len(I) and cd.remove_curves(indices=[int(i) for i in I]); P = G.hinh_goc(s); at = s.body.data.attributes.get('da_dau')
     if at: [setattr(at.data[i], 'value', 0.) for i in np.nonzero((P[:, 1] < L.y + truoc + .006) & (P[:, 2] < L.z + tren + .006))[0]]
     print('TOC_MAI', s.ma, len(I), flush=True)
-def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0042):
+def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0042, mep=None):
     """Khăn hoặc mặt nạ vải che từ sống mũi xuống cổ, gắn hàm để động theo miệng."""
     bv, c, d = _dau(s, False); L, Rr = G.moc_mat(s); z0 = L.z - tren; n, m = 72, 16; V = []
     for j in range(m + 1):
@@ -540,7 +540,7 @@ def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0042):
     Rm = np.array([v[2] for v in V]).reshape(m + 1, n + 1)
     for _ in range(4): Rm = np.maximum(Rm, (np.pad(Rm, ((0, 0), (1, 0)), 'edge')[:, :-1] + np.pad(Rm, ((0, 0), (0, 1)), 'edge')[:, 1:]) / 2)
     for j in range(1, m + 1): Rm[j] = np.maximum(Rm[j], Rm[j - 1] * .965)
-    P = [o + q * (Rm[k // (n + 1), k % (n + 1)] + off + nep * math.sin((k % (n + 1)) * .9 + (k // (n + 1)) * .7)) for k, (o, q, _) in enumerate(V)]; b = vat(s, ten, P, [(j * (n + 1) + i, (j + 1) * (n + 1) + i, (j + 1) * (n + 1) + i + 1, j * (n + 1) + i + 1) for j in range(m) for i in range(n)], mt, min_=1, day=.0022)
+    P = [o + q * (Rm[k // (n + 1), k % (n + 1)] + (off if mep is None else mep + (off - mep) * min(1, k // (n + 1) / 4)) + nep * math.sin((k % (n + 1)) * .9 + (k // (n + 1)) * .7)) for k, (o, q, _) in enumerate(V)]; b = vat(s, ten, P, [(j * (n + 1) + i, (j + 1) * (n + 1) + i, (j + 1) * (n + 1) + i + 1, j * (n + 1) + i + 1) for j in range(m) for i in range(n)], mt, min_=1, day=.0022)
     zc = c.z - 2.1 * d
     def sua(p, w): t = max(0, min(1, (zc + .03 - p.z) / .06)); h = max(0, min(1, (p.z - (L.z - 1.2 * d)) / .04)); return {'head': (1 - t) * (.55 + .45 * h), 'jaw': (1 - t) * .45 * (1 - h), 'neck02': t * .5, 'neck01': t * .5}
     return theo_da(s, trong_so(s, b, False, True, sua) or b)

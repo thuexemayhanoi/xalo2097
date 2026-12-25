@@ -58,6 +58,17 @@ def vat_tay(N, o):
     for v in [v for v in N.rig.children_recursive if v.type == 'MESH' and 'suit' in v.name and not v.hide_render]:
         A, B, _ = luoi_(v, dg); bv = BVHTree.FromPolygons(A.tolist(), B); q = max([q] + [h[3] for p in V for h in [bv.find_nearest(p.tolist(), .06)] if h[0] is not None and (Vector(p.tolist()) - h[0]).dot(h[1]) < 0])
     [setattr(m, 'show_viewport', True) for m in mk]; return round(min(d) * 1000, 1), len(tr), round(q * 1000, 1), round(float(V[:, 2].min()), 3)
+def choang(N):
+    """Áo choàng: (đỉnh áo, găng lòi ra ngoài, sâu nhất mm, đáy áo mm, đỉnh nằm trong thùng ngồi)."""
+    dg = bpy.context.evaluated_depsgraph_get(); C = [o for o in N.rig.children_recursive if o.get('ao_choang')]; A, B, _ = luoi_(C[0], dg); bv = BVHTree.FromPolygons(A.tolist(), B); PB = N.rig.pose.bones; W = N.rig.matrix_world; c = W @ PB['neck01'].head; h = W @ ((PB['upperleg01.L'].head + PB['upperleg01.R'].head) / 2); n = 0; to = 0.; ten = {}
+    for o in [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and o not in C and ('suit' in o.name or 'gang' in o.name or 'vat_ao' in o.name)]:
+        P, _, _ = luoi_(o, dg)
+        for p in P[::3]:
+            p = Vector(p.tolist()); k = max(0, min(1, (c.z - p.z) / max(.05, c.z - h.z))); a = Vector((c.x + (h.x - c.x) * k, c.y + (h.y - c.y) * k, p.z)); d = a - p
+            if d.length < .02: continue
+            q = bv.ray_cast(p, d.normalized(), d.length)
+            if q[0]: n += 1; to = max(to, q[3]); ten[o.name.split('_', 1)[1]] = ten.get(o.name.split('_', 1)[1], 0) + 1
+    x = W.translation.x; g = (np.abs(A[:, 0] - x) < .25) & (np.abs(A[:, 1] - .47) < .20) & (A[:, 2] < .44); return n, round(to * 1000), round(float(A[:, 2].min()) * 1000), int(g.sum()), ten
 def tay_ao(N):
     """Ngón và bàn tay nằm trong áo, quần khi đi: (sâu nhất mm, phần trăm đỉnh)."""
     mk = [m for m in N.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]; ten = [g.name for g in N.body.vertex_groups]; dg = bpy.context.evaluated_depsgraph_get(); X, _, _ = luoi_(N.body, dg); to = n = 0
@@ -95,7 +106,7 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                 for o, v in sau(q).items():
                     if o in g0 and len(v) == len(g0[o]): w = v - g0[o]; j = int(w.argmax()); T_.setdefault(o, []).append((round(float(w[j]) * 1000), f, int((w > .010).sum())))
             if os.environ.get('XEM') and not i:   # ảnh nhỏ các khung hay lỗi: hai góc sau, trước
-                P = Phong(q, cao); [(sc.frame_set(f), P.than(az=a, el=6), P.chup(Path(os.environ['XEM']) / f'{k}-x{f}-{j}.png', 260, 420, 5)) for f in (268, 281, 365, 391) for j, a in enumerate((35, 145))]
+                P = Phong(q, cao); [(sc.frame_set(f), P.than(az=a, el=6), P.chup(Path(os.environ['XEM']) / f'{k}-x{f}-{j}.png', 260, 420, 5)) for f in (268, 281, 352, 391) for j, a in enumerate((35, 145))]
             for o in [o for o in q.rig.children_recursive if o.get('cam_cung')]:
                 print('VAT_TAY', o.name, '(khung, khe tay, đỉnh trong tay, chìm áo quần, thấp nhất)', [(f, *vat_tay(q, o)) for f in (240, 268, 281, 294, 331, 345, 365, 391) if not sc.frame_set(f)], flush=True)
                 if os.environ.get('XEM'):
@@ -105,6 +116,7 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
             if any(o.get('tui') for o in q.rig.children_recursive): print('TAY_TUI', q.ma, 'mm theo khung', [(f, *tay_tui(q)) for f in (240, *range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], flush=True)
             if any(o.get('vat_dai') for o in q.rig.children_recursive): print('TAY_VAT', q.ma, 'mm theo khung', [(f, tay_vat(q)[0]) for f in (*range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], 'đáy vạt khi ngồi', tay_vat(q)[1], flush=True)
             print('TAY_AO', q.ma, '(khung, sâu mm, % đỉnh)', [(f, *tay_ao(q)) for f in (240, *range(262, 314, 6)) if not sc.frame_set(f)], flush=True)
+            if any(o.get('ao_choang') for o in q.rig.children_recursive): print('CHOANG', q.ma, '(khung, đỉnh lòi, sâu mm, đáy mm, trong thùng, món)', *[(f, *choang(q)) for f in (1, 262, 268, 274, 280, 286, 292, 299, 306, 331, 340, 346, 352, 358, 364, 370, 380, 391) if not sc.frame_set(f)], sep='\n  ', flush=True)
             KC = {sd: [] for sd in 'LR'}   # khoảng cách cổ tay tới trục đùi (mm) sau khi chạm ghế: phải êm, không nhún
             for f in range(353, 392, 2):
                 sc.frame_set(f)
