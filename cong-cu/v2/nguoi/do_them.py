@@ -288,6 +288,14 @@ def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=
         d_ = kb.driver_add('value').driver; d_.type = 'SCRIPTED'
         for i, b in enumerate('LR'): w_ = d_.variables.new(); w_.name = 'g' + b; w_.type = 'ROTATION_DIFF'; w_.targets[0].id = w_.targets[1].id = s.rig; w_.targets[0].bone_target = 'root'; w_.targets[1].bone_target = 'upperleg01.' + b
         g0_ = B_goc(s); d_.expression = f'min(1,max(0,(min(abs(min(gL,6.28319-gL)-{g0_[0]:.4f}),abs(min(gR,6.28319-gR)-{g0_[1]:.4f}))-.5)/.5))'
+    dai_ = chan and not ngoi and z1 < zh - .18 and g1 - g0 > 200
+    if dai_:   # vạt dài ôm sau lưng: ngồi xuống thì phần sau dồn về trước và nằm trên mặt ghế, không đâm xuyên ghế
+        o['vat_dai'] = 1; o.shape_key_add(name='goc'); kb = o.shape_key_add(name='ngoi_ghe'); hz = s.rig.data.bones['upperleg01.L'].head_local
+        for v in o.data.vertices:
+            u = max(0, min(1, (zh - v.co.z) / .45)); w = .62 * u; y = v.co.y - hz.y; b_ = max(0, min(1, (y + .01) / .07)); b_ = b_ * b_ * (3 - 2 * b_); can = max(0, (1 - w) * (hz.z - v.co.z) + w * y - .040) * b_ * min(1, u * 6); m2 = (1 - w) ** 2 + w * w; kb.data[v.index].co = v.co + Vector((0, -w * can / m2, (1 - w) * can / m2))
+        d_ = kb.driver_add('value').driver; d_.type = 'SCRIPTED'
+        for b in 'LR': w_ = d_.variables.new(); w_.name = 'g' + b; w_.type = 'ROTATION_DIFF'; w_.targets[0].id = w_.targets[1].id = s.rig; w_.targets[0].bone_target = 'root'; w_.targets[1].bone_target = 'upperleg01.' + b
+        g0_ = B_goc(s); d_.expression = f'min(1,max(0,((abs(min(gL,6.28319-gL)-{g0_[0]:.4f})+abs(min(gR,6.28319-gR)-{g0_[1]:.4f}))/2-.62)/.75))'
     return ngoai_ao(s, o, max(.004, off * .7))
 def mieng(s, ten, mt, tam, w, h, truoc=True, day=.004, nx=8, nz=8, off=.002, bo=0., goc=0., ben=None, bv=None):
     """Miếng phẳng ôm theo mặt áo: túi, bảng tên, miếng vá, dây phản quang. tam = (x, z); ben='L'/'R' chiếu từ bên hông."""

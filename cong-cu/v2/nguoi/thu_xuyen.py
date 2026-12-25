@@ -28,6 +28,19 @@ def mat_(N, ma):
             if to > .0008: kq.setdefault(o.name, []).append((round(to * 1000, 1), t))
     N.mat({}); [setattr(m, 'show_viewport', True) for m in mk]
     for o, v in kq.items(): print('DA_CHOC', ma, o, 'lớn nhất', max(v), 'số trạng thái', len(v), sorted(v)[::-1][:5], flush=True)
+def tay_vat(N):
+    """Bàn tay lọt vào trong vạt áo dài: bắn tia từ tay ra ngoài, gặp vải tức là tay đang ở trong."""
+    VD = [o for o in N.rig.children_recursive if o.get('vat_dai') and not o.hide_render]
+    if not VD: return 0, 0.
+    mk = [m for m in N.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]; ten = [g.name for g in N.body.vertex_groups]; dg = bpy.context.evaluated_depsgraph_get(); X, _, _ = luoi_(N.body, dg); to = 0; day = 9.; mw = N.rig.matrix_world
+    if not hasattr(N, 'vtay'): N.vtay = {sd: [v.index for v in N.body.data.vertices if v.index < 13380 and any(ten[g.group].endswith('.' + sd) and ten[g.group].startswith(('finger', 'metacarpal', 'wrist')) and g.weight > .5 for g in v.groups)][::9] for sd in 'LR'}
+    for o in VD:
+        V, F, _ = luoi_(o, dg); bv = BVHTree.FromPolygons(V.tolist(), F); day = min(day, V[:, 2].min())
+        for sd, sg in (('L', 1), ('R', -1)):
+            for i in N.vtay[sd]:
+                h = bv.ray_cast(X[i], (sg, 0, 0), .14)
+                if h[0] is not None: to = max(to, h[3])
+    [setattr(m, 'show_viewport', True) for m in mk]; return round(to * 1000), round(float(day), 3)
 def sau(N):
     dg = bpy.context.evaluated_depsgraph_get(); V, F = [], []
     for o in [N.body] + [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and 'suit' in o.name]: a, f, _ = luoi_(o, dg); b = len(V); V += a.tolist(); F += [tuple(b + i for i in q) for q in f]
@@ -55,6 +68,7 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                     if o in g0 and len(v) == len(g0[o]): w = v - g0[o]; j = int(w.argmax()); T_.setdefault(o, []).append((round(float(w[j]) * 1000), f, int((w > .010).sum())))
             if os.environ.get('XEM') and not i:   # ảnh nhỏ các khung hay lỗi: hai góc sau, trước
                 P = Phong(q, cao); [(sc.frame_set(f), P.than(az=a, el=6), P.chup(Path(os.environ['XEM']) / f'{k}-x{f}-{j}.png', 260, 420, 5)) for f in (268, 281, 365, 391) for j, a in enumerate((35, 145))]
+            if any(o.get('vat_dai') for o in q.rig.children_recursive): print('TAY_VAT', q.ma, 'mm theo khung', [(f, tay_vat(q)[0]) for f in (*range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], 'đáy vạt khi ngồi', tay_vat(q)[1], flush=True)
             for o, v in T_.items():
                 if max(v)[0] >= 14: print('CAM_NGUOI', q.ma, o, 'sâu thêm, khung, số đỉnh', max(v), 'đi', max(x for x in v if x[1] < 331), flush=True)
             print('XONG_DO', q.ma, flush=True)

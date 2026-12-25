@@ -110,11 +110,15 @@ def up_tay(N, sd, goc, huong, D=None, xo=0.):
     c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).normalized(); d = (B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized(); p = ngon_truc(N, 3, sd).cross(d); p = (p - w * p.dot(w)).normalized(); Q = (D.to_quaternion() if D else Quaternion()) @ Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)) @ Quaternion((B['lowerarm01.' + sd].head_local - B['upperarm01.' + sd].head_local).normalized(), R(sg * xo)) @ Quaternion(tay_truc(N, sd), R(b)); h = Q.inverted() @ Vector(huong); h = (h - w * h.dot(w)).normalized(); return max(-85, min(85, math.degrees(math.atan2(p.cross(h).dot(w), p.dot(h)))))
 def xoay_ban(N, sd, goc, khung, gap=0.):
     w = tuple((N.rig.data.bones['wrist.' + sd].head_local - N.rig.data.bones['lowerarm01.' + sd].head_local).normalized()); N.xoay('lowerarm02.' + sd, w, goc * .62, khung); N.xoay('wrist.' + sd, w, goc * .38, khung); gap and N.xoay('wrist.' + sd, tuple(tay_truc(N, sd)), gap, khung, True)
+def _rong_vat(N, sg, z1, z0):
+    """Bề ngang (m, hệ bộ xương) của vạt áo dài ở tầm bàn tay; 0 nếu không mặc áo dài."""
+    from nen_ng import hinh_goc
+    x = [float((P[k][:, 0] * sg).max()) for o in N.rig.children_recursive if o.get('vat_dai') for P in [hinh_goc(N, o)] for k in [(P[:, 2] < z1) & (P[:, 2] > z0) & (np.abs(P[:, 1]) < .16)] if k.any()]; return max(x, default=0.)
 def tay_nghi(N):
     """Góc cho tay buông xuôi: cổ tay hơi trước hông, khuỷu gập nhẹ, lòng bàn tay hướng vào đùi."""
     if not hasattr(N, 'tay0'):
         N.tay0, N.ban0 = {}, {}; B = N.rig.data.bones
-        for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; ra_ = 0 if N.ma == 'NGUOI-001' else .025; N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * (.062 + ra_), -.050, -.985 * (u + w))), v0 + Vector((sg * (.066 + ra_ * .55), .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
+        for sd, sg in (('L', 1), ('R', -1)): v0 = B['upperarm01.' + sd].head_local; u = (B['lowerarm01.' + sd].head_local - v0).length; w = (B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local).length; ra_ = 0 if N.ma == 'NGUOI-001' else max(.025, min(.095, _rong_vat(N, sg, v0.z - .90 * (u + w), v0.z - 1.25 * (u + w)) + .052 - abs(v0.x) - .062)); N.tay0[sd] = voi(N, sd, Matrix(), v0 + Vector((sg * (.062 + ra_), -.050, -.985 * (u + w))), v0 + Vector((sg * (.066 + ra_ * .55), .020, -.98 * u))); N.ban0[sd] = up_tay(N, sd, N.tay0[sd], (-sg, .30, 0))
         print('TAY', N.tay0, N.ban0, flush=True)
     return N.tay0
 def xoay_vai(N, sd, them, khung, mo=0., xo=0.):
