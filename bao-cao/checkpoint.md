@@ -564,6 +564,9 @@
 - **Bối cảnh:** `Scene["muc_sang"]` chỉ đổi đèn và trời, không tự đổi phơi sáng. Đặt tay theo `bu_sang_theo_muc` trong `status.json` của từng cảnh.
 - **CANH-029:** `Scene["quan_1"]` = 0 mở lối tây (đường máy quay đi lối này), = 1 mở lối đông.
 - **Khói, lửa (KX):** tệp VDB không nằm trong git. Tải kho về phải chạy lệnh ở `dung_lai_bo_nho_dem` trong `status.json` một lần trước khi mở `.blend`.
+- **KX-033 (Trâu Sắt tan thành bụi):** dùng dáng MAY-001, khớp phim 55. Phim 53 và 54 cần thêm bản MAY-008: gọi `xe_roi(D, ma='MAY-008')` trong `cong-cu/v2/kx/kx_032.py` rồi dựng lại.
+- **KX-031 (vụ nổ lớn):** ưu tiên bản a. Bản b nhìn từ trên cao trông hơi giống mô hình thu nhỏ; thành phố chưa có hậu quả sau vụ nổ.
+- **KX-034 (laser):** ở hai lớp tách, tia gần như trắng. Khi ghép phải nhuộm lại màu: địch xanh lạnh, ta cam.
 - **Xe phải sửa trước cảnh chuyển động:** MAY-057 (tay đào chạm mũi khoan), 058 (cửa trái mở vào trong), 062 (cửa rơi, két nước), 065 (trục trước lệch 5 cm), 070 (bàn tay hở 13 cm).
 - **MAY-077** bay cao ít nhất 1,5 m. **MAY-043, 044, 045, 060** bước tại chỗ, phải dời theo quãng đường khi quay.
 - **Âm thanh nên nghe trước khi dùng:** SFX-013, SFX-038 (71 điểm), SFX-081 (loa điện thoại gần như không nghe được), SFX-042 biến thể 02 (giảm âm lượng), SFX-086 (không phát liền ba biến thể).
