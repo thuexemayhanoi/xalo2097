@@ -245,7 +245,9 @@ Mỗi phim một file `kich-ban/phim-XX.md`, viết theo cốt truyện và kế
 
 Trùng với hai phim trước ở vòng V1 thì ghi chú cuối file rồi làm tiếp, không dừng. Tới V2 mới sửa hẳn và hỏi chủ dự án.
 
-Đạt V1 khi đủ 5 mục trên và đúng cốt truyện: ghi 40 điểm, đổi cột **Kịch bản** của phim đó thành `Đạt`. Lời thoại đầy đủ cho 30 đến 60 phút để vòng V2.
+Đạt V1 khi đủ 5 mục trên và đúng cốt truyện: ghi 40 điểm, đổi cột **Kịch bản** của phim đó thành `Đạt`. Lời thoại đầy đủ để vòng V2.
+
+**Độ dài phim: 10 đến 12 phút**, chủ dự án chốt ngày 25/12/2026, áp dụng cho cả 55 phim (trước đó là 30 đến 60 phút). Thời lượng ghi trong kịch bản V1 là số cũ: khi viết lời thoại thì rút còn 10 đến 12 phút, giữ cốt truyện, cú lật và kết đã duyệt, gộp hoặc bỏ cảnh phụ. Chủ dự án không có card đồ họa NVIDIA: mọi phim dựng bằng CPU theo `cong-cu/quay/`.
 
 ## 7. Chạy hàng loạt
 
