@@ -2,8 +2,8 @@
   "ma": "KX-030",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 71,
-  "tam_giac_boi_canh": 97332,
+  "diem_qa": 73,
+  "tam_giac_boi_canh": 112532,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -12,7 +12,7 @@
     "chon": "Scene[\"bien_the\"]: 1 là a, 2 là b"
   },
   "bo_nho_dem": {
-    "a": "28.27 MB",
+    "a": "31.9 MB",
     "b": "11.72 MB"
   },
   "goc_dat": "KX-030_goc (kéo để đặt hiệu ứng vào cảnh khác)",
@@ -33,39 +33,40 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 30,
-  "giay_moi_khung": 7.33,
-  "tong_giay_render": 895,
-  "ram_dinh_mib": 1343.1,
+  "giay_moi_khung": 9.64,
+  "tong_giay_render": 1177,
+  "ram_dinh_mib": 1442.0,
   "loi_con_lai": [
-    "Phải sửa trước khi dùng bản a: tường nước hụt đầu bên phải. Trong cong-cu/v2/kx/kx_028.py, k030, tăng nửa bề rộng tuong_nuoc(100, 640, ...) lên khoảng 1500 và tăng nx tương ứng; hoặc chỉ dùng clip-a từ khung 38 trở đi.",
-    "Bọt trên ngọn sóng và trên đường trông như tuyết đóng băng, ngọn sóng giữ nguyên dáng, chưa thấy vỡ sụp.",
-    "Mép lớp nước tràn ở bản a là đường gãy thẳng, không có bọt viền (khung 54 đến 59). Nước chạm nhà không bắn lên, nhà không đổ.",
-    "Vật trôi ở bản a bị nhà che hết; bản b chỉ là mảnh vụn nhỏ ở chân sóng.",
-    "Bản b khung 43: ngọn sóng xuyên qua góc tòa nhà bên phải. Muốn ghép 2D ở cảnh khác thì bật D.lop_tron = True để có lớp không bị khoét."
+    "Bọt trên ngọn sóng vẫn giống tuyết đóng trên vách đá, ngọn sóng giữ nguyên dáng, chưa thấy vỡ sụp. Đây là lỗi người xem dễ nhận ra nhất.",
+    "Lớp alpha bị khoét răng cưa theo nhà mẫu nên không ghép thẳng vào cảnh khác; chỉ có cho a. Muốn dùng 2D thì bật D.lop_tron = True.",
+    "Mép nước tràn là đường cắt phẳng, không bọt viền: bản a khung 43 đến 59, bản b khung 30 đến 42. Nước chạm nhà không bắn lên.",
+    "Bản b khung 42 đến 59: đầu tường nước hở khỏi nhà bên phải, thấy mép cong của lưới; ngọn sóng đè lên góc nhà.",
+    "Vật trôi ở bản a bị nhà che hết; bản b chỉ là mảnh vụn nhỏ."
   ],
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-25",
   "dung_lai_bo_nho_dem": "Tệp khói VDB không đưa vào git vì nặng. Chạy một lần: blender -b -P cong-cu/v2/kx/nen_kx.py -- --kiem KX-030 để đổi mo-phong-*.npz thành VDB rồi mới mở .blend.",
   "ghi_chu": "a cao 100 m nhìn từ xa, b cao 17 m đuổi sát xe trên phố. Tường nước là lưới biến dạng theo mốc nên sửa được chiều cao, tốc độ trong kx_028.py",
   "diem_thanh_phan": {
     "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 12,
+    "ty_le_dang_chuyen_dong": 13,
     "vat_lieu_chi_tiet": 13,
     "phong_cach": 12,
-    "ky_thuat": 10,
+    "ky_thuat": 11,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem V1, preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha; phóng to khung 2, 43, 50, 56, 59.",
-    "Hai bản khác nhau thật: a tường nước 100 m sau thành phố nhìn từ xa, b sóng đuổi sát Trâu Sắt trong phố hẹp.",
-    "Clip a khung 0 đến khoảng 35 (gần 3 giây): thấy rõ đầu phải của tường nước bị cắt đứng, sau nó là trời trống.",
-    "Lớp trong suốt có thật và nhà gần che sóng đúng, nhưng bị khoét theo hình các tòa nhà mẫu nên không ghép thẳng vào cảnh khác được; chỉ có cho bản a.",
-    "Đèn pha và cửa sổ phản chiếu trên mặt đường ướt và nước tràn ở bản b.",
-    "Clip 480×270, 60 khung, 12 khung/giây, chạy liền. Đo độ sáng cả 60 khung từng clip: không có chớp lặp, không ô nào vượt 3 lần mỗi giây.",
-    "97.332 tam giác, hệ mét, không nút lỗi. KX-021 (phụ thuộc) đã Đạt V2. status.json có dòng dung_lai_bo_nho_dem.",
-    "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa thử đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép thử vào cảnh phim thật."
+    "Xem preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha; phóng to khung 12, 20, 43, 56 của a và 25, 42, 46, 50, 54, 59 của b; đặt cạnh bản cũ.",
+    "Chỗ hở mép khung đã hết: đo lớp alpha cả 60 khung, cột ảnh nào cũng có nước từ mép trái tới mép phải. Bản cũ thiếu nước ở mép phải 29/60 khung.",
+    "clip-b.mp4 giống từng byte bản cũ, bản b không đổi. Đây cũng là dấu hiệu script cho kết quả lặp lại.",
+    "Hai bản khác nhau thật: a tường nước xa sau thành phố, b sóng đuổi sát Trâu Sắt trong phố hẹp.",
+    "Lớp alpha: màu khớp clip (lệch trung bình 2,6 mức), nhà che sóng đúng với cảnh mẫu.",
+    "Clip và lớp 480×270, 60 khung, 5 giây, giải mã sạch, không khung đen, không lặp. Ở b có 0,2% diện tích đổi sáng quá 3 lần mỗi giây, là hạt bọt bay chứ không phải chớp cả khung.",
+    "Mở .blend được, dựng thử 1 ảnh 240×135 ra đúng cảnh, sóng kín mép. 112.532 tam giác, hệ mét, không thiếu ảnh, không nút lỗi, object riêng có tiền tố mã. KX-021 (phụ thuộc) đã Đạt V2.",
+    "Thu 160 px: bản a dễ nhầm với dãy núi tuyết; bản b vẫn đọc ra sóng. Không logo, không địa danh thật.",
+    "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép vào cảnh phim thật, chưa đặt cạnh món khác của cùng phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "156"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "180"
 }
