@@ -3,7 +3,7 @@
   "cap": "V2",
   "trang_thai": "Chờ QA độc lập",
   "diem_qa": null,
-  "tam_giac_boi_canh": 9760,
+  "tam_giac_boi_canh": 10768,
   "lop": {
     "Nen": "bối cảnh nhận ánh sáng và bóng của hiệu ứng",
     "HieuUng": "chỉ hiệu ứng, nền khoét trong suốt, xuất RGBA"
@@ -29,13 +29,13 @@
   "giay_phep": "Thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise; mô phỏng numpy + scipy",
   "seed": 32,
-  "giay_moi_khung": 7.21,
-  "tong_giay_render": 880,
-  "ram_dinh_mib": 1096.8,
+  "giay_moi_khung": 8.7,
+  "tong_giay_render": 1061,
+  "ram_dinh_mib": 1104.8,
   "loi_con_lai": [
     "Chỉ dùng trong Blender và clip đã dựng"
   ],
-  "cap_nhat": "2026-12-24",
+  "cap_nhat": "2026-12-25",
   "bo_nho_dem_nam_o": "Dữ liệu từng khung nằm ngay trong .blend (nút hình học), không cần tệp ngoài",
   "ghi_chu": "Vật liệu màn chữ số gắn được lên mọi mặt màn hình: giá trị ghep 0…1 điều khiển tan và ghép. Dáng người trừu tượng, không mặt mũi; độ sáng đổi chậm, không chớp"
 }
