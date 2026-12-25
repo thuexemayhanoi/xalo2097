@@ -50,7 +50,9 @@ def day_lung(s, da_, kl, vai_, z=None, tui=True):
     o = luoi(s, 'day_lung_do_nghe', L, da_, kl, vai_); o.parent = s.rig; gr = {k: o.vertex_groups.new(name=k) for k in ('root', 'upperleg01.L', 'upperleg01.R')}
     for v in o.data.vertices:   # túi treo: phần dưới lưng quần đi theo đùi khi ngồi, không chìm vào chân
         w = (.72 if s.ma == 'NGUOI-001' else .35) * max(0., min(1., (z - .026 - v.co.z) / .055)); gr['root'].add([v.index], 1 - w, 'REPLACE'); w and gr['upperleg01.' + ('L' if v.co.x > 0 else 'R')].add([v.index], w, 'REPLACE')
-    q = o.modifiers.new('xuong', 'ARMATURE'); q.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0); return o
+    q = o.modifiers.new('xuong', 'ARMATURE'); q.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0)
+    if s.ma != 'NGUOI-001': from do_them import ngoai_ao; ngoai_ao(s, o, .003)   # ngồi gập bụng: thắt lưng không chìm vào áo quần
+    return o
 def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
     """Khăn quàng dày quấn hai vòng, lộn xộn có nếp; che=True kéo lên tới mũi."""
     c = s.rig.data.bones['neck01']; zc = (c.head_local.z + c.tail_local.z) / 2; G_ = random.Random(seed); L = Luoi(); rows, cols = 26, 84; V = []; yc = c.head_local.y - .012; hi = .115 if che else .062

@@ -53,6 +53,8 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                 sc.frame_set(f)
                 for o, v in sau(q).items():
                     if o in g0 and len(v) == len(g0[o]): w = v - g0[o]; j = int(w.argmax()); T_.setdefault(o, []).append((round(float(w[j]) * 1000), f, int((w > .010).sum())))
+            if os.environ.get('XEM') and not i:   # ảnh nhỏ các khung hay lỗi: hai góc sau, trước
+                P = Phong(q, cao); [(sc.frame_set(f), P.than(az=a, el=6), P.chup(Path(os.environ['XEM']) / f'{k}-x{f}-{j}.png', 260, 420, 5)) for f in (268, 281, 365, 391) for j, a in enumerate((35, 145))]
             for o, v in T_.items():
                 if max(v)[0] >= 14: print('CAM_NGUOI', q.ma, o, 'sâu thêm, khung, số đỉnh', max(v), 'đi', max(x for x in v if x[1] < 331), flush=True)
             print('XONG_DO', q.ma, flush=True)

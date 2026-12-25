@@ -95,7 +95,9 @@ def nen_da_dau(s, key, mau):
         if b: a = N.new('ShaderNodeAttribute'); a.attribute_name = 'da_dau'; K.new(G._tron(N, K, G._map(N, K, a.outputs['Fac'], .35, .85, 0, .92), G._mau(K, b), tuple(x * .8 for x in mau)), b.inputs['Base Color'])
 def so_mi_chi_tiet(s, mt, nut, tui_=(.62, .080), so=6, x=.004, day_=(.93, .06), chi=None):
     """Áo sơ mi, áo khoác vải: nẹp cúc, hàng cúc, hai túi ngực có nắp."""
-    a, b = z_(s, day_[0]), z_(s, day_[1]); mieng(s, 'nep_cuc', mt, (x, (a + b) / 2), .032, abs(a - b), day=.0022, nx=3, nz=30, off=.0016); bv = cay(s, True, True); L = Luoi()
+    a, b = z_(s, day_[0]), z_(s, day_[1]); ao_ = cay(s, True, False)
+    while a > b + .1 and not all((lambda h: h is not None and h.y < s.rig.data.bones['spine01'].head_local.y)(ao_.ray_cast(Vector((x + q, -.7, a)), Vector((0, 1, 0)))[0]) for q in (-.016, 0, .016)): a -= .004   # đỉnh nẹp dừng ở đáy cổ áo, không đứng trơ trên da
+    a -= .006; mieng(s, 'nep_cuc', mt, (x, (a + b) / 2), .032, abs(a - b), day=.0022, nx=3, nz=30, off=.0016); bv = cay(s, True, True); L = Luoi()
     for i in range(so):
         z = a + (b - a) * (i + .5) / so; h, n, _, _ = bv.ray_cast(Vector((x, -.7, z)), Vector((0, 1, 0)))
         if h: L.lathe([(.0066, 0), (.0070, .0016), (.0058, .0026), (.0048, .0020), (0, .0020)], h + Vector((0, -.0040, 0)), (0, -1, 0), 18, 0)
@@ -489,7 +491,7 @@ def bo_toc_mai(s, truoc=.060, tren=.050):
     L, _ = G.moc_mat(s); cd = s.toc.data; n = len(cd.curves); a = np.empty(len(cd.points) * 3, np.float32); cd.position_data.foreach_get('vector', a); g = a.reshape(n, -1, 3)[:, 0]; I = np.nonzero((g[:, 1] < L.y + truoc) & (g[:, 2] < L.z + tren))[0]; len(I) and cd.remove_curves(indices=[int(i) for i in I]); P = G.hinh_goc(s); at = s.body.data.attributes.get('da_dau')
     if at: [setattr(at.data[i], 'value', 0.) for i in np.nonzero((P[:, 1] < L.y + truoc + .006) & (P[:, 2] < L.z + tren + .006))[0]]
     print('TOC_MAI', s.ma, len(I), flush=True)
-def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0025):
+def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0042):
     """Khăn hoặc mặt nạ vải che từ sống mũi xuống cổ, gắn hàm để động theo miệng."""
     bv, c, d = _dau(s, False); L, Rr = G.moc_mat(s); z0 = L.z - tren; n, m = 72, 16; V = []
     for j in range(m + 1):
