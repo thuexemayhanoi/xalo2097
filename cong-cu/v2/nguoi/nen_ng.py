@@ -91,7 +91,7 @@ class Nguoi:
     # ---------- xương ----------
     def xoay(s, ten, truc, do, khung=None, cong=False):
         """Quay xương quanh trục thế giới (hệ dáng gốc)."""
-        b = s.rig.pose.bones[ten]; b.rotation_mode = 'QUATERNION'; a = b.bone.matrix_local.to_quaternion().inverted() @ Vector(truc); q = Quaternion(a, R(do)); b.rotation_quaternion = (b.rotation_quaternion @ q) if cong else q
+        b = s.rig.pose.bones[ten]; b.rotation_mode = 'QUATERNION'; a = b.bone.matrix_local.to_quaternion().inverted() @ Vector(truc); q = Quaternion(a, R(do)); g_ = getattr(s, 'gu', {}).get(ten); q = Quaternion(b.bone.matrix_local.to_quaternion().inverted() @ Vector((1, 0, 0)), R(g_)) @ q if g_ and not cong else q; b.rotation_quaternion = (b.rotation_quaternion @ q) if cong else q   # gu: độ còng lưng cộng vào mọi tư thế
         if khung is not None: b.keyframe_insert('rotation_quaternion', frame=khung)
     def diem(s, ten, duoi=False): b = s.rig.pose.bones[ten]; return s.rig.matrix_world @ (b.tail if duoi else b.head)
 

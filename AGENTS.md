@@ -1,6 +1,6 @@
 # AGENTS.md: dựng kho tài sản 55 phim xe tận thế
 
-Tài liệu này dành cho agent (Codex, Claude Code hoặc tương đương). Nhiệm vụ: dựng 698 món trong `Kho-tai-san-55-phim.xlsx` theo từng đợt, bản thô trước, nâng cấp dần sau.
+Tài liệu này dành cho agent (Codex, Claude Code hoặc tương đương). Nhiệm vụ: dựng 705 món (698 món gốc, thêm 7 món chủ dự án duyệt ngày 25/12/2026: NGUOI-033 đến 036, GIONG-023 đến 025) trong `Kho-tai-san-55-phim.xlsx` theo từng đợt, bản thô trước, nâng cấp dần sau.
 
 ## 0. Câu lệnh bắt đầu
 
@@ -31,7 +31,7 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 
 > **Stylized Cinematic Sci-Fi 3D**: phim viễn tưởng 3D điện ảnh cách điệu, bán chân thực.
 
-- Áp dụng cho cả 55 phim và toàn bộ phần hình của 698 món. Không agent nào tự đổi sang phong cách khác.
+- Áp dụng cho cả 55 phim và toàn bộ phần hình của 705 món. Không agent nào tự đổi sang phong cách khác.
 - **Thứ tự ưu tiên:** nếu Excel, README, skill hoặc câu lệnh cũ ghi khác (ví dụ "tả thực", "photoreal", "hoạt hình") thì làm theo mục 2 này.
 - **Công thức:** vật liệu và ánh sáng giống thật, hình khối và màu sắc cách điệu.
 

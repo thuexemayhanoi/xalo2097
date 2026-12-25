@@ -265,6 +265,7 @@ def dang_dung(N, khung=None, lech=1.0):
         N.xoay('finger1-2.' + sd, (0, 0, 1), sg * 8, khung)
         for ten, q in getattr(N, 'ngon_kep', {}).get(sd, {}).items():   # ngón cái đã giải để kẹp vật mỏng
             b = N.rig.pose.bones[ten]; b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = q; khung is not None and b.keyframe_insert('rotation_quaternion', frame=khung)
+    [N.xoay(k, (1, 0, 0), 0, khung) for k in getattr(N, 'gu', {})]
     N.xoay('spine04', (0, 1, 0), 1.6 * lech, khung); N.xoay('spine01', (0, 1, 0), -2.2 * lech, khung); N.xoay('neck02', (0, 1, 0), 1.0 * lech, khung); N.xoay('head', (0, 0, 1), 5 * lech, khung)
 
 def dien_mat(N, f0, giay, muc, thoai=(), fps=24, seed=1, chop=3.1, buoc=2):

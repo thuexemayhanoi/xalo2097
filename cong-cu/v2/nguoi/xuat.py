@@ -140,7 +140,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
             if b.name.startswith(('spine', 'neck', 'head', 'clavicle', 'upperarm', 'lowerarm', 'wrist', 'toe', 'root')): b.rotation_mode = 'QUATERNION'; b.keyframe_insert('rotation_quaternion', frame=1); b.keyframe_insert('rotation_quaternion', frame=240)
         r = q.rig.pose.bones['root']; [r.keyframe_insert(k, frame=f) for k in ('location', 'rotation_quaternion') for f in (1, 240)]; ik.bat(0, 1); ik.bat(0, 240); ik.bat(1, 261); q.rig.location = y0; CD.di(q, ik, 261, 52, nhip=(26, 28, 27)[i % 3], sai=(.60, .54, .57)[i % 3] * CAO[i] / 1.78, tay=(1., .8, .9)[i % 3]); q.rig.location = y0; q.rig.keyframe_insert('location', frame=331)
         for sd in 'LR': ik.dat(sd, (0, 0, 0), 0, 331)
-        CD.dang_dung(q, 330); CD.ngoi(q, ik, 331, 60, kieu=i + int(re.sub(r'\D', '', ma)[-3:] or 1) - 1)
+        CD.dang_dung(q, 330); CD.ngoi(q, ik, 331, 60, cao=getattr(q, 'cao_ghe', .45), lui=.36 * getattr(q, 'cao_ghe', .45) / .45, kieu=i + int(re.sub(r'\D', '', ma)[-3:] or 1) - 1)
         for c in [c for x in (q.rig, ik.E['L'][0], ik.E['R'][0]) for c in x.animation_data.action.fcurves] + list(q.body.data.shape_keys.animation_data.action.fcurves):
             for k in c.keyframe_points: k.interpolation = 'LINEAR'
         if getattr(q, 'run', 0):   # tay run: nhiễu nhỏ, nhanh trên cổ tay và ngón
@@ -155,7 +155,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
         phim(q, out / 'bieu-cam-10s.mp4'); q = T / 'di'; q.mkdir(); i = 0; W, Hh, xa, le = (720, 440, 6.0, -52) if nh else (560, 480, 4.6, -58)
         for f in range(261, 313, 2): sc.frame_set(f); y = N.rig.location.y; p = Vector((xg, y, cao * .52)); P.sang(p, 1.0 if not nh else 1.3); P.ngam(p, xa, le, 5, 52); P.san.location = (0, 0, 0); P.chup(q / f'{i:04d}.png', W, Hh, 6); i += 1
         gs = [ghe(P) for _ in Ls]
-        for g, k in zip(gs, Ls): g.location.x = k.rig.location.x; g.location.y = 0; g.scale = (.92, 1, 1)
+        for g, k in zip(gs, Ls): g.location.x = k.rig.location.x; g.location.y = 0; h_ = getattr(k, 'cao_ghe', .45) / .45; g.scale = (.92, h_, h_)
         for f in list(range(331, 392, 2)) + [391] * 5: sc.frame_set(f); p = Vector((xg, .1, cao * .45)); (P.sang(p, 1.0 if not nh else 1.3), P.ngam(p, xa * .96, -48 if not nh else -30, 6, 52)) if f == 331 else None; (P.chup(q / f'{i:04d}.png', W, Hh, 6) if f < 391 or not (q / 'cuoi').exists() else shutil.copy(q / f'{i - 1:04d}.png', q / f'{i:04d}.png')); (q / 'cuoi').touch() if f == 391 else None; i += 1
         phim(q, out / 'di-ngoi.mp4', 12); [setattr(g, 'hide_render', True) for g in gs]
     sc.frame_set(1); mac(bo_goc); NH = []

@@ -1098,5 +1098,155 @@
   "luot": 1,
   "chep": "Em giữ cái ốc này cho anh khải.",
   "sai_khong_dau": 0.0
+ },
+ "23-1": {
+  "luot": 2,
+  "chep": "Chất thế này thì chật cả vách nhà tôi rồi đấy.",
+  "sai_khong_dau": 0.0
+ },
+ "23-2": {
+  "luot": 0,
+  "chep": "Ba thủng hàng cơ à? Chú mở siêu thị hay sao?",
+  "sai_khong_dau": 0.0
+ },
+ "23-3": {
+  "luot": 1,
+  "chep": "Trời có sập thì cũng phải báo trước chứ nhỉ.",
+  "sai_khong_dau": 0.0
+ },
+ "23-4": {
+  "luot": 4,
+  "chep": "Hộp sữa hết hạn từ hè, chủ cung cất à.",
+  "sai_khong_dau": 0.0
+ },
+ "23-5": {
+  "luot": 2,
+  "chep": "Đưa bút đây, chứ tôi đẹp để tôi ghi cho.",
+  "sai_khong_dau": 0.0
+ },
+ "23-6": {
+  "luot": 5,
+  "chep": "Một chân 2 hục cá, ghi là mượt nhá!",
+  "sai_khong_dau": 0.333
+ },
+ "23-7": {
+  "luot": 0,
+  "chep": "Chính ngày tôi tính 3 lần rồi, vẫn chín ngày.",
+  "sai_khong_dau": 0.1
+ },
+ "23-8": {
+  "luot": 1,
+  "chep": "Chú cứ nói chuyện xe, còn con số này thì sao?",
+  "sai_khong_dau": 0.0
+ },
+ "23-9": {
+  "luot": 1,
+  "chep": "Tôi chỉ muốn mọi người được ăn no thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "23-10": {
+  "luot": 0,
+  "chep": "Cộng này tôi mượn có ký tên Đảng Hoàng.",
+  "sai_khong_dau": 0.0
+ },
+ "24-1": {
+  "luot": 3,
+  "chep": "Bốn mươi người, tám giờ, sụt không biết nó rối.",
+  "sai_khong_dau": 0.3
+ },
+ "24-2": {
+  "luot": 5,
+  "chep": "thêm một người, mỗi người mất 12 phút.",
+  "sai_khong_dau": 0.0
+ },
+ "24-3": {
+  "luot": 3,
+  "chep": "đừng nhìn tôi, nhìn lên tường kia kìa.",
+  "sai_khong_dau": 0.0
+ },
+ "24-4": {
+  "luot": 2,
+  "chep": "Quát chậm lại rồi. Mọi người nghe thấy không?",
+  "sai_khong_dau": 0.0
+ },
+ "24-5": {
+  "luot": 1,
+  "chep": "Không ai chịu nói thì tôi nói.",
+  "sai_khong_dau": 0.0
+ },
+ "24-6": {
+  "luot": 4,
+  "chep": "Các người thở lận các phần của nhau đấy.",
+  "sai_khong_dau": 0.111
+ },
+ "24-7": {
+  "luot": 2,
+  "chep": "Tôi không muốn làm người xấu, tôi chỉ sợ thôi.",
+  "sai_khong_dau": 0.0
+ },
+ "24-8": {
+  "luot": 0,
+  "chep": "Có tiếng gõ, đừng mở, xin đừng mở.",
+  "sai_khong_dau": 0.0
+ },
+ "24-9": {
+  "luot": 4,
+  "chep": "Đưa kể cốc đây, tôi bốc trước.",
+  "sai_khong_dau": 0.143
+ },
+ "24-10": {
+  "luot": 0,
+  "chep": "Nằm tay tôi, tôi kéo anh lên",
+  "sai_khong_dau": 0.0
+ },
+ "25-1": {
+  "luot": 0,
+  "chep": "50 máy dàn hàng ngang bật hết đèn lên.",
+  "sai_khong_dau": 0.0
+ },
+ "25-2": {
+  "luot": 1,
+  "chep": "Đổ từ hai đầu vào giữa, không ai dừng tay.",
+  "sai_khong_dau": 0.0
+ },
+ "25-3": {
+  "luot": 4,
+  "chep": "Lùi lại. Đên này không chịu nổi người chạy.",
+  "sai_khong_dau": 0.111
+ },
+ "25-4": {
+  "luot": 3,
+  "chep": "Ai cho anh rút máy, quay lại vị trí.",
+  "sai_khong_dau": 0.0
+ },
+ "25-5": {
+  "luot": 0,
+  "chep": "Tôi giữ con đê này 3 năm, tôi biết nó.",
+  "sai_khong_dau": 0.0
+ },
+ "25-6": {
+  "luot": 2,
+  "chep": "Cô tính bằng giấy, tôi tính bằng gót dày.",
+  "sai_khong_dau": 0.111
+ },
+ "25-7": {
+  "luot": 3,
+  "chep": "Mép D lở rồi, đưa đã xuống nhanh.",
+  "sai_khong_dau": 0.125
+ },
+ "25-8": {
+  "luot": 3,
+  "chep": "Còn 4 phút đếm người, đừng đếm đồ.",
+  "sai_khong_dau": 0.0
+ },
+ "25-9": {
+  "luot": 3,
+  "chep": "Cô tính đúng, tôi nợ cô một câu xin lỗi.",
+  "sai_khong_dau": 0.0
+ },
+ "25-10": {
+  "luot": 4,
+  "chep": "Giật tầy bác chấu qua cầu là tới nơi.",
+  "sai_khong_dau": 0.111
  }
 }
