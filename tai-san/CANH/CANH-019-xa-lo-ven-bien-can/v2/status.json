@@ -2,7 +2,7 @@
   "ma": "CANH-019",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 84,
+  "diem_qa": 85,
   "tam_giac_luoi_rieng": 2122391,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2605539,
   "kich_thuoc_v2_m": [
@@ -56,47 +56,50 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 19,
   "giay_render": {
-    "preview.png": 39.2,
-    "goc-02.png": 18.1,
-    "goc-03.png": 33.5,
-    "goc-04.png": 21.6,
-    "goc-05.png": 25.7,
-    "sang-1-ngay.png": 14.3,
-    "sang-2-hoang-hon.png": 16.2,
-    "sang-3-dem.png": 16.6
+    "preview.png": 43.9,
+    "goc-02.png": 19.3,
+    "goc-03.png": 43.9,
+    "goc-04.png": 24.1,
+    "goc-05.png": 28.0,
+    "sang-1-ngay.png": 14.4,
+    "sang-2-hoang-hon.png": 17.7,
+    "sang-3-dem.png": 18.0
   },
-  "ram_dinh_mib": 2108.5,
+  "ram_dinh_mib": 2111.6,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-019",
   "ghi_chu": "Nền V1 dựng bù theo Excel: đường chạy dọc đáy biển khô, xác tàu. Rãnh và bồn xăng rách thuộc phim 23; phim 55 (buổi sáng yên bình) thì ẩn ranh_quai_thu_cat, bon_xang_rach, vet_xang_loang",
-  "loi_con_lai": [
-    "Thư mục v2 thiếu CANH-019.py (tám mã kia đều có); bổ sung tệp gọi khuôn trước khi nộp",
-    "Hai núi mặt bàn ở nền giống hệt nhau và đứng cạnh nhau ngay góc chính. khu_019.py dòng 167, nui_ban_xa: đổi góc xoay và cỡ một núi, hoặc dời đi",
-    "Đạo cụ trên dốc hở góc: DAOCU-094_23 tại (69,4, 108,1) hở tới 0,30 m; DAOCU-051_14 tại (1,6, -84,6) hở tới 0,24 m; DAOCU-093_16 tại (14, -57) hở tới 0,19 m. Nghiêng theo mặt đất hoặc hạ xuống",
-    "Dấu hiệu năm 2097 gần như không có, trông như sa mạc thời nay; thêm một, hai món như trạm nạp, xác máy bay không người lái",
-    "Mức hoàng hôn gần như một màu cam, thiếu mảng lạnh; thêm xanh nhẹ ở vùng bóng"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 12,
     "ky_thuat": 13,
-    "ho_so": 8
+    "ho_so": 9
   },
   "bang_chung_qa": [
-    "preview và bốn góc: đường đắp cao chạy dọc đáy biển nứt nẻ, xác tàu lớn, hải đăng, trạm xăng, cầu cảng cạn; nhận ra ngay, ba lớp rõ",
-    "Chữ \"SỐ 1\", \"THÚ CÁT…\", \"TẮT MÁY · …\" đúng dấu ở ảnh; các dòng còn lại đúng trong mã nhưng nhỏ ở ảnh giao",
-    "Ba mức sáng: 150, 94, 37; 44 driver, 0 hỏng; đêm có đèn xe, đèn đường và tia hải đăng",
-    "Đường máy 120 khung, dài 283,5 m, xoay nhiều nhất 1,25 độ mỗi khung: không xuyên vật, gần nhất 12,0 m",
-    "RAM đỉnh 2108,5 MiB theo status.json, tự đo ảnh thử nhỏ 1843 MiB; mở được, 27,9 MB",
-    "Đạo cụ không lồng nhau. Không thấy logo thật; không có tên địa danh thật",
-    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
-    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi 1 lần trước đã hết: v2 đã có CANH-019.py gọi đúng khuôn nen_canh.py.",
+    "Lỗi hai núi giống nhau CHƯA hết ở góc chính: mã đã đổi hai núi tại (640; 90) và (820; -90), nhưng hai núi thấy ở góc chính là (520; 420) và (380; 760). So ảnh cắt cũ và mới: hai núi này không đổi.",
+    "Đường máy 120 khung, dài 283,5 m, xoay tối đa 1,3 độ mỗi khung; 0 khung xuyên vật, gần vật nhất 12 m; kết ở mũi tàu mắc cạn rất đẹp.",
+    "Đủ yêu cầu: đường chạy dọc đáy biển khô, nhiều xác tàu, hải đăng, cầu cảng trơ cọc.",
+    "Ba mức sáng khác nhau rõ: trung bình 150, 92, 36 trên 255. Đèn xe, hải đăng, đèn trong xác tàu là nguồn thật; driver 44, 0 hỏng.",
+    "Ba lớp: xác tàu gần, đường đắp ở giữa, núi mặt bàn ở xa.",
+    ".blend 28,0 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 113 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 2.112 MiB, dưới 5.120. Có script, seed 19, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra xa lộ và tàu mắc cạn; đen trắng tách tốt; màu cam đất chiếm hết ở mức chiều; đất nứt, sơn tàu tốt; hợp Trâu Sắt.",
+    "So bản cũ: hình gần như y hệt, hơn ở hồ sơ. Không có vật nào bị dời gây lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Hai núi mặt bàn ở góc chính vẫn giống hệt nhau. khu_019.py, nui_ban_xa: đổi góc xoay và tỷ lệ của mục (380, 760, 60, 1.4), ví dụ (380, 760, 175, (1.9, 1.2, 1.0)).",
+    "Đạo cụ trên dốc hở góc: DAOCU-094_23 tại (69,4; 108,1) hở tới 0,30 m; DAOCU-051_14 tại (1,6; -84,6) hở tới 0,24 m.",
+    "Đường máy 92,7 m/giây, quá nhanh cho 5 giây; phải kéo dài lên khoảng 600 khung hoặc chỉ dùng đoạn cuối.",
+    "Dấu hiệu năm 2097 gần như không có; mức hoàng hôn gần như một màu cam."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "155",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "191",
+  "cap_nhat": "2026-12-25"
 }

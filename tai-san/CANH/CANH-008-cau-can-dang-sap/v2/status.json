@@ -2,9 +2,9 @@
   "ma": "CANH-008",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 80,
-  "tam_giac_luoi_rieng": 910518,
-  "tam_giac_ke_ca_dao_cu_nhan_ban": 3088878,
+  "diem_qa": 84,
+  "tam_giac_luoi_rieng": 906198,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 3022258,
   "kich_thuoc_v2_m": [
     2000.0,
     2000.0,
@@ -14,9 +14,9 @@
   "object_v1_chua_thay_luoi": [
     "CANH-008_san_xam_trung_bay"
   ],
-  "object_them": 528,
+  "object_them": 525,
   "dao_cu_kho": {
-    "MAY-021": 26,
+    "MAY-021": 25,
     "MAY-023": 1,
     "MAY-003": 1,
     "DAOCU-119": 1,
@@ -62,46 +62,51 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 8,
   "giay_render": {
-    "preview.png": 25.0,
-    "goc-02.png": 29.1,
-    "goc-03.png": 21.4,
-    "goc-04.png": 51.5,
-    "goc-05.png": 42.7,
-    "sang-1-ngay.png": 10.2,
-    "sang-2-hoang-hon.png": 14.4,
-    "sang-3-dem.png": 14.7
+    "preview.png": 28.2,
+    "goc-02.png": 32.4,
+    "goc-03.png": 25.7,
+    "goc-04.png": 39.5,
+    "goc-05.png": 30.8,
+    "sang-1-ngay.png": 10.6,
+    "sang-2-hoang-hon.png": 14.1,
+    "sang-3-dem.png": 15.0
   },
-  "ram_dinh_mib": 1930.0,
+  "ram_dinh_mib": 1926.5,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-008",
   "ghi_chu": "Nền V1 dựng bù theo Excel: cầu 300 m, mười nhịp, mỗi nhịp bốn mảnh rời để mô phỏng sập tiếp. Trên cầu có 128 người. MAY-003, 021, 022, 023 lấy từ kho",
-  "loi_con_lai": [
-    "Hai xe MAY-021 lồng vào nhau tại (-37,75, -2,34, 18,8) và (-37,5, -3,4, 18,8), phần chồng 4,35 x 1,70 x 1,57 m, đã xem bằng ảnh thử. khu_008.py dòng 97: dời xe thêm (-37,5, -3,4, 118) ra xa ít nhất 3 m, hoặc bỏ",
-    "Ba người lơ lửng: nguoi_chay_1_017 tại (37,2, 5,2, 14,3) hở 1,12 m; nguoi_chay_8_026 tại (-14,7, -4,8, 15,8) hở 0,96 m; nguoi_chay_8_024 tại (44,5, -2,3, 14,2) hở 0,24 m. Dò tia xuống mặt cầu rồi đặt lại Z trong khu_008.py",
-    "Người là hình nộm đơn giản, goc-02 thấy hai người áo cam giống hệt cạnh nhau; không quay gần, đổi màu một người",
-    "Góc chính: tiền cảnh là khoảng đất xám trống lớn, robot nhỏ và tối; nên hạ máy và thêm đèn viền cho robot"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 13,
-    "ky_thuat": 11,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "preview và bốn góc: cầu cạn gãy nhịp giữa, robot đỡ nhịp cầu, xe buýt chênh vênh ở mép, người chạy, nền phố có đèn; ba lớp rõ",
-    "Chữ đọc đúng: LỐI XUỐNG 3, BÃI ĐỖ · CHỢ (dấu ngã nhòe khi xem nhỏ), TRUNG TÂM SỐ 9, TRỤ 6",
-    "Ba mức sáng: 136, 84, 47; 47 driver, 0 hỏng",
-    "Đường máy 120 khung, dài 106,5 m: không xuyên vật, gần nhất 1,89 m (chưa dò với khối phố xa khoi_pho)",
-    "RAM đỉnh 1930 MiB theo status.json, tự đo 1669 MiB; mở được, 15,4 MB",
-    "Không thấy logo thật, địa danh thật; không máu me",
-    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
-    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi 1 lần trước đã hết: chiếc MAY-021 thừa tại (-37,5; -3,4) đã bỏ, còn 25 xe và không cặp xe nào lồng nhau (bản cũ 5.793 cặp mặt).",
+    "Lỗi 2 lần trước đã hết: ba người lơ lửng khoảng 1 m đã bỏ. Dò tia 125 người còn lại: không ai hở quá 0,13 m.",
+    "Đường máy 120 khung, dài 106,5 m, xoay tối đa 0,2 độ mỗi khung; 0 khung xuyên vật, không khung nào bị che.",
+    "Đủ yêu cầu: cầu cạn dài chia nhịp và mảnh rời, đoạn giữa đang gãy, bụi bốc, Trâu Sắt dạng robot đỡ nhịp cầu.",
+    "Chữ đủ dấu ở ảnh: LỐI XUỐNG 3, BÃI ĐỎ · CHỢ, TRUNG TÂM SỐ 9, TRỤ 6.",
+    "Ba mức sáng khác nhau rõ: trung bình 136, 83, 47 trên 255. Đèn xe, đèn nhà, đèn bàn chỉ huy là nguồn thật; driver 47, 0 hỏng. Robot và xe đứng yên, hoạt cảnh còn 2 (bản cũ 61).",
+    "Ba lớp: xe cháy và bãi trống gần, cầu gãy ở giữa, thành phố ở xa; quy mô rất rõ ở goc-04.",
+    ".blend 15,3 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 185 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.927 MiB, dưới 5.120. Có script, seed 8, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra cầu đang sập; đen trắng tách vừa; nóng lạnh rất rõ ở goc-02 và goc-04; bê tông, thép chờ đúng chất; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở hai lỗi, phần còn lại như cũ. Không có vật nào bị dời gây lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Đường máy rất nhanh, 44,7 m/giây; phải kéo dài lên khoảng 300 khung hoặc chỉ dùng đoạn cuối.",
+    "Người là hình nộm đơn giản; goc-02 vẫn có hai người áo cam giống hệt chạy cạnh nhau. Không quay gần, đổi màu một người.",
+    "Góc chính: tiền cảnh là khoảng đất xám trống lớn, robot nhỏ và tối; nên hạ máy và thêm đèn viền cho robot.",
+    "Người chạy trên cầu có chân thấp nhất cách mặt cầu 0,09 m; không thấy ở cảnh xa."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "155",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "191",
+  "cap_nhat": "2026-12-25"
 }
