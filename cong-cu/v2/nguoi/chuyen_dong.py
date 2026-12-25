@@ -7,7 +7,7 @@ def _luoi_the_gioi(N, bo=(), mat=False):
     """Lưới đã tạo dáng của mọi món đang hiện, toạ độ thế giới: (đỉnh, mặt)."""
     dg = bpy.context.evaluated_depsgraph_get(); V, F, b = [], [], 0
     for o in N.rig.children_recursive:
-        if o.type != 'MESH' or o.hide_render or o in bo or 'cam_tay' in o.constraints: continue
+        if o.type != 'MESH' or o.hide_render or o in bo or 'cam_tay' in o.constraints or o.get('cam_cung'): continue
         e = o.evaluated_get(dg).data; a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); mw = np.array(o.matrix_world); V.append(a.reshape(-1, 3) @ mw[:3, :3].T + mw[:3, 3]); mat and F.extend(tuple(b + i for i in p.vertices) for p in e.polygons); b += len(e.vertices)
     return np.concatenate(V), F
 def chan_phang(N):
@@ -33,6 +33,7 @@ def ho_tay(N, sd, bv):
     R_ = []
     for b in ['wrist'] + [f'finger{i}-{j}' for i in range(1, 6) for j in (1, 2, 3)]:
         for p, r in ((N.diem(f'{b}.{sd}', True), .0085 if b[0] == 'f' else .015),): h = bv.ray_cast(p + Vector((0, 0, .5)), Vector((0, 0, -1)))[0]; h and R_.append(p.z - r - h.z)
+    for p in goc_vat(N, sd): h = bv.ray_cast(p + Vector((0, 0, .5)), Vector((0, 0, -1)))[0]; h and p.z - h.z < .12 and R_.append(p.z - .002 - h.z)
     return R_
 class ChanIK:
     def __init__(s, N):
@@ -73,7 +74,7 @@ def than_ao(N):
     """Các mặt thuộc thân áo, thân người (bỏ ống tay, quần, đầu) của những món đang hiện: [(vật, mặt)]."""
     dg = bpy.context.evaluated_depsgraph_get(); R_ = []
     for o in N.rig.children_recursive:
-        if o.type != 'MESH' or o.hide_render or 'cam_tay' in o.constraints or not o.vertex_groups: continue
+        if o.type != 'MESH' or o.hide_render or 'cam_tay' in o.constraints or o.get('cam_cung') or not o.vertex_groups: continue
         e = o.evaluated_get(dg).data; F = _mat_than(o, e); o['so_dinh'] = len(e.vertices); F and R_.append((o, F))
     return R_
 def tranh_than(N, TA, them=0.):
@@ -182,9 +183,15 @@ def ngon_truc(N, i, sd):
 def _vai_vao(N, sd, goc):
     """Cổ tay ở dáng gốc của bộ xương ứng với bộ góc (dạng, vai, khuỷu)."""
     c, a, b = goc; sg = 1 if sd == 'L' else -1; B = N.rig.data.bones; v0 = B['upperarm01.' + sd].head_local; u = B['lowerarm01.' + sd].head_local - v0; w = B['wrist.' + sd].head_local - B['lowerarm01.' + sd].head_local; Q = Quaternion((1, 0, 0), R(a)) @ Quaternion((0, 1, 0), R(sg * c)); return v0 + Q @ (u + Quaternion(tay_truc(N, sd), R(b)) @ w)
+def goc_vat(N, sd):
+    """Bốn góc và giữa các mép tờ giấy đang kẹp ở tay này (toạ độ thế giới)."""
+    ra = []
+    for o in N.rig.children_recursive:
+        if o.get('cam_cung') and o.parent_bone.endswith('.' + sd): b = [Vector(c) for c in o.bound_box]; lo, hi = b[0], b[6]; ra += [o.matrix_world @ Vector((lo.x, y, z)) for y in (lo.y, (lo.y + hi.y) / 2, hi.y) for z in (lo.z, (lo.z + hi.z) / 2, hi.z)]
+    return ra
 def lun_tay(N, sd):
     """Độ lún lớn nhất (m) của các đốt ngón vào quần áo; âm = còn hở."""
-    V_, F_ = _luoi_the_gioi(N, (N.body,), True); P = [N.diem(f'finger{i}-{j}.{sd}', t) for i in range(1, 6) for j in (1, 2, 3) for t in (False, True)]; c = np.mean([tuple(p) for p in P], 0); g = np.linalg.norm(V_ - c, axis=1) < .24; bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if g[f[0]]]) if g.any() else None; tot = -1.
+    V_, F_ = _luoi_the_gioi(N, (N.body,), True); P = [N.diem(f'finger{i}-{j}.{sd}', t) for i in range(1, 6) for j in (1, 2, 3) for t in (False, True)] + goc_vat(N, sd); c = np.mean([tuple(p) for p in P], 0); g = np.linalg.norm(V_ - c, axis=1) < .24; bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if g[f[0]]]) if g.any() else None; tot = -1.
     for p in P if bv else []:
         q = bv.find_nearest(p, .09)
         if q[0]: d = (p - q[0]).dot(q[1]); tot = max(tot, -d if abs(d) > .4 * q[3] else -q[3])
@@ -250,6 +257,8 @@ def dang_dung(N, khung=None, lech=1.0):
         T = tuple(tay_truc(N, sd)); xoay_vai(N, sd, -4 if sd == 'L' else 1, khung, -1.5 if sd == 'L' else 0); N.xoay('lowerarm01.' + sd, T, tay_nghi(N)[sd][2] - (9 if sd == 'L' else 2), khung); xoay_ban(N, sd, N.ban0[sd], khung)
         for i in range(2, 6): TT = tuple(ngon_truc(N, i, sd)); nm = getattr(N, 'nam', {}).get(sd, 0); N.xoay(f'finger{i}-1.{sd}', TT, 9 + 4.0 * i + 40 * nm, khung); N.xoay(f'finger{i}-2.{sd}', TT, 24 + 4 * i + 42 * nm, khung); N.xoay(f'finger{i}-3.{sd}', TT, 18 + 24 * nm, khung)
         N.xoay('finger1-2.' + sd, (0, 0, 1), sg * 8, khung)
+        for ten, q in getattr(N, 'ngon_kep', {}).get(sd, {}).items():   # ngón cái đã giải để kẹp vật mỏng
+            b = N.rig.pose.bones[ten]; b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = q; khung is not None and b.keyframe_insert('rotation_quaternion', frame=khung)
     N.xoay('spine04', (0, 1, 0), 1.6 * lech, khung); N.xoay('spine01', (0, 1, 0), -2.2 * lech, khung); N.xoay('neck02', (0, 1, 0), 1.0 * lech, khung); N.xoay('head', (0, 0, 1), 5 * lech, khung)
 
 def dien_mat(N, f0, giay, muc, thoai=(), fps=24, seed=1, chop=3.1, buoc=2):

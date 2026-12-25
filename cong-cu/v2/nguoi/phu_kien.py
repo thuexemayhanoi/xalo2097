@@ -96,7 +96,7 @@ def ba_lo(s, vai_, da_, kl, cao=.40, rong=.27, sau=.135):
     for x in (-.075, .075): L.tube([Vector((x, y + sau * 1.10, z0 + cao * .52)), Vector((x, y + sau + .024, z0 + cao * .30)), Vector((x, y + sau + .047, z0 + cao * .02))], .0062, 6, 1); L.box((x, y + sau + .030, z0 + cao * .20), (.026, .006, .020), .002, 2, None, 2)
     L.cyl((0, y + sau * .55, z0 - cao * .56), .052, rong * 1.12, 'X', 30, .012, 1); [L.ring((x, y + sau * .55, z0 - cao * .56), .053, .005, 'X', 30, 6, 2) for x in (-.09, .09)]
     o = luoi(s, 'ba_lo', L, vai_, da_, kl); G.gan_xuong(s, o, 'spine02'); ra = [o]
-    for k in (-1, 1): d = T.vai_dinh(s, k * .088); ra.append(T.day_deo(s, f'quai_{"L" if k > 0 else "R"}', da_, [(k * .070, y + .01, z0 + cao * .42), tuple(d), (k * .100, -.13, T.z_(s, .72)), (k * .128, -.10, T.z_(s, .50)), (k * .150, .03, z0 - cao * .30), (k * .10, y + .01, z0 - cao * .36)], .017, .005, 80))
+    for k in (-1, 1): d = T.vai_dinh(s, k * .088); ra.append(T.day_deo(s, f'quai_{"L" if k > 0 else "R"}', da_, [(k * .070, y + .01, z0 + cao * .42), tuple(d), (k * .100, -.13, T.z_(s, .72)), (k * .128, -.10, T.z_(s, .50)), (k * .150, .03, z0 - cao * .30), (k * .10, y + .01, z0 - cao * .36)], .017, .005, 80, neo=8))
     return ra
 def tui_deo(s, vai_, da_, kl, ben=1, w=.24, h=.18, sau=.075, dau=None, ten='tui_deo', goc=17, ra=.045, cao=1.0):
     """Túi đeo chéo ép vào sau hông (tay buông không chạm), quai qua vai đối diện; goc = độ chếch từ lưng sang bên, dau = vật liệu dấu cộng (túi y tế)."""
@@ -110,6 +110,30 @@ def cam(s, sd, L, ten, *mt, dat=None, nghieng=(0, 0, 0), goc=32):
     o = luoi(s, ten, L, *mt, goc=goc); o.parent = s.rig; c = o.constraints.new('COPY_LOCATION'); c.name = 'cam_tay'; c.target = s.rig; c.subtarget = f'finger3-1.{sd}'; s.nam = {**getattr(s, 'nam', {}), sd: 1.}; M_ = Euler([R(x) for x in nghieng]).to_matrix(); dat = (dat[0], dat[1], .0005 - min((M_ @ v.co).z for v in o.data.vertices)) if dat and dat[2] is None else dat; o['dat'] = dat or (0, 0, 0)   # cao độ để trống thì tự hạ cho điểm thấp nhất chạm sàn
     for f, v in ((1, 1.), (330, 1.), (331, 0.)): c.influence = v; c.keyframe_insert('influence', frame=f)
     o.location = dat or (0, 0, 0); o.rotation_euler = (0, 0, 0); o.keyframe_insert('rotation_euler', frame=1); o.keyframe_insert('rotation_euler', frame=330); o.rotation_euler = [R(x) for x in nghieng]; o.keyframe_insert('rotation_euler', frame=331); [setattr(k, 'interpolation', 'CONSTANT') for q in o.animation_data.action.fcurves for k in q.keyframe_points]; o.rotation_euler = (0, 0, 0); return o
+def kep(s, o, sd, vao=.024, lech=0.):
+    """Tờ giấy, tấm ảnh kẹp giữa các ngón và ngón cái suốt clip: gắn cứng vào bàn tay. Lưới: mặt có hình về +X, mép trên ở z = 0, giữa ở y = 0. Gọi sau dang(N); vao = phần giấy nằm dưới ngón."""
+    [o.constraints.remove(c) for c in list(o.constraints)]; o.animation_data_clear(); rig = s.rig; pb = rig.pose.bones; bpy.context.view_layer.update(); mw = rig.matrix_world; W = lambda i, j, d: mw @ (pb[f'finger{i}-{j}.{sd}'].tail if d else pb[f'finger{i}-{j}.{sd}'].head)
+    dinh = [W(i, 3, True) for i in (2, 3, 4)]; goc_ = [W(i, 2, True) for i in (2, 3, 4)]; ds = sum(dinh, Vector()) / 3; doc = (ds - sum(goc_, Vector()) / 3).normalized(); ngang = (dinh[0] - dinh[2]); ngang = (ngang - doc * ngang.dot(doc)).normalized(); n = doc.cross(ngang).normalized(); tay = mw @ pb['wrist.' + sd].tail; cai = W(1, 3, True); n = n if (cai - ds).dot(n) > 0 else -n   # n: từ ngón sang phía ngón cái
+    mk = [m for m in s.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]; e = s.body.evaluated_get(bpy.context.evaluated_depsgraph_get()).data; bw = s.body.matrix_world; X = [bw @ v.co for v in e.vertices[:13380]]; [setattr(m, 'show_viewport', True) for m in mk]
+    gan = [(p - ds).dot(n) for p in X if abs((p - ds).dot(ngang)) < .035 and -vao < (p - ds).dot(doc) < .012 and -.02 < (p - ds).dot(n) < .016]; mat = max(gan); x = -n; z = -doc; y = z.cross(x); M = Matrix((x, y, z)).transposed(); tren = ds + n * (mat + .0006) - doc * vao + ngang * lech
+    # ngón cái: giải góc ba đốt để đầu ngón tì vào mặt trong tờ giấy
+    B = rig.data.bones; T3 = [f'finger1-{j}.{sd}' for j in (1, 2, 3)]; cha = B[T3[0]].parent; g0 = pb[cha.name].matrix @ cha.matrix_local.inverted(); q0 = [pb[t].rotation_quaternion.copy() for t in T3]; iv = mw.inverted(); dich = iv @ (ds + n * (mat + .0105) - doc * (vao * .30) + ngang * .012); r0 = [B[t].matrix_local for t in T3]
+    def dau_(g):
+        m = g0
+        Q = [q0[0] @ Euler((g[0], g[1], g[2])).to_quaternion(), q0[1] @ Euler((g[3], 0, g[4])).to_quaternion(), q0[2] @ Euler((g[5], 0, g[6])).to_quaternion()]
+        for k in range(3): m = m @ r0[k] @ Q[k].to_matrix().to_4x4() @ (r0[k].inverted() if k < 2 else Matrix())
+        return m @ Vector((0, B[T3[2]].length, 0)), Q
+    can = lambda g: (dau_(g)[0] - dich).length * 100 + .25 * sum(a * a for a in g); g = [0.] * 7; tot = can(g); b_ = .30
+    while b_ > .004:
+        tien = False
+        for k in range(7):
+            for d in (b_, -b_):
+                h = list(g); h[k] = max(-1.0, min(1.0, h[k] + d)); c = can(h)
+                if c < tot - 1e-6: g, tot, tien = h, c, True
+        if not tien: b_ *= .5
+    Q = dau_(g)[1]; s.ngon_kep = {**getattr(s, 'ngon_kep', {}), sd: dict(zip(T3, Q))}; [setattr(pb[t], 'rotation_quaternion', q) for t, q in zip(T3, Q)]
+    o.parent = rig; o.parent_type = 'BONE'; o.parent_bone = 'wrist.' + sd; bpy.context.view_layer.update(); o.matrix_world = Matrix.Translation(tren) @ M.to_4x4() @ Matrix.Diagonal((*mw.to_scale(), 1)); o['cam_cung'] = 1; bpy.context.view_layer.update()
+    print('KEP', o.name, 'đầu ngón cái cách đích (mm)', round((dau_(g)[0] - dich).length * 1000, 1), 'góc (độ)', [round(math.degrees(a)) for a in g], flush=True); return o
 def long_thu(s, o, xuong, n=5200, dai=.028, mau=(.30, .235, .165), seed=4, ten='long_thu', chi=None):
     """Lông thú từng sợi trên mặt một vật gắn xương."""
     G_ = np.random.default_rng(seed); me = o.data; P = np.empty(len(me.vertices) * 3); me.vertices.foreach_get('co', P); P = P.reshape(-1, 3); Tg = np.array([(q.vertices[0], q.vertices[i], q.vertices[i + 1]) for q in me.polygons for i in range(1, len(q.vertices) - 1)]); A, B, C = P[Tg[:, 0]], P[Tg[:, 1]], P[Tg[:, 2]]; nr = np.cross(B - A, C - A); ar = np.linalg.norm(nr, axis=1); nr /= ar[:, None] + 1e-12; tb = P.mean(0); nr *= np.sign(((A - tb) * nr).sum(1))[:, None] + 1e-9; k = G_.choice(len(Tg), n, p=ar / ar.sum()); u, v = np.sqrt(G_.random(n)), G_.random(n); X = (1 - u)[:, None] * A[k] + (u * (1 - v))[:, None] * B[k] + (u * v)[:, None] * C[k]; Z = nr[k]

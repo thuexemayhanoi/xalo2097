@@ -51,6 +51,13 @@ def tay_tui(N):
         for i in N.vtay2:
             h, n, _, d = bv.find_nearest(X[i].tolist()); to = max(to, d if (Vector(X[i].tolist()) - h).dot(n) < 0 else -d)
     [setattr(m, 'show_viewport', True) for m in mk]; return round(to * 1000), round(float(day), 3)
+def vat_tay(N, o):
+    """Vật cầm cứng trong tay: khe gần nhất tới da tay, số đỉnh da nằm trong vật mỏng, độ chìm sâu nhất của vật vào quần áo (mm), điểm thấp nhất (m)."""
+    mk = [m for m in N.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]; dg = bpy.context.evaluated_depsgraph_get(); X, F, _ = luoi_(N.body, dg); V, _, _ = luoi_(o, dg); da = BVHTree.FromPolygons(X.tolist(), F); d = [da.find_nearest(p.tolist())[3] for p in V]; tr = [i for i, p in enumerate(V) if (lambda h: (Vector(p.tolist()) - h[0]).dot(h[1]) < 0 and h[3] < .02)(da.find_nearest(p.tolist()))]
+    q = 0
+    for v in [v for v in N.rig.children_recursive if v.type == 'MESH' and 'suit' in v.name and not v.hide_render]:
+        A, B, _ = luoi_(v, dg); bv = BVHTree.FromPolygons(A.tolist(), B); q = max([q] + [h[3] for p in V for h in [bv.find_nearest(p.tolist(), .06)] if h[0] is not None and (Vector(p.tolist()) - h[0]).dot(h[1]) < 0])
+    [setattr(m, 'show_viewport', True) for m in mk]; return round(min(d) * 1000, 1), len(tr), round(q * 1000, 1), round(float(V[:, 2].min()), 3)
 def sau(N):
     dg = bpy.context.evaluated_depsgraph_get(); V, F = [], []
     for o in [N.body] + [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and 'suit' in o.name]: a, f, _ = luoi_(o, dg); b = len(V); V += a.tolist(); F += [tuple(b + i for i in q) for q in f]
@@ -78,6 +85,12 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                     if o in g0 and len(v) == len(g0[o]): w = v - g0[o]; j = int(w.argmax()); T_.setdefault(o, []).append((round(float(w[j]) * 1000), f, int((w > .010).sum())))
             if os.environ.get('XEM') and not i:   # ảnh nhỏ các khung hay lỗi: hai góc sau, trước
                 P = Phong(q, cao); [(sc.frame_set(f), P.than(az=a, el=6), P.chup(Path(os.environ['XEM']) / f'{k}-x{f}-{j}.png', 260, 420, 5)) for f in (268, 281, 365, 391) for j, a in enumerate((35, 145))]
+            for o in [o for o in q.rig.children_recursive if o.get('cam_cung')]:
+                print('VAT_TAY', o.name, '(khung, khe tay, đỉnh trong tay, chìm áo quần, thấp nhất)', [(f, *vat_tay(q, o)) for f in (240, 268, 281, 294, 331, 345, 365, 391) if not sc.frame_set(f)], flush=True)
+                if os.environ.get('XEM'):
+                    for f in (240, 281, 391):
+                        sc.frame_set(f); p = o.matrix_world.translation
+                        for j, a in enumerate((65, 5)): P.sang(p, .30); P.ngam(p, .75, a, 12, 85); P.chup(Path(os.environ['XEM']) / f'{k}-tay{f}-{j}.png', 300, 300, 8)
             if any(o.get('tui') for o in q.rig.children_recursive): print('TAY_TUI', q.ma, 'mm theo khung', [(f, *tay_tui(q)) for f in (240, *range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], flush=True)
             if any(o.get('vat_dai') for o in q.rig.children_recursive): print('TAY_VAT', q.ma, 'mm theo khung', [(f, tay_vat(q)[0]) for f in (*range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], 'đáy vạt khi ngồi', tay_vat(q)[1], flush=True)
             for o, v in T_.items():
