@@ -2,7 +2,7 @@
   "ma": "CANH-022",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 77,
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 2064712,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2507469,
   "kich_thuoc_v2_m": [
@@ -55,46 +55,50 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 22,
   "giay_render": {
-    "preview.png": 74.9,
-    "goc-02.png": 63.5,
-    "goc-03.png": 37.2,
-    "sang-1-ngay.png": 28.0,
-    "sang-2-hoang-hon.png": 32.1,
-    "sang-3-dem.png": 32.4
+    "preview.png": 75.5,
+    "goc-02.png": 52.9,
+    "goc-03.png": 30.5,
+    "sang-1-ngay.png": 23.0,
+    "sang-2-hoang-hon.png": 25.8,
+    "sang-3-dem.png": 26.6
   },
-  "ram_dinh_mib": 1838.5,
+  "ram_dinh_mib": 1837.4,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-022",
   "ghi_chu": "Mỗi sạp có một biểu tượng sắt vụn riêng trên nóc. Bạt căng ngang phố là vật thể riêng, tắt được khi quay từ trên xuống",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: chữ SẠP SẮT ở 12 sạp mất dấu nặng. Hạ dòng chữ phụ thêm 8 đến 10 cm và tăng cỡ dấu, trong cong-cu/v2/canh/khu_022.py (lệnh q.text(PHU[i]...))",
-    "Đường máy sát đống phế liệu quanh (-0,6; -11,6; 1,8): nâng máy khoảng 0,5 m hoặc dời đống",
-    "Xe nâng (8,9; -13,7) lồng vào két nước (9,9; -12,9): dời két ra khoảng 1 m",
-    "Lỗ rách bạt răng cưa kiểu điểm ảnh ở khung đầu",
-    "Mức ngày tối hơn mức chiều; dấu hiệu năm 2097 yếu"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 12,
-    "ky_thuat": 9,
-    "ho_so": 7
+    "ky_thuat": 11,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 90: sạp phụ tùng, mái bạt, biển ghép, cổng CHỢ SẮT VỤN đúng dấu",
-    "Đường máy 16,6 m, tối đa 6,2 m/s; tâm máy không xuyên vật nhưng lướt cách phế liệu 0,25 m ở khung 91 đến 95, khung 90 bị che gần nửa",
-    "Dấu nặng chữ SẠP chỉ cao 4 cm, nằm ngang hàng với dòng chữ phụ: ảnh render đọc thành SAP",
-    "Xe nâng MAY-048_01 cắt vào két nước DAOCU-032_15: 1393 cặp mặt giao nhau",
-    "Độ sáng trung bình 3 mức 68/82/48",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
-    "RAM đỉnh tự đo 1554 MiB ở ảnh thử nhỏ; status.json ghi 1839 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,35 / 1,0 / 1,55 (có ghi trong status.json)",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: SẠP SẮT nay thấy rõ dấu nặng ở sạp 3 và 7 (goc-02) và sạp 2, 3, 7 suốt đường máy; dòng chữ phụ đã tách xuống dưới.",
+    "Đường máy 120 khung, dài 16,5 m, nhanh nhất 6,2 m/giây, xoay tối đa 0,43 độ mỗi khung, không giật, không xuyên vật; gần vật nhất 0,60 m (bản cũ 0,25 m), không khung nào bị che quá một phần tư.",
+    "Xe nâng MAY-048 không còn cắt vào két nước DAOCU-032: 0 cặp mặt giao nhau, bản cũ 1.393.",
+    "Cổng CHỢ SẮT VỤN đủ dấu ở goc-03. Đủ yêu cầu: 12 sạp phụ tùng, mái bạt vá, biển ghép.",
+    "Ba mức sáng khác nhau: trung bình 68, 82, 48 trên 255; driver 53, 0 hỏng. Đèn sạp, chữ sáng là nguồn thật.",
+    "Đạo cụ lệch mặt đất không quá 10 cm, không thấy trong ảnh.",
+    "Ba lớp: phế liệu gần, sạp ở giữa, núi đá và đống ép ở xa.",
+    ".blend 15,5 MB, mở được bằng Blender 4.3.2, hệ mét; 2.064.712 tam giác; 2.466 object đều có tiền tố mã; đủ 229 object V1, không lệch; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.837 MiB, dưới 5.120. Có script, seed 22, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra chợ mái bạt; đen trắng tách vừa; cam và xanh rõ ở goc-02, preview nghiêng về nóng; chất sắt gỉ tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở chữ sạp, đường máy và xe nâng. Có một lỗi mới nhỏ: két nước dời đi nay cắt vào cột bạt, bị xe nâng che nên không thấy trong ảnh.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Lỗi mới: két nước DAOCU-032 dời tới (11,1; -12,4) cắt vào cột bạt cot_bat.012, 332 cặp mặt. Dời thêm khoảng 0,4 m theo trục y.",
+    "Lỗ rách bạt răng cưa kiểu điểm ảnh, thấy ngay ở preview và đường máy.",
+    "Khung 95 đến 107 cột bạt lướt cách máy 0,6 m, chiếm một vệt lớn trong khung.",
+    "Mức ngày (68) vẫn tối hơn mức chiều (82), dưới bạt chìm đen; nên tăng bù phơi sáng mức ngày.",
+    "Dấu hiệu năm 2097 yếu. Hai vật liệu thep và thep.001 chưa có tiền tố mã."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "152",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "185",
+  "cap_nhat": "2026-12-25"
 }

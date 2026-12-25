@@ -1,0 +1,40 @@
+[
+ {
+  "ma": "CANH-022",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: SẠP SẮT nay thấy rõ dấu nặng ở sạp 3 và 7 (goc-02) và sạp 2, 3, 7 suốt đường máy; dòng chữ phụ đã tách xuống dưới.",
+   "Đường máy 120 khung, dài 16,5 m, nhanh nhất 6,2 m/giây, xoay tối đa 0,43 độ mỗi khung, không giật, không xuyên vật; gần vật nhất 0,60 m (bản cũ 0,25 m), không khung nào bị che quá một phần tư.",
+   "Xe nâng MAY-048 không còn cắt vào két nước DAOCU-032: 0 cặp mặt giao nhau, bản cũ 1.393.",
+   "Cổng CHỢ SẮT VỤN đủ dấu ở goc-03. Đủ yêu cầu: 12 sạp phụ tùng, mái bạt vá, biển ghép.",
+   "Ba mức sáng khác nhau: trung bình 68, 82, 48 trên 255; driver 53, 0 hỏng. Đèn sạp, chữ sáng là nguồn thật.",
+   "Đạo cụ lệch mặt đất không quá 10 cm, không thấy trong ảnh.",
+   "Ba lớp: phế liệu gần, sạp ở giữa, núi đá và đống ép ở xa.",
+   ".blend 15,5 MB, mở được bằng Blender 4.3.2, hệ mét; 2.064.712 tam giác; 2.466 object đều có tiền tố mã; đủ 229 object V1, không lệch; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.837 MiB, dưới 5.120. Có script, seed 22, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra chợ mái bạt; đen trắng tách vừa; cam và xanh rõ ở goc-02, preview nghiêng về nóng; chất sắt gỉ tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở chữ sạp, đường máy và xe nâng. Có một lỗi mới nhỏ: két nước dời đi nay cắt vào cột bạt, bị xe nâng che nên không thấy trong ảnh.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Lỗi mới: két nước DAOCU-032 dời tới (11,1; -12,4) cắt vào cột bạt cot_bat.012, 332 cặp mặt. Dời thêm khoảng 0,4 m theo trục y.",
+   "Lỗ rách bạt răng cưa kiểu điểm ảnh, thấy ngay ở preview và đường máy.",
+   "Khung 95 đến 107 cột bạt lướt cách máy 0,6 m, chiếm một vệt lớn trong khung.",
+   "Mức ngày (68) vẫn tối hơn mức chiều (82), dưới bạt chìm đen; nên tăng bù phơi sáng mức ngày.",
+   "Dấu hiệu năm 2097 yếu. Hai vật liệu thep và thep.001 chưa có tiền tố mã."
+  ],
+  "nhan_xet": "Chữ sạp đã đúng dấu, máy đi thoáng hơn. Không kém bản cũ, dùng tốt ở trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

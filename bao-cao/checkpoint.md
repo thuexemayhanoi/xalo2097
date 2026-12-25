@@ -603,3 +603,4 @@
 - V2 lô 182 (2026-12-25): Đạt CANH-005, CANH-006; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 183 (2026-12-25): Đạt CANH-013, CANH-016, CANH-018, CANH-020; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 184 (2026-12-25): Đạt CANH-021; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 185 (2026-12-25): Đạt CANH-022; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
