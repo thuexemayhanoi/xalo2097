@@ -1,0 +1,148 @@
+[
+ {
+  "ma": "CANH-035",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: đường máy không còn xuyên xà lan. Dò 120 khung: 0 khung xuyên vật, không khung nào bị che; gần xà lan nhất 1,84 m ở khung 74, gần máy già nhất 4,3 m.",
+   "Đường máy dài 91,2 m, xoay tối đa 1,1 độ mỗi khung, không giật; lướt dọc hàng máy bật đèn, ô 9 dừng đúng gầu máy xúc.",
+   "Đủ yêu cầu: bãi bùn, hoàng hôn, đếm đủ 300 object máy; thêm tàu mắc cạn, xà lan, cầu gỗ, cần trục.",
+   "Chữ BẾN SỐ 9 và 5 KHỐI đủ dấu ở ảnh.",
+   "Ba mức sáng khác nhau rõ: trung bình 118, 93, 60 trên 255. Đèn máy, cột đèn, đèn kho là nguồn thật; driver 52, 0 hỏng.",
+   "Ba lớp: máy xúc gần, hàng trăm máy ở giữa, kho mái răng cưa và biển ở xa; quy mô rất rõ ở goc-02.",
+   ".blend 40,6 MB, dưới 50 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 326 object V1, không lệch; object đều có tiền tố mã; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.794 MiB, dưới 5.120. Có script, seed 35, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra máy xúc giữa bãi máy; đen trắng tách tốt; vàng cam và xanh lạnh rõ ở mức đêm; sơn xước, gỉ tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở đường máy, các góc tĩnh giữ nguyên. Không có vật nào bị dời, không có lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Các cặp máy đứng cạnh vẫn chạm nhau, chưa sửa. Đã đo lại ba cặp: 079 và 080 (406 cặp mặt), 123 và 124 (336), 192 và 193 (451). Dời một máy mỗi cặp khoảng 0,7 m.",
+   "Đường máy vẫn rất nhanh, 30,6 m/giây; nên kéo dài lên khoảng 220 khung khi quay.",
+   "Dấu hiệu năm 2097 yếu: phần lớn là máy xúc, xe ủi thời nay; nên đưa máy có chân ra hàng đầu.",
+   "Mặt bãi ở góc chính giống nhựa đường nứt hơn là bùn; biển ở goc-04 ngược sáng, không đọc được."
+  ],
+  "nhan_xet": "Bãi 300 máy bật đèn rất hoành tráng, đường máy nay dùng được. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-037",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi phải sửa lần trước đã hết: tháp MAY-007 đứng yên ở tư thế ghép xong, không còn tầng lơ lửng. Cả tệp chỉ còn 1 hoạt cảnh là máy quay (bản cũ 124).",
+   "Xe đỗ không còn tự quay bánh, đánh lái hay xoay cần cẩu.",
+   "Đường máy 120 khung, dài 44,9 m, nhanh nhất 15,9 m/giây, xoay tối đa 0,9 độ mỗi khung; 0 khung xuyên vật, không khung nào bị che.",
+   "Đủ yêu cầu: bệ phóng ghép giàn giáo ở giữa, vòng xe Chim Én vây quanh, thấy trọn ở goc-02.",
+   "Chữ đủ dấu ở ảnh: BÃI SỐ 9, MƯỜI HAI XE · MỘT CHUYẾN, HÀNG ĐẶC BIỆT NHẸ TAY, NƯỚC SẠCH, đồng hồ 07:00.",
+   "Ba mức sáng khác nhau rõ: trung bình 131, 78, 54 trên 255. Cột đèn pha, đèn giàn giáo, đèn lều là nguồn thật; driver 57, 0 hỏng.",
+   "Ba lớp: bãi đá và rào chắn gần, tháp ở giữa, núi xám và Mặt Trăng ở xa.",
+   ".blend 31,4 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 58 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.799 MiB, dưới 5.120. Có script, seed 37, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra tháp phóng; đen trắng tách tốt; cam ấm trên nền xanh đêm rất rõ; thép, bạt, sơn cũ tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn rõ vì quay được từ khung 1, các góc tĩnh giữ nguyên. Không vật nào bị dời, không có lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Hai xe đỗ đè lên cột đèn pha, có từ bản cũ: MAY-012_06 quanh (-17,5; 21,0), trục bánh cắt cột (335 cặp mặt); đầu cần MAY-016_10 quanh (17,3; 20,7) cắt cột (249 cặp). Dời cột hoặc xe khoảng 2 m; các góc đã giao không thấy rõ.",
+   "Ảnh ban ngày nhạt, nền xám phẳng, mất cặp nóng lạnh; nên quay hoàng hôn hoặc đêm.",
+   "Đồ trên bàn lều còn lún nhẹ: DAOCU-049_17 và DAOCU-060_20 cắt mặt bàn DAOCU-119_16 (165 và 160 cặp mặt)."
+  ],
+  "nhan_xet": "Tháp đứng yên, xe đứng yên, cảnh đêm rất đẹp và quay được cả 120 khung. Hơn bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-040",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi hai container lần trước đã hết: DAOCU-097 dời sang y 3,4, hai thùng nay cách nhau 0,08 m, 0 cặp mặt cắt (bản cũ 1.506).",
+   "Lỗi đầu robot CHƯA hết: đo lại đầu tại (0,7; 12,15) đáy vỏ ở z 1,145 còn cổ chỉ tới 1,095, vẫn hở 0,05 m; đầu trên kệ (4,64; 18,05) cũng hở 0,05 m. Lần sửa kéo cổ xuống dưới thay vì lên trên.",
+   "Đường máy 120 khung, dài 35,9 m, nhanh nhất 12,2 m/giây, xoay tối đa 0,8 độ mỗi khung; chỉ đi qua các vệt nắng nang_mai trong suốt, không xuyên vật đặc nào.",
+   "Đủ yêu cầu: lớp 200 chỗ đánh số, bảng đen, bàn thợ, dụng cụ, cầu trục.",
+   "Chữ đủ dấu ở ảnh: XƯỞNG HỌC NGHỀ, 20 NGÀY; số ghế 065, 066, 067 rõ.",
+   "Ba mức sáng khác nhau: trung bình 89, 69, 54 trên 255. Đèn chao, đèn tuýp, nắng mái là nguồn thật; driver 70, 0 hỏng. Trâu Sắt đứng yên.",
+   "Ba lớp: ghế và bàn thợ gần, bảng đen ở giữa, dãy nhà ngoài cửa kính ở xa.",
+   ".blend 13,4 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 642 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.840 MiB, dưới 5.120. Có script, seed 40, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra lớp học trong xưởng; đen trắng hơi nhiều chi tiết ngang nhau; nóng lạnh rõ ở mức chiều; gạch, gỗ, thép tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở hai container và xe đứng yên, phần còn lại như cũ. Không có lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Đầu robot kiểu 2 (tròn) vẫn lơ lửng 0,05 m trên cổ, ở bàn thợ (0,7; 12,15) và kệ (4,64; 18,05); đường máy đi sát bàn này lúc cuối. Hàm dau_robot ở khu_040.py dòng 35: đổi trụ cổ thành tâm z 0,035, dài 0,17, tức từ -0,05 lên 0,12.",
+   "Thanh đèn den_goc_lop vẫn che dòng chữ thứ hai trên bảng ở preview và goc-02.",
+   "Góc chính bị dầm cầu trục chiếm phần trên, bảng đen nhỏ; sàn xám phẳng.",
+   "Pa-lét DAOCU-098_35 ngoài sân tại (18,4; -17,9) hở đất 0,18 m."
+  ],
+  "nhan_xet": "Lớp học rõ, giàu chi tiết. Sửa được một trong hai lỗi, không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-042",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi phải sửa lần trước đã hết: Trái Đất nay ở (-838; 2755; 479), chiếu lên màn hình rộng 4,5% khung ở cả khung 1, 40, 80, 120. Bản cũ phình từ 5% lên 20% và trôi khỏi khung.",
+   "Máy đào MAY-083 đã chạm đất: xích cắt mặt đất 40 cặp mặt, bốn góc hở 0,08 đến 0,27 m (bản cũ lơ lửng 1,5 m).",
+   "Đường máy 120 khung, dài 82,2 m, xoay tối đa 0,3 độ mỗi khung; 0 khung xuyên vật, không khung nào bị che.",
+   "Đủ yêu cầu: vòm kính ghép tấm cũ, đường và đèn đường, Trái Đất trên trời đen; goc-05 có vườn rau trong vòm.",
+   "Chữ đủ dấu ở ảnh: XÓM MỎ SỐ 1, LẬP NĂM 2051 · CHƯA AI ĐẾN ĐÓN, 60 NGƯỜI Ở LẠI, TỔ KHOAN SỐ 1, GIẾNG 1.",
+   "Đèn vòm, đèn đường, đèn biển là nguồn thật; driver 54, 0 hỏng. Xe MAY-073 đứng yên, bánh không còn quay; hoạt cảnh còn 5 (bản cũ 28).",
+   "Ba lớp: cổng và vòm gần, đường xóm ở giữa, núi và Trái Đất ở xa.",
+   ".blend 15,6 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 117 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.598 MiB, dưới 5.120. Có script, seed 42, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra xóm vòm trên Mặt Trăng; đen trắng tách tốt; cam và xanh lam rõ; kính, thép, bụi tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn rõ khi máy chạy. Khác biệt do dời vật: goc-03 nhìn từ trên xuống nay không còn thấy Trái Đất, là đúng phối cảnh, không phải lỗi.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "goc-04: bộ đồ phi hành DAOCU-144 đứng trước bia tưởng niệm tại (3,6; 57,4) không có mũ, nhìn như người mất đầu; có từ bản cũ. Thêm mũ DAOCU-145 ở cao hơn chân 1,69 m như đã làm ở khu_038.py.",
+   "Mức ngày và hoàng hôn gần giống nhau: trung bình 40 và 37 trên 255; đêm 23.",
+   "Đường máy nhanh 28,4 m/giây; nên kéo dài lên khoảng 200 khung khi quay.",
+   "Sao dày và to đều như hạt muối, có vệt nhòe do khử nhiễu ở goc-04."
+  ],
+  "nhan_xet": "Trái Đất đứng đúng chỗ, cảnh Mặt Trăng nay quay máy được. Hơn bản cũ rõ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

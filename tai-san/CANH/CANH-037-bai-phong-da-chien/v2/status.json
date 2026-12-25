@@ -2,7 +2,7 @@
   "ma": "CANH-037",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 80,
+  "diem_qa": 83,
   "tam_giac_luoi_rieng": 663375,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2600839,
   "kich_thuoc_v2_m": [
@@ -72,49 +72,50 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 37,
   "giay_render": {
-    "preview.png": 75.4,
-    "goc-02.png": 48.6,
-    "goc-03.png": 54.5,
-    "goc-04.png": 56.0,
-    "goc-05.png": 67.3,
-    "sang-1-ngay.png": 33.7,
-    "sang-2-hoang-hon.png": 27.5,
-    "sang-3-dem.png": 29.8
+    "preview.png": 58.7,
+    "goc-02.png": 36.3,
+    "goc-03.png": 43.4,
+    "goc-04.png": 33.3,
+    "goc-05.png": 40.3,
+    "sang-1-ngay.png": 15.3,
+    "sang-2-hoang-hon.png": 18.3,
+    "sang-3-dem.png": 18.3
   },
-  "ram_dinh_mib": 2793.7,
+  "ram_dinh_mib": 2799.3,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-037",
   "ghi_chu": "Cảnh trang trí hư cấu: giàn giáo, bệ thép và cột báo không có bộ phận phóng. MAY-007 và 12 xe Chim Én là bản nhân của kho nên thay, xoay, ẩn từng xe được. Ô xe V1 còn trong tệp, đã ẩn",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: tầng của tháp MAY-007 lơ lửng ở khung 6 đến 47. Sau D.dat('MAY-007'…) ở cong-cu/v2/canh/khu_037.py dòng 48, gỡ action của tang_san_khau_01, 02, 03 và can_day (giữ tư thế khung 1), hoặc quay từ khung 48",
-    "Ảnh ban ngày nhạt, nền trắng xám phẳng, mất cặp nóng lạnh; nên quay hoàng hôn hoặc đêm",
-    "Xe đỗ vẫn quay bánh, đánh lái, cần cẩu tự xoay (khop_banh, khop_lai, khop_mam_quay của MAY-009 đến MAY-020): gỡ action trước khi quay",
-    "Đồ trên bàn lều DAOCU-049 và DAOCU-060 lún mặt bàn khoảng 0,05 m"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 14,
-    "ky_thuat": 10,
+    "ky_thuat": 11,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: tháp xếp từ các vành cabin xe, giàn giáo, lều bạt, 12 xe Chim Én vây quanh, núi và trăng",
-    "Chỉ là bối cảnh trang trí: không thấy động cơ, vòi phun, bồn nhiên liệu hay sơ đồ kỹ thuật. Hồ sơ cũng ghi rõ như vậy",
-    "Chữ đúng dấu ở ảnh render: BÃI SỐ 9, HÀNG ĐẶC BIỆT, NHẸ TAY, NƯỚC SẠCH, 07:00; bảng DANH SÁCH XE quá tối ở goc-04",
-    "Đường máy 44,9 m, tối đa 15,9 m/s, 120 khung không xuyên vật, gần nhất 1,59 m",
-    "Hoạt cảnh khoe của MAY-007 vẫn chạy: khung 6 đến 47 các tầng tách rời, tầng đỉnh bay cao thêm 7,2 m rồi hạ xuống; thấy ở ô 2 đến 4 của duong-may.jpg và ảnh thử khung 24",
-    "Độ sáng trung bình 3 mức 131/78/54, khác nhau rõ",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh tự đo 2534 MiB ở ảnh thử 480x270; status.json ghi 2793,7 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,1 / 0,35 / 1,1 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi phải sửa lần trước đã hết: tháp MAY-007 đứng yên ở tư thế ghép xong, không còn tầng lơ lửng. Cả tệp chỉ còn 1 hoạt cảnh là máy quay (bản cũ 124).",
+    "Xe đỗ không còn tự quay bánh, đánh lái hay xoay cần cẩu.",
+    "Đường máy 120 khung, dài 44,9 m, nhanh nhất 15,9 m/giây, xoay tối đa 0,9 độ mỗi khung; 0 khung xuyên vật, không khung nào bị che.",
+    "Đủ yêu cầu: bệ phóng ghép giàn giáo ở giữa, vòng xe Chim Én vây quanh, thấy trọn ở goc-02.",
+    "Chữ đủ dấu ở ảnh: BÃI SỐ 9, MƯỜI HAI XE · MỘT CHUYẾN, HÀNG ĐẶC BIỆT NHẸ TAY, NƯỚC SẠCH, đồng hồ 07:00.",
+    "Ba mức sáng khác nhau rõ: trung bình 131, 78, 54 trên 255. Cột đèn pha, đèn giàn giáo, đèn lều là nguồn thật; driver 57, 0 hỏng.",
+    "Ba lớp: bãi đá và rào chắn gần, tháp ở giữa, núi xám và Mặt Trăng ở xa.",
+    ".blend 31,4 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 58 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 2.799 MiB, dưới 5.120. Có script, seed 37, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra tháp phóng; đen trắng tách tốt; cam ấm trên nền xanh đêm rất rõ; thép, bạt, sơn cũ tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn rõ vì quay được từ khung 1, các góc tĩnh giữ nguyên. Không vật nào bị dời, không có lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Hai xe đỗ đè lên cột đèn pha, có từ bản cũ: MAY-012_06 quanh (-17,5; 21,0), trục bánh cắt cột (335 cặp mặt); đầu cần MAY-016_10 quanh (17,3; 20,7) cắt cột (249 cặp). Dời cột hoặc xe khoảng 2 m; các góc đã giao không thấy rõ.",
+    "Ảnh ban ngày nhạt, nền xám phẳng, mất cặp nóng lạnh; nên quay hoàng hôn hoặc đêm.",
+    "Đồ trên bàn lều còn lún nhẹ: DAOCU-049_17 và DAOCU-060_20 cắt mặt bàn DAOCU-119_16 (165 và 160 cặp mặt)."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "154",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "190",
+  "cap_nhat": "2026-12-25"
 }
