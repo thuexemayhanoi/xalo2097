@@ -165,10 +165,13 @@ def chong_di(N, f0, n, nhip, sai):
         if t < .52: p = Vector((tay.x + sg * .015, dat_(c), 0))
         else: w = muot((t - .52) / .48); p = Vector((tay.x + sg * .015, dat_(c) + (dat_(c + 1) - dat_(c)) * w, .032 * math.sin(math.pi * (t - .52) / .48)))
         tay.z = p.z + math.sqrt(max(.01, L * L - (p.x - tay.x) ** 2 - (p.y - tay.y) ** 2)); W = rig.matrix_world.inverted(); b = rig.pose.bones['clavicle.' + sd]; D = b.matrix @ B['clavicle.' + sd].matrix_local.inverted(); vai = D @ B['upperarm01.' + sd].head_local
-        for lan in range(3):
-            hw = hw or (rig.pose.bones['finger3-1.' + sd].head - rig.pose.bones['wrist.' + sd].head); dich = W @ tay - hw; k = {} if truoc is None else dict(c_=[truoc[0] + i for i in range(-5, 6)], a_=[truoc[1] + 1.5 * i for i in range(-9, 10)], b_=[truoc[2] + 1.5 * i for i in range(-9, 10)])
-            g = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .05, .10, -.03)), **k); truoc = g; N.tay0[sd] = g; xoay_vai(N, sd, 0, F); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), g[2], F); bpy.context.view_layer.update(); hw = rig.pose.bones['finger3-1.' + sd].head - rig.pose.bones['wrist.' + sd].head
-        h = _nam(N, sd); xa = max(xa, (h - tay).length); d = p - h; r2 = L * L - d.x ** 2 - (h.z - p.z) ** 2; _huong_gay(N, p if r2 <= 0 or t >= .52 else (p.x, p.y, p.z), (F,))
+        hw = rig.pose.bones['finger3-1.' + sd].head - rig.pose.bones['wrist.' + sd].head; bu = Vector(); hay = None; k = {} if truoc is None else dict(c_=[truoc[0] + i for i in range(-5, 6)], a_=[truoc[1] + 1.5 * i for i in range(-9, 10)], b_=[truoc[2] + 1.5 * i for i in range(-9, 10)])
+        def dat_tay(g): N.tay0[sd] = g; xoay_vai(N, sd, 0, F); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), g[2], F); bpy.context.view_layer.update()
+        for lan in range(6):   # bù dần phần lệch (cổ tay xoay theo cẳng tay, lời giải nhường chỗ cho khuỷu), giữ lần sát nhất
+            dich = W @ tay - hw + bu; g = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .05, .10, -.03)), **k); dat_tay(g); e = W @ tay - rig.pose.bones['finger3-1.' + sd].head; hay = min(hay or (9, g), (e.length, g)); bu += .7 * e
+            if e.length < .002: break
+        dat_tay(hay[1]); truoc = hay[1]
+        xa = max(xa, (_nam(N, sd) - tay).length); _huong_gay(N, p, (F,))
     N.tay0.update(nghi); [setattr(q, 'hide_viewport', False) for q in an]; [setattr(k, 'interpolation', 'LINEAR' if 240 <= k.co.x < f0 + n else 'CONSTANT') for c in o.animation_data.action.fcurves for k in c.keyframe_points if c.data_path == 'rotation_euler']; bpy.context.view_layer.update(); print('GAY đi: tay lệch xa nhất (mm)', round(xa * 1000, 1), flush=True)
 def tay_truc(N, sd):
     """Trục gập khuỷu quy về dáng gốc chữ A."""
