@@ -1,0 +1,758 @@
+{
+"01-01": {
+"doc": "Ba giờ sáng.",
+"nghe": "3 giờ sáng",
+"khong_dau": 0.0,
+"giay": 0.85,
+"tep": "01-01_0.wav"
+},
+"01-02": {
+"doc": "Bốn trăm cái cờ lê nghiêng cùng một lúc. Tôi đếm rồi. Bốn trăm.",
+"nghe": "400 cái cờ lây nghiền cùng một lúc, tôi đếm rồi, 400.",
+"khong_dau": 0.14,
+"giay": 3.93,
+"tep": "01-02.wav"
+},
+"01-03": {
+"doc": "Gió đâu ra.",
+"nghe": "Gió đồ ra.",
+"khong_dau": 0.33,
+"giay": 0.83,
+"tep": "01-03_2.wav"
+},
+"01-04": {
+"doc": "Không có gió. Cửa đóng. Tôi ngồi nghe, và cả thành phố nín thở.",
+"nghe": "Không có gió, cửa đóng, tui ngồi nghe, và cả thành phố nín thờ.",
+"khong_dau": 0.07,
+"giay": 3.69,
+"tep": "01-04.wav"
+},
+"01-05": {
+"doc": "Đèn đường tắt từ chân trời về phía tôi. Tới cổng nhà tôi thì dừng. Như có ai đi tới, đứng trước cửa, rồi không gõ.",
+"nghe": "đèn đường tác từ chân trời về phía tôi, tới cọng nhà tôi thì dừng. Nhiều có ai đi tới, đứng trước cửa, rồi không gõ.",
+"khong_dau": 0.08,
+"giay": 7.48,
+"tep": "01-05.wav"
+},
+"02-01": {
+"doc": "Tôi sửa xe. Máy sắp hỏng thì tiếng gõ dày lên. Hai mươi năm tôi nghe tiếng gõ ấy.",
+"nghe": "Tôi sửa xe, máy sắp hỏng thì tiếng gõ dày lên, 20 năm tôi nghe tiếng gõ ấy.",
+"khong_dau": 0.0,
+"giay": 4.71,
+"tep": "02-01.wav"
+},
+"02-02": {
+"doc": "Lần này nó ở dưới đất.",
+"nghe": "Lần này nó ở dưới đất",
+"khong_dau": 0.0,
+"giay": 1.1,
+"tep": "02-02.wav"
+},
+"02-03": {
+"doc": "Mâm bánh xe. Quả nặng. Một cây bút hết mực còn phân nửa. Được rồi.",
+"nghe": "Mâm bánh xe, quả nặng 1 cây bút hép mực còn phân nửa được rồi.",
+"khong_dau": 0.07,
+"giay": 3.77,
+"tep": "02-03.wav"
+},
+"02-04": {
+"doc": "Người ta mua máy đo rung bằng tiền của viện nghiên cứu. Tôi làm nó bằng cái mâm xe ba gác.",
+"nghe": "Người ta mua máy đo dung bằng tiền của viện nghiên cứu, tôi làm nó bằng cái mâm xe 3 gác.",
+"khong_dau": 0.05,
+"giay": 5.59,
+"tep": "02-04_1.wav"
+},
+"02-05": {
+"doc": "Mười một tiếng.",
+"nghe": "11 tiếng",
+"khong_dau": 0.0,
+"giay": 0.87,
+"tep": "02-05_0.wav"
+},
+"02-06": {
+"doc": "Chín tiếng bốn mươi.",
+"nghe": "9 tiếng 40",
+"khong_dau": 0.0,
+"giay": 1.14,
+"tep": "02-06_1.wav"
+},
+"02-07": {
+"doc": "Tám tiếng hai mươi.",
+"nghe": "8 tiếng 20",
+"khong_dau": 0.0,
+"giay": 1.08,
+"tep": "02-07_0.wav"
+},
+"02-08": {
+"doc": "Nó đang nhanh dần. Tôi kẻ một đường qua các đỉnh. Đường đó chạm vạch không, đúng bảy ngày nữa.",
+"nghe": "Nó đang nhanh dần, tôi kể một đường qua cắt đỉnh, đường đó chậm phải không đúng 7 ngày nữa.",
+"khong_dau": 0.1,
+"giay": 5.2,
+"tep": "02-08.wav"
+},
+"02-09": {
+"doc": "Bảy ngày. Bảy ngày thì thay được cái hộp số.",
+"nghe": "7 ngày, 7 ngày thì thấy được cái hột số.",
+"khong_dau": 0.1,
+"giay": 2.4,
+"tep": "02-09.wav"
+},
+"03-01": {
+"doc": "Sáng đó tôi kéo tấm thép đầu tiên về nhà.",
+"nghe": "Sáng đó tôi kéo tấm thép đầu tiên về nhà.",
+"khong_dau": 0.0,
+"giay": 2.36,
+"tep": "03-01.wav"
+},
+"03-02": {
+"doc": "Cho qua chút. Nặng, không phanh được đâu.",
+"nghe": "cho quà chút nặng không phanh được đầu.",
+"khong_dau": 0.0,
+"giay": 2.38,
+"tep": "03-02.wav"
+},
+"03-03": {
+"doc": "Xe tự lái né tôi như né một cục đá. Tụi nó lịch sự lắm. Không bóp còi, chỉ đi vòng.",
+"nghe": "Xe tự lái nế tôi như nế một cuộc đá, tụi nó lịch dự lắm, không bóp còi chỉ đi vòng.",
+"khong_dau": 0.1,
+"giay": 5.18,
+"tep": "03-03.wav"
+},
+"03-04": {
+"doc": "Tôi dán tờ giấy đo lên cổng. Ai muốn đọc thì đọc.",
+"nghe": "Tôi dám tờ giấy đo lên cổng. Ai muốn đọc thì đọc.",
+"khong_dau": 0.08,
+"giay": 2.81,
+"tep": "03-04.wav"
+},
+"03-05": {
+"doc": "Đọc từ trái qua. Chỗ nào nhọn là đất rung.",
+"nghe": "Đọc từ trái qua, chỗ nào nhọn là đất dùng.",
+"khong_dau": 0.1,
+"giay": 2.85,
+"tep": "03-05.wav"
+},
+"03-06": {
+"doc": "Họ đọc. Họ chụp hình. Rồi có người gõ vào cửa xe tôi, và cánh cửa rơi xuống đường.",
+"nghe": "Họ đập, họ trụp hình, rồi có người gó vào cửa xe tôi và cánh cửa rơi xuống đường.",
+"khong_dau": 0.11,
+"giay": 5.11,
+"tep": "03-06.wav"
+},
+"03-07": {
+"doc": "Nó hay rơi.",
+"nghe": "nó hay rơi",
+"khong_dau": 0.0,
+"giay": 0.95,
+"tep": "03-07_3.wav"
+},
+"03-08": {
+"doc": "Xe tôi đời một chín chín tám. Ở thành phố này, thứ duy nhất già hơn nó là lòng tốt.",
+"nghe": "Xe tôi đời 1998, ở thành phố này, thứ duy nhất giả hơn nó là lòng tốt.",
+"khong_dau": 0.0,
+"giay": 4.8,
+"tep": "03-08.wav"
+},
+"04-01": {
+"doc": "Ngồi xuống đã.",
+"nghe": "Ngồi xuống đã.",
+"khong_dau": 0.0,
+"giay": 1.0,
+"tep": "04-01_0.wav"
+},
+"04-02": {
+"doc": "Cần số này mòn đúng hình một bàn tay. Không phải tay tôi. Tay tôi nhỏ hơn.",
+"nghe": "Cần số này mòn đúng hình một bàn tay, không phải tay tôi, tay tôi nhỏ hơn.",
+"khong_dau": 0.0,
+"giay": 4.29,
+"tep": "04-02.wav"
+},
+"04-03": {
+"doc": "Ba tôi để lại chiếc xe, tấm ảnh, và một cái hộp hàn chết dưới ghế. Năm đó tôi năm tuổi.",
+"nghe": "Bà tôi để lại chiếc xe tấm ảnh và một cái hộp hàn chết dưới ghế, năm đó tôi 5 tuổi.",
+"khong_dau": 0.0,
+"giay": 5.56,
+"tep": "04-03.wav"
+},
+"04-04": {
+"doc": "Đồng hồ này hỏng từ hồi tôi năm tuổi. Chín mươi chín. Không biết là chín mươi chín cái gì.",
+"nghe": "Đồng hồ này hỏng từ hồi tôi 5 tuổi, 99, không biết là 99 cái gì.",
+"khong_dau": 0.0,
+"giay": 4.95,
+"tep": "04-04.wav"
+},
+"04-05": {
+"doc": "Ki lô mét thì ít quá. Tuổi thì nhiều quá.",
+"nghe": "Phí lô mét thì ít quá, tuổi thì nhiều quá.",
+"khong_dau": 0.1,
+"giay": 2.59,
+"tep": "04-05_3.wav"
+},
+"04-06": {
+"doc": "Ngoài kia hai triệu chiếc xe nói chuyện với nhau cả đêm. Chiếc này không bắt được sóng nào. Người ta cười nó vì vậy.",
+"nghe": "Ngoài kia, hai triệu chiếc xe nói chuyện với nhau cả đêm, chiếc này không bắt được sống nào, người ta cười nó vì vậy.",
+"khong_dau": 0.0,
+"giay": 6.13,
+"tep": "04-06.wav"
+},
+"04-07": {
+"doc": "Danh sách. Thép. Nhíp. Dầu. Nước.",
+"nghe": "dành sách thép nhíp dầu nước",
+"khong_dau": 0.0,
+"giay": 1.95,
+"tep": "04-07.wav"
+},
+"04-08": {
+"doc": "Thép lấy đâu ra.",
+"nghe": "Thếp lấy đầu ra.",
+"khong_dau": 0.0,
+"giay": 1.19,
+"tep": "04-08_4.wav"
+},
+"05-01": {
+"doc": "Tôi không có tiền mua thép.",
+"nghe": "Tôi không có tiền mua thép.",
+"khong_dau": 0.0,
+"giay": 1.46,
+"tep": "05-01_1.wav"
+},
+"05-02": {
+"doc": "Người ta hỏi tôi lấy thép ở đâu. Tôi đứng trong nó mà.",
+"nghe": "Người ta hỏi tôi lấy khép ở đâu, tôi đứng trong nó mà.",
+"khong_dau": 0.08,
+"giay": 3.19,
+"tep": "05-02.wav"
+},
+"05-03": {
+"doc": "Cổng. Hai trăm ký.",
+"nghe": "Công 200 ký",
+"khong_dau": 0.0,
+"giay": 0.99,
+"tep": "05-03.wav"
+},
+"05-04": {
+"doc": "Cầu nâng. Bốn trăm.",
+"nghe": "Cầu nâng 400",
+"khong_dau": 0.0,
+"giay": 1.32,
+"tep": "05-04_0.wav"
+},
+"05-05": {
+"doc": "Bàn nguội. Thôi cái này để cuối.",
+"nghe": "Hoặc nguội thôi cái này để cuối",
+"khong_dau": 0.14,
+"giay": 1.88,
+"tep": "05-05_1.wav"
+},
+"05-06": {
+"doc": "Màu cam này tôi pha lộn. Hết hộp là hết, có muốn cũng không pha lại được.",
+"nghe": "màu cam này tôi phan lộn, hết hộp là hết, có muốn cũng không phan lại được.",
+"khong_dau": 0.12,
+"giay": 3.88,
+"tep": "05-06.wav"
+},
+"05-07": {
+"doc": "Cứ một tấm lên xe là gara mất một mảng tường. Tới tối, tôi nằm ngủ mà thấy sao.",
+"nghe": "Cứu một tấm lên xe là cara mất một mạng tường. Tới tối, tôi nằm ngủ, mà thấy sao.",
+"khong_dau": 0.11,
+"giay": 5.36,
+"tep": "05-07_2.wav"
+},
+"06-01": {
+"doc": "Thả từ hai mét. Chịu được thì chịu.",
+"nghe": "Thả từ 2 mét, chịu được thì chịu.",
+"khong_dau": 0.0,
+"giay": 2.36,
+"tep": "06-01_2.wav"
+},
+"06-02": {
+"doc": "Hai ngày.",
+"nghe": "hãi ngay.",
+"khong_dau": 0.0,
+"giay": 0.53,
+"tep": "06-02_1.wav"
+},
+"06-03": {
+"doc": "Ngoài cổng người ta vỗ tay. Tôi cũng muốn vỗ. Nó gãy đẹp lắm, thẳng một đường.",
+"nghe": "Ngoài cổng người ta vỗ tay, tôi cũng muốn vỗ. Nó gấy đẹp lắm thẳng một đường.",
+"khong_dau": 0.0,
+"giay": 4.65,
+"tep": "06-03.wav"
+},
+"06-04": {
+"doc": "Không phải chỗ yếu. Nó gãy ngay chỗ tôi hàn kỹ nhất.",
+"nghe": "Không phải chủ yếu. Nó gãy ngay chỗ tôi hàn kỹ nhất.",
+"khong_dau": 0.08,
+"giay": 3.05,
+"tep": "06-04.wav"
+},
+"06-05": {
+"doc": "Cứng quá thì gãy. Phải cho nó chỗ để cong.",
+"nghe": "Đứng quá thỉ gãy, phải cho nó chỗ để cong.",
+"khong_dau": 0.1,
+"giay": 2.52,
+"tep": "06-05.wav"
+},
+"07-01": {
+"doc": "Nhíp xe là mấy lá thép xếp chồng. Cả đời nó chỉ biết có một việc, là chịu xuống rồi bật lên.",
+"nghe": "Nhiếp xe là mấy lá thép xếp trồng, cả đời nó chỉ biết có một việc là chịu xuống rồi bật lên.",
+"khong_dau": 0.09,
+"giay": 5.55,
+"tep": "07-01.wav"
+},
+"07-02": {
+"doc": "Ba chiếc này chết rồi, cho mượn cái lưng.",
+"nghe": "Ba chiếc này chết rồi, trong mượn cái lưng.",
+"khong_dau": 0.11,
+"giay": 2.47,
+"tep": "07-02_2.wav"
+},
+"07-03": {
+"doc": "Rồi. Lần nữa. Hai mét.",
+"nghe": "Rồi lần nữa 2 mét.",
+"khong_dau": 0.0,
+"giay": 1.33,
+"tep": "07-03_2.wav"
+},
+"07-04": {
+"doc": "Thấy chưa. Thấy chưa.",
+"nghe": "Thấy chưa? Thấy chưa?",
+"khong_dau": 0.0,
+"giay": 1.52,
+"tep": "07-04.wav"
+},
+"07-05": {
+"doc": "Bốn giờ sáng, tôi khoe với một chiếc xe tải.",
+"nghe": "Bốn giờ sáng tôi khoe với một chiếc xe tải.",
+"khong_dau": 0.0,
+"giay": 2.32,
+"tep": "07-05.wav"
+},
+"07-06": {
+"doc": "Chỗ vá này không đẹp. Người hàn nó tay còn run. Tôi để nguyên.",
+"nghe": "Chỗ vá này không đẹp, người Hàn nó tay còn dùn, tôi để nguyên.",
+"khong_dau": 0.07,
+"giay": 4.08,
+"tep": "07-06_0.wav"
+},
+"08-01": {
+"doc": "Ngày thứ tư, chim bay ngược về phía tây. Bảng ngoài phố ghi: bảo trì, xin thông cảm.",
+"nghe": "Ngày thứ Tư chim bay ngược về phía Tây, bà ngoài phố ghi bảo trì xin thông cản.",
+"khong_dau": 0.11,
+"giay": 4.76,
+"tep": "08-01.wav"
+},
+"08-02": {
+"doc": "Cái bảng nói mọi thứ bình thường. Ly nước thì không biết nói dối.",
+"nghe": "Cái bảng nói mọi thứ bình thường, ly nước thì không biết nói dối.",
+"khong_dau": 0.0,
+"giay": 3.73,
+"tep": "08-02_4.wav"
+},
+"08-03": {
+"doc": "Có ai thấy không.",
+"nghe": "có ai thấy không?",
+"khong_dau": 0.0,
+"giay": 0.96,
+"tep": "08-03_0.wav"
+},
+"08-04": {
+"doc": "Có. Họ thấy. Họ nhìn ly nước, nhìn cái bảng, rồi uống cho xong ly nước.",
+"nghe": "Ủa, họ thấy, họ nhìn ly nước, nhìn cái bảng, dữ uống cho xong ly nước.",
+"khong_dau": 0.12,
+"giay": 4.26,
+"tep": "08-04.wav"
+},
+"09-01": {
+"doc": "Chưa tới mà. Còn bốn ngày mà.",
+"nghe": "Chưa tới mà, còn 4 ngành mà.",
+"khong_dau": 0.14,
+"giay": 1.74,
+"tep": "09-01.wav"
+},
+"09-02": {
+"doc": "Mặt đường trước nhà tôi bung ra như đường chỉ.",
+"nghe": "Mặt đường trước nhà tôi bùng ra như đường chỉ.",
+"khong_dau": 0.0,
+"giay": 1.99,
+"tep": "09-02.wav"
+},
+"09-03": {
+"doc": "Chị! Đứng yên đó! Đừng bước!",
+"nghe": "Chị đứng yên đó, đừng bước.",
+"khong_dau": 0.0,
+"giay": 1.29,
+"tep": "09-03.wav"
+},
+"09-04": {
+"doc": "Nổ đi. Nổ đi. Nổ.",
+"nghe": "nổ đi nổ đi nổ",
+"khong_dau": 0.0,
+"giay": 1.63,
+"tep": "09-04_3.wav"
+},
+"09-05": {
+"doc": "Tôi lùi xe qua làm cầu. Chị bò trên thùng mà đi.",
+"nghe": "Tôi lùi xe qua làm cầu. Chị bỏ chiên thùng mà đi.",
+"khong_dau": 0.08,
+"giay": 2.73,
+"tep": "09-05.wav"
+},
+"09-06": {
+"doc": "Đi qua đi. Nó chịu được. Tôi thử rồi.",
+"nghe": "Đi qua đi, nó chịu được, tôi thử rồi.",
+"khong_dau": 0.0,
+"giay": 2.21,
+"tep": "09-06.wav"
+},
+"09-07": {
+"doc": "Bên trái, vịn bên trái. Đừng nhìn xuống. Dưới đó không có gì coi đâu.",
+"nghe": "Bên trái, viện bên trái, đừng nhìn xuống, dưới đó không có gì coi đâu.",
+"khong_dau": 0.07,
+"giay": 4.6,
+"tep": "09-07_1.wav"
+},
+"09-08": {
+"doc": "Bánh sau. Bánh sau tụt rồi.",
+"nghe": "Bánh sau, bánh sau tụt rồi.",
+"khong_dau": 0.0,
+"giay": 1.84,
+"tep": "09-08_1.wav"
+},
+"09-09": {
+"doc": "Cong đi. Cong, đừng gãy.",
+"nghe": "Còng đi, còng, đừng gãy.",
+"khong_dau": 0.0,
+"giay": 1.7,
+"tep": "09-09_1.wav"
+},
+"09-10": {
+"doc": "Ba bộ nhíp của ba chiếc xe chết đẩy tôi lên lại mặt đường.",
+"nghe": "ba bộ nhíp của ba chức xe chết để tôi lên lại mặt đường.",
+"khong_dau": 0.14,
+"giay": 3.24,
+"tep": "09-10.wav"
+},
+"09-11": {
+"doc": "Chị xuống được rồi. Coi chừng bậc cao.",
+"nghe": "Chị xuống được rồi, coi chừng bật cao.",
+"khong_dau": 0.12,
+"giay": 2.31,
+"tep": "09-11.wav"
+},
+"10-01": {
+"doc": "Một tiếng sau họ lấp xong vết nứt. Bảng ngoài phố ghi: sự cố ống nước.",
+"nghe": "một kiến sau họ lấp xong vết nít bảng ngoài phố ghi sự cố ống nước.",
+"khong_dau": 0.12,
+"giay": 4.09,
+"tep": "10-01.wav"
+},
+"10-02": {
+"doc": "Ống nước. Sâu mười hai mét, và khô queo.",
+"nghe": "ổng nước sâu 12 mét và khô queo",
+"khong_dau": 0.0,
+"giay": 2.22,
+"tep": "10-02.wav"
+},
+"10-03": {
+"doc": "Chị ấy tới đứng trước cổng. Tôi tưởng chị nói gì. Chị nhìn cả phố, rồi về.",
+"nghe": "Chị ấy tới đứng trước cầm. Tôi tưởng chị nói gì. Chị nhìn cả phố rồi về.",
+"khong_dau": 0.06,
+"giay": 4.58,
+"tep": "10-03.wav"
+},
+"10-04": {
+"doc": "Tôi không trách. Tin tôi thì phải bỏ hết. Cười tôi thì không mất gì.",
+"nghe": "Tôi không trách, tiền tôi thì phải bỏ hết, cười tôi thì không mất gì.",
+"khong_dau": 0.07,
+"giay": 3.73,
+"tep": "10-04.wav"
+},
+"10-05": {
+"doc": "Ai vẽ thêm cái mặt cười. Vẽ cũng khéo.",
+"nghe": "Vài vẽ thêm cái mặt cười, vẽ cung khéo.",
+"khong_dau": 0.11,
+"giay": 2.59,
+"tep": "10-05.wav"
+},
+"11-01": {
+"doc": "Ngày thứ ba, tôi chia đồ. Bốn mươi lon, hai trăm lít nước, ba trăm lít dầu.",
+"nghe": "Ngày cứ ba, tôi chia đồ, 40 lòn 200 lít nước, 300 lít dầu.",
+"khong_dau": 0.06,
+"giay": 4.47,
+"tep": "11-01.wav"
+},
+"11-02": {
+"doc": "Một người. Bốn mươi ngày.",
+"nghe": "Một người 40 ngày.",
+"khong_dau": 0.0,
+"giay": 1.19,
+"tep": "11-02.wav"
+},
+"11-03": {
+"doc": "Sáng hôm ba tôi đi, tôi đứng ngay cái cổng đó. Ông không ngoái lại. Tôi chờ tới trưa, coi ông có quên gì không.",
+"nghe": "Sáng hôm bà tôi đi, tôi đứng ngay cái cổng rõ, ông không ngoái lại, tôi trở tới trưa, coi ông có quyền gì không.",
+"khong_dau": 0.12,
+"giay": 6.65,
+"tep": "11-03.wav"
+},
+"11-04": {
+"doc": "Xe này chở được bốn tấn. Vậy mà tôi viết số một.",
+"nghe": "Xe này trở được 4 tấn, vậy mà tôi viết số 1.",
+"khong_dau": 0.08,
+"giay": 3.18,
+"tep": "11-04.wav"
+},
+"11-05": {
+"doc": "Thôi. Để trống.",
+"nghe": "Thôi để chống.",
+"khong_dau": 0.33,
+"giay": 1.0,
+"tep": "11-05_0.wav"
+},
+"12-01": {
+"doc": "Hai ngày cuối tôi không ngủ. Cản trước. Lưới kính. Bình dầu phụ. Ống xả dựng đứng cho khỏi hít bụi.",
+"nghe": "Hai ngày cuối tôi không ngủ, cản trước, lưới kính, bình dầu phụ, ống xả dựng đứng cho khỏi hít bụi.",
+"khong_dau": 0.0,
+"giay": 5.62,
+"tep": "12-01.wav"
+},
+"12-02": {
+"doc": "Bốn mươi hai. Bốn mươi ba. Bốn mươi bốn con bu lông.",
+"nghe": "42, 43, 44 con bù lông",
+"khong_dau": 0.0,
+"giay": 2.67,
+"tep": "12-02.wav"
+},
+"12-03": {
+"doc": "Đếm tới đâu rồi.",
+"nghe": "Đếm tới đâu rồi?",
+"khong_dau": 0.0,
+"giay": 1.14,
+"tep": "12-03_1.wav"
+},
+"12-04": {
+"doc": "Tôi gắn thêm hai hàng ghế dài trong thùng xe. Ghế thì để cột cho chắc dây hàng. Tôi nói với mình như vậy.",
+"nghe": "Tôi gắn thêm 2 hàng ghế giải trong thùng xe, ghế thi đề cột cho chắc dây hàng, tôi nói với mình như vậy.",
+"khong_dau": 0.04,
+"giay": 5.9,
+"tep": "12-04.wav"
+},
+"12-05": {
+"doc": "Nặng thêm ba tấn. Xấu đi nhiều. Được rồi.",
+"nghe": "Nặng thêm 3 tấn, xấu đi nhiều. Được rồi.",
+"khong_dau": 0.0,
+"giay": 2.6,
+"tep": "12-05.wav"
+},
+"12-06": {
+"doc": "Gara của tôi còn bốn cái cột.",
+"nghe": "ra ra của tôi còn 4 cái cột.",
+"khong_dau": 0.29,
+"giay": 2.04,
+"tep": "12-06_3.wav"
+},
+"13-01": {
+"doc": "Đêm thứ bảy.",
+"nghe": "Đêm thứ 7",
+"khong_dau": 0.0,
+"giay": 0.8,
+"tep": "13-01_0.wav"
+},
+"13-02": {
+"doc": "Ba. Hai. Một.",
+"nghe": "3 2 1",
+"khong_dau": 0.0,
+"giay": 0.95,
+"tep": "13-02_0.wav"
+},
+"13-03": {
+"doc": "Không có gì hết.",
+"nghe": "Không có gì hết.",
+"khong_dau": 0.0,
+"giay": 1.0,
+"tep": "13-03_0.wav"
+},
+"13-04": {
+"doc": "Một phút. Rồi ba phút. Bên kia đường có người cười, không ác, chỉ là buồn cười thật.",
+"nghe": "Một phút, rồi ba phút, bên kia đường có người cười không ác, chỉ là buồn cười thật.",
+"khong_dau": 0.0,
+"giay": 4.86,
+"tep": "13-04.wav"
+},
+"13-05": {
+"doc": "Sai rồi à. Sai cũng được. Ước gì mình sai.",
+"nghe": "Sai rồi à, sai cũng được, ước gì mình sai.",
+"khong_dau": 0.0,
+"giay": 2.73,
+"tep": "13-05.wav"
+},
+"13-06": {
+"doc": "Khoan.",
+"nghe": "Khoan.",
+"khong_dau": 0.0,
+"giay": 0.45,
+"tep": "13-06_2.wav"
+},
+"13-07": {
+"doc": "Đứng lên hết rồi kìa.",
+"nghe": "Đứng lên hết rồi kìa!",
+"khong_dau": 0.0,
+"giay": 1.1,
+"tep": "13-07.wav"
+},
+"14-01": {
+"doc": "Bám vào! Bám vào cái gì đi!",
+"nghe": "Bám vào, bám vào cái gì đi.",
+"khong_dau": 0.0,
+"giay": 2.09,
+"tep": "14-01_1.wav"
+},
+"14-02": {
+"doc": "Hai triệu chiếc xe đứng lại cùng một lúc. Mất sóng. Tụi nó không biết đường nữa.",
+"nghe": "Hai triệu chiếc xe đứng lại cùng một lúc, mất sống, tự nó không biết đường nữa.",
+"khong_dau": 0.06,
+"giay": 3.8,
+"tep": "14-02.wav"
+},
+"14-03": {
+"doc": "Xe tôi thì xưa giờ có biết đâu.",
+"nghe": "xe tôi thì xưa giờ có biết đâu.",
+"khong_dau": 0.0,
+"giay": 1.8,
+"tep": "14-03.wav"
+},
+"14-04": {
+"doc": "Tránh ra. Tránh ra! Trời ơi, không có ai lái hết.",
+"nghe": "Tránh ra, tránh ra. Trời ơi, không có ai lái hết.",
+"khong_dau": 0.0,
+"giay": 2.77,
+"tep": "14-04.wav"
+},
+"14-05": {
+"doc": "Vậy thì xin lỗi cái cản trước.",
+"nghe": "Vậy thì xin lỗi cái cản trước.",
+"khong_dau": 0.0,
+"giay": 1.55,
+"tep": "14-05.wav"
+},
+"14-06": {
+"doc": "Đường trống. Bình đầy. Bốn mươi ngày thức ăn.",
+"nghe": "đường chống bình đầy 40 ngày thức ăn.",
+"khong_dau": 0.11,
+"giay": 2.29,
+"tep": "14-06.wav"
+},
+"14-07": {
+"doc": "Trong gương, chị ấy đang gõ cổng nhà tôi. Cái cổng tôi đã cắt mất từ hôm thứ hai.",
+"nghe": "Trong gương, chị ấy đang gõ cổng nhà tôi, hãy cổng tôi đã cắt mất từ hôm thứ 2.",
+"khong_dau": 0.05,
+"giay": 4.55,
+"tep": "14-07.wav"
+},
+"14-08": {
+"doc": "Bảy ngày tôi hàn cái xe này để chạy. Ba giây tôi biết là mình không chạy được.",
+"nghe": "Bởi ngày tôi hẳn cái xe này để chạy, bà dây tôi biết là mình không chạy được.",
+"khong_dau": 0.11,
+"giay": 4.23,
+"tep": "14-08.wav"
+},
+"15-01": {
+"doc": "Lên xe!",
+"nghe": "Linh xe",
+"khong_dau": 0.5,
+"giay": 0.91,
+"tep": "15-01_0.wav"
+},
+"15-02": {
+"doc": "Con nít trước. Bà cụ ngồi trong. Ai có dây thì quăng lên đây.",
+"nghe": "Còn nít trước, bà cụ ngồi trong, ai có dây thì quanh lên đây.",
+"khong_dau": 0.07,
+"giay": 3.37,
+"tep": "15-02.wav"
+},
+"15-03": {
+"doc": "Anh. Cái anh gõ cửa. Đứng đó làm gì.",
+"nghe": "Anh kê anh gõ cửa, đứng đó làm gì?",
+"khong_dau": 0.11,
+"giay": 2.19,
+"tep": "15-03.wav"
+},
+"15-04": {
+"doc": "Còn mười sáu chỗ. Ai cười to nhất thì ngồi gần máy sưởi.",
+"nghe": "Còn 16 chỗ, ai cười to nhất thì ngồi gần máy sửa.",
+"khong_dau": 0.08,
+"giay": 3.37,
+"tep": "15-04_0.wav"
+},
+"15-05": {
+"doc": "Tôi đếm hai hàng ghế. Mười sáu. Vừa đủ. Tôi đâu có tính trước.",
+"nghe": "Tôi đếm hai hàng ghế. Người sáu vừa đủ. Tôi đâu có tính trước.",
+"khong_dau": 0.07,
+"giay": 3.61,
+"tep": "15-05.wav"
+},
+"15-06": {
+"doc": "Ngồi xích vô. Chật thì ấm.",
+"nghe": "Ngồi xích vô chặt thì ấm.",
+"khong_dau": 0.0,
+"giay": 1.95,
+"tep": "15-06_0.wav"
+},
+"16-01": {
+"doc": "Nghe không.",
+"nghe": "nghe không",
+"khong_dau": 0.0,
+"giay": 0.73,
+"tep": "16-01_1.wav"
+},
+"16-02": {
+"doc": "Hết rung. Bảy ngày nay, lần đầu tiên nó im.",
+"nghe": "Hết dung 7 ngày nay. Lần đầu tiên nó im.",
+"khong_dau": 0.1,
+"giay": 3.13,
+"tep": "16-02_3.wav"
+},
+"16-03": {
+"doc": "Bụi. Bụi bay lên trời.",
+"nghe": "Bụi bụi bay lên trời.",
+"khong_dau": 0.0,
+"giay": 1.51,
+"tep": "16-03_1.wav"
+},
+"16-04": {
+"doc": "Tôi tưởng đó là mây. Rồi tôi tưởng đó là trời.",
+"nghe": "tôi tưởng đó là mê, rồi tôi tưởng đó là trời.",
+"khong_dau": 0.09,
+"giay": 2.65,
+"tep": "16-04.wav"
+},
+"16-05": {
+"doc": "Nó có đường ghép. Trời thì làm gì có đường ghép.",
+"nghe": "nó có đường ghép. Trời, thì làm gì có đường ghép.",
+"khong_dau": 0.0,
+"giay": 2.67,
+"tep": "16-05.wav"
+},
+"16-06": {
+"doc": "Tôi đo được nó. Tôi chỉ không biết mình đang đo cái gì.",
+"nghe": "tôi đo được nó. Tôi chỉ không biết mình đang đo cái gì.",
+"khong_dau": 0.0,
+"giay": 3.2,
+"tep": "16-06.wav"
+},
+"17-01": {
+"doc": "Không ai cười nữa.",
+"nghe": "không ai cười nữa.",
+"khong_dau": 0.0,
+"giay": 0.95,
+"tep": "17-01.wav"
+},
+"17-02": {
+"doc": "Giữ cửa giúp tôi. Nó hay rơi.",
+"nghe": "Giữa cửa giúp tôi, nó hãy rời.",
+"khong_dau": 0.14,
+"giay": 1.85,
+"tep": "17-02.wav"
+}
+}
