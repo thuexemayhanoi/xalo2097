@@ -2,9 +2,9 @@
   "ma": "CANH-038",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 82,
+  "diem_qa": 85,
   "tam_giac_luoi_rieng": 869560,
-  "tam_giac_ke_ca_dao_cu_nhan_ban": 1244673,
+  "tam_giac_ke_ca_dao_cu_nhan_ban": 1253901,
   "kich_thuoc_v2_m": [
     1660.0,
     1614.17,
@@ -26,7 +26,8 @@
     "DAOCU-012": 1,
     "DAOCU-030": 1,
     "DAOCU-144": 1,
-    "DAOCU-149": 1
+    "DAOCU-149": 1,
+    "DAOCU-145": 1
   },
   "dao_cu_con_o_v1": [],
   "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
@@ -53,46 +54,51 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 38,
   "giay_render": {
-    "preview.png": 47.6,
-    "goc-02.png": 25.5,
-    "goc-03.png": 33.2,
-    "goc-04.png": 38.3,
-    "goc-05.png": 32.9,
-    "sang-1-ngay.png": 18.4,
-    "sang-2-hoang-hon.png": 18.9,
-    "sang-3-dem.png": 20.8
+    "preview.png": 41.4,
+    "goc-02.png": 27.8,
+    "goc-03.png": 33.8,
+    "goc-04.png": 37.5,
+    "goc-05.png": 32.3,
+    "sang-1-ngay.png": 19.1,
+    "sang-2-hoang-hon.png": 19.0,
+    "sang-3-dem.png": 18.9
   },
-  "ram_dinh_mib": 1698.3,
+  "ram_dinh_mib": 1718.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-038",
   "ghi_chu": "Lỗ cửa hang và giếng trời cắt thẳng trong lưới mặt đất; Cỗ Máy Gốc đặt bằng bản liên kết MAY-074, bật tắt đèn ngay trên bản gốc",
-  "loi_con_lai": [
-    "Cột đèn DAOCU-149 đứng giữa lòng đường tại (21,6, -40), thấy ngay ở góc chính và chân lún 0,12 m. khu_038.py dòng 64: dời ra ngoài bó vỉa, X khoảng 19,0, đặt Z theo mặt đất tại đó",
-    "goc-04: bộ đồ phi hành DAOCU-144 đứng một mình không có mũ tại (hc.x + 4,4, hc.y - 7,6), nhìn như người mất đầu. khu_038.py dòng 64: thêm mũ DAOCU-145 như ở khu_039.py, hoặc treo lên giá",
-    "Hai thùng DAOCU-099 lồng nhau tại (42,6, -9,8) và (43,4, -8,8), phần chồng 0,46 x 0,20 x 0,81 m, và hở đất 0,10 m. khu_038.py dòng 64: dời thùng thứ hai tới (44,0, -8,1), hạ Z của cả hai 0,10 m",
-    "MAY-074 hở 0,16 đến 0,28 m so với bệ tại (44,4, 82,0); trong hang khá tối, mức đêm phải bù sáng 1,0"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 15,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 13,
-    "ky_thuat": 11,
+    "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "preview và bốn góc: mặt trăng nhiều hố, đường lát có đèn, xe tự hành, cửa hang dung nham sáng vàng, Cỗ Máy Gốc dưới giếng trời, Trái Đất trên trời; ba lớp rõ",
-    "Biển \"KM 900\" đọc rõ; dòng \"HẾT ĐƯỜNG · HANG GỐC\" đúng dấu trong mã nhưng quá nhỏ ở góc chính, chỉ đọc được khi máy tới gần",
-    "Ba mức sáng: 63, 45, 28; 52 driver, 0 hỏng",
-    "Đường máy 120 khung, dài 106,2 m: không xuyên vật, gần nhất 1,73 m (cột đèn khung 57)",
-    "RAM đỉnh 1698 MiB theo status.json, tự đo 1408 MiB; mở được, 20,4 MB",
-    "Dò mặt đường tại Y -40: lòng đường từ X 20,4 đến 27,2; cột DAOCU-149 đứng ở X 21,6, tức trong lòng đường",
-    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
-    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi 1 lần trước đã hết: cột đèn DAOCU-149 dời từ giữa lòng đường ra mép trái (18,8; -40), không còn cắt mặt đường (bản cũ 124 cặp mặt), thấy rõ ở góc chính.",
+    "Lỗi 2 lần trước đã hết: bộ đồ phi hành ở goc-04 đã có mũ DAOCU-145, vành mũ ngồi khít cổ áo; nhìn ra một người đứng trước cỗ máy cổ.",
+    "Lỗi 3 lần trước đã hết: hai thùng DAOCU-099 tách rời, 0 cặp mặt cắt, đáy chạm đất.",
+    "Đường máy 120 khung, dài 106,2 m, xoay tối đa 0,5 độ mỗi khung; 0 khung xuyên vật; đi từ mặt đất vào trong hang liền mạch.",
+    "Đủ yêu cầu: đường và đèn đường, cửa hang, hang dung nham, biển KM 900.",
+    "Ba mức sáng khác nhau: trung bình 63, 45, 28 trên 255. Đèn đường, đèn hang, đèn xe là nguồn thật; driver 52, 0 hỏng. Xe đứng yên, hoạt cảnh còn 1 (bản cũ 27).",
+    "Ba lớp: cột đèn gần, cửa hang ở giữa, núi và trời sao ở xa.",
+    ".blend 20,5 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 64 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.719 MiB, dưới 5.120. Có script, seed 38, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra cửa hang trên Mặt Trăng; đen trắng tách tốt; xám lạnh và cam ấm rõ; đá, bụi, vách dung nham tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở cả ba lỗi. Không có lỗi mới do dời vật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "MAY-074 vẫn hở 0,16 đến 0,28 m so với bệ tại (44,4; 82,0); goc-04 nhìn xa nên khó thấy.",
+    "Trong hang khá tối, nền sau cỗ máy cổ đen hẳn; mức đêm phải bù sáng 1,0.",
+    "Đường máy nhanh 40,4 m/giây; nên kéo dài lên khoảng 280 khung khi quay.",
+    "Chữ dòng hai dưới KM 900 quá nhỏ, không đọc được ở góc chính."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "155",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "192",
+  "cap_nhat": "2026-12-25"
 }

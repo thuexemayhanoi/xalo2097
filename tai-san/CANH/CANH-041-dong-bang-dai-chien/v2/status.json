@@ -2,7 +2,7 @@
   "ma": "CANH-041",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 78,
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 30853112,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 65603782,
   "kich_thuoc_v2_m": [
@@ -83,48 +83,52 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 41,
   "giay_render": {
-    "preview.png": 50.5,
-    "goc-02.png": 56.5,
-    "goc-03.png": 33.7,
-    "goc-04.png": 35.1,
-    "goc-05.png": 28.7,
-    "sang-1-ngay.png": 18.0,
-    "sang-2-hoang-hon.png": 20.2,
-    "sang-3-dem.png": 20.3
+    "preview.png": 51.8,
+    "goc-02.png": 33.9,
+    "goc-03.png": 31.7,
+    "goc-04.png": 34.2,
+    "goc-05.png": 27.6,
+    "sang-1-ngay.png": 17.2,
+    "sang-2-hoang-hon.png": 19.5,
+    "sang-3-dem.png": 19.7
   },
-  "ram_dinh_mib": 4120.7,
+  "ram_dinh_mib": 4110.5,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-041",
   "ghi_chu": "Tổng số ngọn đèn đếm được trong lưới: 1.209.978. Mỗi ô là một khối quân 14 x 9 cỗ máy dùng chung lưới; MAY-008, 046, 051, 083 và các máy khác lấy từ kho. Đồi V1 nhập vào mặt đất V2",
-  "loi_con_lai": [
-    "Tay phải Trâu Sắt (MAY-008) xuyên tay MAY-081, thấy ở goc-02, quanh (11,7, 144, 21). khu_041.py dòng 97: đổi X của MAY-081 từ 58 thành khoảng 66",
-    "Máy xúc MAY-047 tại (25, 143) nằm lọt trong chân MAY-081. khu_041.py dòng 97: dời ra trước, khoảng (30, 118), rồi dò lại khoảng cách",
-    "Hai món DAOCU-049 và DAOCU-060 chìm trong thùng DAOCU-099 ở trại, quanh (-77,6, 61,9): mặt thùng cao 0,79 m nhưng món đặt ở 0,44 m. khu_041.py dòng 115: đổi .44 thành .80 cho cả hai",
-    "Góc chính: các ô quân đều và vuông, nhìn lướt giống ruộng hoặc mái nhà hơn là robot; hạ máy hoặc cho một khối quân đứng sát tiền cảnh",
-    "Biển \"ĐOÀN CHIM ÉN\" ở trại quá tối, khó đọc; thêm đèn hắt nhỏ"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 16,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 12,
-    "ky_thuat": 11,
+    "ky_thuat": 12,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "preview và bốn góc: hai đạo quân bằng ô đèn vàng và đỏ, robot khổng lồ, trại nghỉ của đoàn xe, hàng robot địch, cột khói. Toàn cảnh hư cấu, không máu me, không người chết",
-    "Hai phe tách rõ bằng màu ở cả ba mức sáng: 77, 56, 50; 66 driver, 0 hỏng",
-    "Đường máy 120 khung, dài 1073,7 m: không xuyên vật, gần nhất 6,0 m; khối quân cách đường máy ít nhất 451 m",
-    "RAM đỉnh 4121 MiB theo status.json, tự đo ảnh thử nhỏ 3781 MiB; dưới 5 GB nhưng cao nhất lô",
-    "Mở được, 44,4 MB, 30,9 triệu tam giác (65,6 triệu tính cả nhân bản)",
-    "Dò cắt mặt lưới: MAY-008 và MAY-081 cắt nhau 1090 cặp mặt, MAY-047 và MAY-081 cắt nhau 3328 cặp; ảnh thử thấy hai cánh tay robot xuyên nhau",
-    "Lốp ở trại đứng chạm đất, không lơ lửng. Không thấy logo thật, địa danh thật",
-    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
-    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi 1 lần trước đã hết: MAY-081 dời sang phải 8 m, 0 cặp mặt cắt với Trâu Sắt MAY-008 (bản cũ 1.140); goc-02 thấy hai robot tách nhau, có khe trời ở giữa.",
+    "Lỗi 2 lần trước đã hết một nửa: máy xúc MAY-047 ra khỏi chân MAY-081 (bản cũ 3.887 cặp) nhưng lại rơi vào khối quân, xem lỗi còn lại.",
+    "Lỗi 3 lần trước đã hết: DAOCU-049 và DAOCU-060 nay đặt đúng mặt thùng ở z 1,85, thấy rõ trên thùng ở goc-03.",
+    "Đường máy 120 khung, dài 1.073,7 m, xoay tối đa 0,3 độ mỗi khung; 0 khung xuyên vật; bay từ trên cao xuống chân Trâu Sắt.",
+    "Đủ yêu cầu: đồng bằng 4 km chia ô, hai phe đối mặt, hàng nghìn đèn pha; robot Bạch Giáp xếp hàng ở goc-04 rất ấn tượng.",
+    "Ba mức sáng khác nhau: trung bình 77, 55, 50 trên 255. Đèn pha, cột lửa, bếp trại là nguồn thật; driver 66, 0 hỏng. Máy đứng yên, hoạt cảnh còn 1 (bản cũ 283).",
+    "Ba lớp: khối quân gần, robot khổng lồ và tuyến địch ở giữa, núi đen ở xa.",
+    ".blend 44,3 MB, dưới 50 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 888 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 4.111 MiB, dưới 5.120 nhưng cao nhất trong nhóm. Có script, seed 41, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra hai khối sáng cam và đỏ xanh nhưng chưa rõ là quân; đen trắng tách tốt; nóng lạnh rõ; thép, gỉ tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn, nhất là goc-02.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Lỗi do dời vật: MAY-047_03 tại (30; 118) nay nằm lẫn trong khối quân diem_den_preview (x 12 đến 85, y 77 đến 146), 1.729 cặp mặt cắt; bản cũ cũng cắt khối này 1.008 cặp. Dời sang khoảng (0; 112), ngoài khối.",
+    "MAY-081 và MAY-034 cũng đứng đè lên các xe nhỏ của khối quân này (2.279 và 1.548 cặp), có từ bản cũ. Bỏ các xe nhỏ quanh chân robot, hoặc dời cả khối.",
+    "Góc chính: các ô quân đều và vuông, nhìn lướt giống ruộng hoặc mái nhà; hạ máy hoặc cho một khối quân đứng sát tiền cảnh.",
+    "Đường máy 467 m/giây, quá nhanh cho 5 giây; phải kéo dài nhiều lần hoặc chia thành hai cảnh.",
+    "Biển ở trại quá tối, khó đọc; thêm đèn hắt nhỏ."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "155",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "192",
+  "cap_nhat": "2026-12-25"
 }

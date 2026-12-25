@@ -2,7 +2,7 @@
   "ma": "CANH-043",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 84,
+  "diem_qa": 85,
   "tam_giac_luoi_rieng": 20206792,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 20334591,
   "kich_thuoc_v2_m": [
@@ -48,47 +48,49 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 43,
   "giay_render": {
-    "preview.png": 177.1,
-    "goc-02.png": 113.1,
-    "goc-03.png": 71.9,
-    "goc-04.png": 85.4,
-    "goc-05.png": 79.4,
-    "sang-1-ngay.png": 37.7,
-    "sang-2-hoang-hon.png": 38.6,
-    "sang-3-dem.png": 28.2
+    "preview.png": 71.4,
+    "goc-02.png": 54.5,
+    "goc-03.png": 53.7,
+    "goc-04.png": 52.1,
+    "goc-05.png": 56.5,
+    "sang-1-ngay.png": 26.6,
+    "sang-2-hoang-hon.png": 26.6,
+    "sang-3-dem.png": 31.2
   },
-  "ram_dinh_mib": 1592.0,
+  "ram_dinh_mib": 1592.1,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-043",
   "ghi_chu": "104 khoang V1 nằm giữa lối đi hoặc chồng lên tám khoang gần được ẩn, giữ nguyên trong file. Năm kiểu sinh vật và khoang tắt là collection riêng, đổi bằng instance_collection",
-  "loi_con_lai": [
-    "Hai thùng DAOCU-099 lồng nhau tại (-3,8, -10,6) và (-4,7, -9,9), phần chồng 0,36 x 0,44 x 0,81 m. khu_043.py: dời thùng thứ hai tới khoảng (-5,3, -9,3)",
-    "Mẫu vật trong khoang gần (goc-02) là bóng đen đơn giản, đùi bị cắt phẳng, không có bàn chân; chỉ quay trung cảnh hoặc thêm sương trên kính",
-    "Dây đèn sát máy 0,5 m ở khung 76; nâng dây hoặc hạ máy 0,5 m",
-    "Ngày và hoàng hôn gần như giống nhau; nếu phim cần đổi giờ thì đổi màu đèn khoang"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 15,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
     "ky_thuat": 13,
     "ho_so": 9
   },
   "bang_chung_qa": [
-    "preview và bốn góc: hang lạnh khổng lồ, hàng nghìn khoang mẫu vật sáng, khoang 0000 đỏ ở cuối trục, xe cam và lỗ khoan vàng; chủ thể rõ, nóng lạnh mạnh",
-    "Chữ \"MẪU 0417\", \"66 TRIỆU NĂM\", \"KHOANG 0000\" đúng dấu ở ảnh render",
-    "Ba mức sáng gần nhau: 112, 102, 100, hợp lý vì là hang kín; khác chủ yếu ở độ ngả xanh; 68 driver, 0 hỏng",
-    "Đường máy 120 khung, dài 86,5 m: không xuyên vật, gần nhất 0,5 m (dây đèn khung 76)",
-    "RAM đỉnh 1592 MiB theo status.json, không tự đo; mở được, 11,0 MB, 20,2 triệu tam giác",
-    "Dò hộp bao 895 khoang và 9 đạo cụ: khoang cùng cao độ 0,31 m, không khoang nào lồng nhau; đạo cụ chạm sàn trong 6 cm",
-    "104 khoang V1 bị ẩn để mở lối đi, vẫn giữ trong file. Không thấy logo thật, địa danh thật",
-    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"]; phải đặt tay theo bu_sang_theo_muc trong status.json",
-    "Chưa kiểm: chạy lại mã với cùng seed; clip thật dọc đường máy (chỉ dò hình học 120 khung, ảnh ghép duong-may.jpg và ảnh thử nhỏ); đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: thùng DAOCU-099 thứ hai dời sang (-5,3; -9,3), cách thùng đầu 2 m, 0 cặp mặt cắt; cả hai chạm sàn; goc-05 thấy hai thùng đứng rời.",
+    "Đường máy 120 khung, dài 86,5 m, nhanh nhất 25,5 m/giây, xoay tối đa 0,5 độ mỗi khung; 0 khung xuyên vật; kết đúng khoang 0000 đỏ.",
+    "Đủ yêu cầu: hang băng lớn, hàng nghìn khoang trắng phát sáng, bóng sinh vật bên trong, dãy gần chi tiết hơn.",
+    "Chữ đủ dấu ở ảnh: MẪU 0417, 66 TRIỆU NĂM, KHOANG 0000.",
+    "Đèn khoang, đèn xe, đèn dây là nguồn thật; driver 68, 0 hỏng.",
+    "Ba lớp: khoang gần, xe cam ở giữa, cột băng và khoang đỏ ở xa.",
+    ".blend 11,0 MB, mở được bằng Blender 4.3.2, hệ mét; đủ 1.067 object V1; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài. Năm khoang đầu dãy (khoang_lap.011 đến .015) có gốc tọa độ ở 0 thay vì ở đáy khoang, giống bản cũ.",
+    "RAM theo hồ sơ 1.592 MiB, dưới 5.120. Có script, seed 43, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra kho khoang trong hang băng; đen trắng tách vừa; xanh lạnh với đỏ và cam rất rõ; băng, nhựa trắng đúng chất; hợp phe Bạch Giáp.",
+    "So bản cũ: chỉ khác vị trí một thùng, ảnh các góc gần như y hệt. Không có lỗi mới do dời vật.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Mẫu vật trong khoang gần (goc-02) là bóng đen đơn giản, đùi bị cắt phẳng, không có bàn chân; chỉ quay trung cảnh hoặc thêm sương trên kính.",
+    "Dây đèn sát máy 0,5 m ở khung 76 và cắt mép ba khoang (khoang_lap.280 88 cặp mặt, .279 68 cặp); nâng dây khoảng 0,5 m.",
+    "Ngày và hoàng hôn gần như giống nhau, ba mức sáng trung bình 114, 103, 102; nếu phim cần đổi giờ thì đổi màu đèn khoang."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "155",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "192",
+  "cap_nhat": "2026-12-25"
 }
