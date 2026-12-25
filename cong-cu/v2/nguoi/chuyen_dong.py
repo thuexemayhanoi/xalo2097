@@ -64,20 +64,24 @@ def hong(N, d, khung):
 def nhieu_(t, sd): return math.sin(t * 1.7 + sd) * .5 + math.sin(t * 2.9 + sd * 2.3) * .3 + math.sin(t * .61 + sd * .7) * .4
 def tay_goc(N): return {'upperarm01': 37, 'lowerarm01': 8}
 THAN_ = ('spine', 'breast')
+def _mat_than(o, e):
+    ten = [g.name for g in o.vertex_groups]; than = [False] * len(e.vertices)
+    for v in e.vertices:
+        g = max(v.groups, key=lambda g: g.weight, default=None); than[v.index] = g is not None and g.weight > .05 and ten[g.group].startswith(THAN_)
+    return [tuple(p.vertices) for p in e.polygons if all(than[i] for i in p.vertices)]
 def than_ao(N):
     """Các mặt thuộc thân áo, thân người (bỏ ống tay, quần, đầu) của những món đang hiện: [(vật, mặt)]."""
     dg = bpy.context.evaluated_depsgraph_get(); R_ = []
     for o in N.rig.children_recursive:
         if o.type != 'MESH' or o.hide_render or 'cam_tay' in o.constraints or not o.vertex_groups: continue
-        e = o.evaluated_get(dg).data; ten = [g.name for g in o.vertex_groups]; than = [False] * len(e.vertices)
-        for v in e.vertices:
-            g = max(v.groups, key=lambda g: g.weight, default=None); than[v.index] = g is not None and g.weight > .05 and ten[g.group].startswith(THAN_)
-        F = [tuple(p.vertices) for p in e.polygons if all(than[i] for i in p.vertices)]; F and R_.append((o, F))
+        e = o.evaluated_get(dg).data; F = _mat_than(o, e); o['so_dinh'] = len(e.vertices); F and R_.append((o, F))
     return R_
 def tranh_than(N, TA, them=0.):
     """Trả hàm đo độ chìm (m) của khuỷu và cẳng tay vào thân áo ở khung hiện tại, cùng hệ bộ xương."""
     dg = bpy.context.evaluated_depsgraph_get(); W = np.array(N.rig.matrix_world.inverted()); V, F, b = [], [], 0
-    for o, f in TA: e = o.evaluated_get(dg).data; a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); M = W @ np.array(o.matrix_world); V.append(a.reshape(-1, 3) @ M[:3, :3].T + M[:3, 3]); F += [tuple(b + i for i in q) for q in f]; b += len(e.vertices)
+    for o, f in TA:
+        e = o.evaluated_get(dg).data; f = f if len(e.vertices) == o.get('so_dinh', -1) else _mat_than(o, e)   # số đỉnh đổi theo tư thế thì lấy lại mặt
+        a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); M = W @ np.array(o.matrix_world); V.append(a.reshape(-1, 3) @ M[:3, :3].T + M[:3, 3]); F += [tuple(b + i for i in q) for q in f]; b += len(e.vertices)
     bv = BVHTree.FromPolygons([tuple(v) for v in np.concatenate(V)], F); PB = N.rig.pose.bones; T = [PB[f'spine0{i}'].head.copy() for i in (5, 4, 3, 2, 1)]
     def lun(p, r):
         i = min(range(4), key=lambda i: abs(p.z - (T[i].z + T[i + 1].z) / 2)); d = T[i + 1] - T[i]; k = max(-1.2, min(1.6, (p - T[i]).dot(d) / d.length_squared)); h = p - (T[i] + d * k)

@@ -22,6 +22,10 @@ def long_may(N, mau):
                     for l in list(n.inputs['Base Color'].links): m.node_tree.links.remove(l)
                     n.inputs['Base Color'].default_value = (*mau, 1)
 def dang(N):
+    for o in N.rig.children_recursive:   # xương biến dạng sau cùng: vát cạnh và độ dày tính ở dáng gốc, không đổi lưới theo tư thế
+        if o.type == 'MESH' and any(m.type == 'BEVEL' for m in o.modifiers):
+            for i, m in enumerate(o.modifiers):
+                if m.type == 'ARMATURE': o.modifiers.move(i, len(o.modifiers) - 1); break
     for b in N.rig.pose.bones: b.rotation_mode = 'QUATERNION'; b.rotation_quaternion = (1, 0, 0, 0)
     CD.dang_dung(N, lech=1.0 if sum(map(ord, N.ma)) % 2 else -.7); return CD.chan_phang(N)
 def ten_nhom(N, ten):
