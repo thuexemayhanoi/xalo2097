@@ -5,16 +5,16 @@
   "diem_qa": null,
   "so_ban": 4,
   "tam_giac_luoi_goc": [
-    140402,
-    140488,
-    140320,
-    140494
+    152224,
+    152726,
+    159456,
+    159830
   ],
   "chieu_cao_m": [
-    1.862,
-    1.866,
-    1.768,
-    1.803
+    1.893,
+    1.898,
+    1.8,
+    1.836
   ],
   "xuong": 163,
   "co_mat": 34,
@@ -24,12 +24,12 @@
   "soi_toc": [
     31175,
     31210,
-    30951,
-    35190
+    13593,
+    13452
   ],
   "truot_ban_chan_mm": 3.08,
-  "sai_khoa_co_chan_mm": 0.04,
-  "blend_mb": 45.2,
+  "sai_khoa_co_chan_mm": 0.05,
+  "blend_mb": 46.5,
   "tep": [
     "NGUOI-032.blend",
     "bieu-cam-10s.mp4",
@@ -42,18 +42,20 @@
     "khau-hinh.jpg",
     "preview.png",
     "spec.json",
+    "status.json",
     "xoay-8-goc.jpg"
   ],
   "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
   "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
-  "giay_render": 1818,
-  "tong_giay": 2515,
-  "ram_dinh_mib": 3560.0,
+  "giay_render": 509,
+  "tong_giay": 655,
+  "ram_dinh_mib": 3609.0,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-032",
   "ghi_chu": "Bốn người: hai nam, hai nữ. Mũ kính gắn xương cổ, ẩn được để diễn mặt trần.",
   "seed": 580,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "ghi_chu_render": "Dựng hai lượt cùng một mã vì máy khởi động lại giữa chừng; giay_render, tong_giay và ram_dinh_mib chỉ tính lượt sau (clip đi, ngồi).",
   "loi_con_lai": [
     "Quần áo và tóc bám xương, chưa có mô phỏng vải"
   ]

@@ -2,7 +2,7 @@
   "ma": "CANH-025",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 79,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 549118,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1227856,
   "kich_thuoc_v2_m": [
@@ -52,46 +52,48 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 25,
   "giay_render": {
-    "preview.png": 48.9,
-    "goc-02.png": 38.0,
-    "goc-03.png": 22.1,
-    "sang-1-ngay.png": 13.5,
-    "sang-2-hoang-hon.png": 19.0,
-    "sang-3-dem.png": 18.4
+    "preview.png": 41.6,
+    "goc-02.png": 30.7,
+    "goc-03.png": 19.7,
+    "sang-1-ngay.png": 12.5,
+    "sang-2-hoang-hon.png": 15.6,
+    "sang-3-dem.png": 16.4
   },
-  "ram_dinh_mib": 1755.5,
+  "ram_dinh_mib": 1748.1,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-025",
   "ghi_chu": "Vòm đá phía tây nam là cửa hang quái thú, đường đua chui qua. Xe đua là MAY-028 đến MAY-032",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: xe đua lồng vào nhau ở vạch xuất phát. MAY-030 tại (-7,2; 23,2) cắt MAY-029 (-11,2; 21,4), MAY-032 (-3,6; 25,2) và MAY-028 (-3,6; 21,6). Sửa ở cong-cu/v2/canh/khu_024.py dòng 115: MAY-030 x khoảng -8,6; MAY-029 x khoảng -14,9; MAY-031 x khoảng -13,2 (đã thử bằng lưới: cả 5 xe hết cắt nhau)",
-    "Xe cũ DAOCU-093 tại (-21; -6) cắt đá và lún khoảng 0,3 m",
-    "Đạo cụ quanh (-14 đến -18; 14 đến 15) lún khoảng 0,15 m",
-    "Camera goc_2 cách khung_mai 0,54 m"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 14,
+    "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 13,
-    "ky_thuat": 9,
+    "ky_thuat": 12,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy: khán đài gãy, đường đua phủ cát, cổng xuất phát, vòm đá",
-    "Chữ đúng dấu ở ảnh render: XUẤT PHÁT, VÒNG 01/20, XE TRẮNG 05, XE BỌ CÁT 03, TRÂU SẮT, DẦU NHỚT SỐ 9",
-    "Dò lưới thật: xe MAY-030 cắt MAY-029 (2557 cặp mặt), MAY-032 (1383), MAY-028 (779); thấy ở goc-02 và preview",
-    "Đường máy 19,7 m, tối đa 7,0 m/s, 120 khung không xuyên vật, gần nhất 0,95 m",
-    "Độ sáng trung bình 3 mức 115/105/64; ngày và chiều gần nhau về độ sáng, khác nhau về màu",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh chưa tự đo; status.json ghi 1756 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,5 / 0,35 / 0,55 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: năm xe đua ở vạch xuất phát không còn lồng vào nhau. Đo giao mặt giữa mọi đạo cụ: 0 cặp; bản cũ có ba cặp xe, 2.557, 1.383 và 779 cặp mặt. Goc-02 thấy rõ khoảng trống giữa xe bọ cát và đầu kéo đỏ.",
+    "Đường máy 120 khung, dài 19,7 m, nhanh nhất 7,0 m/giây, xoay tối đa 0,13 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,95 m tới đụn cát trên đường.",
+    "Chữ đủ dấu ở ảnh: XUẤT PHÁT, VÒNG 01 / 20, XE TRẮNG 05, XE BỌ CÁT 03, TRÂU SẮT, DẦU NHỚT SỐ 9.",
+    "Ba mức sáng: trung bình 115, 103, 63 trên 255; ngày xám vàng, chiều cam hồng, đêm tím. Đèn xe, đèn cột, bảng chữ là nguồn thật; driver 33, 0 hỏng.",
+    "Bánh năm xe lệch mặt đường không quá 8 cm, riêng một góc xe ba bánh MAY-031 rơi ra ngoài gờ cát 25 cm.",
+    "Ba lớp: mặt đường và cổng gần, xe cùng khán đài gãy ở giữa, núi đá ở xa.",
+    ".blend 16,1 MB, mở được bằng Blender 4.3.2, hệ mét; 549.118 tam giác lưới riêng; đủ 93 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.748 MiB, dưới 5.120. Có script, seed 25, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra trường đua; đen trắng tách rõ; cam đất với xanh ghế và đèn; chất tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở hàng xe, các phần khác giữ nguyên. Không thấy lỗi mới do dời xe.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Xe cũ DAOCU-093 ở (-21; -6) vẫn cắt vào đá da_roi (1.135 cặp mặt) và lún khoảng 0,3 m. Chưa sửa từ lần trước.",
+    "Năm đạo cụ bên đường quanh (-14 đến -18; 14 đến 15) vẫn lún 0,15 đến 0,25 m vào mặt đường.",
+    "Goc-02: đầu kéo đỏ dời ra nên đuôi xe bị mép phải cắt, xe ba bánh bị mép dưới cắt nhiều hơn bản cũ.",
+    "Ở preview và đường máy, chân cổng che dấu mũ chữ Ầ và một phần chữ N, H của DẦU NHỚT SỐ 9."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "153",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "186",
+  "cap_nhat": "2026-12-25"
 }

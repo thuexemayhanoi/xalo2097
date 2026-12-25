@@ -104,25 +104,25 @@
   ],
   "so_do": [
     {
-      "chieu_cao_m": 1.862,
+      "chieu_cao_m": 1.893,
       "khoang_cach_mat_mm": 61.7,
       "do_cao_mat_m": 1.705,
       "bo_xuong": "NGUOI-032_v1_rig"
     },
     {
-      "chieu_cao_m": 1.866,
+      "chieu_cao_m": 1.898,
       "khoang_cach_mat_mm": 61.4,
       "do_cao_mat_m": 1.705,
       "bo_xuong": "NGUOI-032_v2_rig.001"
     },
     {
-      "chieu_cao_m": 1.768,
+      "chieu_cao_m": 1.8,
       "khoang_cach_mat_mm": 60.2,
       "do_cao_mat_m": 1.607,
       "bo_xuong": "NGUOI-032_v3_rig.002"
     },
     {
-      "chieu_cao_m": 1.803,
+      "chieu_cao_m": 1.836,
       "khoang_cach_mat_mm": 61.0,
       "do_cao_mat_m": 1.638,
       "bo_xuong": "NGUOI-032_v4_rig.003"
@@ -355,6 +355,6 @@
   "thoai_thu": "Ở trên này đêm dài mười bốn ngày",
   "do_dong": {
     "truot_ban_chan_mm": 3.08,
-    "sai_khoa_co_chan_mm": 0.04
+    "sai_khoa_co_chan_mm": 0.05
   }
 }
