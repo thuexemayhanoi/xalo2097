@@ -1,0 +1,39 @@
+[
+ {
+  "ma": "CANH-021",
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: ba biển ĐI NHẸ NÓI KHẼ / NÓ NGHE TIẾNG BƯỚC CHÂN nay có chữ sáng trên bạt đỏ, đủ dấu. Đo từ đường máy: biển cạnh Trâu Sắt không bị che điểm nào ở khung 1 và 40.",
+   "Đường máy 120 khung, dài 20,6 m, nhanh nhất 7,3 m/giây, xoay tối đa 0,26 độ mỗi khung, không giật; gần vật nhất 1,71 m, không xuyên vật.",
+   "Đủ yêu cầu: 89 ô container tách rời xếp lại được (theo hồ sơ), nhìn từ trên ra hình mũi tên, vườn mái, pin mặt trời, cẩu giàn.",
+   "Ba mức sáng khác rõ: trung bình 118, 87, 36 trên 255; driver 59, 0 hỏng. Đèn dây, cửa sổ, đèn xe là nguồn thật.",
+   "Đạo cụ và cột biển chạm hoặc cắm xuống cát, Trâu Sắt giáp hở tối đa 14 cm ở một bánh, không thấy trong ảnh; không thấy vật chồng nhau.",
+   "Ba lớp: lốp và thùng nước gần, dãy container ở giữa, núi đá ở xa.",
+   ".blend 15,9 MB, mở được bằng Blender 4.3.2, hệ mét; 1.633.875 tam giác; 1.220 object đều có tiền tố mã; đủ 717 object V1, không lệch; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.935 MiB, dưới 5.120. Có script, seed 21, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra khối container và cẩu, mũi tên chỉ đọc được khi nhìn kỹ; đen trắng tách vừa; goc-02 có cặp nóng lạnh rõ; chất liệu khá; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở chữ biển, các chỗ khác y nguyên, không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Toàn cảnh đêm quá tối (36/255), khó nhận ra mũi tên; tăng bù phơi sáng hoặc thêm đèn viền mái.",
+   "Đầu mũi tên bị bậc, nhìn nhanh giống chữ thập.",
+   "goc-02: biển nằm sát mép phải nên chữ bị khung cắt còn ĐI NHẸ NÓI KH; xoay máy sang phải khoảng 6 độ.",
+   "Cột dây đèn mảnh vẫn cắt ngang goc-02 và lướt qua trước máy ở giữa đường máy.",
+   "Biển phía xa (21; 7,7) bị cột và dây đèn che một phần, chữ khó đọc."
+  ],
+  "nhan_xet": "Biển cảnh báo đã có chữ, đủ dấu, đọc tốt ở nửa đầu đường máy. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

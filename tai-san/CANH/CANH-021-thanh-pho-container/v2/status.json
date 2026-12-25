@@ -2,7 +2,7 @@
   "ma": "CANH-021",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 77,
+  "diem_qa": 82,
   "tam_giac_luoi_rieng": 1633875,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 2131719,
   "kich_thuoc_v2_m": [
@@ -50,45 +50,49 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 21,
   "giay_render": {
-    "preview.png": 46.7,
-    "goc-02.png": 39.6,
-    "goc-03.png": 41.5,
-    "sang-1-ngay.png": 18.0,
-    "sang-2-hoang-hon.png": 19.5,
-    "sang-3-dem.png": 21.7
+    "preview.png": 50.9,
+    "goc-02.png": 36.4,
+    "goc-03.png": 36.3,
+    "sang-1-ngay.png": 13.7,
+    "sang-2-hoang-hon.png": 16.7,
+    "sang-3-dem.png": 17.7
   },
-  "ram_dinh_mib": 1930.9,
+  "ram_dinh_mib": 1934.6,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-021",
   "ghi_chu": "89 ô, mỗi ô là một cặp container 20 feet ghép cạnh nhau, vỏ gắn theo container_tach nên kéo ô nào thì cả cụm đi theo, xếp lại được. Luống cát quanh thành phố là vệt quái thú đi ngầm",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: biển ĐI NHẸ NÓI KHẼ mất chữ tại (26,4; -13,0; 2,5), (21,15; 7,72; 4,35), (-21,15; 7,72; 4,35). Trong cong-cu/v2/canh/khu_020.py dòng 190, đổi chỉ số vật liệu của hai lệnh q.text từ 0 sang 2 (chu_canh_bao)",
-    "Toàn cảnh đêm quá tối (độ sáng 36/255), khó nhận ra mũi tên",
-    "Đầu mũi tên bị bậc, nhìn nhanh giống chữ thập",
-    "Cột dây đèn mảnh cắt ngang goc-02 trước Trâu Sắt"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 17,
-    "ty_le_dang_chuyen_dong": 16,
-    "vat_lieu_chi_tiet": 15,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 9,
-    "ho_so": 7
+    "ky_thuat": 11,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: container xếp hình mũi tên, vườn mái, pin mặt trời, cẩu giàn",
-    "Đường máy 20,6 m, tối đa 7,3 m/s, không xuyên vật, gần nhất 1,71 m",
-    "Ba biển bien_di_nhe: toàn bộ 1603 mặt dùng vật liệu số 0 (bạt đỏ), chữ cùng màu nền nên biển trông trống trơn; thấy rõ ở goc-02 và khung đầu đường máy",
-    "Chân cột dây đèn cắm dưới cát 0,22 m, không lơ lửng",
-    "Độ sáng trung bình 3 mức 118/86/36",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
-    "RAM đỉnh chưa tự đo; status.json ghi 1931 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,6 / 0,35 / 1,55 (có ghi trong status.json)",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: ba biển ĐI NHẸ NÓI KHẼ / NÓ NGHE TIẾNG BƯỚC CHÂN nay có chữ sáng trên bạt đỏ, đủ dấu. Đo từ đường máy: biển cạnh Trâu Sắt không bị che điểm nào ở khung 1 và 40.",
+    "Đường máy 120 khung, dài 20,6 m, nhanh nhất 7,3 m/giây, xoay tối đa 0,26 độ mỗi khung, không giật; gần vật nhất 1,71 m, không xuyên vật.",
+    "Đủ yêu cầu: 89 ô container tách rời xếp lại được (theo hồ sơ), nhìn từ trên ra hình mũi tên, vườn mái, pin mặt trời, cẩu giàn.",
+    "Ba mức sáng khác rõ: trung bình 118, 87, 36 trên 255; driver 59, 0 hỏng. Đèn dây, cửa sổ, đèn xe là nguồn thật.",
+    "Đạo cụ và cột biển chạm hoặc cắm xuống cát, Trâu Sắt giáp hở tối đa 14 cm ở một bánh, không thấy trong ảnh; không thấy vật chồng nhau.",
+    "Ba lớp: lốp và thùng nước gần, dãy container ở giữa, núi đá ở xa.",
+    ".blend 15,9 MB, mở được bằng Blender 4.3.2, hệ mét; 1.633.875 tam giác; 1.220 object đều có tiền tố mã; đủ 717 object V1, không lệch; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.935 MiB, dưới 5.120. Có script, seed 21, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra khối container và cẩu, mũi tên chỉ đọc được khi nhìn kỹ; đen trắng tách vừa; goc-02 có cặp nóng lạnh rõ; chất liệu khá; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở chữ biển, các chỗ khác y nguyên, không thấy lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Toàn cảnh đêm quá tối (36/255), khó nhận ra mũi tên; tăng bù phơi sáng hoặc thêm đèn viền mái.",
+    "Đầu mũi tên bị bậc, nhìn nhanh giống chữ thập.",
+    "goc-02: biển nằm sát mép phải nên chữ bị khung cắt còn ĐI NHẸ NÓI KH; xoay máy sang phải khoảng 6 độ.",
+    "Cột dây đèn mảnh vẫn cắt ngang goc-02 và lướt qua trước máy ở giữa đường máy.",
+    "Biển phía xa (21; 7,7) bị cột và dây đèn che một phần, chữ khó đọc."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "152",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "184",
+  "cap_nhat": "2026-12-25"
 }
