@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-005",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 133636,
   "chieu_cao_m": 1.634,
@@ -38,6 +38,37 @@
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-005",
   "ghi_chu": "Tay run nhẹ liên tục trong mọi đoạn: thuộc tính run_tay trên bộ xương.",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG, NẶNG NHẤT] Tay lọt dưới tạp dề và vào bụng lúc sắp ngồi, khung 352 đến 367. chuyen_dong.py: tranh_than (dòng 79) chỉ đo khuỷu và cẳng tay, không đo bàn tay. Sửa: đo thêm cổ tay và các đốt ngón, tính cả lưới của T.bao (tạp dề, vạt áo), rồi đẩy bàn tay ra trước 30 mm trong đoạn này. Chưa thử.",
+    "[RIÊNG] Mặt đọc ra khoảng 60 tuổi, Excel cần 71. Có thêm nếp mắt, mũi, má, nhưng trán vẫn căng bóng; cụm nếp cong ở góc hàm trông như vết hằn.",
+    "[RIÊNG] Lưỡi dụng cụ nằm lộ trên mặt túi thay vì khuất trong túi; cây tay cầm đen có mũi ngắn lơ lửng ở miệng túi. ng_chinh.py n005: lùi y của dụng cụ thêm khoảng 10 mm về phía người.",
+    "[MÃ CHUNG] Càng kính loe ngang 2 cm rồi bẻ góc về tai, nhìn chéo thấy một que ngắn chìa khỏi mặt. do_them.py kinh_can (dòng 396): thêm tai kính ở mép vành và 2 đến 3 điểm cong thay cho một điểm gãy.",
+    "[RIÊNG] Hai góc trên tạp dề còn gai nhỏ; dây lưng chụm hình V giữa lưng mà không buộc vào đâu; góc tạp dề phía gối trái nhọn và cứng khi ngồi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách 18 khung clip đi ngồi, 20 khung clip biểu cảm; so với V1. Dựng 1 ảnh thử 480x270 ở khung 391 nhìn từ trước.",
+    "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 128.852 tam giác hiện (tính cả phòng nền), 30.704 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,634 m. Object nhân vật đều có tiền tố mã.",
+    "Kính: ở cả 15 biểu cảm và 40 khung clip, không đỉnh vành nào chìm trong da hay bị da che khi nhìn từ trước (36 đỉnh bị che đều là đuôi càng sau tai). Vành gần da nhất 3,1 mm, cầu kính cách sống mũi 6,9 mm, càng chạm tai.",
+    "Túi đồ: đứng và đi thấy rõ, tạp dề chỉ che 4 đến 8% số điểm. Ngồi thì túi nằm trong nếp gập, bị che 58%.",
+    "Dụng cụ: đứng và đi không cắt tạp dề. Ngồi còn 124 cặp mặt cắt tạp dề vì tệp này vẫn gắn cứng xương hông (lỗi theo_vai đã biết). Trên ảnh thử, dụng cụ trông như cắm ở nếp gập, chấp nhận được.",
+    "Tay lúc sắp ngồi: khung 352 đến 367 (khoảng 0,7 giây) hai tay lọt dưới tạp dề; nặng nhất khung 355, tay phải vào trong áo 27 mm, 258/1.587 đỉnh. Khung đi và ngồi yên thì sạch. Trên clip khó thấy vì màn hình nhỏ và tay ở phía trước.",
+    "Tay run: ngón giữa lệch trung bình 4 mm, khoảng 4 lần mỗi giây, thân đứng yên. Đúng yêu cầu.",
+    "Đi: chân trụ trượt tối đa 3,9 mm mỗi khung, đế lún sàn tối đa 8 mm. Ngồi: mông lún ghế 17 mm, lúc chạm 24 mm.",
+    "15 biểu cảm khác nhau từ 3,1 mm trở lên; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn. Chớp mắt đều hai bên 3 lần. Râu bám da ở 8 mặt đã đo, hở không quá 2 mm. 16 khẩu hình khác nhau từ 2,3 mm.",
+    "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+    "Thu 160 px và đen trắng: vẫn nhận ra ông thợ già đeo kính, tạp dề. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "163",
+  "cap_nhat": "2026-12-25"
 }

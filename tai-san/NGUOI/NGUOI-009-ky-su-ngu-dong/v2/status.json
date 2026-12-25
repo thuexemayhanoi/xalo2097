@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-009",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 73,
   "so_ban": 1,
   "tam_giac_luoi_goc": 156684,
   "chieu_cao_m": 1.709,
@@ -36,6 +36,36 @@
   "ram_dinh_mib": 1700.0,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-009",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG, NẶNG NHẤT] Bàn tay chìm vào vạt áo dài khi đứng, đi và lúc sắp ngồi. chuyen_dong.py: tay_nghi (dòng 113) đặt tay cách hông cố định .025, không biết có vạt áo; tranh_than (dòng 79) không đo bàn tay. Sửa: khi nhân vật có lưới từ T.bao thì tăng ra_ lên khoảng .050, và cho tranh_than đo cả cổ tay, ngón tay với lưới vạt. Chưa thử. Ảnh hưởng mọi nhân vật áo dài, như NGUOI-011.",
+    "[MÃ CHUNG] Vạt sau xuyên ghế khi ngồi. do_them.py bao (dòng 263): khi gập háng nên cho phần sau hông nằm lại trên mặt ghế và rủ ra sau, không quấn xuống dưới đùi.",
+    "[RIÊNG] Miếng cảm biến dán lên mép áo choàng và áo trong, dây cứng cụt lơ lửng, không nối đi đâu. ng_chinh.py n009: dán lên cổ hoặc ngực hở, hoặc kéo dây vào túi áo.",
+    "[RIÊNG] Áo vẫn giống áo khoác nhiều túi: túi ngực thêm đè lên túi có sẵn và lấn ve áo, đường nối ngang hông rõ. Vết cũ còn nhẹ so với chữ 'cũ' trong yêu cầu.",
+    "[RIÊNG, NHẸ] Vài sợi tóc dài rủ lẻ giữa trán; gáy hở một ô da vuông giữa hai vạt tóc; má dưới có mảng ngả nâu."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách 18 khung clip đi ngồi, 20 khung clip biểu cảm; so với V1. Dựng 1 ảnh thử 480x270 ở khung 391 nhìn từ sau.",
+    "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 171.452 tam giác hiện (tính cả phòng nền), 30.746 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,709 m. Object nhân vật đều có tiền tố mã.",
+    "Da nhợt: má trong ảnh cận mặt chênh đỏ trừ xanh 51, trong khi NGUOI-007 và 008 là 78 đến 80. Nhợt hơn thật, nhưng mũi, tai và bàn tay còn hồng cam.",
+    "Áo choàng dài: quần không lòi qua vạt khi đứng và đi. Ngồi thì vạt phủ đùi, mép nối lưng cách áo tối đa 12 mm, không hở. Chỗ quần chồng vạt chỉ ở nếp háng, bị che.",
+    "Tay với vạt áo: đứng nghỉ tay phải chìm vào vạt 19 mm (khoảng 130/1.587 đỉnh). Khi đi, gần như mọi khung có một tay chìm, sâu nhất 46 mm, nhiều nhất 450 đỉnh. Lúc sắp ngồi, khung 346 đến 361, nặng nhất 737 đỉnh. Ngồi yên thì sạch.",
+    "Vạt sau đi xuyên ghế 109 mm rồi hiện ra thành túi trắng giữa hai chân, trước mặt thùng.",
+    "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung; riêng khung vừa chạm đất lướt 32 mm. Đế lún sàn tối đa 9 mm. Mông lún ghế 19 mm, lúc chạm 29 mm.",
+    "15 biểu cảm khác nhau từ 3,1 mm trở lên; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn. Chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; O, Ô, U chúm đúng, răng không còn lấp miệng.",
+    "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+    "Thu 160 px và đen trắng: nhận ra người mặc áo choàng phòng thí nghiệm, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Bảng tên để trống, không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "163",
+  "cap_nhat": "2026-12-25"
 }

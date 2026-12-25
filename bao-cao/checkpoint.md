@@ -582,3 +582,4 @@
 - V2 lô 160 (2026-12-25): Đạt KX-020, KX-032; Lỗi không; Chờ QA không. Đạt ≥70: 672 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 26 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 161 (2026-12-25): Đạt NGUOI-008; Lỗi không; Chờ QA không. Đạt ≥70: 673 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 25 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 162 (2026-12-25): Đạt NGUOI-006, NGUOI-007; Lỗi không; Chờ QA không. Đạt ≥70: 675 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 23 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 163 (2026-12-25): Đạt NGUOI-005, NGUOI-009; Lỗi không; Chờ QA không. Đạt ≥70: 677 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 21 · Tổng: 698. Kế tiếp: ?.
