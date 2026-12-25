@@ -1,0 +1,105 @@
+[
+ {
+  "ma": "KX-027",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, bien-the-b, bien-the-c, fx-alpha và 12 khung mỗi clip a, b, c, ba lớp cộng, lớp alpha; đặt cạnh bản cũ trong git.",
+   "Ba kiểu khác nhau thật: vòm úp thành phố, tia nhấc xe, khiên cầu quanh Trâu Sắt.",
+   "Lỗi nặng lần trước đã hết: fx-alpha.png có 53% điểm ảnh có độ đục (trước 1,8%), đủ màng và vân tổ ong. Thêm lop-cong-a, b, c.",
+   "Lớp cộng nền đen thật: vùng trống lớn nhất 2/255. Khớp clip từng khung: lệch 0 điểm ảnh ở cả 3 kiểu, đo khung 0, 20, 40, 59. Khớp thời gian đo rõ ở b và c; a gần đứng yên nên phép đo này không kết luận được.",
+   "Ghép thử lớp cộng và lớp alpha lên nền tối và nền xám sáng: nền tối đẹp, nền sáng thì lớp cộng cháy trắng.",
+   "Mỗi clip và lớp 480×270, 60 khung, 12 khung/giây, 5 giây, giải mã sạch, không khung đen, không khung lặp. Chớp nhiều nhất 3 lần mỗi giây, không ô nào vượt.",
+   "Mở .blend được, dựng thử 1 ảnh 240×135 ra đúng cảnh. 25.080 tam giác hiện, hệ mét, không thiếu ảnh, không thư viện ngoài, không nút lỗi, object V1 còn đủ và đã ẩn. Object riêng có tiền tố KX-027, đạo cụ mượn giữ tiền tố mã gốc.",
+   "Thu 160 px và đen trắng: cả 3 kiểu vẫn nhận ra. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép vào cảnh phim thật, chưa đặt cạnh món khác của cùng phim."
+  ],
+  "loi_con_lai": [
+   "KÉM BẢN CŨ: ở clip-b chiếc xe trong tia mờ gần mất (khung 0, 15, 35, 42, 55), chỉ còn bóng xanh; bản cũ còn thấy thân xe sáng. Do màng tia nay che nền thay vì chỉ cộng sáng. Nên giảm độ đục mang_tia khi ghép clip mẫu.",
+   "lop-alpha.webm bị khoét theo hình các tòa nhà mẫu và chỉ có cho a. Ghép vào thành phố khác thì dùng lop-cong-a, nhưng lớp này không có vùng che nên vành sau của vòm hiện xuyên nhà, phải tự che.",
+   "lop-cong-b dính cả thân đĩa bay, nên ghép cộng thì thân tàu trong suốt; xe được nhấc không có trong lớp.",
+   "Clip a gần như đứng yên 5 giây (đổi 0,56 mức mỗi khung). Vòng va chạm trên khiên ở clip c vẫn dày và đục như vành khói.",
+   "status.json ghi loi_con_lai rỗng, danh sách tệp thiếu lop-cong-c.mp4."
+  ],
+  "nhan_xet": "Vẫn là món đẹp nhất nhóm, lớp ghép nay dùng được. Riêng tia nhấc có xe mờ hơn bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "KX-029",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha, lop-tia-cong; phóng to sườn núi và miệng núi, đặt cạnh bản cũ.",
+   "Dung nham không còn hiện xuyên sườn núi: dòng trái và dòng giữa nay bị sống núi che đúng ở preview, clip và lớp alpha. Bom lửa rơi sau núi cũng bị che.",
+   "Ánh hắt lên tuyết rõ hơn: giữa hai dòng (144, 142, 163) thành (178, 154, 164); gần miệng (99, 83, 91) thành (140, 98, 93). Tuyết xa trước xe vẫn xanh, đúng nguồn sáng.",
+   "Quầng sáng miệng núi giữ như cũ (196, 132, 98) và nay hắt cam lên bụng cột tro; cột tro sẫm hơn nên tách nền tốt hơn.",
+   "Lớp alpha: màu khớp clip (lệch trung bình 3 mức), ghép thử lên nền tối và nền sáng sạch viền. lop-tia-cong.mp4 nền đen thật, góc 0 đến 1/255.",
+   "Hai bản khác nhau 6,7% điểm ảnh lệch trên 20 mức: b phun cao và dày hơn, cùng góc máy.",
+   "Clip và lớp 480×270, 60 khung, 5 giây, giải mã sạch, không khung đen, không lặp. Chớp nhiều nhất 2 lần mỗi giây. Vỏ dung nham có trôi: 3,8 đến 5,1 mức mỗi khung.",
+   "Mở .blend được, dựng thử 1 ảnh 240×135 ra đúng cảnh. 94.834 tam giác, hệ mét, không thiếu ảnh, không nút lỗi, object riêng có tiền tố mã. Bộ đệm VDB trên máy này còn đủ.",
+   "Thu 160 px và đen trắng: vẫn nhận ra ngay. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép vào cảnh phim thật, chưa đặt cạnh món khác của cùng phim."
+  ],
+  "loi_con_lai": [
+   "Dòng giữa vẫn trông như gãy góc rồi chảy ngược lên quanh điểm (410 đến 455, 365 đến 385) ở preview: chân dòng có mẩu cụt, sau đó dòng khác nối ra phía trên bên trái.",
+   "Cột tro bị cắt ở mép trên, chỉ thấy phần gốc hẹp, không thấy tán.",
+   "Bom lửa gần máy là giọt cam phẳng, không khói đuôi, chạm tuyết không bắn (bien-the-b, điểm 517, 440).",
+   "Xe Trâu Sắt bị cắt nửa dưới ở mép khung.",
+   "Lớp alpha và lớp tia chỉ có cho a; hạt trong lop-tia-cong gần trắng, thiếu màu cam như trong clip."
+  ],
+  "nhan_xet": "Tốt hơn bản cũ rõ rệt: che khuất đúng, tuyết đã ửng đỏ. Không thấy điểm nào kém đi.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "KX-030",
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, bien-the-b, fx-alpha và 12 khung mỗi clip a, b, lop-alpha; phóng to khung 12, 20, 43, 56 của a và 25, 42, 46, 50, 54, 59 của b; đặt cạnh bản cũ.",
+   "Chỗ hở mép khung đã hết: đo lớp alpha cả 60 khung, cột ảnh nào cũng có nước từ mép trái tới mép phải. Bản cũ thiếu nước ở mép phải 29/60 khung.",
+   "clip-b.mp4 giống từng byte bản cũ, bản b không đổi. Đây cũng là dấu hiệu script cho kết quả lặp lại.",
+   "Hai bản khác nhau thật: a tường nước xa sau thành phố, b sóng đuổi sát Trâu Sắt trong phố hẹp.",
+   "Lớp alpha: màu khớp clip (lệch trung bình 2,6 mức), nhà che sóng đúng với cảnh mẫu.",
+   "Clip và lớp 480×270, 60 khung, 5 giây, giải mã sạch, không khung đen, không lặp. Ở b có 0,2% diện tích đổi sáng quá 3 lần mỗi giây, là hạt bọt bay chứ không phải chớp cả khung.",
+   "Mở .blend được, dựng thử 1 ảnh 240×135 ra đúng cảnh, sóng kín mép. 112.532 tam giác, hệ mét, không thiếu ảnh, không nút lỗi, object riêng có tiền tố mã. KX-021 (phụ thuộc) đã Đạt V2.",
+   "Thu 160 px: bản a dễ nhầm với dãy núi tuyết; bản b vẫn đọc ra sóng. Không logo, không địa danh thật.",
+   "Chưa kiểm: chưa chạy lại toàn bộ script với cùng seed, chưa đổi mo-phong-*.npz thành VDB trên máy sạch, chưa ghép vào cảnh phim thật, chưa đặt cạnh món khác của cùng phim."
+  ],
+  "loi_con_lai": [
+   "Bọt trên ngọn sóng vẫn giống tuyết đóng trên vách đá, ngọn sóng giữ nguyên dáng, chưa thấy vỡ sụp. Đây là lỗi người xem dễ nhận ra nhất.",
+   "Lớp alpha bị khoét răng cưa theo nhà mẫu nên không ghép thẳng vào cảnh khác; chỉ có cho a. Muốn dùng 2D thì bật D.lop_tron = True.",
+   "Mép nước tràn là đường cắt phẳng, không bọt viền: bản a khung 43 đến 59, bản b khung 30 đến 42. Nước chạm nhà không bắn lên.",
+   "Bản b khung 42 đến 59: đầu tường nước hở khỏi nhà bên phải, thấy mép cong của lưới; ngọn sóng đè lên góc nhà.",
+   "Vật trôi ở bản a bị nhà che hết; bản b chỉ là mảnh vụn nhỏ."
+  ],
+  "nhan_xet": "Tốt hơn bản cũ đúng một điểm: tường nước đã kín khung. Bọt giống tuyết vẫn giữ món này ở sát ngưỡng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]
