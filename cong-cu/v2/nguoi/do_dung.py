@@ -23,15 +23,17 @@ def kinh(s, vien, kinh_, day_, tran=True, tren=()):
     """Kính bảo hộ đẩy lên trán (tran) hoặc đeo trước mắt; dây ôm quanh đầu."""
     A, B = G.moc_mat(s); d = (A - B).length; P = G.hinh_goc(s); bv = BVHTree.FromPolygons([Vector(p) for p in P], [tuple(q.vertices) for q in s.body.data.polygons if q.vertices[0] < 13380]); z0 = A.z + (.060 if tran else .0); L = Luoi(); t = (A + B) / 2
     if tren: V_, F_ = [Vector(p) for p in P], [tuple(q.vertices) for q in s.body.data.polygons if q.vertices[0] < 13380]; [(F_.extend(tuple(len(V_) + i for i in q.vertices) for q in o.data.polygons), V_.extend(Vector(p) for p in G.hinh_goc(s, o))) for o in tren]; bv = BVHTree.FromPolygons(V_, F_)   # đeo ngoài mũ, khăn
+    mep = {}
     for e in (-1, 1):
-        p = Vector((e * d * .52, -1, z0)); h = bv.ray_cast(Vector((p.x, -.6, z0)), Vector((0, 1, 0))); c = h[0]; n = (h[1] + Vector((0, -1, 0)) * .8).normalized(); Q = n.to_track_quat('Z', 'Y').to_matrix(); r = d * .40
+        p = Vector((e * d * .52, -1, z0)); h = bv.ray_cast(Vector((p.x, -.6, z0)), Vector((0, 1, 0))); c = h[0]; n = (h[1] + Vector((0, -1, 0)) * .8).normalized(); Q = n.to_track_quat('Z', 'Y').to_matrix(); r = d * .40; mep[e] = max((c + Q @ Vector((k * r * 1.13, 0, .004)) for k in (-1, 1)), key=lambda q: e * q.x)
         for a, b, k, h0, h1 in ((1.0, .86, 0, .004, .020), (1.05, .90, 2, -.001, .006)):
             n_ = 28; V = [c + Q @ Vector((r * q * math.cos(i / n_ * math.tau) * 1.12, r * q * math.sin(i / n_ * math.tau) * .92, z)) for q, z in ((a, h0), (a, h1), (b, h1), (b, h0)) for i in range(n_)]; L.raw(V, [(j * n_ + i, j * n_ + (i + 1) % n_, ((j + 1) % 4) * n_ + (i + 1) % n_, ((j + 1) % 4) * n_ + i) for j in range(4) for i in range(n_)], k)
         V = [c + Q @ Vector((r * .88 * math.cos(i / 28 * math.tau) * 1.12, r * .88 * math.sin(i / 28 * math.tau) * .92, .014)) for i in range(28)] + [c + Q @ Vector((0, 0, .018))]; L.raw(V, [(i, (i + 1) % 28, 28) for i in range(28)], 1)
     a = bv.ray_cast(Vector((0, -.6, z0)), Vector((0, 1, 0)))[0]; L.box((0, a.y - .011, z0), (d * .28, .006, .010), .002, 2, None, 0); V = []; m = 56; y0 = t.y + .085
     for i in range(m + 1):
-        g = R(38 + 284 * i / m) - math.pi / 2; q = Vector((math.cos(g), math.sin(g), 0)); zz = z0 + .004 - .018 * (1 - math.cos((i / m - .5) * math.tau)) * -.5; h = bv.ray_cast(Vector((0, y0, zz)) + q * .30, -q); p = (h[0] if h[0] else Vector((0, y0, zz)) + q * .09) + q * .010; V += [p + Vector((0, 0, w)) for w in (-.010, .010)]
-    L.raw(V, [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(m)], 2); o = luoi(s, 'kinh_bao_ho', L, vien, kinh_, day_); k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0014; G.gan_xuong(s, o, 'head'); return o
+        g = R(38 + 284 * i / m) - math.pi / 2; q = Vector((math.cos(g), math.sin(g), 0)); zz = z0 - .012 * (1 + math.cos((i / m - .5) * math.tau)) * .5; h = bv.ray_cast(Vector((0, y0, zz)) + q * .30, -q); p = (h[0] if h[0] else Vector((0, y0, zz)) + q * .09) + q * .010; V += [p + Vector((0, 0, w)) for w in (-.010, .010)]
+    V = [mep[1] + Vector((0, 0, w)) for w in (-.008, .008)] + V + [mep[-1] + Vector((0, 0, w)) for w in (-.008, .008)]   # hai đầu dây nối đúng mép gọng
+    L.raw(V, [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(m + 2)], 2); o = luoi(s, 'kinh_bao_ho', L, vien, kinh_, day_); k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0014; G.gan_xuong(s, o, 'head'); return o
 def day_lung(s, da_, kl, vai_, z=None):
     """Thắt lưng da có túi đồ nghề, búa và cờ lê, gắn vào chậu."""
     o0 = [o for o in s.rig.children if o.type == 'MESH' and any(k in o.name for k in ('suit',)) and not o.hide_render]; V0, F0 = [], []

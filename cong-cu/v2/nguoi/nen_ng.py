@@ -221,7 +221,7 @@ def mat_uot(s, mau=(.10, .052, .028)):
     return s
 def rang_loi(N, K, b, c):
     """Tách răng và lợi theo độ đậm màu của ảnh: răng sáng nhẹ bù khoang miệng tối, lợi hồng sẫm và không phát sáng."""
-    if isinstance(c, tuple): b.inputs['Emission Strength'].default_value = .09; return
+    if isinstance(c, tuple): b.inputs['Emission Strength'].default_value = .13; return
     q = N.new('ShaderNodeSeparateColor'); q.mode = 'HSV'; K.new(c, q.inputs[0]); r = _map(N, K, q.outputs[1], .24, .42, 1, 0); cu = b.inputs['Base Color'].links[0].from_socket; K.new(_tron(N, K, r, (.30, .085, .075), cu), b.inputs['Base Color']); K.new(_mt(N, K, 'MULTIPLY', r, .09), b.inputs['Emission Strength'])
 def vl_toc(ten, mau=(.022, .014, .010), nham=.40):
     """Sợi tóc sẫm: Principled đủ giống và nhanh trên CPU; mỗi sợi lệch sáng nhẹ."""
@@ -240,7 +240,7 @@ def lam_mem(Q, X, v, r):
     k = np.arange(len(X)) if len(X) < 9000 else np.random.default_rng(3).choice(len(X), 9000, replace=False); t = KDTree(len(k)); [t.insert(Vector(X[i]), j) for j, i in enumerate(k)]; t.balance(); w = np.asarray(v)[k]; ra = np.zeros(len(Q))
     for i, q in enumerate(Q): h = [j for _, j, _ in t.find_range(Vector(q), r)]; ra[i] = w[h].mean() if h else 0.
     return ra
-def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00015, giu=.46, xa=.011, an=('Swept lock',), the_an=True, ben=.0028, kin=False):
+def toc_soi(s, key, kieu='vuot', n=40000, dai=(.046, .014, .010), nang=.013, lech=.32, mau=(.022, .014, .010), seed=7, pt=8, ban_kinh=.00023, giu=.46, xa=.011, an=('Swept lock',), the_an=True, ben=.0028, kin=False):
     """Tóc ngắn từng sợi: mọc trên da đầu nơi kiểu tóc CC0 phủ, chải theo hướng, chụm lọn ở ngọn. kieu: vuot (vuốt sau), re (rẽ ngôi), dung (húi cua)."""
     G = np.random.default_rng(seed); o = s.phu[key]; P = hinh_goc(s); H = hinh_goc(s, o); th = BVHTree.FromPolygons([Vector(p) for p in H], [tuple(q.vertices) for q in o.data.polygons]); L, Rr = moc_mat(s); c = Vector((0, (L.y + Rr.y) / 2 + .085, L.z + .02)); gi = s.body.vertex_groups['body'].index if 'body' in s.body.vertex_groups else None
     me = s.body.data; tai = dinh_tai(); F = [q for q in me.polygons if P[q.vertices[0]][2] > L.z - .10 and q.vertices[0] < 13380 and not all(v in tai for v in q.vertices)]; T = []
