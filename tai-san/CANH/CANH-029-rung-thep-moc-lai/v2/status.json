@@ -2,7 +2,7 @@
   "ma": "CANH-029",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 70,
+  "diem_qa": 81,
   "tam_giac_luoi_rieng": 4413438,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 4555989,
   "kich_thuoc_v2_m": [
@@ -27,9 +27,9 @@
   "dao_cu_con_o_v1": [],
   "muc_sang": "Scene[\"muc_sang\"]: 1 ngày, 2 hoàng hôn, 3 đêm",
   "bu_sang_theo_muc": [
-    -0.25,
-    0.75,
-    0.75
+    0.35,
+    0.95,
+    0.85
   ],
   "duong_may": "CANH-029_may_quay_chay, khung 1–120",
   "tep": [
@@ -49,51 +49,51 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 29,
   "giay_render": {
-    "preview.png": 102.5,
-    "goc-02.png": 68.4,
-    "goc-03.png": 68.4,
-    "goc-04.png": 77.7,
-    "goc-05.png": 62.2,
-    "sang-1-ngay.png": 26.6,
-    "sang-2-hoang-hon.png": 32.8,
-    "sang-3-dem.png": 46.0
+    "preview.png": 110.1,
+    "goc-02.png": 76.9,
+    "goc-03.png": 46.9,
+    "goc-04.png": 88.9,
+    "goc-05.png": 109.0,
+    "sang-1-ngay.png": 56.8,
+    "sang-2-hoang-hon.png": 74.2,
+    "sang-3-dem.png": 66.6
   },
-  "ram_dinh_mib": 1840.9,
+  "ram_dinh_mib": 1839.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-029",
   "ghi_chu": "Lối đi thay đổi: Scene[\"quan_1\"] = 1 thì lối đông mở, lối tây bị rễ chặn; = 0 thì ngược lại; đặt khóa chuyển động cho thuộc tính này để rễ trồi, lặn. Robot Kiểm Lâm (MAY-067) đặt thêm khi dựng phim",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: cổng rễ chặn góc chính và đường máy. Lưu tệp với Scene[\"quan_1\"] = 0 (cong-cu/v2/canh/nen_canh.py dòng 123 đặt giá trị theo từng góc, cần đặt lại về trạng thái của goc_1 trước khi dựng ảnh sang-*, duong-may và lưu .blend), rồi dựng lại ba ảnh sang-* và duong-may",
-    "PHẢI SỬA TRƯỚC KHI QUAY: góc chính quá tối. Nâng phơi sáng ban ngày hoặc thêm đèn phụ mềm về phía đầu Trâu Sắt (-4,5; -28,6) và hai cột gần trong cong-cu/v2/canh/khu_029.py dòng 158; dời hoặc cắt bớt tấm sàn tối phía trên khung",
-    "Biển DAOCU-077 tại (-0,2; -26,4) đâm vào cột dau_khung_thep.004 và cây than_cay_moc.004: dời ra ở khu_029.py dòng 153",
-    "Camera goc_4 và goc_5 tại (-4,4; -25,4; 1,7) chỉ cách một chi tiết của Trâu Sắt 0,04 m",
-    "DAOCU-094 tại (15,5; -20,8) và DAOCU-096 tại (19,7; -5,6) lún khoảng 0,25 m; DAOCU-093 tại (-22,5; -18,4) hở khoảng 0,35 m so với mặt đất"
-  ],
   "diem_thanh_phan": {
-    "nhan_ra": 15,
-    "ty_le_dang_chuyen_dong": 13,
-    "vat_lieu_chi_tiet": 15,
-    "phong_cach": 12,
-    "ky_thuat": 8,
-    "ho_so": 7
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 11,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem mọi góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử góc chính ban ngày: cột thép gỉ quấn cây trắng, tán xanh sáng, nấm, đèn mốc, Trâu Sắt",
-    "Lối đi thay đổi có thật: goc-04 và goc-05 cho thấy cổng rễ mở và đóng",
-    "Tệp lưu ở quan_1 = 1 (lối tây bị rễ chặn). Ở trạng thái đó góc chính bị cong_re_tay che, Trâu Sắt gần như mất trong cả ba ảnh sang-*; preview.png lại dựng ở quan_1 = 0",
-    "Đường máy ở trạng thái lưu HỎNG: khung 67 đến 70 đi vào cổng rễ, xuyên ở khung 69 tại (-11,6; -20,1; 2,1). Ở quan_1 = 0 thì 120 khung không xuyên, gần nhất 0,35 m tới thân Trâu Sắt (khung 30 đến 35)",
-    "Đường máy 27,2 m, tối đa 8,8 m/s",
-    "Góc chính quá tối ở cả ba mức: độ sáng trung bình 32/39/28; ảnh ngày có 53% điểm ảnh gần đen. Ba mức khác nhau chủ yếu ở màu nền",
-    "Ảnh thử ban ngày với quan_1 = 0: Trâu Sắt đọc được nhờ đèn pha, nhưng cột, sàn và nền vẫn tối",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh tự đo 1468 MiB ở ảnh thử nhỏ; status.json ghi 1841 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = -0,25 / 0,75 / 0,75 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi cổng rễ đã hết: tệp lưu ở quan_1 = 0, ba ảnh mức sáng và đường máy đều thấy lối mở và Trâu Sắt, bản cũ bị rễ che gần kín. Goc-04 và goc-05 vẫn cho thấy lối mở và đóng, đúng yêu cầu lối đi thay đổi.",
+    "Lỗi tối đã hết: trung bình ba mức nay 111, 100, 74 trên 255, bản cũ 33, 39, 29. Preview còn 6% điểm gần đen, bản cũ 42%.",
+    "Đường máy 120 khung, dài 27,2 m, nhanh nhất 8,8 m/giây, xoay tối đa 0,85 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,35 m, lướt sát thùng Trâu Sắt ở khung 30 đến 35.",
+    "Trâu Sắt đứng yên, bánh không còn tự quay; hai đèn pha vàng rõ ở cả ba mức.",
+    "Ba lớp: nấm và đèn mốc gần, cột thép quấn cây ở giữa, cây lớn và nhà mờ ở xa.",
+    "Nguồn sáng thật: đèn mốc, tán lá, nấm, đèn pha; driver 62, 0 hỏng.",
+    ".blend 17,6 MB, mở được bằng Blender 4.3.2, hệ mét; 4.413.438 tam giác; đủ 269 object V1, không lệch; object đều có tiền tố mã; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.840 MiB, dưới 5.120. Có script, seed 29, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra rừng thép và xe tải; đen trắng tách rõ; cam gỉ với xanh lá rất rõ; gỉ và vỏ cây tốt; Trâu Sắt nằm trong cảnh hợp.",
+    "So bản cũ: hơn hẳn ở góc chính, ba mức sáng và đường máy.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Biển DAOCU-077 ở (-0,2; -26,4) vẫn đâm vào thân cây (299 cặp mặt) và chân cột thép (86 cặp). Chưa sửa.",
+    "Camera goc_4 và goc_5 vẫn cách một chi tiết Trâu Sắt 0,04 m; đặt lại trước khi dùng hai góc này.",
+    "DAOCU-094 và DAOCU-096 vẫn lún khoảng 0,25 m; xe cũ DAOCU-093 vẫn hở 0,34 đến 0,39 m.",
+    "Đèn phụ mới làm một tấm sàn gần Trâu Sắt sáng trắng ở goc-03, nổi hơn các tấm bên cạnh; ở góc chính ánh sáng chiếu thẳng từ trước hơi phẳng.",
+    "Cây thân trắng và nhà ở xa chỉ là bóng mờ phẳng, giống phông vẽ khi nhìn lâu."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "153",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "187",
+  "cap_nhat": "2026-12-25"
 }

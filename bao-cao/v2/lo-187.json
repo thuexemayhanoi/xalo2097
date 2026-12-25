@@ -1,0 +1,112 @@
+[
+ {
+  "ma": "CANH-029",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi cổng rễ đã hết: tệp lưu ở quan_1 = 0, ba ảnh mức sáng và đường máy đều thấy lối mở và Trâu Sắt, bản cũ bị rễ che gần kín. Goc-04 và goc-05 vẫn cho thấy lối mở và đóng, đúng yêu cầu lối đi thay đổi.",
+   "Lỗi tối đã hết: trung bình ba mức nay 111, 100, 74 trên 255, bản cũ 33, 39, 29. Preview còn 6% điểm gần đen, bản cũ 42%.",
+   "Đường máy 120 khung, dài 27,2 m, nhanh nhất 8,8 m/giây, xoay tối đa 0,85 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,35 m, lướt sát thùng Trâu Sắt ở khung 30 đến 35.",
+   "Trâu Sắt đứng yên, bánh không còn tự quay; hai đèn pha vàng rõ ở cả ba mức.",
+   "Ba lớp: nấm và đèn mốc gần, cột thép quấn cây ở giữa, cây lớn và nhà mờ ở xa.",
+   "Nguồn sáng thật: đèn mốc, tán lá, nấm, đèn pha; driver 62, 0 hỏng.",
+   ".blend 17,6 MB, mở được bằng Blender 4.3.2, hệ mét; 4.413.438 tam giác; đủ 269 object V1, không lệch; object đều có tiền tố mã; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.840 MiB, dưới 5.120. Có script, seed 29, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra rừng thép và xe tải; đen trắng tách rõ; cam gỉ với xanh lá rất rõ; gỉ và vỏ cây tốt; Trâu Sắt nằm trong cảnh hợp.",
+   "So bản cũ: hơn hẳn ở góc chính, ba mức sáng và đường máy.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Biển DAOCU-077 ở (-0,2; -26,4) vẫn đâm vào thân cây (299 cặp mặt) và chân cột thép (86 cặp). Chưa sửa.",
+   "Camera goc_4 và goc_5 vẫn cách một chi tiết Trâu Sắt 0,04 m; đặt lại trước khi dùng hai góc này.",
+   "DAOCU-094 và DAOCU-096 vẫn lún khoảng 0,25 m; xe cũ DAOCU-093 vẫn hở 0,34 đến 0,39 m.",
+   "Đèn phụ mới làm một tấm sàn gần Trâu Sắt sáng trắng ở goc-03, nổi hơn các tấm bên cạnh; ở góc chính ánh sáng chiếu thẳng từ trước hơi phẳng.",
+   "Cây thân trắng và nhà ở xa chỉ là bóng mờ phẳng, giống phông vẽ khi nhìn lâu."
+  ],
+  "nhan_xet": "Từ mức vừa đủ, cảnh nay đọc rõ ngay và đúng không khí phim. Hơn hẳn bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-036",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: vải ô rách không còn quét qua ống kính. Dò 120 khung: 0 khung xuyên vật, không khung nào bị che quá một phần tư; gần nhất 0,45 m tới dù đổ bộ ở khung 77.",
+   "Đường máy dài 66,2 m, xoay tối đa 0,44 độ mỗi khung, chạy dọc vệt kéo tới khoang, đúng câu chuyện.",
+   "Đủ yêu cầu: cát xám, sóng nhỏ có bọt, vệt kéo dài của khoang. Có thêm dấu giày, dấu chân khổng lồ, dù, xác tàu.",
+   "Chữ BÃI TẮM SỐ 9 đủ dấu ở goc-02; dòng nhỏ bên dưới không đọc được ở cỡ ảnh giao.",
+   "Ba mức sáng khác nhau rõ: trung bình 142, 102, 75 trên 255. Đèn khoang và đèn đường là nguồn thật; driver 44, 0 hỏng.",
+   "Ba lớp: cát và dây dù gần, khoang ở giữa, xác tàu, biển và hàng cột đèn ở xa.",
+   ".blend 14,6 MB, mở được bằng Blender 4.3.2, hệ mét; 1.484.552 tam giác; đủ 15 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.565 MiB, dưới 5.120. Có script, seed 36, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra khoang rơi trên bãi biển; đen trắng tách rõ; nóng lạnh rõ ở mức đêm và chiều; cát, thép cháy tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở đường máy, các góc tĩnh giữ nguyên. Không có vật nào bị dời, không có lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Đường máy vẫn nhanh: 25,4 m/giây ở giữa đoạn. Nên kéo dài lên khoảng 200 khung khi quay.",
+   "Khung 76 đến 81 lướt sát dù đổ bộ, 0,45 đến 0,68 m, vải dù chiếm góc phải dưới của khung.",
+   "Mạn xác tàu ở mức chiều và đêm vẫn là một mảng nâu phẳng, ít chi tiết.",
+   "Mức chiều hơi xám và ít cam, cặp nóng lạnh yếu hơn mức đêm."
+  ],
+  "nhan_xet": "Cảnh giàu câu chuyện, đường máy nay dùng được. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-044",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: đầu xe cẩu MAY-016 không còn lồng vào gốc cây, 0 cặp mặt giao với thân cây, bản cũ 92 cặp. Bốn ô đầu đường máy thấy rõ đầu xe đứng trước gốc cây.",
+   "Xe bỏ hoang nay đứng yên: hết hoạt cảnh bánh quay; cần cẩu gập xuống sàn xe, không còn chọc lên tán lá như bản cũ.",
+   "Đường máy 120 khung, dài 39,8 m, nhanh nhất 12,8 m/giây, xoay tối đa 1,1 độ mỗi khung, không giật, không xuyên vật; gần nhất 0,93 m tới lá.",
+   "Đủ yêu cầu: cây khổng lồ thân trắng xám, tán phát sáng xanh, bào tử bay, cột thép quấn cây ghép được với CANH-029.",
+   "Ba mức sáng: trung bình 71, 92, 79 trên 255, khác nhau rõ về màu. Tán lá, nấm, bào tử là nguồn sáng; driver 57, 0 hỏng.",
+   "Ba lớp: xe trên quốc lộ gần, thân cây lớn ở giữa, rừng mờ và tháp đổ ở xa. Xe nhỏ cạnh cây cho thấy quy mô.",
+   ".blend 20,7 MB, mở được bằng Blender 4.3.2, hệ mét; 6.106.434 tam giác; đủ 676 object V1, chỉ 5 cụm bào tử lệch vì chúng bay; object đều có tiền tố mã; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.290 MiB, dưới 5.120. Có script, seed 44, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra rừng phát sáng; đen trắng tách tốt ở tán lá, xe thì chìm; xanh với cam rõ nhất ở mức chiều; vỏ cây tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở xe cẩu và xe đứng yên, các góc tĩnh giữ nguyên. Không thấy lỗi mới do dời xe.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Đèn bão DAOCU-060 vẫn lún 0,16 m vào thùng DAOCU-099 ở (-3,0; -18,1), 686 cặp mặt. Chưa sửa.",
+   "Xe MAY-010 vẫn chạm rễ cây ở (-20; -19,6), 54 cặp mặt, nhẹ.",
+   "Ô 9 của đường máy: một bào tử sát máy lộ hình lục giác trắng; bốn ô cuối nấm trên thân cây cháy trắng.",
+   "Hàng xe ở góc chính ban đêm vẫn chìm tối, Trâu Sắt khó nhận ra; đèn pha hướng về phía cây nên máy không thấy.",
+   "Tán lá sáng đều khắp khung, mắt khó tìm chủ thể ở mức đêm."
+  ],
+  "nhan_xet": "Rừng ngoài hành tinh rất ấn tượng, lỗi xe cẩu đã sạch. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

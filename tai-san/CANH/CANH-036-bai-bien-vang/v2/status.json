@@ -2,7 +2,7 @@
   "ma": "CANH-036",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 82,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 1484552,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1675483,
   "kich_thuoc_v2_m": [
@@ -47,47 +47,50 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 36,
   "giay_render": {
-    "preview.png": 37.4,
-    "goc-02.png": 20.4,
-    "goc-03.png": 23.7,
-    "goc-04.png": 26.3,
-    "goc-05.png": 24.0,
-    "sang-1-ngay.png": 11.3,
-    "sang-2-hoang-hon.png": 14.9,
-    "sang-3-dem.png": 14.8
+    "preview.png": 34.3,
+    "goc-02.png": 26.2,
+    "goc-03.png": 29.0,
+    "goc-04.png": 33.9,
+    "goc-05.png": 37.1,
+    "sang-1-ngay.png": 17.9,
+    "sang-2-hoang-hon.png": 25.5,
+    "sang-3-dem.png": 26.0
   },
   "ram_dinh_mib": 1564.7,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-036",
   "ghi_chu": "Hai đốm đèn xe tải ở xa chỉ sáng ở mức chiều và đêm. Dù, dấu giày, dấu chân khổng lồ là object riêng để bật tắt theo phân cảnh",
-  "loi_con_lai": [
-    "PHẢI SỬA TRƯỚC KHI QUAY: vải ô quét ngang ống kính ở khung 40 đến 42, ô nằm tại (-26,7 đến -24,6; -16,8 đến -14,6; z 2,3 đến 3,2). Sửa ở cong-cu/v2/canh/khu_036.py dòng 112: đổi điểm (-20; -15,5; 2,8) thành y khoảng -13,2 (đã thử bằng nội suy gần đúng: cách ô 1,25 m); hoặc dòng 88 lùi hàng ô từ -16,6 xuống khoảng -18,5; rồi dò lại 120 khung",
-    "Đường máy nhanh: 25,5 m/s ở giữa đoạn, dễ giật khi dựng 24 khung/giây; nên kéo dài lên khoảng 200 khung",
-    "Mạn xác tàu ở mức chiều và đêm là một mảng nâu phẳng, ít chi tiết"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
     "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 13,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem 5 góc, 3 mức sáng, 12 ô đường máy, tự dựng ảnh thử khung 41: bãi cát xám, sóng nhỏ, vệt kéo dài tới khoang, dù đổ bộ, dấu giày, dấu chân khổng lồ, xác tàu",
-    "Dấu hiệu 2097: khoang đổ bộ có đèn, dấu chân khổng lồ, phố đổ phía xa",
-    "Chữ đúng dấu ở ảnh render: BÃI TẮM SỐ 9, LỐI RA; dòng nhỏ dưới biển không đọc được ở cỡ ảnh giao",
-    "Đường máy 66,4 m, tối đa 25,5 m/s, tâm máy không xuyên vật; nhưng khung 40 và 41 chui dưới ô ghế rách, vải ô che 24% và 34% khung, gọng ô cách máy 0,17 m ở khung 42",
-    "Độ sáng trung bình 3 mức 142/103/75, khác nhau rõ",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài, không thiếu vật liệu",
-    "RAM đỉnh tự đo 1290 MiB ở ảnh thử nhỏ; status.json ghi 1565 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0 / 0,4 / 1,25 (có ghi trong status.json)",
-    "Không thấy địa danh thật, logo thật, hoặc hình dáng của một phim cụ thể",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02 đến goc-05, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: vải ô rách không còn quét qua ống kính. Dò 120 khung: 0 khung xuyên vật, không khung nào bị che quá một phần tư; gần nhất 0,45 m tới dù đổ bộ ở khung 77.",
+    "Đường máy dài 66,2 m, xoay tối đa 0,44 độ mỗi khung, chạy dọc vệt kéo tới khoang, đúng câu chuyện.",
+    "Đủ yêu cầu: cát xám, sóng nhỏ có bọt, vệt kéo dài của khoang. Có thêm dấu giày, dấu chân khổng lồ, dù, xác tàu.",
+    "Chữ BÃI TẮM SỐ 9 đủ dấu ở goc-02; dòng nhỏ bên dưới không đọc được ở cỡ ảnh giao.",
+    "Ba mức sáng khác nhau rõ: trung bình 142, 102, 75 trên 255. Đèn khoang và đèn đường là nguồn thật; driver 44, 0 hỏng.",
+    "Ba lớp: cát và dây dù gần, khoang ở giữa, xác tàu, biển và hàng cột đèn ở xa.",
+    ".blend 14,6 MB, mở được bằng Blender 4.3.2, hệ mét; 1.484.552 tam giác; đủ 15 object V1, không lệch; object đều có tiền tố mã; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.565 MiB, dưới 5.120. Có script, seed 36, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra khoang rơi trên bãi biển; đen trắng tách rõ; nóng lạnh rõ ở mức đêm và chiều; cát, thép cháy tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở đường máy, các góc tĩnh giữ nguyên. Không có vật nào bị dời, không có lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Đường máy vẫn nhanh: 25,4 m/giây ở giữa đoạn. Nên kéo dài lên khoảng 200 khung khi quay.",
+    "Khung 76 đến 81 lướt sát dù đổ bộ, 0,45 đến 0,68 m, vải dù chiếm góc phải dưới của khung.",
+    "Mạn xác tàu ở mức chiều và đêm vẫn là một mảng nâu phẳng, ít chi tiết.",
+    "Mức chiều hơi xám và ít cam, cặp nóng lạnh yếu hơn mức đêm."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "153",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "187",
+  "cap_nhat": "2026-12-25"
 }
