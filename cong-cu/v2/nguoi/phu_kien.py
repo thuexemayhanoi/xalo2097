@@ -225,20 +225,45 @@ def long_thu(s, o, xuong, n=5200, dai=.028, mau=(.30, .235, .165), seed=4, ten='
     D = Z + np.array([0, 0, -.45]) + G_.normal(0, .30, (n, 3)); D /= np.linalg.norm(D, axis=1)[:, None]; l = dai * G_.uniform(.55, 1.2, n); pt = 5; Q = np.zeros((n, pt, 3)); p = X.copy()
     for j in range(pt): Q[:, j] = p; D[:, 2] -= .16; D /= np.linalg.norm(D, axis=1)[:, None]; p = p + D * (l / (pt - 1))[:, None]
     return bo_xuong(s, T._soi(s, ten, Q, mau, .00034, .6), xuong)
-def mu_kinh(s, kinh_, vo, kl, r=.150, ten='mu_kinh'):
-    """Mũ kính tròn của thợ mỏ Mặt Trăng: vòng cổ, bầu kính, nắp sau có ống thở và đèn."""
-    c = T._dau(s)[1]; tm = Vector((0, c.y - .012, c.z + .004)); n, m = 40, 22; za = tm.z - r * .80; V, F = [], []
+def mu_kinh(s, kinh_, vo, kl, cs, r=.158, ten='mu_kinh'):
+    """Mũ kính tròn của thợ mỏ Mặt Trăng: bầu kính hơi cao, vòng khóa, nắp sau có đèn và hai đầu nối ống khí, cổ xếp cao su nối kín xuống vai giáp."""
+    c = T._dau(s)[1]; tm = Vector((0, c.y - .006, c.z + .004)); n, m, cz = 40, 22, 1.16; za = tm.z - r * .80 * cz; V, F = [], []; s.mu_kinh = True
+    def P(a, e, them=0.): return tm + Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e) * cz)) * (r + them)
     for j in range(m + 1):
         e = math.asin(-.80) + (math.pi / 2 - math.asin(-.80)) * j / m
-        for i in range(n): a = i / n * math.tau; V.append(tm + Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))) * r)
-    F = [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(m) for i in range(n)]; b = T.vat(s, ten + '_bau', V, F, kinh_); bo_xuong(s, b, 'neck01'); L = Luoi(); rr = r * .60; L.ring((tm.x, tm.y, za), rr + .012, .014, 'Z', 48, 12, 0); L.ring((tm.x, tm.y, za - .022), rr + .020, .011, 'Z', 48, 12, 1); [L.cyl((tm.x + (rr + .030) * math.cos(a), tm.y + (rr + .030) * math.sin(a), za - .010), .008, .034, 'Z', 14, .002, 1) for a in np.linspace(0, math.tau, 9)[:-1] + .39]
+        for i in range(n): V.append(P(i / n * math.tau, e))
+    F = [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(m) for i in range(n)]; b = T.vat(s, ten + '_bau', V, F, kinh_); bo_xuong(s, b, 'neck01'); L = Luoi(); rr = r * .60; L.ring((tm.x, tm.y, za), rr + .012, .012, 'Z', 48, 12, 0); L.ring((tm.x, tm.y, za - .019), rr + .017, .010, 'Z', 48, 12, 1); [L.cyl((tm.x + (rr + .026) * math.cos(a), tm.y + (rr + .026) * math.sin(a), za - .009), .007, .030, 'Z', 14, .002, 1) for a in np.linspace(0, math.tau, 9)[:-1] + .39]
     Vb = []; nb, mb = 26, 14
     for j in range(mb + 1):
-        e = R(-50 + 128 * j / mb)
-        for i in range(nb + 1): a = R(104 + 152 * i / nb); Vb.append(tm + Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))) * (r + .006))
-    L.raw(Vb, [(j * (nb + 1) + i, j * (nb + 1) + i + 1, (j + 1) * (nb + 1) + i + 1, (j + 1) * (nb + 1) + i) for j in range(mb) for i in range(nb)], 0)
-    for e_ in (-1, 1): p = tm + Vector((e_ * (r + .004), .020, .040)); L.cyl(tuple(p), .024, .030, 'X', 26, .005, 1); L.cyl((p.x + e_ * .004, p.y - .030, p.z), .015, .036, 'Y', 22, .003, 1); L.cyl((p.x + e_ * .004, p.y - .050, p.z), .012, .004, 'Y', 22, .001, 2)
-    den = _giu(G.vl(s, 'den_mu', (1, .78, .45), .4)); b_ = den.node_tree.nodes['Principled BSDF']; b_.inputs['Emission Color'].default_value = (1, .72, .36, 1); b_.inputs['Emission Strength'].default_value = 5.; o = luoi(s, ten + '_khung', L, vo, kl, den); bo_xuong(s, o, 'neck01'); return b, o
+        for i in range(nb + 1): Vb.append(P(R(104 + 152 * i / nb), R(-50 + 128 * j / mb), .006))
+    L.raw(Vb, [(j * (nb + 1) + i, j * (nb + 1) + i + 1, (j + 1) * (nb + 1) + i + 1, (j + 1) * (nb + 1) + i) for j in range(mb) for i in range(nb)], 0); s.noi_khi = []
+    for e_ in (-1, 1):
+        p = tm + Vector((e_ * (r + .004), .020, .040)); L.cyl(tuple(p), .024, .030, 'X', 26, .005, 1); L.cyl((p.x + e_ * .004, p.y - .030, p.z), .015, .036, 'Y', 22, .003, 1); L.cyl((p.x + e_ * .004, p.y - .050, p.z), .012, .004, 'Y', 22, .001, 2); q = P(R(180 - 34 * e_), R(-24)); L.cyl((q.x, q.y + .006, q.z), .017, .034, 'Y', 22, .003, 1); s.noi_khi.append(q + Vector((0, .018, 0)))
+    den = _giu(G.vl(s, 'den_mu', (1, .78, .45), .4)); b_ = den.node_tree.nodes['Principled BSDF']; b_.inputs['Emission Color'].default_value = (1, .72, .36, 1); b_.inputs['Emission Strength'].default_value = 5.; o = luoi(s, ten + '_khung', L, vo, kl, den); bo_xuong(s, o, 'neck01'); vai_giap(s, Vector((tm.x, tm.y, za - .026)), rr + .014, vo, kl, cs); return b, o
+def vai_giap(s, v0, rv, vo, kl, cs, off=.015):
+    """Vai giáp kiểu áo thợ lặn: tấm thép ôm vai, ngực trên và lưng trên quanh cổ, phủ quá cổ áo chữ V; cổ xếp cao su nối kín lên vòng mũ (v0, bán kính rv)."""
+    bv = T.cay(s, True, False); c = s.rig.data.bones['neck01'].head_local; Q = Vector((0, v0.y, c.z - .105)); n, J = 64, 26; A = np.arange(n) / n * math.tau; D = np.zeros((n, J + 1)); U = np.linspace(0, 1, J + 1); H = np.zeros((n, J + 1, 3)); vong = np.array([[v0.x + rv * math.sin(a), v0.y - rv * math.cos(a), v0.z] for a in A]); t0 = np.zeros(n)
+    for i, a in enumerate(A):
+        d = Vector(vong[i]) - Q; t0[i] = d.length; e0 = math.atan2(d.z, math.hypot(d.x, d.y)); k = math.sin(a) ** 2; e1 = R(24) * k + (1 - k) * (R(-16) if math.cos(a) > 0 else R(-4))
+        for j, u in enumerate(U):
+            e = e0 + (e1 - e0) * u; h = Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))); H[i, j] = h; q = bv.ray_cast(Q + h * .6, -h, .6); D[i, j] = (.6 - q[3] if q[0] else 0.) + off
+    m = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)); w = m(U / .30)[None]; D = np.where(U[None] < .30, np.minimum(D, t0[:, None] * 1.02 + (D.max(1) - t0)[:, None] * w), D); E = D.copy()
+    for _ in range(2): X = np.concatenate([E[:, :1], E, E[:, -1:]], 1); E = np.max([np.roll(X, a, 0)[:, 1 + b: 1 + b + J + 1] for a in (-1, 0, 1) for b in (-1, 0, 1)], 0)
+    for _ in range(9): X = np.concatenate([E[:, :1], E, E[:, -1:]], 1); E = (np.roll(E, 1, 0) + np.roll(E, -1, 0) + X[:, :-2] + X[:, 2:] + 2 * E) / 6
+    E = np.maximum(E, D - off + .006); E = t0[:, None] * (1 - w) + E * w; co = 9
+    def mat(E_, a, b): return [(np.array(Q) + H[i, j] * E_[i, j]) for j in range(a, b) for i in range(n)], [(j * n + i, j * n + (i + 1) % n, (j + 1) * n + (i + 1) % n, (j + 1) * n + i) for j in range(b - a - 1) for i in range(n)]
+    Vx = []; ng = 5; uu = np.linspace(0, co, ng * 6 + 1)
+    for u in uu:
+        j = min(int(u), J - 1); f = u - j; r_ = (E[:, j] * (1 - f) + E[:, j + 1] * f) + .0050 * math.sin(u / co * ng * math.tau) * min(1, u * 2, (co - u) * 2); h = H[:, j] * (1 - f) + H[:, j + 1] * f; h /= np.linalg.norm(h, axis=1)[:, None]; Vx += list(np.array(Q) + h * r_[:, None])
+    Fx = [(j * n + i, (j + 1) * n + i, (j + 1) * n + (i + 1) % n, j * n + (i + 1) % n) for j in range(len(uu) - 1) for i in range(n)]; o = T.vat(s, 'co_xep', Vx, Fx, cs, day=.003); nv = {i: 1 - m((i // n) / (len(uu) - 1)) for i in range(len(Vx))}; T.trong_so(s, o, True, False, k=14)
+    ga = o.vertex_groups.get('neck01') or o.vertex_groups.new(name='neck01')
+    for v in o.data.vertices:
+        k = float(nv[v.index])
+        for g in list(v.groups): o.vertex_groups[g.group].add([v.index], g.weight * (1 - k), 'REPLACE')
+        ga.add([v.index], k, 'ADD')
+    Vg, Fg = mat(E, co - 1, J + 1); Fg = [f[::-1] for f in Fg]; g_ = T.vat(s, 'vai_giap', Vg, Fg, vo, day=.004); T.trong_so(s, g_, True, False, k=30); L = Luoi(); pt = lambda j, them: [tuple(np.array(Q) + H[i % n, j] * (E[i % n, j] + them)) for i in range(n + 1)]; L.tube(pt(co - 1, .003), .0075, 12, 0); L.tube(pt(J, .002), .0060, 12, 0)
+    for i in range(3, n, 8): p = np.array(Q) + H[i, J - 2] * (E[i, J - 2] + .003); h = H[i, J - 2]; ax = 'XYZ'[int(np.argmax(np.abs(h)))]; L.cyl(tuple(p), .0075, .010, ax, 14, .002, 0)
+    v_ = luoi(s, 'vai_giap_vien', L, kl); T.trong_so(s, v_, True, False, k=30); return g_
 def doi_bo(s, BO, tat_mask=()):
     """Nhiều bộ đồ trên một người: thuộc tính trang_phuc trên bộ xương bật/tắt từng món. BO = {số: [vật]}."""
     s.rig['trang_phuc'] = 1; s.rig.id_properties_ui('trang_phuc').update(min=1, max=max(BO)); dem = {}

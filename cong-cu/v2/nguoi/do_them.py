@@ -116,6 +116,15 @@ def mac(s, key, giu=None, VL=None, luat=None, day=0., nep=1.):
     if key == 'male_casualsuit05' and VL and len(VL) > 2 and 2 in giu: lot_nguc(s, o, VL[2])
     if day: d = o.modifiers.new('phong', 'DISPLACE'); d.strength = day; d.mid_level = 0
     if nep: nep_vai(s, o, nep, sum(map(ord, s.ma + key)))
+    if getattr(s, 'day_quan', False):   # đáy quần theo hai đùi khi ngồi, không thõng xuống giữa hai chân
+        z0 = s.rig.data.bones['root'].head_local.z; P = G.hinh_goc(s, o); L, R_ = o.vertex_groups['upperleg01.L'], o.vertex_groups['upperleg01.R']; h = o.vertex_groups.new(name='day_quan')
+        for v, p in zip(o.data.vertices, P):
+            d = max(0, min(1, (z0 - .03 - p[2]) / .06)) * max(0, 1 - max(0, abs(p[0]) - .02) / .05); k = .8 * d
+            if d <= 0 or p[2] < z0 - .25: continue
+            for q in list(v.groups):
+                if q.group != h.index: o.vertex_groups[q.group].add([v.index], q.weight * (1 - k), 'REPLACE')
+            L.add([v.index], k * .5, 'ADD'); R_.add([v.index], k * .5, 'ADD'); h.add([v.index], d, 'REPLACE')
+        q = o.modifiers.new('day_quan', 'CORRECTIVE_SMOOTH'); q.factor = .5; q.iterations = 15; q.use_only_smooth = True; q.vertex_group = 'day_quan'; o.modifiers.move(len(o.modifiers) - 1, [w.type for w in o.modifiers].index('ARMATURE') + 1)
     s.mon = getattr(s, 'mon', []) + [o]; return o
 def lot_nguc(s, o, mt, rong=.075):
     """Áo casualsuit05 hở giữa ngực và ẩn thân bên dưới: hiện lại dải thân giữa ngực, phủ vải áo trong làm áo lót."""

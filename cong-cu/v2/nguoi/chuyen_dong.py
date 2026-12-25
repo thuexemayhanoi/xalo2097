@@ -204,9 +204,10 @@ def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
     """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng, hai tay lên mặt đùi rồi trượt theo đùi, dựng lưng."""
     den += (0, .05, -.03)[kieu % 3]; kL, kR = ((.74, .82), (.84, .70), (.70, .78))[kieu % 3]; tre = ((.00, .05), (.06, .01), (.02, .09))[kieu % 3]
     h = (N.rig.matrix_world @ N.rig.data.bones['upperleg01.L'].head_local).z; xuong = h - cao - .085; tay_nghi(N); N.ngoi0 = {}; PB = N.rig.pose.bones; B = N.rig.data.bones; ph = 1.9 * kieu
+    mu_ = .3 if getattr(N, 'mu_kinh', False) else 1.   # đội mũ kín thì đầu ngửa ít để tóc không chạm vỏ mũ
     def than(f):
         F = f0 + f; t = f / n; g = math.sin(math.pi * min(1, t / (den * 1.45))) ** 1.3; sau = muot((t - den) / .3); x = .010 * nhieu_(t * 6, 1 + ph)
-        hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g, F); N.xoay('head', (1, 0, 0), -14 * g + 3 * sau + 1.2 * nhieu_(t * 5, ph), F); N.xoay('neck03', (0, 0, 1), (10, -8, 5)[kieu % 3] * muot((t - .62) / .3), F)
+        hong(N, (x, lui * muot(t / den * 1.08), -xuong * muot((t - .05) / (den - .05)) - .008 * math.sin(math.pi * min(1, max(0, t - den) / .12))), F); N.xoay('root', (1, 0, 0), 9 * g - 6 * sau, F); N.xoay('spine04', (1, 0, 0), 17 * g + 7 * sau, F); N.xoay('spine02', (1, 0, 0), 14 * g + 5 * sau, F); N.xoay('spine01', (1, 0, 0), 7 * g + 2 * sau, F); N.xoay('neck02', (1, 0, 0), -10 * g * mu_, F); N.xoay('head', (1, 0, 0), -14 * g * mu_ + 3 * sau + 1.2 * nhieu_(t * 5, ph), F); N.xoay('neck03', (0, 0, 1), (10, -8, 5)[kieu % 3] * muot((t - .62) / .3), F)
         for sd, sg in (('L', 1), ('R', -1)): ik.dat(sd, (sg * .035, 0, 0), 0, F)
     N.co_xo = 1
     def tay(sd, goc, up, gap, F, xo=0.): c0, a0, b0 = tay_nghi(N)[sd]; c1, a1, b1 = goc; xoay_vai(N, sd, a1 - a0, F, c1 - c0, xo); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), b1, F); xoay_ban(N, sd, up, F, gap)
