@@ -197,3 +197,4 @@ Người kể: Ông Bảy · Dài dự kiến: 46 phút
 - Khuôn mặt gập được của vị khách: chi tiết chưa có trên NGUOI-011, quay từ sau lưng rồi chuyển sang MAY-078 khoác áo choàng.
 - NHAC-019 và máy dò của An (chưa có mã) dùng tạm: máy dò ghép từ DAOCU-049 thu nhỏ.
 - Câu ở cảnh 10 lấy đúng từng chữ từ phim 4 cảnh 13. Nếu phim 4 sửa câu đó thì phim này sửa theo.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-034 bé gái, NGUOI-036 ông cụ. Dùng thay cho cách tạm ghi ở trên.

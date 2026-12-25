@@ -196,3 +196,4 @@ Người kể: An · Dài dự kiến: 45 phút
 - Giọng Trâu Sắt chưa xếp cho phim này: nó ở trên mặt băng, chỉ có đèn.
 - Bối cảnh mặt băng trên kho ở cảnh 2 và 16: chưa có mã riêng, dùng phần trên của CANH-018.
 - Đôi giày trẻ con, búa, xà beng, củ cải: đạo cụ nhỏ dùng lại hoặc dựng khối đơn giản.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ. Dùng thay cho cách tạm ghi ở trên.

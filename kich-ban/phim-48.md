@@ -186,3 +186,4 @@ Người kể: Linh · Dài dự kiến: 36 phút
 - DAOCU-001 cờ lê, DAOCU-153 cái bình, DAOCU-138 và NHAC-021, NHAC-029 chưa xếp cho phim 48.
 - Bức tường bàn tay và cái khung thông báo: vẽ thêm lên vách của CANH-038 hoặc CANH-042.
 - CANH-042: tránh góc 04 (bộ đồ không mũ trông như mất đầu); cảnh 8 toàn áo treo thì phải treo rõ móc và vai áo gập.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái. Dùng thay cho cách tạm ghi ở trên.

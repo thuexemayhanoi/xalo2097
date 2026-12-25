@@ -174,3 +174,4 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - Ông giữ cổng: chưa có mã, tạm dùng một biến thể NGUOI-023 không thoại, kèm đèn bão và còi đồng.
 - Tài xế các xe còn lại không có giọng: cho họ nói bằng còi.
 - Nồi cháo, dây chão, cái mền: đạo cụ nhỏ.
+- **Bổ sung 25/12/2026, đã có trong kho:** dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

@@ -181,3 +181,4 @@ Người kể: An · Dài dự kiến: 38 phút
 - Giọng dân thành phố: chưa có mã. Phim này viết để họ nói bằng tay.
 - Lốp cũ rải thành lối đi: có sẵn trong CANH-021, không cần mã mới.
 - Ly nước, thìa, chiếc giày, khúc gỗ chèn: đạo cụ nhỏ chưa có mã.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ. Dùng thay cho cách tạm ghi ở trên.

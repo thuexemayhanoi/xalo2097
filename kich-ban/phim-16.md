@@ -160,3 +160,4 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - MAY-004 chưa xếp cho phim 16 mà cần ở cảnh 2 và 14 để thấy Trâu Sắt trước và sau khi biến hình.
 - Thú nhỏ sau hàng cột: chưa có mã, chỉ thấy dấu chân và bóng nằm; có thể dùng bản con non của SV-002 ở rất xa.
 - KX-005 dùng ở cảnh 6, chưa xếp cho phim 16, dùng lại được.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai. Dùng thay cho cách tạm ghi ở trên.

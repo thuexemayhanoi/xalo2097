@@ -172,3 +172,4 @@ Người kể: Ông Bảy · Dài dự kiến: 34 phút
 - Đứa trẻ thật, chủ áo mưa: không xuất hiện trong phim này, chỉ có lời nhắn đọc bằng GIONG-022.
 - Tủ đứng ở cảnh 1, hộp sữa ở cảnh 6: đạo cụ nhỏ chưa có mã, dựng khối đơn giản.
 - Nước ngập phố (cảnh 7): Excel chưa xếp kỹ xảo nước nào cho phim 4; cần thêm một KX nước dâng hoặc dùng mặt nước đơn giản.
+- **Bổ sung 25/12/2026, đã có trong kho:** dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

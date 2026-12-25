@@ -185,3 +185,4 @@ Người kể: An · Dài dự kiến: 40 phút
 - Giọng người đòi đuổi bớt người (NGUOI-008): chưa có mã. Viết cho anh ta chỉ dùng số, cử chỉ và cái cốc.
 - Giọng người thứ bốn mươi, bà cụ, đám đông: chưa có mã. Luật im lặng trong hầm làm chuyện này thành tự nhiên.
 - Bao vôi bột, đai ốc quấn dây đỏ: đạo cụ nhỏ, ghép từ món sẵn có, không cần mã mới.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ, GIONG-024 người đòi đuổi bớt người; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

@@ -235,3 +235,4 @@ Người kể: Khải · Dài dự kiến: 45 phút
 - CANH-041: đường máy có sẵn quá nhanh, phải kéo dài gấp ba hoặc chỉ lấy một đoạn.
 - KX-034 phải đủ bốn màu: địch xanh lạnh, Hắc Thiết đỏ sậm, ta cam, Mặt Trăng vàng nhạt. NHAC-002, NHAC-004, SFX-055 chưa xếp cho phim 53.
 - Bom: chỉ thấy cái dù, một vệt đen và ánh trắng. Không quay bên trong, không nói nó chạy thế nào.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái, GIONG-025 chỉ huy phe cứng rắn. Dùng thay cho cách tạm ghi ở trên.

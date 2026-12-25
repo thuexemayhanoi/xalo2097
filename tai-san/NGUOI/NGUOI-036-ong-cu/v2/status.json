@@ -1,0 +1,73 @@
+{
+  "ma": "NGUOI-036",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 76,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 155972,
+  "chieu_cao_m": 1.532,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 3,
+  "soi_toc": [
+    35498
+  ],
+  "truot_ban_chan_mm": 3.74,
+  "sai_khoa_co_chan_mm": 0.04,
+  "blend_mb": 16.7,
+  "tep": [
+    "NGUOI-036.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "trang-phuc.jpg",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1573,
+  "tong_giay": 2206,
+  "ram_dinh_mib": 2009.3,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-036",
+  "ghi_chu": "Gậy gỗ cầm tay phải, chống theo nhịp bước; lưng còng nhẹ.",
+  "seed": 584,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 11,
+    "ky_thuat": 12,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở preview, can-mat, xoay-8-goc, trang-phuc, bieu-cam-15, khau-hinh; phóng to 15 biểu cảm; giải mã hết hai clip không lỗi, xem khung đi, ngồi, biểu cảm",
+    "Mở tệp bằng Blender 4.3.2: hệ mét, 163 xương, gốc giữa hai chân, đế giày 0 mm, mặt hướng -Y, không vật liệu trống, không ảnh ngoài bị thiếu; vật thể nhân vật có tiền tố mã, đồ trường quay mang tên NG_nen",
+    "Cao 1,531 m khi đứng còng (yêu cầu 1,60 m); còng nhẹ, đầu đưa ra trước, đọc rõ ở góc nghiêng",
+    "Gậy khi đứng và đi: nằm trong lòng tay phải ở mọi khung đã đo, khe tay và gậy 0,3 đến 1,6 mm; tự dựng 1 ảnh gần bàn tay, các ngón quấn quanh cán. Mũi gậy lúc chống cách sàn trong khoảng 5 mm, lúc đưa tới nhấc 12 đến 31 mm; chống cùng chân trái, đúng cách dùng gậy",
+    "Gậy khi ngồi: không cầm, dựng cạnh thùng gỗ từ khung đầu; mũi chạm đất nhưng thân gậy cách mép thùng khoảng 6 cm nên không tựa vào đâu",
+    "Đi: chân trụ chạm đất, lún tối đa 5 mm. Ngồi: hai chân chạm đất, quần lún ghế khoảng 7 mm",
+    "Đủ 3 bộ bật tắt đúng: khăn, mũ vải, vùng băng",
+    "Đặt cạnh NGUOI-003, 005, 013, 018: phân biệt được nhờ tóc bạc xoăn ngắn, râu cằm ngắn, khăn, áo xanh, gậy và dáng còng; khuôn mặt gần NGUOI-018 nhất"
+  ],
+  "loi_con_lai": [
+    "Mặt tròn đầy, vai áo rộng nên trông khoảng 65 tuổi và đậm người, chưa ra ông cụ 80 tuổi gầy: hóp má, cổ gầy, thu áo khoác",
+    "Gậy lúc ngồi đứng lơ lửng cạnh thùng, không có động tác đặt gậy: nghiêng gậy cho chạm thùng, hoặc để ông cụ chống gậy trước gối. Khi quay phim cần cắt cảnh ở đoạn này",
+    "Tóc như mũ lông cắt phẳng, mép trán gọn thành viền, đỉnh có mảng tối: làm thưa và lùi chân tóc",
+    "Mắt gần như đen kín, ít thấy lòng trắng; nếp nhíu mày cố định nên cười vẫn như cau có: thêm sáng mắt, giảm nếp ở ảnh da",
+    "Khăn mép răng cưa cứng như giấy; bộ vùng băng chỉ thêm mũ và đổi khăn, vẫn áo mỏng, không găng",
+    "Lúc ngồi bàn tay phải lẫn vào vạt áo, tay trái hơi lơ lửng trên đùi; bước đi hơi dài so với tuổi 80"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "195",
+  "cap_nhat": "2026-12-25"
+}

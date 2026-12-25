@@ -188,3 +188,4 @@ Người kể: An · Dài dự kiến: 36 phút
 - Màn hình cửa toa 15 và chữ hiện trên đó: chưa có mã.
 - Nội thất toa hàng, toa bếp và toa ngủ đông: chưa có bối cảnh riêng. Tạm ghép giường tầng, bàn, gạch men vào trong vỏ toa của MAY-064.
 - Bà cụ nhặt đậu và hành khách: dùng NGUOI-030, chỉ quay tay và dáng, không có giọng.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ. Dùng thay cho cách tạm ghi ở trên.

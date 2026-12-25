@@ -184,3 +184,4 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - Đám đông trên cầu: Excel phim 8 chỉ xếp Khải. Đề nghị thêm phim 8 vào cột Phim dùng của NGUOI-021 và NGUOI-022. Ông thợ già và người đàn bà lấy từ hai mã này, không nói.
 - Trâu Sắt dạng xe tải giáp đợt 1: chưa xếp cho phim 8; dùng MAY-003 gập về dạng xe.
 - Tiếng huýt sáo bốn câu, một người và nhiều người: chưa có mã SFX hoặc NHAC, cần thêm vì là manh mối dài.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-036 ông cụ; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

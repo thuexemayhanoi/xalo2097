@@ -185,3 +185,4 @@ Người kể: An · Dài dự kiến: 38 phút
 - GIONG-009 đang là giọng nữ trong khi NGUOI-009 dựng nam và cốt truyện gọi "ông". Kịch bản tránh gọi ông hoặc bà trong thoại, vẫn cần chọn một bên.
 - KX-030 lớp sóng chưa ghép thẳng, không quay sát mặt sóng.
 - Căng dồn dùng NHAC-014, chưa xếp cho phim 42.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ, NGUOI-036 ông cụ, GIONG-025 chỉ huy phe cứng rắn; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

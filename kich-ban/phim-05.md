@@ -177,3 +177,4 @@ Người kể: An · Dài dự kiến: 37 phút
 - Giọng kỹ thuật viên (NGUOI-029): chưa có mã. Viết cho họ sau vách kính cách âm, nói bằng bảng tên.
 - Nội thất cabin Trâu Sắt chưa xếp cho phim 5: các cảnh trong xe quay từ ngoài kính chắn.
 - Hai chiếc xe rác, xà beng: dựng từ MAY-022 và đồ nghề có sẵn.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

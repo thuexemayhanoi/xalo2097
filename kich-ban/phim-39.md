@@ -170,3 +170,4 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - Người con ở sáu độ tuổi (7, 17, 27, 37, 47, 57) và người mẹ: NGUOI-030 có sáu biến thể nhưng chung một dáng người. Cần chỉnh tuổi, chiều cao, và một mẫu trẻ em.
 - Sân ga và cảnh ngoài cửa sổ của năm thời: chưa có, dựng dạng phông sau khung cửa CANH-030.
 - Giọng hành khách: Excel chỉ xếp giọng Khải nên không ai khác nói. Người con nói bằng tấm bìa.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai. Dùng thay cho cách tạm ghi ở trên.

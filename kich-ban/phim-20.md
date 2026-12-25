@@ -195,3 +195,4 @@ Người kể: An · Dài dự kiến: 45 phút
 - Tiếng ba nghìn cốc gõ nhịp: chưa có SFX, ghép từ SFX-059 gõ thép nhỏ dần và nhân lớp.
 - Bối cảnh sườn đồi và khe đá ở cảnh 15, 16: chưa có mã CANH, dùng rìa CANH-016.
 - NHAC-025, NHAC-032 mượn từ phim cùng mùa.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái, NGUOI-036 ông cụ. Dùng thay cho cách tạm ghi ở trên.

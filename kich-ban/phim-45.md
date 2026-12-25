@@ -186,3 +186,4 @@ Người kể: An · Dài dự kiến: 36 phút
 - Tiếng nghìn bước chân đều trên thép (cảnh 8): chưa có, gần nhất là SFX-111 của phim khác.
 - Em bé và ông già ở cảnh 9, 14, 15: chưa có mẫu người, quay xa hoặc quay từ sau lưng.
 - Radio nhiễu SFX-157 và nhạc NHAC-025 chưa xếp cho phim 45.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái, NGUOI-036 ông cụ, GIONG-025 chỉ huy phe cứng rắn; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

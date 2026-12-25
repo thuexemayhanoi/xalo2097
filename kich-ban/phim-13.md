@@ -182,3 +182,4 @@ Người kể: Khải · Dài dự kiến: 40 phút
 - Cái lò nung đỏ trên xe trượt: ghép cụm lò trên thùng MAY-004 với VL-060, không cần mã mới.
 - Cờ lê ở cảnh 9 và 10 (DAOCU-001) và đèn pin (DAOCU-061) chưa xếp cho phim 13, dùng lại được.
 - Trạm gác có chảo thép ở cảnh 12 là MAY-052 của phim 15, chỉ cần bóng xa.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái. Dùng thay cho cách tạm ghi ở trên.

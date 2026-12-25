@@ -182,3 +182,4 @@ Người kể: Ông Bảy · Dài dự kiến: 41 phút
 - Đoàn có mười hai Chim Én nhưng phim chỉ xếp năm mẫu (01, 02, 05, 07, 10) và Trâu Sắt, các xe còn lại chỉ là đèn hậu.
 - Tiếng trẻ con ho ở cảnh 1: chưa có mã, chỉ là tiếng trong bóng tối.
 - Giọng tài xế nam và nữ: chưa có mã, viết cho họ im lặng.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-034 bé gái. Dùng thay cho cách tạm ghi ở trên.

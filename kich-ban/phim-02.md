@@ -183,3 +183,4 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - Ô sáng trắng trên mặt đường: dựng bằng vật liệu VL-058, không cần mã mới.
 - Chim bồ câu: chưa có mã sinh vật nhỏ; có thể thay bằng một cái mũ bỏ quên trên nóc.
 - Thùng phuy: KX-007 có sẵn thùng, nhân bản.
+- **Bổ sung 25/12/2026, đã có trong kho:** GIONG-023 người hàng xóm; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

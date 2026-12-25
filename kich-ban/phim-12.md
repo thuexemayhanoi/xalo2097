@@ -186,3 +186,4 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - Dấu chân dài 2 mét và dấu chân nhỏ trên tuyết: làm bằng vật liệu VL-036 lún, không có mã đạo cụ riêng.
 - Nồi ở cảnh 1 (DAOCU-120) và ắc quy (DAOCU-030) chưa xếp cho phim 12 trong Excel, dùng lại được.
 - Khúc cua đèo ở cảnh 14 và 15 quay bằng mép đồi của CANH-010; nếu cần đường đèo thật thì mượn CANH-011.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-035 bà cụ. Dùng thay cho cách tạm ghi ở trên.

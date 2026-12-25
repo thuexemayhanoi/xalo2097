@@ -208,3 +208,4 @@ Người kể: Khải · Dài dự kiến: 45 phút
 - Giọng người đàn bà bếp dầu, người mẹ, ông cụ chờ vợ: chưa có mã, viết bằng cử chỉ.
 - Cái móc áo, cái còi đồng, cái mền, đèn bàn, mười cái cốc và cái bát: đạo cụ nhỏ mang nghĩa, nên dựng riêng.
 - Cực quang: tạm lấy từ KX-025.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái, NGUOI-036 ông cụ; dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

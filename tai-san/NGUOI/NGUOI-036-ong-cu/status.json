@@ -1,0 +1,13 @@
+{
+  "ma": "NGUOI-036",
+  "cap": "V1",
+  "trang_thai": "Đạt",
+  "diem_qa": 40,
+  "qa": "Nhận ra ông cụ chống gậy; cao 1,53 m khi đứng còng, đáy chạm đất, mặt về -Y; tệp mở được, có xem thử và status.json; nguồn CC0 và tự dựng, không logo, không địa danh thật. Xét trên tệp V2.",
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "loi_con_lai": [
+    "Bản thô V1"
+  ],
+  "cap_nhat": "2026-12-25"
+}

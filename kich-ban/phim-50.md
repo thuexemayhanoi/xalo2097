@@ -173,3 +173,4 @@ Người kể: Khải · Dài dự kiến: 35 phút
 - KX-030: lớp sóng chưa ghép thẳng vào cảnh khác được; cảnh 8 dựng nước dâng trong CANH-004 riêng, quay từ nóc nhà.
 - Bãi đậu xe bảy tầng: ghép từ mô-đun phố của CANH-004.
 - Đồ của các phim khác lướt qua ở cảnh 13 chỉ là giày dép và bóng, không cần mẫu mới.
+- **Bổ sung 25/12/2026, đã có trong kho:** dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

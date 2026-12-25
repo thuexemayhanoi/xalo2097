@@ -176,3 +176,4 @@ Người kể: An · Dài dự kiến: 35 phút
 - Lưng robot ở độ nghiêng trên 14 độ, làng treo trên dây: CANH-031 mới nghiêng tới 5,4 độ, cần bản nghiêng mạnh.
 - Bản MAY-069 khum tay ra sau lưng và bản nằm thành đảo: cần thêm tư thế.
 - Sóng do con quái dâng lên dùng KX-021, chưa xếp cho phim 40.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái, NGUOI-035 bà cụ. Dùng thay cho cách tạm ghi ở trên.

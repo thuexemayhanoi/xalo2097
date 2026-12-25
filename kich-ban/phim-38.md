@@ -186,3 +186,4 @@ Người kể: Ông Bảy · Dài dự kiến: 35 phút
 - Đồng cỏ trắng và sương vàng ngoài bìa rừng (cảnh 11 đến 13): chưa có bối cảnh, dựng thêm quanh mép CANH-029.
 - Bản Robot Kiểm Lâm cháy rêu, mòn chân: cần biến thể của MAY-067.
 - Tấm biển sắt sơn tay: chữ mới, chưa có mã.
+- **Bổ sung 25/12/2026, đã có trong kho:** dân thành phố NGUOI-021, NGUOI-022 nay mỗi mã 8 người. Dùng thay cho cách tạm ghi ở trên.

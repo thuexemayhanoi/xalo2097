@@ -166,3 +166,4 @@ Người kể: Người gác đèo · Dài dự kiến: 42 phút
 - Chín hàng cọc giữ tuyết: đạo cụ đơn giản, chưa có mã.
 - Ca trà (DAOCU-121) chưa xếp cho phim 15, dùng lại được. Radio trong trạm dùng cụm máy có sẵn trên MAY-052.
 - Dân vùng băng và đứa bé không có giọng: viết để họ chỉ hành động.
+- **Bổ sung 25/12/2026, đã có trong kho:** NGUOI-033 bé trai, NGUOI-034 bé gái. Dùng thay cho cách tạm ghi ở trên.
