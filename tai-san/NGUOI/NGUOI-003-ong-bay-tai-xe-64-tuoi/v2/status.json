@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-003",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 152482,
   "chieu_cao_m": 1.654,
@@ -36,6 +36,40 @@
   "ram_dinh_mib": 1645.0,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-003",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG 1, NẶNG NHẤT] Râu đứng yên khi miệng cử động: nói O, Ô, U thì môi chìa ra, ria tách thành hai túm nằm ngoài môi; há to thì cằm chìm vào râu. Tệp do_them.py, hàm rau_soi, dòng cuối bo_xuong(s, q, 'jaw'). Còn 9 người dùng: 005, 010, 012, 013, 018, 019, 020, 027, 028. Sửa: gắn vào 'head' và cho râu theo cơ mặt đúng cách lông mày đang theo trong nen_ng.py hàm co_mat: mỗi sợi lấy tam giác da gần chân râu, lưu độ dời của các cơ 'mouth-*' thành thuộc tính điểm, rồi Geometry Nodes Set Position cộng độ dời × giá trị cơ (driver). Chưa thử cách sửa này.",
+    "[MÃ CHUNG 2, NẶNG] Cổ áo lót bị cắt bậc thang vuông ở yết hầu, thấy ở preview, can-mat và cả clip biểu cảm. Tệp do_them.py, hàm lot_nguc: đổi vật liệu theo từng mặt lưới thân nên mép răng vuông. Dính mọi người mặc male_casualsuit05: 006, 009, 011, 014, 015, 023, 024, 025, 027, 030, 031. Sửa: thay phần gán material_index bằng một lớp áo riêng T.lop(s, 'ao_lot', s.body, ...) vì hàm lop đã có bước nắn mép (vien=14), hoặc trộn vải và da bằng mặt nạ cong chữ U.",
+    "[MÃ CHUNG 3, VỪA] 'Mệt mỏi' gần như nhắm hẳn mắt ở cả hai người; 'đau đớn' ở Ông Bảy nhắm hẳn một mắt. Tệp bieu_cam.py: met_moi eye-closure .52 còn khoảng .30; dau_don eye-slit 1.0 còn khoảng .70. 'Quyết tâm' vẫn giống hơi cười: đổi mouth-elevation .10 thành mouth-depression khoảng .12.",
+    "[MÃ CHUNG 4, VỪA] Lông mày đen tuyền trên người râu tóc bạc, nên mặt trông khoảng 50 tuổi chứ không phải 64. Tệp ng_dan.py, hàm co_ban: mau_toc không áp vào lông mày. Sửa: khi mau_toc là BAC hoặc MUOI thì nhuộm vật liệu eyebrow001 theo màu đó.",
+    "[MÃ CHUNG 5, NHẸ] Mũ trơn như vỏ mũ bảo hiểm khi nhìn sau và bên; hai đầu lưỡi trai cắt cụt, thò mẩu xuống dưới mép mũ. Tệp do_them.py, hàm mu: giảm off, thêm đường may múi và nút đỉnh, vuốt lưỡi trai về 0 ở hai đầu.",
+    "[MÃ CHUNG 6, NHẸ] Mọi nhân vật đơn đi cùng một nhịp 26 khung và cùng biên độ tay, sải chỉ co theo chiều cao (xuat.py, hàm giao, chỉ số i luôn bằng 0). Nên cho mỗi người tham số riêng; ông 64 tuổi cần bước ngắn và chậm hơn.",
+    "[RIÊNG ÔNG BẢY] Da mặt còn mịn, nếp nhăn trán và khóe mắt gần như không thấy.",
+    "[RIÊNG ÔNG BẢY] Cổ áo khoác và áo trong cùng một màu gạch trơn, nhìn như một miếng đất nặn; nên đổi cổ áo sang da hoặc lót lông sẫm."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 12,
+    "ky_thuat": 10,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách 20 khung biểu cảm, 12 khung đoạn nói, 21 khung đi và ngồi, phóng to 8 khung ngồi. So với V1 và NGUOI-002.",
+    "Chép .blend ra thư mục khác rồi mở: 7/7 ảnh đã gói, còn dữ liệu. 151.106 tam giác hiện, 28.952 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y. Object nhân vật đều có tiền tố mã.",
+    "Xoay thử tay trái 50 độ: tay áo đi theo, bên phải đứng yên. Rig dùng được.",
+    "Đi: chân trụ trượt không quá 3,5 mm mỗi khung, đế lún sàn không quá 9 mm. Ngồi: quần lún ghế 19 mm, có khung tới 31 mm (358); đế giày đứng yên.",
+    "Tay: đứng và ngồi yên không xuyên; đi lấn áo tối đa 4 mm. Lúc đang hạ người (khung 347 đến 355) ngón tay lún vào bụng áo 16 đến 21 mm.",
+    "Râu gắn xương hàm nhưng xương hàm không có khóa, miệng há bằng cơ mặt. Chân râu lệch da: lúc nghỉ 0,4% sợi chìm quá 1 mm; khi nói A 12%, quát 13,5%, chỗ hở xa nhất cách da 13 mm.",
+    "Mắt chớp đều hai bên, 3 lần trong 10 giây. Dáng 'mệt mỏi': bắn tia đếm phần mắt lộ còn 0% so với bình thường, tức nhắm hẳn.",
+    "15 biểu cảm khác nhau về số đo, khoảng 11 cái đọc ra ngay, số còn lại bị râu và vành mũ che. Gần nhau nhất: ghê tởm với giận 3,1 mm; quyết tâm với mỉm cười 3,7 mm. Khẩu hình A, O, U, I phân biệt được.",
+    "Mũ không cắt vào sọ, không lòi tóc; mép mũ cách da 13 đến 24 mm.",
+    "Thu 160 px và đen trắng: vẫn ra ông râu bạc đội mũ, áo da nhiều túi, tách khỏi nền.",
+    "Đỉnh đầu cao 1,633 m khi đứng, mã đặt 1,66 m. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Các cách sửa nêu dưới đây rút ra từ đọc mã, chưa chạy thử. Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, clip đủ 24 hình thật mỗi giây (clip thử 12 hình, nhân đôi). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "159",
+  "cap_nhat": "2026-12-25"
 }
