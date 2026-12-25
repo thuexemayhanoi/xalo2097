@@ -594,3 +594,5 @@
 - V2 lô 172 (2026-12-25): Đạt NGUOI-024, NGUOI-025; Lỗi không; Chờ QA không. Đạt ≥70: 691 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 7 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 173 (2026-12-25): Đạt NGUOI-026, NGUOI-027; Lỗi không; Chờ QA không. Đạt ≥70: 693 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 5 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 174 (2026-12-25): Đạt NGUOI-028, NGUOI-029; Lỗi không; Chờ QA không. Đạt ≥70: 695 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 3 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 175 (2026-12-25): Đạt DAOCU-064; Lỗi không; Chờ QA không. Đạt ≥70: 695 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 3 · Tổng: 698. Kế tiếp: ?.
+- V2 lô 176 (2026-12-25): Đạt VL-025, VL-034, VL-046; Lỗi không; Chờ QA không. Đạt ≥70: 695 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 3 · Tổng: 698. Kế tiếp: ?.

@@ -1,0 +1,100 @@
+[
+ {
+  "ma": "VL-025",
+  "lan_kiem": 3,
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 14,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Bản đã chấm: VL-025.blend 419.413 byte, giờ ghi file 24/12/2026 12:51. Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+   "Mở .blend: mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1, mẫu chạm z = 0. 5 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút hoặc dây lỗi.",
+   "Dựng lại nhóm nút trong bộ nhớ từ script hiện tại: trùng 164 nút và 221 dây với .blend.",
+   "So điểm ảnh với bản lô 14: ba ảnh gần như trùng, lệch tối đa 1/255. Lần dựng lại không làm đổi hình.",
+   "Mặt rộng 20 m: tự tương quan cao nhất 0,167, không thấy ô lặp. Mối nối mẻ trải cách 3,6 m đúng cỡ làn đường. Đạt yêu cầu riêng của mã.",
+   "Do_ban, Do_xuoc, Ti_le, Hat_giong có nối. Do_gi không tác dụng và đã ghi trong status.json.",
+   "Thu còn 160 px: mảng đường có cọc tiêu còn đọc ra đường; cầu và tấm mẫu giống đá hoặc da đen. Đen trắng: tách khỏi nền.",
+   "Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem khi máy quay chuyển động và trong ánh sáng cảnh phim, chưa đo lại thời gian dựng."
+  ],
+  "loi_con_lai": [
+   "Đá dăm là hạt trắng tròn nhỏ, rải thưa như hạt xốp, thấy rõ ở can-canh. Cần đá góc cạnh, xếp dày, phủ nhựa đen.",
+   "Xước là nét cong mảnh như xước nhựa, không hợp mặt đường mới. Nên để Do_xuoc bằng 0.",
+   "Mảng đường mẫu có vân nhăn như da dập, không thấy đá.",
+   "Ảnh mặt rộng 20 m rất tối, độ sáng trung bình 34/255.",
+   "status.json ghi không còn lỗi, trong khi các lỗi trên đã được nêu từ lô 10 và lô 14."
+  ],
+  "nhan_xet": "Nhìn từ trung cảnh trở ra là đường nhựa mới, có mối nối và bụi hợp lý, không lộ lặp. Không quay sát mặt đường.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-034",
+  "lan_kiem": 2,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Bản đã chấm: VL-034.blend 387.967 byte, giờ ghi file 24/12/2026 12:54. Đã xem preview, can-canh, kiem-lap, kiem-cau-mat-phang và ảnh V1.",
+   "Mở .blend: mở được, hệ mét, tỉ lệ 1, 1.504 tam giác phần mẫu V1, đáy z = 0. 9 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút hoặc dây lỗi.",
+   "Dựng lại nhóm nút trong bộ nhớ từ script hiện tại: trùng 242 nút và 327 dây với .blend. Cả 6 thông số đều có nối.",
+   "So điểm ảnh với bản lô 14: ba ảnh gần như trùng, lệch tối đa 1/255. Lần dựng lại không làm đổi hình.",
+   "Mặt rộng 20 m: hàng đinh lặp đúng mỗi 0,6 m, ảnh thường chỉ thấy vệt ngang rất mờ, tăng tương phản mới rõ. Ván so le, đổi màu từng tấm. Không thấy ô vân lặp.",
+   "Thu còn 160 px và đổi đen trắng: vẫn ra vách và thùng ván gỗ.",
+   "Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa dựng thử với Khe = 0."
+  ],
+  "loi_con_lai": [
+   "Ba nan ngang của thùng gỗ bị khe đen cắt thành từng khúc, vân chạy ngang thân nan. Thấy ngay ở preview. Thanh ngang phải đặt Khe = 0 và xoay VL_uv theo chiều dài.",
+   "Chưa thật cũ: không mép sứt, mục hay rêu; bản bẩn chỉ bạc hơn một chút.",
+   "Khe đen đều nét như kẻ, vân là sọc dọc khá đều, đinh thẳng hàng ở mọi ván. Tránh cận cảnh.",
+   "Còn ảnh cũ kiem-cau-mat-phang.png không khớp vật liệu hiện tại (cầu nâu trơn, không vân). Nên xóa.",
+   "status.json ghi không còn lỗi, chưa ghi giới hạn hướng vân cho thanh ngang."
+  ],
+  "nhan_xet": "Vách, sàn và thùng ván đọc ra ngay, đinh gỉ chảy vệt có lý do. Dùng được ở trung cảnh cho vách và sàn; nan ngang phải chỉnh trước.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "VL-046",
+  "lan_kiem": 3,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 13,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Bản đã chấm: VL-046.blend 412.011 byte, giờ ghi file 24/12/2026 12:47. Đã xem preview, can-canh, kiem-lap, kiem-cau-mat-phang và ảnh V1.",
+   "Mở .blend: mở được, hệ mét, tỉ lệ 1, 6.008 tam giác phần mẫu V1, đáy z = 0. 11 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút hoặc dây lỗi.",
+   "Dựng lại nhóm nút trong bộ nhớ từ script hiện tại: trùng 156 nút và 217 dây với .blend. Cả 5 thông số đều có nối.",
+   "So điểm ảnh với bản lô 15: ba ảnh gần như trùng, lệch tối đa 2/255. Lần dựng lại không làm đổi hình.",
+   "Ảnh giao chỉ rộng 20 m, Excel yêu cầu 50 m. Tự dựng một ảnh 50 m (480×270, 8 mẫu): tự tương quan cao nhất 0,051, không lộ vết lặp. Phần 50 m đạt theo ảnh của người kiểm.",
+   "Preview: có mép vũng, nền ẩm, bóng cọc tiêu phản chiếu, màng dầu cầu vồng. Mặt nước không có xước.",
+   "Thu còn 160 px và đổi đen trắng: vũng tách rõ khỏi nền, nhưng mảng sàn hơi giống vải rằn ri.",
+   "Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem khi máy quay chuyển động và trong ánh sáng cảnh phim."
+  ],
+  "loi_con_lai": [
+   "Vũng chỉ cỡ khoảng 1 m và rải đều. Ở mặt 20 m và 50 m thành nền đốm đen xám, không đọc ra vũng nước. Cảnh rộng cần tăng Ti_le hoặc đặt vũng có chủ ý.",
+   "Màng dầu bản bẩn phủ kín và dày màu, giống vân đá mã não ở can-canh. Nên để dầu thành vệt loang mỏng.",
+   "Do_gi từ 0,5 trở lên đen kín cả mặt; khoảng dùng được chỉ khoảng 0,1 đến 0,3. Hồ sơ chưa ghi.",
+   "Mảng nền ẩm ở mép trước nửa bẩn chói trắng, mất chi tiết ở preview.",
+   "Hồ sơ thiếu ảnh mặt rộng 50 m, còn ảnh cũ kiem-cau-mat-phang.png không khớp vật liệu hiện tại, status.json ghi không còn lỗi."
+  ],
+  "nhan_xet": "Nhìn gần ra ngay vũng nước dính dầu, phản chiếu tốt, không lộ lặp. Hợp vũng cục bộ ở trung cảnh, chưa hợp phủ cả sân rộng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

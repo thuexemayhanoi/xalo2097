@@ -1,8 +1,8 @@
 {
   "ma": "VL-046",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -59,6 +59,34 @@
   "thong_so_khong_tac_dung": [],
   "ram_dinh_mib": 807.2,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-25",
+  "loi_con_lai": [
+    "Vũng chỉ cỡ khoảng 1 m và rải đều. Ở mặt 20 m và 50 m thành nền đốm đen xám, không đọc ra vũng nước. Cảnh rộng cần tăng Ti_le hoặc đặt vũng có chủ ý.",
+    "Màng dầu bản bẩn phủ kín và dày màu, giống vân đá mã não ở can-canh. Nên để dầu thành vệt loang mỏng.",
+    "Do_gi từ 0,5 trở lên đen kín cả mặt; khoảng dùng được chỉ khoảng 0,1 đến 0,3. Hồ sơ chưa ghi.",
+    "Mảng nền ẩm ở mép trước nửa bẩn chói trắng, mất chi tiết ở preview.",
+    "Hồ sơ thiếu ảnh mặt rộng 50 m, còn ảnh cũ kiem-cau-mat-phang.png không khớp vật liệu hiện tại, status.json ghi không còn lỗi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 16,
+    "vat_lieu_chi_tiet": 16,
+    "phong_cach": 13,
+    "ky_thuat": 13,
+    "ho_so": 7
+  },
+  "bang_chung_qa": [
+    "Bản đã chấm: VL-046.blend 412.011 byte, giờ ghi file 24/12/2026 12:47. Đã xem preview, can-canh, kiem-lap, kiem-cau-mat-phang và ảnh V1.",
+    "Mở .blend: mở được, hệ mét, tỉ lệ 1, 6.008 tam giác phần mẫu V1, đáy z = 0. 11 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút hoặc dây lỗi.",
+    "Dựng lại nhóm nút trong bộ nhớ từ script hiện tại: trùng 156 nút và 217 dây với .blend. Cả 5 thông số đều có nối.",
+    "So điểm ảnh với bản lô 15: ba ảnh gần như trùng, lệch tối đa 2/255. Lần dựng lại không làm đổi hình.",
+    "Ảnh giao chỉ rộng 20 m, Excel yêu cầu 50 m. Tự dựng một ảnh 50 m (480×270, 8 mẫu): tự tương quan cao nhất 0,051, không lộ vết lặp. Phần 50 m đạt theo ảnh của người kiểm.",
+    "Preview: có mép vũng, nền ẩm, bóng cọc tiêu phản chiếu, màng dầu cầu vồng. Mặt nước không có xước.",
+    "Thu còn 160 px và đổi đen trắng: vũng tách rõ khỏi nền, nhưng mảng sàn hơi giống vải rằn ri.",
+    "Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem khi máy quay chuyển động và trong ánh sáng cảnh phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 3,
+  "lo_v2": "176"
 }

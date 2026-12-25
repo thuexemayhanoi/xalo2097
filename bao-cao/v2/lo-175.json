@@ -1,0 +1,35 @@
+[
+ {
+  "ma": "DAOCU-064",
+  "lan_kiem": 3,
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 14,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Bản đã chấm: DAOCU-064.blend 626.864 byte, giờ ghi file 23/12/2026 20:39. Đã xem preview, goc-2, can-canh và ảnh V1.",
+   "Mở .blend bằng kiem_ky_thuat.py: mở được, hệ mét, tỉ lệ 1, 19.656 tam giác (trần 20.000), 7,371×3,672×2,146 m, đáy z = 0. 28 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút lỗi.",
+   "Đúng yêu cầu: có lều mới xanh và lều cũ nâu bạc, chữ LỀU SỐ 9 là nhãn hư cấu. Mỗi lều khoảng 2,5×2,9×2,1 m, hợp cỡ người.",
+   "So điểm ảnh với bản lô 33: preview và goc-2 trùng hoàn toàn; can-canh là ảnh mới, đặt đúng gần cửa lều. Lỗi ảnh cận cũ đã hết.",
+   "Đo tia: 25/25 điểm mép trên của cả bốn vách bên cao hơn mặt mái 1,4 đến 34,1 mm. Từ máy can-canh thấy trực tiếp 16/25 điểm ở vách trái lều cũ.",
+   "Đo chữ: 6/206 đỉnh ở mỗi lều không có vải phía sau, nằm ở dấu chữ. Kèo không xuyên mái (0/304 điểm mỗi bên). Chân vách cách đất 0,5 mm.",
+   "Thu còn 160 px và đổi đen trắng: vẫn ra hai lều bạt, tách khỏi nền.",
+   "Chưa kiểm: chưa chạy lại script, chưa ghép cùng khung với Trâu Sắt, chưa xem trong ánh sáng cảnh phim, chưa xuất GLB."
+  ],
+  "loi_con_lai": [
+   "Mép trên bốn vách bên (bat_suon, .001, .002, .003) đâm lên khỏi mái tới 34 mm, hiện thành dải sáng lượn sóng dọc diềm mái ở preview và can-canh. Hạ mép vách khoảng 40 mm. Hồ sơ chưa ghi.",
+   "Dấu của chữ Ề và Ố thò lên khỏi mép diềm mái ở cả hai lều. Chữ trên lều cũ nhỏ và mờ, khó đọc ở preview.",
+   "Hai tấm mái chỉ chạm nhau ở nóc, lộ cây kèo thành vệt sáng ở goc-2 và vệt gỉ ở preview. Nên phủ một dải bạt nóc.",
+   "Lòng lều đen đặc, có vệt sáng mảnh quanh chân vách. Quay trong lều cần đèn riêng.",
+   "Vật liệu thủ tục chưa nướng ra ảnh: xuất GLB sẽ mất gỉ, xước, bẩn."
+  ],
+  "nhan_xet": "Bạt, miếng vá, khuy, cửa cuộn và dây neo ra đúng chất lều cũ. Dùng được ở trung cảnh; tránh cận sát mép mái cho tới khi hạ vách bên.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -1,8 +1,8 @@
 {
   "ma": "VL-025",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 82,
   "seed": 11,
   "nguon": "Shader thủ tục tự viết (cong-cu/v2/vl), nâng từ bản V1; không dùng ảnh hoặc tài nguyên tải về",
   "giay_phep": "Thuộc chủ dự án",
@@ -61,6 +61,34 @@
   ],
   "ram_dinh_mib": 808.5,
   "giu_nguyen": "Tên vật liệu, object V1, vị trí, gốc và tỉ lệ V1",
-  "cap_nhat": "2026-12-23",
-  "loi_con_lai": []
+  "cap_nhat": "2026-12-25",
+  "loi_con_lai": [
+    "Đá dăm là hạt trắng tròn nhỏ, rải thưa như hạt xốp, thấy rõ ở can-canh. Cần đá góc cạnh, xếp dày, phủ nhựa đen.",
+    "Xước là nét cong mảnh như xước nhựa, không hợp mặt đường mới. Nên để Do_xuoc bằng 0.",
+    "Mảng đường mẫu có vân nhăn như da dập, không thấy đá.",
+    "Ảnh mặt rộng 20 m rất tối, độ sáng trung bình 34/255.",
+    "status.json ghi không còn lỗi, trong khi các lỗi trên đã được nêu từ lô 10 và lô 14."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 16,
+    "ty_le_dang_chuyen_dong": 17,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 14,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Bản đã chấm: VL-025.blend 419.413 byte, giờ ghi file 24/12/2026 12:51. Đã xem preview, can-canh, kiem-lap và ảnh V1.",
+    "Mở .blend: mở được, hệ mét, tỉ lệ 1, 4.804 tam giác phần mẫu V1, mẫu chạm z = 0. 5 object V1 còn đủ, không lệch. Mọi object có tiền tố mã. Không dùng ảnh ngoài, không nút hoặc dây lỗi.",
+    "Dựng lại nhóm nút trong bộ nhớ từ script hiện tại: trùng 164 nút và 221 dây với .blend.",
+    "So điểm ảnh với bản lô 14: ba ảnh gần như trùng, lệch tối đa 1/255. Lần dựng lại không làm đổi hình.",
+    "Mặt rộng 20 m: tự tương quan cao nhất 0,167, không thấy ô lặp. Mối nối mẻ trải cách 3,6 m đúng cỡ làn đường. Đạt yêu cầu riêng của mã.",
+    "Do_ban, Do_xuoc, Ti_le, Hat_giong có nối. Do_gi không tác dụng và đã ghi trong status.json.",
+    "Thu còn 160 px: mảng đường có cọc tiêu còn đọc ra đường; cầu và tấm mẫu giống đá hoặc da đen. Đen trắng: tách khỏi nền.",
+    "Chưa kiểm: chưa ghép cùng khung với Trâu Sắt, chưa xem khi máy quay chuyển động và trong ánh sáng cảnh phim, chưa đo lại thời gian dựng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 3,
+  "lo_v2": "176"
 }
