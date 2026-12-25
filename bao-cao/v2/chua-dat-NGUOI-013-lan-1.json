@@ -1,0 +1,40 @@
+[
+ {
+  "ma": "NGUOI-013",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 6
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách khung clip đi ngồi và clip biểu cảm; đặt cạnh bản V1 và ảnh Trâu Sắt. Không dựng thêm ảnh thử.",
+   "Đúng vai: ông già râu bạc, nón lá rộng có quai, áo vải nâu, khăn thắt lưng gạch, gậy cần số núm đen. Thu 160 px và đen trắng vẫn nhận ra nhờ nón và gậy, nhưng mặt là một mảng đen. V1 đã Đạt trong Excel.",
+   "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 143.024 tam giác (tính cả phòng nền), 30.108 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, thân cao 1,65 m. Object nhân vật đều có tiền tố mã.",
+   "Mặt quá tối: độ sáng vùng mặt trên bieu-cam-15 là 0,15, vùng mắt và mày 0,09; NGUOI-012 là 0,42 và NGUOI-010 là 0,41. Mức khác nhau giữa các ô chỉ bằng khoảng một phần ba của 012. Các ô bình thường, mỉm cười, buồn, khóc nén, mệt, nghi ngờ, quyết tâm gần như không phân biệt được. can-mat và khau-hinh cũng tối.",
+   "Bản thân cơ mặt tốt: 15 biểu cảm khác nhau từ 3,1 mm trở lên, chớp mắt 3 lần, 16 khẩu hình khác nhau từ 2,3 mm. Lỗi nằm ở ánh sáng ảnh giao, không ở rig.",
+   "Nếp nhăn vẽ lệch xuống 43 mm so với mắt (NGUOI-012 chỉ lệch 2 mm): nếp trán nằm vắt qua sống mũi, vết chân chim nằm giữa má như vết cào. Thấy rõ ở can-mat và cả clip.",
+   "Gậy lúc ngồi (khung 331 đến 391): đứng một mình, đáy cách sàn 100 mm, không tựa vào đâu, cách tay 115 đến 282 mm. Lúc đi: đáy gậy lên xuống từ chìm sàn 57 mm tới cao 88 mm, luôn thẳng đứng và lướt theo tay.",
+   "Tay không nắm núm gậy: tâm núm lệch 35 mm ra ngoài và 20 mm xuống dưới so với tâm vòng ngón, chỉ 9 trên 60 hướng quanh núm gặp bàn tay; một phần núm cắm vào da tới 8 mm.",
+   "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung, đế lún tối đa 8 mm. Lúc ngồi xuống giày đứng yên (dưới 3 mm). Mông lún thùng 15 mm, lúc chạm 26 mm. Tay với áo sạch, chỉ khung 363 chìm 4 đến 5 mm.",
+   "Nón: không cắt da, không cắt áo, không sợi tóc nào xuyên nón ở 11 khung đã đo; quai không chìm vào da. Gốc râu bám da, xa nhất 4 mm. Khăn thắt lưng cách áo trung vị 10 mm, sau lưng hở tới 29 mm.",
+   "Nguồn MakeHuman/MPFB CC0 và phần tự dựng có ghi. Không logo, cờ, địa danh thật.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, kết quả của mã đèn mới (commit 6b40cae). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT CỦA MÃ NÀY] Mặt chìm đen dưới vành nón, khoảng nửa số biểu cảm không đọc được. Mã đã sửa ở commit 6b40cae (xuat.py đèn hat_vanh, ng_phu.py n013 N.vanh = .8) nhưng bản giao dựng trước đó. Sửa: dựng lại 013 rồi đo vùng mặt trên bieu-cam-15, cần khoảng 0,30 trở lên và mắt, mày đọc được.",
+   "[MÃ CHUNG] Nếp nhăn lệch chỗ khi hình thể khác dáng gốc. nen_ng.py da() (dòng 226) tính tâm mắt c.z theo hình đã trộn, nhưng khoa_hoa_van (dòng 136) đổi toạ độ sang rest_position là dáng Basis chưa trộn. Sửa: ghi hinh_goc(s) thành thuộc tính vectơ, ví dụ da_goc, và cho riêng nhánh nếp nhăn đọc thuộc tính đó thay cho đầu ra T. Các mã khác có nep cũng nên đo lại. Chưa thử.",
+   "[MÃ CHUNG + RIÊNG] Gậy lơ lửng 10 cm khi ngồi. ng_phu.py n013: dat z .865 cao hơn chiều dài gậy; hạ còn khoảng .765 và nghiêng tựa vào thùng, hoặc giữ gậy trong tay khi ngồi. Nên cho phu_kien.py cam() (dòng 94) tự tính z từ điểm thấp nhất của vật sau khi nghiêng.",
+   "[MÃ CHUNG + RIÊNG] Tay không ôm núm gậy. ng_phu.py n013: dời lưới gậy khoảng 35 mm về phía thân và 20 mm lên để tâm núm vào tâm vòng ngón, mở ngón theo núm bán kính 25 mm; rồi đo lại chỗ xuyên.",
+   "[MÃ CHUNG] Gậy khi đi không chống đất. phu_kien.py cam(): với vật chống, khoá đáy gậy tại điểm chạm sàn trong nửa bước rồi nhấc sang điểm sau, thân gậy hướng từ đáy tới tay (thêm DAMPED_TRACK). Tối thiểu không cho đáy xuống dưới z = 0.",
+   "[RIÊNG, NHẸ] Quai nón gấp khúc và cụt vào râu (ng_phu.py n013, L.tube 7 điểm: thêm điểm cho cong, vòng dưới cằm). Khăn thắt lưng là vòng cứng trơn, không nút, hở sau lưng: giảm off, thêm nút buộc và hai đuôi khăn. Áo trơn, không cúc."
+  ],
+  "nhan_xet": "Chưa đạt ngưỡng 70. Dáng và ý tưởng tốt: nón, râu bạc, gậy cần số nhận ra ngay, đi và ngồi sạch. Trả lại vì ảnh biểu cảm quá tối không đọc được, nếp nhăn vẽ lệch 43 mm và gậy lơ lửng, không nằm trong tay. Sửa ba lỗi đầu và chỗ cầm gậy rồi dựng lại; phần còn lại giữ nguyên.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
