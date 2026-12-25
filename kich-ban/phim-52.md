@@ -115,7 +115,7 @@ Người kể: Thầy Lâm · Dài dự kiến: 37 phút
 ### 11. Cái này hư? · 140 giây
 
 - **Nơi, giờ, thời tiết:** cùng chỗ, gần sáng.
-- **Món dùng:** CANH-040, MAY-045, NGUOI-005, DAOCU-126, DAOCU-009, VL-006, VL-058, SFX-044, SFX-121, NHAC-007
+- **Món dùng:** CANH-040, MAY-045, NGUOI-005, DAOCU-126, DAOCU-009, VL-006, VL-058, SFX-044, SFX-121, NHAC-013
 - **Chuyện:** Các vòng tròn đã tản. Con trắng còn lại, ngồi quay lưng, nắp lưng mở. Khe sáng của nó chớp gấp một nhịp lạ, và mỗi lần chớp tay nó giật, muốn đứng dậy, muốn đi về phía bắc. Nó giữ chặt cái ghế. Nó thò tay ra sau, chỉ một hạt sáng xanh cắm sâu cạnh gáy, rồi viết lên vách: CÁI NÀY HƯ? Thầy Lâm nhìn. Hạt ấy chạy tốt, tốt hơn mọi thứ trong xưởng của ông. Ông cầm cây tua vít nhỏ nhất. Tay run, mũi vít gõ lách cách lên vỏ trắng, không vào nổi khe. Con trắng đưa tay ra sau, nắm cổ tay ông. Nó giữ cho ông khỏi run. Hai bàn tay cùng vặn. Hạt xanh rơi xuống đất, tắt.
 - **Máy quay:** sát hai bàn tay, một nhăn một trắng, trên cây tua vít; hạt sáng rơi khỏi khung.
 - **Thoại chính:**

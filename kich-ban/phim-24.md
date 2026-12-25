@@ -88,16 +88,16 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - **Nơi, giờ, thời tiết:** trên tháp quan sát của Trâu Sắt, đêm giả sập xuống trong bốn giây.
 - **Món dùng:** CANH-020, MAY-006, NGUOI-001, NGUOI-012, DAOCU-082, DAOCU-081, VL-058, NHAC-021
-- **Chuyện:** Trời tắt để đổi giờ. Trong mấy giây tối, Khải đã leo lên đỉnh tháp. Anh thấy hết: con đường là một cái vành khép kín, trên vành có mười bốn trạm thu phí giống hệt nhau sáng đèn, trạm nào cũng đề số 14. Giữa hai trạm là một đoạn đường, trên mỗi đoạn có một cặp đèn pha đang chạy rất chậm, đều, một mình. Mười hai cặp. Anh nhận ra cái đèn trái mờ hơn đèn phải của xe số chín. Đoàn đi tìm anh, và bị nhốt hết ở đây, xe nào cũng tưởng chỉ có mình. Rồi trời bật sáng, chỉ còn đường và nắng.
+- **Chuyện:** Trời tắt để đổi giờ. Trong mấy giây tối, Khải đã leo lên đỉnh tháp. Anh thấy hết: con đường là một cái vành khép kín, trên vành có mười bốn trạm thu phí giống hệt nhau sáng đèn, trạm nào cũng đề số 14. Giữa hai trạm là một đoạn đường, trên mỗi đoạn có một cặp đèn pha đang chạy rất chậm, đều, một mình. Mười cặp. Anh nhận ra cái đèn trái mờ hơn đèn phải của xe số chín. Đoàn đi tìm anh, và bị nhốt hết ở đây, xe nào cũng tưởng chỉ có mình. Rồi trời bật sáng, chỉ còn đường và nắng.
 - **Máy quay:** từ sau lưng Khải trên tháp, ngửa lùi ra cho tới khi vành đường sáng trọn trong khung, anh nhỏ bằng một con ốc trên cái mâm.
 - **Thoại chính:**
-  - Khải: "Mười hai. Đủ hết. Lần đầu tôi ghét đếm đủ."
+  - Khải: "Mười. Đủ hết. Lần đầu tôi ghét đếm đủ."
 
 ### 9. Vòng 8, 9, 10 · 135 giây
 
 - **Nơi, giờ, thời tiết:** đường khép kín, nắng, tối, nắng, nối nhau không nghỉ.
 - **Món dùng:** CANH-020, MAY-006, MAY-022, NGUOI-001, NGUOI-012, DAOCU-088, DAOCU-085, DAOCU-087, DAOCU-076, SFX-161, SFX-162
-- **Chuyện:** Vòng 8: Khải húc đổ cả barie, vòng sau barie mới y nguyên. Vòng 9: anh bật còi liên tục, mười hai tiếng còi khác đáp lại, rồi bị tiếng nhạc chờ của trạm lấp đi. Vòng 10: không ai nói gì, nón, ghế, máy bán hàng, đèn đỏ. Trưởng băng bắt đầu tự đọc trước từng thứ theo nhịp như người tụng kinh. Hình ảnh mỗi lúc một ngắn, thiếu dần: cái ghế chờ chỉ còn ba chân, máy bán hàng nháy ô khác, chiếc bóng của họ biến mất.
+- **Chuyện:** Vòng 8: Khải húc đổ cả barie, vòng sau barie mới y nguyên. Vòng 9: anh bật còi liên tục, mười tiếng còi khác đáp lại, rồi bị tiếng nhạc chờ của trạm lấp đi. Vòng 10: không ai nói gì, nón, ghế, máy bán hàng, đèn đỏ. Trưởng băng bắt đầu tự đọc trước từng thứ theo nhịp như người tụng kinh. Hình ảnh mỗi lúc một ngắn, thiếu dần: cái ghế chờ chỉ còn ba chân, máy bán hàng nháy ô khác, chiếc bóng của họ biến mất.
 - **Máy quay:** ba lần cùng một khung trên mui xe, mỗi lần cắt nhanh hơn và lệch sang trái một chút.
 - **Thoại chính:**
   - Trưởng băng: "Nón. Ghế. Máy nước. Đèn đỏ. Xe trắng. Tới nhà."
@@ -136,7 +136,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - **Nơi, giờ, thời tiết:** cả vành đường, trời hỏng dần.
 - **Món dùng:** CANH-020, MAY-006, MAY-022, NGUOI-001, NGUOI-012, KX-032, VL-058, SFX-150, SFX-147, GIONG-006, NHAC-007
-- **Chuyện:** Mười ba chiếc xe chạy lùi nối đuôi nhau trên một cái vành tròn. Bảng số tụt: sáu, năm, bốn. Mỗi số tụt là một ô trời tắt. Mặt trời nhấp nháy rồi rơi xuống như bóng đèn đứt dây. Núi tắt. Sa mạc tắt. Hình người trắng hiện cùng lúc trên cả mười bốn bảng điện, chạy theo họ từ bảng này sang bảng khác, vẫn chắp tay. Những con bu lông, vỏ hộp, thanh barie gãy của mười mấy vòng trước hiện lại trên mặt đường, đúng chỗ, theo thứ tự ngược.
+- **Chuyện:** Mười một chiếc xe chạy lùi nối đuôi nhau trên một cái vành tròn. Bảng số tụt: sáu, năm, bốn. Mỗi số tụt là một ô trời tắt. Mặt trời nhấp nháy rồi rơi xuống như bóng đèn đứt dây. Núi tắt. Sa mạc tắt. Hình người trắng hiện cùng lúc trên cả mười bốn bảng điện, chạy theo họ từ bảng này sang bảng khác, vẫn chắp tay. Những con bu lông, vỏ hộp, thanh barie gãy của mười mấy vòng trước hiện lại trên mặt đường, đúng chỗ, theo thứ tự ngược.
 - **Máy quay:** từ giữa vành đường dâng thẳng lên, đoàn xe lùi thành một vòng đèn trắng, các ô trời quanh nó tắt dần cho tới khi chỉ còn vòng đèn ấy.
 - **Thoại chính:**
   - Điều Phối: "Đề nghị quý khách không trả lại những gì đã sử dụng."
@@ -155,7 +155,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - **Nơi, giờ, thời tiết:** ngoài trạm, bình minh thật, gió.
 - **Món dùng:** CANH-020, MAY-006, NGUOI-001, NGUOI-012, VL-016, SFX-161, NHAC-001
-- **Chuyện:** Mười ba xe đứng im. Khải xem đồng hồ: bốn giờ mười, đúng lúc họ đi vào cộng thêm mười phút. Mọi thứ khớp. Rồi anh thấy cây cột sắt ngoài cổng, chỗ hồi vào anh lỡ quẹt cản trúng. Vết quẹt đó lúc ấy sáng trắng. Giờ nó nâu sẫm, bong vảy. Anh lấy móng tay cạo, đưa lên mũi ngửi. Cát đã lấp quá nửa cái biển đề XĂNG. Kim xăng vẫn đầy: cái trạm trả giờ, quên đòi lại xăng. Trưởng băng nhìn trời thật, sờ râu, không hỏi.
+- **Chuyện:** Mười một xe đứng im. Khải xem đồng hồ: bốn giờ mười, đúng lúc họ đi vào cộng thêm mười phút. Mọi thứ khớp. Rồi anh thấy cây cột sắt ngoài cổng, chỗ hồi vào anh lỡ quẹt cản trúng. Vết quẹt đó lúc ấy sáng trắng. Giờ nó nâu sẫm, bong vảy. Anh lấy móng tay cạo, đưa lên mũi ngửi. Cát đã lấp quá nửa cái biển đề XĂNG. Kim xăng vẫn đầy: cái trạm trả giờ, quên đòi lại xăng. Trưởng băng nhìn trời thật, sờ râu, không hỏi.
 - **Máy quay:** từ mặt đồng hồ trên cổ tay đổi nét sang vết gỉ trên cột, ngón tay anh làm thước.
 - **Thoại chính:**
   - Khải: "Gỉ tới màu này là hai tuần. Thép không biết nịnh."
@@ -182,7 +182,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 ## Món còn thiếu
 
-- Đoàn Chim Én trong phim này chỉ hiện bằng mười hai cặp đèn pha ở xa, vì xe và tài xế không xếp cho phim 24. Muốn quay gần thì phải bổ sung cột Phim dùng.
+- Đoàn Chim Én trong phim này chỉ hiện bằng mười cặp đèn pha ở xa (xe 03 và 07 còn lạc từ mùa băng), vì xe và tài xế không xếp cho phim 24. Muốn quay gần thì phải bổ sung cột Phim dùng.
 - Đồng hồ đeo tay lên dây cót và biên lai: chưa có mã.
 - Vỏ đồ hộp rỗng: DAOCU-055 chưa xếp cho phim 24.
 - Khung sắt và máy chủ sau bầu trời giả: dựng bằng vật liệu có sẵn, chưa có bối cảnh riêng.

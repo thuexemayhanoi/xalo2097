@@ -1,6 +1,6 @@
 # Phim 19: Cơ Giáp Sư Về Hưu Và Con Robot Bị Bỏ Quên
 
-Người kể: Thầy Lâm · Dài dự kiến: 42 phút
+Người kể: Thầy Lâm · Dài dự kiến: 44 phút
 
 ## Bốn dòng
 
@@ -20,7 +20,7 @@ Người kể: Thầy Lâm · Dài dự kiến: 42 phút
 - **Chuyện:** Một ông già kính dày, xách cặp lồng cơm, đứng trước cánh cửa sắt cao năm mét đóng băng kín. Ông phủi vai, vuốt tóc, gõ cửa. Gõ như gõ nhà người quen. Không ai trả lời, dĩ nhiên. Nhà máy đóng cửa đã mười bốn năm. Ông quay lưng bước đi. Dưới khe cửa sau lưng ông lóe lên một vệt sáng xanh trắng. Tắt. Rồi lóe nữa. Ở bên trong có ai đó vẫn đang làm việc.
 - **Máy quay:** đứng yên sau lưng ông, ông quay mặt về phía ống kính bước ra khỏi khung, để lại khe cửa chớp sáng.
 - **Thoại chính:**
-  - Thầy Lâm (kể): "Tôi hẹn nó thứ Hai. Tôi không nói thứ Hai nào."
+  - Thầy Lâm (kể): "Tôi hẹn thứ Hai quay lại. Rồi thứ Hai nào tôi cũng kẹt chuyện này chuyện kia."
 
 ### 2. Đường hàn quen mặt · 180 giây
 

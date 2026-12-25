@@ -1,6 +1,6 @@
 # Phim 12: Đoàn Xe Xuyên Kỷ Băng Hà: Dấu Chân Dài 2 Mét
 
-Người kể: Ông Bảy · Dài dự kiến: 35 phút
+Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 ## Bốn dòng
 

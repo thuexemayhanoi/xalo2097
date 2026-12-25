@@ -20,7 +20,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Mười hai chiếc xe đậu thành hàng, không chiếc nào giống chiếc nào, chỉ giống con chim én sơn tay trên cửa. Ông Bảy đi dọc hàng, gõ nắp máy từng chiếc bằng cái cán dao lốp. Gõ chiếc nào, chiếc đó kéo còi. Tiếng thứ nhất dày như tàu thủy. Tiếng thứ tư là còi xe buýt cụt hơi. Tiếng thứ mười là cái nắp nồi. Ông gõ tới chiếc thứ chín. Không có tiếng nào. Ông gõ lại. Trên đầu họ, bầu trời có một đường ráp, và đường ráp ấy đang hạ xuống.
 - **Máy quay:** đi lùi trước mặt ông Bảy dọc hàng xe, mỗi tiếng còi một cái đầu xe lọt vào khung; dừng ở chiếc thứ chín rồi ngước lên vòm.
 - **Thoại chính:**
-  - Ông Bảy (kể): "Chạy đêm nhiều, tui không nhớ mặt xe. Tui nhớ tiếng còi. Hôm đó tui đếm được có mười một."
+  - Ông Bảy (kể): "Chạy đêm nhiều, tôi không nhớ mặt xe. Tôi nhớ tiếng còi. Hôm đó tôi đếm được có mười một."
 
 ### 2. Xe số chín · 120 giây
 
@@ -37,12 +37,12 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** gầm cầu vượt, nơi bốn mươi người trú, ba giờ rưỡi.
 - **Món dùng:** CANH-006, MAY-002, MAY-009, MAY-012, MAY-025, NGUOI-001, NGUOI-002, NGUOI-003, NGUOI-021, NGUOI-022, DAOCU-026, DAOCU-030, SFX-009, SFX-168, NHAC-032
-- **Chuyện:** Khải mới về tới đêm qua, nằm dưới gầm Trâu Sắt, bốn mươi người ngồi quanh như đợi xe đò. Ông Bảy gõ cán dao vào cản xe cong. Hai người đã nghe tên nhau: chuyến xe đưa ông ra vành đai mấy hôm trước có ghé gara của Khải mua cái cần gạt nước, trả thiếu. Ông trả tiền cái cần gạt trước. Rồi ông nói cần một thợ. Khải nói xe anh biết nói. Ông Bảy gật, ừ, xe ông cũng nói, có điều nó nói tục. Khải nhìn chiếc xe tải của mình, đợi nó lên tiếng. Nó im. An nhìn Khải, không cười, hỏi anh ngủ được mấy tiếng rồi.
+- **Chuyện:** Khải mới về tới đêm qua, nằm dưới gầm Trâu Sắt, bốn mươi người ngồi quanh như đợi xe đò. Ông Bảy gõ cán dao vào cản xe cong. Hai người đã nghe tên nhau: chuyến xe đưa ông ra vành đai mấy hôm trước có ghé gara của Khải mua cái cần gạt nước, trả thiếu tiền. Ông trả tiền cái cần gạt trước. Rồi ông nói cần một thợ. Khải nói xe anh biết nói. Ông Bảy gật, ừ, xe ông cũng nói, có điều nó nói tục. Khải nhìn chiếc xe tải của mình, đợi nó lên tiếng. Nó im. An nhìn Khải, không cười, hỏi anh ngủ được mấy tiếng rồi.
 - **Máy quay:** thấp dưới gầm xe cùng Khải, thấy đôi giày ông Bảy đứng ngoài; trườn ra theo Khải tới khi cả đám người lọt khung.
 - **Thoại chính:**
-  - Khải: "Xe cháu nói được. Mấy hôm nay nó không nói."
-  - Ông Bảy: "Ừ. Vợ chồng tui cũng vậy hoài."
-  - An: "Tối nay vòm chạm đất. Hai bác cháu nói chuyện lẹ giùm."
+  - Khải: "Xe con nói được. Mấy hôm nay nó không nói."
+  - Ông Bảy: "Ừ. Vợ chồng tôi cũng vậy hoài."
+  - An: "Tối nay vòm chạm đất. Hai người nói chuyện nhanh giùm."
 
 ### 4. Ba giờ năm mươi phút · 150 giây
 
@@ -62,7 +62,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Mười hai xe và Trâu Sắt lăn bánh, xe chín dẫn đầu, bốn mươi cây số giờ. Phía sau cáu kỉnh, còi réo. Đi được mười phút, họ gặp người đi bộ. Mỗi xe vớt vài người, vì chạy chậm nên vớt được không cần dừng. Xe buýt chật, tới xe bếp, tới thùng xe ben. Người ta ngồi trên lưng xe chín ôm nhau, và thằng nhỏ lái xe thẳng lưng lên hẳn. Tài xế xe sáu thôi bóp còi.
 - **Máy quay:** bay ngang dọc đoàn xe, tay từ thùng xe chìa xuống kéo người đi bộ lên; dừng ở thằng nhỏ ngồi thẳng lưng.
 - **Thoại chính:**
-  - Ông Bảy (kể): "Hồi mới vô nghề, ông tài già dạy tui vậy. Thằng chậm đi trước thì không ai bị bỏ. Thằng nhanh đi trước thì có mình nó tới."
+  - Ông Bảy (kể): "Hồi mới vô nghề, ông tài già dạy tôi vậy. Thằng chậm đi trước thì không ai bị bỏ. Thằng nhanh đi trước thì có mình nó tới."
 
 ### 6. Phố ngược chiều [HOÀNH TRÁNG 1] · 240 giây
 
@@ -71,7 +71,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Xe tải trống mồ côi, loại chẳng nghe lệnh ai từ sau phim 5, vẫn lang thang ở nửa Nam. Thấy Trâu Sắt, chúng dựng thành tường ngang ngã sáu. Ông Bảy gọi từng xe bằng số. Xe hai xả nước cho mặt đường thành gương. Xe ba phun thêm. Đám xe trắng lao tới, trượt, xoay tròn chậm như đang khiêu vũ. Xe tám hạ chân chống, vươn cần cẩu, nhấc từng chiếc đặt lên vỉa hè, nhẹ như người ta dọn ghế. Xe chín đi qua giữa sân khấu ấy, bốn mươi cây số giờ, không phải tránh ai. Nhưng tới cuối phố nó hắt hơi, tắt máy. Sợi dây chão căng lên, xe mười kéo nó đi. Không xe nào phải dừng.
 - **Máy quay:** từ mặt đường loáng nước, đi giữa những xe trắng đang xoay, lên theo cần cẩu tới khi thấy cả đoàn mười ba xe đi qua khe hẹp.
 - **Thoại chính:**
-  - Ông Bảy: "Số hai, rửa đường. Số tám, dọn bàn. Số chín, cứ chạy đi con, đừng ngó."
+  - Ông Bảy: "Số hai, rửa đường. Số tám, dọn bàn. Số chín, cứ chạy đi con, đừng nhìn."
   - Khải: "Bác điều xe như xếp chỗ đám cưới."
 
 ### 7. Mười phút cháo · 150 giây
@@ -92,8 +92,8 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Cổng Nam là một khung thép đen cao bằng nhà bốn tầng. Trong chòi có một ông già tay cầm đèn bão, cổ đeo cái còi đồng. Ông Bảy kéo còi hai tiếng ngắn. Ông kia giơ đèn lên hai lần. Ba mươi hai năm nay hai người vẫn chào nhau như vậy, chạy ngang, chưa dừng lần nào. Lần này ông Bảy xuống xe. Mép vòm đã chạm nóc khung thép, tia xanh chảy dọc hai cột như nước mưa. Trong chòi, bên cạnh cái vô lăng sắt lớn, đã đặt sẵn một cái ghế, một bình nước, một cái mền xếp vuông. Ông Bảy thấy, và tưởng ông kia chuẩn bị cho ca đêm.
 - **Máy quay:** từ cabin xe ông Bảy tới gần cổng, ngọn đèn bão nhỏ xíu dưới khung thép khổng lồ; dừng trong chòi, ở cái mền xếp vuông.
 - **Thoại chính:**
-  - Ông Bảy: "Ba mươi hai năm, giờ mới coi được mặt nhau. Anh còn hút thuốc không?"
-  - Ông Bảy (kể): "Ổng lắc đầu. Ổng không nói gì hết. Tui nghĩ người gác cổng ít nói, vậy thôi."
+  - Ông Bảy: "Ba mươi hai năm, giờ mới nhìn rõ mặt nhau. Anh còn hút thuốc không?"
+  - Ông Bảy (kể): "Ổng lắc đầu. Ổng không nói gì hết. Tôi nghĩ người gác cổng ít nói, vậy thôi."
 
 ### 9. Cái vô lăng không khóa · 150 giây
 
@@ -102,7 +102,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Vô lăng sắt bơm dầu nâng khung cổng. Còn người quay thì khung còn đỡ được mép vòm. Buông tay quá mười giây là nó tụt. Khải chêm xà beng: xà beng cong. Khải hàn chốt: nhiệt của vòm chạy xuống làm chốt mềm ra như kẹo. Khải buộc xích: xích đứt. Anh đếm lại đồ nghề, đếm lần thứ hai. Ông già đứng chờ anh làm xong từng cách, kiên nhẫn, rồi nhẹ nhàng gỡ tay anh ra, ngồi xuống cái ghế, đặt hai bàn tay vào đúng hai chỗ sắt đã mòn bóng. Khung cổng nhấc lên một thước. An tính: mười ba xe, mỗi xe bốn mươi giây.
 - **Máy quay:** đứng yên trước vô lăng, tay Khải vào, ra, vào, ra; sau cùng là đôi tay già đặt vào hai chỗ mòn vừa khít.
 - **Thoại chính:**
-  - Khải: "Cho cháu mười phút nữa. Cháu làm được cái chốt."
+  - Khải: "Cho con mười phút nữa. Con làm được cái chốt."
   - An: "Vòm chạm đất lúc bảy giờ năm mươi. Mười ba xe hết chín phút. Anh có ba mươi phút, không hơn."
 
 ### 10. Đoàn xe trắng đuổi tới [HOÀNH TRÁNG 2] · 210 giây
@@ -112,9 +112,9 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Khải vẫn chưa làm xong cái chốt thì phía sau xa lộ sáng trắng: hàng trăm chiếc mồ côi đã nhận ra Trâu Sắt. Đoàn xe quay đầu thành nửa vòng tròn che cổng. Xe mười hai trải dây điện ngang đường, xe hai xả nước lên, cả mặt lộ lóe lên một lần, hàng xe trắng đầu tiên tắt lịm. Hàng sau trèo qua. Xe tám vung cần cẩu quét ngang. Xe mười, xe bếp, đổ nguyên thùng dầu ăn. Cô xe bảy phát ra loa đúng tiếng tách nhỏ cô nghe hồi chiều: xe trắng khựng lại ba giây, như nghe ai gọi tên. Ông Bảy quay sang nhìn cô. Cô cũng có vẻ không ngờ. Ba giây đủ cho Trâu Sắt húc văng chiếc cuối cùng còn chạy.
 - **Máy quay:** từ trong vòng tròn xe quay ra, đi một vòng theo đèn pha từng chiếc; dừng ở xe bảy khi tiếng tách vang lên và mọi thứ khựng lại.
 - **Thoại chính:**
-  - Ông Bảy: "Cô vừa mở cái gì vậy?"
+  - Ông Bảy: "Con vừa mở cái gì vậy?"
   - Tài xế xe 7: "Tiếng rè. Tôi mở đại thôi."
-  - Khải: "Dầu ăn trên đường. Lần đầu cháu thấy có đứa trượt vì mùi hành phi."
+  - Khải: "Dầu ăn trên đường. Lần đầu con thấy xe trượt mà thơm mùi hành phi."
 
 ### 11. Đủ số [HOÀNH TRÁNG 3] [ẢNH BÌA] · 270 giây
 
@@ -134,7 +134,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 - **Chuyện:** Chỉ còn Trâu Sắt phía trong. Khải xách cái chốt vừa tiện xong chạy vào, thép lấy từ lá nhíp xe mình, thứ cứng nhất anh có. Anh đóng nó vào khe vô lăng. Khung cổng đứng yên. Mười giây. Hai mươi giây. Nó giữ được thật. Anh cười, kéo tay ông già đứng dậy, chỉ ra xe. Ông già đứng dậy. Ông đi theo tới cửa chòi, cúi xuống, nhặt cái mền xếp vuông khoác lên vai Khải, như khoác cho người sắp ra gió. An kéo Khải lên xe, còn ba phút. Khải ngoái lại vẫy ông theo. Ông già gật đầu, giơ một ngón tay: đi trước đi, một lát.
 - **Máy quay:** từ vô lăng đứng yên đi theo hai người ra cửa chòi; dừng ở ngưỡng cửa, ông già đứng bên trong ngưỡng, Khải đứng bên ngoài.
 - **Thoại chính:**
-  - Khải: "Giữ được rồi. Bác lên xe cháu. Còn chỗ."
+  - Khải: "Giữ được rồi. Bác lên xe con. Còn chỗ."
   - An: "Khải. Hai phút năm mươi."
 
 ### 13. Người ở lại [CÚ LẬT] · 180 giây
@@ -151,10 +151,10 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** hai bên bức tường xanh, tám giờ tối.
 - **Món dùng:** CANH-006, MAY-009, MAY-010, MAY-012, MAY-015, MAY-017, MAY-020, NGUOI-001, NGUOI-002, NGUOI-003, NGUOI-015, NGUOI-016, KX-027, SFX-009, SFX-011, NHAC-004, NHAC-035
-- **Chuyện:** Vòm trong như kính dày. Bên kia, ông già đứng, đèn bão trong tay, người méo đi như dưới nước. Ông Bảy áp tay lên. Ông nói gì đó về điếu thuốc còn nợ. Ông kia chỉ vào tai mình, lắc đầu: không nghe. Ông Bảy quay về xe, kéo còi hai tiếng ngắn. Mười một xe kia kéo theo, lần lượt, đủ mười hai tiếng, tiếng nào ra tiếng nấy. Bên kia vòm, ông già đưa cái còi đồng lên miệng, phồng má thổi. Không có âm thanh nào đi qua. Ngọn đèn bão giơ lên hai lần. Rồi ông quay vào chòi, ngồi xuống ghế, đặt tay lên vô lăng.
+- **Chuyện:** Vòm trong như kính dày. Bên kia, ông già đứng, đèn bão trong tay, người méo đi như dưới nước. Ông Bảy áp tay lên. Ông nói gì đó về nửa chén cháo để dành. Ông kia chỉ vào tai mình, lắc đầu: không nghe. Ông Bảy quay về xe, kéo còi hai tiếng ngắn. Mười một xe kia kéo theo, lần lượt, đủ mười hai tiếng, tiếng nào ra tiếng nấy. Bên kia vòm, ông già đưa cái còi đồng lên miệng, phồng má thổi. Không có âm thanh nào đi qua. Ngọn đèn bão giơ lên hai lần. Rồi ông quay vào chòi, ngồi xuống ghế, đặt tay lên vô lăng.
 - **Máy quay:** đứng yên ngang bức tường xanh, ông Bảy một bên, ông già một bên; lùi rất chậm tới khi chỉ còn hàng đèn pha và một đốm vàng nhỏ sau tấm kính.
 - **Thoại chính:**
-  - Ông Bảy (kể): "Còi của ổng tui chưa nghe bao giờ. Ba mươi hai năm, chưa hỏi ổng tên gì."
+  - Ông Bảy (kể): "Còi của ổng tôi chưa nghe bao giờ. Ba mươi hai năm, chưa hỏi ổng tên gì."
   - Tài xế xe 9: "Mười hai rồi bác. Đủ rồi."
   - Ông Bảy: "Mười ba. Đếm lại đi con."
 

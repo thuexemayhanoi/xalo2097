@@ -154,7 +154,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - **Chuyện:** Khải leo xuống thung lũng, tìm thấy cánh tay cắm đứng trong đất như cái cột mốc. Anh dùng cẩu kéo nó lên, mất nửa đêm. Khuỷu tay vỡ vụn không cứu được. Anh thay bằng một khúc dầm của chính cây cầu, hàn vòng quanh, đường hàn to và xấu. Bảng Lõi tự sáng, dòng chữ hiện lên một giây: Đã ghi nợ. Rồi tắt. Khải đang úp mặt nạ hàn. Anh không thấy.
 - **Máy quay:** vòng chậm quanh vai robot, tia hàn soi từng đường nối; dừng ở tấm bảng sáng lên sau lưng Khải.
 - **Thoại chính:**
-  - Khải: "Tay này có khúc là cầu. Mai mốt đỡ cái gì thì đỡ bằng khúc đó."
+  - Khải: "Tay này có khúc là cầu. Sau này đỡ cái gì thì đỡ bằng khúc đó."
 
 ### 16. Loa hỏng · 90 giây
 

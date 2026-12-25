@@ -137,7 +137,7 @@ Người kể: Khải · Dài dự kiến: 35 phút
 - **Máy quay:** đứng yên ở hàng ghế sau như cảnh 1; khung ảnh và gương chiếu hậu nằm cạnh nhau trong khung hình, nắng làm lóa mặt kính của ảnh.
 - **Thoại chính:**
   - Khải: "Ông này chủ cũ hả? Lái kỹ đấy. Cần số mòn đều."
-  - An: "Khải. Bố anh đó."
+  - An: "Khải. Ba anh đó."
   - Trâu Sắt: "Giống cậu."
 
 ## Cài và trả

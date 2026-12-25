@@ -1,6 +1,6 @@
 # Phim 13: Tận Thế Băng Giá: Tắt Máy Là Đóng Băng, Nổ Máy Là Bị Săn
 
-Người kể: Khải · Dài dự kiến: 36 phút
+Người kể: Khải · Dài dự kiến: 40 phút
 
 ## Bốn dòng
 
@@ -114,7 +114,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Chuyện:** Bốn mươi hai con bu lông. Găng dày không vặn được, găng mỏng thì dính vào thép. Khải đếm ra tiếng. Người trong xe nghe đếm, từng người xuống, không hỏi, chuyền tay nhau những gì cháy được: tấm ván ghế, chiếc hộp đàn, đế giày. Họ nhồi cho lò đỏ lên. Đứa bé gỡ tấm hình dán khỏi thành lò, nghĩ một lát, rồi dán lại. Bốn con bu lông cuối đã gỉ chết. Khải cưa.
 - **Máy quay:** từ cờ lê trên con bu lông lùi ra, cái lò đỏ dần trong khi hai xe hai bên tối dần.
 - **Thoại chính:**
-  - Khải: "Ba mươi bảy. Ba mươi tám. Bốn con này tôi vặn hồi tháng Bảy. Hồi đó tay còn ấm nên vặn chặt quá."
+  - Khải: "Ba mươi bảy. Ba mươi tám. Bốn con này tôi vặn bữa tuyết đầu tiên. Bữa đó tay còn ấm nên vặn chặt quá."
   - An: "Anh làm cái khác được không?"
   - Khải: "Được. Khi nào có hộp số, có nắp cống, có mùa hè."
 
@@ -180,5 +180,5 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - Trẻ con trên xe buýt và đám hành khách: chưa có mã, dùng NGUOI-024, NGUOI-023 quay lưng, quấn chăn DAOCU-062.
 - Cái lò nung đỏ trên xe trượt: ghép cụm lò trên thùng MAY-004 với VL-060, không cần mã mới.
-- Cờ lê ở cảnh 9 và 10 (DAOCU-001) chưa xếp cho phim 13, dùng lại được.
+- Cờ lê ở cảnh 9 và 10 (DAOCU-001) và đèn pin (DAOCU-061) chưa xếp cho phim 13, dùng lại được.
 - Trạm gác có chảo thép ở cảnh 12 là MAY-052 của phim 15, chỉ cần bóng xa.

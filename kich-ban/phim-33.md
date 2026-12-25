@@ -26,7 +26,7 @@ Người kể: Ông Bảy · Dài dự kiến: 41 phút
 
 - **Nơi, giờ, thời tiết:** quanh lửa trại, khuya.
 - **Món dùng:** CANH-024, MAY-015, MAY-013, NGUOI-014, NGUOI-015, NGUOI-003, NGUOI-002, NGUOI-001, MAY-025, NGUOI-023, NGUOI-024, DAOCU-139, DAOCU-060, KX-007, GIONG-014, GIONG-015, NHAC-020
-- **Chuyện:** Bác sĩ nói nhỏ, đều, như đọc bệnh án. Xe bảy lạc đoàn cả mùa băng, mới tìm về được mười hôm. Từ hôm nó về thì có đêm một, đêm hai, đêm ba. Đêm nào cô tài xế xe bảy cũng vác ăng-ten ra ngoài trại lúc hai giờ. Đêm nào Hắc Thiết cũng tới lúc hai giờ bốn mươi. Chị không buộc tội, chị chỉ nói cái gì đi trước cái gì. Cô xe bảy đang cuộn dây, tay không dừng. Cô hỏi có ai muốn biết cô ra đó làm gì không, hay chỉ muốn biết giờ. Không ai hỏi. Có người nhìn sang Ốc, nói con này cũng từng xanh mắt. Ốc chui vào hộp cơm. Khải đậy nắp lại, để tay lên trên.
+- **Chuyện:** Bác sĩ nói nhỏ, đều, như đọc bệnh án. Xe bảy lạc đoàn từ mùa băng, mới cùng xe ba tìm về được mười hôm. Từ hôm nó về thì có đêm một, đêm hai, đêm ba. Đêm nào cô tài xế xe bảy cũng vác ăng-ten ra ngoài trại lúc hai giờ. Đêm nào Hắc Thiết cũng tới lúc hai giờ bốn mươi. Chị không buộc tội, chị chỉ nói cái gì đi trước cái gì. Cô xe bảy đang cuộn dây, tay không dừng. Cô hỏi có ai muốn biết cô ra đó làm gì không, hay chỉ muốn biết giờ. Không ai hỏi. Có người nhìn sang Ốc, nói con này cũng từng xanh mắt. Ốc chui vào hộp cơm. Khải đậy nắp lại, để tay lên trên.
 - **Máy quay:** đi chậm sau lưng vòng người, lửa ở giữa, dừng ở khoảng trống hai bên cô xe bảy: không ai ngồi sát cô.
 - **Thoại chính:**
   - Bác sĩ: "Tôi không nói cô làm. Tôi nói sốt thì phải tìm chỗ nhiễm."

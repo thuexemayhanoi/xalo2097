@@ -1,6 +1,6 @@
 # Phim 15: Pháo Đài 1 Người Trên Đỉnh Đèo: Trận Tuyết Lở
 
-Người kể: Người gác đèo · Dài dự kiến: 34 phút
+Người kể: Người gác đèo · Dài dự kiến: 42 phút
 
 ## Bốn dòng
 

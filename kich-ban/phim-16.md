@@ -1,6 +1,6 @@
 # Phim 16: Khủng Long Bạo Chúa Đấu Máy Ủi Khổng Lồ
 
-Người kể: Khải · Dài dự kiến: 35 phút
+Người kể: Khải · Dài dự kiến: 38 phút
 
 ## Bốn dòng
 
@@ -26,7 +26,7 @@ Người kể: Khải · Dài dự kiến: 35 phút
 
 - **Nơi, giờ, thời tiết:** cách nhà kính năm trăm mét, ngay sau đó.
 - **Món dùng:** CANH-012, MAY-004, MAY-003, MAY-053, NGUOI-001, NGUOI-025, SFX-031, SFX-021, NHAC-001
-- **Chuyện:** Khải có hai can dầu, đào được dưới chân trạm gác đã trôi theo tuyết lở. Anh đang để dành về nhà. Đứa bé chạy đầu ngã xuống, không dậy nữa, tay vẫn giữ cái tô. Khải đổ hết một can vào bình và kéo cần. Trâu Sắt chồm lên, thùng xe gập ra sau lưng, cánh tay hàn lại sau vụ sập cầu kêu ken két. Nó bước bốn bước, chụm hai bàn tay úp lên đứa bé như úp cái lồng bàn, quay lưng về phía cặp ngà. Sơn trên lưng nó trắng băng trong ba giây. Đám đông hiểu ra. Họ chạy ngược về.
+- **Chuyện:** Khải có hai can dầu, đào được dưới chân trạm gác đã trôi theo tuyết lở. Anh đang để dành về nhà. Đứa bé chạy đầu ngã xuống, không dậy nữa, tay vẫn giữ cái tô. Khải đổ hết một can vào bình và kéo cần. Trâu Sắt chồm lên, thùng xe gập ra sau lưng, cánh tay ghép bằng dầm cầu kêu ken két. Nó bước bốn bước, chụm hai bàn tay úp lên đứa bé như úp cái lồng bàn, quay lưng về phía cặp ngà. Sơn trên lưng nó trắng băng trong ba giây. Đám đông hiểu ra. Họ chạy ngược về.
 - **Máy quay:** đi theo cần gạt trong cabin xoay lên, trời đất lộn nửa vòng, đáp xuống ngang tầm bàn tay thép khum lại.
 - **Thoại chính:**
   - Khải: "Vô trong! Vô hết! Nó không chở rau cho mình đâu!"

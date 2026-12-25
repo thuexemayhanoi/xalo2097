@@ -1,6 +1,6 @@
 # Phim 20: Tận Thế Lựa Chọn: Núi Lửa Dưới Chân 3.000 Người
 
-Người kể: An · Dài dự kiến: 44 phút
+Người kể: An · Dài dự kiến: 45 phút
 
 ## Bốn dòng
 
@@ -58,7 +58,7 @@ Người kể: An · Dài dự kiến: 44 phút
 
 - **Nơi, giờ, thời tiết:** quảng trường, tối hôm đó.
 - **Món dùng:** CANH-016, MAY-056, NGUOI-002, NGUOI-014, NGUOI-018, NGUOI-025, DAOCU-121, DAOCU-143, KX-014, SFX-122, SFX-110, NHAC-022
-- **Chuyện:** An nói trước dân. Còn ba tới năm ngày. Xác suất nổ chín mươi mốt phần trăm. Tắt lò, đi hai ngày đường, sau đồi có một khe đá, nơi xe xưởng số 11 dựng lều. Người ta ném câu hỏi, cô trả lời câu nào cũng bằng số, và mỗi con số làm người ta đứng xa cô thêm một chút. Rồi bác sĩ bước ra. Chị không ghét ai cả. Chị cầm một xấp thẻ giường, đọc: hai trăm mười hai người không tự đi được. Ngoài kia âm ba mươi mốt độ. Chị hỏi An đã trừ họ ra khỏi phép tính ở dòng nào. An lật giấy. Cô lật lại. Không có dòng nào. Cô chưa trừ, vì cô quên.
+- **Chuyện:** An nói trước dân. Còn ba tới năm ngày. Xác suất nổ chín mươi mốt phần trăm. Tắt lò, đi hai ngày đường, sau đồi có một khe đá, nơi xe xưởng số 11 dựng lều. Người ta ném câu hỏi, cô trả lời câu nào cũng bằng số, và mỗi con số làm người ta đứng xa cô thêm một chút. Rồi bác sĩ bước ra. Chị không ghét ai cả. Chị cầm một xấp thẻ giường, đọc: hai trăm mười hai người không tự đi được. Ngoài kia âm ba mươi mốt độ. Chị hỏi An đã trừ họ ra khỏi phép tính ở dòng nào. An lật giấy. Cô lật lại. Không có dòng nào. Ở Cổng Nam cô từng sót một dòng, một người. Lần này cô sót hai trăm mười hai.
 - **Máy quay:** An trong khung rộng, mỗi con số cắt gần thêm vào tờ giấy; tới câu hỏi của bác sĩ thì đứng yên, chỉ có đám đông xê dịch.
 - **Thoại chính:**
   - Bác sĩ: "Hai trăm mười hai. Em tính họ là đi, hay là ở?"
@@ -69,10 +69,10 @@ Người kể: An · Dài dự kiến: 44 phút
 
 - **Nơi, giờ, thời tiết:** bên hông Trâu Sắt, khuya, tuyết nhẹ.
 - **Món dùng:** CANH-016, MAY-004, MAY-020, NGUOI-001, NGUOI-002, DAOCU-057, DAOCU-059, DAOCU-116, SFX-118, SFX-164, NHAC-022
-- **Chuyện:** Khải đang tháo giá pin trên xe số 12 lấy chỗ đặt cáng. Hai xe chở được bốn mươi. Vét thêm xe trượt được ba chục. Còn một trăm bốn mươi hai người phải đi trên lưng người khác. An muốn anh lên nói với dân, anh từng quay lại lấy cái lò, ở đèo người ta nghe anh. Anh lắc đầu, tiếp tục tháo ốc. Người ngoài mà đòi quyết cho người ta bỏ nhà thì không nên. Cô giận. Cô bảo số đúng thì ai nói cũng đúng. Anh hỏi ngày xưa thành phố đóng cổng, con số hôm đó sai hay đúng. Cô im. Anh đưa cô cái cờ lê, chỉ con ốc bên kia.
+- **Chuyện:** Khải đang tháo giá pin trên xe số 12 lấy chỗ đặt cáng. Hai xe chở được bốn mươi. Vét thêm xe trượt được ba chục. Còn một trăm bốn mươi hai người phải đi trên lưng người khác. An muốn anh lên nói với dân, anh từng quay lại lấy cái lò, ở đèo người ta nghe anh. Anh lắc đầu, tiếp tục tháo ốc. Người ngoài mà đòi quyết cho người ta bỏ nhà thì không nên. Cô giận. Cô bảo số đúng thì ai nói cũng đúng. Anh hỏi bữa ở Cổng Nam, con số của cô sai hay đúng. Cô im. Anh đưa cô cái cờ lê, chỉ con ốc bên kia.
 - **Máy quay:** hai người hai bên giá pin, nhìn nhau qua lỗ trống của mỗi thỏi pin vừa rút ra.
 - **Thoại chính:**
-  - Khải: "Bữa cổng thành phố đóng, máy nó tính đúng không em?"
+  - Khải: "Bữa ở Cổng Nam em tính đúng không?"
   - An: "Đúng."
   - Khải: "Ừ. Giữ giùm anh đầu này."
 
@@ -184,7 +184,7 @@ Người kể: An · Dài dự kiến: 44 phút
 - Hai trăm mười hai người: cài ở cảnh 5, giải thích ở cảnh 8, trả ở cảnh 12.
 - Chín mươi mét: cài ở cảnh 10, thành nhịp đổi vai ở cảnh 15.
 - "Biết đỡ đẻ" viết trên đáy cốc: cài ở cảnh 11, trả ở cảnh 16.
-- Ngày thành phố đóng cổng: từ phim 11, Khải nhắc lại ở cảnh 6. Từ đây An tập tính cả những người bị quên dòng.
+- Cổng Nam và một dòng bị sót: từ phim 11, nhắc lại ở cảnh 5 và 6. Từ đây An tập tính cả những người bị quên.
 - Khe đá sau đồi và xưởng của xe số 11: bối cảnh phim 21. Ba nghìn lẻ một người nằm trong khe suốt phim đó.
 - Xe Chim Én số 12 về đoàn. Còn thiếu xe 03 và 07.
 

@@ -1,6 +1,6 @@
 # Phim 14: 100 Ngày Sinh Tồn Trong Cabin Ở -50 Độ
 
-Người kể: Khải · Dài dự kiến: 38 phút
+Người kể: Khải · Dài dự kiến: 45 phút
 
 ## Bốn dòng
 

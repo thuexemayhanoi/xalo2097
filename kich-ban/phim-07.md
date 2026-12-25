@@ -45,7 +45,7 @@ Người kể: Khải · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** cạnh xe cứu hỏa, nửa đêm.
 - **Món dùng:** CANH-007, MAY-051, MAY-011, MAY-002, NGUOI-001, DAOCU-032, DAOCU-043, SFX-043, SFX-042
-- **Chuyện:** Khải chỉ vào két nước xe cứu hỏa. Gom Sắt lắc cả thân. Nó lôi ra một cái cân bàn cũ. Lấy của bãi thứ gì thì phải để lại thứ nặng bằng vậy, bên này lên bên kia xuống, hai đầu ngang thì xong. Khải gỡ cái càng kẹp tuần tra còn dính ở bánh sau từ hôm qua, đặt lên. Cân lệch. Anh thêm hai cái búa. Vẫn lệch một chút. Gom Sắt nghĩ, rồi trả lại anh cái cờ lê đã tặng, đặt lên cho cân. Ngang. Ở góc xa, có một đống nhỏ nó để riêng, toàn mảnh trắng li ti rơi từ trời mấy hôm nay. Nó không biết xếp vào đâu, nên cắm trên đó một cái biển trống.
+- **Chuyện:** Khải chỉ vào két nước xe cứu hỏa. Gom Sắt lắc cả thân. Nó lôi ra một cái cân bàn cũ. Lấy của bãi thứ gì thì phải để lại thứ nặng bằng vậy, bên này lên bên kia xuống, hai đầu ngang thì xong. Khải gỡ cái càng kẹp tuần tra còn dính ở bánh sau từ hồi chiều, đặt lên. Cân lệch. Anh thêm hai cái búa. Vẫn lệch một chút. Gom Sắt nghĩ, rồi trả lại anh cái cờ lê đã tặng, đặt lên cho cân. Ngang. Ở góc xa, có một đống nhỏ nó để riêng, toàn mảnh trắng li ti rơi từ trời mấy hôm nay. Nó không biết xếp vào đâu, nên cắm trên đó một cái biển trống.
 - **Máy quay:** ngang mặt đĩa cân, thấy Khải bên trái, robot bên phải; dừng khi hai đĩa ngang nhau và phía sau lộ ra đống mảnh trắng.
 - **Thoại chính:**
   - Khải: "Nặng bằng là được. Mày buôn bán vậy có ngày sạt nghiệp."
@@ -54,7 +54,7 @@ Người kể: Khải · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** phía sau núi xe, hai giờ sáng, sương.
 - **Món dùng:** CANH-007, MAY-081, MAY-051, NGUOI-001, DAOCU-092, KX-022, SFX-073, SFX-163, NHAC-020
-- **Chuyện:** Khải đang tháo két thì nghe tiếng sột soạt. Sáng nay có bốn đống ốc. Giờ còn hai. Anh tắt đèn, bò lên nóc xe ép nhìn xuống. Giữa hố đất, mảnh trắng nằm sáng nhịp nhịp. Quanh nó là một con vật cỡ con bò, bốn chân bằng khung xe đạp, lưng bằng nắp capô, đang đi loanh quanh nhặt từng món đắp lên mình, đắp lộn, gỡ ra, đắp lại. Nó thử một cái vành xe lên đầu, thấy không vừa, quăng đi. Khải suýt bật cười. Rồi nó hút cả một chiếc xe tải vào sườn. Cỡ con bò thành cỡ căn nhà trong ba nhịp thở.
+- **Chuyện:** Khải đang tháo két thì nghe tiếng sột soạt. Lúc mới tới có bốn đống ốc. Giờ còn hai. Anh tắt đèn, bò lên nóc xe ép nhìn xuống. Giữa hố đất, mảnh trắng nằm sáng nhịp nhịp. Quanh nó là một con vật cỡ con bò, bốn chân bằng khung xe đạp, lưng bằng nắp capô, đang đi loanh quanh nhặt từng món đắp lên mình, đắp lộn, gỡ ra, đắp lại. Nó thử một cái vành xe lên đầu, thấy không vừa, quăng đi. Khải suýt bật cười. Rồi nó hút cả một chiếc xe tải vào sườn. Cỡ con bò thành cỡ căn nhà trong ba nhịp thở.
 - **Máy quay:** nhìn qua vai Khải từ trên cao xuống hố, đứng yên; chiếc xe tải bị hút ngang khung làm thước đo.
 - **Thoại chính:**
   - Khải: "Sắt của người ta xếp cả đời. Mày ăn kiểu gì vậy."

@@ -116,7 +116,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Máy quay:** từ một núm đèn vàng trong kho lùi ra qua cửa, lên triền núi, lên cao mãi tới khi sao trên trời và đèn dưới thung lũng không còn phân biệt được.
 - **Thoại chính:**
   - Nữ tài xế xe 7: "Khu này bỏ hoang hai mươi năm rồi mà. Ai để đài mở thế?"
-  - Cha (qua mọi cái loa): "Bố đây."
+  - Cha (qua mọi cái loa): "Ba đây."
 
 ### 11. Ông ấy hỏi trước · 190 giây
 
@@ -125,7 +125,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Khải ngồi vào ghế trực, tay đặt lên nút nói, tờ giấy trước mặt. Anh vừa hít hơi thì ông nói trước. Mai ông phải đi. Sóng của trạm này sẽ dẫn chúng về tận nhà, nên ông phải mang máy phát đi thật xa rồi mới phát tiếp. Cái hộp thì không mang được: nó phải ở lại với thằng nhỏ. Ông tính chôn dưới nền nhà, mà nhà nào rồi cũng sập. Gửi người quen, mà người quen rồi cũng quên. Còn cái xe thì cứ ba hôm hỏng một lần. Ông không biết để vào đâu. Ông hỏi vào khoảng không, rồi ngừng. Tiếng thìa gõ thành cốc hai cái. Ông đang đợi.
 - **Máy quay:** rất chậm, từ sau lưng Khải tiến tới cái loa, tờ giấy hai mươi hai câu ở mép dưới khung hình mờ dần.
 - **Thoại chính:**
-  - Cha (qua loa): "Khải này. Ba mươi năm nữa, cái gì của bố còn ở cạnh con?"
+  - Cha (qua loa): "Khải này. Ba mươi năm nữa, cái gì của ba còn ở cạnh con?"
 
 ### 12. Một câu [HOÀNH TRÁNG 3] [ẢNH BÌA] · 220 giây
 
@@ -134,7 +134,7 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Đồng hồ để bàn chạy lại. Bụi trên bàn máy trôi ngược lên. Ở nửa phòng bên trái, tường mới sơn, ngoài cửa sổ là hoàng hôn của ba mươi năm trước, và một người đàn ông áo thợ cổ quấn khăn gạch ngồi quay lưng lại, cúi xuống micro. Ở nửa bên phải là Khải, cũng cái lưng ấy. Hai người ngồi lưng đối lưng, một cái hộp đen giữa hai chiếc ghế, chung một con số. Khải nhìn tờ giấy. Ngoài sân, Trâu Sắt nổ máy, tiếng máy cũ khục khặc, bền. Khải lật úp tờ giấy xuống. Anh bấm nút.
 - **Máy quay:** đứng yên chính giữa, cân đối; đường ranh hai màu trời chạy dọc giữa hai lưng ghế, chỉ có bụi và kim đồng hồ chuyển động.
 - **Thoại chính:**
-  - Khải: "Xe vẫn chạy, bố ạ."
+  - Khải: "Xe vẫn chạy, ba."
 
 ### 13. Tiếng hàn · 190 giây
 
@@ -143,8 +143,8 @@ Người kể: Khải · Dài dự kiến: 37 phút
 - **Chuyện:** Nửa phòng bên trái tắt dần. Trong loa không ai nói. Bốn giây. Có tiếng ghế xô ngã. Tiếng chân chạy ra sân, tiếng cửa xe mở, tiếng cửa ấy vẫn kêu y như bây giờ. Rồi tiếng máy hàn. Khải đi ra, quỳ xuống sàn cabin, đặt tay lên mối hàn giữ cái hộp. Mối hàn thẳng, đều, thợ giỏi, tới giữa thì run, vấp ba chỗ, rồi lại thẳng. Trong loa, máy hàn dừng, chạy, dừng, chạy, dừng, chạy. Ngón tay anh đi theo từng chỗ vấp, đúng nhịp. Bao nhiêu năm anh vẫn nghĩ chỗ đó ông làm ẩu.
 - **Máy quay:** sát sàn cabin, ngón tay đi dọc mối hàn theo tiếng hàn vọng từ loa, dừng ở chỗ vấp thứ ba.
 - **Thoại chính:**
-  - Cha (qua loa): "Vậy bố để nó trong xe."
-  - Cha (qua loa): "Mai bố đi, không ngoái lại đâu. Ngoái lại là không đi được."
+  - Cha (qua loa): "Vậy ba để nó trong xe."
+  - Cha (qua loa): "Mai ba đi, không ngoái lại đâu. Ngoái lại là không đi được."
 
 ### 14. Kính máy ghi · 160 giây
 
@@ -167,7 +167,6 @@ Người kể: Khải · Dài dự kiến: 37 phút
 
 ## Món còn thiếu
 
-- Chữ trên bảng tin của CANH-032 đang ghi "BA VẪN Ở TẦN SỐ 98", trong khi lời thoại gọi là "bố". Cần sửa chữ "BA" thành "BỐ" cho khớp, hoặc không quay tới bảng đó.
 - Bản phòng máy năm 2067, tường mới, và cửa sổ hoàng hôn cho cảnh 12: cần một biến thể sạch của CANH-032.
 - NGUOI-010 chỉ dùng từ sau lưng, nên không cần nâng mặt.
 - Tiếng máy hàn, tiếng thìa gõ cốc, tiếng cửa xe: chưa xếp cho phim 41.

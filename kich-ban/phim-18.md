@@ -46,7 +46,7 @@ Người kể: Khải · Dài dự kiến: 42 phút
 
 - **Nơi, giờ, thời tiết:** bờ bắc hồ thủy điện, chiều cùng ngày.
 - **Món dùng:** CANH-014, MAY-004, MAY-016, NGUOI-001, NGUOI-003, DAOCU-151, DAOCU-074, DAOCU-114, SFX-087, NHAC-024
-- **Chuyện:** Khải dò theo dấu chân cũ: đàn đi từ bãi đất ấm dưới chân đập, bên kia hồ. Trả ngay ở đây thì vô ích, miệng chúng không ngậm nổi, chân chúng không ôm nổi, trứng sẽ nằm nguội giữa đường. Vòng quanh núi mười chín ngày. Qua hồ, nếu băng chịu, chín ngày. Ông Bảy bưng một chậu nước ra, đặt trên nắp máy, lấy ngón tay đẩy một miếng vỏ khô. Đẩy chậm, nước êm. Đẩy nhanh, một gợn sóng dồn lên trước miếng vỏ, chạy tới mép chậu trước cả ngón tay.
+- **Chuyện:** Khải dò theo dấu chân cũ: đàn đi từ bãi đất ấm dưới chân đập, bên kia hồ. An ở lại hầm trông quán với cái máy khoan cũ đang sửa dở, nên chỉ có hai người đi. Trả ngay ở đây thì vô ích, miệng chúng không ngậm nổi, chân chúng không ôm nổi, trứng sẽ nằm nguội giữa đường. Vòng quanh núi mười chín ngày. Qua hồ, nếu băng chịu, chín ngày. Ông Bảy bưng một chậu nước ra, đặt trên nắp máy, lấy ngón tay đẩy một miếng vỏ khô. Đẩy chậm, nước êm. Đẩy nhanh, một gợn sóng dồn lên trước miếng vỏ, chạy tới mép chậu trước cả ngón tay.
 - **Máy quay:** trên cao nhìn thẳng xuống chậu nước, rồi nâng lên thấy phía sau là mặt hồ phẳng tới chân trời.
 - **Thoại chính:**
   - Ông Bảy: "Băng nó nằm trên nước. Mình chạy nhanh thì cái sóng chạy trước, nó nứt sẵn chờ mình."

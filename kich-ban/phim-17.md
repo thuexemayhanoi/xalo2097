@@ -1,6 +1,6 @@
 # Phim 17: Mở Khách Sạn Mạt Thế Trong Đường Hầm: Ai Không Phải Người?
 
-Người kể: Ông Bảy · Dài dự kiến: 40 phút
+Người kể: Ông Bảy · Dài dự kiến: 46 phút
 
 ## Bốn dòng
 
@@ -26,7 +26,7 @@ Người kể: Ông Bảy · Dài dự kiến: 40 phút
 
 - **Nơi, giờ, thời tiết:** quầy lễ tân, sớm hơn hai tiếng, 4 giờ chiều.
 - **Món dùng:** CANH-013, MAY-054, MAY-018, NGUOI-001, NGUOI-002, NGUOI-003, DAOCU-117, DAOCU-120, DAOCU-119, DAOCU-121, SFX-117, NHAC-003
-- **Chuyện:** Khải đi bộ vào hầm, râu ria, một bên giày có dấu răng. Trên bảng giá viết phấn: giường, một câu chuyện; cháo, một lần rửa chén; nước nóng, khỏi trả. Ông Bảy nhìn anh, không nói, quay vào bếp bưng ra một cái tô đậy nắp. Tối nào ông cũng múc dư một tô, sáng ra ăn nguội. An từ gầm xe chui ra, thấy anh, chùi tay rất lâu. Cô cầm cổ tay anh, bảo là đo mạch. Đo hơn một phút. Rồi cô đặt lên quầy cái máy mới chế, để dò sóng Bạch Giáp, và nó im.
+- **Chuyện:** Khải để xe ngoài cửa hầm, phủ bạt, đi bộ vào, râu ria, một bên giày có dấu răng. Trên bảng giá viết phấn: giường, một câu chuyện; cháo, một lần rửa chén; nước nóng, khỏi trả. Ông Bảy nhìn anh, không nói, quay vào bếp bưng ra một cái tô đậy nắp. Tối nào ông cũng múc dư một tô, sáng ra ăn nguội. An từ gầm xe chui ra, thấy anh, chùi tay rất lâu. Cô cầm cổ tay anh, bảo là đo mạch. Đo hơn một phút. Rồi cô đặt lên quầy cái máy mới chế, để dò sóng Bạch Giáp, và nó im.
 - **Máy quay:** từ bảng giá phấn hạ xuống cái tô được mở nắp, hơi nóng che mờ Khải, rồi thấy bàn tay An trên cổ tay anh.
 - **Thoại chính:**
   - Khải: "Trễ chút."

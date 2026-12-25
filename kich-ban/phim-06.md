@@ -36,7 +36,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 
 - **Nơi, giờ, thời tiết:** xa lộ, hai rưỡi, nắng.
 - **Món dùng:** CANH-006, MAY-002, MAY-024, MAY-021, NGUOI-001, DAOCU-077, DAOCU-078, SFX-015, SFX-013, NHAC-007
-- **Chuyện:** Một chiếc xe tuần tra thấp lè tè trườn lên ngang cửa xe Khải, đèn xanh nháy đều, càng kẹp trước mở ra khép vào. Loa của nó nói rất nhỏ nhẹ. Xe trắng phía sau là đồ mồ côi, chỉ biết chạy theo. Xe tuần tra thì khác, trong nó còn có người điều khiển. Giọng nói liệt kê đúng: két dầu còn bao nhiêu, bánh sau bên phải mòn bao nhiêu, anh đã thức bao nhiêu giờ. Nó xin anh dừng, vì lợi ích của anh. Khải thò tay ra ngoài, vặn cái gương của mình cho khỏi thấy nó.
+- **Chuyện:** Một chiếc xe tuần tra thấp lè tè trườn lên ngang cửa xe Khải, đèn xanh nháy đều, càng kẹp trước mở ra khép vào. Loa của nó nói rất nhỏ nhẹ. Xe trắng phía sau là đồ mồ côi, chỉ biết chạy theo. Xe tuần tra thì khác, đường dây của nó chưa đứt, vẫn có thứ ngồi đầu kia mà ra lệnh. Giọng nói liệt kê đúng: két dầu còn bao nhiêu, bánh sau bên phải mòn bao nhiêu, anh đã thức bao nhiêu giờ. Nó xin anh dừng, vì lợi ích của anh. Khải thò tay ra ngoài, vặn cái gương của mình cho khỏi thấy nó.
 - **Máy quay:** đặt giữa hai xe, nhìn ngược về sau; chiếc tuần tra thấp chỉ tới nửa bánh Trâu Sắt làm thước đo.
 - **Thoại chính:**
   - Điều Phối: "Chào anh Khải. Anh đã lái ba mươi mốt giờ. Mời anh tấp vào lề nghỉ ngơi."

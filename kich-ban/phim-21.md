@@ -35,7 +35,7 @@ Người kể: Khải · Dài dự kiến: 41 phút
 ### 3. Củ cải trôi · 120 giây
 
 - **Nơi, giờ, thời tiết:** suối nhỏ cạnh lều, 6 giờ 40 chiều, tuyết dày dần.
-- **Món dùng:** CANH-017, NGUOI-003, NGUOI-001, DAOCU-016, DAOCU-020, SFX-081, SFX-046, KX-014, KX-016
+- **Món dùng:** CANH-017, NGUOI-003, NGUOI-001, DAOCU-016, DAOCU-020, SFX-059, KX-014, KX-016
 - **Chuyện:** Ông Bảy rửa củ cải dưới suối, tuột tay, cả rổ trôi tuột. Khải chạy theo vớt. Giữa suối có một tảng đá cỡ cái nồi. Củ cải tới gần thì tự lách ra, củ trái, củ phải, không củ nào đụng đá. Phía sau tảng đá là một khoảng nước đứng im, một chiếc lá nằm đó quay chầm chậm. Khải nhấc tảng đá lên. Củ cải trôi thẳng, lao cả vào hốc bờ. Anh đặt lại. Chúng lại rẽ. Anh ngồi đó thả củ cải lần thứ tư thì ông Bảy hỏi có tính nấu cháo nữa không.
 - **Máy quay:** sát mặt nước theo một củ cải lách qua đá, dừng ở chiếc lá quay trong khoảng lặng phía sau.
 - **Thoại chính:**
@@ -46,13 +46,13 @@ Người kể: Khải · Dài dự kiến: 41 phút
 
 - **Nơi, giờ, thời tiết:** giữa lều, còn 11 giờ, bão bắt đầu đập vào bạt.
 - **Món dùng:** CANH-017, MAY-005, MAY-019, NGUOI-001, NGUOI-005, DAOCU-003, DAOCU-013, DAOCU-050, DAOCU-009, VL-059, KX-023, SFX-151, SFX-067, SFX-153, NHAC-015
-- **Chuyện:** Việc đầu tiên là cái gầm. Trâu Sắt nằm trên bốn kích, thầy Lâm chui xuống, luồn hai dầm lấy từ TÀU 07 vào chỗ nhíp cũ. Khải thay cái loa ngập nước từ hôm ở hồ, lấy màng loa trong xe xưởng số 11. Bảng Lõi sáng lên, hiện mười ô trống. Ô đầu chuyển xanh. Loa khạc ra một ngụm nước, rè, im, rồi có tiếng. Khải ngồi phịch xuống thùng dầu. Từ trưa hôm ở nhà kính tới nay anh nói một mình đã hai mươi mấy ngày.
+- **Chuyện:** Việc đầu tiên là cái gầm. Trâu Sắt nằm trên bốn kích, thầy Lâm chui xuống, luồn hai dầm lấy từ TÀU 07 vào chỗ nhíp cũ. Khải thay cái loa ngập nước từ hôm ở hồ, lấy màng loa trong xe xưởng số 11. Bảng Lõi sáng lên, hiện mười ô trống. Ô đầu chuyển xanh. Loa khạc ra một ngụm nước, rè, im, rồi có tiếng. Khải ngồi phịch xuống thùng dầu. Từ hôm ở nhà kính tới nay anh nói một mình đã hơn hai mươi ngày.
 - **Máy quay:** từ gầm xe nhìn ra thấy đôi giày Khải, loa rè, đôi giày đứng khựng rồi khuỵu xuống ngồi.
 - **Thoại chính:**
   - Trâu Sắt: "Anh lái ẩu."
   - Khải: "Hồi nào?"
   - Trâu Sắt: "Xuống hồ."
-  - Khải (kể): "Hai mươi mấy ngày không nói được. Nó để dành câu đó."
+  - Khải (kể): "Hơn hai mươi ngày không nói được. Nó để dành câu đó."
 
 ### 5. Tám ô xanh [HOÀNH TRÁNG 1] · 210 giây
 
@@ -67,8 +67,8 @@ Người kể: Khải · Dài dự kiến: 41 phút
 ### 6. Kẻ chạy trước · 150 giây
 
 - **Nơi, giờ, thời tiết:** quanh lều, 0 giờ 30, bão, đèn công trường lắc.
-- **Món dùng:** CANH-017, SV-001, NGUOI-001, NGUOI-003, MAY-005, MAY-019, DAOCU-008, DAOCU-016, KX-015, SFX-204, SFX-113, SFX-084, NHAC-031
-- **Chuyện:** Có thứ rạch bạt lều. Bầy săn mồi nhỏ, lông trắng, bốn chục con, ùa vào giữa ánh đèn. Khải vớ búa tạ. Ông Bảy đứng ngay lối chúng chạy, tay còn cầm cái muôi. Con đầu bầy nhảy qua nồi cháo, qua một tảng thịt ông treo cho khỏi lạnh, qua cả vai ông. Không con nào dừng. Không con nào nhìn. Chúng ra khỏi lều phía bên kia và chạy tiếp về nam, lưỡi thè, chân bật máu băng. Tảng thịt vẫn đu đưa trên móc. Bầy này từng lần theo hơi ấm suốt một đêm trên đèo. Giờ có lò, có người, có thịt, chúng chê.
+- **Món dùng:** CANH-017, SV-001, NGUOI-001, NGUOI-003, MAY-005, MAY-019, DAOCU-008, DAOCU-016, KX-015, SFX-204, SFX-084, NHAC-031
+- **Chuyện:** Có thứ rạch bạt lều. Bầy săn mồi nhỏ, lông trắng, bốn chục con, ùa vào giữa ánh đèn. Khải vớ búa tạ. Ông Bảy đứng ngay lối chúng chạy, tay còn cầm cái muôi. Con đầu bầy nhảy qua nồi cháo, qua một tảng thịt ông treo cho khỏi lạnh, qua cả vai ông. Không con nào dừng. Không con nào nhìn. Chúng ra khỏi lều phía bên kia và chạy tiếp về nam, lưỡi thè, móng gãy, chạy như không còn biết lạnh. Tảng thịt vẫn đu đưa trên móc. Bầy này từng lần theo hơi ấm suốt một đêm trên đèo. Giờ có lò, có người, có thịt, chúng chê.
 - **Máy quay:** đứng yên ngang vai ông Bảy, bóng trắng vụt qua hai bên; dừng lại ở tảng thịt đu đưa.
 - **Thoại chính:**
   - Ông Bảy: "Khách gì mà không ăn, không sưởi, không chào."
@@ -132,7 +132,7 @@ Người kể: Khải · Dài dự kiến: 41 phút
 
 - **Nơi, giờ, thời tiết:** miệng phễu, 6 giờ sáng, trời sáng dần.
 - **Món dùng:** CANH-017, MAY-005, SV-001, SV-002, SV-003, SV-004, NGUOI-001, NGUOI-003, NGUOI-005, SFX-203, SFX-204, KX-014, NHAC-042
-- **Chuyện:** Trời đủ sáng để nhìn. Khải trèo lên nóc cabin, chỗ duy nhất đứng được. Ngay dưới chân anh, một con săn mồi nhỏ chạy kẹp giữa hai con ăn cỏ, vai chạm vai. Nó không cắn. Con kia không tránh. Một con bạo chúa chạy lẫn trong đàn, sẹo dọc hàm, cái con đã giữ đất của nó suốt cả mùa đông không cho một cỗ máy hai trăm tấn bước qua. Nó bỏ đất rồi. Nó liếc Trâu Sắt, liếc ba vết cào trên cửa hông, chạy tiếp. Mười hai giờ qua Khải lo đàn thú tấn công. Không con nào trong mười nghìn con này đang đi tới đâu cả. Chúng đang đi khỏi chỗ nào đó.
+- **Chuyện:** Trời đủ sáng để nhìn. Khải trèo lên nóc cabin, chỗ duy nhất đứng được. Ngay dưới chân anh, một con săn mồi nhỏ chạy kẹp giữa hai con ăn cỏ, vai chạm vai. Nó không cắn. Con kia không tránh. Một con bạo chúa chạy lẫn trong đàn, sẹo dọc hàm, cái con đã giữ đất của nó suốt cả mùa đông không cho một cỗ máy hai trăm tấn bước qua. Nó bỏ đất rồi. Nó liếc Trâu Sắt, liếc ba vết cào của chính nó lộ ra giữa hai tấm giáp, chạy tiếp. Mười hai giờ qua Khải lo đàn thú tấn công. Không con nào trong mười nghìn con này đang đi tới đâu cả. Chúng đang đi khỏi chỗ nào đó.
 - **Máy quay:** ngang vai Khải nhìn xuống dòng thú đủ loài trôi hai bên, rồi quay ngược lên hướng bắc, nơi cả dòng tuôn ra.
 - **Thoại chính:**
   - Khải: "Thầy ơi! Con ăn thịt nó chạy chung với con ăn cỏ!"
@@ -162,10 +162,10 @@ Người kể: Khải · Dài dự kiến: 41 phút
 
 - **Nơi, giờ, thời tiết:** cửa lều rách, tối cùng ngày, trời quang, không gió.
 - **Món dùng:** CANH-017, MAY-005, MAY-019, NGUOI-001, NGUOI-003, NGUOI-005, DAOCU-025, DAOCU-024, DAOCU-012, KX-016, SFX-155, SFX-084, NHAC-035
-- **Chuyện:** Đồng hồ treo tường đã về số không từ sáng, kim vẫn giật giật tại chỗ. Khải đánh dấu lên bản đồ của vị khách trọ: đàn thú ăn cỏ từ đây, bầy bay từ đây, con bạo chúa từ đây. Mọi đường kẻ ngược về bắc gặp nhau ở một điểm. Chấm trắng dưới lớp băng, cái chấm có vòng tròn không ghi chú. An đã về hầm lấy máy khoan từ ba ngày trước, hẹn gặp anh đúng chỗ đó. Tiếng trầm lại lên, dài, từ dưới đất. Ông Bảy bấm giờ: cứ bảy phút một lần. Lần này họ nghe rõ hơn. Nó không giống tiếng nổ, không giống động đất. Nó giống tiếng một cánh cửa rất nặng đang mở. Chân trời phía bắc sáng lên một vệt lam.
+- **Chuyện:** Đồng hồ treo tường đã về số không từ sáng, kim vẫn giật giật tại chỗ. Khải đánh dấu lên bản đồ của vị khách trọ: đàn thú ăn cỏ từ đây, bầy bay từ đây, con bạo chúa từ đây. Mọi đường kẻ ngược về bắc gặp nhau ở một điểm. Chấm trắng dưới lớp băng, cái chấm có vòng tròn không ghi chú. An rời khe từ chiều hôm qua, theo xe pin số 12 về hầm lấy máy khoan, hẹn gặp anh đúng chỗ đó. Tiếng trầm lại lên, dài, từ dưới đất. Ông Bảy bấm giờ: cứ bảy phút một lần. Lần này họ nghe rõ hơn. Nó không giống tiếng nổ, không giống động đất. Nó giống tiếng một cánh cửa rất nặng đang mở. Chân trời phía bắc sáng lên một vệt lam.
 - **Máy quay:** từ điểm giao của các đường kẻ trên bản đồ nâng qua cửa lều rách, chờ trong bóng tối tới khi vệt lam hiện ra.
 - **Thoại chính:**
-  - Khải: "An đang ở đó."
+  - Khải: "An đang đi tới đó."
   - Ông Bảy: "Bảy phút một cánh cửa. Nhà ai mà nhiều cửa dữ vậy con?"
 
 ## Cài và trả
@@ -185,7 +185,7 @@ Người kể: Khải · Dài dự kiến: 41 phút
 
 - An không có trong phim này theo Excel: chỉ nhắc rằng cô đi lấy máy khoan.
 - Ba nghìn lẻ một người trong khe đá: không có NGUOI, chỉ thấy cửa khe từ xa.
-- SFX-031, SFX-046, SFX-081 và SFX-084: chưa xếp cho phim 21, dùng lại được.
+- SFX-031 và SFX-084: chưa xếp cho phim 21, dùng lại được.
 - Củ cải, rổ, tảng thịt: đạo cụ nhỏ chưa có mã.
 - Đàn 10.000 con: nhân bản từ SV-001, 002, 003 theo cách làm ở trang Thế giới, cần bản LOD xa.
-- Tiếng trầm như cửa mở: chưa có SFX riêng, cần tạo hoặc dùng SFX-007 cùng họ.
+- Tiếng trầm như cửa mở: chưa có SFX riêng, cần tạo.

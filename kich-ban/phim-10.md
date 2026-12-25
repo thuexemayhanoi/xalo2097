@@ -48,8 +48,8 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Chuyện:** Trâu Sắt trườn vào bóng gầm cầu. Trong bóng đã có sẵn một chiếc bán tải trinh sát, ông Bảy ngồi trên nắp máy, chân đung đưa. Khải không chạy trốn. Cả đêm nay anh chạy vòng vòng là để dắt khách. Hầm Lò Gạch đã dọn xong, ông Bảy đem người xúc hết đất ở cửa. Ở Cổng Nam, từ hôm vòm chạm đất, ông già gác cổng chỉ nâng được một khe vừa một người bò. Sáu trăm người đã bò ra. Còn mấy chục ngàn người bên trong, có cáng, có xe lăn, có người ôm nhau không chịu bò. Đĩa bay thì qua vòm mỗi ngày mấy chục lần, không để lại một gợn.
 - **Máy quay:** từ ngoài mưa nhìn vào bóng tối, hai cặp mắt đèn xe, hai cái bóng người; ánh xanh của đĩa bay quét qua ngoài kia thì tất cả im.
 - **Thoại chính:**
-  - Ông Bảy: "Mất một chiếc rồi hả? Tui đếm con dặn là giữ nguyên."
-  - Khải: "Nó háu quá bác. Cháu chưa kịp giữ."
+  - Ông Bảy: "Mất một chiếc rồi hả? Tôi nhớ con dặn là giữ nguyên."
+  - Khải: "Nó háu quá bác. Con chưa kịp giữ."
   - Ông Bảy: "Còn hai. Chết hai nữa là khỏi về ăn cháo đó con."
 
 ### 5. Ba mét bên trái · 150 giây
@@ -101,7 +101,7 @@ Người kể: Khải · Dài dự kiến: 36 phút
 - **Máy quay:** từ cuối hầm nhìn lên, chiếc đĩa lao về phía ta giữa hai vách, đèn sau lưng nó tắt đuổi theo; Trâu Sắt là hai chấm vàng xa.
 - **Thoại chính:**
   - Ông Bảy: "Bốn mét rồi con. Ba mét tám, rồi tới cái cổ chai."
-  - Khải: "Xe cháu ba mét sáu mươi hai."
+  - Khải: "Xe con ba mét sáu mươi hai."
   - Ông Bảy: "Cổ chai ba mét rưỡi. Con tính sao thì tính."
 
 ### 10. Mười tám phân · 150 giây
