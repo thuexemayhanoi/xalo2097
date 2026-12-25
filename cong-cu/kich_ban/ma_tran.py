@@ -40,6 +40,8 @@ def tt(ws, dau, cot):
         for s, m in (('Đạt', 'BFE3C4'), ('Lỗi', 'F2B8B5'), ('Đang làm', 'FCE8A6'), ('Chờ QA', 'CFE0F5'), ('Chờ duyệt', 'E3D3F3')): ws.conditional_formatting.add(v, CellIsRule(operator='equal', formula=[f'"{s}"'], fill=PatternFill('solid', bgColor=m)))
 D1 = ['Số', 'Tên phim (tạm)', 'Mùa', 'Người kể', 'Số cảnh', 'Phút'] + VP
 H1 = [[n, P[n][1], P[n][2], L[n][0], F.get(n, (0,))[0] or None, round(F[n][1] / 60, 1) if n in F else None] + [cu_p.get((n,), {}).get(v) or ('Chưa làm' if v != 'Ghi chú' else None) for v in VP] for n in P]
+for h in H1:
+    if h[0] in F and h[6] == 'Chưa làm': h[6] = 'Đạt'
 w1 = trang('55 phim', D1, H1, [5, 46, 22, 14, 8, 8] + [12] * 9 + [34], 'C2'); tt(w1, D1, VP[:-1])
 D2 = ['Phim', 'Cảnh', 'Tên cảnh', 'Nhãn', 'Giây', 'Nơi, giờ, thời tiết', 'Món dùng', 'Chuyện', 'Máy quay', 'Thoại chính'] + VC
 w2 = trang('Cảnh', D2, [r + [cu_c.get((r[0], r[1]), {}).get(v) or ('Chưa làm' if v != 'Ghi chú' else None) for v in VC] for r in C], [6, 6, 26, 18, 7, 26, 34, 70, 40, 46] + [11] * 4 + [26], 'D2')

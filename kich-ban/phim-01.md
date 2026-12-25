@@ -57,6 +57,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - **Máy quay:** máy vòng chậm quanh xe, mỗi vòng xe dày thêm và gara trống thêm.
 - **Thoại chính:**
   - Khải (kể): "Người ta hỏi tôi lấy thép ở đâu. Tôi đứng trong nó mà."
+  - Khải: "Màu cam này tôi pha lộn. Hết hộp là hết, có muốn cũng không pha lại được."
 
 ### 6. Nứt đường hàn · 120 giây
 
@@ -172,6 +173,7 @@ Người kể: Khải · Dài dự kiến: 38 phút
 - Đường hàn run tay của cha: trả ở phim 41.
 - Cánh cửa hay rơi: cài ở cảnh 3, trả ở cảnh 17, lặp lại ở phim 55.
 - Bộ nhíp cong: cài ở cảnh 6 và 7, trả ở cảnh 9.
+- Màu cam pha lộn: cài ở cảnh 5, trả ở phim 54.
 - Hai hàng ghế: cài ở cảnh 12, trả ở cảnh 15.
 
 ## Món còn thiếu

@@ -55,11 +55,11 @@ Người kể: Khải · Dài dự kiến: 45 phút
 
 - **Nơi, giờ, thời tiết:** con mương, bình minh đỏ, khói.
 - **Món dùng:** CANH-041, MAY-041, MAY-042, MAY-043, MAY-044, MAY-045, MAY-046, MAY-047, MAY-082, NGUOI-001, NGUOI-020, KX-009, KX-010, KX-034, SFX-201, SFX-202, SFX-135, SFX-037
-- **Chuyện:** Tia xanh chẻ ngang đồng. Hàng Hắc Thiết đổ xuống dốc, bước đều. Hàng đầu của ta ngã, ba con, mười con. Đằng kia, con nào ngã thì con sau bước lên lưng nó mà đi. Bên này, có bàn tay sắt chìa ra khỏi mương, nắm chân con ngã, kéo xuống. Dưới lòng mương, hai trăm học trò ngồi thành một hàng dài, con sau sửa lưng cho con trước, ngay giữa tiếng nổ. Bốn phút, một con leo lên lại, trên ngực có miếng vá mới, mối hàn móc một nét lưỡi câu. Hắc Thiết ngã một, mất một. Hàng của ta cứ rỗ rồi lại đầy. Máy ủi Đội Đất đẩy đất bịt chỗ hở.
+- **Chuyện:** Tia xanh chẻ ngang đồng. Hàng Hắc Thiết đổ xuống dốc, bước đều. Hàng đầu của ta ngã, ba con, mười con. Đằng kia, con nào ngã thì con sau bước lên lưng nó mà đi. Bên này, có bàn tay sắt chìa ra khỏi mương, nắm chân con ngã, kéo xuống. Dưới lòng mương, hai trăm học trò của thầy Lâm, rồi học trò của học trò, ngồi thành một hàng dài, con sau sửa lưng cho con trước, ngay giữa tiếng nổ. Bốn phút, một con leo lên lại, trên ngực có miếng vá mới, mối hàn móc một nét lưỡi câu. Hắc Thiết ngã một, mất một. Hàng của ta cứ rỗ rồi lại đầy. Máy ủi Đội Đất đẩy đất bịt chỗ hở.
 - **Máy quay:** chạy trên ray dọc lòng mương, phía trên là chớp nổ, phía dưới là dây chuyền sửa chữa; kết thúc ở con robot trèo lên lại mép đất.
 - **Thoại chính:**
   - Khải: "Trái, ba con. Tủ Lạnh, bên đó thiếu rơ-le!"
-  - Khải (kể): "Họ có một triệu con. Tôi có mấy trăm con mà con nào cũng đánh được năm lần."
+  - Khải (kể): "Họ có một triệu con. Tôi không có tới một phần mười. Mà con nào của tôi cũng đứng dậy được năm lần."
 
 ### 5. Khách kêu xe · 120 giây
 
@@ -86,7 +86,7 @@ Người kể: Khải · Dài dự kiến: 45 phút
 
 - **Nơi, giờ, thời tiết:** con mương, mặt trời đỏ chạm ngọn rừng.
 - **Món dùng:** CANH-041, MAY-041, MAY-043, MAY-044, MAY-045, MAY-078, NGUOI-001, KX-032, VL-058, SFX-054, NHAC-007
-- **Chuyện:** Tiếng nổ thưa đi. Mọi cái loa còn chạy trên đồng cùng rè. Một giọng rất nhã gọi tên từng học trò, đúng tên thầy Lâm đặt, mời chúng nghỉ tay, đứng dậy, về hàng. Vài máy ủi của Đội Đất khựng lại, đèn chuyển xanh, quay mũi vào mương. Hai trăm học trò ngẩng đầu. Khải nín thở. Con trắng tên Trễ đứng lên khỏi mương, trước mặt cả hai phe. Nó xoay lưng về phía bắc, cho bên kia thấy chỗ gáy mình: một cái lỗ, vá bằng nắp hộp cá. Cả hai trăm con xoay lưng lại, hai trăm miếng vá. Rồi chúng trèo lên mấy cái máy ủi, gỡ hộp thu sóng, nhẹ tay như gắp mắt cá.
+- **Chuyện:** Tiếng nổ thưa đi. Mọi cái loa còn chạy trên đồng cùng rè. Một giọng rất nhã gọi tên từng học trò, đúng tên thầy Lâm đặt, mời chúng nghỉ tay, đứng dậy, về hàng. Vài máy ủi của Đội Đất khựng lại, đèn chuyển xanh, quay mũi vào mương. Hai trăm học trò ngẩng đầu. Khải nín thở. Con trắng tên Trễ đứng lên khỏi mương, trước mặt cả hai phe. Nó xoay lưng về phía bắc, cho bên kia thấy chỗ gáy mình: một cái lỗ, vá bằng nắp hộp cá. Cả hai trăm con xoay lưng lại, hai trăm cái nắp hộp. Rồi chúng trèo lên mấy cái máy ủi, gỡ hộp thu sóng, nhẹ tay như gắp mắt cá.
 - **Máy quay:** đứng từ phía bắc nhìn về, hàng lưng thứ hai của phim, lần này là hai trăm miếng vá; đối lại với cảnh 1.
 - **Thoại chính:**
   - Điều Phối: "Kính mời học viên số không không năm trở về vị trí. Bạn đang bị lỗi."
@@ -97,7 +97,7 @@ Người kể: Khải · Dài dự kiến: 45 phút
 
 - **Nơi, giờ, thời tiết:** giữa đồng, phía tây, nắng lên, bụi trắng.
 - **Món dùng:** CANH-041, MAY-009, MAY-012, MAY-016, NGUOI-002, NGUOI-003, NGUOI-023, KX-010, SFX-126, SFX-214, NHAC-007
-- **Chuyện:** Từ con đường ven biển, một dòng trắng đổ vào đồng. Xe tự lái. Nửa phía Nam của thành phố, thứ An đánh mất năm ngoái, móp méo, mù đèn, vẫn giữ nguyên một mệnh lệnh: tìm chiếc xe không có trong danh sách, giữ nó lại. Chúng tràn qua đoàn Chim Én, ép xe buýt 04 dừng. An nhìn thấy chúng chừa đúng hai mét quanh mỗi vật, như cô từng viết. Cô bảo ông Bảy đừng tránh. Xe 01 đi thẳng vào giữa dòng, dòng xe tách ra hai bên như vải rách. Nhưng chúng không quay lại đuổi. Chúng chạy tiếp về phía nam, qua mương, hàng nghìn chiếc, và dừng lại thành vòng tròn quanh một chỗ: cái gò đất.
+- **Chuyện:** Từ con đường ven biển, một dòng trắng đổ vào đồng. Xe tự lái. Nửa phía Nam của thành phố, thứ An để mất trong một đêm, móp méo, mù đèn, vẫn giữ nguyên một mệnh lệnh: tìm chiếc xe không có trong danh sách, giữ nó lại. Chúng tràn qua đoàn Chim Én, ép xe buýt 04 dừng. An nhìn thấy chúng chừa đúng hai mét quanh mỗi vật, như cô từng viết. Cô bảo ông Bảy đừng tránh. Xe 01 đi thẳng vào giữa dòng, dòng xe tách ra hai bên như vải rách. Nhưng chúng không quay lại đuổi. Chúng chạy tiếp về phía nam, qua mương, hàng nghìn chiếc, và dừng lại thành vòng tròn quanh một chỗ: cái gò đất.
 - **Máy quay:** từ trên nóc xe 01, dòng xe trắng rẽ hai bên; quay ngược theo chúng về nam, thấy vòng tròn trắng khép quanh gò.
 - **Thoại chính:**
   - An: "Đừng tránh. Nó tránh mình. Hai mét, em viết."
@@ -177,7 +177,7 @@ Người kể: Khải · Dài dự kiến: 45 phút
   - Trâu Sắt: "Xuống đi."
   - Khải: "Cửa còn chưa sửa."
   - Trâu Sắt: "Để sau."
-  - Khải: "Mày còn giữ của tao mười một món."
+  - Khải: "Mày còn giữ của tao mấy món đó."
   - Trâu Sắt: "Về trả."
 
 ### 16. Khiên [HOÀNH TRÁNG 3] [ẢNH BÌA] · 170 giây
@@ -219,7 +219,7 @@ Người kể: Khải · Dài dự kiến: 45 phút
 - Gom Sắt đi theo mũi tên cam từ phim 7 và 8: trả ở cảnh 9. Bạch Tượng và khu vườn: phim 16, trả ở cảnh 11. Con bạo chúa giữ hàng cột đất của nó: phim 12 và 16.
 - Miếng vá sau gáy, nét hàn móc lưỡi câu, quả trứng, cờ lê: phim 52.
 - Gò đất và khớp gối: phim 52 cảnh 12, trả ở cảnh 9.
-- Mười một ký ức nằm trong Trâu Sắt: phim 30, nhắc ở cảnh 15 ("Về trả"), trả ở phim 55.
+- Những ký ức Khải bị thu đang nằm trong Trâu Sắt: phim 30, nhắc ở cảnh 15 ("Về trả"), trả ở phim 55.
 - Cánh cửa: phim 1, nay ở tay Khải; phim 54 anh đeo theo và Trâu Sắt nói lại câu "nó hay rơi", phim 55 lắp lại.
 - Bụi bay lên thay vì rơi xuống: phim 54.
 - Drovik muốn được người ta cần: phim 22, 28, 32, 44, 51, khép ở cảnh 14.

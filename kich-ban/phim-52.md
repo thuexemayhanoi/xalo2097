@@ -1,6 +1,6 @@
 # Phim 52: Thợ Máy Cuối Cùng Dạy Robot Tự Sửa Mình: Binh Đoàn Phế Liệu
 
-Người kể: Thầy Lâm · Dài dự kiến: 37 phút
+Người kể: Thầy Lâm · Dài dự kiến: 38 phút
 
 ## Bốn dòng
 
@@ -135,7 +135,7 @@ Người kể: Thầy Lâm · Dài dự kiến: 37 phút
 
 - **Nơi, giờ, thời tiết:** trong lớp, sáng ngày hai mươi chín, nắng đẹp.
 - **Món dùng:** CANH-040, MAY-041, MAY-042, MAY-043, MAY-044, MAY-045, NGUOI-001, NGUOI-005, DAOCU-001, DAOCU-127, SFX-035, NHAC-004
-- **Chuyện:** Khải kéo vào một tấm bạt nặng, mở ra: bốn trăm cây cờ lê của bức tường gara, thứ anh gỡ từng cây đem theo từ ngày rời thành phố. Không có bằng cấp. Từng con đi lên, thầy Lâm nhìn tay nó, lựa một cây vừa cỡ, vỗ vào ngực nó một cái cho kêu. Thùng Phuy nhận hai cây, một dài một ngắn. Tủ Lạnh cất vào ngực, đóng cửa, mở ra nhìn lại, đóng cửa. Con trắng giờ đã có ba miếng vá trên vỏ, miếng nào cũng khác màu, và nó xoay người cho cả lớp xem. Hết hai trăm con thì tấm bạt vẫn còn một nửa. Ngoài cửa có tiếng chân. Học trò của học trò đang xếp hàng.
+- **Chuyện:** Khải kéo vào một tấm bạt nặng, mở ra: bốn trăm cây cờ lê của bức tường gara, thứ anh gỡ từng cây đem theo từ ngày rời thành phố. Không có bằng cấp. Từng con đi lên, thầy Lâm nhìn tay nó, lựa một cây vừa cỡ, vỗ vào ngực nó một cái cho kêu. Thùng Phuy nhận hai cây, một dài một ngắn. Tủ Lạnh cất vào ngực, đóng cửa, mở ra nhìn lại, đóng cửa. Con trắng giờ đã có ba miếng vá trên vỏ, miếng nào cũng khác màu, và nó xoay người cho cả lớp xem. Miếng tròn sau gáy nó, chỗ hạt xanh cũ, vá bằng nắp hộp cá. Máy Giặt sờ sau gáy mình, thấy cũng có một hạt. Tới trưa thì cả lớp đứa nào cũng có một miếng nắp hộp. Hết hai trăm con thì tấm bạt vẫn còn một nửa. Ngoài cửa có tiếng chân. Học trò của học trò đang xếp hàng.
 - **Máy quay:** đứng ngang tấm bạt, từng cây cờ lê được nhấc đi; ngẩng lên thấy hàng người máy dài ra khỏi cửa.
 - **Thoại chính:**
   - Thầy Lâm: "Tốt nghiệp rồi thì về. Về đâu cũng được, miễn các anh đừng có nằm xuống chờ."

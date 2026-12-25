@@ -163,6 +163,7 @@ Người kể: An · Dài dự kiến: 37 phút
 
 ## Cài và trả
 
+- An là người viết dòng lệnh đầu tiên của Điều Phối, "xin nhường đường cho người đi bộ": nói rõ ở phim 45, trả ở phim 53 và 55.
 - Lỗi Mời Bạn Trước: cài ở cảnh 6, trả ở cảnh 10. Ở phim 11, nửa thành phố đứng chớp đèn này sẽ hại cô.
 - Mười bốn ngọn đèn xanh: từ phim 4. Chính con robot nhỏ mượn đèn, không phải Bóng Trắng.
 - Thẻ lệnh dừng phía Nam còn nguyên: cài ở cảnh 11 và 14, trả ở phim 11.
