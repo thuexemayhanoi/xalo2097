@@ -4,7 +4,10 @@
 - `Ma-tran-lam-phim.xlsx`: tiến độ, 55 phim, từng cảnh, chống lặp. Cập nhật bằng `cong-cu/kich_ban/ma_tran.py`, trạng thái đã ghi được giữ.
 - Cách quay nhanh ở `cong-cu/quay/`: `xep.py` xếp cảnh theo tờ khai, `moc.py` render khung mốc và vị trí bề mặt, `lop.py` lớp vật động và bóng, `chieu.py` chiếu màu, `ghep.py` ghép tiếng, `quay.sh` chạy trọn một cảnh. Đo ở gara 1280x720: quay thường 113 giây một khung, vị trí bề mặt 2,1 giây một khung.
 - Đang làm: clip thử phong cách phim 1, sáu cảnh A đến F trong `phim/phim-01/to-khai/thu-*.json`.
-- Kế tiếp: chủ dự án duyệt clip thử, chốt độ dài phim và máy dựng, viết lời thoại đầy đủ phim 1, quay phim 1.
+- Chủ dự án chốt 25/12/2026: mỗi phim 10 đến 12 phút, không có card NVIDIA, dựng bằng CPU.
+- Lời thoại phim 1: `phim/phim-01/loi-thoai.md`, 108 câu, 73 câu cho bản 10 đến 12 phút.
+- Đĩa: bản đồ vị trí tạm khoảng 3 đến 4 GB một cảnh 4 giây; `quay.sh` tự xóa khi đủ khung và dừng khi còn dưới 6 GB.
+- Kế tiếp: ghép clip thử, chủ dự án duyệt phong cách, danh sách góc quay bản ngắn phim 1, quay phim 1.
 - Không dùng GitHub Actions để render phim: điều khoản chỉ cho việc phần mềm.
 - Chờ quyết hoặc sửa: giọng GIONG-009 và GIONG-013 ghi nữ trong khi nhân vật dựng nam; GIONG-020; GIONG-008; chưa có âm thanh điệu huýt sáo bốn câu của cha; các mục "Món còn thiếu" cuối mỗi kịch bản.
 
