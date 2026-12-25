@@ -1,0 +1,44 @@
+{
+  "ma": "NGUOI-023",
+  "cap": "V2",
+  "trang_thai": "Chờ QA độc lập",
+  "diem_qa": null,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 152546,
+  "chieu_cao_m": 1.763,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 3,
+  "soi_toc": [
+    30650
+  ],
+  "truot_ban_chan_mm": 3.24,
+  "sai_khoa_co_chan_mm": 0.03,
+  "blend_mb": 15.6,
+  "tep": [
+    "NGUOI-023.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "trang-phuc.jpg",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 932,
+  "tong_giay": 1338,
+  "ram_dinh_mib": 1637.7,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-023",
+  "seed": 580,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "loi_con_lai": [
+    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
+  ]
+}
