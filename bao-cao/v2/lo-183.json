@@ -1,0 +1,147 @@
+[
+ {
+  "ma": "CANH-013",
+  "diem": {
+   "nhan_ra": 19,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: máy bán hàng DAOCU-085 hạ từ z 0,23 xuống 0, hở theo phép đo còn 4,9 cm so với 27,9 cm; ở goc-02 và goc-03 nhìn đã đứng trên đường.",
+   "Đường máy 120 khung, dài 8,4 m, nhanh nhất 3 m/giây, xoay tối đa 0,45 độ mỗi khung, không giật; gần vật nhất 1,07 m, không xuyên vật.",
+   "Biển LỄ TÂN đủ dấu ở cả ba góc và suốt đường máy, không cụt, không bị che.",
+   "Ba mức sáng khác thật: trung bình 49, 55, 62 trên 255, đêm ấm hơn ngày; 93 driver, 0 hỏng. Đèn dây, đèn tuýp, đèn xe đều có nguồn thật.",
+   "Ba lớp: xe đẩy và máy bán hàng gần, quầy ở giữa, xe buýt và lòng hầm cong ở xa.",
+   ".blend 14,4 MB, mở được bằng Blender 4.3.2, hệ mét; 181.145 tam giác; 505 object đều có tiền tố mã; đủ 363 object V1, không lệch; phông chữ đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 2.073 MiB, dưới 5.120. Có script, seed 13, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra hầm có quầy; đen trắng tách được; nghiêng về nóng, ít lạnh; chất liệu tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở máy bán hàng, các chỗ khác y nguyên, không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Thùng rác DAOCU-086 (x 5,86; y -14,9) sau máy bán hàng vẫn lơ lửng ngoài mép vỉa 20–25 cm, nhìn thấy ở goc-03 (230–250, 325–350). Trước đây máy che bớt, nay lộ hơn. Hạ 0,23 m hoặc dời vào vỉa 0,3 m.",
+   "Thùng nước DAOCU-053 và hai bao gạo DAOCU-056 (quanh -3,7; -24,5) vẫn nửa trên vỉa, nửa lơ lửng khoảng 0,24 m.",
+   "Số phòng vẫn bị đèn tuýp che nửa dưới: preview (895–930, 205–222) chỉ còn đỉnh chữ.",
+   "Ô cửa sổ phòng cháy trắng như tấm bảng trống ở preview.",
+   "Dấu hiệu năm 2097 ít; khoang phòng chưa có nội thất, hồ sơ đã ghi."
+  ],
+  "nhan_xet": "Máy bán hàng đã chạm đường. Không kém bản cũ, dùng tốt ở trung cảnh; tránh quay sát thùng rác sau máy bán hàng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-016",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 16,
+   "vat_lieu_chi_tiet": 16,
+   "phong_cach": 13,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Đường máy hỏng lần trước đã hết: 120 khung dùng được cả. Dài 39,5 m, nhanh nhất 13,3 m/giây, xoay tối đa 0,26 độ mỗi khung, không giật; gần vật nhất 2,67 m, không chui nhà, không khung nào bị che.",
+   "Ống khói treo lơ lửng đã hết ở góc nhìn: đáy ống hạ từ z 6,78 xuống 5,83, ngồi lên bầu hơi của lò. Dựng 1 ảnh thử 480×270 nhìn từ trên cuối đường máy: ống liền với lò.",
+   "Biển NHÀ CHUNG đủ dấu ở goc-03, không bị che; biển LÒ SƯỞI trên lò đủ dấu, chữ nhỏ.",
+   "Ba mức sáng khác rõ: trung bình 176, 105, 78 trên 255; 100 driver, 0 hỏng. Cửa sổ, lò, khe nham thạch là nguồn sáng thật.",
+   "Đủ 60 nhà quanh lò, ống nổi. Ba lớp: Trâu Sắt và nhà gần, lò ở giữa, sườn tuyết và khe lửa ở xa.",
+   "Chân đạo cụ lệch mặt đất không quá 8 cm, không thấy trong ảnh.",
+   ".blend 15,7 MB, mở được bằng Blender 4.3.2, hệ mét; 550.565 tam giác; 387 object đều có tiền tố mã; đủ 265 object V1, không lệch; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.819 MiB, tự đo ở ảnh thử nhỏ 1.539 MiB; dưới 5.120. Có script, seed 16, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra thị trấn tuyết quanh lò; đen trắng tách được; cặp cam và xanh rõ; chất liệu tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn hẳn ở đường máy và ống khói, các ảnh khác y nguyên, không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Ống khói chỉ kề bầu hơi ở nửa trước (hở 2–6 cm); nửa sau miệng ống còn cách nắp lò khoảng 0,6 m, goc-02 lộ một vành tối ở đáy ống. Tránh quay sau lò, hoặc thêm cổ nối xuống z 5,2.",
+   "Camera goc_2 vẫn cách nhà 011 chỉ 0,14 m, mép ván cam lọt vào góc phải trên goc-02. Dời máy khoảng 0,5 m.",
+   "Dấu hiệu năm 2097 yếu, dễ đọc thành làng gỗ thời cũ.",
+   "Hai vật liệu son_kem và thep chưa có tiền tố mã.",
+   "Phơi sáng không tự đổi theo muc_sang, phải đặt tay theo bu_sang_theo_muc trong hồ sơ."
+  ],
+  "nhan_xet": "Hai lỗi phải sửa trước khi quay đều đã sửa. Đường máy sà xuống lò rất đẹp, dùng tốt ở toàn cảnh và trung cảnh.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-018",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 17,
+   "phong_cach": 14,
+   "ky_thuat": 10,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: 16 cột đèn DAOCU-082 hạ từ z 0,45 xuống 0,29; đo lại 15 cột chạm mặt đường, cột ở (-7; 19,4) chân lấp trong tuyết. Nhìn ở goc-02 chân cột đứng vững.",
+   "Đường máy 120 khung, dài 34,2 m, nhanh nhất 11,5 m/giây, xoay tối đa 0,15 độ mỗi khung, không giật; gần nhất 0,99 m (dây điện), không xuyên vật.",
+   "Chữ NHÀ SÁCH và TIỆM BÁNH đủ dấu ở goc-02.",
+   "Ba mức sáng gần như một: trung bình 71, 68, 68 trên 255, chỉ đổi nhẹ từ xanh sang ấm (R trừ B: -34, -22, -10). Driver 88, 0 hỏng; tổng công suất đèn có đổi 114.150, 67.940, 47.735 W nhưng bù phơi sáng kéo lại bằng nhau.",
+   "Ba lớp: xe và tiệm gần, dãy nhà ở giữa, vách băng và tháp trắng ở xa.",
+   ".blend 14,5 MB, mở được bằng Blender 4.3.2, hệ mét; 551.626 tam giác; 761 object đều có tiền tố mã; đủ 650 object V1, không lệch; không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.768 MiB, dưới 5.120. Có script, seed 18, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra phố sáng đèn dưới băng; đen trắng tách được; cặp nóng lạnh rất rõ; chất liệu tốt; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở chân cột đèn, các chỗ khác y nguyên, không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Ba mức sáng khó phân biệt, chưa đúng ý tiêu chuẩn. Đêm nên để bù phơi sáng khoảng 0,5 thay vì 1,15 và tắt bớt cửa sổ.",
+   "Còn đạo cụ hở mặt vỉa, chưa sửa: máy bán hàng DAOCU-085 (-8,5; -17,6) 0,21 m; màn hình DAOCU-090 (8,6; 14,8) 0,18 m; ghế DAOCU-087 (8,3; -18,6) 0,17 m; biển DAOCU-077 (-7,4; -19,4) 0,16 m. Ở ảnh mẫu khó thấy, tránh quay gần.",
+   "Chữ TIỆM BÁNH nhỏ, bị mái bạt lấn mép dưới và cột đèn sát bên, khó đọc ở toàn cảnh.",
+   "Vòm hang chỉ cao khoảng 70 m; 200 m là lớp băng phía trên, cần lời thoại nói rõ."
+  ],
+  "nhan_xet": "Không khí rất tốt, cặp nóng lạnh rõ, chân cột đèn đã chắc. Còn mức sáng gần giống nhau.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ },
+ {
+  "ma": "CANH-020",
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 17,
+   "vat_lieu_chi_tiet": 15,
+   "phong_cach": 13,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+   "Lỗi chính lần trước đã hết: TRẠM THU PHÍ 14 đủ dấu nặng ở cổng gần, cổng sau và suốt đường máy; chữ nằm trọn trong bảng, không bị bảng giờ che.",
+   "Đường máy 120 khung, dài 19,1 m, nhanh nhất 6,2 m/giây, xoay tối đa 0,46 độ mỗi khung, không giật; gần vật nhất 1,05 m, không xuyên cổng hay thanh chắn.",
+   "Đủ 14 cổng giống nhau, đường cong khép kín, đồng hồ mỗi cổng lùi một giờ.",
+   "Ba mức sáng 113, 108, 77 trên 255; đêm khác rõ, ngày và chiều khác về màu nhiều hơn độ sáng. Driver 58, 0 hỏng.",
+   "Đạo cụ chạm đất, không chồng nhau; Trâu Sắt giáp lệch mặt đường tối đa 10 cm, không thấy trong ảnh. Khối vỡ lơ lửng ở phía bắc là chủ ý, có ghi trong hồ sơ.",
+   "Ba lớp: rào và cổng gần, vòng cổng ở giữa, núi đá và vùng giả lập vỡ ở xa.",
+   ".blend 7,8 MB, mở được bằng Blender 4.3.2, hệ mét; 306.163 tam giác; 229 object đều có tiền tố mã; đủ 105 object V1, không lệch; phông đã gói, không thiếu ảnh, không thư viện ngoài.",
+   "RAM theo hồ sơ 1.297 MiB, dưới 5.120. Có script, seed 20, nguồn, giấy phép; không logo, không địa danh thật.",
+   "Năm câu 2.3: 160 px ra vòng trạm thu phí; đen trắng tách vừa đủ; cam và xanh ngọc rõ; chất liệu khá; hợp Trâu Sắt.",
+   "So bản cũ: hơn ở chữ biển, các chỗ khác y nguyên, không thấy lỗi mới.",
+   "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+   "Ngày và chiều gần cùng tông cam, độ sáng chỉ lệch 4 điểm.",
+   "Nền cát và núi xa còn phẳng, ít chi tiết ở goc-03.",
+   "Khối vỡ trên trời ở preview và goc-03 hơi rối, lấn át vòng cổng.",
+   "Mái cổng nhìn từ trên là mảng phẳng, 14 mái giống hệt nhau, ít gỉ.",
+   "Phơi sáng không tự đổi theo muc_sang, phải đặt tay theo bu_sang_theo_muc trong hồ sơ."
+  ],
+  "nhan_xet": "Chữ trạm đã đúng dấu ở mọi cổng, ý tưởng vòng lặp đọc ra ngay. Không kém bản cũ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "lan_kiem": 2
+ }
+]

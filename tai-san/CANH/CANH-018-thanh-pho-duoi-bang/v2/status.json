@@ -2,7 +2,7 @@
   "ma": "CANH-018",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 81,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 551626,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 1125808,
   "kich_thuoc_v2_m": [
@@ -54,44 +54,47 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 18,
   "giay_render": {
-    "preview.png": 122.3,
-    "goc-02.png": 75.6,
-    "goc-03.png": 67.7,
-    "sang-1-ngay.png": 34.0,
-    "sang-2-hoang-hon.png": 38.8,
-    "sang-3-dem.png": 37.1
+    "preview.png": 94.5,
+    "goc-02.png": 75.7,
+    "goc-03.png": 66.1,
+    "sang-1-ngay.png": 33.2,
+    "sang-2-hoang-hon.png": 33.2,
+    "sang-3-dem.png": 33.8
   },
-  "ram_dinh_mib": 1760.3,
+  "ram_dinh_mib": 1768.3,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-018",
   "ghi_chu": "Hang băng cao 68 m, lớp băng dày 200 m nằm phía trên trần nên không dựng khối. Sáu nhà mặt phố dựng chi tiết, còn lại là tháp nhìn xa. Lỗ khoan ở (-19,5; -27,5) để Chuột Chũi chui xuống",
-  "loi_con_lai": [
-    "16 cột đèn DAOCU-082 ở x = -7 và 7 hở mặt đường tới 0,18 m, tuyết chỉ che một phần (rõ nhất y -28,9; -5,4; 31,1). Hạ z 0,16 hoặc dời ra vỉa hè x từ 7,6",
-    "Cùng lỗi hở 0,1 đến 0,19 m: máy bán hàng DAOCU-085 (-8,5; -17,6), ghế DAOCU-087 (8,3; -18,6), biển DAOCU-077 (-7,4; -19,4), màn hình DAOCU-090 (8,6; 14,8)",
-    "Ba mức sáng khó phân biệt: nên tắt bớt cửa sổ và giảm ánh xanh ở mức đêm",
-    "Vòm hang chỉ cao khoảng 70 m; 200 m là lớp băng phía trên, cần lời thoại nói rõ"
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 18,
-    "ty_le_dang_chuyen_dong": 16,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 17,
     "phong_cach": 14,
-    "ky_thuat": 9,
-    "ho_so": 7
+    "ky_thuat": 10,
+    "ho_so": 8
   },
   "bang_chung_qa": [
-    "Đã xem 3 góc, 3 mức sáng, 12 ô đường máy: phố sáng đèn dưới vòm băng, nhũ băng, NHÀ SÁCH và TIỆM BÁNH đúng dấu, tháp trắng ánh xanh",
-    "Đường máy 34,2 m, tối đa 11,5 m/s, không xuyên vật, gần nhất 0,99 m",
-    "Độ sáng trung bình 3 mức 71/68/68: nhìn gần như một",
-    "Đo chân đạo cụ, đã tính cả tuyết lề: 16 cột đèn DAOCU-082 đặt ở z 0,45 trong khi mặt đường 0,29",
-    "Mở được bằng Blender 4.3.2, hệ mét, đủ object V1, không lệch vị trí, không ảnh ngoài, không thư viện ngoài",
-    "RAM đỉnh tự đo 1449 MiB ở ảnh thử nhỏ; status.json ghi 1760 MiB (dưới 5120)",
-    "Phơi sáng KHÔNG tự đổi theo muc_sang; khi quay phải tự đặt ngày/chiều/đêm = 0,35 / 0,75 / 1,15 (có ghi trong status.json)",
-    "Chưa kiểm được: chưa chạy lại script với cùng seed; chưa dựng clip thật theo đường máy (chỉ dò hình học 120 khung và xem 12 ô ảnh); chưa thử đặt nhân vật vào cảnh"
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: 16 cột đèn DAOCU-082 hạ từ z 0,45 xuống 0,29; đo lại 15 cột chạm mặt đường, cột ở (-7; 19,4) chân lấp trong tuyết. Nhìn ở goc-02 chân cột đứng vững.",
+    "Đường máy 120 khung, dài 34,2 m, nhanh nhất 11,5 m/giây, xoay tối đa 0,15 độ mỗi khung, không giật; gần nhất 0,99 m (dây điện), không xuyên vật.",
+    "Chữ NHÀ SÁCH và TIỆM BÁNH đủ dấu ở goc-02.",
+    "Ba mức sáng gần như một: trung bình 71, 68, 68 trên 255, chỉ đổi nhẹ từ xanh sang ấm (R trừ B: -34, -22, -10). Driver 88, 0 hỏng; tổng công suất đèn có đổi 114.150, 67.940, 47.735 W nhưng bù phơi sáng kéo lại bằng nhau.",
+    "Ba lớp: xe và tiệm gần, dãy nhà ở giữa, vách băng và tháp trắng ở xa.",
+    ".blend 14,5 MB, mở được bằng Blender 4.3.2, hệ mét; 551.626 tam giác; 761 object đều có tiền tố mã; đủ 650 object V1, không lệch; không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.768 MiB, dưới 5.120. Có script, seed 18, nguồn, giấy phép; không logo, không địa danh thật.",
+    "Năm câu 2.3: 160 px ra phố sáng đèn dưới băng; đen trắng tách được; cặp nóng lạnh rất rõ; chất liệu tốt; hợp Trâu Sắt.",
+    "So bản cũ: hơn ở chân cột đèn, các chỗ khác y nguyên, không thấy lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Ba mức sáng khó phân biệt, chưa đúng ý tiêu chuẩn. Đêm nên để bù phơi sáng khoảng 0,5 thay vì 1,15 và tắt bớt cửa sổ.",
+    "Còn đạo cụ hở mặt vỉa, chưa sửa: máy bán hàng DAOCU-085 (-8,5; -17,6) 0,21 m; màn hình DAOCU-090 (8,6; 14,8) 0,18 m; ghế DAOCU-087 (8,3; -18,6) 0,17 m; biển DAOCU-077 (-7,4; -19,4) 0,16 m. Ở ảnh mẫu khó thấy, tránh quay gần.",
+    "Chữ TIỆM BÁNH nhỏ, bị mái bạt lấn mép dưới và cột đèn sát bên, khó đọc ở toàn cảnh.",
+    "Vòm hang chỉ cao khoảng 70 m; 200 m là lớp băng phía trên, cần lời thoại nói rõ."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "152",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "183",
+  "cap_nhat": "2026-12-25"
 }

@@ -2,7 +2,7 @@
   "ma": "CANH-013",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 82,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 181145,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 811498,
   "kich_thuoc_v2_m": [
@@ -58,47 +58,48 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 13,
   "giay_render": {
-    "preview.png": 62.9,
-    "goc-02.png": 41.6,
-    "goc-03.png": 50.3,
-    "sang-1-ngay.png": 22.6,
-    "sang-2-hoang-hon.png": 25.1,
-    "sang-3-dem.png": 28.5
+    "preview.png": 72.9,
+    "goc-02.png": 45.0,
+    "goc-03.png": 45.1,
+    "sang-1-ngay.png": 20.6,
+    "sang-2-hoang-hon.png": 21.8,
+    "sang-3-dem.png": 21.3
   },
-  "ram_dinh_mib": 2072.1,
+  "ram_dinh_mib": 2073.1,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-013",
   "ghi_chu": "Hầm cong dài đủ 400 m theo tim đường V1, 38 cửa phòng đúng vị trí cũ. Khoang phòng chỉ có mặt tiền, chưa có nội thất bên trong. Vỏ ngoài V1 giữ trong file, không render",
-  "loi_con_lai": [
-    "Máy bán hàng DAOCU-085_06 (x 5,33; y -14,8) lơ lửng 23 cm trên mặt đường, thấy ở goc-02.png (655–705, 380–400) và mép trái preview.png. Hạ thêm 0,23 m cho chạm đường, hoặc dời hẳn lên vỉa.",
-    "Thùng rác DAOCU-086_21, thùng nước DAOCU-053_13 và bao gạo DAOCU-056_14, _15 đặt nửa trên vỉa, nửa lơ lửng ngoài mép. Dời vào trong 0,3 m.",
-    "Số phòng bị đèn tuýp che nửa dưới: preview.png (895–930, 205–222) chỉ còn đỉnh chữ. Nâng số lên 0,2 m hoặc hạ đèn.",
-    "Ô cửa sổ phòng cháy trắng như tấm bảng trống ở preview.png (905–957, 257–310).",
-    "Dấu hiệu 2097 ít: chỉ xe buýt trắng và cổng dò. Khoang phòng chưa có nội thất, hồ sơ đã ghi."
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
-    "ty_le_dang_chuyen_dong": 16,
+    "ty_le_dang_chuyen_dong": 17,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 13,
-    "ky_thuat": 10,
+    "ky_thuat": 11,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
-    "Mở .blend: lưới riêng 181.145 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 93 driver sáng không cái nào hỏng.",
-    "Đủ yêu cầu: hầm cong dài 400 m theo hồ sơ, đèn vàng treo dây, quầy lễ tân ghép ba cửa xe rất dễ nhận.",
-    "Chữ LỄ TÂN, KHÁCH SẠN ĐƯỜNG HẦM, CỔNG DÒ đúng dấu, không địa danh hay nhãn thật.",
-    "Ba mức sáng đổi thật, trung bình 49, 54, 62 trên 255; đêm ấm hơn ngày.",
-    "Đường máy dài 8,4 m, nhanh nhất 3 m/giây, gần vật nhất 1,09 m, không xuyên vật.",
-    "Đo máy bán hàng DAOCU-085: đáy z 0,23, mặt đường z 0. Dựng 1 ảnh thử 360×202 từ giữa đường: máy lơ lửng rõ.",
-    "RAM tự đo ở ảnh thử 1.807 MiB; hồ sơ ghi 2.072 MiB, dưới 5.120.",
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng.",
+    "Lỗi chính lần trước đã hết: máy bán hàng DAOCU-085 hạ từ z 0,23 xuống 0, hở theo phép đo còn 4,9 cm so với 27,9 cm; ở goc-02 và goc-03 nhìn đã đứng trên đường.",
+    "Đường máy 120 khung, dài 8,4 m, nhanh nhất 3 m/giây, xoay tối đa 0,45 độ mỗi khung, không giật; gần vật nhất 1,07 m, không xuyên vật.",
+    "Biển LỄ TÂN đủ dấu ở cả ba góc và suốt đường máy, không cụt, không bị che.",
+    "Ba mức sáng khác thật: trung bình 49, 55, 62 trên 255, đêm ấm hơn ngày; 93 driver, 0 hỏng. Đèn dây, đèn tuýp, đèn xe đều có nguồn thật.",
+    "Ba lớp: xe đẩy và máy bán hàng gần, quầy ở giữa, xe buýt và lòng hầm cong ở xa.",
+    ".blend 14,4 MB, mở được bằng Blender 4.3.2, hệ mét; 181.145 tam giác; 505 object đều có tiền tố mã; đủ 363 object V1, không lệch; phông chữ đã gói, không thiếu ảnh, không thư viện ngoài.",
+    "RAM theo hồ sơ 2.073 MiB, dưới 5.120. Có script, seed 13, nguồn, giấy phép; không logo, không địa danh thật.",
     "Năm câu 2.3: 160 px ra hầm có quầy; đen trắng tách được; nghiêng về nóng, ít lạnh; chất liệu tốt; hợp Trâu Sắt.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+    "So bản cũ: hơn ở máy bán hàng, các chỗ khác y nguyên, không thấy lỗi mới.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "Thùng rác DAOCU-086 (x 5,86; y -14,9) sau máy bán hàng vẫn lơ lửng ngoài mép vỉa 20–25 cm, nhìn thấy ở goc-03 (230–250, 325–350). Trước đây máy che bớt, nay lộ hơn. Hạ 0,23 m hoặc dời vào vỉa 0,3 m.",
+    "Thùng nước DAOCU-053 và hai bao gạo DAOCU-056 (quanh -3,7; -24,5) vẫn nửa trên vỉa, nửa lơ lửng khoảng 0,24 m.",
+    "Số phòng vẫn bị đèn tuýp che nửa dưới: preview (895–930, 205–222) chỉ còn đỉnh chữ.",
+    "Ô cửa sổ phòng cháy trắng như tấm bảng trống ở preview.",
+    "Dấu hiệu năm 2097 ít; khoang phòng chưa có nội thất, hồ sơ đã ghi."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "150",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "183",
+  "cap_nhat": "2026-12-25"
 }
