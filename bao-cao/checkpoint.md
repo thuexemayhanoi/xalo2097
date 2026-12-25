@@ -599,3 +599,4 @@
 - V2 lô 177 (2026-12-25): Đạt NGUOI-030; Lỗi không; Chờ QA không. Đạt ≥70: 696 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 2 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 180 (2026-12-25): Đạt KX-027, KX-029, KX-030; Lỗi không; Chờ QA không. Đạt ≥70: 696 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 2 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 181 (2026-12-25): Đạt NGUOI-031; Lỗi không; Chờ QA không. Đạt ≥70: 697 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 1 · Tổng: 698. Kế tiếp: ?.
+- **Tình trạng 25/12/2026 09:05 UTC:** 697/698 Đạt V2. Còn NGUOI-032 (lần 1 được 66: mũ hở cổ, tóc chui mũ, đáy quần; mã đã sửa, đang dựng lại để chấm lần 2). KX-027, 029, 030 bản dựng lại đã chấm và thay bản cũ. Bối cảnh dựng lại theo danh sách ở trên: dựng xong từng món thì chấm nhẹ rồi mới thay; bản cũ trong git vẫn là bản Đạt, dừng giữa chừng không mất gì.
