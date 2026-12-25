@@ -63,7 +63,7 @@ def mat_na(s, cao_su, kl, ten='mat_na_tho', loc=True):
 def cung(s, o, xuong):
     """Vật cứng (thép): bỏ trọng số da, gắn trọn vào một xương để không uốn theo người."""
     [o.modifiers.remove(m) for m in [m for m in o.modifiers if m.type == 'ARMATURE']]; o.vertex_groups.clear(); return bo_xuong(s, o, xuong)
-def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, ben=None, truoc=True, lo=None, xuong=None):
+def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, ben=None, truoc=True, lo=None, xuong=None, bu=None):
     """Tấm cứng (biển báo, giáp) uốn theo thân; tron=True là hình tròn."""
     bv = T.cay(s, True, True); hg = Vector((0, 1, 0)) if truoc else Vector((0, -1, 0)); hg = Vector((-1 if ben == 'L' else 1, 0, 0)) if ben else hg; V, S_ = [], []; ox = lambda a, b: Vector((tam_[0] + a, 0, tam_[1] + b)) if not ben else Vector((0, tam_[0] + a, tam_[1] + b))
     for j in range(n + 1):
@@ -74,7 +74,10 @@ def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, b
     lo_ = min(x for x in S_ if x is not None); D = np.array([x if x is not None else lo_ + .05 for x in S_]).reshape(n + 1, n + 1); tb = np.minimum.accumulate(D, 0).min(); M_ = D.copy()
     for _ in range(30): q = np.pad(M_, 1, 'edge'); M_ = np.minimum(D, (q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:]) / 4 * lang + M_ * (1 - lang))
     V = [p + hg * (M_.ravel()[k] - off) for k, p in enumerate(V)]; F = [(j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i) for j in range(n) for i in range(n)]; F = [f[::-1] for f in F] if (not truoc and not ben) or ben == 'R' else F
-    o = T.vat(s, ten, V, F, mt, day=day); return bo_xuong(s, o, xuong) if xuong else T.trong_so(s, o, True, True, k=24)
+    o = T.vat(s, ten, V, F, mt, day=day); 
+    if bu:   # đầu bu lông ở bốn góc và giữa hai cạnh
+        L = Luoi(); [L.ell(tuple(V[j * (n + 1) + i] - hg * day * .9), (.0135, .0075, .0135) if not ben else (.0075, .0135, .0135), u=12, v=8, k=0) for j in (2, n - 2) for i in (2, n - 2)]; bo_xuong(s, luoi(s, ten + '_bu_long', L, bu), xuong)
+    return bo_xuong(s, o, xuong) if xuong else T.trong_so(s, o, True, True, k=24)
 def ung(s, quan, mt, cao=.36, phong=.011, ten='ung'):
     """Ủng: nhân ống quần dưới bắp chân, phồng ra; mũi ủng là đôi giày nhuộm cùng chất."""
     o = T.lop(s, ten, quan, lambda p, w: p.z < cao and p.z > .055, mt, phong, .004, 3); s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]
