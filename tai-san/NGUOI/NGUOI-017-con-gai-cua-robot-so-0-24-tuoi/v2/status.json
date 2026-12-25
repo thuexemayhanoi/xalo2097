@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-017",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 144772,
   "chieu_cao_m": 1.643,
@@ -40,6 +40,32 @@
   "seed": 583,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] do_them.py, hàm toc_dai (và lưới tóc nền braid01): tóc phồng thành một khối, mép cứng ở trán và thái dương, nhìn nghiêng và trong clip như mũ len. Còn mảng sợi thưa lộ da ở thái dương. Sửa: hạ khối tóc nền sát sọ, cho mép tóc trán và thái dương thưa dần (đoạn làm mép hiện chỉ chạy cho kiểu ponytail), thêm lọn tách rời.",
+    "[MÃ CHUNG] do_them.py, toc_dai: bím tóc gắn cứng theo đầu. Khung 355 có 4032/11844 điểm mẫu chìm vào thân, sâu nhất 60 mm; khung 391 có 2613 điểm chìm vào ba lô. Hiện khăn và ba lô che. Sửa: chia trọng số bím dần từ đầu sang cổ và lưng trên.",
+    "[MÃ CHUNG] phu_kien.py, hàm kep: ngón cái không kẹp ảnh, đầu ngón cách ảnh 14,7 mm và cao hơn mép trên ở mọi khung. Bốn ngón che đầu 2-3 người trong ảnh. Sửa: giảm hệ số phạt 0,25, nới giới hạn góc, tăng vao để ảnh vào sâu lòng bàn tay.",
+    "[RIÊNG] ng_phu.py, n017: mặt sau ảnh trơn màu be nên phần lớn clip đi trông như tấm bìa; preview.png không thấy tay và ảnh. Sửa: thêm ố, nếp gấp ở mặt sau và đổi khung preview xuống ngang hông."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 11,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Lỗi nặng nhất lần 1 đã hết: ảnh gia đình nằm trong tay trái khi đứng, đi và ngồi. Đo 20 khung: khe tay với ảnh 0,03 mm, 34 đỉnh da tay sát ảnh dưới 2,5 mm, không đổi, không nhảy ở khung 331. Hai ảnh thử (đứng, ngồi) đều thấy ngón tay giữ ảnh.",
+    "Đo dày thêm 58 khung đi và ngồi: ảnh chỉ chạm quần ở khung 365 và 367, sâu nhất 3 mm; không thấy được trong clip.",
+    "Quai ba lô: lỗi hở lần 1 gần hết. Đầu dưới còn hở 9-11 mm ở khung 349-355 (lần 1 là 19-37 mm); quai lún áo tối đa 9-12 mm.",
+    "Đi: chân trụ trượt tối đa 2,5 mm mỗi khung, mũi giày lún 5 mm. Ngồi: đế giày đứng yên; mông lún thùng 28-38 mm, bị che.",
+    "15 biểu cảm khác nhau (cặp gần nhất lệch 3,1 mm), khẩu hình gần nhất lệch 2,3 mm, 3 lần chớp mắt đều hai bên; răng, miệng, mắt không hở.",
+    "Tệp .blend mở được từ thư mục khác, ảnh đã đóng gói, tên có tiền tố mã, chân ở cao độ 0, mặt về -Y, xương cử động đúng. 13,6 MB, cao 1,643 m.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không thấy logo, cờ, quân hàm, địa danh, không giống người thật cụ thể nào.",
+    "Ảnh thu 160 px và ảnh đen trắng: vẫn nhận ra cô gái đeo ba lô, quàng khăn; tóc tối chìm một phần vào nền."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "170",
+  "cap_nhat": "2026-12-25"
 }
