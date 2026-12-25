@@ -374,7 +374,7 @@ def _dau(s, toc=True):
     for o in [s.body] + [q for k, q in s.phu.items() if toc and getattr(s, 'key_toc', None) == k]:
         P = G.hinh_goc(s, o); b = len(V); V += [Vector(p) for p in P]; F += [tuple(b + i for i in q.vertices) for q in o.data.polygons if (o is not s.body or max(q.vertices) < 13380) and P[q.vertices[0]][2] > L[0].z - .14]
     c = (L[0] + L[1]) / 2; return BVHTree.FromPolygons(V, F), Vector((0, c.y + .088, c.z + .012)), (L[0] - L[1]).length
-def mu(s, ten, mt, truoc=.052, sau=-.02, off=.010, cao=.0, vanh=None, mt_vanh=None, day=.003, tron_=2, no=0., hang=16, cot=64, nui=None, mep=None):
+def mu(s, ten, mt, truoc=.052, sau=-.02, off=.010, cao=.0, vanh=None, mt_vanh=None, day=.003, tron_=2, no=0., hang=16, cot=64, nui=None, mep=None, cung=False):
     """Mũ ôm sọ: mép trước cao hơn mắt `truoc`, mép sau `sau`; vanh=('luoi', dài) hoặc ('tron', rộng, cụp). no: phồng phần trên (mũ nồi, mũ len dày)."""
     if getattr(s, 'toc', None) and not getattr(s, 'mu_nho', 0) and truoc < .09:   # bỏ sợi tóc rủ trước mặt, dưới mép mũ
         Lm, Rm = G.moc_mat(s); cd = s.toc.data; Q = np.empty(len(cd.points) * 3, np.float32); cd.position_data.foreach_get('vector', Q); Q = Q.reshape(len(cd.curves), -1, 3); x_ = ((Q[:, :, 1] < Lm.y + .038) & (Q[:, :, 2] < Lm.z + truoc + .012) & (np.abs(Q[:, :, 0]) < .066)).any(1); cd.remove_curves(indices=[int(i) for i in np.flatnonzero(x_)]) if x_.any() and hasattr(cd, 'remove_curves') else None; print('TOC_DUOI_MU', s.ma, int(x_.sum()), hasattr(cd, 'remove_curves'), flush=True)
@@ -383,6 +383,8 @@ def mu(s, ten, mt, truoc=.052, sau=-.02, off=.010, cao=.0, vanh=None, mt_vanh=No
         a = i / n * math.tau; q0 = (1 - math.cos(a)) / 2; z0 = c.z - .012 + truoc + (sau - truoc) * (.5 - .5 * math.cos(a)); q = Vector((math.sin(a), -math.cos(a), 0)); e0 = math.atan2(z0 - c.z, .098)
         for j in range(hang + 1): e = e0 + (math.pi / 2 - e0) * j / hang; dr = q * math.cos(e) + Vector((0, 0, math.sin(e))); h = bv.ray_cast(c + dr * .5, -dr)[0]; RR[j, i] = (h - c).length if h else .11; lat[j, i] = e
     for _ in range(tron_): RR = np.maximum(RR, (np.roll(RR, 1, 1) + np.roll(RR, -1, 1)) / 2)
+    if cung:   # mũ cứng: chỏm là một mặt bầu dục trơn bao ngoài sọ và tóc, không gợn theo mặt sọ
+        th = np.arange(n) / n * math.tau; A_ = np.stack([(np.sin(th)[None] * np.cos(lat)) ** 2, ((np.cos(th)[None] * np.cos(lat)) * (np.cos(th)[None] > 0)) ** 2, ((np.cos(th)[None] * np.cos(lat)) * (np.cos(th)[None] <= 0)) ** 2, np.sin(lat) ** 2], -1); k_ = np.linalg.lstsq(A_.reshape(-1, 4), (1 / RR ** 2).ravel(), rcond=None)[0]; re_ = 1 / np.sqrt(A_ @ k_); RR = re_ * np.quantile(RR / re_, .985)
     RR = (np.roll(RR, 1, 1) + np.roll(RR, -1, 1) + 2 * RR) / 4 + off; V, F, K = [], [], []
     for j in range(hang + 1):
         t = j / hang
