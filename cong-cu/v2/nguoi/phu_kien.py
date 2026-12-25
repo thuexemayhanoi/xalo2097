@@ -23,13 +23,13 @@ def thun(N, ten, mau, w=.012, h=.016, sau=.0035, **kw):
 def bong(m, nham=.32, coat=.25): b = m.node_tree.nodes['Principled BSDF']; b.inputs['Roughness'].default_value = nham; b.inputs['Coat Weight'].default_value = coat; b.inputs['Coat Roughness'].default_value = .3; b.inputs['Sheen Weight'].default_value = 0; return m
 def dai(s, ten, mt, z, h, off=.004, day=.0025, hang=2, **kw): return T.bao(s, ten, mt, 0, 360, z + h / 2, z - h / 2, off=off, loe=0, nep=0, hang=hang, cot=64, day=day, chan=False, **kw)
 def vat_ao(s, ten, mt, z0, z1, mo=14, off=.008, loe=.10, nep=.010, day=.003, **kw): return T.bao(s, ten, mt, mo, 360 - mo, z0, z1, off=off, loe=loe, nep=nep, day=day, hang=kw.pop('hang', 30), cot=76, **kw)
-def ao_choang_lung(s, ten, mt, z1, mo=62, loe=.16, nep=.026, day=.003):
+def ao_choang_lung(s, ten, mt, z1, mo=62, loe=.16, nep=.026, day=.003, off=.012):
     """Áo choàng phủ vai và lưng, buông tới z1; phần vai ôm cả bắp tay trên."""
     bv = T.cay(s, True, True); B = s.rig.data.bones; c = B['neck01'].head_local; hang, cot = 40, 60; V = []; ph = 1.7; R_ = np.zeros((hang + 1, cot + 1)); zt = c.z + .012; ZZ = np.zeros_like(R_)
     for j in range(hang + 1):
         t = j / hang; z = zt + (z1 - zt) * t ** 1.25; ZZ[j] = z
         for i in range(cot + 1):
-            a = R(mo + (360 - 2 * mo) * i / cot); q = Vector((math.sin(a), -math.cos(a), 0)); h = bv.ray_cast(Vector((0, c.y, z)) + q * .9, -q)[0]; r = (h - Vector((0, c.y, z))).length + .012 if h else .085; R_[j, i] = min(r, .115 + .60 * t ** .5 * .55)
+            a = R(mo + (360 - 2 * mo) * i / cot); q = Vector((math.sin(a), -math.cos(a), 0)); h = bv.ray_cast(Vector((0, c.y, z)) + q * .9, -q)[0]; r = (h - Vector((0, c.y, z))).length + off if h else .085; R_[j, i] = min(r, .115 + .60 * t ** .5 * .55)
     for _ in range(5): R_ = np.maximum(R_, (np.pad(R_, ((0, 0), (1, 0)), 'edge')[:, :-1] + np.pad(R_, ((0, 0), (0, 1)), 'edge')[:, 1:]) / 2)
     for j in range(1, hang + 1): R_[j] = np.maximum(R_[j], R_[j - 1])
     for j in range(hang + 1):

@@ -194,7 +194,10 @@ def lun_tay(N, sd):
     V_, F_ = _luoi_the_gioi(N, (N.body,), True); P = [N.diem(f'finger{i}-{j}.{sd}', t) for i in range(1, 6) for j in (1, 2, 3) for t in (False, True)] + goc_vat(N, sd); c = np.mean([tuple(p) for p in P], 0); g = np.linalg.norm(V_ - c, axis=1) < .24; bv = BVHTree.FromPolygons([tuple(v) for v in V_], [f for f in F_ if g[f[0]]]) if g.any() else None; tot = -1.
     for p in P if bv else []:
         q = bv.find_nearest(p, .09)
-        if q[0]: d = (p - q[0]).dot(q[1]); tot = max(tot, -d if abs(d) > .4 * q[3] else -q[3])
+        if q[0]:
+            d = (p - q[0]).dot(q[1])
+            if d < 0 and bv.ray_cast(p, q[1], 1.5 * q[3] + .005)[0] is None: continue   # chỉ gần mép vạt áo, không có mặt vải phủ bên trên: không phải lún
+            tot = max(tot, -d if abs(d) > .4 * q[3] else -q[3])
     return tot
 def ngoi(N, ik, f0, n, cao=.45, lui=.36, den=.42, kieu=0):
     """Từ đứng xuống ghế cao `cao`: đưa mông ra sau, gập người lấy thăng bằng, hai tay lên mặt đùi rồi trượt theo đùi, dựng lưng."""
