@@ -1,6 +1,6 @@
 # Phim 1: lời thoại đầy đủ
 
-Mọi câu trong phim này là của Khải. Cột **Kiểu** ghi `kể` (lời dẫn) hoặc `nói` (trong cảnh). Cột **Ngắn** có dấu x là câu giữ lại cho bản 10 đến 12 phút. Tên người nói và cột sắc thái không đưa vào TTS.
+Mọi câu trong phim này là của Khải. Cột **Kiểu** ghi `kể` (lời dẫn) hoặc `nói` (trong cảnh). Bản 10 đến 12 phút dùng **đủ 108 câu** (đo giọng thật: 295 giây lời, xếp vừa 10 phút 50 giây trong `goc-quay.md`). Cột **Ngắn** có dấu x là câu bắt buộc giữ nếu sau này phải cắt thêm. Tên người nói và cột sắc thái không đưa vào TTS.
 
 | Mã | Kiểu | Sắc thái | Ngắn | Câu |
 |---|---|---|---|---|
