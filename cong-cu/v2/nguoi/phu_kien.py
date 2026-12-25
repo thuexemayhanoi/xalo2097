@@ -84,8 +84,9 @@ def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, b
     if bu:   # đầu bu lông ở bốn góc và giữa hai cạnh
         L = Luoi(); [L.ell(tuple(V[j * (n + 1) + i] - hg * day * .9), (.0135, .0075, .0135) if not ben else (.0075, .0135, .0135), u=12, v=8, k=0) for j in (2, n - 2) for i in (2, n - 2)]; bo_xuong(s, luoi(s, ten + '_bu_long', L, bu), xuong)
     return bo_xuong(s, o, xuong) if xuong else T.trong_so(s, o, True, True, k=24)
-def ung(s, quan, mt, cao=.36, phong=.011, ten='ung'):
+def ung(s, quan, mt, cao=.36, phong=.011, ten='ung', co=False):
     """Ủng: nhân ống quần dưới bắp chân, phồng ra; mũi ủng là đôi giày nhuộm cùng chất."""
+    if co: s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]; [(q.data.materials.clear(), q.data.materials.append(mt)) for q in s.phu_giay]; return _ung_tron(s, quan, mt, cao, ten)
     o = T.lop(s, ten, quan, lambda p, w: p.z < cao and p.z > .055, mt, phong, .004, 3); G_ = G.hinh_goc(s, quan); bv = BVHTree.FromPolygons([Vector(p) for p in G_], [tuple(q.vertices) for q in quan.data.polygons]); bm = bmesh.new(); bm.from_mesh(o.data); mep = [v for v in bm.verts if v.is_boundary and v.co.z > cao * .7]
     for v in mep: v.co.z = cao if v.co.z > cao - .05 else v.co.z   # miệng ủng phẳng; ống ủng dày, không in nếp ống quần
     for _ in range(26):
@@ -95,6 +96,34 @@ def ung(s, quan, mt, cao=.36, phong=.011, ten='ung'):
             if h is not None: k = (v.co - h).dot(nn); v.co += nn * max(0., phong * .55 - k) * .6
     bm.to_mesh(o.data); bm.free(); o.data.update(); s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]
     for q in s.phu_giay: q.data.materials.clear(); q.data.materials.append(mt)
+    return o
+def _ung_tron(s, quan, mt, cao, ten):
+    """Ống ủng tròn xoay theo dáng chân: ôm bắp, thắt cổ chân có nếp, trùm lên giày, miệng phẳng có viền; ống quần thu vào trong ủng."""
+    B = s.rig.data.bones; GI = np.concatenate([G.hinh_goc(s, q) for q in s.phu_giay]); m = lambda t: max(0, min(1, t)) ** 2 * (3 - 2 * max(0, min(1, t))); C = {}
+    for sg, sd in ((1, 'L'), (-1, 'R')): P = GI[(GI[:, 0] * sg > 0) & (GI[:, 2] > .066) & (GI[:, 2] < .105)]; C[sg] = (Vector(((P[:, 0].min() + P[:, 0].max()) / 2, P[:, 1].max() - .060, .07)), Vector(B['lowerleg01.' + sd].head_local), (P[:, 0].max() - P[:, 0].min()) / 2, .060)
+    print('UNG', {k: (round(v[2], 3), round(v[3], 3)) for k, v in C.items()}, flush=True)
+    def bk(z, sg):   # tâm, bán kính ngang, bán kính dọc của ống ủng ở độ cao z
+        a, g, rx, ry = C[sg]; t = (z - a.z) / (g.z - a.z); c = a.lerp(g, max(0, t)); u = m((z - .10) / .15); return c, (rx + .007) * (1 - u) + .069 * u, (ry + .007) * (1 - u) + .079 * u
+    def nan(v, sg, tru, k):
+        c, rx, ry = bk(v.z, sg); d = Vector((v.x - c.x, v.y - c.y)); l = d.length
+        if l < 1e-5: return v
+        d /= l; r = 1 / math.sqrt((d.x / (rx - tru)) ** 2 + (d.y / (ry - tru)) ** 2); r = l + (r - l) * k; return Vector((c.x + d.x * r, c.y + d.y * r, v.z))
+    V, F, n = [], [], 36; Z = [.034, .040, .054, .070, .082, .094, .106, .118, .130, .142, .156, .175, .20, .23, .26, .29, .32]; Z = [z for z in Z if z < cao - .035] + [cao - .026, cao - .018, cao - .016, cao - .004, cao]; VI = [0] * (len(Z) - 5) + [0, 0, .0035, .0040, .0025]
+    for sg in (1, -1):
+        b = len(V)
+        for z, vi in zip(Z, VI):
+            c, rx, ry = bk(z, sg); nep = math.exp(-((z - .118) / .030) ** 2)
+            for i in range(n):
+                a = 2 * math.pi * i / n; tr = max(0., -math.sin(a)); k = 1 + nep * .035 * math.sin(z * 260 + 1.2 * math.cos(a)); V.append(Vector((c.x + math.cos(a) * (rx + vi) * k, c.y + math.sin(a) * (ry + vi) * k - .022 * tr ** 2 * m((.105 - z) / .055), z)))   # mu ủng đổ dần ra trước cho liền với mũi giày
+        F += [(b + j * n + i, b + j * n + (i + 1) % n, b + (j + 1) * n + (i + 1) % n, b + (j + 1) * n + i) for j in range(len(Z) - 1) for i in range(n)]
+    def nang(p, w): sd = 'L' if p.x > 0 else 'R'; k = m((p.z - .062) / .085); return {'foot.' + sd: 1 - k, 'lowerleg02.' + sd: k}
+    o = T.trong_so(s, T.vat(s, ten, V, F, mt, min_=1, day=.005), True, False, nang)
+    Q = G.hinh_goc(s, quan); gy = quan.data.shape_keys
+    for i, p in enumerate(Q):
+        if p[2] > cao + .09: continue
+        p = Vector(p); k = m((cao + .09 - p.z) / .085); q = nan(p, 1 if p.x > 0 else -1, .010, k); quan.data.vertices[i].co += q - p
+        if gy: 
+            for kb in gy.key_blocks: kb.data[i].co += q - p
     return o
 def ba_lo(s, vai_, da_, kl, cao=.40, rong=.27, sau=.135):
     """Ba lô vải cũ: thân phồng, nắp, túi trước, hai quai, cuộn chăn."""

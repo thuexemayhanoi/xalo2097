@@ -140,7 +140,8 @@ def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
     for f in range(n + 1):   # hạ hông đúng lúc hai chân doãng để gối không bị kéo thẳng quá tầm
         chan(f, None)
         for sd in 'LR': e = ik.E[sd][0].location; dx = e.x - H[sd].x; dy = e.y - (H[sd].y - v * f); ha[f] = min(ha[f], e.z + math.sqrt(max(.01, L[sd] ** 2 - dx * dx - dy * dy)) - H[sd].z)
-    m_ = [sum(ha[min(n, max(0, f + j))] * k for j, k in ((-2, .1), (-1, .22), (0, .36), (1, .22), (2, .1))) for f in range(n + 1)]; ha = [min(a, b) for a, b in zip(ha, m_)]; print('HONG', [round(q * 1000) for q in ha[:nhip]], flush=True)
+    ha = [min(ha[max(0, f - 3): f + 4]) for f in range(n + 1)]; ha = [sum(ha[min(n, max(0, f + j))] * (4 - abs(j)) / 16 for j in range(-3, 4)) for f in range(n + 1)]   # lấy đáy ±3 khung rồi làm mượt ±3 khung: hông không giật mà vẫn trong tầm chân
+    print('HONG', [round(q * 1000) for q in ha[:nhip]], flush=True)
     for f in range(n + 1):
         F = f0 + f; ph = f / nhip; Y = -v * f; rig.location.y = y0 + Y; rig.keyframe_insert('location', frame=F)
         chan(f, F)
