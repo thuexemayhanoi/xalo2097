@@ -1,0 +1,46 @@
+[
+ {
+  "ma": "NGUOI-031",
+  "lan_kiem": 2,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Kiểm lại từ đầu trên tệp hiện tại: xem ảnh V1, preview, can-mat, xoay-8-goc, 2 bảng biểu cảm, khau-hinh; tách đủ 124 khung clip đi ngồi, 20 khung clip biểu cảm; mở .blend bản sao; đo lưới 110 khung; dựng 2 ảnh thử 300 px và các ảnh bắn tia tô màu theo món.",
+   "Áo choàng khi đứng: không đỉnh nào của áo khoác, găng, vạt áo, giày lọt ra ngoài. Lỗi vai và cổ tay chọc qua ở lần 1 đã hết.",
+   "Áo choàng khi đi (18 khung đo): tay, găng, giày không xuyên. Chỉ còn nếp vai áo khoác nhô 6-8 mm ở mép trước cầu vai, khung 261, 285, 289, 313.",
+   "Áo choàng khi ngồi: gấu áo thấp nhất 2 mm trên sàn, không chìm. Không đỉnh nào nằm trong thùng. Khung 347-353 khuỷu và nếp vai lộ tối đa 17 mm, tối trên nền tối nên khó thấy. Áo trải ra sàn sau thùng.",
+   "Lỗi còn thấy, ngồi: từ khoảng khung 361 tới hết, mép trước cầu vai chìa ngang hai bên như cánh cứng, cách tay áo 123 mm. Thấy rõ ở vai xa máy.",
+   "Lỗi còn thấy, đứng yên: nửa dưới lưng áo choàng phồng thành hai cục như có hai chân đá ra sau. Ở cao 15-25 cm, hai cục ra sau hông 0,62 m, giữa chỉ 0,41 m. Thấy ở ô 3 đến 7 của xoay-8-goc.",
+   "Khi đi áo choàng gần như là tấm cứng: gấu chỉ đung đưa ngang 3-4 cm mỗi bên, không theo nhịp bước.",
+   "Mặt nạ: mép trên cách da 1-4 mm ở sống mũi, 2-6 mm ở má, đã ôm mặt. Da không chọc qua ở cả 15 biểu cảm; riêng khẩu hình U môi vẫn chọc vỏ 3,1 mm, van giữa che nên không thấy.",
+   "Quai mặt nạ nay vòng trên tai, không xuyên tai, nằm ngoài tóc. Quai gãy góc nhọn trên tai, mảnh như gọng kính; một mẩu quai chìa ra sau đầu ở can-mat.",
+   "15 biểu cảm bỏ mặt nạ: khác nhau, cặp gần nhất giận và ghê tởm 2,8 mm, buồn và mệt 3,2 mm. Răng, lưỡi, khoang miệng không hở, mắt nhắm mở đủ.",
+   "Đeo mặt nạ: phần mắt mày của bình thường và mỉm cười chỉ khác 0,7 mm, giận và quát 0,7 mm, mỉm cười và cười lớn 1,0 mm, sợ và hoảng hốt 1,5 mm. Nhìn bảng khó phân biệt. Bằng đúng lần 1.",
+   "Khẩu hình: ẩn mặt nạ rồi bắn tia thì A, EE, O, OO, U, MBP rõ; TDN và PHV gần nhau 2,2 mm. Ảnh khau-hinh.jpg giao chụp lúc đeo mặt nạ nên 16 ô như nhau, không chứng minh được gì.",
+   "Chân: bàn chân trụ dịch tối đa 3,4 mm mỗi khung lúc nhấc gót, giữa bước 0; lúc ngồi tối đa 0,2 mm. Mũi giày chìm sàn 13 mm trong khoảng 4 khung mỗi bước. Hông xuống ghế mượt. Đầu không còn giật ở khung 239-240 (2 mm).",
+   "Ống quần không chọc vạt áo khi đi. Khi ngồi đùi sau lộ qua vạt ở hai bên, đọc như chỗ hở tự nhiên. Găng không lún áo; lúc ngồi hai tay hở mặt đùi 6-9 mm.",
+   "Thu 160 px và đen trắng: vẫn nhận ra, tách nền. Dáng áo choàng, cổ dựng, mặt nạ hai bầu lọc rất rõ vai phản diện.",
+   "Không thấy cờ, huy hiệu, chữ, logo, kiểu chào, địa danh. Mặt là khối MakeHuman chỉnh số, không nhận ra người thật hay nhân vật lịch sử. Áo choàng đen và mặt nạ thở là mẫu phản diện quen, nhưng không trùng thiết kế phim cụ thể nào tôi biết.",
+   ".blend mở được, 16,3 MB, ảnh đã gói, không vật liệu lỗi, không thư viện ngoài, hệ mét, object nhân vật đủ tiền tố mã, đáy ở 0, mặt về -Y, cao 1,772 m. Rig 163 xương, xoay thử tay trái 50 độ thì áo theo, bên phải đứng yên.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng ghi đủ. Ảnh tĩnh chụp lúc 08:17-08:21, .blend lưu lúc 08:43; đã so dáng áo choàng, khớp nhau.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng; mặt chỉ đối chiếu bằng mắt, không so với kho ảnh người thật."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Ngồi: cầu vai chìa ngang như hai cánh cứng, cách tay 123 mm, khung 361-391. cong-cu/v2/nguoi/phu_kien.py, hàm ao_choang_sau, hàm con phu: hai cánh tay đưa ra trước đẩy bán kính các cột mép, rồi vòng 'vải căng xiên' kéo cả hàng vai ra theo. Sửa: khi tr > 0, giới hạn các cột mép trước không quá mặt áo cùng độ cao cộng khoảng 20 mm, hoặc tăng mo0 từ 50 lên khoảng 75 độ theo tr. Chưa chạy thử.",
+   "[MÃ CHUNG] Đứng yên: lưng áo choàng phồng hai cục như hai chân đá sau. Cùng hàm: dáng gốc đo gộp cả dáng chân đá sau (CAY thứ hai, đùi 21 độ, gối 30 độ). Sửa: phủ riêng dáng đứng bằng CAY[0], lưu thành shape key cho khung 1-260, chỉ dùng dáng rộng khi đi. Chưa chạy thử.",
+   "[MÃ CHUNG] Khi đi áo choàng cứng như tấm ván, vạt áo khoác phồng như vỏ. Dùng lại cách shape key của ngoi_ để thêm 2-4 dáng gấu áo đung đưa trễ theo bước.",
+   "[RIÊNG] Đeo mặt nạ thì nhiều biểu cảm giống nhau. ng_quan.py, n031: tăng phần mắt mày riêng cho mỉm cười, cười lớn, quát, hoảng hốt. Bảng khau-hinh.jpg nên chụp bỏ mặt nạ như bảng biểu cảm.",
+   "[NHỎ] Quai mặt nạ gãy góc nhọn (phu_kien.py, mat_na: thêm điểm và làm cong đường quai); mũi giày chìm sàn 13 mm khi nhấc gót; hồ sơ chưa ghi các lỗi này."
+  ],
+  "nhan_xet": "Đạt V2 (75/100). Lỗi nặng lần 1 đã hết: tay và vai không còn chọc qua áo choàng, áo không chìm sàn, không xuyên thùng, mặt nạ ôm mặt. Dùng được ở trung cảnh. Nên tránh cảnh ngồi quay gần vai và cảnh đứng yên quay từ sau lưng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
