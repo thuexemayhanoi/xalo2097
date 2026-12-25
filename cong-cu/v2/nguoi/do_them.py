@@ -390,6 +390,8 @@ def theo_vai(s, o, vai, cung=False):
     X, P = G.hinh_goc(s, o), G.hinh_goc(s, vai); kd = KDTree(len(P)); [kd.insert(Vector(p), i) for i, p in enumerate(P)]; kd.balance(); ten = [g.name for g in vai.vertex_groups]; g = G.phan(o) if cung else None; W = [{ten[e.group]: e.weight for e in vai.data.vertices[kd.find(Vector(X[g == g[i]].mean(0)) if cung else Vector(p))[1]].groups} for i, p in enumerate(X)]; o.vertex_groups.clear(); nh = {}
     for i, w in enumerate(W):
         for k, x in w.items(): nh[k] = nh.get(k) or o.vertex_groups.new(name=k); nh[k].add([i], x, 'REPLACE')
+    if o.parent_type == 'BONE': o.parent_type = 'OBJECT'; o.parent = s.rig; o.matrix_parent_inverse = Matrix.Identity(4)   # đang gắn cứng một xương: chuyển sang bám theo trọng số
+    if not any(m.type == 'ARMATURE' for m in o.modifiers): m = o.modifiers.new('xuong', 'ARMATURE'); m.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0)
     return o
 def kinh_can(s, gong, mat_kinh, day=1.0, vuong=.5, to=1.0):
     """Kính cận: hai tròng, cầu mũi, gọng ôm tới tai."""
