@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-029",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 150286,
   "chieu_cao_m": 1.754,
@@ -38,6 +38,39 @@
   "seed": 586,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] chuyen_dong.py, hàm tranh_than và ngoi: chỉ kiểm khuỷu và cẳng tay với thân áo, còn lun_tay chỉ kiểm quần; bàn tay không được kiểm với áo nên đâm vào áo phản quang 47 mm khi ngồi. Sửa: thêm điểm cổ tay, lòng bàn tay, đầu ngón vào phép đo của tranh_than và nới đường tay ra trước khi còn chìm.",
+    "[MÃ CHUNG] chuyen_dong.py, hàm di: hông tụt 29-31 mm trong 1 khung mỗi bước. Mã hiện tại đã có dòng sửa (commit 108a035), bản .blend này vẫn còn lỗi. Sửa: dựng lại, rồi đo lại hông.",
+    "[MÃ CHUNG + RIÊNG] do_them.py, hàm mac chỉ gọi lot_nguc cho casualsuit05 nhiều mảnh; n029 trong ng_quan.py mặc casualsuit01 nên ngực bị ẩn mà không có áo lót, hở lỗ đen ở cổ. Sửa: trong n029 gọi T.lot_nguc với vải áo thun sau khi mặc áo (chưa chạy thử).",
+    "[RIÊNG] Cổ giày shoes04 lòi qua ống quần trái. Sửa: ẩn phần cổ giày nằm trong ống quần hoặc nới ống quần 5 mm.",
+    "[RIÊNG] ng_quan.py, _ghi_le và T.mu: nách áo vênh tối đa 70 mm, mép gợn; mũ to, trơn, không quai, không gờ, lưỡi trai như dải rời. Sửa: giảm độ đẩy ra ở vai và nách, làm phẳng mép; giảm `off` của mũ, thêm gờ giữa, quai cằm và nối liền lưỡi trai."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "ty_le_dang_chuyen_dong": 13,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Nhận ra ngay kỹ thuật viên: mũ bảo hộ, áo phản quang cam sọc trắng, bảng tên trắng trống có kẹp, đai đồ nghề. Đủ yêu cầu 'Áo phản quang, bảng tên trống'. Hơn hẳn V1.",
+    "Tỷ lệ người thật, cao 1,75 m. Thu 160 px và đen trắng vẫn nhận ra, tách nền.",
+    "15 biểu cảm khác nhau thật, đọc được. Cặp gần nhất: ghê tởm và giận 3,1 mm, mệt và buồn 3,4 mm. 'Đau đớn' mắt trái nhắm, mắt phải mở 27%.",
+    "Khẩu hình A, O, OO, U, MBP phân biệt rõ; gần nhất 2,3 mm. Răng, khoang miệng không hở. 3 lần chớp, đều hai mắt. Cuối clip đầu giật 9,0 mm trong 1 khung (239 sang 240).",
+    "Cổ áo có tam giác đen. Bắn tia từ máy quay vào vùng này: xuyên qua chỗ ngực trống và chạm mặt trong lưng áo (22 trên 63 tia). Là lỗ thật, không phải áo lót. Thấy ở preview và clip biểu cảm.",
+    "Ngồi, khung 352-358 (di-ngoi.mp4 khoảng khung 75-81): bàn tay phải đâm vào vạt áo phản quang, tối đa 14% số đỉnh, sâu 47 mm. Sau đó tay ra ngoài và đặt trên đùi.",
+    "Đi: chân trụ không trượt giữa bước, tối đa 3,7 mm/khung lúc nhấc gót; tay không xuyên áo ở các khung đo. Hông tụt 29-31 mm trong 1 khung ở mỗi bước. Đế giày lúc ngồi dịch tối đa 3,4 mm.",
+    "Ống quần trái có vết sẫm ở cẳng chân: cổ giày lòi qua vải (đứng khoảng 2 mm). Thấy ở xoay-8-goc.jpg ô 1 và 8.",
+    "Mũ: không cắt da, không sợi tóc nào đâm qua (0 trên 2.513 sợi mẫu). Mép dưới cách da 25-37 mm, rộng 216 mm so với đầu 155 mm nên trông to như bát úp.",
+    "Bảng tên cách áo phản quang 14 mm ở giữa, tối đa 17 mm; kẹp cách 13-20 mm. Hơi nổi nhưng đi theo áo.",
+    "Áo phản quang cách áo trong 23 mm ở giữa, chỗ xa nhất 70 mm: nách và vai có khe tối, mép gợn cục.",
+    "Tệp .blend mở được, ảnh đã gói, không lỗi vật liệu, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y. Xoay thử tay trái 50 độ thì áo theo đúng bên. 14,3 MB, 175.584 tam giác tính cả phông.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Bảng tên trống, không logo, cờ, địa danh; không thấy giống người thật cụ thể.",
+    "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng với giọng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "174",
+  "cap_nhat": "2026-12-25"
 }

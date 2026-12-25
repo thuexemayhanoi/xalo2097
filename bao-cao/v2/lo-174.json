@@ -1,0 +1,79 @@
+[
+ {
+  "ma": "NGUOI-028",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 12,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Nhìn ra nông dân nghèo khoảng 50 tuổi: áo vải thô nâu, quần vá gối, miếng vá ngực, khăn quàng, dây vải buộc eo, râu lún phún bạc. Đúng yêu cầu 'Áo vải thô'. Hơn hẳn V1. Không cầm nông cụ, Excel cũng không đòi.",
+   "Tỷ lệ người thật, cao 1,71 m. Thu 160 px và đen trắng vẫn nhận ra, tách nền.",
+   "15 biểu cảm khác nhau thật, đọc được. Cặp gần nhất: ghê tởm và giận 3,1 mm, mệt và buồn 3,4 mm. 'Đau đớn' mắt trái mở 3%, mắt phải 25%.",
+   "Khẩu hình A, O, OO, U, MBP phân biệt rõ; TDN và PHV gần nhau nhất (2,3 mm). Răng, khoang miệng không hở. 3 lần chớp, đều hai mắt. Cuối clip đầu giật 9,4 mm trong 1 khung (239 sang 240).",
+   "Đi: chân trụ không trượt giữa bước, tối đa 3,7 mm/khung lúc nhấc gót. Hông tụt 29-31 mm trong 1 khung ở mỗi bước. Tay không xuyên áo ở các khung đo.",
+   "Ngồi: đế giày dịch tối đa 2,5 mm, tay đặt trên đùi, cẳng tay lún áo tối đa 14 mm ở 1% số đỉnh. Áo lún vào thùng 13-25 mm, khuất máy quay.",
+   "Miếng vá ôm sát áo và quần (cách tối đa 5 mm ở 7 khung đo), không lơ lửng; miếng vá gối cắt nhẹ vào quần ở mép.",
+   "Dây vải eo cách áo 9 mm ở giữa, xa nhất 20 mm. Hai đầu dây buông cách quần 51-72 mm khi đứng; khi ngồi hơn nửa nút và dây chìm vào áo, tối đa 17 mm (giữa động tác 34 mm).",
+   "Khăn cắt vào da cằm ở cả lúc nghỉ; há miệng (quát, hoảng hốt, A) thì cằm lún sâu hơn, sợi râu lộ dưới nếp khăn. Thấy ở bieu-cam-15.jpg và khau-hinh.jpg.",
+   "Chân râu và chân tóc nằm trên da (lệch tối đa 3 mm), không lơ lửng.",
+   "Tệp .blend mở được, ảnh đã gói, không lỗi vật liệu, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y. Xoay thử tay trái 50 độ thì áo theo đúng bên. 15,3 MB, 154.040 tam giác tính cả phông.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không logo, cờ, địa danh; không thấy giống người thật cụ thể.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng với giọng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG] chuyen_dong.py, hàm di: hông tụt 29-31 mm trong 1 khung mỗi bước (quanh khung 273, 286, 299, 312). Mã hiện tại đã có dòng sửa (commit 108a035, 07:22) nhưng .blend này ghi lúc 07:09 nên chưa nhận. Sửa: dựng lại, rồi đo lại hông.",
+   "[MÃ CHUNG] do_dung.py, hàm khan: mép trên khăn chỉ tính theo cằm lúc ngậm miệng nên há miệng là cằm chìm vào khăn. Sửa: tính điểm thấp nhất của cằm ở khẩu hình A và 'quát', hạ `hi` theo đó, hoặc đẩy mép trước khăn ra trước cằm.",
+   "[RIÊNG] ng_quan.py, n028, nut_day: hai đầu dây là ống thẳng, cứng như que, chìa ra trước quần 51-72 mm và chìm vào áo khi ngồi. Sửa: chiếu từng điểm dây lên mặt quần, cách 4-6 mm, làm dẹt và cong; thêm trọng số đùi cho nửa dưới.",
+   "[RIÊNG] ng_quan.py, n028: miếng vá trơn như nhựa, không đường khâu. Sửa: thêm mũi khâu quanh mép và sợi vải to hơn; tăng `off` cho miếng gối để mép khỏi cắt quần.",
+   "[RIÊNG] Khăn trắng sáng, mép răng cưa ở chỗ cổ áo đâm lên; tóc nhìn gần như mũ len xoăn. Sửa: hạ màu khăn_ran, thêm bẩn; tách tóc theo lọn."
+  ],
+  "nhan_xet": "Đạt V2 (76/100). Dùng được ở trung cảnh và đám đông. Tránh cận mặt khi há miệng và tránh góc nghiêng thấy dây buộc eo.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-029",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 13,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Nhận ra ngay kỹ thuật viên: mũ bảo hộ, áo phản quang cam sọc trắng, bảng tên trắng trống có kẹp, đai đồ nghề. Đủ yêu cầu 'Áo phản quang, bảng tên trống'. Hơn hẳn V1.",
+   "Tỷ lệ người thật, cao 1,75 m. Thu 160 px và đen trắng vẫn nhận ra, tách nền.",
+   "15 biểu cảm khác nhau thật, đọc được. Cặp gần nhất: ghê tởm và giận 3,1 mm, mệt và buồn 3,4 mm. 'Đau đớn' mắt trái nhắm, mắt phải mở 27%.",
+   "Khẩu hình A, O, OO, U, MBP phân biệt rõ; gần nhất 2,3 mm. Răng, khoang miệng không hở. 3 lần chớp, đều hai mắt. Cuối clip đầu giật 9,0 mm trong 1 khung (239 sang 240).",
+   "Cổ áo có tam giác đen. Bắn tia từ máy quay vào vùng này: xuyên qua chỗ ngực trống và chạm mặt trong lưng áo (22 trên 63 tia). Là lỗ thật, không phải áo lót. Thấy ở preview và clip biểu cảm.",
+   "Ngồi, khung 352-358 (di-ngoi.mp4 khoảng khung 75-81): bàn tay phải đâm vào vạt áo phản quang, tối đa 14% số đỉnh, sâu 47 mm. Sau đó tay ra ngoài và đặt trên đùi.",
+   "Đi: chân trụ không trượt giữa bước, tối đa 3,7 mm/khung lúc nhấc gót; tay không xuyên áo ở các khung đo. Hông tụt 29-31 mm trong 1 khung ở mỗi bước. Đế giày lúc ngồi dịch tối đa 3,4 mm.",
+   "Ống quần trái có vết sẫm ở cẳng chân: cổ giày lòi qua vải (đứng khoảng 2 mm). Thấy ở xoay-8-goc.jpg ô 1 và 8.",
+   "Mũ: không cắt da, không sợi tóc nào đâm qua (0 trên 2.513 sợi mẫu). Mép dưới cách da 25-37 mm, rộng 216 mm so với đầu 155 mm nên trông to như bát úp.",
+   "Bảng tên cách áo phản quang 14 mm ở giữa, tối đa 17 mm; kẹp cách 13-20 mm. Hơi nổi nhưng đi theo áo.",
+   "Áo phản quang cách áo trong 23 mm ở giữa, chỗ xa nhất 70 mm: nách và vai có khe tối, mép gợn cục.",
+   "Tệp .blend mở được, ảnh đã gói, không lỗi vật liệu, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y. Xoay thử tay trái 50 độ thì áo theo đúng bên. 14,3 MB, 175.584 tam giác tính cả phông.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Bảng tên trống, không logo, cờ, địa danh; không thấy giống người thật cụ thể.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng với giọng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG] chuyen_dong.py, hàm tranh_than và ngoi: chỉ kiểm khuỷu và cẳng tay với thân áo, còn lun_tay chỉ kiểm quần; bàn tay không được kiểm với áo nên đâm vào áo phản quang 47 mm khi ngồi. Sửa: thêm điểm cổ tay, lòng bàn tay, đầu ngón vào phép đo của tranh_than và nới đường tay ra trước khi còn chìm.",
+   "[MÃ CHUNG] chuyen_dong.py, hàm di: hông tụt 29-31 mm trong 1 khung mỗi bước. Mã hiện tại đã có dòng sửa (commit 108a035), bản .blend này vẫn còn lỗi. Sửa: dựng lại, rồi đo lại hông.",
+   "[MÃ CHUNG + RIÊNG] do_them.py, hàm mac chỉ gọi lot_nguc cho casualsuit05 nhiều mảnh; n029 trong ng_quan.py mặc casualsuit01 nên ngực bị ẩn mà không có áo lót, hở lỗ đen ở cổ. Sửa: trong n029 gọi T.lot_nguc với vải áo thun sau khi mặc áo (chưa chạy thử).",
+   "[RIÊNG] Cổ giày shoes04 lòi qua ống quần trái. Sửa: ẩn phần cổ giày nằm trong ống quần hoặc nới ống quần 5 mm.",
+   "[RIÊNG] ng_quan.py, _ghi_le và T.mu: nách áo vênh tối đa 70 mm, mép gợn; mũ to, trơn, không quai, không gờ, lưỡi trai như dải rời. Sửa: giảm độ đẩy ra ở vai và nách, làm phẳng mép; giảm `off` của mũ, thêm gờ giữa, quai cằm và nối liền lưỡi trai."
+  ],
+  "nhan_xet": "Đạt V2 (75/100). Nghề đọc ra rất nhanh, hợp cảnh đám đông và trung cảnh xa. Nên vá lỗ đen ở cổ trước khi quay gần, và tránh đoạn tay lướt qua áo khi ngồi.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

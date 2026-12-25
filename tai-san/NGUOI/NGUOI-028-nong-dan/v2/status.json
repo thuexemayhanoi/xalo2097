@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-028",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 76,
   "so_ban": 1,
   "tam_giac_luoi_goc": 134976,
   "chieu_cao_m": 1.708,
@@ -38,6 +38,38 @@
   "seed": 585,
   "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG] chuyen_dong.py, hàm di: hông tụt 29-31 mm trong 1 khung mỗi bước (quanh khung 273, 286, 299, 312). Mã hiện tại đã có dòng sửa (commit 108a035, 07:22) nhưng .blend này ghi lúc 07:09 nên chưa nhận. Sửa: dựng lại, rồi đo lại hông.",
+    "[MÃ CHUNG] do_dung.py, hàm khan: mép trên khăn chỉ tính theo cằm lúc ngậm miệng nên há miệng là cằm chìm vào khăn. Sửa: tính điểm thấp nhất của cằm ở khẩu hình A và 'quát', hạ `hi` theo đó, hoặc đẩy mép trước khăn ra trước cằm.",
+    "[RIÊNG] ng_quan.py, n028, nut_day: hai đầu dây là ống thẳng, cứng như que, chìa ra trước quần 51-72 mm và chìm vào áo khi ngồi. Sửa: chiếu từng điểm dây lên mặt quần, cách 4-6 mm, làm dẹt và cong; thêm trọng số đùi cho nửa dưới.",
+    "[RIÊNG] ng_quan.py, n028: miếng vá trơn như nhựa, không đường khâu. Sửa: thêm mũi khâu quanh mép và sợi vải to hơn; tăng `off` cho miếng gối để mép khỏi cắt quần.",
+    "[RIÊNG] Khăn trắng sáng, mép răng cưa ở chỗ cổ áo đâm lên; tóc nhìn gần như mũ len xoăn. Sửa: hạ màu khăn_ran, thêm bẩn; tách tóc theo lọn."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 12,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Nhìn ra nông dân nghèo khoảng 50 tuổi: áo vải thô nâu, quần vá gối, miếng vá ngực, khăn quàng, dây vải buộc eo, râu lún phún bạc. Đúng yêu cầu 'Áo vải thô'. Hơn hẳn V1. Không cầm nông cụ, Excel cũng không đòi.",
+    "Tỷ lệ người thật, cao 1,71 m. Thu 160 px và đen trắng vẫn nhận ra, tách nền.",
+    "15 biểu cảm khác nhau thật, đọc được. Cặp gần nhất: ghê tởm và giận 3,1 mm, mệt và buồn 3,4 mm. 'Đau đớn' mắt trái mở 3%, mắt phải 25%.",
+    "Khẩu hình A, O, OO, U, MBP phân biệt rõ; TDN và PHV gần nhau nhất (2,3 mm). Răng, khoang miệng không hở. 3 lần chớp, đều hai mắt. Cuối clip đầu giật 9,4 mm trong 1 khung (239 sang 240).",
+    "Đi: chân trụ không trượt giữa bước, tối đa 3,7 mm/khung lúc nhấc gót. Hông tụt 29-31 mm trong 1 khung ở mỗi bước. Tay không xuyên áo ở các khung đo.",
+    "Ngồi: đế giày dịch tối đa 2,5 mm, tay đặt trên đùi, cẳng tay lún áo tối đa 14 mm ở 1% số đỉnh. Áo lún vào thùng 13-25 mm, khuất máy quay.",
+    "Miếng vá ôm sát áo và quần (cách tối đa 5 mm ở 7 khung đo), không lơ lửng; miếng vá gối cắt nhẹ vào quần ở mép.",
+    "Dây vải eo cách áo 9 mm ở giữa, xa nhất 20 mm. Hai đầu dây buông cách quần 51-72 mm khi đứng; khi ngồi hơn nửa nút và dây chìm vào áo, tối đa 17 mm (giữa động tác 34 mm).",
+    "Khăn cắt vào da cằm ở cả lúc nghỉ; há miệng (quát, hoảng hốt, A) thì cằm lún sâu hơn, sợi râu lộ dưới nếp khăn. Thấy ở bieu-cam-15.jpg và khau-hinh.jpg.",
+    "Chân râu và chân tóc nằm trên da (lệch tối đa 3 mm), không lơ lửng.",
+    "Tệp .blend mở được, ảnh đã gói, không lỗi vật liệu, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y. Xoay thử tay trái 50 độ thì áo theo đúng bên. 15,3 MB, 154.040 tam giác tính cả phông.",
+    "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không logo, cờ, địa danh; không thấy giống người thật cụ thể.",
+    "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng với giọng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "174",
+  "cap_nhat": "2026-12-25"
 }
