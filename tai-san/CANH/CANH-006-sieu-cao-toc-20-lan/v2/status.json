@@ -2,7 +2,7 @@
   "ma": "CANH-006",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 79,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 297237,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 3943440,
   "kich_thuoc_v2_m": [
@@ -45,46 +45,52 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 6,
   "giay_render": {
-    "preview.png": 66.8,
-    "goc-02.png": 49.0,
-    "goc-03.png": 56.4,
-    "sang-1-ngay.png": 16.5,
-    "sang-2-hoang-hon.png": 18.7,
-    "sang-3-dem.png": 20.9
+    "preview.png": 61.6,
+    "goc-02.png": 54.1,
+    "goc-03.png": 56.9,
+    "sang-1-ngay.png": 16.4,
+    "sang-2-hoang-hon.png": 23.2,
+    "sang-3-dem.png": 26.3
   },
-  "ram_dinh_mib": 1594.5,
+  "ram_dinh_mib": 1596.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-006",
   "ghi_chu": "Mô-đun 200 m nằm trong collection CANH-006_mo_dun_200m, đặt lặp mỗi 200 m theo trục Y; bốn bản lặp sẵn trước và sau. Xe trên đường là bản nhân của kho",
-  "loi_con_lai": [
-    "Đường máy xuyên Trâu Sắt khung 56–61, hình đen giữa đường; ô 6 của duong-may.jpg đã thấy vách cam lấp nửa khung. Dời CANH-006_dat_MAY-002_60 sang phải 3 m (x khoảng 9,4) hoặc giữ máy ở x dưới 3,6 tới y -72.",
-    "Đường máy chạy tới 17,8 m/giây, nhanh cho 5 giây; nên kéo dài khi quay.",
-    "Chữ bảng điện CẤM DỪNG XE QUÁ 60 GIÂY chói, nét dính nhau ở preview.png quanh (270–360, 235–257). Giảm sáng.",
-    "Ban ngày các khối nhà ven đường ở goc-03.png hơi trơn và lặp kiểu.",
-    "Hồ sơ chưa ghi lỗi đường máy."
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 20,
-    "ty_le_dang_chuyen_dong": 13,
+    "ty_le_dang_chuyen_dong": 15,
     "vat_lieu_chi_tiet": 16,
     "phong_cach": 14,
-    "ky_thuat": 8,
+    "ky_thuat": 11,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
-    "Mở .blend: lưới riêng 297.237 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 79 driver sáng không cái nào hỏng.",
-    "Đủ yêu cầu: 20 làn, mô-đun 200 m đặt lặp, cầu vượt, cầu thang thoát hiểm có đèn. Ba lớp gần, giữa, xa rất rõ. Chữ XA LỘ 2097 trên mặt đường.",
-    "Chữ biển: TRUNG TÂM, QUẬN 1 · QUẬN 4, CỔNG NAM, CẤM DỪNG XE QUÁ 60 GIÂY. Đúng dấu, không địa danh thật.",
-    "Ba mức sáng khác nhau rõ, trung bình 130, 76, 57 trên 255.",
-    "LỖI CHÍNH: đường máy đâm xuyên Trâu Sắt. Dò tia cắt thân xe từ khung 56 đến 61; khung 52–61 cách xe dưới 0,6 m. Xe đặt ở x 4,88–7,84; y -81,7 đến -74,4; máy đi qua (5,26; -78,2).",
-    "Dựng 1 ảnh thử 360×202 ở khung 58: đen hoàn toàn vì máy nằm trong thân xe. RAM tự đo 1.330 MiB; hồ sơ ghi 1.595 MiB.",
-    "Năm câu 2.3: 160 px ra xa lộ lớn; đen trắng tách được; nóng lạnh rõ; chất liệu tốt; Trâu Sắt đứng trong cảnh hợp.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Lỗi nặng nhất lần trước đã hết: Trâu Sắt dời từ x 6,36 sang 9,40, máy cách xe gần nhất 1,89 m ở khung 61 (bản cũ 0,03 m, máy nằm trong thân xe). Dò tia hai chiều đủ 120 khung: 0 lần xuyên.",
+    "Đường máy dài 47,1 m, nhanh nhất 17,8 m/giây, tăng giảm tốc đều, xoay tối đa 0,12 độ mỗi khung, không giật. Khung 118–120 đứng yên.",
+    "Khung 75–82 máy lướt trên mui xe trắng MAY-021_21, gần nhất 0,36 m ở khung 79; không xuyên, bản cũ cũng vậy.",
+    "LỖI MỚI do dời xe: hai đèn CANH-006_den_pha_0 và _1 vẫn ở x 5,6 và 7,1, còn mặt đèn Trâu Sắt nay ở x 8,6 và 10,2. Ảnh thử 360×202, 4 mẫu, nhìn từ trước: vệt sáng nằm ở làn bên, trước mũi xe tối.",
+    "Làn chứa xe từ x 8,2 đến 11,85; thân xe bắt đầu ở x 7,92, lấn vạch trái khoảng 0,25 m. Bản cũ xe đứng giữa làn.",
+    "Bánh 53 xe cách mặt đường từ -1 đến 11 mm, không xe nào chồng nhau.",
+    "Chữ đủ dấu, không cụt: TRUNG TÂM, QUẬN 1 · QUẬN 4, CỔNG NAM, CẤM DỪNG XE QUÁ 60 GIÂY, LỐI THOÁT, XA LỘ 2097. Bảng điện không bị vật nào che ở 3 góc và 6 khung thử; ở preview, Trâu Sắt che một phần biển CỔNG NAM.",
+    "Ba mức sáng khác rõ: trung bình 130, 76, 57 trên 255; 79 driver, 0 hỏng. Ba lớp gần, giữa, xa rất rõ.",
+    "Đủ yêu cầu: 20 làn, mô-đun 200 m đặt lặp, cầu vượt, cầu thang thoát hiểm có biển đèn.",
+    ".blend 11,9 MB, mở được bằng Blender 4.3.2, hệ mét; lưới riêng 297.237 tam giác; 728 object đều có tiền tố CANH-006; đủ 603 object V1, không lệch; phông chữ đã gói, không dùng ảnh ngoài.",
+    "RAM theo hồ sơ 1.597 MiB, tự đo ở ảnh thử nhỏ 1.327 MiB; dưới 5.120. Có script, seed 6, nguồn, giấy phép; không logo. Tên quận chỉ đánh số chung, không coi là địa danh thật.",
+    "Năm câu 2.3: 160 px ra xa lộ lớn và xe cam; đen trắng tách được; nóng lạnh rõ; chất liệu tốt; Trâu Sắt đứng trong cảnh hợp.",
+    "So bản cũ: hơn hẳn ở đường máy và bố cục preview, thấy được hông xe và cả hai bảng điện. Kém ở hai điểm: đèn pha lệch khỏi xe và xe đè vạch làn.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+  ],
+  "loi_con_lai": [
+    "Đèn pha Trâu Sắt chiếu từ khoảng không, cách mặt đèn khoảng 3 m. Trong khu_005.py, hàm c006: đổi x của den_pha từ (5.6, 7.1) thành (8.6, 10.2). Chưa sửa thì tránh quay từ phía trước xe ban đêm.",
+    "Trâu Sắt đè vạch làn khoảng 0,25 m. Đặt xe ở x 10,0 cho giữa làn; khi đó đèn ở x 9,2 và 10,8, máy còn xa xe hơn.",
+    "Đường máy tới 17,8 m/giây và lướt sát mui xe trắng 0,36 m ở khung 79; nên kéo dài khi quay, và dời MAY-021_21 hoặc nâng máy khoảng 0,5 m.",
+    "Bảng điện CẤM DỪNG XE QUÁ 60 GIÂY vẫn chói, nét dính nhau ở preview và 3 ảnh mức sáng. Giảm độ sáng.",
+    "Ban ngày các khối nhà ven đường ở goc-03 hơi trơn và lặp kiểu."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "150",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "182",
+  "cap_nhat": "2026-12-25"
 }

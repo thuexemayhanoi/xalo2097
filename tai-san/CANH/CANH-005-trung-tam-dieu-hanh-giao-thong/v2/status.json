@@ -2,7 +2,7 @@
   "ma": "CANH-005",
   "cap": "V2",
   "trang_thai": "Đạt",
-  "diem_qa": 82,
+  "diem_qa": 84,
   "tam_giac_luoi_rieng": 126366,
   "tam_giac_ke_ca_dao_cu_nhan_ban": 126366,
   "kich_thuoc_v2_m": [
@@ -37,46 +37,50 @@
   "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
   "seed": 5,
   "giay_render": {
-    "preview.png": 128.6,
-    "goc-02.png": 93.3,
-    "goc-03.png": 74.1,
-    "sang-1-ngay.png": 46.0,
-    "sang-2-hoang-hon.png": 37.2,
-    "sang-3-dem.png": 53.0
+    "preview.png": 129.4,
+    "goc-02.png": 84.8,
+    "goc-03.png": 72.0,
+    "sang-1-ngay.png": 34.7,
+    "sang-2-hoang-hon.png": 50.8,
+    "sang-3-dem.png": 54.8
   },
-  "ram_dinh_mib": 1006.3,
+  "ram_dinh_mib": 1014.8,
   "gioi_han_ram_mib": 5120,
   "lenh": "blender -b --factory-startup -P cong-cu/v2/canh/nen_canh.py -- CANH-005",
   "ghi_chu": "Nhiễu trên màn hình là dấu vết của Bóng Trắng, dựng bằng vật liệu thủ tục. Trần, tường phải, tường trước là object thêm, tắt được khi lùi máy. Tủ cuối bên phải dựng thấp để nằm dưới phòng lõi",
-  "loi_con_lai": [
-    "Biển lớn trên tường màn hình mất dấu: preview.png đọc thành ĐIÊU HANH / SO 9, goc-03.png còn mất cả đỉnh chữ. Hạ CANH-005_chu_sanh_luoi_v2 xuống khoảng 0,25 m rồi lùi hàng màn hình, hoặc thu chữ nhỏ lại.",
-    "Dòng 2.000.000 XE quá chói, các số 0 dính nhau ở preview.png. Giảm độ sáng chữ.",
-    "Mức đêm tối: 37% điểm ảnh preview dưới 16/255, bàn ghế chìm gần hết.",
-    "Bàn, tủ và trần còn mảng phẳng một màu, ít dấu dùng.",
-    "Sàn trước mặt trống, phòng chưa có bảng tên ca trực hay đồ cá nhân ngoài cốc và giấy."
-  ],
   "diem_thanh_phan": {
     "nhan_ra": 19,
     "ty_le_dang_chuyen_dong": 16,
     "vat_lieu_chi_tiet": 15,
     "phong_cach": 14,
-    "ky_thuat": 10,
+    "ky_thuat": 12,
     "ho_so": 8
   },
   "bang_chung_qa": [
-    "Xem ảnh V1, preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
-    "Mở .blend: lưới riêng 126.366 tam giác, hệ mét, object V1 còn đủ và đúng chỗ, không vật liệu trống, không thiếu ảnh ngoài. 57 driver sáng không cái nào hỏng.",
-    "Đủ yêu cầu: tủ máy chủ hai bên, tường 14 màn hình, ghế trống, một ghế đổ, giấy rơi.",
-    "Đo chữ ĐIỀU HÀNH / SỐ 9 / 2097: z 5,84–6,35, trần bắt đầu ở z 6,20. Dấu huyền và dấu sắc chìm trong trần.",
-    "Ba mức sáng đổi thật, trung bình 63, 56, 45 trên 255. Đêm tắt đèn trần, còn đèn báo động đỏ.",
-    "Đường máy dài 5,7 m, nhanh nhất 2,4 m/giây, gần vật nhất 0,97 m, không xuyên vật.",
-    "RAM theo hồ sơ 1.006 MiB, dưới 5.120.",
+    "Xem bản mới cạnh bản cũ trong git: preview, goc-02, goc-03, 3 ảnh mức sáng, 12 ô đường máy; bản 160 px và đen trắng của preview.",
+    "Lỗi nặng nhất lần trước đã hết ở góc chính: preview và 3 ảnh mức sáng đọc đủ dấu ĐIỀU HÀNH / SỐ 9 / 2097. Dựng 1 ảnh thử 480×270, 8 mẫu, nhìn gần: chữ sạch, đủ dấu, không cụt.",
+    "Đo chữ: z 5,80–6,15, trần từ z 6,20; lưới chữ không còn cắt vào trần (bản cũ cắt 6 cặp mặt). Từ máy 1 và đường máy, chân chữ chỉ bị mép màn hình che tối đa 18/306 điểm, khoảng 1 cm, mắt không thấy.",
+    "Từ goc-03, dầm ống trần vẫn che 128/306 điểm chữ; bản cũ bị che 194/306.",
+    "Đường máy 120 khung, dài 5,7 m, nhanh nhất 2,4 m/giây, xoay tối đa 0,18 độ mỗi khung, không giật; gần vật nhất 0,98 m, không xuyên vật.",
+    "Ba mức sáng khác thật: trung bình 62, 56, 45 trên 255; 57 driver, 0 hỏng. Ngày có nắng, hoàng hôn có vệt cam, đêm tắt đèn trần.",
+    "Đủ yêu cầu: tủ máy chủ, tường 14 màn hình, ghế trống, một ghế đổ, giấy rơi. Ghế, giấy chạm sàn; không thấy vật lơ lửng.",
+    "Ba lớp: bàn và màn hình gần, tường màn hình ở giữa, tủ máy chủ và phố ngoài cửa kính ở xa.",
+    ".blend 2,2 MB, mở được bằng Blender 4.3.2, hệ mét; 126.366 tam giác; 401 object đều có tiền tố CANH-005; đủ 287 object V1, không lệch; không dùng ảnh ngoài, không thư viện ngoài.",
+    "RAM theo hồ sơ 1.015 MiB, tự đo ở ảnh thử nhỏ 759 MiB; dưới 5.120. Có script, seed 5, nguồn, giấy phép; không logo, không địa danh thật.",
     "Năm câu 2.3: 160 px ra phòng điều hành; đen trắng tách được; cam và xanh rõ; chất liệu còn phẳng; hợp thế giới 2097.",
-    "Chưa kiểm: chưa chạy lại script với cùng seed, chưa xem đường máy thành clip (chỉ có bảng 12 ô), RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ."
+    "So bản cũ: hơn ở biển chính, các ảnh khác gần như y nguyên. Chỗ đổi lại: biển nhỏ đi, rộng 3,8 m, nên ở ảnh nhỏ khó đọc hơn.",
+    "Chưa kiểm: chưa chạy lại script với cùng seed; chưa xem đường máy thành clip (đo 120 khung và bảng 12 ô); RAM lúc dựng ảnh đủ cỡ lấy theo hồ sơ; chưa đặt nhân vật vào cảnh."
+  ],
+  "loi_con_lai": [
+    "goc-03: dầm ống trần che nửa trên biển ĐIỀU HÀNH, mất dấu. Hạ máy 3 từ z 5,0 xuống khoảng 4,2 hoặc chọn góc khác khi quay.",
+    "Dòng 2.000.000 XE vẫn chói và dính nét ở preview và 3 ảnh mức sáng; nhìn gần thì đọc tốt. Giảm độ sáng chữ hoặc tăng cỡ.",
+    "Mức đêm tối: 37% điểm ảnh preview dưới 16/255, bàn ghế phía trước chìm.",
+    "Bàn, tủ, trần còn mảng phẳng một màu, ít dấu dùng; sàn phía trước trống.",
+    "Phơi sáng không tự đổi theo Scene[\"muc_sang\"], phải đặt tay theo bu_sang_theo_muc trong hồ sơ."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
-  "ngay_kiem": "2026-12-24",
-  "lan_kiem": 1,
-  "lo_v2": "150",
-  "cap_nhat": "2026-12-24"
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 2,
+  "lo_v2": "182",
+  "cap_nhat": "2026-12-25"
 }
