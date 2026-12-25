@@ -173,7 +173,7 @@ class Kx(Canh):
         bpy.data.scenes.remove(sc); bpy.data.worlds.remove(w)
         for (m, o), c in zip(M, px):
             nt = m.node_tree; N, K = nt.nodes, nt.links; cu = o.inputs['Surface'].links[0].from_socket; b = N.new('ShaderNodeBsdfDiffuse'); b.name = 'nhe_mau'; b.inputs[0].default_value = (*[float(min(.9, max(0, x))) for x in c[:3]], 1); lp = N.new('ShaderNodeLightPath'); lp.name = 'nhe_toa_do'; at = N.new('ShaderNodeAttribute'); at.attribute_type = 'VIEW_LAYER'; at.attribute_name = 'day_du'; f = N.new('ShaderNodeMath'); f.operation = 'MULTIPLY'; tia = lp.outputs['Is Camera Ray']
-            if s.nhin_xuyen: mx_ = N.new('ShaderNodeMath'); mx_.operation = 'MAXIMUM'; K.new(tia, mx_.inputs[0]); K.new(lp.outputs['Is Transmission Ray'], mx_.inputs[1]); tia = mx_.outputs[0]   # màng khúc xạ phải thấy đủ chi tiết phía sau
+            if s.nhin_xuyen: mx_ = N.new('ShaderNodeMath'); mx_.operation = 'MAXIMUM'; K.new(tia, mx_.inputs[0]); K.new(lp.outputs['Is Transmission Ray'], mx_.inputs[1]); mg_ = N.new('ShaderNodeMath'); mg_.operation = 'MAXIMUM'; K.new(mx_.outputs[0], mg_.inputs[0]); K.new(lp.outputs['Is Glossy Ray'], mg_.inputs[1]); tia = mg_.outputs[0]   # màng khúc xạ phải thấy đủ chi tiết phía sau
             K.new(tia, f.inputs[0]); K.new(at.outputs['Fac'], f.inputs[1]); x = N.new('ShaderNodeMixShader'); K.new(f.outputs[0], x.inputs[0]); K.new(b.outputs[0], x.inputs[1]); K.new(cu, x.inputs[2]); K.new(x.outputs[0], o.inputs['Surface'])
     def lop(s, spp, spn):
         s.vl_nen_ = set(); s.nhe()
