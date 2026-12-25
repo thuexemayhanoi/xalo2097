@@ -1,6 +1,6 @@
 # Hoàn thành V2: 698/698 món
 
-Ngày 25/12/2026, nhánh `lam-v2`. Chưa gộp vào `main`, chờ chủ dự án duyệt.
+Ngày 25/12/2026, nhánh `lam-v2`. Chủ dự án duyệt gộp vào `main` ngày 25/12/2026.
 
 ## Kết quả
 
@@ -41,6 +41,5 @@ Ngày 25/12/2026, nhánh `lam-v2`. Chưa gộp vào `main`, chờ chủ dự án
 
 ## Chờ chủ dự án quyết
 
-1. Duyệt bản V2 và cho gộp `lam-v2` vào `main` hay chưa.
-2. Nghe GIONG-020 (Drovik) trong `nghe-thu/giong.mp4`: giọng dựng sẵn không ghi rõ người đọc gốc.
-3. GIONG-008 giọng miền Trung, máy nghe sai dấu nhiều: giữ và thêm phụ đề, hay đổi giọng.
+1. Nghe GIONG-020 (Drovik) trong `nghe-thu/giong.mp4`: giọng dựng sẵn không ghi rõ người đọc gốc.
+2. GIONG-008 giọng miền Trung, máy nghe sai dấu nhiều: giữ và thêm phụ đề, hay đổi giọng.
