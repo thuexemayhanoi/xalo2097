@@ -1,5 +1,5 @@
 """Bước 1 của quay nhanh: render khung mốc đẹp + bản đồ vị trí bề mặt rẻ tiền cho từng khung.
-blender -b canh.blend -P moc.py -- thu_muc W H spp khung_dau khung_cuoi so_moc [moc|vitri|ca]"""
+blender -b canh.blend -P moc.py -- thu_muc W H spp khung_dau khung_cuoi so_moc [moc|vitri|ca]. Chạy vitri trước, chon_moc.py, rồi moc."""
 import bpy, sys, os, time, json
 D, W, H, spp, a, b, k = sys.argv[sys.argv.index('--') + 1:][:7]
 che = (sys.argv[sys.argv.index('--') + 1:] + ['ca'])[7]
@@ -18,7 +18,9 @@ for o in sc.objects:
 def cam(f):
     sc.frame_set(f); C = sc.camera; dg = bpy.context.evaluated_depsgraph_get()
     return {'V': [list(x) for x in C.matrix_world.inverted()], 'P': [list(x) for x in C.calc_matrix_camera(dg, x=W, y=H)]}
-moc = sorted({round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)}); T = {'W': W, 'H': H, 'moc': moc, 'cam': {f: cam(f) for f in range(a, b + 1)}, 'giay_moc': [], 'giay_vitri': []}
+moc = sorted({round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)})
+if os.path.exists(f'{D}/moc.json'): moc = json.load(open(f'{D}/moc.json'))  # do chon_moc.py chọn theo chỗ khuất
+T = {'W': W, 'H': H, 'moc': moc, 'cam': {f: cam(f) for f in range(a, b + 1)}, 'giay_moc': [], 'giay_vitri': []}
 if che in ('moc', 'ca'):
     r.resolution_x, r.resolution_y = W, H; c.samples = spp; c.use_denoising = True
     for f in moc:

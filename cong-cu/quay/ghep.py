@@ -15,5 +15,5 @@ for j, x in enumerate(K['tieng']):
     f += ('loudnorm=I=-16:TP=-2,' if thoai else f'loudnorm=I={-16 + db}:TP=-4,') + f'aresample=48000,adelay={round(t * 1000)}:all=1[a{j}]'; F.append(f); A.append((f'[a{j}]', thoai))
 o = [a for a, k in A if k]; m = [a for a, k in A if not k]
 F.append(''.join(o) + f'amix=inputs={len(o)}:normalize=0:duration=longest,apad=whole_dur={dai:.2f},asplit[t1][t2]'); F.append(''.join(m) + f'amix=inputs={len(m)}:normalize=0:duration=longest[n0]')
-F.append('[n0][t1]sidechaincompress=threshold=.03:ratio=4:attack=40:release=500[n1]'); F.append(f'[n1][t2]amix=inputs=2:normalize=0:duration=longest,atrim=0:{dai:.2f},afade=t=out:st={dai - 1:.2f}:d=1,loudnorm=I=-15:TP=-3:LRA=9,aresample=48000[a]')
+F.append('[n0][t1]sidechaincompress=threshold=.03:ratio=4:attack=40:release=500[n1]'); F.append(f'[n1][t2]amix=inputs=2:normalize=0:duration=longest,atrim=0:{dai:.2f},afade=t=out:st={dai - 1:.2f}:d=1,loudnorm=I=-15:TP=-3.6:LRA=9,aresample=48000[a]')
 subprocess.run(['ffmpeg', '-v', 'error', '-y'] + I + ['-filter_complex', ';'.join(F), '-map', '[v]', '-map', '[a]', '-r', '24', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart', R], check=True); print(R, round(dai, 2), 'giây')
