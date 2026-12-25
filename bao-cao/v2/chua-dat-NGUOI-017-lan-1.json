@@ -1,0 +1,40 @@
+[
+ {
+  "ma": "NGUOI-017",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đã xem: preview, cận mặt, 8 góc xoay, 15 biểu cảm, bảng khẩu hình, clip biểu cảm 10 giây, clip đi và ngồi, ảnh V1; dựng thêm 1 ảnh thử nhỏ bàn tay trái 480x270.",
+   "Tấm ảnh gia đình lơ lửng: ở 4 khung đo của đoạn biểu cảm (1 đến 240), da tay gần nhất cách ảnh 6,8 đến 7,3 mm, không đỉnh tay nào cách ảnh dưới 3 mm. Ảnh thử bàn tay cho thấy tấm ảnh nằm hẳn dưới nắm tay, có khe hở nhìn rõ.",
+   "Khi đi (đo 4 khung một lần), khe hở đổi từ 0 đến 18,7 mm; ở khung 273, 277, 297, 301 tấm ảnh cắt vào ngón tay (12 đến 40 cặp mặt). Nguyên nhân: ảnh chỉ theo vị trí khớp ngón giữa, không xoay theo bàn tay.",
+   "Khi ngồi, từ khung 331 tấm ảnh nhảy trong 1 khung xuống sàn, cách tay 0,6 đến 0,78 m, và nằm ở z = -4 đến -6 mm, tức chìm dưới sàn. Clip ngồi không thấy ảnh ở đâu.",
+   "Ba lô cũ đọc ra rất rõ: vải bạc, quai da, túi trước, cuộn chăn. Cánh tay áo không chạm ba lô ở khung nào; đáy ba lô cao hơn mặt thùng 9 cm khi ngồi.",
+   "Quai trái không cắt áo lúc đứng, lún tới 13 mm lúc ngồi; quai phải lún tới 9 đến 10 mm ở 1 đến 3% số đỉnh. Đầu dưới hai quai tách khỏi ba lô 19 đến 37 mm ở khung 343 đến 361, còn 8 đến 12 mm khi đã ngồi yên.",
+   "Tóc là kiểu bím dài gắn cứng vào đầu, phần bím khuất sau khăn và ba lô. Lúc cúi ngồi (khung 355), khoảng một phần ba số điểm tóc lấy mẫu chìm trong thân, sâu tới 60 mm; khung 391 bím lún vào ba lô tới 37 mm. Không thấy trong các góc đã xem.",
+   "Đi: chân trụ trượt tối đa 2,6 mm mỗi khung, mũi giày lún 5 mm. Ngồi: đế giày không xê dịch. Tay chìm áo tối đa 10 mm ở 3 trong 24 khung đo.",
+   "15 biểu cảm và khẩu hình dùng chung bộ với 016: khác nhau thật, đọc được; cặp gần nhất ghê tởm và giận (3,1 mm).",
+   ".blend mở được từ thư mục khác, ảnh đã gói, 31 vật liệu, object nhân vật có tiền tố mã, đáy z = 0, mặt về -Y, cao 1,643 m, 163 xương, xoay thử tay trái 50 độ thì áo theo tay.",
+   "Nguồn và giấy phép ghi rõ: MakeHuman qua MPFB2 CC0 và phần tự dựng. Không logo, cờ, địa danh thật; người trong ảnh chỉ là khối màu; không thấy giống người nổi tiếng nào (chỉ xét bằng mắt)."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG, NẶNG NHẤT] Tấm ảnh gia đình không được tay cầm. Sửa ở cong-cu/v2/nguoi/ng_phu.py, hàm n017: dời tấm ảnh vào giữa các ngón, thử x từ .010 xuống khoảng -.009 và z từ -.062 lên khoảng -.053 (thử dời lưới như vậy ở khung 1, 280, 305 thì có trên 20 điểm lấy mẫu của tay cách ảnh dưới 4 mm), rồi khép ngón cái và ngón trỏ kẹp mép ảnh. Đo lại: khe hở dưới 2 mm ở mọi khung 1 đến 330.",
+   "[MÃ CHUNG] phu_kien.py, hàm cam: vật cầm chỉ có COPY_LOCATION nên không xoay theo tay. Thêm lựa chọn gắn cứng vào xương bàn tay (CHILD_OF hoặc parent xương) cho vật mỏng kẹp giữa ngón; giữ cách cũ cho vali và vật treo thẳng đứng.",
+   "[MÃ CHUNG] phu_kien.py, hàm cam: khung 331 vật nhảy tức thì xuống chỗ dat. Với tấm ảnh phải bỏ bước này: giữ ảnh trong tay hoặc đặt trên đùi khi ngồi. Cao độ dat chưa bù phần rig hạ xuống (ở mã này 16 mm) nên ảnh chìm dưới sàn; nên kiểm lại các mã khác có vật đặt xuống sàn (chưa đo).",
+   "[MÃ CHUNG] do_them.py, hàm toc_dai: khối tóc trùm má, mép cắt sắc ở thái dương, nhìn nghiêng và trong clip giống mũ len. Sửa: vén tóc hai bên ra sau tai hoặc tỉa thưa mép quanh mặt, thêm vài lọn tách rời, giảm độ phồng ở đỉnh.",
+   "[MÃ CHUNG] phu_kien.py, hàm ba_lo: gọi day_deo không có neo nên hai đầu quai không bám điểm khâu. Truyền neo=9 như tui_deo và cho hai đầu quai theo cùng xương spine02 với ba lô.",
+   "[RIÊNG] Tấm ảnh nhỏ, mặt sau trống nên từ phía trước và bên trái nhìn như thẻ trắng; preview không thấy tấm ảnh. Sửa: xoay mặt ảnh ra trước khoảng 45 độ, phóng ba hình người lên, thêm nếp gấp và góc sờn, chụp preview có cả bàn tay.",
+   "[MÃ CHUNG] Bím tóc gắn cứng vào xương đầu nên chìm vào thân khi cúi. Sửa: cho phần bím theo xương cổ và lưng trên, hoặc rút ngắn vì đã khuất sau ba lô."
+  ],
+  "nhan_xet": "Dáng, khăn, ba lô cũ tốt, đi và ngồi sạch. Chưa đạt vì tấm ảnh gia đình, vật được yêu cầu nêu tên, lơ lửng dưới nắm tay, cắt qua ngón khi vung tay và biến mất dưới sàn khi ngồi. Người xem nhận ra ngay. Sửa xong tấm ảnh thì có khả năng qua ngưỡng, nhưng phải chấm lại. Chưa kiểm được: khớp miệng với tiếng thật (clip câm), dựng lại từ script cùng seed, ánh sáng trong cảnh phim, vệt sáng mỏng trên đỉnh đầu là đèn viền hay da đầu hở.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
