@@ -194,7 +194,7 @@ def anh_nep(s, seed=0):
         for g, a, l in ((26, .60, .28), (6, .85, .33), (-15, .75, .30), (-34, .45, .24)): c, d = math.cos(R(g)), math.sin(R(g)); net([(e * .80, .00 + .10 * d), (e * (.80 + l * .5 * c), .00 + (.10 + l * .5) * d - .008), (e * (.80 + l * c), (.10 + l) * d - .03)], .010, a)
         net([(e * .24, -.17), (e * .48, -.27), (e * .76, -.17)], .013, .70); net([(e * .26, -.26), (e * .48, -.38), (e * .70, -.33)], .015, .55)
         net([(e * .27, -.55), (e * .42, -.76), (e * .52, -.98), (e * .55, -1.16)], .022, 1.); net([(e * .43, -1.20), (e * .47, -1.34), (e * .45, -1.52)], .016, .65)
-        net([(e * .78, -.62), (e * .80, -.86), (e * .72, -1.10)], .015, .40); net([(e * .92, -.52), (e * .93, -.80), (e * .86, -1.05)], .013, .30)
+        net([(e * .78, -.62), (e * .80, -.86), (e * .72, -1.10)], .019, .20); net([(e * .92, -.52), (e * .93, -.80), (e * .86, -1.05)], .018, .13)
     B = np.zeros_like(A)   # đốm tuổi, để ở kênh xanh lục
     for _ in range(26): x, z, r = rg.uniform(-1.1, 1.1), rg.choice([rg.uniform(.45, 1.35), rg.uniform(-1.0, -.35)]), rg.uniform(.016, .046); Y, Z = np.mgrid[0:n, 0:n]; B = np.maximum(B, rg.uniform(.3, .8) * np.clip(1.6 - np.sqrt(((Y - (z / rong + .5) * n) * rg.uniform(.8, 1.3)) ** 2 + (Z - (x / rong + .5) * n) ** 2) / (r * n / rong), 0, 1))
     im = bpy.data.images.new(s.ma + '_nep_nhan', n, n); im.colorspace_settings.name = 'Non-Color'; px = np.ones((n, n, 4), np.float32); px[:, :, 0] = np.clip(A, 0, 1); px[:, :, 1] = np.clip(B, 0, 1); px[:, :, 2] = 0; im.pixels.foreach_set(px.ravel()); f = str(Path(__import__('tempfile').mkdtemp()) / 'nep.png'); im.filepath_raw = f; im.file_format = 'PNG'; im.save(); im.source = 'FILE'; im.reload(); im.colorspace_settings.name = 'Non-Color'; im.pack(); return im, rong

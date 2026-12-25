@@ -20,7 +20,7 @@ def chan_phang(N):
             if abs(d) > .1: N.xoay('foot.' + sd, (1, 0, 0), -d, None, True)
     bpy.context.view_layer.update(); N.rig.location.z -= float(_luoi_the_gioi(N)[0][:, 2].min()); bpy.context.view_layer.update()
     for o in N.rig.children_recursive:   # gậy chống: co giãn nhẹ cho đầu gậy vừa chạm sàn
-        if o.type == 'MESH' and 'cam_tay' in o.constraints and o.dimensions.z > .6:
+        if o.type == 'MESH' and 'cam_tay' in o.constraints and o.dimensions.z > .6 and not o.get('dau_gay'):
             mw = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).matrix_world; z0 = min((mw @ v.co).z for v in o.data.vertices); g = mw.translation.z
             if -.15 < z0 < .06 and g > .3:
                 f = g / (g - z0)

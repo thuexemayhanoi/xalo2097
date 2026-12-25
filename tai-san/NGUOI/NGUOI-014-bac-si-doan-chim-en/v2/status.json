@@ -62,7 +62,7 @@
     "Biểu cảm: độ sáng vùng mặt 0,45, đọc rõ; 15 dáng khác nhau từ 3,1 mm, 16 khẩu hình từ 2,3 mm.",
     "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung, riêng khung chạm gót trượt 31 mm (273, 286, 299, 312). Đế lún tối đa 9 mm. Ngồi: giày đứng yên, mông lún thùng 22 đến 24 mm. Tay với áo sạch.",
     "Kỹ thuật: .blend mở được ở chỗ khác, ảnh gói đủ, không nút lỗi, không lưới hỏng. Object nhân vật có tiền tố mã, đáy z = 0, mặt về -Y, thân 1,71 m, 163 xương, xoay xương thì áo theo.",
-    "Thu 160 px và đen trắng: chủ thể tách nền, còn đọc được ống nghe, kính, quai túi. preview không thấy túi y tế. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
+    "Thu 160 px và đen trắng: chủ thể tách nền, còn đọc được ống nghe, kính, quai túi. preview không thấy túi y tế. Nguồn MakeHuman/MPFB CC0 có ghi; status.json chưa ghi seed. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
     "Chưa kiểm được: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng trong cảnh phim."
   ],
   "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",

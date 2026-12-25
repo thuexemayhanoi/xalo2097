@@ -331,19 +331,20 @@ def tui(s, ten, mt, tam, w, h, sau=.018, nap=True, off=.001, **kw):
     a = mieng(s, ten, mt, tam, w, h, day=sau, off=off, bo=.12, **kw); b = a.modifiers.new('vat', 'BEVEL'); b.width = min(.005, sau * .4); b.segments = 2
     if nap: c = mieng(s, ten + '_nap', mt, (tam[0], tam[1] + h * .36), w * 1.05, h * .34, day=.004, off=sau + off, bo=.12, **kw)
     return a
-def day_deo(s, ten, mt, diem, r=.012, det=.0035, n=60, ao=True):
+def day_deo(s, ten, mt, diem, r=.012, det=.0035, n=60, ao=True, neo=0):
     """Dây đeo dẹt nối các điểm và nằm sát mặt áo (quai túi, đai chéo, dây ba lô)."""
     bv = cay(s, ao, True); D = [Vector(p) for p in diem]; P = []; tg = [0]
     for a, b in zip(D, D[1:]): tg.append(tg[-1] + (b - a).length)
     for i in range(n + 1):
-        t = tg[-1] * i / n; k = max(q for q in range(len(D) - 1) if tg[q] <= t + 1e-9); p = D[k].lerp(D[k + 1], (t - tg[k]) / max(1e-6, tg[k + 1] - tg[k])); h, nn, _, d = bv.find_nearest(p); P.append((h + nn * .003 if d < .09 else p, nn))
+        t = tg[-1] * i / n; k = max(q for q in range(len(D) - 1) if tg[q] <= t + 1e-9); p = D[k].lerp(D[k + 1], (t - tg[k]) / max(1e-6, tg[k + 1] - tg[k])); h, nn, _, d = bv.find_nearest(p); P.append((h + nn * .003 if d < .09 else p, nn)); m_ = min(i, n - i)
+        if m_ < neo: w_ = m_ / neo; P[-1] = (p.lerp(P[-1][0], w_ * w_ * (3 - 2 * w_)), nn)   # neo: hai đầu dây giữ đúng chỗ khâu vào túi
     muot_ = lambda P, k: [P[0]] + [((P[i - 1][0] * k + P[i][0] * 2 + P[i + 1][0] * k) / (2 + 2 * k), (P[i - 1][1] + P[i][1] + P[i + 1][1]).normalized()) for i in range(1, n)] + [P[-1]]
     for vong in range(7):   # dây căng: kéo thẳng qua chỗ lõm rồi chỉ đẩy ra ở chỗ chạm áo
         for _ in range(8 if vong < 6 else 2): P = muot_(P, 1.0)
         if vong == 6: break
         for i, (p, nn) in enumerate(P):
             h, n2, _, d = bv.find_nearest(p); cao_ = .0045 + .10 * r
-            if h and d < .05:
+            if h and d < .05 and min(i, n - i) >= neo // 3:
                 n2 = (n2 + nn).normalized() if n2.dot(nn) > 0 else n2; q = bv.ray_cast(p + n2 * .05, -n2, .09)[0] or h
                 if (p - q).dot(n2) < cao_: P[i] = (q + n2 * cao_, n2)
     BB = [(P[min(n, i + 1)][0] - P[max(0, i - 1)][0]).normalized().cross(P[i][1]).normalized() for i in range(n + 1)]
@@ -426,7 +427,7 @@ def kinh_can(s, gong, mat_kinh, day=1.0, vuong=.5, to=1.0):
     for e in (-1, 1):
         cx, cz = e * d * .52, t.z - .004; ov = lambda a: (lambda q: (r * 1.10 * math.copysign(abs(math.cos(a)) ** q, math.cos(a)), r * .86 * math.copysign(abs(math.sin(a)) ** q, math.sin(a))))(1 - vuong * .45); V = []
         for a in range(n): x, z = ov(a / n * math.tau); V.append(Vector((cx + x, y + .10 * (abs(cx + x) - .01) ** 2 * 10 + .004, cz + z)))
-        L.tube(V, .0017 * day, 8, 0, closed=True); L.raw([v + Vector((0, .0006, 0)) for v in V] + [Vector((cx, y + .001, cz))], [(i, (i + 1) % n, n) for i in range(n)], 1); g = Vector((cx + e * r * 1.10, V[0].y, cz + .004)); tai = Vector((e * .078, c.y + .022, t.z + .012)); h = bv.ray_cast(Vector((e * .3, c.y, t.z + .010)), Vector((-e, 0, 0)))[0]; tx = abs(h.x) + .003 if h else .078; L.tube([g, Vector((e * tx, g.y + .030, g.z + .006)), Vector((e * tx, c.y + .004, t.z + .012)), Vector((e * tx, c.y + .030, t.z - .012))], .0015 * day, 6, 0)
+        L.tube(V, .0017 * day, 8, 0, closed=True); L.raw([v + Vector((0, .0006, 0)) for v in V] + [Vector((cx, y + .001, cz))], [(i, (i + 1) % n, n) for i in range(n)], 1); g = Vector((cx + e * r * 1.10, V[0].y, cz + .004)); tai = Vector((e * .078, c.y + .022, t.z + .012)); h = bv.ray_cast(Vector((e * .3, c.y, t.z + .010)), Vector((-e, 0, 0)))[0]; tx = abs(h.x) + .003 if h else .078; yt = g.y + .55 * (c.y - g.y); h = bv.ray_cast(Vector((e * .3, yt, t.z + .008)), Vector((-e, 0, 0)))[0]; tr = max(abs(g.x) + .001, min(tx, abs(h.x) + .0035 if h else tx)); L.tube([g, Vector((e * (abs(g.x) * .6 + tr * .4 + .0015), g.y + .010, g.z + .004)), Vector((e * tr, yt, t.z + .010)), Vector((e * tx, c.y + .004, t.z + .012)), Vector((e * tx, c.y + .030, t.z - .012))], .0015 * day, 6, 0)
     bx = d * .52 - r * 1.06; L.tube([Vector((bx * k / 4, y + .003 - .003 * (1 - (k / 4) ** 2), t.z + .004 + .0055 * (1 - (k / 4) ** 2))) for k in range(-4, 5)], .0015 * day, 6, 0); return bo_xuong(s, luoi(s, 'kinh_can', L, gong, mat_kinh, goc=60), 'head')
 def _soi(s, ten, Q, mau, ban_kinh, nham=.42):
     n, pt, _ = Q.shape; cd = bpy.data.hair_curves.new(f'{s.ma}_{ten}'); cd.add_curves([pt] * n); cd.position_data.foreach_set('vector', Q.astype(np.float32).ravel()); ra = cd.attributes.get('radius') or cd.attributes.new('radius', 'FLOAT', 'POINT'); ra.data.foreach_set('value', np.tile(np.linspace(ban_kinh, ban_kinh * .4, pt), n).astype(np.float32)); q = bpy.data.objects.new(cd.name, cd); s.sc.collection.objects.link(q); cd.materials.append(G.vl_toc(f'{s.ma}_{ten}', mau, nham)); return bo_xuong(s, q, 'head')

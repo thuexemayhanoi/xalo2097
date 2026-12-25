@@ -16,13 +16,13 @@
    "Lỗi cũ, mặt tối: HẾT. Độ sáng vùng mặt trên bieu-cam-15 là 0,45, vùng mắt và mày 0,49, ngang NGUOI-012 (0,45) và NGUOI-010 (0,44) khi đo cùng cách. Mắt, mày, miệng đọc được dưới nón.",
    "Lỗi cũ, nếp nhăn lệch 43 mm: HẾT. Nhánh nếp nhăn nay đọc thuộc tính da_goc (hình đã trộn). Vết chân chim nằm ở đuôi mắt, bọng mắt nằm dưới mắt. Còn vài vệt dọc trên má trông như vết xước.",
    "Lỗi cũ, tay không nắm gậy: HẾT. Gậy có thanh ngang, da bao đủ 18 trên 18 hướng quanh thanh ở mọi khung đã đo. Da lún vào thanh tối đa 9 mm, ở cỡ ảnh giao không thấy. Núm đen không cắm vào tay.",
-   "Lỗi cũ, gậy khi đi không chống đất: GẦN HẾT. Mỗi chu kỳ 26 khung, điểm chống đứng yên 14 khung (xê dịch dưới 1 mm), rồi nhấc và đặt sang điểm mới, thân gậy nghiêng theo tay. Gậy không cắt áo, giày, khăn. Nhưng lưới gậy luôn cách sàn 22 đến 27 mm khi chống.",
+   "Lỗi cũ, gậy khi đi không chống đất: GẦN HẾT. Mỗi chu kỳ 26 khung, điểm neo của gậy đứng yên 14 khung (đầu lưới nhìn thấy trôi khoảng 2 cm vì lưới ngắn hơn điểm neo), rồi nhấc và đặt sang điểm mới, thân gậy nghiêng theo tay. Gậy không cắt áo, giày, khăn. Nhưng lưới gậy luôn cách sàn 22 đến 27 mm khi chống.",
    "Lỗi cũ, gậy lơ lửng 100 mm khi ngồi: CÒN NHẸ. Nay cách sàn 25 mm, nghiêng 10 độ về phía thùng nhưng chỗ gần nhất vẫn cách thùng 45 mm. Trong clip nhìn như đang tựa thùng.",
    "Biểu cảm: 15 dáng khác nhau từ 3,1 mm (ghê tởm với giận) trở lên. Quát, cười lớn, hoảng hốt, ngạc nhiên, đau đọc ra ngay; bình thường, mỉm cười, quyết tâm, nghi ngờ, mệt khá gần nhau. 16 khẩu hình khác nhau từ 2,3 mm.",
    "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung, đế lún tối đa 8 mm. Ngồi: giày đứng yên, mông lún thùng 15 mm. Tay với áo sạch, chỉ khung 363 chìm 4 đến 5 mm.",
    "Nón không cắt da, áo, tóc ở 11 khung. Gốc râu bám da trong 4 mm. Quai nón cách da 6 đến 17 mm. Khăn thắt lưng cách áo trung vị 10 mm, sau lưng hở tới 29 mm.",
    "Kỹ thuật: chép .blend ra chỗ khác vẫn mở được, ảnh gói đủ, không nút lỗi, không lưới hỏng. Object nhân vật có tiền tố mã, đáy z = 0, mặt về -Y, thân 1,65 m, 163 xương, 34 cơ mặt, xoay xương thì áo theo.",
-   "Thu 160 px và đen trắng: nhận ra ngay nhờ nón và râu. Đứng cạnh Trâu Sắt hợp. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
+   "Thu 160 px và đen trắng: nhận ra ngay nhờ nón và râu. Đứng cạnh Trâu Sắt hợp. Nguồn MakeHuman/MPFB CC0 có ghi; status.json chưa ghi seed. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
    "Chưa kiểm được: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng trong cảnh phim."
   ],
   "loi_con_lai": [
@@ -59,7 +59,7 @@
    "Biểu cảm: độ sáng vùng mặt 0,45, đọc rõ; 15 dáng khác nhau từ 3,1 mm, 16 khẩu hình từ 2,3 mm.",
    "Đi: chân trụ trượt tối đa 3,3 mm mỗi khung, riêng khung chạm gót trượt 31 mm (273, 286, 299, 312). Đế lún tối đa 9 mm. Ngồi: giày đứng yên, mông lún thùng 22 đến 24 mm. Tay với áo sạch.",
    "Kỹ thuật: .blend mở được ở chỗ khác, ảnh gói đủ, không nút lỗi, không lưới hỏng. Object nhân vật có tiền tố mã, đáy z = 0, mặt về -Y, thân 1,71 m, 163 xương, xoay xương thì áo theo.",
-   "Thu 160 px và đen trắng: chủ thể tách nền, còn đọc được ống nghe, kính, quai túi. preview không thấy túi y tế. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
+   "Thu 160 px và đen trắng: chủ thể tách nền, còn đọc được ống nghe, kính, quai túi. preview không thấy túi y tế. Nguồn MakeHuman/MPFB CC0 có ghi; status.json chưa ghi seed. Không logo, cờ, địa danh thật, không thấy giống ai nổi tiếng.",
    "Chưa kiểm được: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, ánh sáng trong cảnh phim."
   ],
   "loi_con_lai": [
