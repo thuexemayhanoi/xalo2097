@@ -1,0 +1,57 @@
+{
+  "ma": "GIONG-025",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Quốc Tuấn\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-025-01.wav",
+    "GIONG-025-02.wav",
+    "GIONG-025-03.wav",
+    "GIONG-025-04.wav",
+    "GIONG-025-05.wav",
+    "GIONG-025-06.wav",
+    "GIONG-025-07.wav",
+    "GIONG-025-08.wav",
+    "GIONG-025-09.wav",
+    "GIONG-025-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 76,
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "thoi_luong_nhip": 15,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 8,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chấm bằng máy, chưa có người nghe. Độ tự nhiên, tuổi giọng và cảm xúc thật sự chưa được tai người xác nhận.",
+    "do_am.py và ffmpeg: 10/10 tệp mở được, mono 48 kHz 24 bit, dài 2,25–2,96 giây, đỉnh cao nhất -3,6 dBFS, 0 mẫu chạm trần. Im lặng đầu 112–123 ms, cuối 210–223 ms.",
+    "Độ to toàn tệp -23,3 đến -20,4 dBFS, lệch 2,9 dB: mệnh lệnh to, câu ấm nhỏ.",
+    "Whisper small chép lại 10 WAV: lệch 21/92 tiếng, trừ chữ số khoảng 17. Câu 2, 5, 6 đúng (câu 5 chỉ khác cách viết số 3). Câu 8 thành \"liếm người, bình miệm đồ\", câu 10 thành \"Rất tầy bác chấu\", câu 4 thành \"dụt máy, về chí\"; cắt riêng vẫn sai. Số so nền, cùng máy chép: GIONG-001 17/93, 011 14/104, 016 15/98, 018 13/108, 019 12/97 (10–18%).",
+    "voice.json ghi máy chép của người dựng đúng ở câu 4 và 8, còn tôi chép tệp giao thì sai; chưa rõ do bước chỉnh khàn, hạ giọng hay do khác lượt chép.",
+    "Cao độ trung vị 144 Hz, 4,7 tiếng/giây khi bỏ chỗ ngừng, chậm nhất trong ba giọng mới. Cao hơn Khải (106 Hz), GIONG-018 (118 Hz) và GIONG-024 (110 Hz).",
+    "Phân loại trong 15 giọng nam: 7/10 câu về đúng giọng này, 3 câu nhầm sang GIONG-019 (cùng giọng gốc Quốc Tuấn, 143 Hz), khác phim. Tách khỏi Khải, 023, 024: 10/10.",
+    "Sắc thái (Hz; tiếng/giây; dBFS): quyết 140; 4,6; -21,1. Giận 157; 5,2; -20,5. Lạnh 127; 4,4; -22,8. Căng 150; 4,5; -20,7. Ấm 141; 4,5; -23,0. Tách khá rõ.",
+    "Đã mở preview.png: đủ 10 ô, phổ sạch, không có tiếng lạ trước lời.",
+    "status.json có nguồn (lời tự viết, giọng có sẵn \"Quốc Tuấn\" của VieNeu-TTS v3 Turbo) và giấy phép Apache-2.0; không có tên thật, địa danh thật, nhãn hiệu trong lời. Đã đọc hồ sơ trong kho, chưa đối chiếu giấy phép với trang gốc."
+  ],
+  "loi_con_lai": [
+    "Excel yêu cầu nam trầm, nhưng cao độ 144 Hz chỉ ở mức vừa, cao hơn Khải khoảng 5 nửa cung; dày tiếng nhờ màu trầm chứ chưa trầm thật.",
+    "Câu 4, 8, 10 không rõ phụ âm đầu (\"rút\", \"đếm\", \"đừng\", \"dắt\"); câu 8 và 10 nên đọc lại.",
+    "Giọng lên xuống nhiều (lệch khoảng 4 nửa cung), kém chất lạnh so với yêu cầu; câu lạnh số 5 và 6 đỡ hơn.",
+    "Gần GIONG-019 vì chung giọng gốc, không nên cho hai giọng vào cùng một phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "193",
+  "cap_nhat": "2026-12-25"
+}

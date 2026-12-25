@@ -1,0 +1,57 @@
+{
+  "ma": "GIONG-024",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "so_cau": 10,
+  "so_cam_xuc": 5,
+  "nguon": "Lời tự viết cho dự án; giọng có sẵn \"Xuân Vĩnh\" trong gói VieNeu-TTS, chỉnh diễn cảm bằng mã. Không thu, không nhân bản giọng người thật.",
+  "giay_phep": "VieNeu-TTS v3 Turbo (Phạm Nguyễn Ngọc Bảo), Apache-2.0",
+  "dinh_dang": "WAV mono PCM 24 bit 48 kHz, lưới lượng tử 20 bit",
+  "tep": [
+    "GIONG-024-01.wav",
+    "GIONG-024-02.wav",
+    "GIONG-024-03.wav",
+    "GIONG-024-04.wav",
+    "GIONG-024-05.wav",
+    "GIONG-024-06.wav",
+    "GIONG-024-07.wav",
+    "GIONG-024-08.wav",
+    "GIONG-024-09.wav",
+    "GIONG-024-10.wav",
+    "voice.json",
+    "preview.png"
+  ],
+  "cong_cu": "VieNeu-TTS, ffmpeg rubberband, numpy, scipy",
+  "diem_qa": 79,
+  "diem_thanh_phan": {
+    "nhan_ra": 18,
+    "thoi_luong_nhip": 16,
+    "do_day": 15,
+    "hop_the_gioi": 12,
+    "ky_thuat": 9,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Chấm bằng máy, chưa có người nghe. Độ tự nhiên, tuổi giọng và cảm xúc thật sự chưa được tai người xác nhận.",
+    "do_am.py và ffmpeg: 10/10 tệp mở được, mono 48 kHz 24 bit, dài 1,67–3,17 giây, đỉnh cao nhất -3,8 dBFS, 0 mẫu chạm trần. Im lặng đầu 96–124 ms, cuối 203–226 ms.",
+    "Độ to toàn tệp -23,7 đến -20,1 dBFS, lệch 3,6 dB: giận to nhất, sợ nhỏ nhất.",
+    "Whisper small chép lại 10 WAV: lệch 16/84 tiếng, trừ chữ số khoảng 14. Câu 5 đúng hết. Câu 7 thành \"Tôi không 156, tôi chỉ sợ thôi\", cắt riêng vế đầu vẫn sai. Số so nền, cùng máy chép: GIONG-001 17/93, 011 14/104, 016 15/98, 018 13/108, 019 12/97 (10–18%).",
+    "Cao độ trung vị 110 Hz, 5,4 tiếng/giây khi bỏ chỗ ngừng; câu giận số 6 lên 7,0 tiếng/giây.",
+    "Phân loại trong 15 giọng nam: 9/10 câu về đúng giọng này, 1 câu nhầm sang GIONG-018. Màu tiếng rất gần GIONG-018: khoảng cách 1,4 trong khi các câu cùng giọng lệch tâm 2,9; hai giọng khác phim (3 và 20). Tách khỏi Khải, 023, 025: 10/10, dù cao độ sát Khải (106 Hz) và cùng có ở phim 3.",
+    "Sắc thái (Hz; tiếng/giây; dBFS): lạnh 103; 4,9; -23,2. Căng 112; 5,7; -21,6. Giận 117; 6,2; -20,3. Sợ 112; 4,9; -23,6. Quyết 108; 5,1; -21,7. Thứ tự hợp lý, khoảng cao độ hẹp.",
+    "Đã mở preview.png: đủ 10 ô, phổ sạch; câu 7 có hơi thở nhỏ (-37 dBFS) khoảng 0,2 giây trước lời, có chủ ý trong mã.",
+    "status.json có nguồn (lời tự viết, giọng có sẵn \"Xuân Vĩnh\" của VieNeu-TTS v3 Turbo) và giấy phép Apache-2.0; không có tên thật, địa danh thật, nhãn hiệu trong lời. Đã đọc hồ sơ trong kho, chưa đối chiếu giấy phép với trang gốc."
+  ],
+  "loi_con_lai": [
+    "Câu 7: \"muốn làm người xấu\" không rõ, máy chép thành số cả khi cắt riêng.",
+    "Câu 1: \"Số không biết nói dối\" máy chép sai cả hai lượt.",
+    "Giận chỉ cao hơn lạnh khoảng 2 nửa cung, giọng ít lên xuống, độ gắt chủ yếu nhờ nhịp và độ to.",
+    "Cao độ sát giọng Khải trong cùng phim 3; tránh để hai người đối đáp mà không thấy hình.",
+    "Màu tiếng gần GIONG-018, không nên cho hai giọng này vào cùng một phim."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "193",
+  "cap_nhat": "2026-12-25"
+}

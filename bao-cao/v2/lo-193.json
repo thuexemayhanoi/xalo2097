@@ -1,0 +1,116 @@
+[
+ {
+  "ma": "GIONG-023",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "tong": 78,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm bằng máy, chưa có người nghe. Độ tự nhiên, tuổi giọng và cảm xúc thật sự chưa được tai người xác nhận.",
+   "do_am.py và ffmpeg: 10/10 tệp mở được, mono 48 kHz 24 bit, dài 2,05–3,05 giây, đỉnh cao nhất -3,6 dBFS, 0 mẫu chạm trần. Im lặng đầu 99–125 ms, cuối 200–220 ms.",
+   "Độ to toàn tệp -24,2 đến -21,3 dBFS, lệch 2,9 dB, câu buồn và mệt nhỏ hơn, hợp ý.",
+   "Whisper small chép lại 10 WAV: lệch 20/100 tiếng, trừ chữ số viết bằng số còn khoảng 17. Câu 3, 8, 9 đúng hết. Câu 6 thành \"102 quốc cá, vừa mượt nhá\"; cắt đôi rồi chép lại vẫn sai. Số so nền, cùng máy chép: GIONG-001 17/93, 011 14/104, 016 15/98, 018 13/108, 019 12/97 (10–18%).",
+   "Cao độ trung vị 155 Hz, 5,2 tiếng/giây khi bỏ chỗ ngừng. Nhanh hơn Khải (4,7) và GIONG-018 (4,2), gần bằng GIONG-011 (5,2), chậm hơn GIONG-016 (5,5).",
+   "Phân loại màu tiếng và cao độ trong 15 giọng nam: 9/10 câu về đúng giọng này, 1 câu nhầm sang GIONG-016 (cùng giọng gốc Hải Đăng). Tách khỏi Khải, 024, 025: 10/10.",
+   "Sắc thái (Hz; tiếng/giây; dBFS): vui 156; 6,2; -21,6. Mỉa 160; 4,7; -22,2. Bình 153; 5,5; -22,4. Buồn 164; 4,8; -24,1. Mệt 145; 4,7; -24,1. Khác nhau chủ yếu ở nhịp và độ to.",
+   "Đã mở preview.png: đủ 10 ô, phổ sạch; câu 9 có hơi thở nhỏ (-38 dBFS) khoảng 0,2 giây trước lời, có chủ ý trong mã.",
+   "status.json có nguồn (lời tự viết, giọng có sẵn \"Hải Đăng\" của VieNeu-TTS v3 Turbo) và giấy phép Apache-2.0; không có tên thật, địa danh thật, nhãn hiệu trong lời. Đã đọc hồ sơ trong kho, chưa đối chiếu giấy phép với trang gốc."
+  ],
+  "loi_con_lai": [
+   "Câu 6: \"chăn, hộp, mượn\" không rõ, máy chép sai cả khi cắt riêng từng vế; nên đọc lại trước khi dùng ở phim 2.",
+   "Câu 10: \"Cổng\" nghe thành \"Cộng\", \"đàng hoàng\" thành \"nàng hoàng\".",
+   "Câu 5: \"Chữ\" nghe thành \"chứ\"; câu 2: \"thùng\" thành \"tuần\".",
+   "Cao độ 155 Hz, chung giọng gốc với tài xế 22 tuổi (GIONG-016), nên số đo chưa chứng tỏ được tuổi trung niên.",
+   "Câu buồn có cao độ cao nhất bộ, khó tách với mỉa mai nếu chỉ dựa vào cao độ."
+  ],
+  "nhan_xet": "Lời hợp vai, cởi mở rồi dè chừng, nhịp khá nhanh, kỹ thuật sạch. Đủ dùng, trừ câu 6 nên đọc lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: đúng loại giọng nam và nội dung vai, đa số lời chép lại được; WAV không vỡ tiếng; 10 tệp mở được, có ảnh phổ và status.json; có nguồn, giấy phép, không logo hay địa danh thật."
+  }
+ },
+ {
+  "ma": "GIONG-024",
+  "diem": {
+   "nhan_ra": 18,
+   "thoi_luong_nhip": 16,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 9,
+   "ho_so": 9
+  },
+  "tong": 79,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm bằng máy, chưa có người nghe. Độ tự nhiên, tuổi giọng và cảm xúc thật sự chưa được tai người xác nhận.",
+   "do_am.py và ffmpeg: 10/10 tệp mở được, mono 48 kHz 24 bit, dài 1,67–3,17 giây, đỉnh cao nhất -3,8 dBFS, 0 mẫu chạm trần. Im lặng đầu 96–124 ms, cuối 203–226 ms.",
+   "Độ to toàn tệp -23,7 đến -20,1 dBFS, lệch 3,6 dB: giận to nhất, sợ nhỏ nhất.",
+   "Whisper small chép lại 10 WAV: lệch 16/84 tiếng, trừ chữ số khoảng 14. Câu 5 đúng hết. Câu 7 thành \"Tôi không 156, tôi chỉ sợ thôi\", cắt riêng vế đầu vẫn sai. Số so nền, cùng máy chép: GIONG-001 17/93, 011 14/104, 016 15/98, 018 13/108, 019 12/97 (10–18%).",
+   "Cao độ trung vị 110 Hz, 5,4 tiếng/giây khi bỏ chỗ ngừng; câu giận số 6 lên 7,0 tiếng/giây.",
+   "Phân loại trong 15 giọng nam: 9/10 câu về đúng giọng này, 1 câu nhầm sang GIONG-018. Màu tiếng rất gần GIONG-018: khoảng cách 1,4 trong khi các câu cùng giọng lệch tâm 2,9; hai giọng khác phim (3 và 20). Tách khỏi Khải, 023, 025: 10/10, dù cao độ sát Khải (106 Hz) và cùng có ở phim 3.",
+   "Sắc thái (Hz; tiếng/giây; dBFS): lạnh 103; 4,9; -23,2. Căng 112; 5,7; -21,6. Giận 117; 6,2; -20,3. Sợ 112; 4,9; -23,6. Quyết 108; 5,1; -21,7. Thứ tự hợp lý, khoảng cao độ hẹp.",
+   "Đã mở preview.png: đủ 10 ô, phổ sạch; câu 7 có hơi thở nhỏ (-37 dBFS) khoảng 0,2 giây trước lời, có chủ ý trong mã.",
+   "status.json có nguồn (lời tự viết, giọng có sẵn \"Xuân Vĩnh\" của VieNeu-TTS v3 Turbo) và giấy phép Apache-2.0; không có tên thật, địa danh thật, nhãn hiệu trong lời. Đã đọc hồ sơ trong kho, chưa đối chiếu giấy phép với trang gốc."
+  ],
+  "loi_con_lai": [
+   "Câu 7: \"muốn làm người xấu\" không rõ, máy chép thành số cả khi cắt riêng.",
+   "Câu 1: \"Số không biết nói dối\" máy chép sai cả hai lượt.",
+   "Giận chỉ cao hơn lạnh khoảng 2 nửa cung, giọng ít lên xuống, độ gắt chủ yếu nhờ nhịp và độ to.",
+   "Cao độ sát giọng Khải trong cùng phim 3; tránh để hai người đối đáp mà không thấy hình.",
+   "Màu tiếng gần GIONG-018, không nên cho hai giọng này vào cùng một phim."
+  ],
+  "nhan_xet": "Giọng trầm, nhanh, câu giận to và dồn, câu sợ nhỏ lại, đúng ý sợ giấu sau tức giận. Đủ dùng.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: đúng loại giọng nam và nội dung vai, đa số lời chép lại được; WAV không vỡ tiếng; 10 tệp mở được, có ảnh phổ và status.json; có nguồn, giấy phép, không logo hay địa danh thật."
+  }
+ },
+ {
+  "ma": "GIONG-025",
+  "diem": {
+   "nhan_ra": 17,
+   "thoi_luong_nhip": 15,
+   "do_day": 15,
+   "hop_the_gioi": 12,
+   "ky_thuat": 8,
+   "ho_so": 9
+  },
+  "tong": 76,
+  "loai_ngay": false,
+  "bang_chung": [
+   "Chấm bằng máy, chưa có người nghe. Độ tự nhiên, tuổi giọng và cảm xúc thật sự chưa được tai người xác nhận.",
+   "do_am.py và ffmpeg: 10/10 tệp mở được, mono 48 kHz 24 bit, dài 2,25–2,96 giây, đỉnh cao nhất -3,6 dBFS, 0 mẫu chạm trần. Im lặng đầu 112–123 ms, cuối 210–223 ms.",
+   "Độ to toàn tệp -23,3 đến -20,4 dBFS, lệch 2,9 dB: mệnh lệnh to, câu ấm nhỏ.",
+   "Whisper small chép lại 10 WAV: lệch 21/92 tiếng, trừ chữ số khoảng 17. Câu 2, 5, 6 đúng (câu 5 chỉ khác cách viết số 3). Câu 8 thành \"liếm người, bình miệm đồ\", câu 10 thành \"Rất tầy bác chấu\", câu 4 thành \"dụt máy, về chí\"; cắt riêng vẫn sai. Số so nền, cùng máy chép: GIONG-001 17/93, 011 14/104, 016 15/98, 018 13/108, 019 12/97 (10–18%).",
+   "voice.json ghi máy chép của người dựng đúng ở câu 4 và 8, còn tôi chép tệp giao thì sai; chưa rõ do bước chỉnh khàn, hạ giọng hay do khác lượt chép.",
+   "Cao độ trung vị 144 Hz, 4,7 tiếng/giây khi bỏ chỗ ngừng, chậm nhất trong ba giọng mới. Cao hơn Khải (106 Hz), GIONG-018 (118 Hz) và GIONG-024 (110 Hz).",
+   "Phân loại trong 15 giọng nam: 7/10 câu về đúng giọng này, 3 câu nhầm sang GIONG-019 (cùng giọng gốc Quốc Tuấn, 143 Hz), khác phim. Tách khỏi Khải, 023, 024: 10/10.",
+   "Sắc thái (Hz; tiếng/giây; dBFS): quyết 140; 4,6; -21,1. Giận 157; 5,2; -20,5. Lạnh 127; 4,4; -22,8. Căng 150; 4,5; -20,7. Ấm 141; 4,5; -23,0. Tách khá rõ.",
+   "Đã mở preview.png: đủ 10 ô, phổ sạch, không có tiếng lạ trước lời.",
+   "status.json có nguồn (lời tự viết, giọng có sẵn \"Quốc Tuấn\" của VieNeu-TTS v3 Turbo) và giấy phép Apache-2.0; không có tên thật, địa danh thật, nhãn hiệu trong lời. Đã đọc hồ sơ trong kho, chưa đối chiếu giấy phép với trang gốc."
+  ],
+  "loi_con_lai": [
+   "Excel yêu cầu nam trầm, nhưng cao độ 144 Hz chỉ ở mức vừa, cao hơn Khải khoảng 5 nửa cung; dày tiếng nhờ màu trầm chứ chưa trầm thật.",
+   "Câu 4, 8, 10 không rõ phụ âm đầu (\"rút\", \"đếm\", \"đừng\", \"dắt\"); câu 8 và 10 nên đọc lại.",
+   "Giọng lên xuống nhiều (lệch khoảng 4 nửa cung), kém chất lạnh so với yêu cầu; câu lạnh số 5 và 6 đỡ hơn.",
+   "Gần GIONG-019 vì chung giọng gốc, không nên cho hai giọng vào cùng một phim."
+  ],
+  "nhan_xet": "Lệnh ngắn, chắc, lời hợp chuyện con đê, sắc thái tách rõ. Đủ dùng, nhưng chưa thật trầm và vài câu lệnh chưa rõ chữ.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "v1": {
+   "dat": true,
+   "qa": "Đủ 4 điều kiện mục 4.1, xét trên tệp V2: đúng loại giọng nam và nội dung vai, đa số lời chép lại được; WAV không vỡ tiếng; 10 tệp mở được, có ảnh phổ và status.json; có nguồn, giấy phép, không logo hay địa danh thật."
+  }
+ }
+]
