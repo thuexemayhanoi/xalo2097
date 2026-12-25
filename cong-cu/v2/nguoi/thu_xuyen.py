@@ -58,6 +58,17 @@ def vat_tay(N, o):
     for v in [v for v in N.rig.children_recursive if v.type == 'MESH' and 'suit' in v.name and not v.hide_render]:
         A, B, _ = luoi_(v, dg); bv = BVHTree.FromPolygons(A.tolist(), B); q = max([q] + [h[3] for p in V for h in [bv.find_nearest(p.tolist(), .06)] if h[0] is not None and (Vector(p.tolist()) - h[0]).dot(h[1]) < 0])
     [setattr(m, 'show_viewport', True) for m in mk]; return round(min(d) * 1000, 1), len(tr), round(q * 1000, 1), round(float(V[:, 2].min()), 3)
+def tay_ao(N):
+    """Ngón và bàn tay nằm trong áo, quần khi đi: (sâu nhất mm, phần trăm đỉnh)."""
+    mk = [m for m in N.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]; ten = [g.name for g in N.body.vertex_groups]; dg = bpy.context.evaluated_depsgraph_get(); X, _, _ = luoi_(N.body, dg); to = n = 0
+    if not hasattr(N, 'vngon'): N.vngon = [v.index for v in N.body.data.vertices if v.index < 13380 and any(ten[g.group].startswith(('finger', 'metacarpal')) and g.weight > .5 for g in v.groups)][::7]
+    V, F = [], []
+    for o in [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and ('suit' in o.name or o.get('vat_dai'))]: A, B, _ = luoi_(o, dg); b = len(V); V += A.tolist(); F += [tuple(b + i for i in q) for q in B]
+    bv = BVHTree.FromPolygons(V, F)
+    for i in N.vngon:
+        h, nn, _, d = bv.find_nearest(X[i].tolist(), .08)
+        if h is not None and (Vector(X[i].tolist()) - h).dot(nn) < -.4 * d and bv.ray_cast(Vector(X[i].tolist()), nn, 1.5 * d + .005)[0]: to = max(to, d); n += 1
+    [setattr(m, 'show_viewport', True) for m in mk]; return round(to * 1000), round(100 * n / len(N.vngon))
 def sau(N):
     dg = bpy.context.evaluated_depsgraph_get(); V, F = [], []
     for o in [N.body] + [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and 'suit' in o.name]: a, f, _ = luoi_(o, dg); b = len(V); V += a.tolist(); F += [tuple(b + i for i in q) for q in f]
@@ -93,6 +104,7 @@ for k in sys.argv[sys.argv.index('--') + 1:]:
                         for j, a in enumerate((65, 5)): P.sang(p, .30); P.ngam(p, .75, a, 12, 85); P.chup(Path(os.environ['XEM']) / f'{k}-tay{f}-{j}.png', 300, 300, 8)
             if any(o.get('tui') for o in q.rig.children_recursive): print('TAY_TUI', q.ma, 'mm theo khung', [(f, *tay_tui(q)) for f in (240, *range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], flush=True)
             if any(o.get('vat_dai') for o in q.rig.children_recursive): print('TAY_VAT', q.ma, 'mm theo khung', [(f, tay_vat(q)[0]) for f in (*range(262, 314, 4), 345, 355, 365, 391) if not sc.frame_set(f)], 'đáy vạt khi ngồi', tay_vat(q)[1], flush=True)
+            print('TAY_AO', q.ma, '(khung, sâu mm, % đỉnh)', [(f, *tay_ao(q)) for f in (240, *range(262, 314, 6)) if not sc.frame_set(f)], flush=True)
             KC = {sd: [] for sd in 'LR'}   # khoảng cách cổ tay tới trục đùi (mm) sau khi chạm ghế: phải êm, không nhún
             for f in range(353, 392, 2):
                 sc.frame_set(f)

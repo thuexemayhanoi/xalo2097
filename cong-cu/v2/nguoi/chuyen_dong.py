@@ -114,7 +114,7 @@ def xoay_ban(N, sd, goc, khung, gap=0.):
 def _rong_vat(N, sg, z1, z0):
     """Bề ngang (m, hệ bộ xương) của vạt áo dài ở tầm bàn tay; 0 nếu không mặc áo dài."""
     from nen_ng import hinh_goc
-    x = [float((P[k][:, 0] * sg).max()) for o in N.rig.children_recursive if o.get('vat_dai') for P in [hinh_goc(N, o)] for k in [(P[:, 2] < z1) & (P[:, 2] > z0) & (np.abs(P[:, 1]) < .16)] if k.any()]; return max(x, default=0.)
+    x = [float((P[k][:, 0] * sg).max()) for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and (o.get('vat_dai') or 'suit' in o.name) for P in [hinh_goc(N, o)] for k in [(P[:, 2] < z1) & (P[:, 2] > z0) & (np.abs(P[:, 1]) < .16)] if k.any()]; return max(x, default=0.) + (.010 if any('gang' in o.name for o in N.rig.children_recursive) else 0.)   # găng dày thêm
 def tay_nghi(N):
     """Góc cho tay buông xuôi: cổ tay hơi trước hông, khuỷu gập nhẹ, lòng bàn tay hướng vào đùi."""
     if not hasattr(N, 'tay0'):
@@ -134,7 +134,7 @@ def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
             if t < ST:
                 d = -16 * max(0, 1 - t / .09) if t < .09 else (34 * muot((t - .36) / (ST - .36)) if t > .36 else 0); ik.dat(sd, (vao, y1, 0), d, khung); khung is not None and ik.ngon(sd, max(0, d) * .9, khung)
             else:
-                u = (t - ST) / (1 - ST); w = muot(u); d = 34 * (1 - muot(u * 1.7)) - 16 * muot((u - .55) / .45); z = .075 * math.sin(math.pi * min(1, u * 1.08)) ** 1.2 * (1 - .35 * u); ik.dat(sd, (vao, y1 - 2 * sai * w, z), d, khung); khung is not None and ik.ngon(sd, 24 * (1 - muot(u * 2.5)), khung)
+                u = (t - ST) / (1 - ST); w = muot(min(1, u * 1.08)); d = 34 * (1 - muot(u * 1.7)) - 16 * muot((u - .55) / .45); z = .075 * math.sin(math.pi * min(1, u * 1.08)) ** 1.2 * (1 - .35 * u); ik.dat(sd, (vao, y1 - 2 * sai * w, z), d, khung); khung is not None and ik.ngon(sd, 24 * (1 - muot(u * 2.5)), khung)
     H, L = {}, {}
     for sd in 'LR': B = rig.data.bones; H[sd] = rig.matrix_world @ B['upperleg01.' + sd].head_local; g_ = rig.matrix_world @ B['lowerleg01.' + sd].head_local; c_ = rig.matrix_world @ B['foot.' + sd].head_local; L[sd] = ((H[sd] - g_).length + (g_ - c_).length) * .994
     for f in range(n + 1):   # hạ hông đúng lúc hai chân doãng để gối không bị kéo thẳng quá tầm
