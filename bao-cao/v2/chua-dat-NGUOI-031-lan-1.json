@@ -1,0 +1,45 @@
+[
+ {
+  "ma": "NGUOI-031",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh V1, preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách khung cả hai clip; mở .blend bản sao; dựng thử vài ảnh nhỏ 200-220 px.",
+   "Đúng vai Excel: nam tóc bạc khoảng 55-60, áo choàng đen, găng tay, mặt nạ thở che nửa mặt. Bỏ mặt nạ thì trông trẻ hơn, khoảng 45-50. Hơn hẳn V1.",
+   "Không thấy cờ, huy hiệu, phù hiệu, chữ, logo, kiểu chào. Mặt là khối MakeHuman chỉnh thông số, không nhận ra người thật hay nhân vật lịch sử nào. Áo choàng đen và mặt nạ thở là mẫu phản diện quen thuộc, nhưng tóc bạc để trần, mặt nạ hai bầu lọc, áo khoác bốn túi không trùng thiết kế phim cụ thể nào tôi biết.",
+   "Thu 160 px và đen trắng: vẫn nhận ra, tách nền.",
+   "LỖI NHÌN THẤY NGAY, tư thế đứng (khung 1): vai áo khoác lòi qua áo choàng thành hai mảng xám ở cả hai vai (tới 15 mm); cổ tay áo trái chọc ra ngoài áo choàng 22 mm. Thấy ở ô 2, 3, 4, 6, 7 của xoay-8-goc.",
+   "LỖI NHÌN THẤY NGAY, clip đi: mỗi bước cánh tay ra sau xuyên hẳn qua áo choàng. Khung 273 và 301: khoảng 50% đỉnh cẳng tay áo phải nằm ngoài, sâu 80-82 mm, bàn tay phải lòi 42-44 mm. Khung 261, 313: bên trái 60 mm, bàn tay 32 mm. Nhìn ngang và chếch sau, 2-12% diện tích áo choàng là áo khoác lòi ra.",
+   "LỖI NHÌN THẤY NGAY, clip ngồi: hai cánh tay xuyên áo choàng suốt đoạn cúi (trái tới 180-188 mm ở khung 349-355, phải tới 166 mm); lúc ngồi yên trái vẫn lòi 92-100 mm. Gấu áo choàng chìm dưới sàn 200 mm, lưng áo xuyên thùng ngồi 195 mm.",
+   "Chân: chân trụ không trượt giữa bước, tối đa 2,7 mm/khung lúc nhấc gót; ngồi đế giày dịch tối đa 2,6 mm. Mũi giày chìm sàn tối đa 13 mm (khung 277). Hông lên xuống mượt, tối đa 9 mm/khung, lỗi hông giật cũ đã hết.",
+   "Tay không lún vạt áo khoác (tối đa 3 mm). Vạt áo khoác phồng như tấm bìa khi bước.",
+   "15 biểu cảm đo cả mặt khi bỏ mặt nạ: khác nhau thật, cặp gần nhất giận và ghê tởm 2,8 mm, buồn và mệt 3,2 mm. Xem 14 ảnh không mặt nạ: đọc được, răng và khoang miệng không hở.",
+   "Đeo mặt nạ thì chỉ còn mắt, mày: bình thường và mỉm cười khác 0,7 mm, giận và quát 0,7 mm, sợ và hoảng hốt 1,5 mm, gần như không phân biệt được trên bảng giao.",
+   "Khẩu hình A, EE, O, OO, U, MBP phân biệt rõ khi ẩn mặt nạ; TDN và PHV gần nhau 2,2 mm. Khi nói U môi chọc qua vỏ mặt nạ 3,1 mm (18 đỉnh); van giữa có thể che, chưa thấy trên ảnh giao.",
+   "Quai mặt nạ xuyên qua vành tai cả hai bên (ảnh thử nhìn ngang), sau gáy chìm vào tóc đứt quãng. Vỏ mặt nạ cách da 6-10 mm quanh mép trên, trông như ống loe úp vào mặt, không ôm kín.",
+   "Cuối clip biểu cảm đầu giật 10,6 mm trong 1 khung (239 sang 240).",
+   ".blend mở được, 15,9 MB, 175.450 tam giác lưới gốc, ảnh đã gói, không vật liệu lỗi, hệ mét, object nhân vật có tiền tố mã, đáy ở 0, mặt về -Y. Rig 163 xương, xoay thử tay trái thì áo theo. Cao 1,772 m trong khi mã đặt 1,798 m.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng ghi đủ. Hồ sơ chưa ghi lỗi áo choàng bị xuyên.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng; chưa đối chiếu gương mặt với kho ảnh người thật, chỉ nhìn bằng mắt; chưa dựng ảnh 'hoảng hốt' không mặt nạ."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Tay và vai xuyên áo choàng khi đứng, đi, ngồi. cong-cu/v2/nguoi/phu_kien.py, hàm ao_choang_lung (dòng 26-45). Ba nguyên nhân: (1) dòng 32 chặn bán kính min(r, .115 + .60*sqrt(t)*.55), từ hàng 6 (cao 1,46 m) thấp hơn vai áo cần (hàng 8 cần .298, trần .263); (2) áo choàng đo ở tư thế dựng, sau đó tay mới hạ xuống nên cổ tay chọc ra; (3) hàm sua chỉ gắn vào sống lưng và hông, không biết cánh tay. Sửa: cho áo choàng dài buông SAU cánh tay, giữ cầu vai, còn từ dưới vai mở mép trước từ mo=56 lên khoảng 118 độ. Đã thử cắt như vậy trên bản nháp: số cặp mặt cắt nhau khi đứng giảm 1174 còn 48, khi ngồi 1233 còn 10, khi đi khoảng 1900 còn 400-500. Phần còn lại khi đi: giảm biên độ tay vung ra sau trong ng_quan.py n031, hoặc đo lại sau khi đặt dáng rồi đẩy áo choàng ra ngoài tay. Đừng chỉ đẩy theo pháp tuyến gần nhất: đã thử, tệ hơn.",
+   "[MÃ CHUNG] Khi ngồi áo choàng chìm sàn 200 mm và xuyên thùng 195 mm. Cùng hàm ao_choang_lung: thêm shape key 'ngoi_ghe' như T.bao đã có (do_them.py dòng 318), đẩy lưng áo ra sau thùng và chặn z không dưới 10 mm. Chưa chạy thử.",
+   "[MÃ CHUNG] Quai mặt nạ xuyên vành tai. phu_kien.py, hàm mat_na, dòng 67: điểm góc 90 độ bắn vào đầu trúng tai. Sửa: cho quai vòng trên hoặc dưới tai, và nâng quai khỏi tóc khoảng 6-8 mm ở đoạn sau gáy.",
+   "[MÃ CHUNG] Mặt nạ hở mặt 6-10 mm quanh mép trên. phu_kien.py, hàm mat_na, dòng 64: khan_mat gọi off=.010. Sửa: bóp mép trên còn khoảng 2-3 mm, giữ phần giữa rộng cho môi U.",
+   "[RIÊNG] Đeo mặt nạ thì nhiều biểu cảm giống nhau. ng_quan.py n031: tăng phần mắt và mày riêng cho mỉm cười, cười lớn, quát, hoảng hốt; giao thêm một bảng 15 biểu cảm không mặt nạ.",
+   "[NHỎ] Đầu giật ở khung 239-240 của clip biểu cảm; giày chìm sàn 13 mm khi đi; hồ sơ cần ghi các lỗi trên."
+  ],
+  "nhan_xet": "Chưa đạt V2 (68/100). Ý tưởng nhân vật, mặt, mặt nạ và chất liệu tốt, hoàn toàn hư cấu. Nhưng áo choàng là món chính của vai này mà vai và tay lòi qua ở gần như mọi góc bên, trong cả hai clip. Tạm thời chỉ dùng được khi đứng yên, nhìn thẳng. Sửa một hàm áo choàng rồi dựng lại là có khả năng đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
