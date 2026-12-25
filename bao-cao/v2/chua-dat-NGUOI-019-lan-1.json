@@ -1,0 +1,40 @@
+[
+ {
+  "ma": "NGUOI-019",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 11,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Mở tệp: hai tệp .blend mở được từ thư mục khác, ảnh vật liệu đang dùng đều gói trong tệp, object nhân vật đều có tiền tố mã; đáy z = 0, mặt về -Y. Công cụ kiem_ky_thuat.py không báo lưới hỏng, thiếu ảnh hay lỗi nút.",
+   "Nguồn: MakeHuman CC0 qua MPFB2 bản 3dd4b202, phần còn lại tự dựng bằng mã. Nhìn bằng mắt không thấy logo, cờ, địa danh hay nét giống người thật cụ thể.",
+   "Biểu cảm: đủ 15 và đọc được bằng mắt; cặp gần nhau nhất là ghê tởm với giận (3,1 mm), mệt với buồn (3,4 mm). Khẩu hình A, O, OO, U rõ; TDN gần PHV (2,3 mm). Chớp mắt 3 lần, hai mắt đều nhau.",
+   "Clip: đi và ngồi 5,17 giây, biểu cảm 10 giây, 24 hình/giây, đều không có tiếng.",
+   "Nhận ra: đọc ngay là thợ lặn đời cũ nhờ yếm đồng, vòng cổ có bu lông, ống thở, đai chì, ủng cao su; mặt khoảng 65 đến 70 tuổi, râu bạc. Tách nền ở 160 px và ở ảnh xám. Không có mũ lặn.",
+   "Chân: bàn chân trụ trượt tối đa 3,3 mm mỗi khung, mũi giày lún sàn tối đa 11 mm vài khung; ngồi yên thì đế không xê dịch. Tay không chạm đai, quả chì hay ống thở ở các khung đo.",
+   "Yếm đồng: cạnh lưới co giãn 0,54 đến 1,57 lần khi đi, tới 2,27 lần khi ngồi, tức là kim loại uốn như vải. Mặt yếm chép khối ngực: hai khối phồng, một núm nhỏ và khe giữa, thấy rõ ở can-mat.png và cả clip biểu cảm. Khoảng 4% số đỉnh lún vào áo quá 2 mm, sâu nhất 77 mm ở nách.",
+   "Đầu nối ống thở: hở yếm 11 đến 13 mm và hở áo 15 mm ở cả 9 khung đo (đứng, đi, ngồi); khe hở thấy rõ ở góc nghiêng.",
+   "Râu: 9 đến 12% số sợi xuyên vòng cổ đồng trong clip, 14,7% khi quát, sâu tới 13 mm; 1 đến 4% xuyên yếm, sâu tới 29 mm. Ở ô quát và hoảng hốt của bieu-cam-15.jpg, bu lông đen lộ ra cắt ngang chòm râu.",
+   "Đai chì: đứng thì ổn. Khi ngồi, bốn quả chì trước chìm vào đùi và bụng: 20 đến 58% số đỉnh, sâu 17 đến 51 mm.",
+   "Ủng: mép trên lởm chởm như bị xé, cổ chân là khối nhăn dúm chép từ nếp ống quần; nhìn rõ ở clip."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG] ng_phu.py n019, yếm đồng: kim loại uốn như vải và hiện khối ngực. Sửa: sau khi dò bán kính trong do_them.py bao, thêm tùy chọn vỏ cứng: lấy bao lồi mỗi hàng, làm mượt theo chiều cao để mặt trước là một mặt cong trơn; gắn toàn bộ vào một xương spine01 như vong_co_dong, không lấy trọng số thân. Nới lỗ tay khoảng 20 mm để không cắt tay áo.",
+   "[RIÊNG] ng_phu.py n019, đầu nối ống thở đặt bằng tọa độ cố định nên lơ lửng 11 đến 13 mm. Sửa: bắn tia từ trước vào yem_dong, đặt đế đầu nối lún 2 mm vào mặt yếm, thêm vành đế có ốc; gắn đầu nối và đoạn ống đầu vào cùng xương với yếm.",
+   "[MÃ CHUNG] do_them.py rau_soi: vòng lặp đẩy sợi chỉ tránh da, không biết đồ đeo cổ, nên râu xuyên vòng đồng và lộ bu lông. Sửa: thêm tham số nhận vật cản (vong_co_dong, yem_dong), đẩy sợi ra trước mặt vật cản 1 đến 2 mm; với 019 giảm chiều dài cằm từ 0,040 xuống khoảng 0,025.",
+   "[RIÊNG] ng_phu.py n019, đai chì: bốn quả chì trước (góc -62, -30, 30, 62) chìm vào lòng khi ngồi. Sửa: dời về hông và lưng (từ 75 độ trở ra), để khóa đai ở giữa; gắn đai và chì vào root, không lấy trọng số đùi.",
+   "[MÃ CHUNG] phu_kien.py ung: ủng chép nguyên nếp ống quần nên cổ chân nhăn dúm và mép trên lởm chởm. Sửa: làm mượt vòng ống trước khi phồng, cắt mép trên theo một mặt phẳng và thêm viền cao su tròn.",
+   "[MÃ CHUNG] do_them.py lop: miếng vá gối đứng cao hơn quần 3 đến 10 mm, viền dày tối. Sửa: hạ độ phồng về 0 ở mép.",
+   "[MÃ CHUNG] nen_ng.py toc_soi và chuyen_dong.py di: tóc nhìn xa như khối mũ; mũi giày lún sàn 11 mm lúc nhấc gót."
+  ],
+  "nhan_xet": "Chưa đạt, thiếu 2 điểm. Ý tưởng và nhận diện rất tốt, mặt và vải bạt tốt. Nhưng ba lỗi ở ngay ngực và cổ người xem thường cũng thấy: yếm đồng có khối ngực và uốn như vải, đầu ống thở lơ lửng, bu lông cắt ngang râu khi há miệng. Sửa ba lỗi đầu là đủ cơ hội qua ngưỡng, vì món này chỉ dùng trong ảnh và hồi tưởng. Chưa kiểm được: khớp miệng với giọng thật (clip không tiếng), dựng lại bằng mã với cùng seed, đứng cạnh Trâu Sắt và trong ánh sáng cảnh phim.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
