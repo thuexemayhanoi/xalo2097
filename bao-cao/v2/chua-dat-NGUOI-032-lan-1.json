@@ -1,0 +1,47 @@
+[
+ {
+  "ma": "NGUOI-032",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 12,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem ảnh V1, preview, can-mat, xoay-8-goc, 4 bảng biểu cảm, khau-hinh; tách khung cả hai clip; mở .blend bản sao; đo 57 khung; dựng thử các ảnh nhỏ 260 px.",
+   "Đủ 4 người đúng Excel: 2 nam, 2 nữ, 4 màu đồ, 4 màu mũ, 3 màu tóc. Cao đo tới đỉnh da đầu 1,816 / 1,827 / 1,723 / 1,748 m; số 1,862 trong hồ sơ là tính cả mũ. Hơn hẳn V1.",
+   "Khác nhau: nam già tóc bạc, nhăn, nhận ra ngay. Nam 1 và nam 2 gần như cùng khối mặt (lệch trung bình 0,9 mm), nữ 3 và nữ 4 lệch 1,0 mm, khác chủ yếu ở da, tóc. Đội mũ thì hai nữ trông như nam: tóc ngắn, ngực và eo áo gần bằng nam (ngực 379 mm ở cả bốn).",
+   "LỖI NHÌN THẤY NGAY ở mọi ảnh trước mặt: mũ kính không kín. Vòng mũ tựa sát gáy (0,5-1,5 mm) nhưng phía trước cách áo 105-123 mm, lộ cổ trần và cổ áo sơ mi chữ V. Người mang bình khí trên Mặt Trăng mà da hở dưới mũ.",
+   "LỖI NHÌN THẤY NGAY, clip ngồi: tóc và sọ sau chui ra ngoài vỏ mũ. Nam 1 khung 334-367, tới 37 mm; nam 2 khung 337-361, tới 34 mm. Nhìn từ sau thành mảng tóc rộng cỡ bàn tay trên vỏ mũ; nhìn từ trước cũng thấy chỏm tóc nhô trên mũ nam 1. Nguyên nhân: đầu ngửa 24 độ so với xương cổ mà mũ gắn vào neck01.",
+   "LỖI NHÌN THẤY NGAY, clip ngồi: đáy quần thõng thành một mấu dài giữa hai đùi, trông như bộ phận sinh dục. Rõ nhất ở nam 1 từ khoảng khung 349 tới hết clip; nam 2 nằm khuất, nữ 4 nhẹ.",
+   "Ống dẫn khí hở đầu: đầu ống cách vòng mũ 15-19 mm khi đứng, 21-28 mm khi ngồi, chĩa vào khoảng không cạnh đệm vai. Ống gãy khúc, tiết diện như thanh gỗ vuông.",
+   "Vải áo chọc thủng miếng vá gối ở cả 4 người, thấy đốm sáng ngay ở preview, rõ hơn khi ngồi. Đệm vai có cục tròn phồng cạnh cổ do lấy cả bâu áo.",
+   "Tay khi ngồi: bàn tay phải nam 1 lún vào bụng và đùi tới 51 mm quanh khung 349-361; cẳng tay nữ 4 lún thân 24 mm lúc ngồi yên, tới khoảng 55 mm khi cúi. Tay trái lơ lửng trên đùi.",
+   "Đi: chân trụ không trượt, tối đa 2,4 mm/khung lúc nhấc gót; mũi giày chìm sàn tối đa 15 mm trong 2 khung. Ngồi: chân không trượt (dưới 0,1 mm/khung). Bốn người không chạm nhau, hở ít nhất 118 mm. Quần lún mặt thùng 5-33 mm, chấp nhận được.",
+   "15 biểu cảm khác nhau thật ở từng người, cặp gần nhất giận và ghê tởm 3,2 mm, mỉm cười và quyết tâm 3,7 mm, buồn và mệt 3,8 mm. Bốn người dùng chung đúng một bộ hệ số nên diễn y hệt nhau. Đọc rõ: cười lớn, quát, hoảng, ngạc nhiên, đau, giận. Khó đọc: buồn và mệt, bình thường và quyết tâm.",
+   "Mép trên vòng mũ cao ngang đáy khoang miệng, nên máy quay ngang mắt mất cằm và một phần môi dưới, nhất là nam 1. Khẩu hình A, EE, O, OO, U, MBP phân biệt được; PHV và TDN gần nhau 2,3 mm. Bảng khẩu hình và clip biểu cảm chỉ có nam 1.",
+   "Mắt, răng, lưỡi, khoang miệng không hở. Tóc nằm trong mũ khi đứng và đi. Cuối clip biểu cảm đỉnh đầu giật khoảng 9 mm trong 1 khung (239 sang 240); khi ngồi xong đầu dừng gắt ở khung 365-372.",
+   ".blend mở được, 45,2 MB (sát trần 50 MB), ảnh đã gói, không vật liệu lỗi, hệ mét, object nhân vật đều có tiền tố mã (đèn, phòng, thùng là NG_nen), đáy ở 0, mặt về -Y. Bốn rig 163 xương, chạy được cả hai clip.",
+   "Thu 160 px và đen trắng: vẫn nhận ra người đội mũ kính, tách nền. Màu áo, đệm vai, vỏ mũ rỉ, bình khí hợp chất công nghiệp. Mặt trắng bệch như sứ, thiếu chuyển sắc ở nam 1 và hai nữ.",
+   "Không thấy logo, cờ, chữ, địa danh. Mũ bầu kính hai đèn là kiểu cổ điển chung, áo vá không trùng bộ đồ của phim hay hãng nào tôi biết. Mặt là khối MakeHuman, không nhận ra người thật.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng ghi đủ. Mục loi_con_lai trong hồ sơ chỉ ghi thiếu mô phỏng vải, chưa ghi các lỗi trên.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng; chưa đối chiếu mặt với kho ảnh người thật, chỉ nhìn bằng mắt; bảng khẩu hình của 3 người còn lại không có nên chỉ đo số."
+  ],
+  "loi_con_lai": [
+   "[NẶNG NHẤT, hàm riêng của mã] Mũ hở cổ. cong-cu/v2/nguoi/phu_kien.py, hàm mu_kinh (dòng 228-241). Sửa: thêm cổ nối kín giữa vòng thép dưới và áo: 40 cột, 5-6 hàng, xếp nếp như ống cao su; hàng trên bám neck01, hàng dưới chiếu tia xuống mặt áo phủ quá đáy chữ V 30-40 mm và bám spine01. Đồng thời hạ vòng (za) khoảng 25-30 mm cho lộ cằm và môi dưới, nới vòng để không cắt gáy. Hiện vòng cắt bâu áo 12 mm, cắt gáy nam 1 khoảng 5 mm. Chưa chạy thử.",
+   "[MÃ CHUNG] Đầu chui khỏi mũ khi ngồi. cong-cu/v2/nguoi/chuyen_dong.py, hàm ngoi, dòng 209: xoay neck02 -10*g và head -14*g. Sửa: người đội mũ kính thì nhân hai góc này với 0,3 và tăng r của mu_kinh từ .150 lên .158. Đã thử riêng phần giảm góc trên bản nháp: tóc nam 1 ra khỏi bầu kính còn 9,8 mm thay vì 36,8; vỏ sau dày thêm khoảng 5,6 mm nên vẫn cần nới r. Phần nới r chưa thử.",
+   "[MÃ CHUNG] Đáy quần thõng khi ngồi. Bộ male_casualsuit01, trọng số đáy quần dồn vào spine05 nên không theo đùi. Sửa ở do_them.py, hàm mac, sau khi mặc: vùng |x| dưới 5-7 cm, thấp hơn xương root 3-9 cm trở xuống thì trộn 80% trọng số sang upperleg01.L và .R chia đôi, rồi thêm CORRECTIVE_SMOOTH 15 vòng cho riêng vùng đó. Đã thử ở nam 1 và nam 2: mấu hết hẳn lúc ngồi yên, gần hết lúc đang cúi, dáng đi khung 277 không hỏng.",
+   "[RIÊNG] Ống khí không nối mũ. ng_quan.py, hàm _binh_khi (dòng 98): đầu ống đặt cứng ở x=.112 và bám spine02. Sửa: cho điểm cuối trùng đầu nối trên vỏ mũ, trọng số chuyển dần spine02 sang neck01, thêm điểm giữa cho ống cong tròn. Chưa chạy thử.",
+   "[MÃ CHUNG] Miếng vá gối bị vải chọc thủng. do_them.py, hàm mieng: lưới 8x8, cách áo 2 mm. Sửa ở ng_quan.py dòng 96: miếng gối dùng nx=nz=16, off=.0045. Chưa chạy thử.",
+   "[RIÊNG] Đệm vai phồng cục cạnh cổ. ng_quan.py dòng 96, T.lop 'dem_vai' lấy từ |x| .080 nên dính bâu áo. Sửa: bắt đầu từ khoảng .105 hoặc chặn dưới chân bâu. Chưa chạy thử.",
+   "[MÃ CHUNG] Tay lún thân khi ngồi: nam 1 tới 51 mm, nữ 4 tới 55 mm. chuyen_dong.py, hàm ngoi, bước tránh thân (voi, tranh_than)."
+  ],
+  "nhan_xet": "Chưa đạt V2 (66/100). Bốn người, bốn màu đồ, vỏ mũ rỉ và bình khí tốt, dáng đi sạch. Nhưng mũ kính hở toang ở cổ nên hỏng logic ở mọi cảnh nhìn trước, và clip ngồi có đầu chui khỏi mũ cùng nếp đáy quần phản cảm. Sửa ba chỗ đầu rồi dựng lại là có khả năng đạt.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
