@@ -70,10 +70,20 @@ def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
     for j in range(rows + 1):
         for i in range(cols): p = Vector(Va[j, i]); q = p - Vector((0, yc, p.z)); V[j * cols + i] = tuple(p + q.normalized() * D[j, i])
     F = [(j * cols + i, j * cols + (i + 1) % cols, (j + 1) * cols + (i + 1) % cols, (j + 1) * cols + i) for j in range(rows) for i in range(cols)]; L.raw([Vector(v) for v in V], F, 0)
+    n0 = len(V); vat_ = []; bn = cay(s, True, False)
     for e, x0, dai in ((0, -.045, .20), (1, -.012, .155)):
         W = []; nr = 18
         for j in range(nr + 1):
             v = j / nr
             for i in range(9): u = i / 8 - .5; W.append(Vector((x0 + .035 * v * (1 - 2 * e) + u * (.070 - .012 * v), yc - .118 - .022 * math.sin(v * 2.2) - .008 * e + .008 * math.sin(u * 9 + 4 * v + e), zc - .012 - dai * v + .006 * math.cos(5 * u + v))))
+        for k_, p in enumerate(W):   # vạt khăn rủ sát ngực áo, còn nếp gợn, chỗ thắt vẫn phồng
+            j, i = divmod(k_, 9); v = j / nr; h_ = bn.ray_cast(Vector((p.x, -.8, p.z)), Vector((0, 1, 0)))[0]; y_ = min((h_.y if h_ else p.y) - .0075 - .009 * (1 - e) * (1 - v) - .0045 * (1 + math.sin((i / 8 - .5) * 11 + 5 * v + 2 * e)), yc - .03); t_ = max(0, min(1, (v - .04) / .42)); t_ = t_ * t_ * (3 - 2 * t_); p.y += (y_ - p.y) * t_; vat_.append(t_)
         L.raw(W, [(j * 9 + i, j * 9 + i + 1, (j + 1) * 9 + i + 1, (j + 1) * 9 + i) for j in range(nr) for i in range(8)], 0)
-    o = luoi(s, ten, L, m, goc=180); [o.modifiers.remove(q) for q in list(o.modifiers)]; u = o.modifiers.new('min', 'SUBSURF'); u.levels = u.render_levels = 1; k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0035; G.gan_xuong(s, o, 'spine01'); return o
+    o = luoi(s, ten, L, m, goc=180); [o.modifiers.remove(q) for q in list(o.modifiers)]; u = o.modifiers.new('min', 'SUBSURF'); u.levels = u.render_levels = 1; k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0035
+    if len(o.data.vertices) != n0 + len(vat_): G.gan_xuong(s, o, 'spine01'); return o
+    from do_them import trong_so   # vòng khăn theo ngực trên, hai vạt theo mặt áo nên cúi người thì vạt cúi theo
+    trong_so(s, o, True, False); g0 = o.vertex_groups.get('spine01') or o.vertex_groups.new(name='spine01'); ten_ = [g.name for g in o.vertex_groups]
+    for v in o.data.vertices:
+        t_ = vat_[v.index - n0] if v.index >= n0 else 0.; w_ = {ten_[g.group]: g.weight * t_ for g in v.groups}; w_['spine01'] = w_.get('spine01', 0) + 1 - t_
+        for a_, x_ in w_.items(): o.vertex_groups[a_].add([v.index], x_, 'REPLACE')
+    return o
