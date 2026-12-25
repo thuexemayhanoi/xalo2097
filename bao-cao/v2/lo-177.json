@@ -1,0 +1,43 @@
+[
+ {
+  "ma": "NGUOI-030",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 16,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Đủ 6 biến thể như Excel đòi. Đổi trang_phuc 1 đến 6 trong .blend, bật tắt đúng từng bộ: áo choàng, túi đeo chéo, khăn đầu và khăn cổ, mũ nhà ga, ba lô, áo dài mũ trùm. Màu áo và quần cũng đổi nên liếc là phân biệt được. Hơn hẳn V1.",
+   "Cả 6 bộ là cùng một phụ nữ khoảng 25-35 tuổi: cùng mặt, kiểu tóc, vóc người, giày, và cùng một lưới áo khoác (chỉ đổi màu). Xếp chung một toa tàu sẽ lộ.",
+   "Tỷ lệ người thật, cao 1,65 m (V1 là 1,68 m). Thu 160 px và đen trắng vẫn nhận ra, tách nền.",
+   "15 biểu cảm khác nhau thật, đọc được. Cặp gần nhất: ghê tởm và giận 3,1 mm, mệt và buồn 3,4 mm. 'Đau đớn' hai mắt khép không đều (16% và 33%).",
+   "Khẩu hình A, O, OO, U, MBP phân biệt rõ; gần nhất TDN và PHV 2,3 mm. Răng, khoang miệng không hở. 3 lần chớp, đều hai mắt. Cuối clip đầu giật 7,9 mm trong 1 khung (239 sang 240).",
+   "Đi (bộ 1): chân trụ không trượt giữa bước, tối đa 2,5 mm/khung lúc nhấc gót; đế lún sàn tối đa 6 mm. Hông tụt 27 mm trong 1 khung ở mỗi bước. Tay chạm vạt áo sâu tối đa 11 mm, dưới 3% số đỉnh.",
+   "Ngồi (bộ 1): đế giày dịch tối đa 2,4 mm, tay đặt trên đùi, không xuyên áo. Áo lún thùng 26 mm, khuất máy quay.",
+   "Bộ 6: lúc đi bàn tay lún vào tà áo tới 30 mm (29% số đỉnh); lúc ngồi khoảng hai phần ba bàn tay chìm dưới tà, sâu 52-56 mm. Tà áo cứng như tấm bìa, lún thùng 77 mm. Thấy ở ảnh chụp thử khung 391.",
+   "Bộ 3: đuôi tóc đâm xuyên khăn đầu và khăn cổ (227 trên 864 sợi mẫu cắt khăn cổ). Nhìn từ sau thấy ngay.",
+   "Bộ 2: túi treo lơ lửng sau lưng, khe giữa túi và áo ở giữa 59 mm, chỗ xa nhất khoảng 100 mm; khi đi và ngồi vẫn hở. Nhìn thẳng gần như không thấy túi. Tên ghi 'Ống thư' nhưng không có ống.",
+   "Bộ 4 và 5 sạch: mũ không cắt da, không sợi tóc nào đâm qua; ba lô nằm sát lưng (khe giữa 24 mm), quai ôm vai. Bộ 6: mũ trùm không để lọt tóc, nhưng nhìn từ sau có khe đen dưới gáy.",
+   "Áo choàng bộ 1 cách áo 52 mm ở giữa, viền cổ hở khe đen, không có khóa cài. Có ở mọi ảnh cận mặt.",
+   "Tệp .blend mở được, ảnh đã gói, không lỗi vật liệu, object nhân vật có tiền tố mã, đáy ở cao độ 0, mặt về -Y. Xoay thử tay trái 50 độ thì áo theo đúng bên. 16,2 MB, khoảng 175.000 tam giác đang hiện, tính cả phông.",
+   "Nguồn MakeHuman CC0 qua MPFB2 và phần tự dựng, ghi đủ. Không logo, cờ, địa danh; không thấy giống người thật cụ thể.",
+   "Chưa kiểm: chưa chạy lại script cùng seed; chỉ mở bằng Blender 4.3.2; chưa đặt cạnh Trâu Sắt hay trong ánh sáng cảnh phim; clip không có tiếng nên chưa kiểm khớp miệng với giọng. Clip giao chỉ có bộ 1; bộ 2 đến 6 kiểm bằng số đo và ảnh thử nhỏ ở vài khung."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG] ng_quan.py, n030: 6 bộ dùng chung một người. Sửa: tách ít nhất 2-3 người khác giới, tuổi, tóc bằng cách gọi co_ban nhiều lần như n032 đã làm, rồi chia 6 bộ cho họ.",
+   "[RIÊNG + MÃ CHUNG] Bộ 6, tay chìm trong tà áo. chuyen_dong.py, hàm ngoi và lun_tay chỉ đo với bộ đang hiện (bộ 1). Sửa: trong n030 mở tà trước rộng hơn (T.bao, góc 14 và 346 thành khoảng 45 và 315) để tay đặt lên quần; và cho phép đo tay chạy thêm với bộ 6. Chưa chạy thử.",
+   "[RIÊNG] Bộ 3, đuôi tóc xuyên khăn. Sửa: trong n030 làm bản tóc không đuôi cho bộ 3, đưa bản có đuôi vào BO của các bộ còn lại; hoặc kéo dài mép sau khăn đầu để trùm hết đuôi.",
+   "[MÃ CHUNG + RIÊNG] Bộ 2, túi hở lưng. phu_kien.py, hàm tui_deo đặt túi theo điểm nhô xa nhất nên túi rộng 30 cm bị đẩy ra. Sửa: trong n030 giảm w còn khoảng .22 hoặc goc=0, rồi áp túi sát lưng; thêm ống thư thật hoặc đổi tên bộ.",
+   "[MÃ CHUNG] chuyen_dong.py, hàm di: hông tụt 27 mm trong 1 khung mỗi bước (quanh khung 272, 285, 298, 311). Mã hiện tại đã có dòng sửa (commit 108a035) nhưng .blend này dựng trước đó. Sửa: dựng lại, rồi đo lại hông.",
+   "[RIÊNG] Áo choàng như vỏ cứng, hở viền cổ, không khóa cài; mũ trùm hở gáy; viền tóc trán thẳng và cứng như mũ. Sửa: giảm off của ao_choang_lung (đang .044), thêm khóa cài trước cổ; truyền gay=.05 cho PK.mu_trum; làm thưa mép tóc trán."
+  ],
+  "nhan_xet": "Đạt V2 (74/100). Trang phục phong phú, dùng được cho đám đông và trung cảnh. Đừng để hai bộ đứng cạnh nhau rõ mặt. Tránh quay bộ 3 từ sau, bộ 2 từ bên hông và bộ 6 lúc ngồi cho tới khi sửa.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
