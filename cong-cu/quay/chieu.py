@@ -8,7 +8,7 @@ def doc(p):
     return np.ascontiguousarray(a, dtype=np.float32)
 MP = {f: np.array(c['P'], np.float32) @ np.array(c['V'], np.float32) for f, c in T['cam'].items()}
 VI = {f: np.linalg.inv(np.array(c['V'])) for f, c in T['cam'].items()}
-K = {m: (cv2.imread(f'{D}/moc_{m:04d}.png')[:, :, :3].astype(np.float32), doc(f'{D}/mocvt_{m:04d}.exr'), VI[str(m)][:3, 3].astype(np.float32)) for m in moc}
+K = {m: (cv2.imread(f'{D}/moc_{m:04d}.png')[:, :, :3].astype(np.float32), doc(f'{D}/vt_{m:04d}.exr'), VI[str(m)][:3, 3].astype(np.float32)) for m in moc}
 yy, xx = np.mgrid[0:h2, 0:w2]; nd = np.stack([(xx + .5) / w2 * 2 - 1, 1 - (yy + .5) / h2 * 2], -1).astype(np.float32)
 ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', fps, '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', ra], stdin=subprocess.PIPE)
 lo = []; t0 = time.time()
@@ -22,8 +22,8 @@ for f in sorted(T['cam'], key=int):
         A, B, o = K[m]; M = MP[str(m)]; q = X @ M[:3, :3].T + M[:3, 3]; z = X @ M[3, :3] + M[3, 3]; s = 1 / np.maximum(z, 1e-4)
         u = ((q[..., 0] * s + 1) * .5 * W - .5).astype(np.float32); v = ((1 - q[..., 1] * s) * .5 * H - .5).astype(np.float32)
         tr = (z > 0) & (u > -.5) & (u < W - .5) & (v > -.5) & (v < H - .5)
-        mau = cv2.remap(A, u, v, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); y = cv2.remap(B, u, v, cv2.INTER_NEAREST)
-        xa = np.linalg.norm(X - o, axis=-1); lech = np.linalg.norm(y - X, axis=-1); ok = tr & ((lech < .015 * xa + .01) | (troi & (np.abs(y).sum(-1) < 1e-6)))
+        mau = cv2.remap(A, u, v, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); y = cv2.remap(B, u * 2 + .5, v * 2 + .5, cv2.INTER_NEAREST)
+        xa = np.linalg.norm(X - o, axis=-1); lech = np.linalg.norm(y - X, axis=-1); ok = tr & ((lech < .006 * xa + .008) | (troi & (np.abs(y).sum(-1) < 1e-6)))
         g = ok[..., None] * w; ac += mau * g; aw += g; g = tr[..., None] * w * 1e-3; du += mau * g; dw += g
     lo.append(float((aw[..., 0] == 0).mean())); I = np.where(aw > 0, ac / np.maximum(aw, 1e-9), 0)
     I = cv2.resize(I, (W, H), interpolation=cv2.INTER_AREA); L = cv2.resize((aw[..., 0] == 0).astype(np.float32), (W, H), interpolation=cv2.INTER_AREA)

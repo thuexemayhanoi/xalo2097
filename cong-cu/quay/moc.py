@@ -13,7 +13,8 @@ nt = sc.node_tree; rl = next((n for n in nt.nodes if n.type == 'R_LAYERS'), None
 fo = nt.nodes.new('CompositorNodeOutputFile'); fo.base_path = D; fo.format.file_format = 'OPEN_EXR'; fo.format.color_depth = '32'; fo.format.exr_codec = 'ZIPS'
 nt.links.new(rl.outputs['Position'], fo.inputs[0]); r.image_settings.file_format = 'PNG'; r.image_settings.color_depth = '8'
 for o in sc.objects:
-    if o.get('dong'): o.hide_render = True
+    if o.get('dong'):
+        o.driver_remove('hide_render'); o.hide_render = True  # quần áo có driver tự bật tắt
 def cam(f):
     sc.frame_set(f); C = sc.camera; dg = bpy.context.evaluated_depsgraph_get()
     return {'V': [list(x) for x in C.matrix_world.inverted()], 'P': [list(x) for x in C.calc_matrix_camera(dg, x=W, y=H)]}

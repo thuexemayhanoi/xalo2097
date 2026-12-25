@@ -37,7 +37,7 @@ r.film_transparent = False; r.resolution_percentage = 25; c.samples = 12; c.use_
 for ten in 'ab':
     for o in dong:
         if ten == 'a': o.visible_camera = False
-        else: o.hide_render = True
+        else: o.driver_remove('hide_render'); o.hide_render = True
     for f, (x0, x1, y0, y1) in list(V.items())[::2]:
         p = f'{D}/bong{ten}_{f:04d}.png'
         if os.path.exists(p): continue
