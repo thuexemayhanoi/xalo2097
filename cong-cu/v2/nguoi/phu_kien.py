@@ -60,7 +60,10 @@ def mat_na(s, cao_su, kl, ten='mat_na_tho', loc=True):
         p = Vector((e * .043, y + .006, z - .012)); q = Vector((e * .72, -.66, -.20)).normalized(); M = q.to_track_quat('Z', 'Y').to_matrix(); W = Luoi(); W.cyl((0, 0, .012), .026, .030, 'Z', 32, .004, 0); W.cyl((0, 0, .029), .022, .008, 'Z', 32, .002, 1); [W.cyl((.012 * math.cos(a), .012 * math.sin(a), .0335), .0032, .002, 'Z', 10, .0004, 0) for a in np.linspace(0, math.tau, 7)[:-1]]; L.nhap(W, None, M, p)
         for zz, dz in ((z + .018, .055), (z - .020, .004)): h = [bv.ray_cast(Vector((0, c.y - .02, zz + dz * k)) + Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)) * .4, -Vector((e * math.sin(R(g)), -math.cos(R(g)), 0)))[0] for k, g in ((0, 62), (.3, 90), (.7, 122), (1, 150), (1.05, 178))]; h = [q_ for q_ in h if q_]; L.tube([Vector((q_.x, q_.y, q_.z)) + Vector((q_.x, q_.y - c.y, 0)).normalized() * .004 for q_ in h], .0042, 6, 0)
     o = luoi(s, ten + '_loc', L, cao_su, kl); G.gan_xuong(s, o, 'head'); return b, o
-def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, ben=None, truoc=True, lo=None):
+def cung(s, o, xuong):
+    """Vật cứng (thép): bỏ trọng số da, gắn trọn vào một xương để không uốn theo người."""
+    [o.modifiers.remove(m) for m in [m for m in o.modifiers if m.type == 'ARMATURE']]; o.vertex_groups.clear(); return bo_xuong(s, o, xuong)
+def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, ben=None, truoc=True, lo=None, xuong=None):
     """Tấm cứng (biển báo, giáp) uốn theo thân; tron=True là hình tròn."""
     bv = T.cay(s, True, True); hg = Vector((0, 1, 0)) if truoc else Vector((0, -1, 0)); hg = Vector((-1 if ben == 'L' else 1, 0, 0)) if ben else hg; V, S_ = [], []; ox = lambda a, b: Vector((tam_[0] + a, 0, tam_[1] + b)) if not ben else Vector((0, tam_[0] + a, tam_[1] + b))
     for j in range(n + 1):
@@ -71,7 +74,7 @@ def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, b
     lo_ = min(x for x in S_ if x is not None); D = np.array([x if x is not None else lo_ + .05 for x in S_]).reshape(n + 1, n + 1); tb = np.minimum.accumulate(D, 0).min(); M_ = D.copy()
     for _ in range(30): q = np.pad(M_, 1, 'edge'); M_ = np.minimum(D, (q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:]) / 4 * lang + M_ * (1 - lang))
     V = [p + hg * (M_.ravel()[k] - off) for k, p in enumerate(V)]; F = [(j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i) for j in range(n) for i in range(n)]; F = [f[::-1] for f in F] if (not truoc and not ben) or ben == 'R' else F
-    o = T.vat(s, ten, V, F, mt, day=day); return T.trong_so(s, o, True, True, k=24)
+    o = T.vat(s, ten, V, F, mt, day=day); return bo_xuong(s, o, xuong) if xuong else T.trong_so(s, o, True, True, k=24)
 def ung(s, quan, mt, cao=.36, phong=.011, ten='ung'):
     """Ủng: nhân ống quần dưới bắp chân, phồng ra; mũi ủng là đôi giày nhuộm cùng chất."""
     o = T.lop(s, ten, quan, lambda p, w: p.z < cao and p.z > .055, mt, phong, .004, 3); s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]
@@ -93,7 +96,7 @@ def tui_deo(s, vai_, da_, kl, ben=1, w=.24, h=.18, sau=.075, dau=None, ten='tui_
     o = luoi(s, ten, L, vai_, da_, kl, dau or kl); G.gan_xuong(s, o, 'root'); d = T.vai_dinh(s, -ben * .108); q = T.day_deo(s, ten + '_quai', da_, [(ben * x, -w * .40, z + h * .40), (ben * .09, -.14, T.z_(s, .42)), (-ben * .074, -.13, T.z_(s, .80)), tuple(d), (-ben * .062, .12, T.z_(s, .76)), (ben * .10, .12, T.z_(s, .36)), (ben * x, w * .45, z + h * .40)], .014, .004, 90); T.ngoai_ao(s, q, .003); return o, q
 def cam(s, sd, L, ten, *mt, dat=None, nghieng=(0, 0, 0), goc=32):
     """Vật xách tay: gốc lưới là lòng nắm tay, giữ phương thẳng đứng; lúc ngồi đặt xuống chỗ `dat`."""
-    o = luoi(s, ten, L, *mt, goc=goc); o.parent = s.rig; c = o.constraints.new('COPY_LOCATION'); c.name = 'cam_tay'; c.target = s.rig; c.subtarget = f'finger3-1.{sd}'; s.nam = {**getattr(s, 'nam', {}), sd: 1.}; o['dat'] = dat or (0, 0, 0)
+    o = luoi(s, ten, L, *mt, goc=goc); o.parent = s.rig; c = o.constraints.new('COPY_LOCATION'); c.name = 'cam_tay'; c.target = s.rig; c.subtarget = f'finger3-1.{sd}'; s.nam = {**getattr(s, 'nam', {}), sd: 1.}; M_ = Euler([R(x) for x in nghieng]).to_matrix(); dat = (dat[0], dat[1], .0005 - min((M_ @ v.co).z for v in o.data.vertices)) if dat and dat[2] is None else dat; o['dat'] = dat or (0, 0, 0)   # cao độ để trống thì tự hạ cho điểm thấp nhất chạm sàn
     for f, v in ((1, 1.), (330, 1.), (331, 0.)): c.influence = v; c.keyframe_insert('influence', frame=f)
     o.location = dat or (0, 0, 0); o.rotation_euler = (0, 0, 0); o.keyframe_insert('rotation_euler', frame=1); o.keyframe_insert('rotation_euler', frame=330); o.rotation_euler = [R(x) for x in nghieng]; o.keyframe_insert('rotation_euler', frame=331); [setattr(k, 'interpolation', 'CONSTANT') for q in o.animation_data.action.fcurves for k in q.keyframe_points]; o.rotation_euler = (0, 0, 0); return o
 def long_thu(s, o, xuong, n=5200, dai=.028, mau=(.30, .235, .165), seed=4, ten='long_thu', chi=None):

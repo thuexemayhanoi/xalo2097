@@ -147,6 +147,29 @@ def di(N, ik, f0, n, nhip=26, sai=.60, tay=1.0, dung=False):
         N.xoay('root', (0, 0, 1), 5.0 * c1, F); N.xoay('spine04', (0, 1, 0), 2.0 * s1, F); N.xoay('spine02', (0, 0, 1), -7.5 * c1, F); N.xoay('spine01', (1, 0, 0), 3.0 + .8 * math.sin(2 * a), F); N.xoay('neck02', (0, 0, 1), 2.5 * c1, F); N.xoay('head', (1, 0, 0), -2.0 - .8 * math.sin(2 * a + .6), F)
         for sd, sg, cc in (('L', 1, c1), ('R', -1, -c1)):
             w = 20 * tay * cc + 1.5; xoay_vai(N, sd, w, F); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), tay_nghi(N)[sd][2] - 5 - 20 * max(0, -cc) * tay, F); N.xoay('clavicle.' + sd, (0, 0, 1), -2.2 * cc, F)
+    if getattr(N, 'gay', None): chong_di(N, f0, n, nhip, sai)
+def _nam(N, sd): return N.rig.matrix_world @ N.rig.pose.bones['finger3-1.' + sd].head
+def _huong_gay(N, dau, khung):
+    """Quay gậy quanh nắm tay cho đầu gậy chỉ về điểm dau (hệ thế giới)."""
+    o, sd = N.gay; o.rotation_euler = Vector(o['dau_gay']).rotation_difference(Vector(dau) - _nam(N, sd)).to_euler(); [o.keyframe_insert('rotation_euler', frame=k) for k in khung]
+def chong_dung(N):
+    """Đứng chống gậy: đầu gậy chạm sàn, hơi chếch ra trước và ra ngoài."""
+    bpy.context.view_layer.update(); o, sd = N.gay; h = _nam(N, sd); L = Vector(o['dau_gay']).length * N.rig.scale.x; dx = (-.02 if sd == 'R' else .02); d2 = L * L - h.z ** 2 - dx * dx; print('GAY đứng: nắm cao', round(h.z, 3), 'gậy dài', round(L, 3), flush=True)
+    _huong_gay(N, (h.x + dx, h.y - math.sqrt(max(0, d2)), 0), (1, 240, 330)); [setattr(k, 'interpolation', 'LINEAR' if k.co.x == 240 else 'CONSTANT') for c in o.animation_data.action.fcurves for k in c.keyframe_points if c.data_path == 'rotation_euler']
+def chong_di(N, f0, n, nhip, sai):
+    """Đi có gậy: gậy chống cùng nhịp chân bên kia, đầu gậy đứng yên trên sàn suốt nửa chu kỳ rồi nhấc sang điểm sau; tay giải ngược theo nắm gậy."""
+    o, sd = N.gay; sg = 1 if sd == 'L' else -1; rig = N.rig; sc = N.sc; L = Vector(o['dau_gay']).length * rig.scale.x; B = rig.data.bones; v = 2 * sai / nhip; sc.frame_set(240); h0 = _nam(N, sd) - rig.location; hw = None; nghi = dict(N.tay0); xa = 0.; pha = 0. if sd == 'R' else .5
+    an = [q for q in rig.children_recursive if q.type == 'MESH' and not q.hide_viewport]; [setattr(q, 'hide_viewport', True) for q in an]; truoc = None
+    for f in range(n + 1):
+        F = f0 + f; sc.frame_set(F); u = f / nhip + pha; c = math.floor(u); t = u - c; Y = rig.location.y; tay = Vector((rig.location.x + h0.x + sg * .012, Y + h0.y - .02 - .075 * math.cos(2 * math.pi * t), 0)); goc = rig.location.y + v * f; dat_ = lambda c: goc - (c - pha) * 2 * sai + h0.y - .095 - .215
+        if t < .52: p = Vector((tay.x + sg * .015, dat_(c), 0))
+        else: w = muot((t - .52) / .48); p = Vector((tay.x + sg * .015, dat_(c) + (dat_(c + 1) - dat_(c)) * w, .032 * math.sin(math.pi * (t - .52) / .48)))
+        tay.z = p.z + math.sqrt(max(.01, L * L - (p.x - tay.x) ** 2 - (p.y - tay.y) ** 2)); W = rig.matrix_world.inverted(); b = rig.pose.bones['clavicle.' + sd]; D = b.matrix @ B['clavicle.' + sd].matrix_local.inverted(); vai = D @ B['upperarm01.' + sd].head_local
+        for lan in range(3):
+            hw = hw or (rig.pose.bones['finger3-1.' + sd].head - rig.pose.bones['wrist.' + sd].head); dich = W @ tay - hw; k = {} if truoc is None else dict(c_=[truoc[0] + i for i in range(-5, 6)], a_=[truoc[1] + 1.5 * i for i in range(-9, 10)], b_=[truoc[2] + 1.5 * i for i in range(-9, 10)])
+            g = voi(N, sd, D, dich, (vai + dich) / 2 + Vector((sg * .05, .10, -.03)), **k); truoc = g; N.tay0[sd] = g; xoay_vai(N, sd, 0, F); N.xoay('lowerarm01.' + sd, tuple(tay_truc(N, sd)), g[2], F); bpy.context.view_layer.update(); hw = rig.pose.bones['finger3-1.' + sd].head - rig.pose.bones['wrist.' + sd].head
+        h = _nam(N, sd); xa = max(xa, (h - tay).length); d = p - h; r2 = L * L - d.x ** 2 - (h.z - p.z) ** 2; _huong_gay(N, p if r2 <= 0 or t >= .52 else (p.x, p.y, p.z), (F,))
+    N.tay0.update(nghi); [setattr(q, 'hide_viewport', False) for q in an]; [setattr(k, 'interpolation', 'LINEAR' if 240 <= k.co.x < f0 + n else 'CONSTANT') for c in o.animation_data.action.fcurves for k in c.keyframe_points if c.data_path == 'rotation_euler']; bpy.context.view_layer.update(); print('GAY đi: tay lệch xa nhất (mm)', round(xa * 1000, 1), flush=True)
 def tay_truc(N, sd):
     """Trục gập khuỷu quy về dáng gốc chữ A."""
     return Quaternion((0, 1, 0), R(-43 if sd == 'L' else 43)) @ Vector((1, 0, 0))
