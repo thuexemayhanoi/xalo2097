@@ -4,6 +4,7 @@ import nen_ng as G
 from nen import Luoi
 from do_dung import luoi
 from mathutils.kdtree import KDTree
+from mathutils import noise as NOI_
 import bmesh
 XT = ('upperarm', 'lowerarm', 'wrist', 'metacarpal', 'finger', 'shoulder', 'clavicle')
 def z_(s, t):
@@ -221,6 +222,24 @@ def _nh(x, y, z, seed=0):
 def _gap(x, y, z, seed):
     """Sống nếp: đỉnh gọn, lòng rộng như vải dồn; nhiễu dị hướng nên không thành sóng đều."""
     a = 1 - np.abs(2 * _nh(x, y, z, seed) - 1); b = 1 - np.abs(2 * _nh(x * 1.9 + 7, y * 1.6, z * 1.9, seed + 1) - 1); return np.clip(a, 0, 1) ** 3.2 * .75 + np.clip(b, 0, 1) ** 3.0 * .35 - .22
+def phong_ao(s, o, rong, chon=None, nhieu=.010):
+    """Áo rộng quá khổ: nướng thẳng độ phồng vào lưới, tay áo tỏa tròn quanh xương, thân theo pháp tuyến đã làm mượt nên vải không tự cắt; gọi trước nep_vai. rong = hàm(P) trả độ phồng (m) từng đỉnh."""
+    P = G.hinh_goc(s, o); n = len(P); me = o.data; E = np.array([tuple(e.vertices) for e in me.edges]); C = np.maximum(np.bincount(E.ravel(), minlength=n), 1)[:, None]; B = s.rig.data.bones; gn = {x.index: x.name for x in o.vertex_groups}
+    def lang(D, k):
+        for _ in range(k): A = np.zeros_like(D); np.add.at(A, E[:, 0], D[E[:, 1]]); np.add.at(A, E[:, 1], D[E[:, 0]]); D = D + (A / C - D) * .6
+        return D
+    xa = np.full(n, 9.); R_ = np.zeros((n, 3))
+    for sd in 'LR':
+        for b in ('upperarm01.', 'upperarm02.', 'lowerarm01.', 'lowerarm02.'): a_, b_ = np.array(B[b + sd].head_local), np.array(B[b + sd].tail_local); u = b_ - a_; t = np.clip((P - a_) @ u / (u @ u), 0, 1)[:, None]; r = P - a_ - t * u; d = np.linalg.norm(r, axis=1); k = d < xa; xa[k] = d[k]; R_[k] = r[k] / (d[k][:, None] + 1e-9)
+    ta = lang(np.array([[min(1., sum(x.weight for x in v.groups if gn[x.group].startswith(('upperarm', 'lowerarm', 'wrist'))))] for v in me.vertices]), 10); nr = np.array([tuple(v.normal) for v in me.vertices]); kh = {}; [kh.setdefault(tuple(np.round(p, 4)), []).append(i) for i, p in enumerate(P)]
+    for L in kh.values():
+        if len(L) > 1: nr[L] = nr[L].mean(0)
+    D = lang(R_ * ta + lang(nr, 40) * (1 - ta), 8); D /= np.linalg.norm(D, axis=1)[:, None] + 1e-9; q = np.array([NOI_.noise(Vector(p) * 9) for p in P]); w = np.asarray(rong(P)); X = (D * (w * (1 + nhieu / max(1e-6, w.max()) * q))[:, None]).astype(np.float64)
+    for L in kh.values():
+        if len(L) > 1: X[L] = X[L].mean(0)
+    for kb in ([me] if not me.shape_keys else [me] + list(me.shape_keys.key_blocks)):
+        V = kb.vertices if kb is me else kb.data; a = np.empty(n * 3); V.foreach_get('co', a); V.foreach_set('co', a + X.ravel())
+    me.update(); return o
 def nep_vai(s, o, muc=1., seed=0):
     """Nếp vải thật trên lưới: dồn ở khuỷu, gối, cổ chân, eo, kéo chéo từ nách và đáy quần, cộng độ chùng nhẹ toàn thân. Dựng ở dáng gốc nên không trôi."""
     B = s.rig.data.bones; bm = bmesh.new(); bm.from_mesh(o.data)
@@ -481,10 +500,10 @@ def toc_dai(s, key, n=15000, lon=0., so_lon=420, bay=.075, mau=(.020, .013, .010
     return len(Q)
 def tai_nghe(s, nhua, dem, kl):
     """Tai nghe radio chụp tai có cần mic."""
-    bv, c, d = _dau(s); L = Luoi(); z = c.z - .035; ex = [bv.ray_cast(Vector((e * .4, c.y + .012, z)), Vector((-e, 0, 0)))[0] for e in (-1, 1)]
+    bv, c, d = _dau(s); L = Luoi(); z = c.z - .035; yt = c.y - .012; ex = [bv.ray_cast(Vector((e * .4, yt, z)), Vector((-e, 0, 0)))[0] for e in (-1, 1)]
     for e, p in zip((-1, 1), ex): L.cyl((p.x + e * .012, p.y, p.z), .034, .022, 'X', 28, .005, 1); L.cyl((p.x + e * .028, p.y, p.z), .031, .020, 'X', 28, .006, 0); L.cyl((p.x + e * .040, p.y, p.z), .016, .006, 'X', 20, .002, 2)
-    zt = bv.ray_cast(Vector((0, c.y + .012, c.z + .5)), Vector((0, 0, -1)))[0].z + .010; V = []
-    for i in range(33): a = math.pi * i / 32; x = (ex[1].x + .030) * math.cos(a); V.append(Vector((x, c.y + .012, z + (zt - z) * math.sin(a) ** .62)))
+    zt = bv.ray_cast(Vector((0, yt, c.z + .5)), Vector((0, 0, -1)))[0].z + .010; V = []
+    for i in range(33): a = math.pi * i / 32; x = (ex[1].x + .030) * math.cos(a); V.append(Vector((x, yt, z + (zt - z) * math.sin(a) ** .62)))
     L.tube(V, .0065, 8, 0); L.tube([V[0], Vector((ex[1].x + .034, c.y - .020, z - .030)), Vector((.055, c.y - .098, z - .062)), Vector((.022, c.y - .118, z - .060))], .0022, 6, 2); L.ell((.018, c.y - .120, z - .060), (.018, .012, .012), None, 1); return bo_xuong(s, luoi(s, 'tai_nghe', L, nhua, dem, kl), 'head')
 def theo_da(s, o, ra=.95, r_=.035, g_=.010):
     """Vải áp mặt đi theo cơ mặt: mỗi đỉnh lấy độ dời trung bình của da quanh nó, riêng chiều ra trước lấy chỗ da chòi nhất nên môi không chọc qua vải."""

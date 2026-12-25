@@ -137,9 +137,20 @@ def doi_bo(s, BO, tat_mask=()):
     s.BO = BO
     def mac(i): s.rig['trang_phuc'] = i; s.rig.update_tag(); s.sc.frame_set(s.sc.frame_current); bpy.context.view_layer.update()
     mac(1); return mac
-def gang_ho(s, mt, ten='gang_ho', day=.0022):
-    """Găng cụt ngón, mép rách."""
-    G_ = random.Random(5); return T.lop(s, ten, s.body, lambda p, w: sum(x for k, x in w.items() if k.startswith(('wrist', 'metacarpal'))) + sum(x for k, x in w.items() if k.startswith('finger') and '-1.' in k) > .5 + .25 * (G_.random() - .5) or (sum(x for k, x in w.items() if k.startswith('lowerarm02')) > .9 and False), mt, day, .0014, 0, 2)
+def gang_ho(s, mt, ten='gang_ho', day=.0022, rach=0):
+    """Găng cụt ngón, mép rách; rach = số lỗ thủng mỗi bàn tay (mu tay, khớp ngón)."""
+    G_ = random.Random(5); o = T.lop(s, ten, s.body, lambda p, w: sum(x for k, x in w.items() if k.startswith(('wrist', 'metacarpal'))) + sum(x for k, x in w.items() if k.startswith('finger') and '-1.' in k) > .5 + .25 * (G_.random() - .5) or (sum(x for k, x in w.items() if k.startswith('lowerarm02')) > .9 and False), mt, day, .0014, 0, 2)
+    if rach:
+        import bmesh, chuyen_dong as CD
+        B = s.rig.data.bones; tam_ = []
+        for sd in 'LR':
+            for i, u, r in ((2, .10, .0085), (4, -.45, .0070), (3, -.95, .0110), (5, .30, .0060), (2, -1.35, .0065))[:rach]:
+                b = B[f'finger{i}-1.{sd}']; d = b.tail_local - b.head_local; mu = -CD.ngon_truc(s, 3, sd).cross((B['finger3-1.' + sd].tail_local - B['finger3-1.' + sd].head_local).normalized()).normalized(); tam_.append((b.head_local + d * u + mu * .012, r))
+        bm = bmesh.new(); bm.from_mesh(o.data); bm.faces.ensure_lookup_table(); xoa = set()
+        for c, r in tam_:
+            f0 = min(bm.faces, key=lambda f: (f.calc_center_median() - c).length); c0 = f0.calc_center_median(); xoa |= {f for f in bm.faces if (f.calc_center_median() - c0).length < r * G_.uniform(.8, 1.2)} | {f0}
+        print('GANG RACH', len(xoa), len(bm.faces), flush=True); bmesh.ops.delete(bm, geom=list(xoa), context='FACES'); bm.to_mesh(o.data); bm.free()
+    return o
 def bang_tay(s, mt, mt_dau, sd='L', cao=.055):
     """Băng tay trên bắp tay, dấu cộng ở mặt ngoài."""
     B = s.rig.data.bones; a, b = B['upperarm01.' + sd].head_local, B['lowerarm01.' + sd].head_local; bv = T.cay(s, True, True); tr = (b - a).normalized(); c = a.lerp(b, .55); u = tr.cross(Vector((0, 1, 0))).normalized(); v = tr.cross(u); V = []; n, m = 34, 4
