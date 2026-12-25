@@ -628,3 +628,4 @@
 - V2 lô 191 (2026-12-25): Đạt CANH-007, CANH-008, CANH-011, CANH-019; Lỗi không; Chờ QA không. Đạt ≥70: 698 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 0 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 192 (2026-12-25): Đạt CANH-038, CANH-041, CANH-043, CANH-006; Lỗi không; Chờ QA không. Đạt ≥70: 698 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 0 · Tổng: 698. Kế tiếp: ?.
 - V2 lô 193 (2026-12-25): Đạt GIONG-023, GIONG-024, GIONG-025; Lỗi không; Chờ QA không. Đạt ≥70: 701 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 4 · Tổng: 705. Kế tiếp: NGUOI-033.
+- V2 lô 194 (2026-12-25): Đạt NGUOI-033, NGUOI-035; Lỗi không; Chờ QA không. Đạt ≥70: 703 · Lỗi: 0 · Chờ QA: 0 · Còn lại: 2 · Tổng: 705. Kế tiếp: NGUOI-034.

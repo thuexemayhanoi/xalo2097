@@ -1,0 +1,71 @@
+{
+  "ma": "NGUOI-033",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 73,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 156020,
+  "chieu_cao_m": 1.245,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 3,
+  "soi_toc": [
+    30665
+  ],
+  "truot_ban_chan_mm": 3.62,
+  "sai_khoa_co_chan_mm": 0.04,
+  "blend_mb": 14.8,
+  "tep": [
+    "NGUOI-033.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "trang-phuc.jpg",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1516,
+  "tong_giay": 2080,
+  "ram_dinh_mib": 2496.4,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-033",
+  "seed": 581,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 11,
+    "ky_thuat": 11,
+    "ho_so": 9
+  },
+  "bang_chung_qa": [
+    "Đã mở preview, can-mat, xoay-8-goc, trang-phuc, bieu-cam-15, khau-hinh; giải mã hết hai clip không lỗi, xem khung đi, ngồi, biểu cảm",
+    "Mở tệp bằng Blender 4.3.2: hệ mét, 163 xương, gốc giữa hai chân, đế giày chạm sàn, mặt hướng -Y, không vật liệu trống, không ảnh ngoài bị thiếu (ảnh đã đóng gói); vật thể nhân vật có tiền tố mã, chỉ đồ trường quay mang tên NG_nen",
+    "Cao 1,245 m ở thế nghỉ (yêu cầu 1,27 m, thiếu khoảng 2%); 156.020 tam giác theo status, đầu chiếm khoảng 1/6 chiều cao: đúng tỷ lệ trẻ 8 tuổi",
+    "Đổi trang_phuc 1, 2, 3 trên bộ xương: đủ 3 bộ bật tắt đúng, bám người; tự dựng 1 ảnh nhỏ bộ 2 lúc ngồi, không vỡ",
+    "Kín đáo: mọi ảnh, mọi khung đã xem đều áo khoác, áo lót, quần dài, giày. Số bộ khóa trong khoảng 1 đến 3, thân dưới áo quần đã được cắt bỏ",
+    "Đi: bàn chân chạm đất trượt tối đa 1,1 mm mỗi khung; lúc hai chân cùng chạm đế hở sàn 5 đến 6 mm. Ngồi: hai chân chạm đất, quần lún ghế khoảng 5 mm lúc ngồi yên",
+    "Phiếu 2.3: đủ nhận ra khi thu nhỏ, tách nền, chất vải và da đọc được; vải trơn phồng làm giảm chất thật"
+  ],
+  "loi_con_lai": [
+    "Vải áo khoác đâm xuyên khăn đỏ thành nhiều mảng xanh ở hai vai, thấy rõ ở can-mat và bieu-cam-15: đẩy khăn ra ngoài áo 5 đến 8 mm",
+    "Áo và quần gợn sóng đều như đất nặn, vai quá to nên ở preview dễ nhầm thành người lớn đậm người: giảm nhiễu nhăn, thu vai áo",
+    "Tóc nhìn xa như mũ nhựa, có đường gờ ngang sau đầu; tóc trước trán đan chéo lưa thưa",
+    "Mũ len vùng băng dày cứng như vành cao su, đội cao trên đầu",
+    "Khi đi gối gập sâu, dáng hơi khom; khẩu hình O, OO, U chu môi quá mạnh",
+    "Bộ băng và sa mạc cùng kiểu áo với bộ phố, chỉ khác màu, mũ và khăn"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "194",
+  "cap_nhat": "2026-12-25"
+}

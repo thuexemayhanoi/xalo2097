@@ -1,0 +1,71 @@
+{
+  "ma": "NGUOI-035",
+  "cap": "V2",
+  "trang_thai": "Đạt",
+  "diem_qa": 74,
+  "so_ban": 1,
+  "tam_giac_luoi_goc": 150100,
+  "chieu_cao_m": 1.415,
+  "xuong": 163,
+  "co_mat": 34,
+  "bieu_cam": 15,
+  "khau_hinh": 16,
+  "trang_phuc": 3,
+  "soi_toc": [
+    29427
+  ],
+  "truot_ban_chan_mm": 2.43,
+  "sai_khoa_co_chan_mm": 0.04,
+  "blend_mb": 16.3,
+  "tep": [
+    "NGUOI-035.blend",
+    "bieu-cam-10s.mp4",
+    "bieu-cam-15.jpg",
+    "can-mat.png",
+    "di-ngoi.mp4",
+    "khau-hinh.jpg",
+    "preview.png",
+    "spec.json",
+    "trang-phuc.jpg",
+    "xoay-8-goc.jpg"
+  ],
+  "nguon": "Nền thân, xương, da, mắt, răng, kiểu tóc và quần áo nền: MakeHuman CC0 qua công cụ MPFB2 bản 3dd4b202; tóc sợi, phụ kiện, vật liệu và chuyển động dựng bằng mã trong dự án",
+  "giay_phep": "CC0 (MakeHuman) và phần tự dựng thuộc chủ dự án",
+  "cong_cu": "Blender 4.3.2, Cycles CPU, OpenImageDenoise",
+  "giay_render": 1622,
+  "tong_giay": 2231,
+  "ram_dinh_mib": 2127.4,
+  "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-035",
+  "ghi_chu": "Lưng còng cộng sẵn vào mọi tư thế; tay run nhẹ.",
+  "seed": 583,
+  "seed_ghi_chu": "Hạt giống lấy từ mã; các hạt riêng của vải, tóc, dáng đi là số cố định trong script",
+  "diem_thanh_phan": {
+    "nhan_ra": 15,
+    "ty_le_dang_chuyen_dong": 15,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 11,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Đã mở preview, can-mat, xoay-8-goc, trang-phuc, bieu-cam-15, khau-hinh; giải mã hết hai clip không lỗi, xem khung đi, ngồi, biểu cảm",
+    "Mở tệp bằng Blender 4.3.2: hệ mét, 163 xương, gốc giữa hai chân, đế giày chạm sàn, mặt hướng -Y, không vật liệu trống, không ảnh ngoài bị thiếu (ảnh đã đóng gói); vật thể nhân vật có tiền tố mã, chỉ đồ trường quay mang tên NG_nen",
+    "Cao 1,456 m ở thế nghỉ, 1,415 m khi đứng còng (yêu cầu khoảng 1,50 m); 150.100 tam giác theo status",
+    "Đổi trang_phuc 1, 2, 3 trên bộ xương: đủ 3 bộ bật tắt đúng; tự dựng 1 ảnh nhỏ bộ 2 lúc ngồi, không vỡ",
+    "Đi: bàn chân chạm đất trượt tối đa 2,4 mm mỗi khung. Ngồi: hai chân chạm đất, quần lún ghế khoảng 24 mm, vạt ghi lê lún khoảng 39 mm",
+    "Đặt cạnh NGUOI-013 và NGUOI-018: khác rõ về giới, tóc, trang phục, dáng còng, không râu"
+  ],
+  "loi_con_lai": [
+    "Bộ 2 yêu cầu khăn trùm nhưng thực tế là mũ tròn trơn như mũ nồi, để hở tai và gáy: làm khăn phủ gáy, buộc dưới cằm",
+    "Ba bộ chỉ khác mũ và khăn; bộ vùng băng vẫn là ghi lê hở tay, chưa đủ ấm cho cảnh tuyết: thêm áo khoác bông",
+    "Tóc cắt ngắn kiểu nam, lộ xoáy da đầu ngay trên trán, nhìn xa dễ nhầm là ông cụ: dùng búi tóc hoặc tóc dài hơn, che xoáy",
+    "Ghi lê vênh khỏi vai, lộ khe đen ở nách và sau gáy khi nhìn nghiêng, lúc đi và lúc ngồi",
+    "Lưng nghiêng thẳng từ hông hơn là cong ở phần ngực; tay vung ra sau và sải chân hơi mạnh so với tuổi 78",
+    "Bàn tay ngồi hơi lơ lửng trên đùi; đuôi lông mày làm nét mặt nghỉ hơi giận"
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "194",
+  "cap_nhat": "2026-12-25"
+}
