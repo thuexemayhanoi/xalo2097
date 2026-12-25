@@ -279,7 +279,7 @@ def gap_mep(s, o, toi_da=.016, ho=.0022):
 def B_goc(s):
     """Góc nghỉ giữa xương gốc và hai xương đùi, để bộ điều khiển chỉ đo phần gập thêm."""
     B = s.rig.data.bones; r = B['root'].matrix_local.to_quaternion(); G2 = [r.rotation_difference(B['upperleg01.' + k].matrix_local.to_quaternion()).angle for k in 'LR']; return [min(a, math.tau - a) for a in G2]   # góc luôn lấy phần nhỏ hơn 180 độ
-def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=34, cot=72, day=.003, ho=0., seed=1, chan=True, bo_tay=True, dau=None, ngoi=0.):
+def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=34, cot=72, day=.003, ho=0., seed=1, chan=True, bo_tay=True, dau=None, ngoi=0., vo_cung=False):
     """Tấm vải rủ quanh thân từ góc g0 tới g1 (độ, 0 = trước mặt, 90 = bên trái nhân vật), từ cao z0 xuống z1. Bán kính chỉ tăng khi đi xuống như vải treo."""
     bv = cay(s, True, not bo_tay); G_ = random.Random(seed); kin = abs(g1 - g0) >= 359.9; n = cot if kin else cot + 1; yc = -.01; R_ = np.zeros((hang + 1, n)); ph = [G_.uniform(0, 6.28) for _ in range(4)]
     for j in range(hang + 1):
@@ -289,6 +289,12 @@ def bao(s, ten, mt, g0, g1, z0, z1, off=.012, loe=.10, nep=.012, so_nep=9, hang=
     for _ in range(3):   # vải căng qua chỗ lõm quanh thân
         L_, R2 = (np.roll(R_, 1, 1), np.roll(R_, -1, 1)) if kin else (np.pad(R_, ((0, 0), (1, 0)), 'edge')[:, :-1], np.pad(R_, ((0, 0), (0, 1)), 'edge')[:, 1:]); R_ = np.maximum(R_, (L_ + R2) / 2)
     for j in range(1, hang + 1): R_[j] = np.maximum(R_[j], R_[j - 1] - (.0 if j > hang * .25 else .012))
+    if vo_cung and kin:   # vỏ kim loại gò: mỗi vòng là một bầu dục trơn đối xứng bao ngoài thân, không in khối ngực
+        th = np.array([R(g0 + (g1 - g0) * i / cot) for i in range(n)]); C_ = np.stack([np.cos(k * th) for k in range(5)], 1); M_ = np.stack([np.linalg.lstsq(C_, r, rcond=None)[0] for r in (R_ + R_[:, (-np.arange(n)) % n]) / 2]); M_ = np.stack([np.convolve(np.pad(M_[:, k], 3, 'edge'), np.array([1, 3, 5, 6, 5, 3, 1]) / 24, 'valid') for k in range(5)], 1); Rt = M_ @ C_.T
+        ti = (R_ / Rt).max(1); ti = np.maximum(ti, np.convolve(np.pad(ti, 3, 'edge'), np.ones(7) / 7, 'valid')); ti = np.convolve(np.pad(ti, 2, 'edge'), np.ones(5) / 5, 'valid'); R_ = Rt * np.maximum(ti, .985)[:, None]
+        for _ in range(3):   # mặt cắt lồi: dây cung giữa hai điểm bất kỳ không được nằm ngoài vỏ
+            for k in range(1, n // 4 - 1): A_, B2 = np.roll(R_, k, 1), np.roll(R_, -k, 1); R_ = np.maximum(R_, 2 * A_ * B2 * math.cos(k * math.tau / n) / (A_ + B2))
+        for _ in range(4): R_ = (np.roll(R_, 1, 1) + 2 * R_ + np.roll(R_, -1, 1)) / 4
     V, F = [], []
     for j in range(hang + 1):
         t = j / hang; z = z0 + (z1 - z0) * t

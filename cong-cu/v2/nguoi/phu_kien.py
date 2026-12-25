@@ -86,7 +86,14 @@ def tam(s, ten, mt, tam_, w, h, tron=False, day=.006, off=.010, lang=.6, n=16, b
     return bo_xuong(s, o, xuong) if xuong else T.trong_so(s, o, True, True, k=24)
 def ung(s, quan, mt, cao=.36, phong=.011, ten='ung'):
     """Ủng: nhân ống quần dưới bắp chân, phồng ra; mũi ủng là đôi giày nhuộm cùng chất."""
-    o = T.lop(s, ten, quan, lambda p, w: p.z < cao and p.z > .055, mt, phong, .004, 3); s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]
+    o = T.lop(s, ten, quan, lambda p, w: p.z < cao and p.z > .055, mt, phong, .004, 3); G_ = G.hinh_goc(s, quan); bv = BVHTree.FromPolygons([Vector(p) for p in G_], [tuple(q.vertices) for q in quan.data.polygons]); bm = bmesh.new(); bm.from_mesh(o.data); mep = [v for v in bm.verts if v.is_boundary and v.co.z > cao * .7]
+    for v in mep: v.co.z = cao if v.co.z > cao - .05 else v.co.z   # miệng ủng phẳng; ống ủng dày, không in nếp ống quần
+    for _ in range(26):
+        bmesh.ops.smooth_vert(bm, verts=[v for v in bm.verts if not v.is_boundary], factor=.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+        for v in bm.verts:
+            h, nn, _, d = bv.find_nearest(v.co, .05)
+            if h is not None: k = (v.co - h).dot(nn); v.co += nn * max(0., phong * .55 - k) * .6
+    bm.to_mesh(o.data); bm.free(); o.data.update(); s.phu_giay = [q for k, q in s.phu.items() if k.startswith('shoes')]
     for q in s.phu_giay: q.data.materials.clear(); q.data.materials.append(mt)
     return o
 def ba_lo(s, vai_, da_, kl, cao=.40, rong=.27, sau=.135):
@@ -190,9 +197,9 @@ def bang_tay(s, mt, mt_dau, sd='L', cao=.055):
     for w, h in ((.030, .010), (.010, .030)):
         b0 = len(V); V += [mat_(ng + (i / 6 - .5) * w / .050, (j / 6 - .5) * h, .0058 + (.0002 if w < h else 0)) for j in range(7) for i in range(7)]; F += [(b0 + j * 7 + i, b0 + j * 7 + i + 1, b0 + (j + 1) * 7 + i + 1, b0 + (j + 1) * 7 + i) for j in range(6) for i in range(6)]
     return o, T.trong_so(s, T.vat(s, 'dau_cong', V, F, mt_dau))
-def chia_khoa(s, kl, dong, ben=-1):
+def chia_khoa(s, kl, dong, ben=-1, ra=0.):
     """Chùm chìa khóa lớn treo cạp quần."""
-    bv = T.cay(s, True, False); z = T.z_(s, .06); p = bv.ray_cast(Vector((ben * .115, -1, z)), Vector((0, 1, 0)))[0] + Vector((0, -.012, 0)); L = Luoi(); G_ = random.Random(3); L.ring(tuple(p + Vector((0, 0, -.030))), .030, .0026, 'Y', 40, 8, 0); L.tube([p + Vector((0, .006, .030)), p + Vector((0, -.002, .012)), p + Vector((0, 0, -.001))], .0035, 8, 0)
+    bv = T.cay(s, True, False); z = T.z_(s, .06); p = bv.ray_cast(Vector((ben * .115, -1, z)), Vector((0, 1, 0)))[0] + Vector((0, -.012 - ra, 0)); L = Luoi(); G_ = random.Random(3); L.ring(tuple(p + Vector((0, 0, -.030))), .030, .0026, 'Y', 40, 8, 0); L.tube([p + Vector((0, .006, .030)), p + Vector((0, -.002, .012)), p + Vector((0, 0, -.001))], .0035, 8, 0)
     for i in range(9):
         g = R(-26 + 6.5 * i); M = Euler((R(G_.uniform(-9, 9)), g, R(G_.uniform(-14, 14)))).to_matrix(); q = p + Vector((math.sin(-g) * .030, -.003 + .0022 * (i % 3), -.030 - math.cos(g) * .030)); l = G_.uniform(.055, .078); W = Luoi(); k = i % 2; W.ring((0, 0, -.012), .010, .0024, 'Y', 24, 6, k); W.cyl((0, 0, -.022 - l / 2), .0026, l, 'Z', 12, .0006, k); [W.box((.006, 0, -.022 - l + .005 + .008 * a), (.011, .0028, .0045), .0005, 1, None, k) for a in range(2 + i % 2)]; L.nhap(W, None, M, q)
     return bo_xuong(s, luoi(s, 'chum_chia_khoa', L, kl, dong), 'root')
