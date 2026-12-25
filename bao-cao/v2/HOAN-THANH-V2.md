@@ -7,7 +7,7 @@ Ngày 25/12/2026, nhánh `lam-v2`. Chưa gộp vào `main`, chờ chủ dự án
 | Nhóm | Số món | Điểm thấp nhất | Trung bình |
 |---|---|---|---|
 | Xe, robot (MAY) | 83 | 75 | 84,8 |
-| Bối cảnh (CANH) | 44 | 77 | 83,1 |
+| Bối cảnh (CANH) | 44 | 80 | 84,1 |
 | Nhân vật (NGUOI) | 32 | 71 | 75,3 |
 | Sinh vật (SV) | 11 | 78 | 80,4 |
 | Đạo cụ (DAOCU) | 153 | 83 | 86,8 |
@@ -17,7 +17,7 @@ Ngày 25/12/2026, nhánh `lam-v2`. Chưa gộp vào `main`, chờ chủ dự án
 | Nhạc (NHAC) | 43 | 73 | 81,5 |
 | Giọng (GIONG) | 22 | 73 | 80,2 |
 
-Số trong bảng tính tại lô 188. Vài bối cảnh còn được dựng lại sau đó, điểm mới nhất nằm trong Excel và `status.json`.
+Điểm trung bình 698 món: 82,6; thấp nhất 70, cao nhất 92. Số tính tại lô 192, sau khi 27 bối cảnh và 3 kỹ xảo được dựng lại, chấm lại; món nào cũng bằng hoặc cao hơn bản cũ.
 
 - Ngưỡng 70/100 do chủ dự án chốt ngày 24/12/2026. Mỗi món được người kiểm độc lập chấm riêng, người dựng không tự chấm.
 - Đã kiểm trên bản GitHub: đủ 698 mã, sổ Excel khớp `status.json`, món nào cũng có nguồn và giấy phép, không tệp nào rỗng hoặc trên 50 MB, không món nào bị đổi sau khi chấm.
@@ -35,6 +35,8 @@ Số trong bảng tính tại lô 188. Vài bối cảnh còn được dựng l�
 - **NGUOI-032 người Mặt Trăng:** lúc đang ngồi xuống quay gần tay; góc nhìn từ trên đỉnh mũ.
 - **NGUOI-007:** không cắt thẳng từ bộ sạch sang bộ rách.
 - **KX-020:** dùng trung cảnh. **KX-030:** lớp sóng chưa ghép thẳng vào cảnh khác được. **KX-034:** đổi màu tia theo phe.
+- **Đường máy của nhiều bối cảnh quá nhanh cho 5 giây**, nặng nhất CANH-041, 019, 011: khi quay phải kéo dài hoặc chỉ dùng một đoạn.
+- **CANH-042:** goc-04 có bộ đồ phi hành không mũ, trông như mất đầu. **CANH-040:** đầu robot hở cổ 5 cm. **CANH-019:** hai núi ở góc chính giống nhau. **CANH-035:** ba cặp máy còn chạm nhau.
 - **CANH-016:** không quay từ sau lò. **CANH-037:** chỉ để trang trí.
 
 ## Chờ chủ dự án quyết
