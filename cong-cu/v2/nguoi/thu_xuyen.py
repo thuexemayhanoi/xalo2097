@@ -1,0 +1,59 @@
+"""Đo trước khi dựng, không render: chay.sh thu_xuyen.py 009 010 … Báo (1) da mặt chọc qua khăn, kính, mặt nạ ở 15 biểu cảm và các khẩu hình; (2) đồ đeo cắm vào áo quần, thân khi đi và ngồi. Đơn vị mm."""
+import sys, importlib, traceback
+sys.path.insert(0, __file__.rsplit('/', 1)[0])
+from xuat import *
+from bieu_cam import BIEU_CAM, KHAU_HINH
+from mathutils.bvhtree import BVHTree
+import chuyen_dong as CD, nen_ng as G
+BO = ('high-poly', 'low-poly', 'eyebrow', 'eyelash', 'teeth', 'tongue', 'khoang_mieng', 'mong', 'long_may', 'body', 'ghe', 'san')
+def luoi_(o, dg):
+    e = o.evaluated_get(dg).data; n = len(e.vertices); a = np.empty(n * 3, np.float32); e.vertices.foreach_get('co', a); mw = np.array(o.matrix_world); return a.reshape(-1, 3) @ mw[:3, :3].T + mw[:3, 3], [tuple(p.vertices) for p in e.polygons], e
+def do_deo(N): return [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and o is not N.body and not any(k in o.name for k in BO) and 'suit' not in o.name and 'shoes' not in o.name]
+def mat_(N, ma):
+    dg = bpy.context.evaluated_depsgraph_get(); N.mat({}); bpy.context.view_layer.update(); L_, Rr = G.moc_mat(N); c = (np.array(L_) + np.array(Rr)) / 2; d = (L_ - Rr).length; P = G.hinh_goc(N)[:13380]; I = np.nonzero((np.abs(P[:, 0]) < 1.1 * d) & (P[:, 1] < c[1] + .9 * d) & (P[:, 2] > c[2] - 2.0 * d) & (P[:, 2] < c[2] + 1.2 * d))[0]; mk = [m for m in N.body.modifiers if m.type == 'MASK' and m.show_viewport]; [setattr(m, 'show_viewport', False) for m in mk]
+    def da():
+        dg = bpy.context.evaluated_depsgraph_get(); X, F, e = luoi_(N.body, dg); q = np.empty(len(X) * 3, np.float32); e.vertices.foreach_get('normal', q); return X[I], (q.reshape(-1, 3) @ np.array(N.body.matrix_world)[:3, :3].T)[I], dg
+    D = do_deo(N); X, nn, dg = da(); che = {}
+    for o in D:
+        V, F, _ = luoi_(o, dg)
+        if not len(V) or (np.linalg.norm(V[:, None, ::1][::max(1, len(V) // 400)] - X[None, ::25], axis=2).min() > .03): continue
+        bv = BVHTree.FromPolygons(V.tolist(), F); che[o] = [i for i in range(len(X)) if bv.ray_cast(X[i], nn[i], .030)[0]]
+    kq = {}
+    for t, b in {**BIEU_CAM, **KHAU_HINH}.items():
+        N.mat(b); bpy.context.view_layer.update(); X, nn, dg = da()
+        for o, J in che.items():
+            V, F, _ = luoi_(o, dg); bv = BVHTree.FromPolygons(V.tolist(), F); to = 0
+            for i in J:
+                if bv.ray_cast(X[i], nn[i], .035)[0] is None: h = bv.ray_cast(X[i], -nn[i], .012); to = max(to, h[3] or 0)
+            if to > .0008: kq.setdefault(o.name, []).append((round(to * 1000, 1), t))
+    N.mat({}); [setattr(m, 'show_viewport', True) for m in mk]
+    for o, v in kq.items(): print('DA_CHOC', ma, o, 'lớn nhất', max(v), 'số trạng thái', len(v), sorted(v)[::-1][:5], flush=True)
+def sau(N):
+    dg = bpy.context.evaluated_depsgraph_get(); V, F = [], []
+    for o in [N.body] + [o for o in N.rig.children_recursive if o.type == 'MESH' and not o.hide_render and 'suit' in o.name]: a, f, _ = luoi_(o, dg); b = len(V); V += a.tolist(); F += [tuple(b + i for i in q) for q in f]
+    bv = BVHTree.FromPolygons(V, F); K = {}
+    for o in do_deo(N):
+        X, _, _ = luoi_(o, dg); X = X[::max(1, len(X) // 1500)]; r = np.zeros(len(X))
+        for i, p in enumerate(X):
+            h = bv.find_nearest(p, .08)
+            if h[0] is not None and (Vector(p) - h[0]).dot(h[1]) < 0: r[i] = h[3]
+        K[o.name] = r
+    return K
+for k in sys.argv[sys.argv.index('--') + 1:]:
+    try:
+        bpy.ops.wm.read_factory_settings(use_empty=True); m = next(m for m in (importlib.import_module(f.stem) for f in sorted(HERE.glob('ng_*.py'))) if hasattr(m, 'n' + k)); N, kw = getattr(m, 'n' + k)(Path(tempfile.mkdtemp())); L = N if isinstance(N, list) else [N]; sc = bpy.context.scene; cao = kw.get('cao', 1.74); kw.get('mac') and kw['mac'](1); bpy.context.view_layer.update()
+        for i, q in enumerate(L):
+            mat_(q, q.ma); ik = CD.ChanIK(q); CD.dang_dung(q, 240); y0 = q.rig.location.copy(); q.rig.keyframe_insert('location', frame=240); sc.frame_set(240); g0 = sau(q)
+            for b in q.rig.pose.bones:
+                if b.name.startswith(('spine', 'neck', 'head', 'clavicle', 'upperarm', 'lowerarm', 'wrist', 'toe', 'root')): b.rotation_mode = 'QUATERNION'; b.keyframe_insert('rotation_quaternion', frame=1); b.keyframe_insert('rotation_quaternion', frame=240)
+            r = q.rig.pose.bones['root']; [r.keyframe_insert(k_, frame=f) for k_ in ('location', 'rotation_quaternion') for f in (1, 240)]; ik.bat(0, 1); ik.bat(0, 240); ik.bat(1, 261); q.rig.location = y0; CD.di(q, ik, 261, 52, nhip=(26, 28, 27)[i % 3], sai=(.60, .54, .57)[i % 3] * cao / 1.78, tay=(1., .8, .9)[i % 3]); q.rig.location = y0; q.rig.keyframe_insert('location', frame=331)
+            for sd in 'LR': ik.dat(sd, (0, 0, 0), 0, 331)
+            CD.dang_dung(q, 330); CD.ngoi(q, ik, 331, 60, kieu=i + int(k) - 1); T_ = {}
+            for f in (268, 275, 281, 288, 355, 365, 391):
+                sc.frame_set(f)
+                for o, v in sau(q).items():
+                    if o in g0 and len(v) == len(g0[o]): w = v - g0[o]; j = int(w.argmax()); T_.setdefault(o, []).append((round(float(w[j]) * 1000), f, int((w > .010).sum())))
+            for o, v in T_.items():
+                if max(v)[0] >= 14: print('CAM_NGUOI', q.ma, o, 'sâu thêm, khung, số đỉnh', max(v), 'đi', max(x for x in v if x[1] < 331), flush=True)
+            print('XONG_DO', q.ma, flush=True)
+    except Exception: traceback.print_exc()
