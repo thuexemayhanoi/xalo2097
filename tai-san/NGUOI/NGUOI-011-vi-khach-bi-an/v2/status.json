@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-011",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 72,
   "so_ban": 1,
   "tam_giac_luoi_goc": 171436,
   "chieu_cao_m": 1.776,
@@ -36,6 +36,37 @@
   "ram_dinh_mib": 2017.1,
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-011",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG, NẶNG NHẤT] Vạt áo dài đâm vào giữa va li khi đứng và đi. Bản sửa cc364a2 chưa đủ: chuyen_dong.py _rong_vat chỉ đo vạt ở tầm bàn tay (0,24 m), còn ở tầm va li vạt rộng 0,318 m, nên theo công thức tay chỉ ra thêm khoảng 22 mm trong khi cần khoảng 120 mm. Sửa: trong phu_kien.py cam (dòng 94), ép phần vạt phía tay cầm vào trong mặt trong của vật khoảng 10 mm suốt chiều cao vật; kèm giảm loe của n011 từ .13 xuống khoảng .05. Chưa thử.",
+    "[RIÊNG, NẶNG] Quai không nằm trong tay. ng_chinh.py n011 (dòng 58): dời cả va li khoảng +48 mm theo x, +16 mm theo y và +33 mm theo z (x từ -.022 thành khoảng +.026, đỉnh quai từ -.022 thành khoảng +.011). Phải làm cùng lúc với việc ép vạt ở trên, vì va li sẽ sát người hơn. Khi ngồi hạ va li thêm 19 mm cho chạm sàn. Chưa thử.",
+    "[MÃ CHUNG] Hở giữa chân mũ và khoác vai, rõ nhất khi cúi. phu_kien.py ao_choang_lung (dòng 30): nâng mép trên zt từ c.z + .012 lên khoảng c.z + .05 để luồn dưới mũ, hàng trên theo xương cổ. Chưa thử.",
+    "[MÃ CHUNG] Gáy mũ có đường nối gồ và khe; gấu sau khoác vai cắt bậc thang phẳng, cứng. phu_kien.py mu_trum (dòng 48 đến 53) gom hết điểm về một đường ở sau: cần khép tròn; ao_choang_lung cần làm mượt gấu.",
+    "[RIÊNG, NHẸ] Dưới lớp khoác vẫn là áo nhiều túi hiện đại nên áo choàng trông như ghép hai món. Bước dài thì vạt sau phồng thành bọc quanh cẳng chân."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 12,
+    "vat_lieu_chi_tiet": 14,
+    "phong_cach": 13,
+    "ky_thuat": 8,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách khung clip đi ngồi và clip biểu cảm, phóng to vùng tay, va li, mũ; so với V1. Không dựng thêm ảnh thử.",
+    "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 277.960 tam giác (tính cả phòng nền), 30.622 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh mũ 1,776 m. Object nhân vật đều có tiền tố mã, chỉ phòng nền dùng NG_nen.",
+    "Va li với vạt áo: đứng yên đã có khoảng 1.200 đỉnh vạt nằm trong hộp, ăn vào 116 mm tính từ mặt trong, gần hết bề dày 135 mm. Khi đi, 12 trong 14 khung đo bị chìm. Nhìn từ sau thấy vạt nuốt một đầu va li.",
+    "Quai va li không nằm trong lòng tay: tâm quai lệch ra ngoài 48 mm và thấp hơn 33 mm so với tâm vòng ngón. Đứng thì hở găng 12 mm, khi đi hở tới 25 mm. Nhìn bảng xoay thấy tay nắm không khí, va li treo bên dưới.",
+    "Tay với vạt áo khi đi: chìm sâu nhất 36 mm (485 đỉnh); lúc ngồi xuống sâu nhất 30 mm. Vạt sau xuyên thùng 89 đến 93 mm khi ngồi. Tệp .blend này chưa có bản sửa của commit cc364a2 (vạt không có khóa ngoi_ghe).",
+    "Mũ trùm: tóc không xuyên mũ ở 12 khung đo. Chân mũ hở khỏi khoác vai: đứng thì trung vị 20 mm, cúi người thì 66 mm; trong clip lúc sắp ngồi thấy lỗ đen sau gáy.",
+    "Găng phủ kín bàn tay. Đốm trắng trên mu tay trái khi ngồi là da găng bắt sáng, không phải da lộ.",
+    "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung; riêng khung vừa chạm đất lướt 33 mm. Đế lún sàn tối đa 11 mm. Vạt không chạm đất, thấp nhất cách sàn 49 mm. Lúc ngồi đế giày đứng yên; mông lún thùng 20 mm.",
+    "15 biểu cảm khác nhau từ 3,1 mm trở lên, chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; O, Ô, U chúm đúng.",
+    "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+    "Thu 160 px và đen trắng: dáng mũ trùm, áo dài, va li sáng đọc ra ngay, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh; không giống nhân vật phim có sẵn nào tôi biết.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim; chưa dựng lại bằng mã đã sửa để xem tay và vạt sau có hết lỗi không."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "164",
+  "cap_nhat": "2026-12-25"
 }

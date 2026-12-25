@@ -1,8 +1,8 @@
 {
   "ma": "NGUOI-010",
   "cap": "V2",
-  "trang_thai": "Chờ QA độc lập",
-  "diem_qa": null,
+  "trang_thai": "Đạt",
+  "diem_qa": 75,
   "so_ban": 1,
   "tam_giac_luoi_goc": 171764,
   "chieu_cao_m": 1.747,
@@ -37,6 +37,37 @@
   "lenh": "MPFB_NHA=... cong-cu/v2/nguoi/chay.sh cong-cu/v2/nguoi/chay_ng.py NGUOI-010",
   "ghi_chu": "Cùng thông số thân và gương mặt với Khải (NGUOI-001), trẻ hơn, thêm ria mép; khăn cổ màu gạch là khăn sau này Khải đeo.",
   "loi_con_lai": [
-    "Quần áo và tóc bám xương, chưa có mô phỏng vải"
-  ]
+    "[MÃ CHUNG, NẶNG NHẤT CỦA MÃ NÀY] Hai vạt khăn đứng cứng trước ngực, nhìn ngang hở 3 đến 6 cm, cúi người cũng không rủ. do_dung.py khan (dòng 74 đến 79): vạt đặt cố định ở yc - .118 và cả khăn gắn cứng xương spine01. Sửa: chiếu từng điểm vạt vào mặt áo rồi đặt cách khoảng 8 mm, gán trọng số theo áo bằng T.trong_so. Chưa thử.",
+    "[MÃ CHUNG] Ria ngả nâu nhạt, thưa, hở giữa nhân trung nên trông như dán, trong khi tóc đen. do_them.py rau_soi (dòng 450): sợi chỉ dày .00010; tăng lên khoảng .00016. Trong ng_chinh.py n010 (dòng 53) tăng số sợi từ 2600 lên khoảng 5000. Chưa thử.",
+    "[RIÊNG] Khăn lau túi sau là tấm trắng phẳng dán lên mông, không ló ra từ túi nào. ng_chinh.py n010: hạ chiều dài, cho vải nhăn, thêm miệng túi hoặc bỏ hẳn.",
+    "[RIÊNG] Áo thợ còn trơn: không thấy túi yếm hay dụng cụ, chưa đọc ra 'đời cũ'. Vật liệu so_mi_ke đã khai trong n010 nhưng không dùng; nên dùng cho áo trong.",
+    "[MÃ CHUNG, NHẸ] Tóc thành khối như mũ, rẽ ngôi lộ một vệt da sáng; mông lún thùng 40 mm khi ngồi."
+  ],
+  "diem_thanh_phan": {
+    "nhan_ra": 17,
+    "ty_le_dang_chuyen_dong": 14,
+    "vat_lieu_chi_tiet": 13,
+    "phong_cach": 12,
+    "ky_thuat": 11,
+    "ho_so": 8
+  },
+  "bang_chung_qa": [
+    "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách khung clip đi ngồi và clip biểu cảm; đặt cạnh ảnh cận mặt của Khải (NGUOI-001) và bản V1. Không dựng thêm ảnh thử.",
+    "Giống Khải: cùng khung mặt, mắt, mũi, cùng khăn màu gạch. Nhìn khoảng 30 tuổi, trẻ hơn Khải một chút; ria mép giúp phân biệt hai người. Đúng yêu cầu.",
+    "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 187.492 tam giác (tính cả phòng nền), 30.980 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,746 m. Object nhân vật đều có tiền tố mã, chỉ phòng nền dùng NG_nen.",
+    "Tay với áo: sạch khi đứng, đi và ngồi yên. Chỉ khung 355 tay trái chìm 11 mm (42 đỉnh), thoáng qua.",
+    "Khăn cổ: khoảng 5% số điểm chìm vào áo hoặc dây yếm, 2% chìm vào da cổ. Trên ảnh không thấy da lộ ra ngoài khăn. Hai vạt trước cách ngực trung vị 34 mm, chỗ xa nhất trên 60 mm.",
+    "Ria bám da ở 11 khung biểu cảm đã đo: gốc cách da 0,5 đến 1,2 mm, không sợi nào hở quá 3 mm.",
+    "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung; riêng khung vừa chạm đất lướt 32 mm. Đế lún sàn tối đa 9 mm. Lúc ngồi xuống đế giày gần như đứng yên (0,5 mm).",
+    "Ngồi: mông lún vào thùng 40 mm, lúc chạm 49 mm. Thùng cứng nên nhìn gần sẽ thấy; trên clip khó nhận ra.",
+    "15 biểu cảm khác nhau từ 3,1 mm trở lên; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn. Chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; O, Ô, U chúm đúng.",
+    "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+    "Thu 160 px và đen trắng: vẫn nhận ra ông thợ mặc yếm, quàng khăn, có ria. Khăn gạch nổi trên nền vải nâu. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+    "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng",
+  "ngay_kiem": "2026-12-25",
+  "lan_kiem": 1,
+  "lo_v2": "164",
+  "cap_nhat": "2026-12-25"
 }

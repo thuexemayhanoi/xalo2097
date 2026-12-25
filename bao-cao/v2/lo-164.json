@@ -1,0 +1,76 @@
+[
+ {
+  "ma": "NGUOI-010",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 14,
+   "vat_lieu_chi_tiet": 13,
+   "phong_cach": 12,
+   "ky_thuat": 11,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách khung clip đi ngồi và clip biểu cảm; đặt cạnh ảnh cận mặt của Khải (NGUOI-001) và bản V1. Không dựng thêm ảnh thử.",
+   "Giống Khải: cùng khung mặt, mắt, mũi, cùng khăn màu gạch. Nhìn khoảng 30 tuổi, trẻ hơn Khải một chút; ria mép giúp phân biệt hai người. Đúng yêu cầu.",
+   "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 187.492 tam giác (tính cả phòng nền), 30.980 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh đầu 1,746 m. Object nhân vật đều có tiền tố mã, chỉ phòng nền dùng NG_nen.",
+   "Tay với áo: sạch khi đứng, đi và ngồi yên. Chỉ khung 355 tay trái chìm 11 mm (42 đỉnh), thoáng qua.",
+   "Khăn cổ: khoảng 5% số điểm chìm vào áo hoặc dây yếm, 2% chìm vào da cổ. Trên ảnh không thấy da lộ ra ngoài khăn. Hai vạt trước cách ngực trung vị 34 mm, chỗ xa nhất trên 60 mm.",
+   "Ria bám da ở 11 khung biểu cảm đã đo: gốc cách da 0,5 đến 1,2 mm, không sợi nào hở quá 3 mm.",
+   "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung; riêng khung vừa chạm đất lướt 32 mm. Đế lún sàn tối đa 9 mm. Lúc ngồi xuống đế giày gần như đứng yên (0,5 mm).",
+   "Ngồi: mông lún vào thùng 40 mm, lúc chạm 49 mm. Thùng cứng nên nhìn gần sẽ thấy; trên clip khó nhận ra.",
+   "15 biểu cảm khác nhau từ 3,1 mm trở lên; gần nhau nhất là ghê tởm với giận, mệt mỏi với buồn. Chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; O, Ô, U chúm đúng.",
+   "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+   "Thu 160 px và đen trắng: vẫn nhận ra ông thợ mặc yếm, quàng khăn, có ria. Khăn gạch nổi trên nền vải nâu. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim. Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT CỦA MÃ NÀY] Hai vạt khăn đứng cứng trước ngực, nhìn ngang hở 3 đến 6 cm, cúi người cũng không rủ. do_dung.py khan (dòng 74 đến 79): vạt đặt cố định ở yc - .118 và cả khăn gắn cứng xương spine01. Sửa: chiếu từng điểm vạt vào mặt áo rồi đặt cách khoảng 8 mm, gán trọng số theo áo bằng T.trong_so. Chưa thử.",
+   "[MÃ CHUNG] Ria ngả nâu nhạt, thưa, hở giữa nhân trung nên trông như dán, trong khi tóc đen. do_them.py rau_soi (dòng 450): sợi chỉ dày .00010; tăng lên khoảng .00016. Trong ng_chinh.py n010 (dòng 53) tăng số sợi từ 2600 lên khoảng 5000. Chưa thử.",
+   "[RIÊNG] Khăn lau túi sau là tấm trắng phẳng dán lên mông, không ló ra từ túi nào. ng_chinh.py n010: hạ chiều dài, cho vải nhăn, thêm miệng túi hoặc bỏ hẳn.",
+   "[RIÊNG] Áo thợ còn trơn: không thấy túi yếm hay dụng cụ, chưa đọc ra 'đời cũ'. Vật liệu so_mi_ke đã khai trong n010 nhưng không dùng; nên dùng cho áo trong.",
+   "[MÃ CHUNG, NHẸ] Tóc thành khối như mũ, rẽ ngôi lộ một vệt da sáng; mông lún thùng 40 mm khi ngồi."
+  ],
+  "nhan_xet": "Đạt ngưỡng 70. Nhìn ra ngay là người nhà của Khải, trẻ hơn, có ria và khăn gạch; dáng đi và ngồi tự nhiên, tay sạch. Dùng được ở trung cảnh và toàn cảnh; tránh góc nghiêng cận khăn và góc sau cận túi quần.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ },
+ {
+  "ma": "NGUOI-011",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 17,
+   "ty_le_dang_chuyen_dong": 12,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 13,
+   "ky_thuat": 8,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh ở cỡ gốc; tách khung clip đi ngồi và clip biểu cảm, phóng to vùng tay, va li, mũ; so với V1. Không dựng thêm ảnh thử.",
+   "Chép .blend ra thư mục khác rồi mở: ảnh đã gói đủ. 277.960 tam giác (tính cả phòng nền), 30.622 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, đỉnh mũ 1,776 m. Object nhân vật đều có tiền tố mã, chỉ phòng nền dùng NG_nen.",
+   "Va li với vạt áo: đứng yên đã có khoảng 1.200 đỉnh vạt nằm trong hộp, ăn vào 116 mm tính từ mặt trong, gần hết bề dày 135 mm. Khi đi, 12 trong 14 khung đo bị chìm. Nhìn từ sau thấy vạt nuốt một đầu va li.",
+   "Quai va li không nằm trong lòng tay: tâm quai lệch ra ngoài 48 mm và thấp hơn 33 mm so với tâm vòng ngón. Đứng thì hở găng 12 mm, khi đi hở tới 25 mm. Nhìn bảng xoay thấy tay nắm không khí, va li treo bên dưới.",
+   "Tay với vạt áo khi đi: chìm sâu nhất 36 mm (485 đỉnh); lúc ngồi xuống sâu nhất 30 mm. Vạt sau xuyên thùng 89 đến 93 mm khi ngồi. Tệp .blend này chưa có bản sửa của commit cc364a2 (vạt không có khóa ngoi_ghe).",
+   "Mũ trùm: tóc không xuyên mũ ở 12 khung đo. Chân mũ hở khỏi khoác vai: đứng thì trung vị 20 mm, cúi người thì 66 mm; trong clip lúc sắp ngồi thấy lỗ đen sau gáy.",
+   "Găng phủ kín bàn tay. Đốm trắng trên mu tay trái khi ngồi là da găng bắt sáng, không phải da lộ.",
+   "Đi: chân trụ trượt tối đa 3,4 mm mỗi khung; riêng khung vừa chạm đất lướt 33 mm. Đế lún sàn tối đa 11 mm. Vạt không chạm đất, thấp nhất cách sàn 49 mm. Lúc ngồi đế giày đứng yên; mông lún thùng 20 mm.",
+   "15 biểu cảm khác nhau từ 3,1 mm trở lên, chớp mắt đều hai bên 3 lần. 16 khẩu hình khác nhau từ 2,3 mm; O, Ô, U chúm đúng.",
+   "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được.",
+   "Thu 160 px và đen trắng: dáng mũ trùm, áo dài, va li sáng đọc ra ngay, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh; không giống nhân vật phim có sẵn nào tôi biết.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim; chưa dựng lại bằng mã đã sửa để xem tay và vạt sau có hết lỗi không."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Vạt áo dài đâm vào giữa va li khi đứng và đi. Bản sửa cc364a2 chưa đủ: chuyen_dong.py _rong_vat chỉ đo vạt ở tầm bàn tay (0,24 m), còn ở tầm va li vạt rộng 0,318 m, nên theo công thức tay chỉ ra thêm khoảng 22 mm trong khi cần khoảng 120 mm. Sửa: trong phu_kien.py cam (dòng 94), ép phần vạt phía tay cầm vào trong mặt trong của vật khoảng 10 mm suốt chiều cao vật; kèm giảm loe của n011 từ .13 xuống khoảng .05. Chưa thử.",
+   "[RIÊNG, NẶNG] Quai không nằm trong tay. ng_chinh.py n011 (dòng 58): dời cả va li khoảng +48 mm theo x, +16 mm theo y và +33 mm theo z (x từ -.022 thành khoảng +.026, đỉnh quai từ -.022 thành khoảng +.011). Phải làm cùng lúc với việc ép vạt ở trên, vì va li sẽ sát người hơn. Khi ngồi hạ va li thêm 19 mm cho chạm sàn. Chưa thử.",
+   "[MÃ CHUNG] Hở giữa chân mũ và khoác vai, rõ nhất khi cúi. phu_kien.py ao_choang_lung (dòng 30): nâng mép trên zt từ c.z + .012 lên khoảng c.z + .05 để luồn dưới mũ, hàng trên theo xương cổ. Chưa thử.",
+   "[MÃ CHUNG] Gáy mũ có đường nối gồ và khe; gấu sau khoác vai cắt bậc thang phẳng, cứng. phu_kien.py mu_trum (dòng 48 đến 53) gom hết điểm về một đường ở sau: cần khép tròn; ao_choang_lung cần làm mượt gấu.",
+   "[RIÊNG, NHẸ] Dưới lớp khoác vẫn là áo nhiều túi hiện đại nên áo choàng trông như ghép hai món. Bước dài thì vạt sau phồng thành bọc quanh cẳng chân."
+  ],
+  "nhan_xet": "Đạt sát ngưỡng 70 nhờ dáng rất dễ nhận ra và chất vải, nhôm, da găng tốt. Va li là món chính của nhân vật nhưng chưa được cầm thật và bị vạt áo xuyên qua. Dùng được ở toàn cảnh, góc trước hoặc trước chéo; tránh góc sau, góc bên phải và cận tay cầm va li cho tới khi dựng lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]
