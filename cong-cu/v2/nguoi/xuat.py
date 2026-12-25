@@ -91,7 +91,7 @@ def ban_nhe(N, ten, tran=12000):
         m = sl.material = sl.material.copy(); L_ = m.node_tree.links
         for l in [l for l in L_ if l.from_socket.name == 'Pointiness']: t = l.to_socket; L_.remove(l); t.default_value = .5
     q.parent = N.rig; a = q.modifiers.new('xuong', 'ARMATURE'); a.object = N.rig; q.hide_render = q.hide_viewport = True; return sum(len(p.vertices) - 2 for p in q.data.polygons), q
-def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None, thoai=THOAI, cao=1.74, xem=False, note=None, bo_goc=1, anh_mat=9, nhe=False, them_anh=None):
+def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None, thoai=THOAI, cao=1.74, xem=False, note=None, bo_goc=1, anh_mat=9, nhe=False, them_anh=None, net=None):
     """Xuất đủ bộ V2 cho một nhân vật hoặc một nhóm biến thể vào thư mục v2/."""
     import chuyen_dong as CD
     Ls = N if isinstance(N, list) else [N]; N = Ls[0]; nh = len(Ls) > 1; ma = N.ma[:9]; out = d / 'v2'; out.mkdir(exist_ok=True); [khoa_hoa_van(q) for q in Ls]; t0 = time.monotonic(); sc = N.sc; P = Phong(N, cao); T = Path(tempfile.mkdtemp()); mac = mac or (lambda i: None); mac(bo_goc); xg = sum(q.rig.location.x for q in Ls) / len(Ls); CAO = []; bpy.context.view_layer.update()
@@ -101,6 +101,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
             if o.type == 'MESH' and not o.hide_render: e = o.evaluated_get(dg).data; a = np.empty(len(e.vertices) * 3, np.float32); e.vertices.foreach_get('co', a); a = a.reshape(-1, 3); mw = np.array(o.matrix_world); z = a @ mw[2, :3] + mw[2, 3]; lo, hi = min(lo, z.min()), max(hi, z.max())
         CAO.append(round(float(hi - lo), 3))
     cao = P.cao = max(CAO); cr = (640, 540) if nh else (960, 540); rs = lambda w, h: (setattr(sc.render, 'resolution_x', w), setattr(sc.render, 'resolution_y', h))
+    if net: [q.mat(BIEU_CAM[net]) for q in Ls]   # nét mặt thường ngày của nhân vật trong ảnh giới thiệu
     if nh: p = Vector((xg, 0, cao * .53)); P.sang(p, 1.25); P.ngam(p, cao * 2.55, -14, 4, 50); P.chup(out / 'preview.png', 960, 640, 18)
     else: p = Vector((0, -.02, cao * .80)); P.sang(p, .62); P.ngam(p, 2.55, -22, 3, 62, 5.6); P.chup(out / 'preview.png', 960, 540, 18)
     fs = []
@@ -114,6 +115,7 @@ def giao(N, d, mac=None, bo=(('Trang phục chính', 1),), spec=None, dien=None,
     if len(bo) > 1:
         for i, (ten, k) in enumerate(bo): mac(k); rs(400, 660); P.than(az=-22 if i % 2 else 22); P.chup(T / f'b{i}.png', 400, 660, 10); fs.append(T / f'b{i}.png')
         ghep_ff(fs, out / 'trang-phuc.jpg', len(bo)); mac(bo_goc); fs = []
+    if net: [q.mat({}) for q in Ls]
     if them_anh: them_anh(P, out)
     for i, q in enumerate(Ls):   # mỗi người trong nhóm một bảng 15 biểu cảm
         P.N = q; fs = []

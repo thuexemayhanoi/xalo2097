@@ -1,0 +1,40 @@
+[
+ {
+  "ma": "NGUOI-006",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 18,
+   "ty_le_dang_chuyen_dong": 10,
+   "vat_lieu_chi_tiet": 14,
+   "phong_cach": 12,
+   "ky_thuat": 7,
+   "ho_so": 7
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc: preview, can-mat, xoay-8-goc, bieu-cam-15, khau-hinh; tách 20 khung biểu cảm, 36 khung đoạn nói, 21 khung đi và ngồi. So với V1.",
+   "Chép .blend ra thư mục khác rồi mở: 7/7 ảnh đã gói. 209.628 tam giác hiện (tính cả phòng nền), 34.186 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, cao 1,73 m. Object nhân vật đều có tiền tố mã.",
+   "Khăn che mặt: bắn tia từ trước vào mặt. Khẩu hình U môi chòi ra ngoài khăn 5,9 mm (172 đỉnh), Ô 3,0 mm (62 đỉnh); 14 khẩu hình còn lại và 15 biểu cảm không lòi. Trong clip lòi quanh khung 155 và 169; nhìn bằng mắt thấy nguyên vành môi màu da nằm trên khăn đỏ. Bảng khau-hinh lòi rõ ở ô 7 và ô 8.",
+   "Khăn không nhúc nhích khi nói: gắn xương hàm nhưng xương hàm không có khóa chuyển động, miệng há bằng cơ mặt.",
+   "Thử sửa trên bản nháp: chép 20 cơ mặt từ da sang khăn thì cả 16 khẩu hình và 15 biểu cảm hết lòi môi.",
+   "15 biểu cảm: khăn che nửa mặt nên chỉ còn mắt và mày. Khoảng 8 nhóm phân biệt được; bình thường với mỉm cười, giận với quát, sợ với hoảng hốt và ngạc nhiên trông gần như một. Hình lưới mặt bên dưới vẫn khác nhau từ 3,1 mm trở lên.",
+   "Tay không xuyên thân áo ở 24 khung đo. Tay chạm túi đồ nghề khi đi và lúc sắp ngồi (nặng nhất khung 281, 54 cặp mặt cắt nhau). Ngồi: túi đồ nghề cắm vào đùi quần (255 đến 304 cặp mặt cắt nhau).",
+   "Đi: chân trụ trượt không quá 3,6 mm mỗi khung, đế lún sàn không quá 9 mm; riêng khung vừa chạm đất (274, 287) bàn chân còn lướt 32 mm, xem clip khó thấy. Ngồi: đế giày đứng yên, quần lún ghế 16 mm, lúc chạm ghế tới 28 mm.",
+   "Xoay thử tay trái 50 độ: áo đi theo, bên phải đứng yên. Rig dùng được. Chớp mắt đều hai bên 3 lần.",
+   "Dựng 1 ảnh thử 300×270 lúc ngồi. Thu 160 px và đen trắng: nhận ra ngay người vùng tuyết bịt mặt, tách khỏi nền.",
+   "Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, chuyển động đủ 24 hình thật mỗi giây (clip thử 12 hình, nhân đôi). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[MÃ CHUNG, NẶNG NHẤT] Môi chòi xuyên khăn khi nói U, Ô; khăn đứng yên khi nói. Tệp cong-cu/v2/nguoi/do_them.py, hàm khan_mat (dòng 457). Dính cả NGUOI-026 (khan_mat) và NGUOI-031 (mat_na gọi khan_mat). Sửa: sau trong_so, với mỗi đỉnh khăn lấy trung bình độ dời của da quanh đó (bán kính 35 mm, trọng số Gauss 10 mm), riêng chiều ra trước lấy giá trị chòi nhất quanh đỉnh × 0,95; lưu thành shape key bc_<cơ> trên khăn và gắn driver y như lông mày trong nen_ng.py co_mat. Bỏ các cơ mắt. Cách này đã thử trên bản nháp, hết lòi ở mọi khẩu hình. Sau đó dựng lại bieu-cam-10s.mp4 và khau-hinh.jpg.",
+   "[MÃ CHUNG, VỪA] Khăn chỉ là nửa ống 224 độ, hai mép cắt đứng sau tai, không vòng ra gáy, không nút buộc; nhìn nghiêng thấy như tấm nhựa úp vào mặt (xoay-8-goc ô 3, 4, 7). Sửa trong khan_mat: kéo góc lên đủ 360 độ hoặc thêm dải buộc và nút sau gáy, tăng nep từ 2,5 lên khoảng 5 mm.",
+   "[MÃ CHUNG, VỪA] Túi đồ nghề cắm vào đùi khi ngồi và chạm tay khi đi. Tệp do_dung.py, hàm day_lung; dính 001, 012, 020, 029. Riêng 006 Excel không đòi túi: bỏ túi, chỉ giữ thắt lưng là xong.",
+   "[RIÊNG] Mặt nhìn khoảng 35 tuổi, da mịn, mày mảnh. Cốt truyện phim 15 gọi là 'ông'. Nên thêm nếp mắt, da sạm lạnh, mày dày hơn.",
+   "[RIÊNG] Có vạt đen thẳng ở hai thái dương dưới mũ, trông như quai nhựa (can-mat). Nên xén tóc mai hoặc cho vành lông phủ xuống.",
+   "[RIÊNG] Áo là áo vải thô có cổ lông; gấu tay và gấu áo trơn nên chữ 'áo lông' chỉ đúng một nửa. Thêm viền lông ở cổ tay và gấu. Miếng vá viền trắng nham nhở, chưa có mũi khâu."
+  ],
+  "nhan_xet": "Chưa đạt, 68. Dáng, mũ lông, khăn đỏ và áo vá rất dễ nhận, đẹp hơn V1 nhiều. Nhưng khăn che mặt là đồ nhận dạng chính mà cứ nói U, Ô là môi lòi ra ngoài, thấy ngay trong clip giao. Sửa khăn rồi dựng lại hai tệp là đủ để chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "ma": "NGUOI-007",
+  "lan_kiem": 1,
+  "diem": {
+   "nhan_ra": 14,
+   "ty_le_dang_chuyen_dong": 15,
+   "vat_lieu_chi_tiet": 11,
+   "phong_cach": 11,
+   "ky_thuat": 9,
+   "ho_so": 8
+  },
+  "loai_ngay": false,
+  "bang_chung": [
+   "Xem cỡ gốc: preview, can-mat, trang-phuc, xoay-8-goc, bieu-cam-15, khau-hinh; tách 20 khung biểu cảm, 15 khung đoạn nói, 21 khung đi và ngồi. So với V1.",
+   "Chép .blend ra thư mục khác rồi mở: 7/7 ảnh đã gói. 109.084 tam giác hiện (tính cả phòng nền), 30.891 sợi tóc, 163 xương, 34 cơ mặt. Hệ mét, đáy z = 0, mặt về -Y, cao 1,71 m. Object đều có tiền tố mã.",
+   "Bộ tả tơi: đếm vật liệu theo mặt lưới. Bộ sạch có 25.264 mặt áo và 13.944 mặt quần; bộ tả tơi cả 39.208 mặt đều là vật liệu áo, vật liệu quần_ta_toi không được dùng. Vì vậy quần xám đổi thành quần xanh nhạt cùng màu áo, thấy rõ ở trang-phuc.jpg và ảnh thử lúc ngồi.",
+   "Nút đổi bộ trang_phuc 1 và 2 chạy đúng: áo, cúc và phần thân ẩn đổi theo.",
+   "15 biểu cảm khác nhau về số đo, khoảng 12 cái đọc ra ngay. Gần nhau: ghê tởm với giận 3,1 mm, quyết tâm với mỉm cười 3,7 mm, sợ với ngạc nhiên. Khẩu hình A, O, Ô, U, I, M-B-P phân biệt được. Chớp mắt đều hai bên 3 lần.",
+   "Tay không xuyên áo ở 24 khung đo, gần nhất cách 0 đến 3 mm lúc ngồi. Đi: chân trụ trượt không quá 3,4 mm mỗi khung, đế lún sàn không quá 9 mm; riêng khung vừa chạm đất (274, 287) bàn chân còn lướt 32 mm, xem clip khó thấy. Ngồi: đế giày đứng yên, quần lún ghế 15 mm, lúc chạm ghế tới 27 mm.",
+   "Cúc áo gắn cứng một xương: lúc cúi người ngồi xuống (khung 350) cúc chìm vào áo tới 15 mm hoặc nổi ra 14 mm.",
+   "Xoay thử tay trái 50 độ: tay áo đi theo, bên phải đứng yên. Rig dùng được.",
+   "Dựng 1 ảnh thử 300×270 bộ tả tơi lúc ngồi: vải rách đi theo người, không thấy da xuyên ngoài chỗ rách.",
+   "Thu 160 px và đen trắng: vẫn ra người đàn ông áo sơ mi, tách khỏi nền. Nguồn MakeHuman/MPFB CC0 có ghi. Không logo, cờ, địa danh.",
+   "Chưa kiểm: khớp miệng với tiếng thật (clip câm), chạy lại script cùng seed, đứng cạnh Trâu Sắt, ánh sáng cảnh phim, chuyển động đủ 24 hình thật mỗi giây (clip thử 12 hình, nhân đôi). Giống người thật chỉ xét bằng mắt, không thấy giống ai nổi tiếng."
+  ],
+  "loi_con_lai": [
+   "[RIÊNG, NẶNG NHẤT] Quần bộ tả tơi đổi từ xám sang xanh nhạt, trông như bộ đồ ngủ, người xem sẽ tưởng là thay đồ khác. Tệp ng_chinh.py, hàm n007 dòng 35: b.data.materials.clear() đưa chỉ số vật liệu của mọi mặt về 0. Sửa: ngay sau vòng append thêm: for p, q in zip(b.data.polygons, a.data.polygons): p.material_index = q.material_index. Rồi dựng lại trang-phuc.jpg. Đọc mã suy ra, chưa dựng thử.",
+   "[RIÊNG, VỪA] Nhân vật là người hay cười nhưng preview, can-mat và trang-phuc đều cau mày, mím môi; ô ghi 'luôn cười' cũng không cười. Chụp ba ảnh này với mim_cuoi hoặc cuoi_lon.",
+   "[RIÊNG, VỪA] Bộ tả tơi chỉ rách vải: mặt, tay, tóc vẫn sạch bóng; lỗ rách ở gối và cổ tay lộ mảng đen kịt; da gối đỏ nâu dễ nhìn nhầm thành vết thương. Thêm bụi lên da, làm tóc rối, làm sáng da ở lỗ rách.",
+   "[RIÊNG, VỪA] Áo sơ mi không có nẹp cúc, túi ngực, đường may cổ tay; từ xa giống áo len cổ chữ V. V1 có túi. Dùng lại so_mi_chi_tiet đã có ở NGUOI-022, cũng hết lỗi cúc trôi.",
+   "[RIÊNG, NHẸ] Tóc trên đỉnh loang đốm nâu sáng, trán rất cao; má và mũi ửng cam."
+  ],
+  "nhan_xet": "Chưa đạt, 68. Người, áo sạch, nụ cười, đi và ngồi đều dùng được. Nhưng yêu cầu riêng duy nhất là áo quần đổi dần sang tả tơi thì bộ thứ hai sai hẳn màu quần. Sửa một dòng mã và chụp lại ảnh là đủ để chấm lại.",
+  "cho_qa": false,
+  "nguoi_kiem": "Người kiểm độc lập, không tham gia dựng"
+ }
+]

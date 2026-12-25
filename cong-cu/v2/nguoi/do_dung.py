@@ -34,7 +34,7 @@ def kinh(s, vien, kinh_, day_, tran=True, tren=()):
         g = R(38 + 284 * i / m) - math.pi / 2; q = Vector((math.cos(g), math.sin(g), 0)); zz = z0 - .012 * (1 + math.cos((i / m - .5) * math.tau)) * .5; h = bv.ray_cast(Vector((0, y0, zz)) + q * .30, -q); p = (h[0] if h[0] else Vector((0, y0, zz)) + q * .09) + q * .010; V += [p + Vector((0, 0, w)) for w in (-.010, .010)]
     V = [mep[1] + Vector((0, 0, w)) for w in (-.008, .008)] + V + [mep[-1] + Vector((0, 0, w)) for w in (-.008, .008)]   # hai đầu dây nối đúng mép gọng
     L.raw(V, [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(m + 2)], 2); o = luoi(s, 'kinh_bao_ho', L, vien, kinh_, day_); k = o.modifiers.new('day', 'SOLIDIFY'); k.thickness = .0014; G.gan_xuong(s, o, 'head'); return o
-def day_lung(s, da_, kl, vai_, z=None):
+def day_lung(s, da_, kl, vai_, z=None, tui=True):
     """Thắt lưng da có túi đồ nghề, búa và cờ lê, gắn vào chậu."""
     o0 = [o for o in s.rig.children if o.type == 'MESH' and any(k in o.name for k in ('suit',)) and not o.hide_render]; V0, F0 = [], []
     for o in o0 or [s.body]: P = G.hinh_goc(s, o); b = len(V0); V0 += [Vector(p) for p in P]; F0 += [tuple(b + i for i in q.vertices) for q in o.data.polygons if max(q.vertices) < (13380 if o is s.body else 1e9)]
@@ -44,10 +44,12 @@ def day_lung(s, da_, kl, vai_, z=None):
     L.raw(V, [(4 * i + j, 4 * ((i + 1) % m) + j, 4 * ((i + 1) % m) + (j + 1) % 4, 4 * i + (j + 1) % 4) for i in range(m) for j in range(4)], 0)
     def goc_(g): p = pt(g, z, .010); q = Vector((math.cos(g), math.sin(g), 0)); return p, Matrix((Vector((-q.y, q.x, 0)), q, Vector((0, 0, 1)))).transposed()
     p, M = goc_(-math.pi / 2); L.box(tuple(p), (.052, .006, .050), .003, 2, M, 1)
-    for g, w, h in ((-2.45, .085, .115), (-.62, .070, .095), (-.18, .060, .13)): p, M = goc_(g); L.box(tuple(p + M @ Vector((0, .016, -h * .42))), (w, .030, h), .008, 3, M, 0); L.box(tuple(p + M @ Vector((0, .020, -.004))), (w * 1.04, .036, .034), .007, 3, M, 2)
-    p, M = goc_(-2.45); L.box(tuple(p + M @ Vector((.012, .016, .040))), (.016, .010, .085), .003, 2, M, 1); L.box(tuple(p + M @ Vector((-.018, .016, .028))), (.012, .012, .075), .004, 2, M, 2); p, M = goc_(-.18); L.box(tuple(p + M @ Vector((0, .018, -.012))), (.022, .018, .10), .006, 3, M, 2); L.box(tuple(p + M @ Vector((0, .018, .043))), (.075, .022, .024), .004, 2, M, 1); o = luoi(s, 'day_lung_do_nghe', L, da_, kl, vai_); o.parent = s.rig; gr = {k: o.vertex_groups.new(name=k) for k in ('root', 'upperleg01.L', 'upperleg01.R')}
+    g1, g2, g3 = (-2.45, -.62, -.18) if s.ma == 'NGUOI-001' else (2.62, .52, .10)   # túi đeo lệch ra sau hông: ngồi không cắm vào đùi
+    for g, w, h in ((g1, .085, .115), (g2, .070, .095), (g3, .060, .13)) if tui else (): p, M = goc_(g); L.box(tuple(p + M @ Vector((0, .016, -h * .42))), (w, .030, h), .008, 3, M, 0); L.box(tuple(p + M @ Vector((0, .020, -.004))), (w * 1.04, .036, .034), .007, 3, M, 2)
+    if tui: p, M = goc_(g1); L.box(tuple(p + M @ Vector((.012, .016, .040))), (.016, .010, .085), .003, 2, M, 1); L.box(tuple(p + M @ Vector((-.018, .016, .028))), (.012, .012, .075), .004, 2, M, 2); p, M = goc_(g3); L.box(tuple(p + M @ Vector((0, .018, -.012))), (.022, .018, .10), .006, 3, M, 2); L.box(tuple(p + M @ Vector((0, .018, .043))), (.075, .022, .024), .004, 2, M, 1)
+    o = luoi(s, 'day_lung_do_nghe', L, da_, kl, vai_); o.parent = s.rig; gr = {k: o.vertex_groups.new(name=k) for k in ('root', 'upperleg01.L', 'upperleg01.R')}
     for v in o.data.vertices:   # túi treo: phần dưới lưng quần đi theo đùi khi ngồi, không chìm vào chân
-        w = .72 * max(0., min(1., (z - .026 - v.co.z) / .055)); gr['root'].add([v.index], 1 - w, 'REPLACE'); w and gr['upperleg01.' + ('L' if v.co.x > 0 else 'R')].add([v.index], w, 'REPLACE')
+        w = (.72 if s.ma == 'NGUOI-001' else .35) * max(0., min(1., (z - .026 - v.co.z) / .055)); gr['root'].add([v.index], 1 - w, 'REPLACE'); w and gr['upperleg01.' + ('L' if v.co.x > 0 else 'R')].add([v.index], w, 'REPLACE')
     q = o.modifiers.new('xuong', 'ARMATURE'); q.object = s.rig; o.modifiers.move(len(o.modifiers) - 1, 0); return o
 def khan(s, m, day=1.0, ten='khan_co', che=False, seed=3, long_=0., ha=0.):
     """Khăn quàng dày quấn hai vòng, lộn xộn có nếp; che=True kéo lên tới mũi."""

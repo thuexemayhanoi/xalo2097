@@ -454,16 +454,33 @@ def tai_nghe(s, nhua, dem, kl):
     zt = bv.ray_cast(Vector((0, c.y + .012, c.z + .5)), Vector((0, 0, -1)))[0].z + .010; V = []
     for i in range(33): a = math.pi * i / 32; x = (ex[1].x + .030) * math.cos(a); V.append(Vector((x, c.y + .012, z + (zt - z) * math.sin(a) ** .62)))
     L.tube(V, .0065, 8, 0); L.tube([V[0], Vector((ex[1].x + .034, c.y - .020, z - .030)), Vector((.055, c.y - .098, z - .062)), Vector((.022, c.y - .118, z - .060))], .0022, 6, 2); L.ell((.018, c.y - .120, z - .060), (.018, .012, .012), None, 1); return bo_xuong(s, luoi(s, 'tai_nghe', L, nhua, dem, kl), 'head')
+def theo_da(s, o, ra=.95, r_=.035, g_=.010):
+    """Vải áp mặt đi theo cơ mặt: mỗi đỉnh lấy độ dời trung bình của da quanh nó, riêng chiều ra trước lấy chỗ da chòi nhất nên môi không chọc qua vải."""
+    P = G.hinh_goc(s)[:13380]; X = G.hinh_goc(s, o); kd = KDTree(len(P)); [kd.insert(Vector(p), i) for i, p in enumerate(P)]; kd.balance(); B = [[(i, math.exp(-(d / g_) ** 2 / 2), d) for _, i, d in kd.find_range(Vector(p), r_)] or [(kd.find(Vector(p))[1], 1., 0.)] for p in X]; a = np.empty(len(o.data.vertices) * 3); o.data.vertices.foreach_get('co', a); a = a.reshape(-1, 3); n = 0
+    if not o.data.shape_keys: o.shape_key_add(name='Basis', from_mix=False)
+    for u in G.DON_VI:
+        if not u.startswith(('mouth', 'nose', 'neck')): continue
+        D = s.delta[u]; O = np.array([sum(D[i] * w for i, w, _ in b) / sum(w for _, w, _ in b) for b in B]); O[:, 1] = np.minimum(O[:, 1], [min([D[i][1] * ra for i, _, d in b if d < .016] or [0]) for b in B])
+        if np.abs(O).max() < 2e-4: continue
+        k = o.shape_key_add(name='bc_' + u, from_mix=False); k.data.foreach_set('co', (a + O).ravel()); k.slider_max = 1.5; dr = k.driver_add('value').driver; dr.type = 'SUM'; v = dr.variables.new(); v.targets[0].id_type = 'KEY'; v.targets[0].id = s.body.data.shape_keys; v.targets[0].data_path = f'key_blocks["bc_{u}"].value'; n += 1
+    print('VAI_MAT', s.ma, o.name, 'cơ', n, flush=True); return o
+def bo_toc_mai(s, truoc=.060, tren=.050):
+    """Bỏ tóc mai trước tai dưới vành mũ (tóc sợi và phần da đầu nhuộm), khỏi thành vệt đen thẳng ở thái dương."""
+    L, _ = G.moc_mat(s); cd = s.toc.data; n = len(cd.curves); a = np.empty(len(cd.points) * 3, np.float32); cd.position_data.foreach_get('vector', a); g = a.reshape(n, -1, 3)[:, 0]; I = np.nonzero((g[:, 1] < L.y + truoc) & (g[:, 2] < L.z + tren))[0]; len(I) and cd.remove_curves(indices=[int(i) for i in I]); P = G.hinh_goc(s); at = s.body.data.attributes.get('da_dau')
+    if at: [setattr(at.data[i], 'value', 0.) for i in np.nonzero((P[:, 1] < L.y + truoc + .006) & (P[:, 2] < L.z + tren + .006))[0]]
+    print('TOC_MAI', s.ma, len(I), flush=True)
 def khan_mat(s, mt, ten='khan_mat', tren=.022, duoi=.13, off=.006, nep=.0025):
     """Khăn hoặc mặt nạ vải che từ sống mũi xuống cổ, gắn hàm để động theo miệng."""
-    bv, c, d = _dau(s, False); L, Rr = G.moc_mat(s); z0 = L.z - tren; n, m = 46, 16; V = []
+    bv, c, d = _dau(s, False); L, Rr = G.moc_mat(s); z0 = L.z - tren; n, m = 72, 16; V = []
     for j in range(m + 1):
         t = j / m; z = z0 - duoi * t
-        for i in range(n + 1): a = R(-112 + 224 * i / n); q = Vector((math.sin(a), -math.cos(a), 0)); o = Vector((0, c.y - .012, z)); h = bv.ray_cast(o + q * .4, -q)[0]; r = (h - o).length if h else .07; V.append([o, q, r])
+        for i in range(n + 1):
+            do = -178 + 356 * i / n; a = R(do); x_ = max(0, min(1, (abs(do) - 74) / 52)); q = Vector((math.sin(a), -math.cos(a), 0)); o = Vector((0, c.y - .012, z - .052 * x_ * x_ * (3 - 2 * x_) * (1 - t) ** 1.2));   # mép trên hạ dần dưới tai, vòng ra buộc sau gáy
+            h = bv.ray_cast(o + q * .4, -q)[0]; r = (h - o).length if h else .07; V.append([o, q, r])
     Rm = np.array([v[2] for v in V]).reshape(m + 1, n + 1)
     for _ in range(4): Rm = np.maximum(Rm, (np.pad(Rm, ((0, 0), (1, 0)), 'edge')[:, :-1] + np.pad(Rm, ((0, 0), (0, 1)), 'edge')[:, 1:]) / 2)
     for j in range(1, m + 1): Rm[j] = np.maximum(Rm[j], Rm[j - 1] * .965)
     P = [o + q * (Rm[k // (n + 1), k % (n + 1)] + off + nep * math.sin((k % (n + 1)) * .9 + (k // (n + 1)) * .7)) for k, (o, q, _) in enumerate(V)]; b = vat(s, ten, P, [(j * (n + 1) + i, (j + 1) * (n + 1) + i, (j + 1) * (n + 1) + i + 1, j * (n + 1) + i + 1) for j in range(m) for i in range(n)], mt, min_=1, day=.0022)
     zc = c.z - 2.1 * d
     def sua(p, w): t = max(0, min(1, (zc + .03 - p.z) / .06)); h = max(0, min(1, (p.z - (L.z - 1.2 * d)) / .04)); return {'head': (1 - t) * (.55 + .45 * h), 'jaw': (1 - t) * .45 * (1 - h), 'neck02': t * .5, 'neck01': t * .5}
-    return trong_so(s, b, False, True, sua)
+    return theo_da(s, trong_so(s, b, False, True, sua) or b)
