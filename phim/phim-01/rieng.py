@@ -491,3 +491,7 @@ def troi_sao(so=1500):
     V, F, g = [], [], random.Random(9)
     for i in range(so): a, h = g.uniform(0, 6.2832), math.asin(g.uniform(.05, 1)); D = 2400; p = Vector((D * math.cos(a) * math.cos(h), D * math.sin(a) * math.cos(h), D * math.sin(h))); s = D * .00045 * (1 + 2.2 * g.random() ** 5); q = p.to_track_quat('Z', 'Y'); c = len(V); V += [p + q @ Vector(v) for v in ((-s, 0, 0), (0, -s, 0), (s, 0, 0), (0, s, 0))]; F.append((c, c + 1, c + 2, c + 3))
     o = luoi('sao', V, F, vl('sao', (.85, .92, 1.), .5, sang=26.)); o.visible_shadow = o.visible_diffuse = o.visible_glossy = False
+def den_duoi_vang(cha):
+    """Hai đèn vàng treo góc sau thùng, nhìn từ xa thành hai chấm."""
+    m = vl('duoi_vang', (1., .46, .10), .4, sang=26.); [tru('den_duoi', .11, .08, (s * 1.02, 3.62, 2.0), m, 1, cha, (90, 0, 0), k=16) for s in (-1, 1)]
+    for s in (-1, 1): l = bpy.data.lights.new('den_duoi', 'POINT'); l.energy = 60; l.color = (1, .5, .16); l.shadow_soft_size = .1; o = bpy.data.objects.new('den_duoi', l); bpy.context.scene.collection.objects.link(o); o.parent = cha; o.location = (s * 1.02, 3.85, 1.9)
