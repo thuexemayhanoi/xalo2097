@@ -5,7 +5,7 @@ set -e; B=$1; K=$2; D=$3; R=$4; W=${5:-1280}; H=${6:-720}; P=${7:-16}; M=${8:-3}
 TRONG=$(df -Pm "$D" | awk 'NR==2{print $4}'); [ "$TRONG" -gt 6000 ] || { echo "HET CHO: còn $TRONG MB, cần 6000"; exit 3; }
 # tờ khai đổi thì khung cũ không còn đúng: xóa để quay lại từ đầu
 DAU=$(cat "$K" | md5sum | cut -d" " -f1)-$W-$H-$P-$M-$T; [ "$DAU" = "$(cat "$D/dau.txt" 2>/dev/null)" ] || { rm -f "$D"/moc*_*.* "$D"/moc.json "$D"/vt_*.exr "$D"/lop_*.png "$D"/bong*_*.png; echo "$DAU" > "$D/dau.txt"; }
-$B -b --factory-startup -P $Q/xep.py -- $K $D/canh.blend | grep "^XEP\|rror" 
+cp "$K" "$D/to_khai.json"; $B -b --factory-startup -P $Q/xep.py -- $K $D/canh.blend | grep "^XEP\|rror" 
 N=$(python3 -c "import json;k=json.load(open('$K'));print(round(k['giay']*k.get('fps',24)))")
 [ -s $D/moc.json ] || { rm -f $D/moc_*.png; $B -b $D/canh.blend -P $Q/moc.py -- $D $W $H $P 1 $N $M vitri | grep "^VITRI\|rror"; python3 $Q/chon_moc.py $D $M; }
 $B -b $D/canh.blend -P $Q/moc.py -- $D $W $H $P 1 $N $M moc | grep "^MOC\|rror"

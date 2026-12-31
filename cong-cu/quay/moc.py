@@ -34,7 +34,13 @@ if che in ('vitri', 'ca'):
     bo = [o for o in sc.objects if o.type == 'LIGHT' or trong(o)]; print('BO', len(bo), [o.name for o in bo if o.type != 'LIGHT'][:8])
     for o in bo: o.hide_render = True
     r.resolution_x, r.resolution_y = W * 2, H * 2; c.samples = 1; c.use_adaptive_sampling = False; c.use_denoising = False; c.max_bounces = 0; c.pixel_filter_type = 'BOX'; c.filter_width = .01
+    ck = None
     for f in range(a, b + 1):
+        kh = json.dumps([[round(x, 6) for x in h] for h in T['cam'][f]['V'] + T['cam'][f]['P']])
+        if ck and ck[0] == kh:   # máy đứng yên: nối cứng tệp cũ
+            if not os.path.exists(f'{D}/vt_{f:04d}.exr'): os.link(f'{D}/vt_{ck[1]:04d}.exr', f'{D}/vt_{f:04d}.exr')
+            continue
+        ck = (kh, f)
         if os.path.exists(f'{D}/vt_{f:04d}.exr') and f != b: continue
         sc.frame_set(f); fo.file_slots[0].path = 'vt_'; r.filepath = f'{D}/bo.png'; t = time.time(); bpy.ops.render.render(write_still=False); T['giay_vitri'].append(round(time.time() - t, 2))
     print('VITRI tb', sum(T['giay_vitri']) / max(len(T['giay_vitri']), 1), flush=True)

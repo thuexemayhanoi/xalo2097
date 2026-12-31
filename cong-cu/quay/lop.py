@@ -14,23 +14,26 @@ for o in bpy.data.objects:  # gồm cả vật trong bộ sưu tập nhân bản
     M = [x.material for x in o.material_slots if x.material and x.material.node_tree]
     if M and all(any(k.type == 'BSDF_TRANSPARENT' for k in x.node_tree.nodes) for x in M): o.hide_render = True; continue
     o.is_holdout = True; che.append(o)
-r.use_border = True; r.use_crop_to_border = False; T = []; V = {}
+r.use_border = True; r.use_crop_to_border = False; T = []; V = {}; XA = {}
 for f in range(a, b + 1, st):
-    sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); X, Y = [], []
+    sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); X, Y, Z = [], [], []
     for o in dong:
+        if o.hide_render: continue
         e = o.evaluated_get(dg)
         for k in e.bound_box:
             p = e.matrix_world @ Vector(k)
             for q in (p, Vector((p.x, p.y, max(p.z - .1, 0)))):
                 v = wc(sc, sc.camera, q)
-                if v.z > .05: X.append(v.x); Y.append(v.y)
+                if v.z > .05: X.append(v.x); Y.append(v.y); Z.append(v.z)
     if not X: continue
+    XA[f] = round(sum(Z) / len(Z), 2)
     lx = (max(X) - min(X)) * .22; ly = (max(Y) - min(Y)) * .06
     r.border_min_x = max(0, min(min(X) - lx, .99)); r.border_max_x = min(1, max(max(X) + lx, .01)); r.border_min_y = max(0, min(Y) - ly); r.border_max_y = min(1, max(Y) + ly)
     if r.border_max_x <= r.border_min_x or r.border_max_y <= r.border_min_y: continue
     V[f] = (r.border_min_x, r.border_max_x, r.border_min_y, r.border_max_y)
     if os.path.exists(f'{D}/lop_{f:04d}.png'): continue
     r.filepath = f'{D}/lop_{f:04d}.png'; t = time.time(); bpy.ops.render.render(write_still=True); T.append(round(time.time() - t, 1)); print('LOP', f, T[-1], round((r.border_max_x - r.border_min_x) * (r.border_max_y - r.border_min_y), 3), flush=True)
+json.dump(XA, open(f'{D}/xa.json', 'w'))
 # bóng: tỉ lệ giữa nền có vật động (máy quay không thấy vật) và nền không có, ảnh nhỏ cùng hạt ngẫu nhiên
 for o in che: o.is_holdout = False
 r.film_transparent = False; r.resolution_percentage = 25; c.samples = 12; c.use_adaptive_sampling = False; c.max_bounces = 2; c.sample_clamp_indirect = 1; r.image_settings.color_mode = 'RGB'; B = []
