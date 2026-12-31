@@ -21,7 +21,7 @@ def lay(m):
 K = np.ones((3, 3), np.uint8)
 def ho(P): return np.array([cv2.morphologyEx((~x).astype(np.uint8), cv2.MORPH_OPEN, K).mean() * 100 for x in P])
 moc = sorted({round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)}); P = np.any([lay(m) for m in moc], 0); L = [ho(P).max()]
-while ho(P).max() > .3 and len(moc) < NN:
+while (ho(P).max() > .3 and len(moc) < NN) or (ho(P).max() > 1.2 and len(moc) < NN + 6):   # máy quay sát vật thì thêm khung mốc, đỡ vệt nhòe ở mép
     m = min((x for x in S if x not in moc), key=lambda x: ho(P | lay(x)).sum()); P2 = P | lay(m)
     if ho(P).sum() - ho(P2).sum() < .05: break
     moc = sorted(moc + [m]); P = P2; L.append(ho(P).max())

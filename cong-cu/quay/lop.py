@@ -37,10 +37,27 @@ json.dump(XA, open(f'{D}/xa.json', 'w'))
 # bóng: tỉ lệ giữa nền có vật động (máy quay không thấy vật) và nền không có, ảnh nhỏ cùng hạt ngẫu nhiên
 for o in che: o.is_holdout = False
 r.film_transparent = False; r.resolution_percentage = 25; c.samples = 12; c.use_adaptive_sampling = False; c.max_bounces = 2; c.sample_clamp_indirect = 1; r.image_settings.color_mode = 'RGB'; B = []
+def dung_yen():
+    """Máy quay và ánh sáng đứng yên: nền không có vật động chỉ cần render một lần rồi cắt ra cho từng khung."""
+    F = list(V)[::2]; M = []
+    for f in (F[0], F[len(F) // 2], F[-1]): sc.frame_set(f); M.append([x for h in sc.camera.matrix_world for x in h] + [sc.camera.data.lens])
+    if max(abs(x - y) for m in M for x, y in zip(m, M[0])) > 1e-6: return False
+    import numpy as np
+    def doc(p): i = bpy.data.images.load(p); i.colorspace_settings.name = 'Non-Color'; w, h = i.size; A = np.array(i.pixels[:], np.float32).reshape(h, w, 4); bpy.data.images.remove(i); return A
+    r.border_min_x = r.border_min_y = 0; r.border_max_x = r.border_max_y = 1; A = []
+    for f in (F[0], F[len(F) // 2], F[-1]): sc.frame_set(f); r.filepath = f'{D}/nen_{f:04d}.png'; bpy.ops.render.render(write_still=True); A.append(doc(r.filepath))
+    if max(np.abs(x - A[0]).mean() for x in A) > .003: return False   # ánh sáng có đổi
+    h, w = A[0].shape[:2]
+    for f in F:
+        x0, x1, y0, y1 = V[f]; q = x1 - x0; X0, X1 = max(0, x0 - q * .5), min(1, x1 + q * .5); Y0, Y1 = max(0, y0 - .34), min(1, y1 + .04)
+        I = np.zeros_like(A[0]); I[..., 3] = 1; s_ = np.s_[int(Y0 * h):int(Y1 * h), int(X0 * w):int(X1 * w)]; I[s_] = A[0][s_]
+        i = bpy.data.images.new('b', w, h); i.colorspace_settings.name = 'Non-Color'; i.pixels[:] = I.ravel(); i.filepath_raw = f'{D}/bongb_{f:04d}.png'; i.file_format = 'PNG'; i.save(); bpy.data.images.remove(i)
+    print('BONG nền đứng yên, dùng chung', len(F), flush=True); return True
 for ten in 'ab':
     for o in dong:
         if ten == 'a': o.visible_camera = False
         else: o.driver_remove('hide_render'); o.hide_render = True
+    if ten == 'b' and len(V) > 6 and dung_yen(): continue
     for f, (x0, x1, y0, y1) in list(V.items())[::2]:
         p = f'{D}/bong{ten}_{f:04d}.png'
         if os.path.exists(p): continue

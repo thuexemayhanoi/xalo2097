@@ -2,8 +2,8 @@
 
 - Lệnh của chủ dự án: "Quay phim 1". 103 tờ khai ở `phim/phim-01/to-khai/`, sinh từ `khai.py` và `rieng.py`, đã xem phác đủ.
 - Hàng đợi: `python3 cong-cu/quay/quay_phim.py <blender 4.3.2> phim/phim-01 <thư mục tạm> --song 3 --luong 2 --day`. Ngắt lúc nào chạy lại lệnh đó là quay tiếp; góc nào đổi tờ khai thì tự quay lại. Góc xong ở `phim/phim-01/goc/`, số đo thời gian ở `goc/so.json`.
-- Đã đo: 6 góc đầu mất 91 phút khi chạy 3 góc song song trên 4 nhân.
-- Phải quay lại: 01c (thêm ghế thấp, trước đó Khải ngồi giữa không khí).
+- Đã đo: 13 góc đầu mất 3 giờ 40 phút khi chạy 3 góc song song trên 4 nhân.
+- Phải quay lại: 01c (thêm ghế thấp, tự quay lại vì tờ khai đổi); 02a (mép hình nhòe vì máy quay sát động cơ, nay `chon_moc.py` thêm khung mốc: xóa `goc/02a.mp4` rồi chạy lại hàng đợi).
 - Sau khi đủ 103 góc: ghép bằng `cong-cu/quay/ghep_phim.py` với `to-khai/ghep.json` và `to-khai/phu-de.json`, đo tiếng và hình, chấm độc lập từ 70, gửi chủ dự án. Mô tả video phải có dòng ghi công trong `phim/phim-01/NGUON.md`.
 
 # Checkpoint làm phim (25/12/2026)
