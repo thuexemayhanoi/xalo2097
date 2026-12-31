@@ -404,11 +404,11 @@ def cong_do(B):
 def tam_op(vt, xoay): """Tấm thép đang được áp vào sườn xe."""; e = goc('tam_op', vt, xoay); hop('tam_op', (1.5, .03, .62), (0, 0, .31), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 0, e); [tru('bl', .02, .02, (x, -.022, z), THEP(), 0, e, (90, 0, 0), k=6) for x in (-.65, 0, .65) for z in (.06, .56)]; duong_han([(-.75, -.016, .28), (-.05, -.016, .28)], .010, 0, e, moi=True); return e
 def vet_son(vt, xoay=0, cha=None):
     """Mảng sơn cam mới quét cạnh màu cũ trên hông cabin."""
-    e = goc('vet_son', vt, (0, 0, xoay), cha); r = random.Random(8); m = vl('son_moi', (.36, .080, .012), .30, .0, ban=.12, bump=.04)
+    e = goc('vet_son', vt, (0, 0, xoay), cha); r = random.Random(8); MS = [vl(f'son_moi{i}', c, .34, .0, mau2=(.20, .042, .010), co=9 + 4 * i, ban=.30, bump=.30) for i, c in enumerate(((.36, .080, .012), (.30, .062, .011), (.41, .096, .016)))]
     for i in range(7):
         y = r.uniform(-.1, .1); z = .04 + i * .062; L = .66 + r.uniform(-.10, .10); k = 26; V = []
         for j in range(k + 1): t = j / k; w = .034 * (1 if t < .8 else 1 - (t - .8) * 2.4) + r.uniform(-.002, .002); V += [(-.018 - .002 * math.sin(j * .9), y + (t - .5) * L, z + s * w + .004 * math.sin(j * .5 + i)) for s in (-1, 1)]
-        luoi('net_son', V, [(2 * j, 2 * j + 2, 2 * j + 3, 2 * j + 1) for j in range(k)], m, 0, e, True)
+        luoi('net_son', V, [(2 * j, 2 * j + 2, 2 * j + 3, 2 * j + 1) for j in range(k)], MS[i % 3], 0, e, True)
     return e
 def hop_son(vt):
     e = goc('hop_son', vt); hop('ghe_dau', (.42, .42, .05), (0, 0, -.03), GO(), 0, e); [hop('chan_gd', (.04, .04, .86), (x * .17, y * .17, -.48), GO(), 0, e) for x in (-1, 1) for y in (-1, 1)]; tru('vo_son', .085, .17, (0, 0, .085), THEP(), 0, e, day=False, r2=.085); tru('day_son', .083, .01, (0, 0, .01), THEP(), 0, e); tru('mat_son', .082, .004, (0, 0, .125), vl('son_moi', (.62, .13, .012), .26, .0, ban=.12, bump=.04), 0, e); ong('vanh_son', [(.086 * math.cos(a / 40 * 6.2832), .086 * math.sin(a / 40 * 6.2832), .17) for a in range(40)], .004, THEP(), 0, e, kin=True); [hop('giot_son', (.012, .012, .03 + .02 * i), (.086 * math.cos(2.5 + i * .5), .086 * math.sin(2.5 + i * .5), .14 - .01 * i), VL['son_moi'], 0, e, vat=.004) for i in range(4)]; tru('nap_son', .088, .008, (.15, -.12, -.001), THEP(), 0, e); hop('can_choi', (.02, .20, .014), (.03, -.10, .185), GO(), 0, e, (24, 0, 10)); hop('long_choi', (.05, .06, .014), (.012, .005, .14), DEN(), 0, e, (24, 0, 10)); return e
@@ -495,3 +495,8 @@ def den_duoi_vang(cha):
     """Hai đèn vàng treo góc sau thùng, nhìn từ xa thành hai chấm."""
     m = vl('duoi_vang', (1., .46, .10), .4, sang=26.); [tru('den_duoi', .11, .08, (s * 1.02, 3.62, 2.0), m, 1, cha, (90, 0, 0), k=16) for s in (-1, 1)]
     for s in (-1, 1): l = bpy.data.lights.new('den_duoi', 'POINT'); l.energy = 60; l.color = (1, .5, .16); l.shadow_soft_size = .1; o = bpy.data.objects.new('den_duoi', l); bpy.context.scene.collection.objects.link(o); o.parent = cha; o.location = (s * 1.02, 3.85, 1.9)
+def pho_nam(day=560):
+    """Phố gốc chỉ có thành phố xa ở phía bắc: soi hai khối đó sang phía nam, dùng chung dữ liệu lưới."""
+    for t in ('CANH-004_khu_quan_3', 'CANH-004_khu_quan_4'):
+        o = bpy.data.objects[t]; n = o.copy(); bpy.context.scene.collection.objects.link(n); n.parent = None
+        n.matrix_world = Matrix.Translation((0, day, 0)) @ Matrix.Rotation(math.pi, 4, 'Z') @ o.matrix_world
