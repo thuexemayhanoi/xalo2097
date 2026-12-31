@@ -1,4 +1,9 @@
-# Checkpoint phim 1 (31/12/2026): ĐANG QUAY
+# Checkpoint phim 1 (31/12/2026): TẠM DỪNG
+
+- Chủ dự án bảo ngừng ngày 31/12/2026. Hàng đợi đã tắt. Chỉ quay tiếp khi chủ dự án bảo.
+- Đã có 20 trên 103 góc trong `phim/phim-01/goc/`: 01a đến 01f, 02a đến 02g, 03a đến 03d, 03f, 03g, 04a. Trong đó 01c và 02a phải quay lại.
+- Chưa xem hình: 02e, 03a, 03b, 03c, 03d, 03f, 03g, 04a.
+- Dở dang khi dừng: 03e, 03h, 04b. Trước khi chạy lại phải xóa tệp `dung` trong thư mục tạm của hàng đợi.
 
 - Lệnh của chủ dự án: "Quay phim 1". 103 tờ khai ở `phim/phim-01/to-khai/`, sinh từ `khai.py` và `rieng.py`, đã xem phác đủ.
 - Hàng đợi: `python3 cong-cu/quay/quay_phim.py <blender 4.3.2> phim/phim-01 <thư mục tạm> --song 3 --luong 2 --day`. Ngắt lúc nào chạy lại lệnh đó là quay tiếp; góc nào đổi tờ khai thì tự quay lại. Góc xong ở `phim/phim-01/goc/`, số đo thời gian ở `goc/so.json`.
