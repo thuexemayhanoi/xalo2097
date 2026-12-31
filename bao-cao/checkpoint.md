@@ -1,3 +1,11 @@
+# Checkpoint phim 1 (31/12/2026): ĐANG QUAY
+
+- Lệnh của chủ dự án: "Quay phim 1". 103 tờ khai ở `phim/phim-01/to-khai/`, sinh từ `khai.py` và `rieng.py`, đã xem phác đủ.
+- Hàng đợi: `python3 cong-cu/quay/quay_phim.py <blender 4.3.2> phim/phim-01 <thư mục tạm> --song 3 --luong 2 --day`. Ngắt lúc nào chạy lại lệnh đó là quay tiếp; góc nào đổi tờ khai thì tự quay lại. Góc xong ở `phim/phim-01/goc/`, số đo thời gian ở `goc/so.json`.
+- Đã đo: 6 góc đầu mất 91 phút khi chạy 3 góc song song trên 4 nhân.
+- Phải quay lại: 01c (thêm ghế thấp, trước đó Khải ngồi giữa không khí).
+- Sau khi đủ 103 góc: ghép bằng `cong-cu/quay/ghep_phim.py` với `to-khai/ghep.json` và `to-khai/phu-de.json`, đo tiếng và hình, chấm độc lập từ 70, gửi chủ dự án. Mô tả video phải có dòng ghi công trong `phim/phim-01/NGUON.md`.
+
 # Checkpoint làm phim (25/12/2026)
 
 - Kịch bản V1: 55/55, 0 lỗi theo `cong-cu/kich_ban/kiem.py`, kết phim khớp cốt truyện đã duyệt; tổng 2122 phút dự kiến. Chưa có người đọc độc lập trọn bộ.
@@ -8,8 +16,6 @@
 - Chủ dự án chốt 25/12/2026: mỗi phim 10 đến 12 phút, không có card NVIDIA, dựng bằng CPU.
 - Lời thoại phim 1: `phim/phim-01/loi-thoai.md`, 108 câu, dùng đủ. Góc quay: `phim/phim-01/goc-quay.md`, 103 góc, 10 phút 50 giây, 61 góc động; kiểm bằng `cong-cu/quay/kiem_goc.py`.
 - Đĩa: bản đồ vị trí tạm khoảng 3 đến 4 GB một cảnh 4 giây; `quay.sh` tự xóa khi đủ khung và dừng khi còn dưới 6 GB.
-- TẠM DỪNG: chủ dự án dặn chưa làm phim (25/12/2026). Chỉ quay khi có lệnh mới.
-- Kế tiếp khi có lệnh: sửa diễn xuất Khải, viết tờ khai và quay 103 góc của phim 1 theo `phim/phim-01/goc-quay.md`.
 - Không dùng GitHub Actions để render phim: điều khoản chỉ cho việc phần mềm.
 - Chờ quyết hoặc sửa: giọng GIONG-009 và GIONG-013 ghi nữ trong khi nhân vật dựng nam; GIONG-020; GIONG-008; chưa có âm thanh điệu huýt sáo bốn câu của cha; các mục "Món còn thiếu" cuối mỗi kịch bản.
 

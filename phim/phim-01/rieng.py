@@ -504,3 +504,8 @@ def pho_nam():
     r = random.Random(5)
     for i in range(9):   # đèn đường xa dần
         for s_ in (-1, 1): hop('den_xa', (.5, .5, .25), (s_ * 5.4, -40 - 26 * i, 6.2), vl('den_xa', (1., .62, .28), .4, sang=9.), 0, None); hop('cot_xa', (.12, .12, 6.2), (s_ * 5.6, -40 - 26 * i, 3.1), GI(), 0, None)
+def ghe_thap(vt, xoay=0, cao=.27):
+    """Ghế thấp của thợ: mặt gỗ tròn, ba chân ống gỉ, vòng giằng."""
+    e = goc('ghe_thap', vt, (0, 0, xoay)); tru('mat_ghe', .17, .035, (0, 0, cao - .0175), GO(), 0, e, vat=.008); tru('vanh_ghe', .145, .02, (0, 0, cao - .045), GI(), 0, e)
+    for i in range(3): a = R(120 * i + 90); c, s = math.cos(a), math.sin(a); ong('chan_ghe', [(c * .10, s * .10, cao - .04), (c * .165, s * .165, .0)], .012, GI(), 0, e)
+    V = [(math.cos(R(15 * i)) * .137, math.sin(R(15 * i)) * .137, .10) for i in range(25)]; ong('giang_ghe', V, .007, GI(), 0, e); return e
