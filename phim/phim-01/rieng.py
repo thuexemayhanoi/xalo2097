@@ -404,7 +404,7 @@ def cong_do(B):
 def tam_op(vt, xoay): """Tấm thép đang được áp vào sườn xe."""; e = goc('tam_op', vt, xoay); hop('tam_op', (1.5, .03, .62), (0, 0, .31), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 0, e); [tru('bl', .02, .02, (x, -.022, z), THEP(), 0, e, (90, 0, 0), k=6) for x in (-.65, 0, .65) for z in (.06, .56)]; duong_han([(-.75, -.016, .28), (-.05, -.016, .28)], .010, 0, e, moi=True); return e
 def vet_son(vt, xoay=0, cha=None):
     """Mảng sơn cam mới quét cạnh màu cũ trên hông cabin."""
-    e = goc('vet_son', vt, (0, 0, xoay), cha); r = random.Random(8); m = vl('son_moi', (.62, .13, .012), .26, .0, ban=.12, bump=.04)
+    e = goc('vet_son', vt, (0, 0, xoay), cha); r = random.Random(8); m = vl('son_moi', (.36, .080, .012), .30, .0, ban=.12, bump=.04)
     for i in range(7):
         y = r.uniform(-.1, .1); z = .04 + i * .062; L = .66 + r.uniform(-.10, .10); k = 26; V = []
         for j in range(k + 1): t = j / k; w = .034 * (1 if t < .8 else 1 - (t - .8) * 2.4) + r.uniform(-.002, .002); V += [(-.018 - .002 * math.sin(j * .9), y + (t - .5) * L, z + s * w + .004 * math.sin(j * .5 + i)) for s in (-1, 1)]
