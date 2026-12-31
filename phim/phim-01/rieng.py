@@ -474,8 +474,8 @@ def nhip_xe(ten_xe, nen):
     """Bộ nhíp phụ lộ ra sau bánh, ép thẳng dần dưới sức nặng."""
     e = bpy.data.objects['dat_' + ten_xe]
     for s in (-1, 1):
-        for k in range(2): nhip((s * (.60 - .10 * k), 1.75, .56), 90, la=7, L=1.25, cong=.17, b=.075, dong=1, cha=e, nen=nen)
-        hop('chan_nhip', (.34, .10, .28), (s * .57, 1.75, .78), THEP(), 1, e); hop('goi_nhip', (.30, 1.3, .06), (s * .57, 1.75, .90), GI(), 1, e)
+        for k in range(2): nhip((s * (.465 - .095 * k), 1.75, .50), 90, la=7, L=1.25, cong=.17, b=.075, dong=1, cha=e, nen=nen)
+        hop('chan_nhip', (.24, .12, .10), (s * .42, 1.75, .45), THEP(), 1, e); hop('goi_nhip', (.22, 1.34, .03), (s * .42, 1.75, .672), GI(), 1, e)
 def cua_thung(cha, B=None):
     """Cửa hậu thùng xe, bản lề ở mép sàn; B = [[khung, độ mở, kiểu]], 0 đóng, 100 hạ hết."""
     g = goc('cua_thung', (0, 3.50, 1.10), (0, 0, 0), cha); hop('cua_hau', (2.24, .05, .74), (0, 0, .38), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 1, g); [hop('gan_hau', (.08, .04, .74), (x, .04, .38), CAM(), 1, g) for x in (-.8, 0, .8)]; hop('moc_hau', (.3, .05, .05), (0, .05, .68), THEP(), 1, g)
