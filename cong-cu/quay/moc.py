@@ -17,7 +17,7 @@ for o in sc.objects:
         o.driver_remove('hide_render'); o.hide_render = True  # quần áo có driver tự bật tắt
 def cam(f):
     sc.frame_set(f); C = sc.camera; dg = bpy.context.evaluated_depsgraph_get()
-    return {'V': [list(x) for x in C.matrix_world.inverted()], 'P': [list(x) for x in C.calc_matrix_camera(dg, x=W, y=H)]}
+    return {'V': [[round(q, 6) for q in x] for x in C.matrix_world.inverted()], 'P': [[round(q, 6) for q in x] for x in C.calc_matrix_camera(dg, x=W, y=H)]}
 moc = sorted({round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)})
 if os.path.exists(f'{D}/moc.json'): moc = json.load(open(f'{D}/moc.json'))  # do chon_moc.py chọn theo chỗ khuất
 T = {'W': W, 'H': H, 'moc': moc, 'cam': {f: cam(f) for f in range(a, b + 1)}, 'giay_moc': [], 'giay_vitri': []}
@@ -34,6 +34,7 @@ if che in ('vitri', 'ca'):
     bo = [o for o in sc.objects if o.type == 'LIGHT' or trong(o)]; print('BO', len(bo), [o.name for o in bo if o.type != 'LIGHT'][:8])
     for o in bo: o.hide_render = True
     r.resolution_x, r.resolution_y = W * 2, H * 2; c.samples = 1; c.use_adaptive_sampling = False; c.use_denoising = False; c.max_bounces = 0; c.pixel_filter_type = 'BOX'; c.filter_width = .01
+    nt.links.remove(fo.inputs[0].links[0]); vl.use_pass_z = True; fo.format.color_mode = 'BW'; nt.links.new(rl.outputs['Depth'], fo.inputs[0])   # chỉ lưu chiều sâu
     ck = None
     for f in range(a, b + 1):
         kh = json.dumps([[round(x, 6) for x in h] for h in T['cam'][f]['V'] + T['cam'][f]['P']])

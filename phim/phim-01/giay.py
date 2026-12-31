@@ -19,11 +19,13 @@ def giay_do(w=1200, h=520, dinh=None, cuoi=False, ghi=True, cuoi_mat=False):
 
 def viet(A, t, p, c, mau, day):
     B = np.ascontiguousarray((A * 255).clip(0, 255).astype(np.uint8)); cv2.putText(B, t, p, cv2.FONT_HERSHEY_DUPLEX, c, [round(x * 255) for x in mau], day, cv2.LINE_AA); A[:] = B / 255.
+def viet_nguoc(A, t, p, c, mau, day):   # chữ quay nửa vòng, đọc xuôi từ phía máy quay
+    (w, h), _ = cv2.getTextSize(t, cv2.FONT_HERSHEY_DUPLEX, c, day); B = np.ascontiguousarray(A[::-1, ::-1]); viet(B, t, (A.shape[1] - p[0] - w, A.shape[0] - p[1] + h), c, mau, day); A[:] = B[::-1, ::-1]
 def cuon():
     w, h = 4000, 280; A = nen_giay(w, h, 11); x, d, P = .05, .16, []
     while x < .80: P.append((x, .35 + .75 * x, 13)); x += d; d *= .835
-    ve_song(A, P, .40, 4, 3); a = (int(P[0][0] * w), int(h * .10)); b = (int(.93 * w), int(h * .90)); do = (.80, .10, .06); cv2.line(A, a, b, do, 6, cv2.LINE_AA); cv2.line(A, (b[0], 6), (b[0], h - 6), do, 9, cv2.LINE_AA); viet(A, '0', (b[0] + 30, int(h * .62)), 3.4, do, 9)
-    for i in range(7): viet(A, str(i + 1), (int((.93 - .118 * (i + 1)) * w), h - 14), 1.3, (.2, .2, .24), 3)
+    ve_song(A, P, .40, 4, 3); a = (int(P[0][0] * w), int(h * .10)); b = (int(.93 * w), int(h * .90)); do = (.80, .10, .06); cv2.line(A, a, b, do, 6, cv2.LINE_AA); cv2.line(A, (b[0], 6), (b[0], h - 6), do, 9, cv2.LINE_AA); viet_nguoc(A, '0', (b[0] + 30, int(h * .62)), 3.4, do, 9)
+    for i in range(7): viet_nguoc(A, str(i + 1), (int((.93 - .118 * (i + 1)) * w), h - 14), 1.3, (.2, .2, .24), 3)
     return A
 def ds(dong, gach={}, w=840, h=1188, chu_to=1.):
     A = (nen_giay(w, h, 21) * 255).clip(0, 255).astype(np.uint8); I = Image.fromarray(A); D = ImageDraw.Draw(I); b = h / (len(dong) + 1.2); F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', int(min(b * .55, w * .115) * chu_to)); r = random.Random(3)

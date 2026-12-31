@@ -125,7 +125,12 @@ def nhip(vt, xoay=0, la=6, L=1.1, cong=.13, b=.07, dong=0, cha=None, nen=None, t
             o.shape_key_add(name='Basis'); K = o.shape_key_add(name='nen')
             for j, v in enumerate(dg(cong * -.12)): K.data[j].co = v
             for f in range(1, n + 1): K.value = float(np.interp(f, [q[0] for q in nen], [q[1] for q in nen])); K.keyframe_insert('value', frame=f)
-        if i == 0 and L > .5: [ong('tai_nhip', [(s * L / 2 + .026 * math.cos(a * .5236), t * b / 2, .02 + .026 * math.sin(a * .5236)) for a in range(12)], .007, THEP(), dong, e, kin=True) for s in (-1, 1) for t in (-1, 0, 1)]
+        if i == 0 and L > .5:
+            for s_ in (-1, 1):
+                for t in (-1, 0, 1):
+                    q_ = ong('tai_nhip', [(s_ * L / 2 + .026 * math.cos(a * .5236), t * b / 2, cong + .024 + .026 * math.sin(a * .5236)) for a in range(12)], .007, THEP(), dong, e, kin=True)
+                    if nen and q_:
+                        for f in range(1, n + 1): q_.location.z = -1.12 * cong * float(np.interp(f, [q[0] for q in nen], [q[1] for q in nen])); q_.keyframe_insert('location', frame=f)
     [hop('kep_nhip', (.05, b + .03, .02), (0, 0, z - .0), THEP(), dong, e) for z in (.022, -la * day - .012)]; return e
 def duong_han(P, r=.011, dong=0, cha=None, run=.0, seed=1, moi=False):
     """Đường hàn vảy cá dọc theo P; run là độ run tay."""
@@ -168,7 +173,7 @@ def tam_giap(vt, xoay=(0, 0, 0), w=1.5, h=1.1, dong=0, gay=False, B=None, B2=Non
     return e
 def cua_xe(vt=(0, 0, 0), xoay=(0, 0, 0), B=None, dong=1, cha=None, gan=None):
     """Cánh cửa trái Trâu Sắt, gốc ở giữa mép dưới; mặt ngoài nhìn +X."""
-    e = goc('cua_xe', vt, xoay, cha); C = CAM(); hop('than_cua', (.045, 1.10, .84), (0, 0, .42), C, dong, e, vat=.015); [hop('khung_kinh', c, p, C, dong, e, vat=.01) for c, p in (((.04, .06, .66), (0, -.52, 1.16)), ((.04, .06, .66), (0, .52, 1.16)), ((.04, 1.10, .06), (0, 0, 1.49)))]; hop('kinh_cua', (.008, 1.0, .62), (0, 0, 1.15), vl('kinh_xe', (.06, .09, .10), .12, .1, bump=0), dong, e); hop('tay_nam', (.03, .17, .035), (.035, .42, .70), THEP(), dong, e); hop('nep_cua', (.012, 1.06, .025), (.026, 0, .36), DEN(), dong, e); [tru('ban_le', .022, .10, (.02, -.55, z), GI(), dong, e, k=12) for z in (.12, .66)]; hop('va', (.012, .42, .30), (.028, -.12, .20), GI(), dong, e); duong_han([(.036, -.33, .05), (.036, -.33, .35), (.036, .09, .35), (.036, .09, .05)], .008, dong, e, run=.004); chu('98', (.026, .30, .20), (90, 0, 90), .13, vl('chu_nga', (.70, .64, .50), .7), dong, e, .002)
+    e = goc('cua_xe', vt, xoay, cha); C = CAM(); hop('than_cua', (.045, 1.10, .84), (0, 0, .42), C, dong, e, vat=.015); [hop('khung_kinh', c, p, C, dong, e, vat=.01) for c, p in (((.04, .06, .66), (0, -.52, 1.16)), ((.04, .06, .66), (0, .52, 1.16)), ((.04, 1.10, .06), (0, 0, 1.49)))]; KX_ = vl('kinh_trong', (.10, .14, .15), .08, .0, bump=0); KX_.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = .32; hop('kinh_cua', (.008, 1.0, .62), (0, 0, 1.15), KX_, dong, e); hop('tay_nam', (.03, .17, .035), (.035, .42, .70), THEP(), dong, e); hop('nep_cua', (.012, 1.06, .025), (.026, 0, .36), DEN(), dong, e); [tru('ban_le', .022, .10, (.02, -.55, z), GI(), dong, e, k=12) for z in (.12, .66)]; hop('va', (.012, .42, .30), (.028, -.12, .20), GI(), dong, e); duong_han([(.036, -.33, .05), (.036, -.33, .35), (.036, .09, .35), (.036, .09, .05)], .008, dong, e, run=.004); chu('98', (.026, .30, .20), (90, 0, 90), .13, vl('chu_nga', (.70, .64, .50), .7), dong, e, .002)
     if B: bay(e, B)
     KHO['cua'] = e; return e
 def lo_cua(cha): return hop('lo_cua', (.02, 1.06, 1.50), (1.105, -1.84, 1.62), DEN(), 1, cha)
@@ -234,8 +239,9 @@ def ban_quan(vt, xoay=0, gon=None, day=.8, dong=1, ghe=True, seed=1, ly=1):
     """Bàn nhựa quán vỉa hè, ly nước; gon = biên độ gợn theo khung [[khung, 0..1]]; day: mực nước."""
     e = goc('ban_quan', vt, (0, 0, xoay)); X = vl('nhua_xanh', (.05, .20, .34), .45, co=8); hop('mat_ban', (.62, .62, .03), (0, 0, .52), X, 0, e, vat=.01); [hop('chan_ban', (.04, .04, .5), (a * .26, b * .26, .25), X, 0, e, (b * 4, -a * 4, 0)) for a in (-1, 1) for b in (-1, 1)]
     if ghe: [(hop('mat_ghe', (.28, .28, .025), (a * .60, b * .1, .30), vl('nhua_do', (.42, .07, .04), .45, co=8), 0, e, vat=.01), [hop('chan_ghe', (.03, .03, .3), (a * .60 + c * .11, b * .1 + d * .11, .15), VL['nhua_do'], 0, e) for c in (-1, 1) for d in (-1, 1)]) for a, b in ((-1, 1), (1, -1))]
-    T = vl('kinh_ly', (.85, .95, .95), .03, bump=0); b = T.node_tree.nodes['Principled BSDF']; b.inputs['Transmission Weight'].default_value = .94; b.inputs['IOR'].default_value = 1.3; [T.node_tree.links.remove(l) for l in list(b.inputs['Roughness'].links)]; b.inputs['Roughness'].default_value = .03
-    N = vl('nuoc', (.55, .72, .74), .02, bump=0); c = N.node_tree.nodes['Principled BSDF']; [N.node_tree.links.remove(l) for l in list(c.inputs['Roughness'].links)]; c.inputs['Roughness'].default_value = .02; c.inputs['Transmission Weight'].default_value = .55; c.inputs['IOR'].default_value = 1.33
+    T = vl('kinh_ly', (.80, .90, .92), .04, bump=0); N = vl('nuoc', (.42, .58, .62), .03, bump=0)   # trong suốt kiểu alpha: lớp vật động không khúc xạ được nền
+    for m_, al in ((T, .26), (N, .55)):
+        b = m_.node_tree.nodes['Principled BSDF']; [m_.node_tree.links.remove(l) for l in list(b.inputs['Roughness'].links)]; b.inputs['Roughness'].default_value = .04; b.inputs['Alpha'].default_value = al; b.inputs['Specular IOR Level'].default_value = .9
     for i in range(ly):
         o_ = goc('ly', (.08 - .22 * i, -.05 + .18 * i, .536), (0, 0, 0), e); k = 40; r0, r1, H_ = .030, .037, .125; pr = [(0, .0), (r0, 0), (r1, H_), (r1 - .0022, H_), (r0 - .002, .008), (0, .008)]; V = [(r * math.cos(6.2832 * a / k), r * math.sin(6.2832 * a / k), z) for r, z in pr for a in range(k)]; luoi('ly', V, [(j * k + a, j * k + (a + 1) % k, (j + 1) * k + (a + 1) % k, (j + 1) * k + a) for j in range(5) for a in range(k)], T, dong, o_, True)
         if day <= .05: continue

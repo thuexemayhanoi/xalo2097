@@ -30,7 +30,7 @@ def xuong(s):
     if len(s) <= 40: return s
     w = s.split(); i = min(range(1, len(w)), key=lambda i: abs(len(' '.join(w[:i])) - len(s) / 2) - (6 if w[i - 1][-1] in '.,!?' else 0)); return ' '.join(w[:i]) + r'\N' + ' '.join(w[i:])
 A = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: 1280', 'PlayResY: 720', '', '[V4+ Styles]', 'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
-     'Style: L,Be Vietnam Pro SemiBold,40,&H00F4F7FA,&H0,&H00101214,&H78000000,0,0,0,0,100,100,0,0,1,2.6,1.2,2,70,70,38,1', 'Style: T,Be Vietnam Pro SemiBold,86,&H003C96FF,&H0,&H00101418,&H64000000,1,0,0,0,100,100,6,0,1,3,2,5,40,40,40,1', '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
+     'Style: L,Inter SemiBold,40,&H00F4F7FA,&H0,&H00101214,&H78000000,0,0,0,0,100,100,0,0,1,2.6,1.2,2,70,70,38,1', 'Style: T,Inter Display ExtraBold,86,&H003C96FF,&H0,&H00101418,&H64000000,1,0,0,0,100,100,6,0,1,3,2,5,40,40,40,1', '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
 for i, (a, b, s) in enumerate(PH):   # câu dài tách theo dấu chấm để tối đa hai dòng
     C_ = [x for x in s.replace('? ', '?|').replace('! ', '!|').replace('. ', '.|').split('|')]; G_, d = [], ''
     for x in C_: d, G_ = (d + ' ' + x, G_) if d and len(d + x) < 70 else (x, G_ + [d] if d else G_)

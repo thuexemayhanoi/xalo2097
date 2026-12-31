@@ -1,17 +1,14 @@
 """Bước 2: chiếu màu từ khung mốc lên từng khung. python3 chieu.py thu_muc ra.mp4 [fps]"""
-import os, glob, functools, cv2, OpenEXR, numpy as np, json, sys, subprocess, time
+import os, glob, functools, cv2, numpy as np, json, sys, subprocess, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from hat import Hat; cv2.setNumThreads(2)
 D, ra = sys.argv[1:3]; fps = sys.argv[3] if len(sys.argv) > 3 else '24'
 T = json.load(open(f'{D}/tt.json')); W, H, moc = T['W'], T['H'], T['moc']; w2, h2 = W * 2, H * 2
-def doc(p):
-    c = OpenEXR.File(p).channels(); k = 'RGB' if 'RGB' in c else 'RGBA' if 'RGBA' in c else None
-    a = c[k].pixels[..., :3] if k else np.stack([c[x].pixels for x in ('RGB' if 'R' in c else 'XYZ')], -1)
-    return np.ascontiguousarray(a, dtype=np.float32)
+import vitri; doc = lambda f: vitri.doc(f'{D}/vt_{int(f):04d}.exr', T['cam'][str(int(f))])
 MP = {f: np.array(c['P'], np.float32) @ np.array(c['V'], np.float32) for f, c in T['cam'].items()}
 VI = {f: np.linalg.inv(np.array(c['V'])) for f, c in T['cam'].items()}
-K = {m: (cv2.imread(f'{D}/moc_{m:04d}.png')[:, :, :3].astype(np.float32), doc(f'{D}/vt_{m:04d}.exr'), VI[str(m)][:3, 3].astype(np.float32)) for m in moc}
+K = {m: (cv2.imread(f'{D}/moc_{m:04d}.png')[:, :, :3].astype(np.float32), doc(m), VI[str(m)][:3, 3].astype(np.float32)) for m in moc}
 yy, xx = np.mgrid[0:h2, 0:w2]; nd = np.stack([(xx + .5) / w2 * 2 - 1, 1 - (yy + .5) / h2 * 2], -1).astype(np.float32)
-ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', fps, '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', ra], stdin=subprocess.PIPE)
+ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', fps, '-i', '-', '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p', ra], stdin=subprocess.PIPE)
 LOP = sorted(int(p[-8:-4]) for p in glob.glob(f'{D}/lop_*.png')); BONG = sorted(int(p[-8:-4]) for p in glob.glob(f'{D}/bongb_*.png'))
 def quanh(L, n):
     a = [x for x in L if x <= n]; b = [x for x in L if x >= n]; a = a[-1] if a else None; b = b[0] if b else None
@@ -34,7 +31,7 @@ def nen_tinh(f, chi=None):
     if khoa in nho: return nho[khoa]
     nho.clear() if len(nho) > 3 else None; nho[khoa] = r = _nen(f, chi); return r
 def _nen(f, chi):
-    X = doc(f'{D}/vt_{int(f):04d}.exr')
+    X = doc(f)
     trung = [m for m in moc if (chi is None or so_doan(m) == chi) and np.abs(np.array(MP[f]) - np.array(MP[str(m)])).max() < 1e-6]
     if trung and all(np.abs(np.array(MP[f]) - np.array(MP[str(m)])).max() < 1e-6 for m in moc): return cv2.resize(K[trung[0]][0], (W, H), interpolation=cv2.INTER_AREA) if K[trung[0]][0].shape[:2] != (H, W) else np.array(K[trung[0]][0]), X, 0.   # máy đứng yên: lấy thẳng ảnh mốc; troi = (np.abs(X).sum(-1) < 1e-6)
     if troi.any():

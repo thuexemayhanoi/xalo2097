@@ -1,15 +1,12 @@
 """Chọn khung mốc theo chỗ khuất: chon_moc.py thu_muc so_moc_dau [nhieu_nhat]. Đọc bản đồ vị trí đã có, thêm khung mốc cho tới khi không khung nào còn mảng hở lớn. Ghi moc.json."""
 import sys, json, cv2, numpy as np
 from concurrent.futures import ThreadPoolExecutor as TP
-import OpenEXR
 D = sys.argv[1]; k = int(sys.argv[2]); NN = int(sys.argv[3]) if len(sys.argv) > 3 else 8; T = json.load(open(f'{D}/tt.json')); F = sorted(map(int, T['cam'])); a, b = F[0], F[-1]; n = len(F)
 KH = json.load(open(f'{D}/to_khai.json')) if __import__('os').path.exists(f'{D}/to_khai.json') else {}; DO = [a] + KH.get('doan', []) + [b + 1]
 if KH.get('moc') or all(T['cam'][str(f)] == T['cam'][str(a)] for f in F):   # chỉ định sẵn, hoặc máy đứng yên: mỗi đoạn một khung mốc
     moc = KH.get('moc') or [(x + y - 1) // 2 if i else x for i, (x, y) in enumerate(zip(DO, DO[1:]))]; json.dump(moc, open(f'{D}/moc.json', 'w')); print('CHON', moc); sys.exit()
 S = sorted({round(a + (b - a) * i / 24) for i in range(25)} | {round(a + (b - a) * i / max(k - 1, 1)) for i in range(k)})
-def doc(f):
-    c = OpenEXR.File(f'{D}/vt_{f:04d}.exr').channels(); q = next((x for x in ('RGB', 'RGBA') if x in c), None)
-    A = c[q].pixels[..., :3] if q else np.stack([c[x].pixels for x in ('RGB' if 'R' in c else 'XYZ')], -1); return np.ascontiguousarray(A[1::4, 1::4], np.float32)
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__))); import vitri; doc = lambda f: vitri.doc(f'{D}/vt_{f:04d}.exr', T['cam'][str(f)], 4)
 with TP(4) as p: X = dict(zip(S, p.map(doc, S)))
 h, w = X[a].shape[:2]; V = {f: np.array(T['cam'][str(f)]['V'], np.float32) for f in S}; M = {f: np.array(T['cam'][str(f)]['P'], np.float32) @ V[f] for f in S}; O = {f: np.linalg.inv(V[f])[:3, 3] for f in S}
 def phu(f, m):
