@@ -172,6 +172,7 @@ if 'expo' in K: sc.view_settings.exposure = K['expo']
 if 'troi' in K and sc.world and sc.world.node_tree:
     for x in sc.world.node_tree.nodes:
         if x.type == 'BACKGROUND': x.inputs[1].default_value *= K['troi']
+import nhe; m_ = K['may']; nhe.nhe(K.get('giu_noi', min(math.dist(m_['tu'], m_['nhin_tu']), math.dist(m_['den'], m_['nhin_den'])) < 1.))   # cận cảnh dưới 1 m giữ đủ nổi khối
 bpy.ops.wm.save_as_mainfile(filepath=A[1], compress=False); print('XEP', round(time.time() - t0, 1), 'giây', n, 'khung')
 if len(A) > 2:
     c = sc.cycles; r.engine = 'CYCLES'; c.device = 'CPU'; c.samples = int(os.environ.get('SPP', 6)); c.use_denoising = True; c.max_bounces = 3; r.use_compositing = False; r.resolution_x, r.resolution_y, r.resolution_percentage = *map(int, os.environ.get('CO', '640x360').split('x')), 100; r.use_persistent_data = True
