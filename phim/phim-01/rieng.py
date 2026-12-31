@@ -495,8 +495,12 @@ def den_duoi_vang(cha):
     """Hai đèn vàng treo góc sau thùng, nhìn từ xa thành hai chấm."""
     m = vl('duoi_vang', (1., .46, .10), .4, sang=26.); [tru('den_duoi', .11, .08, (s * 1.02, 3.62, 2.0), m, 1, cha, (90, 0, 0), k=16) for s in (-1, 1)]
     for s in (-1, 1): l = bpy.data.lights.new('den_duoi', 'POINT'); l.energy = 60; l.color = (1, .5, .16); l.shadow_soft_size = .1; o = bpy.data.objects.new('den_duoi', l); bpy.context.scene.collection.objects.link(o); o.parent = cha; o.location = (s * 1.02, 3.85, 1.9)
-def pho_nam(day=560):
-    """Phố gốc chỉ có thành phố xa ở phía bắc: soi hai khối đó sang phía nam, dùng chung dữ liệu lưới."""
-    for t in ('CANH-004_khu_quan_3', 'CANH-004_khu_quan_4'):
-        o = bpy.data.objects[t]; n = o.copy(); bpy.context.scene.collection.objects.link(n); n.parent = None
+def pho_nam():
+    """Phố gốc chỉ có thành phố xa ở phía bắc: soi bốn khối đó sang phía nam (dùng chung dữ liệu lưới) và lót mặt đường nối ra xa."""
+    for i, day in ((1, -124), (2, -124), (3, 420), (4, 420)):
+        o = bpy.data.objects[f'CANH-004_khu_quan_{i}']; n = o.copy(); bpy.context.scene.collection.objects.link(n); n.parent = None
         n.matrix_world = Matrix.Translation((0, day, 0)) @ Matrix.Rotation(math.pi, 4, 'Z') @ o.matrix_world
+    hop('duong_nam', (900, 900, .05), (0, -476, -.06), vl('duong_nam', (.030, .032, .036), .32, co=.35, ban=.4, bump=.1), 0, None, vat=0)
+    r = random.Random(5)
+    for i in range(9):   # đèn đường xa dần
+        for s_ in (-1, 1): hop('den_xa', (.5, .5, .25), (s_ * 5.4, -40 - 26 * i, 6.2), vl('den_xa', (1., .62, .28), .4, sang=9.), 0, None); hop('cot_xa', (.12, .12, 6.2), (s_ * 5.6, -40 - 26 * i, 3.1), GI(), 0, None)
