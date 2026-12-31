@@ -33,7 +33,8 @@ def nen_tinh(f, chi=None):
 def _nen(f, chi):
     X = doc(f)
     trung = [m for m in moc if (chi is None or so_doan(m) == chi) and np.abs(np.array(MP[f]) - np.array(MP[str(m)])).max() < 1e-6]
-    if trung and all(np.abs(np.array(MP[f]) - np.array(MP[str(m)])).max() < 1e-6 for m in moc): return cv2.resize(K[trung[0]][0], (W, H), interpolation=cv2.INTER_AREA) if K[trung[0]][0].shape[:2] != (H, W) else np.array(K[trung[0]][0]), X, 0.   # máy đứng yên: lấy thẳng ảnh mốc; troi = (np.abs(X).sum(-1) < 1e-6)
+    if trung and all(np.abs(np.array(MP[f]) - np.array(MP[str(m)])).max() < 1e-6 for m in moc): return cv2.resize(K[trung[0]][0], (W, H), interpolation=cv2.INTER_AREA) if K[trung[0]][0].shape[:2] != (H, W) else np.array(K[trung[0]][0]), X, 0.   # máy đứng yên: lấy thẳng ảnh mốc
+    troi = (np.abs(X).sum(-1) < 1e-6)
     if troi.any():
         P = np.array(T['cam'][f]['P']); R = VI[f][:3, :3]; d = np.stack([(nd[..., 0] + P[0][2]) / P[0][0], (nd[..., 1] + P[1][2]) / P[1][1], -np.ones((h2, w2))], -1) @ R.T; X[troi] = (VI[f][:3, 3] + d * 1e5)[troi]
     ac = np.zeros((h2, w2, 3), np.float32); aw = np.zeros((h2, w2, 1), np.float32); du = ac.copy(); dw = aw.copy()

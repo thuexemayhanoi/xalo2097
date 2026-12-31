@@ -189,7 +189,7 @@ def gara_pho(cong='du', x=-5.75, y=-13.1, giay=None, den=1., dong=0, sau=9., tro
     V = {'du': (-1, 1), 'mot_canh': (1,), 'khong': (), 'bon_cot': ()}[cong]
     for s in V:
         c = goc('canh_cong', (-.02, s * 1.19, 1.72), (0, 0, 0), e); hop('tam_cong', (.05, 2.34, 3.2), (0, 0, 0), T, dong, c); [hop('gan_cong', (.03, 2.34, .05), (.035, 0, z), GI(), dong, c) for z in (-1.5, -.5, .5, 1.5)]; [hop('song', (.02, .03, 3.2), (.03, -1.05 + .3 * i, 0), T, dong, c) for i in range(8)]; hop('chot', (.05, .34, .05), (.07, -s * .95, -.1), THEP(), dong, c); KHO['cong' + str(s)] = c
-    if giay is not None: to_giay((.06 if 1 in V else .125, 1.0 if 1 in V else 2.6, 1.62), (90, 0, 90), 1.02 if 1 in V else .40, .44 if 1 in V else .172, cuoi=giay == 'cuoi', cha=e)
+    if giay is not None: to_giay((.06 if 1 in V else .125, 1.0 if 1 in V else 2.6, 1.62), (90, 0, 90), 1.02 if 1 in V else .35, .44 if 1 in V else .151, cuoi=giay == 'cuoi', cha=e)
     if cong == 'bon_cot': hop('mai_con', (.1, w, .16), (-.1, 0, h), GI(), 0, e)
     KHO['gara'] = e; return e
 # ---------- vết nứt ----------
@@ -231,7 +231,7 @@ def tru_sac(vt, xoay=0, dong=0, B=None, rung=None):
     if rung:
         for f in range(1, n + 1): k = float(np.interp(f, [q[0] for q in rung], [q[1] for q in rung])); e.rotation_euler = (R(.9 * k * math.sin(f * 2.1)), R(1.1 * k * math.sin(f * 1.7 + 1)), R(xoay)); e.keyframe_insert('rotation_euler', frame=f)
     return e
-def bang_dien_tu(chu_, vt, xoay=(90, 0, 0), w=3.4, h=1.0, mau=(1., .62, .15), phu=None, chan=0., sang=6.):
+def bang_dien_tu(chu_, vt, xoay=(90, 0, 0), w=3.4, h=1.0, mau=(1., .50, .10), phu=None, chan=0., sang=2.2):
     e = goc('bang_dt', vt, xoay); hop('vo_bang', (w, h, .14), (0, 0, -.08), DEN(), 0, e, vat=.02); hop('mat_bang', (w - .12, h - .12, .01), (0, 0, -.006), vl('mat_bang', (.012, .012, .016), .25), 0, e); m = vl('led' + str(mau), mau, .4, sang=sang); D = chu_.split('\n'); c = min((h - .25) / len(D) * .78, (w - .4) / max(len(d) for d in D) * 1.42); [chu(d, (0, ((len(D) - 1) / 2 - i) * c * 1.28 + .02, .004), (0, 0, 0), c, m, 0, e, .003) for i, d in enumerate(D)]
     if chan: [hop('chan_bang', (.10, chan, .10), (s * w * .38, -h / 2 - chan / 2, -.08), THEP(), 0, e) for s in (-1, 1)]
     return e
@@ -282,7 +282,7 @@ def ghe_thung(cha=None, vt=(0, 0, 0), xoay=0, den=1., cao=.42):
     for s in (-1, 1): hop('mat_ghe_dai', (.34, 4.0, .045), (s * .93, 1.35, 1.11 + cao), GO(), 1 if cha else 0, e); [hop('chan_ghe_dai', (.30, .05, cao), (s * .93, y, 1.11 + cao / 2), GI(), 1 if cha else 0, e) for y in (-.5, .45, 1.35, 2.3, 3.2)]
     for i, y in enumerate((-.2, 1.4, 3.0)):
         for s in (-1, 1):
-            tru('den_thung', .035, .06, (s * 1.06, y, 1.98), vl('den_vang', (1., .52, .14), .4, sang=14. * den), 1 if cha else 0, e, k=16)
+            tru('den_thung', .035, .06, (s * 1.06, y, 1.98), vl('den_vang', (1., .52, .14), .4, sang=4. * den), 1 if cha else 0, e, k=16)
             if den and s > 0: l = bpy.data.lights.new('den_thung', 'POINT'); l.energy = 9 * den; l.color = (1, .55, .2); l.shadow_soft_size = .06; o = bpy.data.objects.new('den_thung', l); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, y, 2.25)
     return e
 def theo_xe(ten_xe, ham, **ts):
@@ -378,10 +378,10 @@ def den_hau(ten_xe, V=None):
     for f, h in V or [[1, 1]]: i.default_value = 5 * h + .05; i.keyframe_insert('default_value', frame=f); L.energy = 32 * h; L.keyframe_insert('energy', frame=f)
 def den_pha(ten_xe, V=None, w=900, dong=1):
     """Đèn pha vàng chiếu ra trước và quầng ở mặt đèn; V = [[khung, 0..1]]."""
-    e = bpy.data.objects['dat_' + ten_xe]; m = vl('mat_pha_sang', (1., .44, .09), .4, sang=7.); i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; LL = []
+    e = bpy.data.objects['dat_' + ten_xe]; m = vl('mat_pha_sang', (1., .44, .09),   .4, sang=3.2); i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; LL = []
     for s in (-1, 1): tru('mat_pha', .132, .012, (s * .80, -2.862, 1.10), m, dong, e, (90, 0, 0)); L = bpy.data.lights.new('den_pha', 'SPOT'); L.color = (1, .60, .24); L.spot_size = R(62); L.spot_blend = .7; L.shadow_soft_size = .1; o = bpy.data.objects.new('den_pha', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (s * .80, -2.95, 1.10); o.rotation_euler = (R(-90 + 5) if False else R(84), 0, R(180)); LL.append(L)
     for f, h in V or [[1, 1]]:
-        i.default_value = 7 * h + .1; i.keyframe_insert('default_value', frame=f)
+        i.default_value = 3.2 * h + .1; i.keyframe_insert('default_value', frame=f)
         for L in LL: L.energy = w * h; L.keyframe_insert('energy', frame=f)
 def tam_keo(D):
     """Tấm thép trên xe lăn hai bánh, dây kéo lên vai; D = đường đi [[khung, x, y, z, xoay]] của người kéo."""
