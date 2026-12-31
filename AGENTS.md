@@ -17,7 +17,7 @@ Chủ dự án không phải lập trình viên. Trả lời bằng tiếng Vi�
 ## 1. Luật cứng
 
 1. **Không tốn tiền.** Không API trả phí, không thuê GPU, không mua tài sản khi chưa được duyệt.
-2. **Giấy phép thương mại.** Chỉ dùng đồ tự làm hoặc CC0. Loại khác phải hỏi trước. Ghi nguồn và giấy phép từng món.
+2. **Giấy phép thương mại.** Chỉ dùng đồ tự làm hoặc CC0. Loại khác phải hỏi trước. Ghi nguồn và giấy phép từng món. Ngoại lệ đã duyệt ngày 31/12/2026: giọng cảm xúc trong `cong-cu/soat/` (dữ liệu ViSEC, CC-BY 4.0), phim nào dùng thì phải dán dòng ghi công trong `cong-cu/soat/README.md` vào mô tả video.
 3. **Nguyên bản.** Không sao chép robot, xe, nhân vật, nhạc hay cốt truyện có sẵn. Không logo, không nhãn hiệu thật, không nhái giọng hay mặt người thật.
 4. **Thế giới hư cấu.** Bối cảnh là Thành Phố Số 9, năm 2097. Không dùng địa danh Việt Nam, Hà Nội hay nơi có thật. Chữ trong cảnh viết tiếng Việt.
 5. **Không ma, không zombie, không máu me.**
@@ -299,6 +299,8 @@ Nếu có sẵn các skill sau thì dùng, không viết lại từ đầu:
 | Máy quay, render | `camera-path-3d`, `cinematic-render-pipeline` |
 | Tiếng động, nhạc | `horror-sound-design`, `horror-music-composer` (chỉ lấy phần tổng hợp âm thanh, đổi sang chất hành động) |
 | Giọng nói | `vieneu-tts`, `emotional-voice-acting` |
+| Thoại giận, gấp gáp | `cong-cu/soat/vieneu_rust.py` |
+| Soát góc quay trước và sau khi quay | `cong-cu/soat/`: diễn xuất, liên tục, nhận diện nhân vật |
 
 Không có skill thì dùng thẳng Blender, FFmpeg, OpenCV, NumPy theo cùng tiêu chuẩn.
 
