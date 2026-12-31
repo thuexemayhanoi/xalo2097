@@ -374,14 +374,14 @@ def giot_kinh(so=420, seed=3, y0=-1.02, dong=0):
     me = bpy.data.meshes.new('giot'); bm.to_mesh(me); bm.free(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.materials.append(m); o = bpy.data.objects.new('P1_giot', me); bpy.context.scene.collection.objects.link(o); o['dong'] = 0
 def den_hau(ten_xe, V=None):
     """Đèn phanh đỏ phía sau xe; V = [[khung, 0..1]]."""
-    e = bpy.data.objects['dat_' + ten_xe]; m = vl('den_phanh', (1., .03, .015), .4, sang=16.); [hop('den_phanh', (.17, .03, .09), (s * .92, 3.67, .92), m, 1, e) for s in (-1, 1)]; i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; L = bpy.data.lights.new('den_phanh', 'AREA'); L.color = (1, .06, .03); L.size = 1.6; o = bpy.data.objects.new('den_phanh', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, 3.8, .9); o.rotation_euler = (R(-80), 0, 0)
-    for f, h in V or [[1, 1]]: i.default_value = 16 * h + .1; i.keyframe_insert('default_value', frame=f); L.energy = 160 * h; L.keyframe_insert('energy', frame=f)
+    e = bpy.data.objects['dat_' + ten_xe]; m = vl('den_phanh', (1., .03, .015), .4, sang=5.); [hop('den_phanh', (.17, .03, .09), (s * .92, 3.67, .92), m, 1, e) for s in (-1, 1)]; i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; L = bpy.data.lights.new('den_phanh', 'AREA'); L.color = (1, .06, .03); L.size = 1.6; o = bpy.data.objects.new('den_phanh', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, 3.8, .9); o.rotation_euler = (R(-80), 0, 0)
+    for f, h in V or [[1, 1]]: i.default_value = 5 * h + .05; i.keyframe_insert('default_value', frame=f); L.energy = 32 * h; L.keyframe_insert('energy', frame=f)
 def den_pha(ten_xe, V=None, w=900, dong=1):
     """Đèn pha vàng chiếu ra trước và quầng ở mặt đèn; V = [[khung, 0..1]]."""
-    e = bpy.data.objects['dat_' + ten_xe]; m = vl('mat_pha_sang', (1., .55, .16), .4, sang=30.); i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; LL = []
+    e = bpy.data.objects['dat_' + ten_xe]; m = vl('mat_pha_sang', (1., .44, .09), .4, sang=7.); i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; LL = []
     for s in (-1, 1): tru('mat_pha', .132, .012, (s * .80, -2.862, 1.10), m, dong, e, (90, 0, 0)); L = bpy.data.lights.new('den_pha', 'SPOT'); L.color = (1, .60, .24); L.spot_size = R(62); L.spot_blend = .7; L.shadow_soft_size = .1; o = bpy.data.objects.new('den_pha', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (s * .80, -2.95, 1.10); o.rotation_euler = (R(-90 + 5) if False else R(84), 0, R(180)); LL.append(L)
     for f, h in V or [[1, 1]]:
-        i.default_value = 30 * h + .15; i.keyframe_insert('default_value', frame=f)
+        i.default_value = 7 * h + .1; i.keyframe_insert('default_value', frame=f)
         for L in LL: L.energy = w * h; L.keyframe_insert('energy', frame=f)
 def tam_keo(D):
     """Tấm thép trên xe lăn hai bánh, dây kéo lên vai; D = đường đi [[khung, x, y, z, xoay]] của người kéo."""
@@ -474,8 +474,8 @@ def nhip_xe(ten_xe, nen):
     """Bộ nhíp phụ lộ ra sau bánh, ép thẳng dần dưới sức nặng."""
     e = bpy.data.objects['dat_' + ten_xe]
     for s in (-1, 1):
-        for k in range(2): nhip((s * (.93 - .10 * k), 1.75, .62), 90, la=7, L=1.25, cong=.17, b=.075, dong=1, cha=e, nen=nen)
-        hop('chan_nhip', (.34, .10, .28), (s * .90, 1.75, .84), THEP(), 1, e); hop('goi_nhip', (.30, 1.3, .06), (s * .88, 1.75, .93), GI(), 1, e)
+        for k in range(2): nhip((s * (.60 - .10 * k), 1.75, .56), 90, la=7, L=1.25, cong=.17, b=.075, dong=1, cha=e, nen=nen)
+        hop('chan_nhip', (.34, .10, .28), (s * .57, 1.75, .78), THEP(), 1, e); hop('goi_nhip', (.30, 1.3, .06), (s * .57, 1.75, .90), GI(), 1, e)
 def cua_thung(cha, B=None):
     """Cửa hậu thùng xe, bản lề ở mép sàn; B = [[khung, độ mở, kiểu]], 0 đóng, 100 hạ hết."""
     g = goc('cua_thung', (0, 3.50, 1.10), (0, 0, 0), cha); hop('cua_hau', (2.24, .05, .74), (0, 0, .38), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 1, g); [hop('gan_hau', (.08, .04, .74), (x, .04, .38), CAM(), 1, g) for x in (-.8, 0, .8)]; hop('moc_hau', (.3, .05, .05), (0, .05, .68), THEP(), 1, g)

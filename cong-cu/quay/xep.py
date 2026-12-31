@@ -148,7 +148,7 @@ for m in bpy.data.materials:  # đèn pha Trâu Sắt luôn vàng ấm; he_sang 
         s, c = (x.inputs[1], x.inputs[0]) if x.type == 'EMISSION' else (x.inputs['Emission Strength'], x.inputs['Emission Color'])
         if 'mat_den_pha' in m.name:
             for l in list(s.links): m.node_tree.links.remove(l)
-            s.default_value = K.get('pha', 4); c.default_value = (1, .42, .1, 1)
+            s.default_value = K.get('pha', 1.4); c.default_value = (1, .42, .1, 1)
         for ten, he in K.get('he_sang', {}).items():
             if ten in m.name and not s.is_linked: s.default_value *= he
 sc.frame_set(1); bpy.context.view_layer.update()
