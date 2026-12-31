@@ -43,10 +43,10 @@ Câu 09-03 kiểu `gian` lên tới 6,8 nửa cung: thử `strength` thấp hơn
 
 - Công cụ soát: mã tự viết của chủ dự án; ý tưởng tham khảo từ director-agent (MIT, SHIFT-R) và design-production-assets (MIT).
 - Bộ đọc: [VieNeu-TTS-Rust](https://github.com/vuisme/VieNeu-TTS-Rust) 0.2.8, Apache-2.0. Script ghim phiên bản và kiểm SHA-256.
-- Hướng cảm xúc dựa trên dữ liệu [ViSEC](https://huggingface.co/datasets/hustep-lab/ViSEC), CC-BY 4.0. Chủ dự án cho phép ngày 31/12/2026, với điều kiện ghi công.
+- Hướng cảm xúc dựa trên dữ liệu [ViSEC](https://huggingface.co/datasets/hustep-lab/ViSEC), CC-BY 4.0; tác giả bộ đọc lấy qua bản chép `Dennis290/ViSEC`. Chủ dự án cho phép ngày 31/12/2026, với điều kiện ghi công.
 
 **Bắt buộc dán vào mô tả video có dùng giọng này:**
 
-> Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo) và VieNeu-TTS-Rust (vuisme), Apache-2.0. Hướng cảm xúc giọng nói dựa trên bộ dữ liệu ViSEC của HuSTeP Lab, CC BY 4.0: https://huggingface.co/datasets/hustep-lab/ViSEC (giấy phép: https://creativecommons.org/licenses/by/4.0/).
+> Giọng đọc: VieNeu-TTS (Phạm Nguyễn Ngọc Bảo) và VieNeu-TTS-Rust (vuisme), Apache-2.0. Hướng cảm xúc giọng nói tính từ bộ dữ liệu ViSEC (Pham Viet Thanh và cộng sự, HuSTeP Lab, ICASSP 2024), CC BY 4.0, đã biến đổi: https://huggingface.co/datasets/hustep-lab/ViSEC (giấy phép: https://creativecommons.org/licenses/by/4.0/).
 
 Bật thêm nhãn nội dung tổng hợp của YouTube.
