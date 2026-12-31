@@ -28,6 +28,8 @@ Mẫu dữ liệu đầy đủ nằm trong `thu.py`.
 - Mỗi câu chạy `cong-cu/quay/nghe_lai.py` để kiểm chữ. Sai chữ thì đổi `seed`. Thoại không có tên MC, theo mục 6.1 của `AGENTS.md`.
 - Không dùng 8 giọng mà script chặn, vì không rõ nguồn. Không nhân bản giọng người thật.
 
+- **Chủ dự án duyệt** dùng `gian` và `gap_gap` cho các câu căng thẳng của Khải (GIONG-001) trong phim 1, sau khi được gửi file nghe thử. Chưa thay câu nào trong `phim/phim-01/thoai/`: thay khi có lệnh "Quay phim 1", nhớ dán dòng ghi công.
+
 ## Đã thử 31/12/2026
 
 Sáu câu của Khải (giọng Thiện Minh) trong phim 1, mỗi câu ba kiểu, 18 bản đọc hết 10 giây. Máy đo và máy nghe, **chưa có người nghe**. File nghe: `bao-cao/v2/giong-cam-xuc-thu.mp3`, bốn câu 06-02, 07-03, 09-02, 09-03, mỗi câu theo thứ tự bản đang dùng, giận, gấp gáp.
