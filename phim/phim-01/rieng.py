@@ -343,11 +343,11 @@ def ha_pho(tu, sau=.5, nua='phai'):
             bm = bmesh.new(); bm.from_mesh(v.data); M = v.matrix_world.inverted(); bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=M @ Vector((1.95, 0, 0)), plane_no=(M.to_3x3() @ Vector((1, 0, 0))), clear_outer=giu < 0, clear_inner=giu > 0); bm.to_mesh(v.data); bm.free()
         L.append(q); dem += 1
     for o in L: w = o.matrix_world.copy(); o.parent = e; o.matrix_world = w
-    for f, z in ((1, 0), (tu, -sau)): e.location.z = z; e.rotation_euler.y = R(1.1 if z else 0); e.keyframe_insert('location', frame=f); e.keyframe_insert('rotation_euler', frame=f)
+    for f, z in ((1, 0), (tu, -sau)): e.location.z = z; e.rotation_euler.y = R(1.8 if z else 0); e.keyframe_insert('location', frame=f); e.keyframe_insert('rotation_euler', frame=f)
     for c in e.animation_data.action.fcurves:
         for k in c.keyframe_points: k.interpolation = 'CONSTANT'
     D = vl('dat_nut', (.24, .15, .085), .95, co=1.6, ban=.6, bump=1.); r = random.Random(2); V = []; k = 160
-    for i in range(k + 1): y = -30 + 78 * i / k; V += [(1.95 + r.uniform(-.05, .05), y, .004), (1.95 + r.uniform(-.02, .10), y, -.3), (1.97 + r.uniform(0, .1), y, -.9)]
+    for i in range(k + 1): y = -30 + 78 * i / k; V += [(1.95 + r.uniform(-.05, .05), y, .004), (1.95 + r.uniform(-.02, .10), y, -.45), (1.97 + r.uniform(0, .1), y, -1.5)]
     luoi('vach_tut', V, [(3 * i + j, 3 * i + 3 + j, 3 * i + 4 + j, 3 * i + 1 + j) for i in range(k) for j in range(2)], D); print('HA_PHO', dem, len(L))
 def khung_guong(cam_tu, nhin, lens=35, dong=0):
     """Gương chiếu hậu bao quanh khung hình: ngoài gương là hông xe tối."""
@@ -374,7 +374,7 @@ def giot_kinh(so=420, seed=3, y0=-1.02, dong=0):
     me = bpy.data.meshes.new('giot'); bm.to_mesh(me); bm.free(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.materials.append(m); o = bpy.data.objects.new('P1_giot', me); bpy.context.scene.collection.objects.link(o); o['dong'] = 0
 def den_hau(ten_xe, V=None):
     """Đèn phanh đỏ phía sau xe; V = [[khung, 0..1]]."""
-    e = bpy.data.objects['dat_' + ten_xe]; m = vl('den_phanh', (1., .03, .015), .4, sang=5.); [hop('den_phanh', (.17, .03, .09), (s * .92, 3.67, .92), m, 1, e) for s in (-1, 1)]; i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; L = bpy.data.lights.new('den_phanh', 'AREA'); L.color = (1, .06, .03); L.size = 1.6; o = bpy.data.objects.new('den_phanh', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, 3.8, .9); o.rotation_euler = (R(-80), 0, 0)
+    e = bpy.data.objects['dat_' + ten_xe]; m = vl('den_phanh', (1., .03, .015), .4, sang=5.); [hop('den_phanh', (.17, .03, .09), (s * .92, 3.67, .92), m, 1, e) for s in (-1, 1)]; i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; L = bpy.data.lights.new('den_phanh', 'AREA'); L.color = (1, .06, .03); L.size = 1.6; o = bpy.data.objects.new('den_phanh', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, 3.8, .9); o.rotation_euler = (R(72), 0, 0)
     for f, h in V or [[1, 1]]: i.default_value = 5 * h + .05; i.keyframe_insert('default_value', frame=f); L.energy = 32 * h; L.keyframe_insert('energy', frame=f)
 def den_pha(ten_xe, V=None, w=900, dong=1):
     """Đèn pha vàng chiếu ra trước và quầng ở mặt đèn; V = [[khung, 0..1]]."""
