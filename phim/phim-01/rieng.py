@@ -375,7 +375,7 @@ def giot_kinh(so=420, seed=3, y0=-1.02, dong=0):
 def den_hau(ten_xe, V=None):
     """Đèn phanh đỏ phía sau xe; V = [[khung, 0..1]]."""
     e = bpy.data.objects['dat_' + ten_xe]; m = vl('den_phanh', (1., .03, .015), .4, sang=5.); [hop('den_phanh', (.17, .03, .09), (s * .92, 3.67, .92), m, 1, e) for s in (-1, 1)]; i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; L = bpy.data.lights.new('den_phanh', 'AREA'); L.color = (1, .06, .03); L.size = 1.6; o = bpy.data.objects.new('den_phanh', L); bpy.context.scene.collection.objects.link(o); o.parent = e; o.location = (0, 3.8, .9); o.rotation_euler = (R(72), 0, 0)
-    for f, h in V or [[1, 1]]: i.default_value = 5 * h + .05; i.keyframe_insert('default_value', frame=f); L.energy = 32 * h; L.keyframe_insert('energy', frame=f)
+    for f, h in V or [[1, 1]]: i.default_value = 5 * h + .05; i.keyframe_insert('default_value', frame=f); L.energy = 13 * h; L.keyframe_insert('energy', frame=f)
 def den_pha(ten_xe, V=None, w=900, dong=1):
     """Đèn pha vàng chiếu ra trước và quầng ở mặt đèn; V = [[khung, 0..1]]."""
     e = bpy.data.objects['dat_' + ten_xe]; m = vl('mat_pha_sang', (1., .44, .09),   .4, sang=3.2); i = m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength']; LL = []
