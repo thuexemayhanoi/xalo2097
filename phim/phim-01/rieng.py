@@ -396,27 +396,35 @@ def cong_do(B):
     """Cánh cổng còn lại bị cắt chân rồi đổ ra ngoài; B = [[khung, độ, kiểu]]."""
     c = KHO['cong1']; g = goc('ban_le_cong', (c.location.x + .03, c.location.y, .16), (0, 0, 0), c.parent); c.parent = g; c.location = (0, 0, c.location.z - .16); bay(g, [[b[0], 0, 0, 0, 0, b[1], 0, *(b[2:] or ['em'])] for b in B], g.location.copy())
 def tam_op(vt, xoay): """Tấm thép đang được áp vào sườn xe."""; e = goc('tam_op', vt, xoay); hop('tam_op', (1.5, .03, .62), (0, 0, .31), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 0, e); [tru('bl', .02, .02, (x, -.022, z), THEP(), 0, e, (90, 0, 0), k=6) for x in (-.65, 0, .65) for z in (.06, .56)]; duong_han([(-.75, -.016, .28), (-.05, -.016, .28)], .010, 0, e, moi=True); return e
-def vet_son(vt, xoay=0):
+def vet_son(vt, xoay=0, cha=None):
     """Mảng sơn cam mới quét cạnh màu cũ trên hông cabin."""
-    e = goc('vet_son', vt, (0, 0, xoay)); r = random.Random(8); m = vl('son_moi', (.95, .23, .02), .22, .0, ban=.08, bump=.02)
+    e = goc('vet_son', vt, (0, 0, xoay), cha); r = random.Random(8); m = vl('son_moi', (.62, .13, .012), .26, .0, ban=.12, bump=.04)
     for i in range(7):
-        y = r.uniform(-.1, .1); z = .04 + i * .062; L = .62 + r.uniform(-.10, .12); k = 26; V = []
+        y = r.uniform(-.1, .1); z = .04 + i * .062; L = .66 + r.uniform(-.10, .10); k = 26; V = []
         for j in range(k + 1): t = j / k; w = .034 * (1 if t < .8 else 1 - (t - .8) * 2.4) + r.uniform(-.002, .002); V += [(-.018 - .002 * math.sin(j * .9), y + (t - .5) * L, z + s * w + .004 * math.sin(j * .5 + i)) for s in (-1, 1)]
         luoi('net_son', V, [(2 * j, 2 * j + 2, 2 * j + 3, 2 * j + 1) for j in range(k)], m, 0, e, True)
     return e
 def hop_son(vt):
-    e = goc('hop_son', vt); hop('ghe_dau', (.42, .42, .05), (0, 0, -.03), GO(), 0, e); [hop('chan_gd', (.04, .04, .86), (x * .17, y * .17, -.48), GO(), 0, e) for x in (-1, 1) for y in (-1, 1)]; tru('vo_son', .085, .17, (0, 0, .085), THEP(), 0, e, day=False, r2=.085); tru('day_son', .083, .01, (0, 0, .01), THEP(), 0, e); tru('mat_son', .082, .004, (0, 0, .125), vl('son_moi', (.95, .23, .02), .22, .0, ban=.08, bump=.02), 0, e); ong('vanh_son', [(.086 * math.cos(a / 40 * 6.2832), .086 * math.sin(a / 40 * 6.2832), .17) for a in range(40)], .004, THEP(), 0, e, kin=True); [hop('giot_son', (.012, .012, .03 + .02 * i), (.086 * math.cos(2.5 + i * .5), .086 * math.sin(2.5 + i * .5), .14 - .01 * i), VL['son_moi'], 0, e, vat=.004) for i in range(4)]; tru('nap_son', .088, .008, (.15, -.12, -.001), THEP(), 0, e); hop('can_choi', (.02, .20, .014), (.03, -.10, .185), GO(), 0, e, (24, 0, 10)); hop('long_choi', (.05, .06, .014), (.012, .005, .14), DEN(), 0, e, (24, 0, 10)); return e
-def thung_tuong(tam=(5.9, 1.5, 3.0), r_=2.9):
-    """Tường và mái bị cắt lấy thép: lỗ mép nham nhở, thấy trời sao."""
-    sc = bpy.context.scene; bpy.context.view_layer.update(); r = random.Random(5); bm = bmesh.new(); P = []; k = 40
-    for i in range(k): a = 6.2832 * i / k; q = r_ * (1 + .16 * math.sin(a * 3 + 1) + .07 * math.sin(a * 7) + r.uniform(-.05, .05)); P.append((q * math.cos(a) * 1.5, q * math.sin(a) * 1.0))
-    a = [bm.verts.new((x, y, -6)) for x, y in P]; b = [bm.verts.new((x, y, 6)) for x, y in P]; bm.faces.new(a[::-1]); bm.faces.new(b); [bm.faces.new((a[i], a[(i + 1) % k], b[(i + 1) % k], b[i])) for i in range(k)]; bmesh.ops.triangulate(bm, faces=[f for f in bm.faces if len(f.verts) > 4]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); me = bpy.data.meshes.new('dao_tuong'); bm.to_mesh(me); bm.free(); d = bpy.data.objects.new('P1_dao_tuong', me); sc.collection.objects.link(d); d.hide_render = True; d.location = tam; d.rotation_euler = (0, R(35), 0); me.materials.append(GI())
+    e = goc('hop_son', vt); hop('ghe_dau', (.42, .42, .05), (0, 0, -.03), GO(), 0, e); [hop('chan_gd', (.04, .04, .86), (x * .17, y * .17, -.48), GO(), 0, e) for x in (-1, 1) for y in (-1, 1)]; tru('vo_son', .085, .17, (0, 0, .085), THEP(), 0, e, day=False, r2=.085); tru('day_son', .083, .01, (0, 0, .01), THEP(), 0, e); tru('mat_son', .082, .004, (0, 0, .125), vl('son_moi', (.62, .13, .012), .26, .0, ban=.12, bump=.04), 0, e); ong('vanh_son', [(.086 * math.cos(a / 40 * 6.2832), .086 * math.sin(a / 40 * 6.2832), .17) for a in range(40)], .004, THEP(), 0, e, kin=True); [hop('giot_son', (.012, .012, .03 + .02 * i), (.086 * math.cos(2.5 + i * .5), .086 * math.sin(2.5 + i * .5), .14 - .01 * i), VL['son_moi'], 0, e, vat=.004) for i in range(4)]; tru('nap_son', .088, .008, (.15, -.12, -.001), THEP(), 0, e); hop('can_choi', (.02, .20, .014), (.03, -.10, .185), GO(), 0, e, (24, 0, 10)); hop('long_choi', (.05, .06, .014), (.012, .005, .14), DEN(), 0, e, (24, 0, 10)); return e
+def thung_tuong(tam=(5.2, -.5, 4.4), ban=(3.6, 4.6, 3.6)):
+    """Tường phải và mái bị cắt lấy thép: xẻ lưới nhỏ rồi xóa mảng trong vùng, mép răng cưa, thấy trời sao."""
+    from mathutils import noise
+    sc = bpy.context.scene; bpy.context.view_layer.update(); so = 0
     for o in list(sc.objects):
-        if o.type == 'MESH' and any(q in o.name for q in ('vach.001', 'vach_sau', 'mai_ton', 'xa_go', 'cua_so', 'tru_gach', 'ong_nuoc', 'vua_chan')) and 'luong' not in o.name:
-            m = o.modifiers.new('khoet', 'BOOLEAN'); m.object = d; m.operation = 'DIFFERENCE'; m.solver = 'EXACT'
-    V, F, g = [], [], random.Random(9)
-    for i in range(1500): a, h = g.uniform(0, 6.2832), math.asin(g.uniform(.08, 1)); D = 900; p = Vector((D * math.cos(a) * math.cos(h), D * math.sin(a) * math.cos(h), D * math.sin(h))); s = D * .00045 * (1 + 2.2 * g.random() ** 5); q = p.to_track_quat('Z', 'Y'); c = len(V); V += [p + q @ Vector(v) for v in ((-s, 0, 0), (0, -s, 0), (s, 0, 0), (0, s, 0))]; F.append((c, c + 1, c + 2, c + 3))
-    o = luoi('sao', V, F, vl('sao', (.85, .92, 1.), .5, sang=26.)); o.visible_shadow = o.visible_diffuse = o.visible_glossy = False
+        if o.type != 'MESH' or o.name.startswith('P1_') or o.hide_render or any(k in o.name for k in ('MAY-', 'san', 'nen', 'ham', 'ray')): continue
+        B = [o.matrix_world @ Vector(c) for c in o.bound_box]; lo, hi = [min(b[k] for b in B) for k in range(3)], [max(b[k] for b in B) for k in range(3)]
+        if hi[2] < 1.2 or any(hi[k] < tam[k] - ban[k] * 1.25 or lo[k] > tam[k] + ban[k] * 1.25 for k in range(3)): continue
+        o.data = o.data.copy(); M = o.matrix_world; MI = M.inverted(); T3 = M.to_3x3().transposed(); bm = bmesh.new(); bm.from_mesh(o.data)
+        if len(bm.faces) < 40000:
+            for k in range(3):
+                c = max(lo[k], tam[k] - ban[k] * 1.3)
+                while c < min(hi[k], tam[k] + ban[k] * 1.3): ax = Vector([float(k == q) for q in range(3)]); bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=MI @ (ax * c), plane_no=T3 @ ax); c += .24
+        L = []
+        for f in bm.faces: p = M @ f.calc_center_median(); d = math.sqrt(sum(((p[k] - tam[k]) / ban[k]) ** 2 for k in range(3))) + .20 * noise.noise(p * .8) + .10 * noise.noise(p * 2.7); (L.append(f) if d < 1 else None)
+        bmesh.ops.delete(bm, geom=L, context='FACES'); so += len(L); bm.to_mesh(o.data); bm.free()
+    print('THUNG', so); troi_sao()
+    w = sc.world
+    if w and w.use_nodes: [setattr(x.inputs[1], 'default_value', max(x.inputs[1].default_value, .0)) for x in w.node_tree.nodes if x.type == 'BACKGROUND']
 def va_cua_cha(cha):
     """Miếng vá cũ trên cửa trái, đường hàn của người cha run tay; gốc theo xe."""
     e = goc('va_cha', (0, 0, 0), (0, 0, 0), cha); x = 1.118; hop('mieng_va', (.012, .74, .44), (x, -1.84, 1.02), vl('va_cu', (.30, .24, .19), .7, .55, mau2=(.24, .11, .05), co=7), 0, e); P = [(-2.21, .80), (-2.21, 1.24), (-1.47, 1.24), (-1.47, .80), (-2.21, .80)]; duong_han([(x + .007, *p) for p in P], .0105, 0, e, run=.0050, seed=11); r = random.Random(3); [tru('giot_han', .004 + .004 * r.random(), .004, (x + .008, r.uniform(-2.2, -1.5), r.uniform(.8, 1.24)), THEP(), 0, e, (0, 90, 0), k=10) for _ in range(26)]
@@ -462,3 +470,18 @@ def nhip_xe(ten_xe, nen):
     for s in (-1, 1):
         for k in range(2): nhip((s * (.93 - .10 * k), 1.75, .62), 90, la=7, L=1.25, cong=.17, b=.075, dong=1, cha=e, nen=nen)
         hop('chan_nhip', (.34, .10, .28), (s * .90, 1.75, .84), THEP(), 1, e); hop('goi_nhip', (.30, 1.3, .06), (s * .88, 1.75, .93), GI(), 1, e)
+def cua_thung(cha, B=None):
+    """Cửa hậu thùng xe, bản lề ở mép sàn; B = [[khung, độ mở, kiểu]], 0 đóng, 100 hạ hết."""
+    g = goc('cua_thung', (0, 3.50, 1.10), (0, 0, 0), cha); hop('cua_hau', (2.24, .05, .74), (0, 0, .38), vl('giap', (.42, .40, .37), .55, .75, mau2=(.24, .13, .08), co=5), 1, g); [hop('gan_hau', (.08, .04, .74), (x, .04, .38), CAM(), 1, g) for x in (-.8, 0, .8)]; hop('moc_hau', (.3, .05, .05), (0, .05, .68), THEP(), 1, g)
+    if B: bay(g, [[b[0], 0, 0, 0, -b[1], 0, 0, *(b[2:] or ['em'])] for b in B], g.location.copy())
+    return g
+def bac_len(cha):
+    """Bậc sắt sau thùng xe."""
+    for i, z in enumerate((.36, .73)): hop('bac', (1.1, .34, .05), (0, 4.45 - .38 * i, z), GI(), 0, cha); [hop('thanh_bac', (.05, .30, z), (x, 4.45 - .38 * i, z / 2), GI(), 0, cha) for x in (-.5, .5)]
+def co_le_siet(tam, B, truc=(0, -1, 0), dai=.34):
+    """Cờ lê siết bu lông ở tam, quay quanh trục mặt giáp; B = [[khung, độ]]."""
+    e = goc('co_le_siet', tam); o = bpy.data.objects.new('P1_co_le_siet', _co_le(dai)); bpy.context.scene.collection.objects.link(o); o['dong'] = 1; o.parent = e; o.rotation_euler = (R(0), R(0), 0); bay(e, [[f, 0, 0, 0, 0, a, 0, 'em'] for f, a in B], Vector(tam)); return e
+def troi_sao(so=1500):
+    V, F, g = [], [], random.Random(9)
+    for i in range(so): a, h = g.uniform(0, 6.2832), math.asin(g.uniform(.05, 1)); D = 2400; p = Vector((D * math.cos(a) * math.cos(h), D * math.sin(a) * math.cos(h), D * math.sin(h))); s = D * .00045 * (1 + 2.2 * g.random() ** 5); q = p.to_track_quat('Z', 'Y'); c = len(V); V += [p + q @ Vector(v) for v in ((-s, 0, 0), (0, -s, 0), (s, 0, 0), (0, s, 0))]; F.append((c, c + 1, c + 2, c + 3))
+    o = luoi('sao', V, F, vl('sao', (.85, .92, 1.), .5, sang=26.)); o.visible_shadow = o.visible_diffuse = o.visible_glossy = False
