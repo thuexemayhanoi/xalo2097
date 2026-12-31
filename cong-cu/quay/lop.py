@@ -44,7 +44,7 @@ for ten in 'ab':
     for f, (x0, x1, y0, y1) in list(V.items())[::2]:
         p = f'{D}/bong{ten}_{f:04d}.png'
         if os.path.exists(p): continue
-        w = x1 - x0; r.border_min_x = max(0, x0 - w * .5); r.border_max_x = min(1, x1 + w * .5); r.border_min_y = max(0, y0 - .06); r.border_max_y = min(1, y1)
+        w = x1 - x0; r.border_min_x = max(0, x0 - w * .5); r.border_max_x = min(1, x1 + w * .5); r.border_min_y = max(0, y0 - .34); r.border_max_y = min(1, y1 + .04)
         sc.frame_set(f); r.filepath = p; t = time.time(); bpy.ops.render.render(write_still=True); B.append(round(time.time() - t, 1))
 print('BONG', B[:12], flush=True)
 json.dump(T, open(f'{D}/lop.json', 'w'))

@@ -19,7 +19,11 @@ def lop(q):
     G = cv2.imread(f'{D}/lop_{q:04d}.png', cv2.IMREAD_UNCHANGED).astype(np.float32); G[..., :3] *= G[..., 3:] / 255; return G
 @functools.lru_cache(3)
 def bong(s):
-    a, b = (cv2.GaussianBlur(cv2.imread(f'{D}/bong{x}_{s:04d}.png').astype(np.float32), (0, 0), 1.2) for x in 'ab'); return np.where(b > 4, (a + 3) / (b + 3), 1).astype(np.float32)
+    a, b = (cv2.imread(f'{D}/bong{x}_{s:04d}.png').astype(np.float32) for x in 'ab'); co = b.max(-1) > 0; h, w = co.shape; hg, ct = np.where(co.any(1))[0], np.where(co.any(0))[0]; a, b = (cv2.GaussianBlur(x, (0, 0), 1.2) for x in (a, b))
+    if not len(hg): return np.ones((h, w, 3), np.float32)
+    # mép vùng tính bóng mờ dần về 1 để không hiện đường cắt trên mặt đường ướt
+    m1 = lambda n, d, c, r: np.minimum(np.ones(n) if d <= 1 else np.clip((np.arange(n) - d) / r, 0, 1), np.ones(n) if c >= n - 2 else np.clip((c - np.arange(n)) / r, 0, 1)); m = m1(h, hg[0], hg[-1], h * .12)[:, None] * m1(w, ct[0], ct[-1], w * .06)[None, :]; m = (m * m * (3 - 2 * m))[..., None]
+    return (1 + (np.where(b > 4, (a + 3) / (b + 3), 1) - 1) * m).astype(np.float32)
 DIS = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
 def giua(a, b, t):  # khung giữa hai lớp vật động: dời theo dòng chuyển động rồi hòa, để đủ 24 khung mỗi giây
     A, B = lop(a), lop(b); xam = lambda G: np.clip(G[..., :3].mean(-1) * .7 + G[..., 3] * .3, 0, 255).astype(np.uint8); u, v = DIS.calc(xam(A), xam(B), None), DIS.calc(xam(B), xam(A), None)
